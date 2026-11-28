@@ -59,9 +59,11 @@ export interface Partner {
   createdAt: string;
 }
 
-/** Program defaults for a self-signup partner. */
-export const DEFAULT_RATE_YEAR_ONE = 0.25;
-export const DEFAULT_RATE_LIFETIME = 0.1;
+/** Program defaults for every new partner (Gadi 2026-11-28: "30% for the first
+ *  year and 15% after it, for all partners, as the fixed terms"). Every existing
+ *  partner on the old 25/10 or 30/10 was moved to these the same day. */
+export const DEFAULT_RATE_YEAR_ONE = 0.3;
+export const DEFAULT_RATE_LIFETIME = 0.15;
 /** What "founder" means when Gadi promotes someone. */
 export const FOUNDER_RATE_YEAR_ONE = 0.3;
 
@@ -127,8 +129,9 @@ export const REFERRAL_TTL_DAYS = 60;
 /** Commission rate for a tier, given whether the payment falls in the
  *  customer's first year. */
 export function rateFor(tier: PartnerTier, yearOne: boolean): number {
-  if (!yearOne) return 0.1;
-  return tier === "founder" ? 0.3 : 0.25;
+  // Only for a legacy record with no stored rates; tier no longer changes the rate.
+  void tier;
+  return yearOne ? DEFAULT_RATE_YEAR_ONE : DEFAULT_RATE_LIFETIME;
 }
 
 /** Derive the payout state of a commission at a given moment. */
