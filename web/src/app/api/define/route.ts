@@ -1,6 +1,7 @@
 import { curriculumHint } from "@/lib/curriculum-words";
 import { noteUncertainWord } from "@/lib/uncertain-words";
 import { fixEtymology, repeatsDefinition, dropRepeatedOrigin, needsOriginRepair } from "@/lib/etymology-guard";
+import { needsSelfDefineFix, fixSelfDefining } from "@/lib/self-define-guard";
 import { dropSoundAlikeMeanings } from "@/lib/homophones-he";
 import { NextRequest, NextResponse, after } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
@@ -1862,12 +1863,20 @@ export async function POST(req: NextRequest) {
         // cache after the response, once per word (crawlers never trigger it).
         let served: object = cached;
         const repeats = repeatsDefinition(cached);
-        if ((repeats || needsOriginRepair(cached)) && !isBotUA(req.headers.get("user-agent"))) {
+        // An entry saved before the self-definition check (2026-11-28) that
+        // holds the word inside its own meaning is rewritten the same way,
+        // once per word, after the response. One job for both repairs, so
+        // neither overwrites the other's whole-entry write.
+        const selfDef = needsSelfDefineFix(cached, headWord);
+        const originFix = repeats || needsOriginRepair(cached);
+        if ((originFix || selfDef) && !isBotUA(req.headers.get("user-agent"))) {
           served = repeats ? dropRepeatedOrigin(cached) : cached;
           const shown = served;
           after(async () => {
             if (repeats) await setCachedResult(hitKey, shown);
-            await setCachedResult(hitKey, await fixEtymology(cached, headWord, uiLangName, { force: true }));
+            let fixed: object = originFix ? await fixEtymology(cached, headWord, uiLangName, { force: true }) : cached;
+            if (selfDef) fixed = await fixSelfDefining(fixed, headWord, uiLangName);
+            await setCachedResult(hitKey, fixed);
           });
         }
         if (stripKids) served = withoutKidsText(served as Record<string, unknown>);
@@ -2177,6 +2186,13 @@ export async function POST(req: NextRequest) {
               const better = await escalateUncertain(systemPrompt, userContent, word, uiLangCode, "notFound");
               if (better) { (better as { correctedFrom?: string | null; suggestedWord?: string | null }).correctedFrom = null; (better as { suggestedWord?: string | null }).suggestedWord = null; acceptedResult = better; }
               else (acceptedResult as { nfChecked?: boolean }).nfChecked = true;
+            }
+            // A definition never holds the word it defines (Gadi 2026-11-28,
+            // "כביכול"). Rewritten before the answer is final, so the first
+            // person to look the word up does not keep the circular sentence;
+            // about one new entry in 25, a few seconds each.
+            if (needsSelfDefineFix(acceptedResult, word)) {
+              acceptedResult = await fixSelfDefining(acceptedResult, word, uiLangName, 9000);
             }
             // The etymology says where the word came from, never the definition
             // again. The repair is a second gpt-5.4 call of up to 20s, so the
