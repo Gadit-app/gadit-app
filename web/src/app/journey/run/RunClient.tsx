@@ -27,6 +27,9 @@ import { startRun, THEMES, type RunHandle } from "./engine";
 import { startHall, type HallHandle } from "./hall";
 import { startIntro, type IntroHandle } from "./intro";
 import type { Look } from "@/lib/journey/shop";
+import { buildable } from "@/lib/journey/build";
+import { subjectsLangFor } from "@/lib/subjects-langs";
+import { getCatTitle, getSet } from "@/lib/dictation-sets";
 import { BuildTiles, Lesson, Say, PARTS_CSS } from "../parts";
 import { WaitText } from "@/components/WaitText";
 
@@ -130,7 +133,10 @@ function RoadLoading({ text, kind }: { text: string; kind: number }) {
   );
 }
 
-export function RunClient({ demo = false }: { demo?: boolean }) {
+export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {
+  // A topic run (Gadi 2026-11-29, words by topic) plays like the sample game:
+  // its own words, and nothing of the journey is read or saved.
+  const demo = sample || !!topic;
   const { user: realUser, loading: authLoading, familyRole } = useAuth();
   const [kidsMode] = useKidsMode();
   const forChild = familyRole === "kid" || kidsMode;
@@ -140,8 +146,38 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
 
   const [realData, setData] = useState<Data | null>(null);
   const demoSet = useMemo(() => demoData(lang), [lang]);
-  const data = demo ? demoSet : realData;
-  const [state, setState] = useState<"loading" | "ready" | "failed">(demo ? "ready" : "loading");
+  const [topicData, setTopicData] = useState<Data | null>(null);
+  const [topicTitle, setTopicTitle] = useState("");
+  const data = topic ? topicData : demo ? demoSet : realData;
+  const [state, setState] = useState<"loading" | "ready" | "failed">(sample ? "ready" : "loading");
+  useEffect(() => {
+    if (!topic || authLoading) return;
+    let alive = true;
+    void (async () => {
+      try {
+        let title = ""; let pairs: Array<[string, string]> = []; let language = lang === "he" ? "Hebrew" : "English";
+        if (topic.startsWith("set-")) {
+          // The everyday English topics: an English word with its Hebrew translation.
+          const d = getSet(topic.slice(4));
+          if (d) { title = getCatTitle(d.id, lang); pairs = d.words.map((w) => [w.en, w.he]); language = "English"; }
+        } else {
+          const sl = subjectsLangFor(lang);
+          if (!sl || !realUser) throw new Error("no topic");
+          const r = await fetch(`/api/subjects?lang=${sl}&topic=${encodeURIComponent(topic)}`, { headers: { Authorization: `Bearer ${await realUser.getIdToken()}` } });
+          if (!r.ok) throw new Error(String(r.status));
+          const got = (await r.json()) as { title?: string; words?: Array<{ w: string; d: string }> };
+          title = got.title || ""; pairs = (got.words ?? []).map((x) => [x.w, x.d]);
+        }
+        if (pairs.length < 3) throw new Error("too few words");
+        const cards: CardView[] = pairs.map(([word, meaning], i) => ({ id: "topic" + i, word, language, meaning, foundDay: "", stars: 0, known: false, frame: "plain", dueDay: "", due: true }));
+        if (!alive) return;
+        setTopicTitle(title);
+        setTopicData({ today: "", dailyMax: 6, usedToday: 0, starsToKnow: 3, cards, todays: [], coins: 0, frameCoins: { plain: 10, silver: 30, gold: 70, rainbow: 150, diamond: 310 }, summary: { index: 0, started: 0, fresh: cards.length } });
+        setState("ready");
+      } catch { if (alive) setState("failed"); }
+    })();
+    return () => { alive = false; };
+  }, [topic, authLoading, realUser, lang]);
   const [phase, setPhase] = useState<"intro" | "run" | "fort" | "open">("intro");
   const [stage, setStage] = useState(0);
   const [sparks, setSparks] = useState(0);
@@ -212,7 +248,7 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
     const byId = new Map(data.cards.map((x) => [x.id, x]));
     // The sample game: every fortress keeps other words.
     const todays: Data["todays"] = demo
-      ? Array.from({ length: 6 }, (_, i) => ({ id: data.cards[(stage * 6 + i) % data.cards.length].id, format: i % 3 === 2 ? "build" : "word" }))
+      ? Array.from({ length: 6 }, (_, i) => { const card = data.cards[(stage * 6 + i) % data.cards.length]; return { id: card.id, format: i % 3 === 2 && (!topic || buildable(card.word)) ? "build" : "word" }; })
       : data.todays;
     return todays.map((t) => { const card = byId.get(t.id); return card ? makeQuestion(card, t.format, data.cards, forChild, t.odd, t.sense) : null; }).filter((q): q is Question => !!q);
   }, [data, forChild, demo, stage]);
@@ -239,8 +275,8 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
   }, [user, demo]);
   useEffect(() => { const id = window.setTimeout(() => { void seeOthers(); }, 0); return () => window.clearTimeout(id); }, [seeOthers]);
   const rivals = useMemo(
-    () => (demo ? [{ name: `${c.sample} 1`, shirt: 0xe11d48 }, { name: `${c.sample} 2`, shirt: 0x7c3aed }] : others.map((o) => ({ name: o.name, shirt: 0x7c3aed, look: o.look }))),
-    [demo, c.sample, others],
+    () => (sample ? [{ name: `${c.sample} 1`, shirt: 0xe11d48 }, { name: `${c.sample} 2`, shirt: 0x7c3aed }] : others.map((o) => ({ name: o.name, shirt: 0x7c3aed, look: o.look }))),
+    [sample, c.sample, others],
   );
 
   const begin = () => {
@@ -447,7 +483,7 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
             {/* The way back at the top (Gadi 2026-11-15). */}
             <div className="run-intro-top">
               <Link className="jrn-back" href="/play"><span aria-hidden="true">{dir === "rtl" ? "→" : "←"}</span> {c.backGames}</Link>
-              {demo && <span className="jrn-demo">{c.demo}</span>}
+              {sample ? <span className="jrn-demo">{c.demo}</span> : topicTitle ? <span className="jrn-demo">{topicTitle}</span> : null}
             </div>
             <h1 className="jrn-title">{c.title}</h1>
             {questions.length > 0 ? (
@@ -476,7 +512,7 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
                 {!demo && others.length === 0 && earlier.length > 0 && <p className="jrn-small run-also">{c.earlierToday(earlier.join(", "))}</p>}
                 {!demo && (data?.world?.freedToday ?? 0) >= 10 && <p className="jrn-small run-also">{c.worldToday(data!.world!.freedToday)}</p>}
                 <button type="button" className="jrn-btn run-go" onClick={begin}>{c.go} <span aria-hidden="true">{dir === "rtl" ? "◀" : "▶"}</span></button>
-                <div className="run-tiles">
+                {!topic && <div className="run-tiles">
                   <Link className="run-tile" href={demo ? "/journey/shop?demo=1" : "/journey/shop"}>
                     <span className="run-tile-icon" aria-hidden="true">🛍️</span>
                     <span className="run-tile-text"><b>{c.shopTile}</b><small>{c.coinsN(Math.max(0, (data?.coins ?? 0) - (data?.shop?.spent ?? 0)))}</small></span>
@@ -485,7 +521,7 @@ export function RunClient({ demo = false }: { demo?: boolean }) {
                     <span className="run-tile-icon" aria-hidden="true">🗺️</span>
                     <span className="run-tile-text"><b>{c.mapTile}</b><small>{c.fortN(stage + 1)}</small></span>
                   </Link>
-                </div>
+                </div>}
               </>
             ) : (
               <>

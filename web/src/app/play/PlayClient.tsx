@@ -22,6 +22,7 @@ import { BANDS, bandCopy, isBand, shelfOf, type Band } from "@/lib/grade-bands";
 import { TOPICS, allTopicsLabel, topicCopy, topicOf } from "@/lib/play-topics";
 import { ALL_GOAL_ICON, GOALS, goalCopy, goalsOnFor } from "@/lib/play-goals";
 import { subjectsLangFor } from "@/lib/subjects-langs";
+import { DICTATION_SETS, getCatTitle, getSet } from "@/lib/dictation-sets";
 import { LANGUAGES, langNameIn as uiLangName } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
@@ -3559,6 +3560,12 @@ const TOPIC_SRC: Record<"he" | "en" | "de" | "ar", [string, string, string, stri
   ar: ["كلمات حسب الموضوع", "المادة", "الموضوع", "نختار مادة", "نختار موضوعًا", "الصغار", "الكبار"],
 };
 
+/** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
+const OFF_TOPIC = new Set(["twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+
+/** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
+const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
+
 /** The "words in" chips above the notebook games. */
 const WORDS_IN: Record<string, [string, string]> = {
   he: ["המילים ב:", "כל השפות"], en: ["Words in:", "All languages"], ar: ["الكلمات بـ:", "كل اللغات"],
@@ -3878,8 +3885,17 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     return () => { alive = false; };
   }, [loading, user, subjLang, topicMode, subjCat.length]);
   const topicId = src.startsWith("topic:") ? src.slice(6) : "";
+  // The everyday English topics of the dictations (colours, animals, food...):
+  // English words with their Hebrew translation, so on the Hebrew interface only.
+  const generalCat = useMemo(() => (subjLang === "he"
+    ? [{ key: "general", age: "general", name: TOPIC_GENERAL[1], topics: DICTATION_SETS.map((d) => ({ id: `set-${d.id}`, title: getCatTitle(d.id, "he") })) }]
+    : []), [subjLang]);
+  const generalList = useMemo(() => {
+    const d = subjLang === "he" && topicId.startsWith("set-") ? getSet(topicId.slice(4)) : null;
+    return d ? { setId: `topic:${topicId}`, title: getCatTitle(d.id, "he"), words: d.words } : null;
+  }, [subjLang, topicId]);
   useEffect(() => {
-    if (loading || !user || !subjLang || !topicId) return;
+    if (loading || !user || !subjLang || !topicId || topicId.startsWith("set-")) return;
     let alive = true;
     void (async () => {
       try {
@@ -3890,9 +3906,10 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     })();
     return () => { alive = false; };
   }, [loading, user, subjLang, topicId]);
-  const subjOfTopic = topicId ? subjCat.find((x) => x.topics.some((t) => t.id === topicId)) : undefined;
+  const subjAll = useMemo(() => [...generalCat, ...subjCat], [generalCat, subjCat]);
+  const subjOfTopic = topicId ? subjAll.find((x) => x.topics.some((t) => t.id === topicId)) : undefined;
   const subjValue = subjOfTopic ? `${subjOfTopic.key}|${subjOfTopic.age}` : subjPick;
-  const activeList = src.startsWith("list:") ? lists.find((l) => l.setId === src.slice(5)) : topicId && subjLang && topicList?.setId === src ? topicList : undefined;
+  const activeList = src.startsWith("list:") ? lists.find((l) => l.setId === src.slice(5)) : topicId && subjLang ? (generalList ?? (topicList?.setId === src ? topicList : undefined)) : undefined;
   const sourceNotebook = useMemo((): PlayWord[] => {
     const nb = pool ?? [];
     if (activeList) {
@@ -4764,13 +4781,16 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const tc = topicCopy(lang);
           const SHELF_RANK: Record<string, number> = { fit: 0, warm: 1, challenge: 2, more: 3 };
           const rank = (id: string) => (band ? SHELF_RANK[shelfOf(id, band)] : 0);
+          // With a topic picked, only the games that play on its words are offered (Gadi 2026-11-29:
+          // "I chose mathematics and got other words"). The fortress runs on the topic too.
+          const onTopic = !!activeList && !!topicId;
           const shown = games.filter(
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he"),
+            (g) => (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)),
           );
-          const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", "duel"] : [])];
+          const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", "duel"] : [])].filter((x) => !(onTopic && OFF_TOPIC.has(x)));
           const topics = TOPICS.map((id) => ({
             id,
             games: shown.filter((g) => topicOf(g.id) === id).sort((a, b) => rank(a.id) - rank(b.id)),
@@ -4817,7 +4837,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
               // The fortress is a game among the games (Gadi 2026-11-29), not a banner above them.
               return (
                 <li key="fort">
-                  <a href="/journey/run" className="wb-play-card wb-play-cat-notebook has-cover">
+                  <a href={activeList && topicId ? `/journey/run?topic=${encodeURIComponent(topicId)}` : "/journey/run"} className="wb-play-card wb-play-cat-notebook has-cover">
                     <span className="wb-play-card-cover wb-fort-cover" aria-hidden="true">
                       {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
                       <img src="/journey/thumbs/fortress1.webp" alt="" className="wb-fort-castle" />
@@ -4969,14 +4989,14 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                         </select>
                       </label>
                     )}
-                    {topicMode && subjLang && subjCat.length > 0 && (
+                    {topicMode && subjLang && subjAll.length > 0 && (
                       <label className="wb-play-pick">
                         <span>{TOPIC_SRC[subjLang][1]}</span>
                         <select value={subjValue} onChange={(e) => { setSubjPick(e.target.value); chooseSource("topic"); }}>
                           <option value="">{TOPIC_SRC[subjLang][3]}</option>
-                          {(["younger", "older"] as const).map((age) => (
-                            <optgroup key={age} label={TOPIC_SRC[subjLang][age === "younger" ? 5 : 6]}>
-                              {subjCat.filter((x) => x.age === age).map((x) => <option key={`${x.key}|${x.age}`} value={`${x.key}|${x.age}`}>{x.name}</option>)}
+                          {(["general", "younger", "older"] as const).filter((age) => subjAll.some((x) => x.age === age)).map((age) => (
+                            <optgroup key={age} label={age === "general" ? TOPIC_GENERAL[0] : TOPIC_SRC[subjLang][age === "younger" ? 5 : 6]}>
+                              {subjAll.filter((x) => x.age === age).map((x) => <option key={`${x.key}|${x.age}`} value={`${x.key}|${x.age}`}>{x.name}</option>)}
                             </optgroup>
                           ))}
                         </select>
@@ -4987,7 +5007,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                         <span>{TOPIC_SRC[subjLang][2]}</span>
                         <select value={topicId} onChange={(e) => chooseSource(e.target.value ? `topic:${e.target.value}` : "topic")}>
                           <option value="">{TOPIC_SRC[subjLang][4]}</option>
-                          {(subjCat.find((x) => `${x.key}|${x.age}` === subjValue)?.topics ?? []).map((t) => <option key={t.id} value={t.id}>{t.title}</option>)}
+                          {(subjAll.find((x) => `${x.key}|${x.age}` === subjValue)?.topics ?? []).map((t) => <option key={t.id} value={t.id}>{t.title}</option>)}
                         </select>
                       </label>
                     )}
