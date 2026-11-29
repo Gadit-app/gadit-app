@@ -133,6 +133,14 @@ function RoadLoading({ text, kind }: { text: string; kind: number }) {
   );
 }
 
+/** After a topic run: its words wait on the child's own road now. */
+const TOPIC_JOINED: Record<string, string> = {
+  he: "המילים של הנושא הצטרפו לדרך למבצר שלכם, ושם אוספים עליהן כוכבים",
+  en: "This topic's words joined your own road to the fortress, where they earn stars",
+  de: "Die Wörter dieses Themas sind jetzt auf eurem eigenen Weg zur Festung, dort sammelt ihr Sterne für sie",
+  ar: "كلمات هذا الموضوع انضمّت إلى طريقكم نحو القلعة، وهناك نجمع عليها النجوم",
+};
+
 export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {
   // A topic run (Gadi 2026-11-29, words by topic) plays like the sample game:
   // its own words, and nothing of the journey is read or saved.
@@ -148,6 +156,18 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
   const demoSet = useMemo(() => demoData(lang), [lang]);
   const [topicData, setTopicData] = useState<Data | null>(null);
   const [topicTitle, setTopicTitle] = useState("");
+  // The topic's words join the child's own road once a fortress of the topic is freed (the council, 2026-11-29).
+  const [joined, setJoined] = useState(0);
+  const enrolled = useRef(false);
+  const enrollTopic = useCallback(async () => {
+    if (!topic || !realUser || enrolled.current) return;
+    enrolled.current = true;
+    try {
+      const r = await fetch("/api/journey", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${await realUser.getIdToken()}` }, body: JSON.stringify({ enroll: topic, ui: lang, tz: zone() }) });
+      const d = (await r.json()) as { added?: number };
+      if (typeof d.added === "number") setJoined(d.added);
+    } catch { /* the run itself is not harmed */ }
+  }, [topic, realUser, lang]);
   const data = topic ? topicData : demo ? demoSet : realData;
   const [state, setState] = useState<"loading" | "ready" | "failed">(sample ? "ready" : "loading");
   useEffect(() => {
@@ -179,6 +199,7 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
     return () => { alive = false; };
   }, [topic, authLoading, realUser, lang]);
   const [phase, setPhase] = useState<"intro" | "run" | "fort" | "open">("intro");
+  useEffect(() => { if (!topic || phase !== "open") return; const id = window.setTimeout(() => { void enrollTopic(); }, 0); return () => window.clearTimeout(id); }, [topic, phase, enrollTopic]);
   const [stage, setStage] = useState(0);
   const [sparks, setSparks] = useState(0);
   const [place, setPlace] = useState(1);
@@ -602,6 +623,7 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
                 </div>
               </div>
             )}
+            {topic && joined > 0 && <p className="jrn-small run-also">{(TOPIC_JOINED[lang] ?? TOPIC_JOINED.en)}</p>}
             {demo
               ? <button type="button" className="jrn-btn" onClick={nextFort}>{c.nextFort}</button>
               : <><Link className="jrn-btn" href="/journey/map">{c.map}</Link><Link className="jrn-btn is-ghost" href="/journey">{c.backIndex}</Link></>}

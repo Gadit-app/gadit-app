@@ -9,6 +9,8 @@ import { afterFirstAnswer, cleanLevel, currentLevel } from "@/lib/journey/ladder
 import { readableIn } from "@/lib/journey/readable";
 import { cleanLook, cleanOwned, owns, shopItem } from "@/lib/journey/shop";
 import { isNotFoundMeaning } from "@/lib/not-a-word";
+import { subjectsLangs, subjectTopicWords, type SubjectsLang } from "@/lib/subject-words";
+import { getSet } from "@/lib/dictation-sets";
 import {
   addDays, answer, coinsOf, dayKeyOf, dueToday, frameOf, isDue, isKnown, newCard, pickFormat, summary, usedOn,
   DAILY_MAX, FRAME_COINS, NEW_PER_DAY, STARS_TO_KNOW, type Card,
@@ -59,6 +61,8 @@ const LEVEL_POOL = 2;
 const isLevel = (c: Card) => c.id.startsWith("lvl-");
 /** Words of the child's own lists (the school's words of the week) that may wait unopened at once. */
 const LIST_WAITING = 12;
+/** Words of a topic (Games, words by topic) that may wait unopened at once: about one topic. */
+const TOPIC_WAITING = 8;
 const UI_LANG = /^[a-z]{2}(-[A-Z]{2})?$/;
 
 /** The school grade of the profile behind a token: its family member doc. */
@@ -271,8 +275,46 @@ export async function GET(req: NextRequest) {
 export async function POST(req: NextRequest) {
   const user = await verifyUserAndGetPlan(bearer(req));
   if (!user) return NextResponse.json({ error: "login_required" }, { status: 401 });
-  let body: { id?: unknown; choice?: unknown; format?: unknown; tz?: unknown; stage?: unknown; buy?: unknown; wear?: unknown; road?: unknown; forStage?: unknown };
+  let body: { id?: unknown; choice?: unknown; format?: unknown; tz?: unknown; stage?: unknown; buy?: unknown; wear?: unknown; road?: unknown; forStage?: unknown; enroll?: unknown; ui?: unknown };
   try { body = (await req.json()) as typeof body; } catch { return NextResponse.json({ error: "bad_body" }, { status: 400 }); }
+  // { enroll: topicId, ui, tz }: the words of a topic the child just ran on
+  // (Games, words by topic) join the journey as ordinary cards (the council,
+  // 2026-11-29: the run itself pays nothing; a word pays when it is remembered
+  // over days, like every other word). One topic's worth may wait unopened at
+  // a time, and a word the child already holds gets no second card.
+  if (typeof body.enroll === "string") {
+    const topic = body.enroll.slice(0, 80), ui = str(body.ui);
+    let pairs: Array<[string, string]> = []; let language = ui.slice(0, 2);
+    if (topic.startsWith("set-")) {
+      const d = ui === "he" ? getSet(topic.slice(4)) : null;
+      if (d) { pairs = d.words.map((w) => [w.en, w.he]); language = "en"; }
+    } else if ((user.plan === "clear" || user.plan === "deep") && subjectsLangs().includes(ui as SubjectsLang)) {
+      const t = await subjectTopicWords(ui as SubjectsLang, topic);
+      if (t) pairs = t.words.map((w) => [w.w, w.d]);
+    }
+    if (pairs.length < 3) return NextResponse.json({ error: "bad_request" }, { status: 400 });
+    const snap = await cardsOf(user.userId).limit(MAX_CARDS).get();
+    const mine = snap.docs.map((d) => readCard(d.id, d.data())).filter((c): c is Stored => !!c);
+    const waiting = mine.filter((c) => c.id.startsWith("topic-") && !isKnown(c) && c.stars === 0).length;
+    if (waiting >= TOPIC_WAITING || mine.length >= MAX_CARDS) return NextResponse.json({ added: 0, waiting });
+    const haveIds = new Set(snap.docs.map((d) => d.id));
+    const haveWords = new Set(mine.map((c) => c.word.trim().toLowerCase()));
+    const found = addDays(dayKeyOf(new Date(), zoneOf(str(body.tz))), -1);
+    const add: Array<Stored & { id: string }> = [];
+    pairs.forEach(([word, meaning], n) => {
+      const id = `topic-${topic.replace(/[^A-Za-z0-9_-]/g, "")}-${n}`;
+      const k = word.trim().toLowerCase();
+      if (!word.trim() || !meaning.trim() || haveIds.has(id) || haveWords.has(k) || mine.length + add.length >= MAX_CARDS) return;
+      haveWords.add(k);
+      add.push({ ...newCard(id, found), word: word.trim(), language, meaning: meaning.trim(), foundDay: found });
+    });
+    if (add.length && !user.impersonating) {
+      const batch = getAdminDb().batch();
+      for (const c of add) { const { id, ...rest } = c; batch.create(cardsOf(user.userId).doc(id), { ...rest, source: "topic" }); }
+      try { await batch.commit(); } catch (e) { console.warn("journey: topic cards not created", String(e)); return NextResponse.json({ added: 0 }); }
+    }
+    return NextResponse.json({ added: add.length });
+  }
   // { road, forStage }: the landscape the child chose for the next fortress
   // (only the fortress they stand at, or the one after it).
   if (typeof body.road === "number" && typeof body.forStage === "number") {

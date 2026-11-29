@@ -14,6 +14,7 @@
  * THE TABLE BELOW IS THE ONE PLACE that says which game fits which band.
  */
 
+import bandNames from "./grade-bands-langs.json";
 export const BANDS = ["pre1", "g12", "g34", "g56", "mid", "high"] as const;
 export type Band = (typeof BANDS)[number];
 export const isBand = (v: unknown): v is Band => typeof v === "string" && (BANDS as readonly string[]).includes(v);
@@ -168,5 +169,14 @@ const COPY: Record<string, BandCopy> = {
     levelHint: "Можно выбрать уровень, который отличается от класса. Ребёнок видит только «Мои игры», без названия класса",
   },
 };
-export const bandCopy = (lang: string): BandCopy => COPY[lang] ?? COPY.en;
+/** The six band names in the other languages (grade-bands-langs.json, 2026-11-29); the rest of the texts stay English there until translated. */
+const built: Record<string, BandCopy> = {};
+export function bandCopy(lang: string): BandCopy {
+  if (COPY[lang]) return COPY[lang];
+  if (built[lang]) return built[lang];
+  const row = (bandNames as unknown as Record<string, string[]>)[lang];
+  const order = (bandNames as unknown as { _order: Band[] })._order;
+  if (!Array.isArray(row) || row.length !== order.length) return COPY.en;
+  return (built[lang] = { ...COPY.en, bands: Object.fromEntries(order.map((b, i) => [b, row[i]])) as Record<Band, string> });
+}
 export const gradeName = (lang: string, grade: number): string => (grade <= 0 ? bandCopy(lang).notYet : bandCopy(lang).grade(grade));
