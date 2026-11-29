@@ -3597,7 +3597,7 @@ const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "f
  *  Add an id here once its picture is in place; others keep their icon. */
 /** Bump when covers are redrawn under the same file names (the service worker
  *  serves images cache-first, so a new name is the only sure way through). */
-const COVER_V = 2;
+const COVER_V = 3;
 const GAME_COVERS = new Set<GameId>([
   "flashcards", "flashdefs", "quiz", "fillblank", "memory", "anagram", "speed",
   "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "truefalse", "context",
