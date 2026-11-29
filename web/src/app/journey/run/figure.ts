@@ -17,8 +17,25 @@ export type Figure = { group: THREE.Group; arms: THREE.Group[]; legs: THREE.Grou
 const SKIN = 0xf2c79a;
 
 export function buildFigure(T: T3, look: Look = DEFAULT_LOOK, pants = 0x24415c): Figure {
-  const lambert = (color: number) => new T.MeshLambertMaterial({ color });
-  const box = (w: number, h: number, d: number, color: number) => { const m = new T.Mesh(new T.BoxGeometry(w, h, d), lambert(color)); m.castShadow = true; return m; };
+  const lambert = (color: number) => new T.MeshStandardMaterial({ color, roughness: 0.7, metalness: 0 });
+  // Soft corners (2026-11-29): the figure reads as a toy, not as raw cubes. Each box is bevelled by its own smallest side.
+  const bevel = (g: THREE.BoxGeometry, w: number, h: number, d: number) => {
+    const r = Math.min(w, h, d) * 0.22, p = g.attributes.position, hw = w / 2 - r, hh = h / 2 - r, hd = d / 2 - r;
+    const v = new T.Vector3(), c = new T.Vector3();
+    for (let i = 0; i < p.count; i++) {
+      v.fromBufferAttribute(p, i);
+      c.set(Math.max(-hw, Math.min(hw, v.x)), Math.max(-hh, Math.min(hh, v.y)), Math.max(-hd, Math.min(hd, v.z)));
+      v.sub(c);
+      if (v.lengthSq() > 0) v.setLength(r);
+      p.setXYZ(i, c.x + v.x, c.y + v.y, c.z + v.z);
+    }
+    g.computeVertexNormals();
+    return g;
+  };
+  const box = (w: number, h: number, d: number, color: number) => {
+    const small = Math.min(w, h, d);
+    const m = new T.Mesh(small >= 0.16 ? bevel(new T.BoxGeometry(w, h, d, 4, 4, 4), w, h, d) : new T.BoxGeometry(w, h, d), lambert(color)); m.castShadow = true; return m;
+  };
   const cone = (r: number, h: number, seg: number, color: number) => { const m = new T.Mesh(new T.ConeGeometry(r, h, seg), lambert(color)); m.castShadow = true; return m; };
   const at = <O extends THREE.Object3D>(o: O, x: number, y: number, z: number): O => { o.position.set(x, y, z); return o; };
 

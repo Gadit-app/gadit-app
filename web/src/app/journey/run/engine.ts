@@ -55,27 +55,62 @@ type Item = { mesh: THREE.Object3D; lane: number; dist: number; kind: "block" | 
 
 export async function startRun(canvas: HTMLCanvasElement, o: RunOptions): Promise<RunHandle> {
   const T = await import("three");
+  const { RoundedBoxGeometry } = await import("three/examples/jsm/geometries/RoundedBoxGeometry.js");
   const th = THEMES[o.theme % THEMES.length];
   const renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = T.PCFSoftShadowMap;
+  // A richer picture (2026-11-29): filmic tones, so bright colours stay rich instead of washing out.
+  renderer.toneMapping = T.NeutralToneMapping;
+  renderer.toneMappingExposure = 1;
   // The sky is a soft gradient behind the picture.
   canvas.style.background = `linear-gradient(${th.skyTop} 0%, ${th.sky} 58%)`;
   const scene = new T.Scene();
   scene.fog = new T.Fog(th.haze, 50, 150);
   const cam = new T.PerspectiveCamera(62, 1, 0.1, 260);
-  scene.add(new T.HemisphereLight(0xffffff, th.ground, 1.15));
-  const sun = new T.DirectionalLight(0xfff4d6, 1.5);
+  scene.add(new T.HemisphereLight(0xdcefff, th.ground, 0.75));
+  const sun = new T.DirectionalLight(0xffe9b8, 1.9);
   sun.castShadow = true;
-  sun.shadow.mapSize.set(1024, 1024);
+  // The large shadow map on a computer only; a phone keeps the lighter one.
+  const fine = typeof window.matchMedia === "function" && window.matchMedia("(pointer: fine)").matches;
+  sun.shadow.mapSize.set(fine ? 2048 : 1024, fine ? 2048 : 1024);
+  sun.shadow.bias = -0.0004;
+  sun.shadow.normalBias = 0.03;
+  sun.shadow.radius = 3;
+  // A cool light from behind the runner, so every figure has a bright edge against the land.
+  const rim = new T.DirectionalLight(0xbfe3ff, 0.5);
+  scene.add(rim, rim.target);
   const sc = sun.shadow.camera;
   sc.left = -24; sc.right = 24; sc.top = 30; sc.bottom = -30; sc.near = 1; sc.far = 80;
   scene.add(sun, sun.target);
 
-  const lambert = (color: number) => new T.MeshLambertMaterial({ color });
-  const box = (w: number, h: number, d: number, color: number) => { const m = new T.Mesh(new T.BoxGeometry(w, h, d), lambert(color)); m.castShadow = true; return m; };
-  const cone = (r: number, h: number, seg: number, color: number) => { const m = new T.Mesh(new T.ConeGeometry(r, h, seg), lambert(color)); m.castShadow = true; return m; };
+  const lambert = (color: number) => new T.MeshStandardMaterial({ color, roughness: 0.78, metalness: 0 });
+  const faceted = (color: number) => new T.MeshStandardMaterial({ color, roughness: 0.85, metalness: 0, flatShading: true });
+  // Boxes get soft corners (a toy look, not raw cubes); very thin or very long ones stay plain.
+  const box = (w: number, h: number, d: number, color: number) => {
+    const small = Math.min(w, h, d), big = Math.max(w, h, d);
+    const geo = small >= 0.18 && big <= 12 ? new RoundedBoxGeometry(w, h, d, 3, small * 0.2) : new T.BoxGeometry(w, h, d);
+    const m = new T.Mesh(geo, lambert(color)); m.castShadow = true; return m;
+  };
+  const cone = (r: number, h: number, seg: number, color: number) => { const m = new T.Mesh(new T.ConeGeometry(r, h, seg), faceted(color)); m.castShadow = true; return m; };
+  // Grain for the land and the path: a small painted tile, repeated.
+  const grain = (base: number, specks: number[], n: number, rx: number, ry: number) => {
+    const cv = document.createElement("canvas"); cv.width = cv.height = 256;
+    const ctx = cv.getContext("2d")!;
+    ctx.fillStyle = "#" + base.toString(16).padStart(6, "0"); ctx.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < n; i++) {
+      ctx.fillStyle = "#" + specks[i % specks.length].toString(16).padStart(6, "0");
+      ctx.globalAlpha = 0.18 + Math.random() * 0.3;
+      const r = 1 + Math.random() * 3.2;
+      ctx.beginPath(); ctx.ellipse(Math.random() * 256, Math.random() * 256, r, r * (0.5 + Math.random()), Math.random() * 3, 0, 7); ctx.fill();
+    }
+    const tex = new T.CanvasTexture(cv);
+    tex.wrapS = tex.wrapT = T.RepeatWrapping; tex.repeat.set(rx, ry);
+    tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    return tex;
+  };
+  const shade = (c: number, k: number) => { const col = new T.Color(c).multiplyScalar(k); return col.getHex(); };
   const rnd = (a: number, b: number) => a + Math.random() * (b - a);
   const pick = <X,>(a: X[]): X => a[Math.floor(Math.random() * a.length)];
 
@@ -83,10 +118,12 @@ export async function startRun(canvas: HTMLCanvasElement, o: RunOptions): Promis
   const land = box(240, 1, LENGTH + 220, th.ground);
   land.position.set(0, -0.5, -LENGTH / 2);
   land.castShadow = false; land.receiveShadow = true;
+  land.material = new T.MeshStandardMaterial({ map: grain(th.ground, [shade(th.ground, 0.8), shade(th.ground, 1.18), shade(th.ground, 0.9)], 900, 40, 90), roughness: 0.95 });
   scene.add(land);
   const path = box(7, 0.1, LENGTH + 60, th.path);
   path.position.set(0, 0.05, -LENGTH / 2);
   path.castShadow = false; path.receiveShadow = true;
+  path.material = new T.MeshStandardMaterial({ map: grain(th.path, [shade(th.path, 0.86), shade(th.path, 1.1)], 500, 2, 60), roughness: 0.9 });
   scene.add(path);
   for (const x of [-3.7, 3.7]) { const c = box(0.45, 0.32, LENGTH + 60, th.curb); c.position.set(x, 0.16, -LENGTH / 2); c.receiveShadow = true; scene.add(c); }
   {
@@ -116,17 +153,18 @@ export async function startRun(canvas: HTMLCanvasElement, o: RunOptions): Promis
   for (let d = -20; d < LENGTH + 120; d += 26) {
     for (const side of [-1, 1]) {
       const r = rnd(16, 30);
-      const hill = new T.Mesh(new T.SphereGeometry(r, 14, 10), lambert(th.hill));
+      const hill = new T.Mesh(new T.SphereGeometry(r, 24, 16), lambert(th.hill));
       hill.scale.y = rnd(0.35, 0.6);
       hill.position.set(side * rnd(48, 90), -2, -d + rnd(-8, 8));
       scene.add(hill);
     }
   }
-  const cloudMat = new T.MeshLambertMaterial({ color: 0xffffff, fog: false });
+  // Clouds are lit from inside, so they stay white (the land's colour used to tint them).
+  const cloudMat = new T.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 0.35, roughness: 1, fog: false });
   for (let i = 0; i < 16; i++) {
     const g = new T.Group();
     for (let k = 0; k < 4; k++) {
-      const puff = new T.Mesh(new T.SphereGeometry(rnd(2.2, 4), 10, 8), cloudMat);
+      const puff = new T.Mesh(new T.SphereGeometry(rnd(2.2, 4), 20, 14), cloudMat);
       puff.position.set(k * 3.2 - 5, rnd(-0.6, 0.8), rnd(-1, 1));
       puff.scale.y = 0.6;
       g.add(puff);
@@ -291,7 +329,7 @@ export async function startRun(canvas: HTMLCanvasElement, o: RunOptions): Promis
   const items: Item[] = [];
   const rows: Array<{ dist: number; blocked: boolean[] }> = [];
   const sparkGeo = new T.OctahedronGeometry(0.36);
-  const sparkMat = new T.MeshLambertMaterial({ color: 0xffc928, emissive: 0xb37400 });
+  const sparkMat = new T.MeshStandardMaterial({ color: 0xffd23a, emissive: 0xffa800, emissiveIntensity: 0.9, roughness: 0.25, metalness: 0.3, flatShading: true });
   for (let d = 34; d < LENGTH - 24; d += ROW_GAP) {
     const blocked = [false, false, false];
     const roll = Math.random();
@@ -416,6 +454,8 @@ export async function startRun(canvas: HTMLCanvasElement, o: RunOptions): Promis
     cam.lookAt(me.x * 0.35, 1.7, -camDist - 9);
     sun.position.set(me.x + 9, 22, -me.dist + 4);
     sun.target.position.set(me.x, 0, -me.dist - 10);
+    rim.position.set(me.x - 6, 9, -me.dist - 22);
+    rim.target.position.set(me.x, 1.5, -me.dist);
     renderer.render(scene, cam);
     const place = 1 + rivals.filter((r) => r.dist > me.dist || (r.done && !me.done)).length;
     o.onProgress(Math.min(1, me.dist / LENGTH), entering >= 0 ? placeAtGate : place);
