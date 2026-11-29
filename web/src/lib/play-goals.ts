@@ -40,7 +40,7 @@ type GoalCopy = {
   moreTitle: string; moreSub: string;
   start: string; step: (n: number) => string;
   barTitle: string; from: string; language: string; grade: string;
-  srcSmart: string; srcAll: string; allLangs: string; allGrades: string;
+  srcSmart: string; allLangs: string; allGrades: string;
   fortTitle: string; fortDesc: string; fortNew: string; myCards: string;
 };
 
@@ -59,7 +59,7 @@ const COPY: Record<string, GoalCopy> = {
     moreTitle: "עוד משחקים למטרה הזאת", moreSub: "אחרי המסלול, או סתם בשביל הכיף",
     start: "מתחילים כאן", step: (n) => `שלב ${n}`,
     barTitle: "המילים במשחקים", from: "מאיפה", language: "שפה", grade: "כיתה",
-    srcSmart: "אוצר המילים שלי: מילים לחזרה", srcAll: "אוצר המילים שלי: כל המילים",
+    srcSmart: "אוצר המילים שלי",
     allLangs: "כל השפות יחד", allGrades: "כל הכיתות",
     fortTitle: "הדרך למבצר", fortDesc: "רצים אל המבצר ומשחררים את המילים שלכם", fortNew: "חדש", myCards: "הקלפים שלי",
   },
@@ -77,7 +77,7 @@ const COPY: Record<string, GoalCopy> = {
     moreTitle: "More games for this goal", moreSub: "After the path, or just for fun",
     start: "Start here", step: (n) => `Step ${n}`,
     barTitle: "The words in the games", from: "From", language: "Language", grade: "Grade",
-    srcSmart: "My words: words to review", srcAll: "My words: all of them",
+    srcSmart: "My words",
     allLangs: "All languages together", allGrades: "All grades",
     fortTitle: "The road to the fortress", fortDesc: "Run to the fortress and set your words free", fortNew: "New", myCards: "My cards",
   },
@@ -105,7 +105,7 @@ export function goalCopy(lang: string): GoalCopy {
     moreTitle: v.moreTitle, moreSub: v.moreSub,
     start: v.start, step: (n) => v.step.replace("{n}", String(n)),
     barTitle: v.barTitle, from: v.from, language: v.language, grade: v.grade,
-    srcSmart: v.srcSmart, srcAll: v.srcAll, allLangs: COPY.en.allLangs, allGrades: v.allGrades,
+    srcSmart: v.srcSmart.split(/[:：፦]/)[0].trim(), allLangs: COPY.en.allLangs, allGrades: v.allGrades,
     fortTitle: v.fortTitle, fortDesc: v.fortDesc, fortNew: v.fortNew, myCards: v.myCards,
   });
 }

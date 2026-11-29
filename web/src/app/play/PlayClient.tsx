@@ -3867,13 +3867,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       return out;
     }
     if (src === "level") return levelWords;
-    if (src === "all" || nb.length <= 40) return nb;
-    // smart: the 25 newest (the notebook comes newest first) and 15 older
-    // ones that rotate every day (the same mix all day, a new one tomorrow).
-    const day = new Date().toISOString().slice(0, 10);
-    const rank = (w: string) => { let h = 0; const k = day + "|" + w; for (let i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) >>> 0; return h; };
-    const rest = [...nb.slice(25)].sort((a, b) => rank(a.word) - rank(b.word));
-    return [...nb.slice(0, 25), ...rest.slice(0, 15)];
+    // One choice, the whole notebook (Gadi 2026-11-29: "words to review" and
+    // "all the words" were two names for one thing).
+    return nb;
   }, [pool, src, activeList, lang, levelWords]);
   const listMode = !!activeList && sourceNotebook.length >= MIN_WORDS_FOR_GAME.quiz;
 
@@ -4746,8 +4742,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           // Which words the games use: the child's own words, the whole
           // notebook once it is big, or a list from Homework. Shown only when
           // there is a choice to make.
-          const sources: Array<[string, string]> = [["smart", ml("srcSmart", lang)], ...((pool?.length ?? 0) > 40 ? [["all", ml("srcAll", lang)] as [string, string]] : []), ...lists.map((l) => [`list:${l.setId}`, l.title] as [string, string])];
-          const srcOn = (v: string) => src === v || (v === "smart" && (src === "level" || (src.startsWith("list:") && !activeList)));
+          const sources: Array<[string, string]> = [["smart", ml("srcSmart", lang)], ...lists.map((l) => [`list:${l.setId}`, l.title] as [string, string])];
+          const srcOn = (v: string) => src === v || (v === "smart" && (src === "all" || src === "level" || (src.startsWith("list:") && !activeList)));
           const wordLangs = [...langCounts.map(([c]) => c)].sort((a, b) => (a === "he" ? 0 : a === "en" ? 1 : 2) - (b === "he" ? 0 : b === "en" ? 1 : 2));
           // By goal (Gadi 2026-11-29): one question at the top and a few
           // answers; a goal opens a short path of games in order. "All games" is
@@ -4922,7 +4918,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                       <label className="wb-play-pick">
                         <span>{gc.from}</span>
                         <select value={srcValue} onChange={(e) => chooseSource(e.target.value)}>
-                          {sources.map(([v, label]) => <option key={v} value={v}>{v === "smart" ? gc.srcSmart : v === "all" ? gc.srcAll : label}</option>)}
+                          {sources.map(([v, label]) => <option key={v} value={v}>{v === "smart" ? gc.srcSmart : label}</option>)}
                         </select>
                       </label>
                     )}
