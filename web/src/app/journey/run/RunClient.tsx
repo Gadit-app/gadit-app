@@ -511,6 +511,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
               <>
                 {!introOn && <Monster kind={stage} sad={false} />}
                 <div className="run-intro-lead"><b>{c.holds(monster, questions.length)}</b><span>{c.goFree}</span></div>
+                {/* The start button before the list of words (the council, 2026-11-29: on a phone it sat below the edge of the screen). */}
+                <button type="button" className="jrn-btn run-go" onClick={begin}>{c.go} <span aria-hidden="true">{dir === "rtl" ? "◀" : "▶"}</span></button>
                 {fresh.length > 0 && (
                   // The new words in a table: the word and its speaker in one column,
                   // the meaning in the other, each on one line (Gadi 2026-11-15).
@@ -532,7 +534,6 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
                 {!demo && others.length > 0 && <p className="jrn-small run-also">{c.alsoNow(others.map((o) => o.name).join(", "))}</p>}
                 {!demo && others.length === 0 && earlier.length > 0 && <p className="jrn-small run-also">{c.earlierToday(earlier.join(", "))}</p>}
                 {!demo && (data?.world?.freedToday ?? 0) >= 10 && <p className="jrn-small run-also">{c.worldToday(data!.world!.freedToday)}</p>}
-                <button type="button" className="jrn-btn run-go" onClick={begin}>{c.go} <span aria-hidden="true">{dir === "rtl" ? "◀" : "▶"}</span></button>
                 {!topic && <div className="run-tiles">
                   <Link className="run-tile" href={demo ? "/journey/shop?demo=1" : "/journey/shop"}>
                     <span className="run-tile-icon" aria-hidden="true">🛍️</span>
@@ -695,12 +696,12 @@ const RUN_CSS = `
 @media (prefers-reduced-motion: reduce) { .rl-line, .rl-spark, .run-loading-fort { animation: none; } .rl-spark { opacity: .9; } }
 .run-fresh { display: grid; gap: 6px; width: 100%; max-width: 560px; padding: 10px 14px 8px; border-radius: 16px; background: #f0faf9; box-shadow: 0 0 0 2px #bfe3e0 inset; }
 .run-fresh-head { font-size: 13px; font-weight: 700; color: #47586a; text-align: center; }
-.run-fresh-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.run-fresh-table { width: 100%; border-collapse: collapse; }
 .run-fresh-table tr + tr { border-top: 1px solid #d6ecea; }
-.run-fresh-table th { width: 38%; padding: 4px 0; text-align: start; font-weight: 800; font-size: 17px; white-space: nowrap; overflow: hidden; }
+.run-fresh-table th { width: 1%; padding: 4px 0; text-align: start; font-weight: 800; font-size: 17px; white-space: nowrap; }
 .run-fresh-word { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
-.run-fresh-word bdi { overflow: hidden; text-overflow: ellipsis; }
-.run-fresh-table td { padding: 4px 0; padding-inline-start: 10px; text-align: start; font-size: 15px; color: #33424f; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.run-fresh-word bdi { white-space: nowrap; }
+.run-fresh-table td { max-width: 0; width: 99%; padding: 4px 0; padding-inline-start: 10px; text-align: start; font-size: 15px; color: #33424f; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .run-fresh-table .jrn-say { width: 30px; height: 30px; flex: none; }
 .run-fresh-table .jrn-say svg { width: 17px; height: 17px; }
 /* The opening screen: the 3D fortress behind, the card on the reading side. */

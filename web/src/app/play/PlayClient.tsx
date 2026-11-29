@@ -125,7 +125,7 @@ export const COPY: Record<string, PlayT> = {
     speedTitle: "חידון מהיר",
     speedDesc: "כמה מילים תזהו ב-60 שניות?",
     twinTitle: "מלכודת תאומים",
-    twinDesc: "effect או affect? lay או lie?",
+    twinDesc: "בא או בה? בוחרים את המילה שמתאימה למשפט",
     twinPrompt: "בחרו את המילה המתאימה",
     timeTitle: "מסע בזמן",
     timeDesc: "מה המילה הזו הייתה אומרת פעם?",
@@ -4978,7 +4978,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     </button>
                   ))}
                 </div>
-                {(showSrc || showLang || showGrade) && (
+                {/* The letters goal plays on letters and vowel signs, not on words: no words box there (the council, 2026-11-29). */}
+                {goalId !== "letters" && (showSrc || showLang || showGrade) && (
                   <div className="wb-play-box">
                     <span className="wb-play-box-title">{gc.barTitle}</span>
                     {showSrc && (
