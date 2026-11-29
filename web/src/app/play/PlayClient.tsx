@@ -3575,7 +3575,6 @@ const WORDS_IN: Record<string, [string, string]> = {
   hu: ["Szavak nyelve:", "Minden nyelv"],
 };
 const wordsInLabel = (ui: string) => (WORDS_IN[ui] ?? WORDS_IN.en)[0];
-const allLangsLabel = (ui: string) => (WORDS_IN[ui] ?? WORDS_IN.en)[1];
 function langNameIn(code: string, ui: string): string {
   try { return new Intl.DisplayNames([ui], { type: "language" }).of(code) ?? code; } catch { return code; }
 }
@@ -3948,10 +3947,12 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     try { const v = localStorage.getItem("gadit.play.wordLang"); if (v) setWordLang(v); } catch { /* private mode */ }
   }, []);
   const activeWordLang = useMemo(() => {
-    if (wordLang === "all") return "all";
-    if (wordLang && (wordLang === lang || langCounts.some(([c]) => c === wordLang))) return wordLang;
-    const ui = langCounts.find(([c]) => c === lang);
-    return ui && ui[1] >= MIN_WORDS_FOR_GAME.quiz ? lang : "all";
+    // No "all languages" choice (Gadi 2026-11-29: it read as "every language
+    // Gadit has"): only the languages this player has words in. The interface
+    // language first; without enough words in it, the language with the most.
+    if (wordLang && langCounts.some(([c]) => c === wordLang)) return wordLang;
+    if (langCounts.some(([c]) => c === lang)) return lang;
+    return langCounts[0]?.[0] ?? "all";
   }, [wordLang, langCounts, lang]);
   const chooseWordLang = (v: string) => {
     setWordLang(v);
@@ -4790,7 +4791,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const srcOn = (v: string) => src === v || (v === "topic" && topicMode && !!subjLang) || (v === "smart" && !(topicMode && subjLang) && (src === "all" || src === "level" || (src.startsWith("list:") && !activeList)));
           // The language of the interface is always the first choice, then English (Gadi 2026-11-29).
           const langRank = (c: string) => (c === lang ? 0 : c === "en" ? 1 : c === "he" ? 2 : 3);
-          const wordLangs = [...new Set([lang, ...langCounts.map(([c]) => c)])].sort((a, b) => langRank(a) - langRank(b));
+          const wordLangs = langCounts.map(([c]) => c).sort((a, b) => langRank(a) - langRank(b));
           // By goal (Gadi 2026-11-29): one question at the top and a few
           // answers; a goal opens a short path of games in order. "All games" is
           // the first button, the goals after it narrow down (Gadi 2026-11-29).
@@ -4807,7 +4808,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const goal = goals.find((g) => g.id === goalId) ?? null;
           const srcValue = sources.find(([v]) => srcOn(v))?.[0] ?? "smart";
           const showSrc = sources.length > 1;
-          const showLang = (langCounts.length >= 2 || langCounts.some(([c]) => c !== lang)) && !listMode;
+          const showLang = langCounts.length >= 2 && !listMode;
           const showGrade = !isKidPlayer && !kidsMode;
           /** One game card. `step` above 0 puts the path badge on it. */
           const cardFor = (id: string, step = 0) => {
@@ -4994,7 +4995,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                       <label className="wb-play-pick">
                         <span>{gc.language}</span>
                         <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
-                          {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? (lang === "he" || lang === "en" ? gc.allLangs : allLangsLabel(lang)) : langNameIn(c, lang)}</option>)}
+                          {wordLangs.map((c) => <option key={c} value={c}>{langNameIn(c, lang)}</option>)}
                         </select>
                       </label>
                     )}
@@ -5030,7 +5031,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     <label className="wb-play-pick">
                       <span>{wordsInLabel(lang)}</span>
                       <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
-                        {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? allLangsLabel(lang) : langNameIn(c, lang)}</option>)}
+                        {wordLangs.map((c) => <option key={c} value={c}>{langNameIn(c, lang)}</option>)}
                       </select>
                     </label>
                   )}
@@ -5119,9 +5120,10 @@ html[data-theme] .wordbook .wb-goal-says { color: var(--ink-soft, #5C6B66); }
 .wb-play-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; padding: 10px 16px; border-radius: 14px; background: rgba(15,111,108,.09); }
 .wordbook .wb-play-box-title { font-size: 14.5px; font-weight: 700; color: #0F6F6C; }
 .wordbook .wb-play-box .wb-play-pick { font-size: 14px; }
-.wordbook .wb-play-box .wb-play-pick select { font-size: 14px; max-width: min(64vw, 300px); }
+.wordbook .wb-play-box .wb-play-pick select { font-size: 14px; width: auto; min-width: 0; max-width: min(64vw, 300px); }
 html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
-@media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } }
+/* Phone: the name above its field, so the fields sit side by side and line up on one edge when they wrap (Gadi 2026-11-29). */
+@media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } .wb-play-box { gap: 8px 12px; align-items: flex-start; } .wordbook .wb-play-box .wb-play-pick { flex-direction: column; align-items: flex-start; gap: 3px; font-size: 12.5px; min-width: 0; } .wordbook .wb-play-box .wb-play-pick select { font-size: 13.5px; padding: 6px 8px; max-width: 56vw; } }
 /* A step of the path, on the corner of the card. */
 .wordbook .wb-play-grid li { position: relative; }
 .wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }
