@@ -20,6 +20,7 @@ import { planCopy } from "@/lib/plan-copy";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { BANDS, bandCopy, isBand, shelfOf, type Band } from "@/lib/grade-bands";
 import { TOPICS, allTopicsLabel, topicCopy, topicOf } from "@/lib/play-topics";
+import { ALL_GOAL_ICON, GOALS, goalCopy, goalsOnFor } from "@/lib/play-goals";
 import { LANGUAGES, langNameIn as uiLangName } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
@@ -3639,7 +3640,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   const isKidPlayer = familyRole === "kid";
   const [pickedBand, setPickedBand] = usePickedBand();
   // The topic tab that is open; kept for this visit so coming back from a game lands on it.
-  const [topic, setTopic] = useState("all");
+  const [topic, setTopic] = useState("");
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the device
     try { const v = sessionStorage.getItem("gadit.play.topic"); if (v) setTopic(v); } catch { /* private mode */ }
@@ -4748,158 +4749,257 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const sources: Array<[string, string]> = [["smart", ml("srcSmart", lang)], ...((pool?.length ?? 0) > 40 ? [["all", ml("srcAll", lang)] as [string, string]] : []), ...lists.map((l) => [`list:${l.setId}`, l.title] as [string, string])];
           const srcOn = (v: string) => src === v || (v === "smart" && (src === "level" || (src.startsWith("list:") && !activeList)));
           const wordLangs = [...langCounts.map(([c]) => c)].sort((a, b) => (a === "he" ? 0 : a === "en" ? 1 : 2) - (b === "he" ? 0 : b === "en" ? 1 : 2));
-          // The journey game: testers first (Gadi 2026-11-14), then everyone, so as
-          // many children as possible see it and send notes (Gadi 2026-11-15). Its
-          // texts exist in Hebrew and English only, so the other languages wait.
-          const testerNew = lang === "he" || lang === "en" ? (
-            // The fortress lives here, in Games, not in the top menu (Gadi and
-            // the council, 2026-11-15). The tile says what it is: a word game.
-            <div className="wb-fort-tile" dir={lang === "he" ? "rtl" : "ltr"}>
-              <style>{FORT_TILE_CSS}</style>
-              <a href="/journey/run" className="wb-fort-main">
-                <span className="wb-fort-art" aria-hidden="true">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
-                  <img src="/journey/thumbs/fortress1.webp" alt="" className="wb-fort-castle" />
-                  {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
-                  <img src="/journey/thumbs/monster1.webp" alt="" className="wb-fort-mon" />
-                </span>
-                <span className="wb-fort-text">
+          // By goal (Gadi 2026-11-29): one question at the top and a few
+          // answers; a goal opens a short path of games in order. Hebrew and
+          // English for now, the other languages keep the topic tabs.
+          const goalsOn = goalsOnFor(lang);
+          const gc = goalCopy(lang);
+          const hasCard = (id: string) => (id === "fort" ? goalsOn : extraCards.includes(id) || shown.some((g) => g.id === id));
+          const goals = goalsOn
+            ? GOALS.map((g) => ({ ...g, path: g.path.filter(hasCard), more: g.more.filter(hasCard) })).filter((g) => g.path.length > 0)
+            : [];
+          // A child with a school grade lands on the goal that fits it; a
+          // goal picked in this visit wins.
+          const gradeGoal = isKidPlayer && band ? (band === "pre1" || band === "g12" ? "letters" : band === "g34" ? "reading" : "vocab") : "all";
+          const goalId = goals.some((g) => g.id === topic) ? topic : topic === "all" || !goals.some((g) => g.id === gradeGoal) ? "all" : gradeGoal;
+          const goal = goals.find((g) => g.id === goalId) ?? null;
+          const srcValue = sources.find(([v]) => srcOn(v))?.[0] ?? "smart";
+          const showSrc = sources.length > 1;
+          const showLang = langCounts.length >= 2 && !listMode;
+          const showGrade = !isKidPlayer && !kidsMode;
+          /** One game card. `step` above 0 puts the path badge on it. */
+          const cardFor = (id: string, step = 0) => {
+            const badge = step > 0 ? <span className="wb-play-step">{step === 1 ? gc.start : gc.step(step)}</span> : null;
+            if (id === "fort") {
+              // The fortress is a game among the games (Gadi 2026-11-29), not a banner above them.
+              return (
+                <li key="fort">
+                  <a href="/journey/run" className="wb-play-card wb-play-cat-notebook has-cover">
+                    <span className="wb-play-card-cover wb-fort-cover" aria-hidden="true">
+                      {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
+                      <img src="/journey/thumbs/fortress1.webp" alt="" className="wb-fort-castle" />
+                      {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
+                      <img src="/journey/thumbs/monster1.webp" alt="" className="wb-fort-mon" />
+                    </span>
+                    <span className="wb-play-card-text">
+                      <span className="wb-play-card-title">{gc.fortTitle}</span>
+                      <span className="wb-play-card-desc">{gc.fortDesc}</span>
+                    </span>
+                  </a>
                   {/* "New" comes down by itself after a month (the council, 2026-11-15). */}
-                  {FORT_IS_NEW && <span className="wb-fort-new">{lang === "he" ? "חדש" : "New"}</span>}
-                  <b>{lang === "he" ? "הדרך למבצר" : "The road to the fortress"}</b>
-                  <small>{lang === "he" ? "משחק מילים: רצים אל המבצר ומשחררים את המילים שלכם" : "A word game: run to the fortress and set your words free"}</small>
-                </span>
-                <span className="wb-fort-go" aria-hidden="true">{lang === "he" ? "◀" : "▶"}</span>
-              </a>
-              <a href="/journey" className="wb-fort-cards"><span className="wb-fort-cards-icon" aria-hidden="true">🃏</span>{lang === "he" ? "הקלפים שלי" : "My cards"}</a>
-            </div>
-          ) : null;
-          return <><div className="wb-play-top"><style>{PLAY_TOP_CSS}</style>{testerNew}
-            <div className="wb-play-tabs" role="tablist" aria-label={v2(lang, "navPlay")}>
-              {[["all", allTopicsLabel(lang)] as [string, string], ...topics.map((s) => [s.id, tc[s.id][0]] as [string, string])].map(([v, label]) => (
-                <button key={v} type="button" role="tab" aria-selected={active === v} className={`wb-play-tab${active === v ? " is-on" : ""}`} onClick={() => pickTopic(v)}>{label}</button>
-              ))}
-            </div>
-            <div className="wb-play-bar">
-              {sources.length > 1 && (
-                <div className="wb-play-langs" role="radiogroup" aria-label={ml("playOn", lang)}>
-                  <span className="wb-play-langs-label">{ml("playOn", lang)}</span>
-                  {sources.map(([v, label]) => (
-                    <button key={v} type="button" role="radio" aria-checked={srcOn(v)} className={`wb-play-lang${srcOn(v) ? " is-on" : ""}`} onClick={() => chooseSource(v)}>{label}</button>
+                  {FORT_IS_NEW && <span className="wb-play-step">{gc.fortNew}</span>}
+                  <a href="/journey" className="wb-fort-mine"><span aria-hidden="true">🃏</span> {gc.myCards}</a>
+                </li>
+              );
+            }
+            if (id === "world") {
+              // The world game (Gadi 2026-10-30): a world to walk in.
+              return (
+                <li key="world">
+                  {badge}
+                  <Link href={href("/world")} className="wb-play-card wb-play-card-world wb-play-cat-notebook has-cover">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="wb-play-card-cover" src="/worlds/jungle/clearing.webp?v=3" alt="" loading="lazy" width={720} height={480} />
+                    <span className="wb-play-card-text">
+                      <span className="wb-play-card-title">🌴 {worldCardCopy(lang).mapTitle}</span>
+                      <span className="wb-play-card-desc">{worldCardCopy(lang).cardDesc}</span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            }
+            if (id === "catch") {
+              // Catch letters (Gadi 2026-11-02): open to every player.
+              return (
+                <li key="catch">
+                  {badge}
+                  <Link href={href("/catch")} className="wb-play-card wb-play-cat-notebook has-cover">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="wb-play-card-cover" src="/catch/fireflies/cover.webp?v=1" alt="" loading="lazy" width={720} height={480} />
+                    <span className="wb-play-card-text">
+                      <span className="wb-play-card-title">{catchCopy(lang).gameTitle}</span>
+                      <span className="wb-play-card-desc">{catchCopy(lang).cardDesc}</span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            }
+            if (id === "catch-fair") {
+              // The funfair has its own card (Gadi 2026-11-12): it opens Letter Catch straight on the funfair.
+              return (
+                <li key="catch-fair">
+                  {badge}
+                  <Link href={`${href("/catch")}?scene=fair`} className="wb-play-card wb-play-cat-notebook has-cover">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="wb-play-card-cover" src="/catch/fair/cans/card.webp?v=1" alt="" loading="lazy" width={720} height={480} />
+                    <span className="wb-play-card-text">
+                      <span className="wb-play-card-title">{catchCopy(lang).sceneFair}</span>
+                      <span className="wb-play-card-desc">{catchCopy(lang).fairSub}</span>
+                      {inventorName("catch-fair", lang) ? <span className="wb-play-card-by" title={inventedBy("catch-fair", lang) ?? undefined}>💡 {inventorName("catch-fair", lang)}</span> : null}
+                    </span>
+                  </Link>
+                </li>
+              );
+            }
+            if (id === "duel") {
+              const dc = duelCopy(lang);
+              return (
+                <li key="duel">
+                  {badge}
+                  <button type="button" className="wb-play-card wb-play-card-duel wb-play-cat-notebook has-cover" onClick={() => setStage({ kind: "duel" })}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="wb-play-card-cover" src={`/play/duel.webp?v=${COVER_V}`} alt="" loading="lazy" width={720} height={480} />
+                    <span className="wb-play-card-text">
+                      <span className="wb-play-card-title">{dc.playThisVs}</span>
+                      <span className="wb-play-card-desc">{dc.bannerDesc}</span>
+                    </span>
+                  </button>
+                </li>
+              );
+            }
+            const g = shown.find((x) => x.id === id);
+            if (!g) return null;
+            return (
+              <li key={g.id}>
+                {badge}
+                <button
+                  type="button"
+                  className={`wb-play-card wb-play-card-${g.accent} wb-play-cat-${g.category}${GAME_COVERS.has(g.id) ? " has-cover" : ""} ${g.enabled ? "" : "is-disabled"}`}
+                  onClick={() => g.enabled && setStage({ kind: "playing", game: g.id })}
+                  disabled={!g.enabled}
+                >
+                  {GAME_COVERS.has(g.id) ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="wb-play-card-cover" src={coverSrc(g.id, kidsMode || isKidPlayer)} alt="" loading="lazy" width={720} height={480} />
+                  ) : (
+                    <span className="wb-play-card-icon">{g.icon}</span>
+                  )}
+                  <span className="wb-play-card-text">
+                    <span className="wb-play-card-title">{g.title}</span>
+                    <span className="wb-play-card-desc">{g.desc}</span>
+                    {/* a game a child invented carries the child's name (Gadi 2026-11-12) */}
+                    {inventorName(g.id, lang) ? <span className="wb-play-card-by" title={inventedBy(g.id, lang) ?? undefined}>💡 {inventorName(g.id, lang)}</span> : null}
+                  </span>
+                  {!g.enabled && (
+                    <span className="wb-play-card-locked">{t.comingSoon}</span>
+                  )}
+                </button>
+              </li>
+            );
+          };
+          const EXTRA_ORDER = ["world", "catch", "catch-fair", "duel"];
+          /** The cards of one topic: the fortress first among the word-and-meaning games. */
+          const topicIds = (s: (typeof topics)[number]) => [
+            ...(goalsOn && s.id === "meaning" ? ["fort"] : []),
+            ...EXTRA_ORDER.filter((x) => s.extras.includes(x)),
+            ...s.games.map((g) => g.id as string),
+          ];
+          const section = (key: string, title: string, sub: string, cards: React.ReactNode[], span: number) => (
+            <section key={key} className={`wb-play-section wb-play-span-${span}`}>
+              <div className="wb-play-topic-head">
+                <h2 className="wb-play-topic-title">{title}</h2>
+                <p className="wb-play-topic-sub">{sub}</p>
+              </div>
+              <ul className="wb-play-grid">{cards}</ul>
+            </section>
+          );
+          return <><div className="wb-play-top"><style>{PLAY_TOP_CSS}</style>
+            {goalsOn ? (
+              <>
+                <h2 className="wb-goal-q">{gc.q}</h2>
+                <div className="wb-goals" role="tablist" aria-label={gc.q} style={{ "--wb-goal-n": goals.length + 1 } as React.CSSProperties}>
+                  {[...goals.map((g) => [g.id, g.icon, gc.goals[g.id][0]] as [string, string, string]), ["all", ALL_GOAL_ICON, gc.all[0]] as [string, string, string]].map(([v, icon, label]) => (
+                    <button key={v} type="button" role="tab" aria-selected={goalId === v} className={`wb-goal${goalId === v ? " is-on" : ""}`} onClick={() => pickTopic(v)}>
+                      {/* eslint-disable-next-line @next/next/no-img-element -- small local icon */}
+                      <img src={`/icons/${icon}.webp?v=1`} alt="" width={40} height={40} />
+                      <b>{label}</b>
+                    </button>
                   ))}
                 </div>
-              )}
-              {langCounts.length >= 2 && !listMode && (
-                <label className="wb-play-pick">
-                  <span>{wordsInLabel(lang)}</span>
-                  <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
-                    {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? allLangsLabel(lang) : langNameIn(c, lang)}</option>)}
-                  </select>
-                </label>
-              )}
-              {!isKidPlayer && !kidsMode && (
-                <label className="wb-play-pick">
-                  <span>{bc.showFor}</span>
-                  <select value={pickedBand ?? ""} onChange={(e) => setPickedBand(isBand(e.target.value) ? e.target.value : null)}>
-                    <option value="">{bc.all}</option>
-                    {BANDS.map((b) => <option key={b} value={b}>{bc.bands[b]}</option>)}
-                  </select>
-                </label>
-              )}
-              {/* Invent your learning game (Gadi 2026-11-12): subscribers tell us a game idea. A small chip, not a banner (Gadi 2026-11-26). */}
-              {isPaid && planReady ? <GameIdea lang={lang} dir={dir} compact /> : null}
-            </div>
-          </div><div className="wb-play-sections">{visible.map((s) => (
-              <section key={s.id} className={`wb-play-section wb-play-span-${active === "all" ? Math.min(s.games.length + s.extras.length, 4) : 4}`}>
-                <div className="wb-play-topic-head">
-                  <h2 className="wb-play-topic-title">{tc[s.id][0]}</h2>
-                  <p className="wb-play-topic-sub">{tc[s.id][1]}</p>
-                </div>
-                <ul className="wb-play-grid">
-                  {/* The world game (Gadi 2026-10-30): first card, a world to walk in. */}
-                  {s.extras.includes("world") && (
-                    <li key="world">
-                      <Link href={href("/world")} className="wb-play-card wb-play-card-world wb-play-cat-notebook has-cover">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img className="wb-play-card-cover" src="/worlds/jungle/clearing.webp?v=3" alt="" loading="lazy" width={720} height={480} />
-                        <span className="wb-play-card-text">
-                          <span className="wb-play-card-title">🌴 {worldCardCopy(lang).mapTitle}</span>
-                          <span className="wb-play-card-desc">{worldCardCopy(lang).cardDesc}</span>
-                        </span>
-                      </Link>
-                    </li>
-                  )}
-                  {/* Catch letters (Gadi 2026-11-02): open to every player. */}
-                  {s.extras.includes("catch") && (
-                    <li key="catch">
-                      <Link href={href("/catch")} className="wb-play-card wb-play-cat-notebook has-cover">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img className="wb-play-card-cover" src="/catch/fireflies/cover.webp?v=1" alt="" loading="lazy" width={720} height={480} />
-                        <span className="wb-play-card-text">
-                          <span className="wb-play-card-title">{catchCopy(lang).gameTitle}</span>
-                          <span className="wb-play-card-desc">{catchCopy(lang).cardDesc}</span>
-                        </span>
-                      </Link>
-                    </li>
-                  )}
-                  {/* Din's funfair has its own card (Gadi 2026-11-12): it opens Letter Catch straight on the funfair. */}
-                  {s.extras.includes("catch-fair") && (
-                    <li key="catch-fair">
-                      <Link href={`${href("/catch")}?scene=fair`} className="wb-play-card wb-play-cat-notebook has-cover">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img className="wb-play-card-cover" src="/catch/fair/cans/card.webp?v=1" alt="" loading="lazy" width={720} height={480} />
-                        <span className="wb-play-card-text">
-                          <span className="wb-play-card-title">{catchCopy(lang).sceneFair}</span>
-                          <span className="wb-play-card-desc">{catchCopy(lang).fairSub}</span>
-                          {inventorName("catch-fair", lang) ? <span className="wb-play-card-by" title={inventedBy("catch-fair", lang) ?? undefined}>💡 {inventorName("catch-fair", lang)}</span> : null}
-                        </span>
-                      </Link>
-                    </li>
-                  )}
-                  {s.extras.includes("duel") && (() => {
-                    const dc = duelCopy(lang);
-                    return (
-                      <li key="duel">
-                        <button type="button" className="wb-play-card wb-play-card-duel wb-play-cat-notebook has-cover" onClick={() => setStage({ kind: "duel" })}>
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img className="wb-play-card-cover" src={`/play/duel.webp?v=${COVER_V}`} alt="" loading="lazy" width={720} height={480} />
-                          <span className="wb-play-card-text">
-                            <span className="wb-play-card-title">{dc.playThisVs}</span>
-                            <span className="wb-play-card-desc">{dc.bannerDesc}</span>
-                          </span>
-                        </button>
-                      </li>
-                    );
-                  })()}
-                  {s.games.map((g) => (
-                    <li key={g.id}>
-                      <button
-                        type="button"
-                        className={`wb-play-card wb-play-card-${g.accent} wb-play-cat-${g.category}${GAME_COVERS.has(g.id) ? " has-cover" : ""} ${g.enabled ? "" : "is-disabled"}`}
-                        onClick={() => g.enabled && setStage({ kind: "playing", game: g.id })}
-                        disabled={!g.enabled}
-                      >
-                        {GAME_COVERS.has(g.id) ? (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img className="wb-play-card-cover" src={coverSrc(g.id, kidsMode || isKidPlayer)} alt="" loading="lazy" width={720} height={480} />
-                        ) : (
-                          <span className="wb-play-card-icon">{g.icon}</span>
-                        )}
-                        <span className="wb-play-card-text">
-                          <span className="wb-play-card-title">{g.title}</span>
-                          <span className="wb-play-card-desc">{g.desc}</span>
-                          {/* a game a child invented carries the child's name (Gadi 2026-11-12) */}
-                          {inventorName(g.id, lang) ? <span className="wb-play-card-by" title={inventedBy(g.id, lang) ?? undefined}>💡 {inventorName(g.id, lang)}</span> : null}
-                        </span>
-                        {!g.enabled && (
-                          <span className="wb-play-card-locked">{t.comingSoon}</span>
-                        )}
-                      </button>
-                    </li>
+                <p className="wb-goal-says">{goal ? gc.goals[goal.id][1] : gc.all[1]}</p>
+                {(showSrc || showLang || showGrade) && (
+                  <div className="wb-play-box">
+                    <span className="wb-play-box-title">{gc.barTitle}</span>
+                    {showSrc && (
+                      <label className="wb-play-pick">
+                        <span>{gc.from}</span>
+                        <select value={srcValue} onChange={(e) => chooseSource(e.target.value)}>
+                          {sources.map(([v, label]) => <option key={v} value={v}>{v === "smart" ? gc.srcSmart : v === "all" ? gc.srcAll : label}</option>)}
+                        </select>
+                      </label>
+                    )}
+                    {showLang && (
+                      <label className="wb-play-pick">
+                        <span>{gc.language}</span>
+                        <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
+                          {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? gc.allLangs : langNameIn(c, lang)}</option>)}
+                        </select>
+                      </label>
+                    )}
+                    {showGrade && (
+                      <label className="wb-play-pick">
+                        <span>{gc.grade}</span>
+                        <select value={pickedBand ?? ""} onChange={(e) => setPickedBand(isBand(e.target.value) ? e.target.value : null)}>
+                          <option value="">{gc.allGrades}</option>
+                          {BANDS.map((b) => <option key={b} value={b}>{bc.bands[b]}</option>)}
+                        </select>
+                      </label>
+                    )}
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <div className="wb-play-tabs" role="tablist" aria-label={v2(lang, "navPlay")}>
+                  {[["all", allTopicsLabel(lang)] as [string, string], ...topics.map((s) => [s.id, tc[s.id][0]] as [string, string])].map(([v, label]) => (
+                    <button key={v} type="button" role="tab" aria-selected={active === v} className={`wb-play-tab${active === v ? " is-on" : ""}`} onClick={() => pickTopic(v)}>{label}</button>
                   ))}
-                </ul>
-              </section>
-          ))}</div></>;
+                </div>
+                <div className="wb-play-bar">
+                  {showSrc && (
+                    <div className="wb-play-langs" role="radiogroup" aria-label={ml("playOn", lang)}>
+                      <span className="wb-play-langs-label">{ml("playOn", lang)}</span>
+                      {sources.map(([v, label]) => (
+                        <button key={v} type="button" role="radio" aria-checked={srcOn(v)} className={`wb-play-lang${srcOn(v) ? " is-on" : ""}`} onClick={() => chooseSource(v)}>{label}</button>
+                      ))}
+                    </div>
+                  )}
+                  {showLang && (
+                    <label className="wb-play-pick">
+                      <span>{wordsInLabel(lang)}</span>
+                      <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
+                        {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? allLangsLabel(lang) : langNameIn(c, lang)}</option>)}
+                      </select>
+                    </label>
+                  )}
+                  {showGrade && (
+                    <label className="wb-play-pick">
+                      <span>{bc.showFor}</span>
+                      <select value={pickedBand ?? ""} onChange={(e) => setPickedBand(isBand(e.target.value) ? e.target.value : null)}>
+                        <option value="">{bc.all}</option>
+                        {BANDS.map((b) => <option key={b} value={b}>{bc.bands[b]}</option>)}
+                      </select>
+                    </label>
+                  )}
+                  {/* Invent your learning game (Gadi 2026-11-12): subscribers tell us a game idea. A small chip, not a banner (Gadi 2026-11-26). */}
+                  {isPaid && planReady ? <GameIdea lang={lang} dir={dir} compact /> : null}
+                </div>
+              </>
+            )}
+          </div><div className="wb-play-sections">
+            {goal ? (
+              <>
+                {section("path", gc.pathTitle(gc.goals[goal.id][0]), gc.pathSub, goal.path.map((id, i) => cardFor(id, i + 1)), 4)}
+                {goal.more.length > 0 && section("more", gc.moreTitle, gc.moreSub, goal.more.map((id) => cardFor(id)), 4)}
+              </>
+            ) : (goalsOn ? topics : visible).map((s) => {
+              const ids = topicIds(s);
+              return section(s.id, tc[s.id][0], tc[s.id][1], ids.map((id) => cardFor(id)), goalsOn || active === "all" ? Math.min(ids.length, 4) : 4);
+            })}
+          </div>
+          {/* Invent your learning game: at the foot of the page, out of the way of the choices (Gadi 2026-11-29). */}
+          {goalsOn && isPaid && planReady ? <div className="wb-play-idea-foot"><GameIdea lang={lang} dir={dir} compact /></div> : null}
+          </>;
         })()}
       </main>
 
@@ -4938,6 +5038,38 @@ html[data-theme] .wordbook .wb-play-tab:not(.is-on) { color: var(--ink, #172320)
 html[data-theme] .wordbook .wb-play-pick { color: var(--ink-soft, #5C6B66); }
 html[data-theme] .wordbook .wb-play-pick select { color: var(--ink, #172320); border-color: color-mix(in srgb, var(--ink, #172320) 28%, transparent); background: var(--surface, #fff); }
 .wb-play-bar .gi-banner { margin-inline-start: auto; }
+/* The goals (2026-11-29): one compact row of answers to one question. */
+.wordbook .wb-goal-q { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25; color: var(--wb-ink); }
+html[data-theme] .wordbook .wb-goal-q { color: var(--ink, #172320); }
+.wb-goals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 900px) { .wb-goals { grid-template-columns: repeat(var(--wb-goal-n, 6), minmax(0, 1fr)); gap: 10px; } }
+.wordbook .wb-goal { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 78px; padding: 8px 4px; border-radius: 16px; border: 2px solid rgba(15,111,108,.22); background: var(--surface, #fff); color: var(--wb-ink); font: inherit; text-align: center; cursor: pointer; }
+.wordbook .wb-goal img { width: 34px; height: 34px; object-fit: contain; flex: none; }
+.wordbook .wb-goal b { font-size: 13.5px; font-weight: 700; line-height: 1.2; min-width: 0; }
+@media (min-width: 900px) { .wordbook .wb-goal { min-height: 76px; } .wordbook .wb-goal img { width: 36px; height: 36px; } .wordbook .wb-goal b { font-size: 14.5px; } }
+.wordbook .wb-goal:hover { border-color: #0F6F6C; }
+.wordbook .wb-goal:focus-visible { outline: 3px solid #0EA5A5; outline-offset: 2px; }
+.wordbook .wb-goal.is-on { background: #0F6F6C; border-color: #0F6F6C; color: #fff; box-shadow: 0 6px 18px rgba(20,60,58,.16); }
+html[data-theme] .wordbook .wb-goal:not(.is-on) { color: var(--ink, #172320); border-color: color-mix(in srgb, var(--ink, #172320) 24%, transparent); }
+.wordbook .wb-goal-says { margin: -4px 2px 0; font-size: 15px; line-height: 1.45; color: var(--wb-ink-soft); }
+html[data-theme] .wordbook .wb-goal-says { color: var(--ink-soft, #5C6B66); }
+/* The words the games use: one quiet box, three choices of the same shape. */
+.wb-play-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; padding: 10px 16px; border-radius: 14px; background: rgba(15,111,108,.09); }
+.wordbook .wb-play-box-title { font-size: 14.5px; font-weight: 700; color: #0F6F6C; }
+.wordbook .wb-play-box .wb-play-pick { font-size: 14px; }
+.wordbook .wb-play-box .wb-play-pick select { font-size: 14px; max-width: min(64vw, 300px); }
+html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
+@media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } }
+/* A step of the path, on the corner of the card. */
+.wordbook .wb-play-grid li { position: relative; }
+.wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }
+/* The fortress as a game card: its picture is drawn here, not a photo. */
+.wordbook .wb-fort-cover { position: relative; display: grid; place-items: center; background: radial-gradient(ellipse at 20% 120%, rgba(255,190,90,.5), transparent 60%), linear-gradient(105deg, #1f5a63, #3a3f6e); }
+.wordbook .wb-fort-castle { width: 62%; max-height: 86%; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(0,0,0,.4)); }
+.wordbook .wb-fort-mon { position: absolute; bottom: 8%; inset-inline-end: 12%; width: 24%; }
+.wordbook .wb-fort-mine { position: absolute; z-index: 2; top: 10px; inset-inline-end: 10px; padding: 3px 11px; border-radius: 999px; background: rgba(255,255,255,.92); color: #0a5c5a; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+.wordbook .wb-fort-mine:hover { background: #fff; }
+.wb-play-idea-foot { display: flex; justify-content: center; margin: 34px 0 0; }
 /* A topic: its name, and under it what is learnt there. */
 .wordbook .wb-play-sections > .wb-play-section > .wb-play-topic-head { grid-column: 1 / -1; margin: 0 0 12px; padding-inline-start: 4px; }
 .wordbook .wb-play-topic-title { margin: 0 0 2px; font-size: 21px; font-weight: 800; line-height: 1.25; color: var(--wb-ink); }
@@ -4946,25 +5078,3 @@ html[data-theme] .wordbook .wb-play-topic-title { color: var(--ink, #172320); }
 html[data-theme] .wordbook .wb-play-topic-sub { color: var(--ink-soft, #5C6B66); }
 `;
 
-const FORT_TILE_CSS = `
-/* Four columns like the games below: the fortress takes three, "My cards" one. */
-.wb-fort-tile { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
-@media (min-width: 600px) { .wb-fort-tile { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; } .wb-fort-main { grid-column: span 2; } }
-@media (min-width: 900px) { .wb-fort-tile { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 14px; } .wb-fort-main { grid-column: span 3; } }
-.wb-fort-main { display: flex; align-items: center; gap: 14px; min-height: 92px; padding: 10px 16px; border-radius: 20px; text-decoration: none; color: #fff;
-  background: radial-gradient(ellipse at 15% 120%, rgba(255,190,90,.45), transparent 60%), linear-gradient(105deg, #1f5a63 0%, #23525e 45%, #3a3f6e 100%);
-  box-shadow: 0 0 0 1px rgba(255,211,77,.4) inset, 0 8px 22px rgba(20,40,60,.25); }
-.wb-fort-main:hover { filter: brightness(1.06); }
-.wb-fort-art { position: relative; width: 96px; height: 72px; flex: none; }
-.wb-fort-castle { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 5px 6px rgba(0,0,0,.35)); }
-.wb-fort-mon { position: absolute; bottom: -4px; inset-inline-end: -6px; width: 38px; height: 38px; object-fit: contain; }
-.wb-fort-text { flex: 1; display: grid; gap: 2px; min-width: 0; text-align: start; }
-.wb-fort-text b { font-size: 19px; line-height: 1.25; }
-.wb-fort-text small { font-size: 13.5px; line-height: 1.4; color: #e3eef0; }
-.wb-fort-new { justify-self: start; padding: 1px 9px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 11.5px; font-weight: 800; }
-.wb-fort-go { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, #ffe58a, #f5c542); color: #3b2a00; font-size: 15px; flex: none; box-shadow: 0 3px 0 #b88a00; }
-.wb-fort-cards { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 20px; background: #fff; color: #0a5c5a; font-size: 16px; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 2px #bfe3e0 inset; }
-.wb-fort-cards:hover { box-shadow: 0 0 0 2px #0a7472 inset; }
-.wb-fort-cards-icon { font-size: 28px; line-height: 1; }
-@media (max-width: 599px) { .wb-fort-cards { flex-direction: row; min-height: 52px; } .wb-fort-cards-icon { font-size: 22px; } }
-`;
