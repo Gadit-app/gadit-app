@@ -21,6 +21,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 import { BANDS, bandCopy, isBand, shelfOf, type Band } from "@/lib/grade-bands";
 import { TOPICS, allTopicsLabel, topicCopy, topicOf } from "@/lib/play-topics";
 import { ALL_GOAL_ICON, GOALS, goalCopy, goalsOnFor } from "@/lib/play-goals";
+import { subjectsLangFor } from "@/lib/subjects-langs";
 import { LANGUAGES, langNameIn as uiLangName } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
@@ -3550,6 +3551,14 @@ function LangSwitch() {
   );
 }
 
+/** Words by topic, per subjects language: the choice, the two labels, the two empty choices, the two age groups. */
+const TOPIC_SRC: Record<"he" | "en" | "de" | "ar", [string, string, string, string, string, string, string]> = {
+  he: ["מילים לפי נושא", "מקצוע", "נושא", "בוחרים מקצוע", "בוחרים נושא", "צעירים", "בוגרים"],
+  en: ["Words by topic", "Subject", "Topic", "Pick a subject", "Pick a topic", "Younger", "Older"],
+  de: ["Wörter nach Thema", "Fach", "Thema", "Fach wählen", "Thema wählen", "Jüngere", "Ältere"],
+  ar: ["كلمات حسب الموضوع", "المادة", "الموضوع", "نختار مادة", "نختار موضوعًا", "الصغار", "الكبار"],
+};
+
 /** The "words in" chips above the notebook games. */
 const WORDS_IN: Record<string, [string, string]> = {
   he: ["המילים ב:", "כל השפות"], en: ["Words in:", "All languages"], ar: ["الكلمات بـ:", "كل اللغات"],
@@ -3849,7 +3858,42 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     })();
     return () => { alive = false; };
   }, [loading, user, isPaid]);
-  const activeList = src.startsWith("list:") ? lists.find((l) => l.setId === src.slice(5)) : undefined;
+  // Words by topic (Gadi 2026-11-29): words that are not the player's own,
+  // from the key words of the school subjects (/subjects). A topic plays
+  // like a saved list: its words only, each with its subject definition.
+  const subjLang = isPaid ? subjectsLangFor(lang) : null;
+  const [subjCat, setSubjCat] = useState<Array<{ key: string; age: string; name: string; topics: Array<{ id: string; title: string }> }>>([]);
+  const [subjPick, setSubjPick] = useState("");
+  const [topicList, setTopicList] = useState<{ setId: string; title: string; words: Array<{ en: string; he: string }> } | null>(null);
+  const topicMode = src === "topic" || src.startsWith("topic:");
+  useEffect(() => {
+    if (loading || !user || !subjLang || !topicMode || subjCat.length) return;
+    let alive = true;
+    void (async () => {
+      try {
+        const r = await fetch(`/api/subjects?lang=${subjLang}`, { headers: { Authorization: `Bearer ${await user.getIdToken()}` } });
+        const d = (await r.json()) as { subjects?: Array<{ key: string; age: string; name: string; topics: Array<{ id: string; title: string }> }> };
+        if (alive && Array.isArray(d.subjects)) setSubjCat(d.subjects.filter((x) => x.topics?.length));
+      } catch { /* the notebook still plays */ }
+    })();
+    return () => { alive = false; };
+  }, [loading, user, subjLang, topicMode, subjCat.length]);
+  const topicId = src.startsWith("topic:") ? src.slice(6) : "";
+  useEffect(() => {
+    if (loading || !user || !subjLang || !topicId) return;
+    let alive = true;
+    void (async () => {
+      try {
+        const r = await fetch(`/api/subjects?lang=${subjLang}&topic=${encodeURIComponent(topicId)}`, { headers: { Authorization: `Bearer ${await user.getIdToken()}` } });
+        const d = (await r.json()) as { title?: string; words?: Array<{ w: string; d: string }> };
+        if (alive && Array.isArray(d.words)) setTopicList({ setId: `topic:${topicId}`, title: d.title || "", words: d.words.map((x) => ({ en: x.w, he: x.d })) });
+      } catch { /* the notebook still plays */ }
+    })();
+    return () => { alive = false; };
+  }, [loading, user, subjLang, topicId]);
+  const subjOfTopic = topicId ? subjCat.find((x) => x.topics.some((t) => t.id === topicId)) : undefined;
+  const subjValue = subjOfTopic ? `${subjOfTopic.key}|${subjOfTopic.age}` : subjPick;
+  const activeList = src.startsWith("list:") ? lists.find((l) => l.setId === src.slice(5)) : topicId && subjLang && topicList?.setId === src ? topicList : undefined;
   const sourceNotebook = useMemo((): PlayWord[] => {
     const nb = pool ?? [];
     if (activeList) {
@@ -3905,7 +3949,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   }, []);
   const activeWordLang = useMemo(() => {
     if (wordLang === "all") return "all";
-    if (wordLang && langCounts.some(([c]) => c === wordLang)) return wordLang;
+    if (wordLang && (wordLang === lang || langCounts.some(([c]) => c === wordLang))) return wordLang;
     const ui = langCounts.find(([c]) => c === lang);
     return ui && ui[1] >= MIN_WORDS_FOR_GAME.quiz ? lang : "all";
   }, [wordLang, langCounts, lang]);
@@ -4742,9 +4786,11 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           // Which words the games use: the child's own words, the whole
           // notebook once it is big, or a list from Homework. Shown only when
           // there is a choice to make.
-          const sources: Array<[string, string]> = [["smart", ml("srcSmart", lang)], ...lists.map((l) => [`list:${l.setId}`, l.title] as [string, string])];
-          const srcOn = (v: string) => src === v || (v === "smart" && (src === "all" || src === "level" || (src.startsWith("list:") && !activeList)));
-          const wordLangs = [...langCounts.map(([c]) => c)].sort((a, b) => (a === "he" ? 0 : a === "en" ? 1 : 2) - (b === "he" ? 0 : b === "en" ? 1 : 2));
+          const sources: Array<[string, string]> = [["smart", ml("srcSmart", lang)], ...(subjLang ? [["topic", TOPIC_SRC[subjLang][0]] as [string, string]] : []), ...lists.map((l) => [`list:${l.setId}`, l.title] as [string, string])];
+          const srcOn = (v: string) => src === v || (v === "topic" && topicMode && !!subjLang) || (v === "smart" && !(topicMode && subjLang) && (src === "all" || src === "level" || (src.startsWith("list:") && !activeList)));
+          // The language of the interface is always the first choice, then English (Gadi 2026-11-29).
+          const langRank = (c: string) => (c === lang ? 0 : c === "en" ? 1 : c === "he" ? 2 : 3);
+          const wordLangs = [...new Set([lang, ...langCounts.map(([c]) => c)])].sort((a, b) => langRank(a) - langRank(b));
           // By goal (Gadi 2026-11-29): one question at the top and a few
           // answers; a goal opens a short path of games in order. "All games" is
           // the first button, the goals after it narrow down (Gadi 2026-11-29).
@@ -4761,7 +4807,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const goal = goals.find((g) => g.id === goalId) ?? null;
           const srcValue = sources.find(([v]) => srcOn(v))?.[0] ?? "smart";
           const showSrc = sources.length > 1;
-          const showLang = langCounts.length >= 2 && !listMode;
+          const showLang = (langCounts.length >= 2 || langCounts.some(([c]) => c !== lang)) && !listMode;
           const showGrade = !isKidPlayer && !kidsMode;
           /** One game card. `step` above 0 puts the path badge on it. */
           const cardFor = (id: string, step = 0) => {
@@ -4922,7 +4968,29 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                         </select>
                       </label>
                     )}
-                    {showLang && (
+                    {topicMode && subjLang && subjCat.length > 0 && (
+                      <label className="wb-play-pick">
+                        <span>{TOPIC_SRC[subjLang][1]}</span>
+                        <select value={subjValue} onChange={(e) => { setSubjPick(e.target.value); chooseSource("topic"); }}>
+                          <option value="">{TOPIC_SRC[subjLang][3]}</option>
+                          {(["younger", "older"] as const).map((age) => (
+                            <optgroup key={age} label={TOPIC_SRC[subjLang][age === "younger" ? 5 : 6]}>
+                              {subjCat.filter((x) => x.age === age).map((x) => <option key={`${x.key}|${x.age}`} value={`${x.key}|${x.age}`}>{x.name}</option>)}
+                            </optgroup>
+                          ))}
+                        </select>
+                      </label>
+                    )}
+                    {topicMode && subjLang && subjValue && (
+                      <label className="wb-play-pick">
+                        <span>{TOPIC_SRC[subjLang][2]}</span>
+                        <select value={topicId} onChange={(e) => chooseSource(e.target.value ? `topic:${e.target.value}` : "topic")}>
+                          <option value="">{TOPIC_SRC[subjLang][4]}</option>
+                          {(subjCat.find((x) => `${x.key}|${x.age}` === subjValue)?.topics ?? []).map((t) => <option key={t.id} value={t.id}>{t.title}</option>)}
+                        </select>
+                      </label>
+                    )}
+                    {showLang && !(topicMode && subjLang) && (
                       <label className="wb-play-pick">
                         <span>{gc.language}</span>
                         <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
