@@ -159,7 +159,12 @@ export async function POST(req: NextRequest) {
       if (refPartnerId && !data.referredBy) {
         const partnerSnap = await db.collection("partners").doc(refPartnerId).get();
         const partner = partnerSnap.data();
-        if (partnerSnap.exists && partner?.status !== "suspended" && partner?.ownerUid !== uid) {
+        // A partner earns nothing on their own subscription (Gadi 2026-11-29).
+        // ownerUid is only linked once they open the dashboard signed in, so
+        // the partner's e-mail is compared too.
+        const ownEmail = !!email && typeof partner?.email === "string"
+          && partner.email.trim().toLowerCase() === email.trim().toLowerCase();
+        if (partnerSnap.exists && partner?.status !== "suspended" && partner?.ownerUid !== uid && !ownEmail) {
           await userRef.set(
             {
               referredBy: partner?.code ?? null,
