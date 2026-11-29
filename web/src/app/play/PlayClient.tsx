@@ -4750,8 +4750,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const srcOn = (v: string) => src === v || (v === "smart" && (src === "level" || (src.startsWith("list:") && !activeList)));
           const wordLangs = [...langCounts.map(([c]) => c)].sort((a, b) => (a === "he" ? 0 : a === "en" ? 1 : 2) - (b === "he" ? 0 : b === "en" ? 1 : 2));
           // By goal (Gadi 2026-11-29): one question at the top and a few
-          // answers; a goal opens a short path of games in order. Hebrew and
-          // English for now, the other languages keep the topic tabs.
+          // answers; a goal opens a short path of games in order. "All games" is
+          // the first button, the goals after it narrow down (Gadi 2026-11-29).
           const goalsOn = goalsOnFor(lang);
           const gc = goalCopy(lang);
           const hasCard = (id: string) => (id === "fort" ? goalsOn : extraCards.includes(id) || shown.some((g) => g.id === id));
@@ -4906,9 +4906,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           return <><div className="wb-play-top"><style>{PLAY_TOP_CSS}</style>
             {goalsOn ? (
               <>
-                <h2 className="wb-goal-q">{gc.q}</h2>
                 <div className="wb-goals" role="tablist" aria-label={gc.q} style={{ "--wb-goal-n": goals.length + 1 } as React.CSSProperties}>
-                  {[...goals.map((g) => [g.id, g.icon, gc.goals[g.id][0]] as [string, string, string]), ["all", ALL_GOAL_ICON, gc.all[0]] as [string, string, string]].map(([v, icon, label]) => (
+                  {[["all", ALL_GOAL_ICON, gc.all[0]] as [string, string, string], ...goals.map((g) => [g.id, g.icon, gc.goals[g.id][0]] as [string, string, string])].map(([v, icon, label]) => (
                     <button key={v} type="button" role="tab" aria-selected={goalId === v} className={`wb-goal${goalId === v ? " is-on" : ""}`} onClick={() => pickTopic(v)}>
                       {/* eslint-disable-next-line @next/next/no-img-element -- small local icon */}
                       <img src={`/icons/${icon}.webp?v=1`} alt="" width={40} height={40} />
@@ -4916,7 +4915,6 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     </button>
                   ))}
                 </div>
-                <p className="wb-goal-says">{goal ? gc.goals[goal.id][1] : gc.all[1]}</p>
                 {(showSrc || showLang || showGrade) && (
                   <div className="wb-play-box">
                     <span className="wb-play-box-title">{gc.barTitle}</span>
@@ -4932,7 +4930,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                       <label className="wb-play-pick">
                         <span>{gc.language}</span>
                         <select value={activeWordLang} onChange={(e) => chooseWordLang(e.target.value)}>
-                          {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? gc.allLangs : langNameIn(c, lang)}</option>)}
+                          {[...wordLangs, "all"].map((c) => <option key={c} value={c}>{c === "all" ? (lang === "he" || lang === "en" ? gc.allLangs : allLangsLabel(lang)) : langNameIn(c, lang)}</option>)}
                         </select>
                       </label>
                     )}

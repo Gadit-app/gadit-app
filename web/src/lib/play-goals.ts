@@ -9,11 +9,14 @@
  * what order. Ids are the game ids of the games area, plus the cards that are
  * not in the catalog: world, catch, catch-fair, duel and fort (the fortress).
  *
- * Hebrew and English only for now; the other languages keep the topic tabs
- * until the wording is translated.
+ * Hebrew and English are written here; the other 39 languages are in
+ * play-goals-langs.json (one array per language, in the order of its `_order`),
+ * with the letters goal and the spelling title taken from play-topics.
  */
-export const GOAL_LANGS = ["he", "en"];
-export const goalsOnFor = (lang: string) => GOAL_LANGS.includes(lang);
+import langs from "./play-goals-langs.json";
+import { topicCopy } from "./play-topics";
+
+export const goalsOnFor = (lang: string) => lang === "he" || lang === "en" || Array.isArray((langs as Record<string, unknown>)[lang]);
 
 export type Goal = { id: string; icon: string; path: string[]; more: string[] };
 
@@ -79,4 +82,30 @@ const COPY: Record<string, GoalCopy> = {
     fortTitle: "The road to the fortress", fortDesc: "Run to the fortress and set your words free", fortNew: "New", myCards: "My cards",
   },
 };
-export const goalCopy = (lang: string): GoalCopy => COPY[lang] ?? COPY.en;
+const built: Record<string, GoalCopy> = {};
+export function goalCopy(lang: string): GoalCopy {
+  if (COPY[lang]) return COPY[lang];
+  if (built[lang]) return built[lang];
+  const order = (langs as unknown as { _order: string[] })._order;
+  const row = (langs as unknown as Record<string, string[]>)[lang];
+  if (!Array.isArray(row) || row.length !== order.length) return COPY.en;
+  const v = Object.fromEntries(order.map((k, i) => [k, row[i]])) as Record<string, string>;
+  const tc = topicCopy(lang);
+  return (built[lang] = {
+    q: v.q,
+    goals: {
+      letters: tc.letters,
+      reading: [v.readingTitle, v.readingSub],
+      vocab: [v.vocabTitle, v.vocabSub],
+      spelling: [tc.spelling[0], v.spellingSub],
+      langs: [v.langsTitle, v.langsSub],
+    },
+    all: [v.allTitle, v.allSub],
+    pathTitle: (g) => v.pathTitle.replace("{g}", g), pathSub: v.pathSub,
+    moreTitle: v.moreTitle, moreSub: v.moreSub,
+    start: v.start, step: (n) => v.step.replace("{n}", String(n)),
+    barTitle: v.barTitle, from: v.from, language: v.language, grade: v.grade,
+    srcSmart: v.srcSmart, srcAll: v.srcAll, allLangs: COPY.en.allLangs, allGrades: v.allGrades,
+    fortTitle: v.fortTitle, fortDesc: v.fortDesc, fortNew: v.fortNew, myCards: v.myCards,
+  });
+}
