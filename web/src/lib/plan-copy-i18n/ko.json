@@ -41,7 +41,7 @@
  "audSkip": "건너뛰기",
  "featFamPeople": "모든 아이가 키즈 모드와 함께 모든 도구를 써요. 부모는 가족 전체에 대해 한 번만 결제하면 돼요.",
  "demoPlusMore": "그 외에도 퀴즈, 게임, 단어 대결",
- "partnersCalcNote": "Individual 플랜과 25% 비율을 기준으로 한 예상치예요. 연간, Family, Schools 고객은 이보다 더 높아요.",
+ "partnersCalcNote": "Individual 플랜과 30% 비율을 기준으로 한 예상치예요. 연간, Family, Schools 고객은 이보다 더 높아요.",
  "helpSwitchQ": "Family로 어떻게 전환하나요?",
  "helpSwitchA1": "계정 페이지를 열고 \"Family로 전환\"을 탭하세요. 현재 구독이 같은 카드로 바로 업데이트되며, 카드를 다시 입력할 필요는 없어요.",
  "helpSwitchA2": "Stripe가 현재 기간에 남은 날짜를 기준으로 차액을 계산하므로, 차액만 결제하면 돼요.",
