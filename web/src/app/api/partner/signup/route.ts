@@ -9,7 +9,7 @@
  *
  * Idempotent by email: applying twice returns the SAME partner (and
  * re-sends the code) instead of minting a duplicate. Self-signup partners
- * start on the default rates (25% / 10%); founder rates are set by hand in
+ * start on the default rates (30% / 15%); other rates are set by hand in
  * /admin/partners.
  */
 import { PAY_ORIGIN } from "@/lib/pay-url";

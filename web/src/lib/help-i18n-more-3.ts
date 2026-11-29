@@ -272,7 +272,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Як розраховуються комісії?",
             a: [
-              "Стандартні умови такі: 25% від кожного платежу клієнта протягом його першого року. Після першого року ви отримуєте 10% від кожного платежу, доки клієнт продовжує платити. Якщо ви привели 5 платних клієнтів, ваша частка після першого року зростає до 15% назавжди.",
+              "Стандартні умови такі: 30% від кожного платежу клієнта протягом його першого року. Після першого року ви отримуєте 15% від кожного платежу, доки клієнт продовжує платити.",
               "Це однаково працює для місячних і річних планів, бо комісія рахується з кожного фактичного платежу. Якщо клієнт скасовує підписку, ваша комісія припиняється з його останнім платежем.",
               "Команда може встановлювати інші ставки для окремих партнерів. Ваші ставки завжди показані у вашій партнерській панелі.",
             ],
@@ -630,7 +630,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Komisyonlar nasıl hesaplanır?",
             a: [
-              "Standart koşullar, bir müşterinin ilk yılında yaptığı her ödemenin %25'idir. İlk yıldan sonra, müşteri ödemeye devam ettiği sürece her ödemenin %10'unu kazanırsınız. 5 ödeme yapan müşteri getirirseniz, ilk yıldan sonraki payınız ömür boyu %15'e çıkar.",
+              "Standart koşullar, bir müşterinin ilk yılında yaptığı her ödemenin %30'udur. İlk yıldan sonra, müşteri ödemeye devam ettiği sürece her ödemenin %15'ini kazanırsınız.",
               "Bu, aylık ve yıllık planlarda aynı şekilde işler, çünkü komisyon her gerçek ödeme üzerinden hesaplanır. Müşteri iptal ederse komisyonunuz son ödemesiyle birlikte durur.",
               "Ekip belirli ortaklar için farklı oranlar belirleyebilir. Kendi oranlarınız her zaman partner panelinizde görünür.",
             ],
@@ -988,7 +988,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Jak obliczane są prowizje?",
             a: [
-              "Standardowe warunki to 25% każdej płatności klienta w jego pierwszym roku. Po pierwszym roku otrzymujesz 10% każdej płatności tak długo, jak klient płaci. Jeśli przyprowadzisz 5 płacących klientów, Twoja stawka po pierwszym roku wzrośnie do 15% na stałe.",
+              "Standardowe warunki to 30% każdej płatności klienta w jego pierwszym roku. Po pierwszym roku otrzymujesz 15% każdej płatności tak długo, jak klient płaci.",
               "Działa to tak samo w planach miesięcznych i rocznych, bo prowizja liczona jest od każdej faktycznej płatności. Jeśli klient anuluje, Twoja prowizja kończy się wraz z jego ostatnią płatnością.",
               "Zespół może ustalić inne stawki dla konkretnych partnerów. Twoje stawki zawsze widać w panelu partnera.",
             ],
@@ -1346,7 +1346,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "پورسانت‌ها چطور محاسبه می‌شوند؟",
             a: [
-              "شرایط استاندارد، 25% از هر پرداختی است که مشتری در سال اول خود انجام می‌دهد. بعد از سال اول، تا وقتی مشتری به پرداخت ادامه دهد، 10% از هر پرداخت را دریافت می‌کنید. اگر 5 مشتریِ پرداخت‌کننده بیاورید، سهم شما بعد از سال اول برای همیشه به 15% می‌رسد.",
+              "شرایط استاندارد، 30% از هر پرداختی است که مشتری در سال اول خود انجام می‌دهد. بعد از سال اول، تا وقتی مشتری به پرداخت ادامه دهد، 15% از هر پرداخت را دریافت می‌کنید.",
               "این برای طرح‌های ماهانه و سالانه یکسان است، چون پورسانت بر اساس هر پرداخت واقعی حساب می‌شود. اگر مشتری لغو کند، پورسانت شما با آخرین پرداخت او متوقف می‌شود.",
               "تیم می‌تواند برای همکاران مشخصی نرخ‌های متفاوتی تعیین کند. نرخ‌های خودتان همیشه در داشبورد همکاری‌تان نمایش داده می‌شود.",
             ],
@@ -1704,7 +1704,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Bagaimana komisi dihitung?",
             a: [
-              "Ketentuan standarnya adalah 25% dari setiap pembayaran yang dilakukan pelanggan pada tahun pertamanya. Setelah tahun pertama itu, Anda mendapat 10% dari setiap pembayaran selama pelanggan terus membayar. Jika Anda membawa 5 pelanggan berbayar, bagian Anda setelah tahun pertama naik menjadi 15% seumur hidup.",
+              "Ketentuan standarnya adalah 30% dari setiap pembayaran yang dilakukan pelanggan pada tahun pertamanya. Setelah tahun pertama itu, Anda mendapat 15% dari setiap pembayaran selama pelanggan terus membayar.",
               "Ini berlaku sama untuk paket bulanan dan tahunan, karena komisi dihitung dari setiap pembayaran yang benar-benar terjadi. Jika pelanggan membatalkan, komisi Anda berhenti pada pembayaran terakhirnya.",
               "Tim dapat menetapkan tarif berbeda untuk partner tertentu. Tarif Anda sendiri selalu tampil di dasbor partner Anda.",
             ],
@@ -2062,7 +2062,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Hoe worden commissies berekend?",
             a: [
-              "De standaardvoorwaarden zijn 25% van elke betaling die een klant in het eerste jaar doet. Na dat eerste jaar verdien je 10% van elke betaling, zolang de klant blijft betalen. Breng je 5 betalende klanten aan, dan stijgt jouw aandeel na het eerste jaar levenslang naar 15%.",
+              "De standaardvoorwaarden zijn 30% van elke betaling die een klant in het eerste jaar doet. Na dat eerste jaar verdien je 15% van elke betaling, zolang de klant blijft betalen.",
               "Dit werkt hetzelfde voor maand- en jaarabonnementen, omdat de commissie over elke daadwerkelijke betaling wordt berekend. Zegt een klant op, dan stopt je commissie bij diens laatste betaling.",
               "Het team kan voor specifieke partners andere tarieven instellen. Je eigen tarieven staan altijd in je partnerdashboard.",
             ],

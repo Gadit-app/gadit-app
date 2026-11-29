@@ -25,7 +25,7 @@
  * - Product / usage third. Kids mode, voice, offline, reporting
  *   wrong content.
  * - Partner program fourth. The in-house program (/partners, /p/<code>,
- *   partner dashboard): standard 25% year one, 10% for life after,
+ *   partner dashboard): 30% year one, 15% for life after,
  *   plus payout questions.
  * - General last. What Gadit is, languages, kids safety, data.
  */
@@ -340,7 +340,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "How are commissions calculated?",
             a: [
-              "The standard terms are 25% of every payment a customer makes in their first year. After that first year, you earn 10% of every payment for as long as the customer keeps paying. Bring 5 paying customers and your share after the first year rises to 15% for life.",
+              "The standard terms are 30% of every payment a customer makes in their first year. After that first year, you earn 15% of every payment for as long as the customer keeps paying.",
               "This works the same for monthly and annual plans, because commission is counted on each actual payment. If a customer cancels, your commission stops with their last payment.",
               "The team can set different rates for specific partners. Your own rates always show in your partner dashboard.",
             ],
@@ -698,7 +698,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Amakhomishini abalwa kanjani?",
             a: [
-              "Imigomo ejwayelekile ingu-25% wayo yonke inkokhelo eyenziwa ikhasimende onyakeni walo wokuqala. Ngemva kwalowo nyaka wokuqala, uhola u-10% wayo yonke inkokhelo inqobo nje uma ikhasimende liqhubeka likhokha. Uma uletha amakhasimende akhokhayo angu-5, isabelo sakho ngemva konyaka wokuqala sikhuphukela ku-15% impilo yonke.",
+              "Imigomo ejwayelekile ingu-30% wayo yonke inkokhelo eyenziwa ikhasimende onyakeni walo wokuqala. Ngemva kwalowo nyaka wokuqala, uhola u-15% wayo yonke inkokhelo inqobo nje uma ikhasimende liqhubeka likhokha.",
               "Lokhu kusebenza ngendlela efanayo ezinhlelweni zenyanga nezonyaka, ngoba ikhomishini ibalwa enkokhelweni ngayinye eyenziwe ngempela. Uma ikhasimende likhansela, ikhomishini yakho iyama ngenkokhelo yalo yokugcina.",
               "Iqembu lingasetha amazinga ahlukile kwabanye abalingani. Amazinga akho ahlala ebonakala kudeshibhodi yakho yabalingani.",
             ],
@@ -1056,7 +1056,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Zibalwa njani iikhomishini?",
             a: [
-              "Imiqathango eqhelekileyo yi-25% yayo yonke intlawulo eyenziwa ngumthengi kunyaka wakhe wokuqala. Emva kwaloo nyaka wokuqala, ufumana i-10% yayo yonke intlawulo lo gama nje umthengi eqhubeka ehlawula. Ukuba uzisa abathengi abahlawulayo aba-5, isabelo sakho emva konyaka wokuqala sinyuka siye kwi-15% ubomi bonke.",
+              "Imiqathango eqhelekileyo yi-30% yayo yonke intlawulo eyenziwa ngumthengi kunyaka wakhe wokuqala. Emva kwaloo nyaka wokuqala, ufumana i-15% yayo yonke intlawulo lo gama nje umthengi eqhubeka ehlawula.",
               "Oku kusebenza ngendlela efanayo kwizicwangciso zenyanga nezonyaka, kuba ikhomishini ibalwa kwintlawulo nganye yokwenyani. Ukuba umthengi uyarhoxisa, ikhomishini yakho iyayeka kwintlawulo yakhe yokugqibela.",
               "Iqela lingamisela amazinga ahlukeneyo kumaqabane athile. Amazinga akho asoloko ebonakala kwibhodi yakho yeqabane.",
             ],
@@ -1414,7 +1414,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Dikhomišene di balwa bjang?",
             a: [
-              "Melawana ya tlwaelo ke 25% ya tefo ye nngwe le ye nngwe ye moreki a e dirago ngwageng wa gagwe wa mathomo. Ka morago ga ngwaga woo wa mathomo, o hwetša 10% ya tefo ye nngwe le ye nngwe ge feela moreki a tšwela pele a lefa. Ge o tliša bareki ba 5 ba ba lefelago, kabelo ya gago ka morago ga ngwaga wa mathomo e hlatloga go 15% bophelo ka moka.",
+              "Melawana ya tlwaelo ke 30% ya tefo ye nngwe le ye nngwe ye moreki a e dirago ngwageng wa gagwe wa mathomo. Ka morago ga ngwaga woo wa mathomo, o hwetša 15% ya tefo ye nngwe le ye nngwe ge feela moreki a tšwela pele a lefa.",
               "Se se šoma ka tsela ye e swanago go maano a kgwedi le a ngwaga, ka gobane khomišene e balwa go tefo ye nngwe le ye nngwe ya nnete. Ge moreki a khansela, khomišene ya gago e ema ka tefo ya gagwe ya mafelelo.",
               "Sehlopha se ka beakanya diphesente tše di fapanego bakeng sa balekane ba itšego. Diphente tša gago ka mehla di bonagala letlakaleng la gago la taolo la molekane.",
             ],
@@ -1772,7 +1772,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Dikomishene di balwa jang?",
             a: [
-              "Melawana e e tlwaelegileng ke 25% ya tefo nngwe le nngwe e moreki a e dirang mo ngwageng wa gagwe wa ntlha. Morago ga ngwaga oo wa ntlha, o bona 10% ya tefo nngwe le nngwe fa fela moreki a ntse a duela. Fa o tlisa bareki ba le 5 ba ba duelang, kabelo ya gago morago ga ngwaga wa ntlha e tlhatlogela go 15% botshelo jotlhe.",
+              "Melawana e e tlwaelegileng ke 30% ya tefo nngwe le nngwe e moreki a e dirang mo ngwageng wa gagwe wa ntlha. Morago ga ngwaga oo wa ntlha, o bona 15% ya tefo nngwe le nngwe fa fela moreki a ntse a duela.",
               "Se se dira ka tsela e e tshwanang mo maanong a kgwedi le a ngwaga, ka gonne komishene e balwa mo tefong nngwe le nngwe ya nnete. Fa moreki a khansela, komishene ya gago e emisa ka tefo ya gagwe ya bofelo.",
               "Setlhopha se ka baya diperesente tse dingwe mo balekaneng ba ba rileng. Diperesente tsa gago tsotlhe di bonala ka metlha mo lebotong la gago la molekane.",
             ],
@@ -2130,7 +2130,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Dikhomishene di balwa jwang?",
             a: [
-              "Dipehelo tse tlwaelehileng ke 25% ya tefo e nngwe le e nngwe eo moreki a e etsang selemong sa hae sa pele. Ka mora selemo seo sa pele, o fumana 10% ya tefo e nngwe le e nngwe ha feela moreki a ntse a lefa. Ha o tlisa bareki ba 5 ba lefang, kabelo ya hao ka mora selemo sa pele e nyolohela ho 15% ka ho sa feleng.",
+              "Dipehelo tse tlwaelehileng ke 30% ya tefo e nngwe le e nngwe eo moreki a e etsang selemong sa hae sa pele. Ka mora selemo seo sa pele, o fumana 15% ya tefo e nngwe le e nngwe ha feela moreki a ntse a lefa.",
               "Sena se sebetsa ka tsela e tshwanang bakeng sa merero ya kgwedi le ya selemo, hobane khomishene e balwa tefong e nngwe le e nngwe ya nnete. Haeba moreki a hlakola, khomishene ya hao e emisa ka tefo ya hae ya ho qetela.",
               "Sehlopha se ka beha ditekanyetso tse fapaneng bakeng sa balekane ba itseng. Ditekanyetso tsa hao di dula di bonahala leqepheng la hao la taolo la molekane.",
             ],
@@ -2488,7 +2488,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Xana tikhomixini ti hlayiwa njhani?",
             a: [
-              "Swipimelo swa ntolovelo i 25% ya ku hakela kun'wana na kun'wana loku muxavi a ku endlaka hi lembe ra yena ro sungula. Endzhaku ka lembe rero ro sungula, mi kuma 10% ya ku hakela kun'wana na kun'wana loko muxavi a ya emahlweni a hakela. Loko mi tisa vaxavi va 5 lava hakelaka, xiphemu xa n'wina endzhaku ka lembe ro sungula xi tlakuka xi va 15% vutomi hinkwabyo.",
+              "Swipimelo swa ntolovelo i 30% ya ku hakela kun'wana na kun'wana loku muxavi a ku endlaka hi lembe ra yena ro sungula. Endzhaku ka lembe rero ro sungula, mi kuma 15% ya ku hakela kun'wana na kun'wana loko muxavi a ya emahlweni a hakela.",
               "Leswi swi tirha hi ndlela yin'we eka tipulani ta n'hweti na ta lembe, hikuva khomixini yi hlayiwa eka ku hakela kun'wana na kun'wana ka xiviri. Loko muxavi a khansela, khomixini ya n'wina yi yima eka ku hakela ka yena ko hetelela.",
               "Ntlawa wu nga veka mimpimo yo hambana eka vatirhisani vo karhi. Mimpimo ya n'wina yi tshama yi kombisiwa eka dashibodo ya n'wina ya mutirhisani.",
             ],
@@ -2846,7 +2846,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Tikhomishini tibalwa njani?",
             a: [
-              "Imigomo lejwayelekile ngu-25% wayo yonkhe inkhokhelo likhasimende leliyenta emnyakeni walo wekucala. Ngemuva kwalowo mnyaka wekucala, utfola 10% wayo yonkhe inkhokhelo uma nje likhasimende lisachubeka likhokha. Uma uletsa emakhasimende la-5 lakhokhako, sabelo sakho ngemuva kwemnyaka wekucala siyakhuphuka sibe ngu-15% kuze kube phakadze.",
+              "Imigomo lejwayelekile ngu-30% wayo yonkhe inkhokhelo likhasimende leliyenta emnyakeni walo wekucala. Ngemuva kwalowo mnyaka wekucala, utfola 15% wayo yonkhe inkhokhelo uma nje likhasimende lisachubeka likhokha.",
               "Loku kusebenta ngendlela lefanako kumahlelo enyanga nawemnyaka, ngobe ikhomishini ibalwa enkhokhelweni ngayinye yangempela. Uma likhasimende likhansela, ikhomishini yakho iyema enkhokhelweni yalo yekugcina.",
               "Licembu lingabeka emazinga lehlukene kubalingani labatsite. Emazinga akho ahlala abonakala elibhodini lakho lemlingani.",
             ],
@@ -3204,7 +3204,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Khomishini dzi vhalelwa hani?",
             a: [
-              "Milayo ya misi yoṱhe ndi 25% ya mbadelo iṅwe na iṅwe ine muthengi a i ita kha ṅwaha wawe wa u thoma. Nga murahu ha wonoyo ṅwaha wa u thoma, ni wana 10% ya mbadelo iṅwe na iṅwe tshifhinga tshoṱhe tshine muthengi a bvela phanḓa a tshi badela. Arali na ḓisa vharengi vha 5 vhane vha badela, mukovhe waṋu nga murahu ha ṅwaha wa u thoma u gonya wa vha 15% lwa tshoṱhe.",
+              "Milayo ya misi yoṱhe ndi 30% ya mbadelo iṅwe na iṅwe ine muthengi a i ita kha ṅwaha wawe wa u thoma. Nga murahu ha wonoyo ṅwaha wa u thoma, ni wana 15% ya mbadelo iṅwe na iṅwe tshifhinga tshoṱhe tshine muthengi a bvela phanḓa a tshi badela.",
               "Hezwi zwi shuma nga nḓila i fanaho kha pulane dza nga ṅwedzi na dza nga ṅwaha, ngauri khomishini i vhalelwa kha mbadelo iṅwe na iṅwe ya vhukuma. Arali muthengi a khansela, khomishini yaṋu i ima nga mbadelo yawe ya u fhedza.",
               "Tshigwada tshi nga vhea mipesente yo fhambanaho kha vhashumisani vho khetheaho. Mipesente yaṋu i dzulela u sumbedzwa kha tshikirini tshaṋu tsha mushumisani.",
             ],
@@ -3562,7 +3562,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Iinkhomitjhini zibalwa njani?",
             a: [
-              "Imibandela ejayelekileko yi-25% yembhadelo ngayinye ikhasimende eliyenza emnyakeni walo wokuthoma. Ngemva komnyaka wokuthoma, uzuza i-10% yembhadelo ngayinye isikhathi soke ikhasimende lisabhadela. Nawuletha amakhasimende ama-5 abhadelako, isabelo sakho ngemva komnyaka wokuthoma sikhuphukela ku-15% ipilo yoke.",
+              "Imibandela ejayelekileko yi-30% yembhadelo ngayinye ikhasimende eliyenza emnyakeni walo wokuthoma. Ngemva komnyaka wokuthoma, uzuza i-15% yembhadelo ngayinye isikhathi soke ikhasimende lisabhadela.",
               "Lokhu kusebenza ngokufanako emahlelweni wenyanga nawonyaka, ngombana ikhomitjhini ibalwa embhadelweni ngamunye wamambala. Nange ikhasimende likhansela, ikhomitjhini yakho iyajama embhadelweni walo wokugcina.",
               "Ithimba lingabeka amazinga ahlukeneko wabalingani abathileko. Amazinga wakho ahlala atjengiswa edeshibhodini yakho yomlingani.",
             ],
@@ -3920,7 +3920,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "Πώς υπολογίζονται οι προμήθειες;",
             a: [
-              "Οι κανονικοί όροι είναι 25% από κάθε πληρωμή που κάνει ένας πελάτης τον πρώτο του χρόνο. Μετά τον πρώτο χρόνο, κερδίζεις 10% από κάθε πληρωμή για όσο ο πελάτης συνεχίζει να πληρώνει. Αν φέρεις 5 πελάτες που πληρώνουν, το ποσοστό σου μετά τον πρώτο χρόνο ανεβαίνει στο 15% για πάντα.",
+              "Οι κανονικοί όροι είναι 30% από κάθε πληρωμή που κάνει ένας πελάτης τον πρώτο του χρόνο. Μετά τον πρώτο χρόνο, κερδίζεις 15% από κάθε πληρωμή για όσο ο πελάτης συνεχίζει να πληρώνει.",
               "Αυτό ισχύει το ίδιο για μηνιαία και ετήσια πλάνα, γιατί η προμήθεια υπολογίζεται σε κάθε πραγματική πληρωμή. Αν ένας πελάτης ακυρώσει, η προμήθειά σου σταματά με την τελευταία του πληρωμή.",
               "Η ομάδα μπορεί να ορίσει διαφορετικά ποσοστά για συγκεκριμένους συνεργάτες. Τα δικά σου ποσοστά φαίνονται πάντα στον πίνακα συνεργατών σου.",
             ],
@@ -4278,7 +4278,7 @@ Object.assign(HELP, {
             id: "commission-model",
             q: "איך מחושבות העמלות?",
             a: [
-              "התנאים הרגילים הם 25% מכל תשלום של לקוח בשנה הראשונה שלו. אחרי השנה הראשונה תקבלו 10% מכל תשלום, כל עוד הלקוח ממשיך לשלם. הבאתם 5 לקוחות משלמים? העמלה אחרי השנה הראשונה עולה ל-15% לכל החיים.",
+              "התנאים הרגילים הם 30% מכל תשלום של לקוח בשנה הראשונה שלו. אחרי השנה הראשונה תקבלו 15% מכל תשלום, כל עוד הלקוח ממשיך לשלם.",
               "זה עובד אותו דבר במנוי חודשי ובמנוי שנתי, כי העמלה מחושבת על כל תשלום בפועל. אם לקוח מבטל, העמלה שלכם נעצרת בתשלום האחרון שלו.",
               "הצוות יכול לקבוע אחוזים אחרים לשותפים מסוימים. האחוזים שלכם תמיד מופיעים באזור השותפים.",
             ],

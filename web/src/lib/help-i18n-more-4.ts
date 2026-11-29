@@ -272,7 +272,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Hoa hồng được tính như thế nào?",
             a: [
-              "Điều khoản tiêu chuẩn là 25% của mỗi khoản thanh toán mà khách hàng thực hiện trong năm đầu tiên. Sau năm đầu tiên đó, bạn nhận 10% của mỗi khoản thanh toán miễn là khách hàng còn tiếp tục trả tiền. Nếu bạn mang về 5 khách hàng trả phí, phần của bạn sau năm đầu tiên sẽ tăng lên 15% trọn đời.",
+              "Điều khoản tiêu chuẩn là 30% của mỗi khoản thanh toán mà khách hàng thực hiện trong năm đầu tiên. Sau năm đầu tiên đó, bạn nhận 15% của mỗi khoản thanh toán miễn là khách hàng còn tiếp tục trả tiền.",
               "Cách tính này giống nhau cho gói tháng và gói năm, vì hoa hồng được tính trên từng khoản thanh toán thực tế. Nếu khách hàng hủy, hoa hồng của bạn sẽ dừng ở khoản thanh toán cuối cùng của họ.",
               "Đội ngũ có thể đặt mức khác cho một số đối tác cụ thể. Mức hoa hồng của riêng bạn luôn hiển thị trong bảng điều khiển đối tác.",
             ],
@@ -630,7 +630,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Paano kinukuwenta ang mga komisyon?",
             a: [
-              "Ang standard na terms ay 25% ng bawat bayad na ginagawa ng customer sa unang taon niya. Pagkatapos ng unang taon na iyon, kikita ka ng 10% ng bawat bayad hangga't patuloy na nagbabayad ang customer. Kapag nakapagdala ka ng 5 nagbabayad na customer, tataas sa 15% habambuhay ang bahagi mo pagkatapos ng unang taon.",
+              "Ang standard na terms ay 30% ng bawat bayad na ginagawa ng customer sa unang taon niya. Pagkatapos ng unang taon na iyon, kikita ka ng 15% ng bawat bayad hangga't patuloy na nagbabayad ang customer.",
               "Pareho ito para sa monthly at annual plan, dahil binibilang ang komisyon sa bawat aktwal na bayad. Kung mag-cancel ang customer, titigil ang komisyon mo sa huli niyang bayad.",
               "Puwedeng magtakda ang team ng ibang rate para sa ilang partner. Laging makikita ang sarili mong mga rate sa partner dashboard mo.",
             ],
@@ -988,7 +988,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Hoe word kommissies bereken?",
             a: [
-              "Die standaardvoorwaardes is 25% van elke betaling wat 'n kliënt in hul eerste jaar maak. Na daardie eerste jaar verdien jy 10% van elke betaling solank die kliënt aanhou betaal. Bring 5 betalende kliënte in en jou aandeel na die eerste jaar styg lewenslank na 15%.",
+              "Die standaardvoorwaardes is 30% van elke betaling wat 'n kliënt in hul eerste jaar maak. Na daardie eerste jaar verdien jy 15% van elke betaling solank die kliënt aanhou betaal.",
               "Dit werk dieselfde vir maandelikse en jaarlikse planne, want kommissie word op elke werklike betaling bereken. As 'n kliënt kanselleer, stop jou kommissie met hul laaste betaling.",
               "Die span kan ander tariewe vir spesifieke vennote stel. Jou eie tariewe verskyn altyd op jou vennootpaneelbord.",
             ],
@@ -1346,7 +1346,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Kamisheni hukokotolewa vipi?",
             a: [
-              "Masharti ya kawaida ni 25% ya kila malipo ambayo mteja hufanya katika mwaka wake wa kwanza. Baada ya mwaka huo wa kwanza, unapata 10% ya kila malipo kwa muda wote ambao mteja anaendelea kulipa. Ukileta wateja 5 wanaolipa, sehemu yako baada ya mwaka wa kwanza inapanda hadi 15% maisha yote.",
+              "Masharti ya kawaida ni 30% ya kila malipo ambayo mteja hufanya katika mwaka wake wa kwanza. Baada ya mwaka huo wa kwanza, unapata 15% ya kila malipo kwa muda wote ambao mteja anaendelea kulipa.",
               "Hii inafanya kazi vivyo hivyo kwa mipango ya kila mwezi na ya kila mwaka, kwa sababu kamisheni huhesabiwa kwa kila malipo halisi. Mteja akighairi, kamisheni yako inakoma na malipo yake ya mwisho.",
               "Timu inaweza kuweka viwango tofauti kwa washirika fulani. Viwango vyako mwenyewe huonekana kila wakati kwenye dashibodi yako ya mshirika.",
             ],
@@ -1704,7 +1704,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Hvordan beregnes provisionen?",
             a: [
-              "Standardvilkårene er 25% af hver betaling, en kunde foretager i sit første år. Efter det første år tjener du 10% af hver betaling, så længe kunden bliver ved med at betale. Får du 5 betalende kunder, stiger din andel efter det første år til 15% for livet.",
+              "Standardvilkårene er 30% af hver betaling, en kunde foretager i sit første år. Efter det første år tjener du 15% af hver betaling, så længe kunden bliver ved med at betale.",
               "Det fungerer på samme måde for månedlige og årlige planer, fordi provisionen beregnes af hver faktisk betaling. Hvis en kunde opsiger, stopper din provision med kundens sidste betaling.",
               "Teamet kan fastsætte andre satser for bestemte partnere. Dine egne satser vises altid på dit partnerdashboard.",
             ],
@@ -2062,7 +2062,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Hogyan számítjuk a jutalékot?",
             a: [
-              "A szokásos feltételek szerint az ügyfél első évében minden fizetésének 25%-át kapod. Az első év után minden fizetés 10%-át kapod addig, amíg az ügyfél tovább fizet. Ha 5 fizető ügyfelet hozol, az első év utáni részesedésed életre szólóan 15%-ra nő.",
+              "A szokásos feltételek szerint az ügyfél első évében minden fizetésének 30%-át kapod. Az első év után minden fizetés 15%-át kapod addig, amíg az ügyfél tovább fizet.",
               "Ez ugyanígy működik havi és éves csomagoknál is, mert a jutalékot minden tényleges fizetés után számoljuk. Ha az ügyfél lemondja az előfizetést, a jutalékod az utolsó fizetésével megáll.",
               "A csapat bizonyos partnereknek eltérő arányokat is beállíthat. A saját arányaid mindig látszanak a partner-irányítópultodon.",
             ],

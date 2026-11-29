@@ -272,7 +272,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "كيف تُحسب العمولات؟",
             a: [
-              "الشروط القياسية هي 25% من كل دفعة يدفعها العميل في سنته الأولى. بعد السنة الأولى، تحصل على 10% من كل دفعة طالما استمر العميل في الدفع. إذا جلبت 5 عملاء يدفعون، ترتفع حصتك بعد السنة الأولى إلى 15% مدى الحياة.",
+              "الشروط القياسية هي 30% من كل دفعة يدفعها العميل في سنته الأولى. بعد السنة الأولى، تحصل على 15% من كل دفعة طالما استمر العميل في الدفع.",
               "ينطبق هذا بالطريقة نفسها على الخطط الشهرية والسنوية، لأن العمولة تُحسب على كل دفعة فعلية. إذا ألغى العميل اشتراكه، تتوقف عمولتك مع آخر دفعة له.",
               "يمكن للفريق تحديد نسب مختلفة لشركاء معيّنين. تظهر نسبك الخاصة دائمًا في لوحة تحكم الشريك.",
             ],
@@ -630,7 +630,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Как рассчитываются комиссии?",
             a: [
-              "Стандартные условия, это 25% от каждого платежа клиента в течение его первого года. После первого года вы получаете 10% от каждого платежа, пока клиент продолжает платить. Если вы привели 5 платящих клиентов, ваша доля после первого года повышается до 15% навсегда.",
+              "Стандартные условия, это 30% от каждого платежа клиента в течение его первого года. После первого года вы получаете 15% от каждого платежа, пока клиент продолжает платить.",
               "Это одинаково работает для месячных и годовых планов, потому что комиссия начисляется с каждого фактического платежа. Если клиент отменяет подписку, ваша комиссия прекращается вместе с его последним платежом.",
               "Команда может установить другие ставки для отдельных партнёров. Ваши ставки всегда видны в панели партнёра.",
             ],
@@ -988,7 +988,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "¿Cómo se calculan las comisiones?",
             a: [
-              "Las condiciones estándar son el 25% de cada pago que hace un cliente durante su primer año. Después de ese primer año, ganas el 10% de cada pago mientras el cliente siga pagando. Si traes 5 clientes de pago, tu porcentaje después del primer año sube al 15% de por vida.",
+              "Las condiciones estándar son el 30% de cada pago que hace un cliente durante su primer año. Después de ese primer año, ganas el 15% de cada pago mientras el cliente siga pagando.",
               "Funciona igual para los planes mensuales y anuales, porque la comisión se calcula sobre cada pago real. Si un cliente cancela, tu comisión termina con su último pago.",
               "El equipo puede fijar porcentajes distintos para socios concretos. Tus porcentajes siempre aparecen en tu panel de socio.",
             ],
@@ -1346,7 +1346,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Como as comissões são calculadas?",
             a: [
-              "As condições padrão são 25% de cada pagamento que o cliente faz no primeiro ano. Depois desse primeiro ano, você ganha 10% de cada pagamento enquanto o cliente continuar pagando. Se você trouxer 5 clientes pagantes, sua parte depois do primeiro ano sobe para 15% para sempre.",
+              "As condições padrão são 30% de cada pagamento que o cliente faz no primeiro ano. Depois desse primeiro ano, você ganha 15% de cada pagamento enquanto o cliente continuar pagando.",
               "Funciona do mesmo jeito para planos mensais e anuais, porque a comissão é calculada sobre cada pagamento real. Se o cliente cancelar, sua comissão para com o último pagamento dele.",
               "A equipe pode definir porcentagens diferentes para parceiros específicos. As suas porcentagens sempre aparecem no seu painel de parceiro.",
             ],
@@ -1704,7 +1704,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Comment les commissions sont-elles calculées ?",
             a: [
-              "Les conditions standard sont de 25 % de chaque paiement effectué par un client pendant sa première année. Après cette première année, vous touchez 10 % de chaque paiement tant que le client continue de payer. Si vous amenez 5 clients payants, votre part après la première année passe à 15 % à vie.",
+              "Les conditions standard sont de 30 % de chaque paiement effectué par un client pendant sa première année. Après cette première année, vous touchez 15 % de chaque paiement tant que le client continue de payer.",
               "Cela fonctionne de la même manière pour les formules mensuelles et annuelles, car la commission est calculée sur chaque paiement réel. Si un client résilie, votre commission s'arrête avec son dernier paiement.",
               "L'équipe peut fixer des taux différents pour certains partenaires. Vos propres taux apparaissent toujours dans votre tableau de bord partenaire.",
             ],
@@ -2062,7 +2062,7 @@ export const HELP_MORE_1: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Wie werden Provisionen berechnet?",
             a: [
-              "Standardmäßig erhalten Sie 25 % jeder Zahlung, die ein Kunde in seinem ersten Jahr leistet. Nach diesem ersten Jahr erhalten Sie 10 % jeder Zahlung, solange der Kunde weiter zahlt. Bringen Sie 5 zahlende Kunden, steigt Ihr Anteil nach dem ersten Jahr dauerhaft auf 15 %.",
+              "Standardmäßig erhalten Sie 30 % jeder Zahlung, die ein Kunde in seinem ersten Jahr leistet. Nach diesem ersten Jahr erhalten Sie 15 % jeder Zahlung, solange der Kunde weiter zahlt.",
               "Das funktioniert bei Monats- und Jahrestarifen gleich, weil die Provision auf jede tatsächliche Zahlung berechnet wird. Wenn ein Kunde kündigt, endet Ihre Provision mit seiner letzten Zahlung.",
               "Das Team kann für einzelne Partner andere Sätze festlegen. Ihre eigenen Sätze sehen Sie immer in Ihrem Partner-Dashboard.",
             ],

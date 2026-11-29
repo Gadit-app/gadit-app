@@ -272,7 +272,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Jak se počítají provize?",
             a: [
-              "Standardní podmínky jsou 25 % z každé platby, kterou zákazník provede během prvního roku. Po prvním roce získáváte 10 % z každé platby, dokud zákazník platí. Když přivedete 5 platících zákazníků, vaše provize po prvním roce se natrvalo zvýší na 15 %.",
+              "Standardní podmínky jsou 30 % z každé platby, kterou zákazník provede během prvního roku. Po prvním roce získáváte 15 % z každé platby, dokud zákazník platí.",
               "Funguje to stejně pro měsíční i roční plány, protože provize se počítá z každé skutečné platby. Pokud zákazník předplatné zruší, vaše provize končí jeho poslední platbou.",
               "Tým může pro konkrétní partnery nastavit jiné sazby. Vaše vlastní sazby vždy uvidíte v partnerském přehledu.",
             ],
@@ -630,7 +630,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Ako sa počítajú provízie?",
             a: [
-              "Štandardné podmienky sú 25 % z každej platby, ktorú zákazník uskutoční počas prvého roka. Po prvom roku získavate 10 % z každej platby, kým zákazník platí. Ak privediete 5 platiacich zákazníkov, váš podiel po prvom roku stúpne na 15 % navždy.",
+              "Štandardné podmienky sú 30 % z každej platby, ktorú zákazník uskutoční počas prvého roka. Po prvom roku získavate 15 % z každej platby, kým zákazník platí.",
               "Funguje to rovnako pre mesačné aj ročné plány, pretože provízia sa počíta z každej skutočnej platby. Ak zákazník predplatné zruší, vaša provízia končí jeho poslednou platbou.",
               "Tím môže pre konkrétnych partnerov nastaviť iné sadzby. Vaše vlastné sadzby vždy uvidíte v partnerskom prehľade.",
             ],
@@ -988,7 +988,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "Come vengono calcolate le commissioni?",
             a: [
-              "Le condizioni standard sono il 25% di ogni pagamento che un cliente effettua nel suo primo anno. Dopo il primo anno, guadagni il 10% di ogni pagamento finché il cliente continua a pagare. Se porti 5 clienti paganti, la tua quota dopo il primo anno sale al 15% a vita.",
+              "Le condizioni standard sono il 30% di ogni pagamento che un cliente effettua nel suo primo anno. Dopo il primo anno, guadagni il 15% di ogni pagamento finché il cliente continua a pagare.",
               "Funziona allo stesso modo per i piani mensili e annuali, perché la commissione si calcola su ogni pagamento effettivo. Se un cliente annulla, la tua commissione si ferma con il suo ultimo pagamento.",
               "Il team può fissare tariffe diverse per partner specifici. Le tue tariffe sono sempre visibili nella tua dashboard partner.",
             ],
@@ -1346,7 +1346,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "報酬はどのように計算されますか？",
             a: [
-              "標準の条件では、お客様が最初の1年間に支払うすべての支払いの25%です。最初の1年が過ぎたあとは、お客様が支払いを続ける限り、すべての支払いの10%を受け取れます。有料のお客様を5人紹介すると、最初の1年後の取り分はずっと15%に上がります。",
+              "標準の条件では、お客様が最初の1年間に支払うすべての支払いの30%です。最初の1年が過ぎたあとは、お客様が支払いを続ける限り、すべての支払いの15%を受け取れます。",
               "報酬は実際の支払いごとに計算されるため、月額プランでも年額プランでも同じ仕組みです。お客様が解約した場合、報酬は最後の支払いで止まります。",
               "チームが特定のパートナーに別の料率を設定することもあります。ご自身の料率は、パートナーダッシュボードにいつでも表示されます。",
             ],
@@ -1704,7 +1704,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "कमीशन कैसे तय होता है?",
             a: [
-              "मानक शर्तें हैं, ग्राहक अपने पहले साल में जो भी भुगतान करता है, हर भुगतान का 25%। पहले साल के बाद, जब तक ग्राहक भुगतान करता रहता है, आपको हर भुगतान का 10% मिलता है। अगर आप 5 भुगतान करने वाले ग्राहक लाते हैं, तो पहले साल के बाद आपका हिस्सा हमेशा के लिए 15% हो जाता है।",
+              "मानक शर्तें हैं, ग्राहक अपने पहले साल में जो भी भुगतान करता है, हर भुगतान का 30%। पहले साल के बाद, जब तक ग्राहक भुगतान करता रहता है, आपको हर भुगतान का 15% मिलता है।",
               "यह मासिक और सालाना दोनों प्लान के लिए एक जैसा काम करता है, क्योंकि कमीशन हर वास्तविक भुगतान पर गिना जाता है। अगर ग्राहक रद्द करता है, तो आपका कमीशन उसके आखिरी भुगतान के साथ रुक जाता है।",
               "टीम कुछ खास पार्टनर्स के लिए अलग दरें तय कर सकती है। आपकी अपनी दरें हमेशा आपके पार्टनर डैशबोर्ड में दिखती हैं।",
             ],
@@ -2062,7 +2062,7 @@ export const HELP_MORE_2: Partial<Record<Lang, HelpContent>> = {
             id: "commission-model",
             q: "ኮሚሽኖች እንዴት ይሰላሉ?",
             a: [
-              "መደበኛው ውል አንድ ደንበኛ በመጀመሪያው ዓመቱ ከሚፈጽመው እያንዳንዱ ክፍያ 25% ነው። ከዚያ የመጀመሪያ ዓመት በኋላ፣ ደንበኛው መክፈሉን እስከቀጠለ ድረስ ከእያንዳንዱ ክፍያ 10% ያገኛሉ። 5 የሚከፍሉ ደንበኞችን ካመጡ፣ ከመጀመሪያው ዓመት በኋላ የሚያገኙት ድርሻ ለዘላለም ወደ 15% ይጨምራል።",
+              "መደበኛው ውል አንድ ደንበኛ በመጀመሪያው ዓመቱ ከሚፈጽመው እያንዳንዱ ክፍያ 30% ነው። ከዚያ የመጀመሪያ ዓመት በኋላ፣ ደንበኛው መክፈሉን እስከቀጠለ ድረስ ከእያንዳንዱ ክፍያ 15% ያገኛሉ።",
               "ኮሚሽኑ በእያንዳንዱ ትክክለኛ ክፍያ ላይ ስለሚቆጠር፣ ይህ ለወርሃዊም ለዓመታዊም ዕቅዶች በተመሳሳይ መንገድ ይሰራል። ደንበኛው ካቋረጠ፣ ኮሚሽንዎ በመጨረሻው ክፍያው ይቆማል።",
               "ቡድኑ ለተወሰኑ አጋሮች የተለየ መጠን ሊወስን ይችላል። የራስዎ መጠኖች ሁልጊዜ በአጋር ዳሽቦርድዎ ላይ ይታያሉ።",
             ],

@@ -1,7 +1,7 @@
 import "server-only";
 import { PAY_ORIGIN } from "@/lib/pay-url";
 import { fillOffer, offerCopy, offerValues } from "@/lib/partner-offer-copy";
-import { EARNED_LIFETIME_RATE, firstSaleBonusActive } from "@/lib/partners";
+import { DEFAULT_RATE_LIFETIME, DEFAULT_RATE_YEAR_ONE, EARNED_LIFETIME_RATE, firstSaleBonusActive } from "@/lib/partners";
 import { sendMail } from "@/lib/mail";
 import { emailHeaderHtml, EMAIL_BG, EMAIL_CARD_MAX } from "@/lib/email-brand";
 import { getAdminDb } from "./firebase-admin";
@@ -1110,8 +1110,8 @@ export function buildWelcomeEmail(
   const rtl = lang === "he" || lang === "ar" || lang === "fa";
   const c = cfg[lang] ?? cfg.en;
   const L = WELCOME_LABELS[lang] ?? WELCOME_LABELS.en;
-  const pctY1 = Math.round((partner.rateYearOne ?? 0.25) * 100);
-  const pctAfter = Math.round((partner.rateLifetime ?? 0.1) * 100);
+  const pctY1 = Math.round((partner.rateYearOne ?? DEFAULT_RATE_YEAR_ONE) * 100);
+  const pctAfter = Math.round((partner.rateLifetime ?? DEFAULT_RATE_LIFETIME) * 100);
   // The primary {link} token in the body points to the FAMILIES landing,
   // not the general homepage (Gadi 2026-08-13: partners sell Families +
   // Schools, so no general Gadit link anywhere).
@@ -1142,7 +1142,7 @@ export function buildWelcomeEmail(
   // founder's 30% → ₪72. Always correct per partner, per currency.
   const ils = lang === "he" || lang === "ru";
   const annualSpend = ils ? 240 : 72;
-  const y1Amount = Math.round((partner.rateYearOne ?? 0.25) * annualSpend);
+  const y1Amount = Math.round((partner.rateYearOne ?? DEFAULT_RATE_YEAR_ONE) * annualSpend);
   const year1 = ils ? `${y1Amount} ₪` : `$${y1Amount}`;
   const vars: Vars = { name: partner.name, pctY1, pctAfter, year1, code: partner.code, link };
 
@@ -1156,7 +1156,7 @@ export function buildWelcomeEmail(
   const tb = (s: string) => applyVarsHtml(s, vars, rtl);
   // The earned tier and the first paying customer bonus, in money (Gadi 2026-10-18).
   const oc = offerCopy(lang);
-  const ov = offerValues(lang, partner.rateYearOne ?? 0.25, partner.rateLifetime ?? 0.1);
+  const ov = offerValues(lang, partner.rateYearOne ?? DEFAULT_RATE_YEAR_ONE, partner.rateLifetime ?? DEFAULT_RATE_LIFETIME);
   // The e-mail speaks to ONE partner in Hebrew, in a singular that reads the
   // same for a man and a woman (Gadi 2026-10-20); the public page keeps the
   // plural.
