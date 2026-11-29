@@ -7207,6 +7207,9 @@ html[data-theme] .wordbook .wb-play-langs-label { color: var(--ink-soft, #5C6B66
 }
 @media (max-width: 520px) {
   .wordbook .wb-play-memory-grid { grid-template-columns: repeat(2, 1fr); }
+  /* A phone shows the whole board at once (the council, 2026-11-29): wide cards, not tall ones, so a child never scrolls to remember. */
+  .wordbook .wb-play-memory-grid { gap: 10px; }
+  .wordbook .wb-play-memory-grid .wb-play-memcard { aspect-ratio: 4 / 3; }
 }
 .wordbook .wb-play-memcard {
   position: relative;
