@@ -3794,6 +3794,23 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the device
     try { const v = localStorage.getItem("gadit.play.source"); if (v) { setSource(v); setSourceChosen(true); } } catch { /* private mode */ }
   }, []);
+  // What was played today, on this device: a tick on the card and on the step of a path
+  // (the council, 2026-11-29: the menu showed no sign of progress).
+  const [playedToday, setPlayedToday] = useState<string[]>([]);
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      try { const v = JSON.parse(localStorage.getItem("gadit.play.played") || "{}") as { day?: string; ids?: string[] }; if (v.day === new Date().toISOString().slice(0, 10) && Array.isArray(v.ids)) setPlayedToday(v.ids); } catch { /* private mode */ }
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
+  const markPlayed = (id: string) => {
+    setPlayedToday((cur) => {
+      if (cur.includes(id)) return cur;
+      const ids = [...cur, id];
+      try { localStorage.setItem("gadit.play.played", JSON.stringify({ day: new Date().toISOString().slice(0, 10), ids })); } catch { /* private mode */ }
+      return ids;
+    });
+  };
   const chooseSource = (v: string) => {
     setSource(v);
     setSourceChosen(true);
@@ -4802,6 +4819,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const visible = active === "all" ? topics : topics.filter((s) => s.id === active);
           const pickTopic = (v: string) => {
             setTopic(v);
+            // "Learning languages" plays on the language being learned: the player's first language that is not the interface's.
+            if (v === "langs" && activeWordLang === lang) { const other = langCounts.find(([c]) => c !== lang)?.[0]; if (other) chooseWordLang(other); }
             try { sessionStorage.setItem("gadit.play.topic", v); } catch { /* this visit */ }
           };
           // Which words the games use: the child's own words, the whole
@@ -4837,7 +4856,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
               // The fortress is a game among the games (Gadi 2026-11-29), not a banner above them.
               return (
                 <li key="fort">
-                  <a href={activeList && topicId ? `/journey/run?topic=${encodeURIComponent(topicId)}` : "/journey/run"} className="wb-play-card wb-play-cat-notebook has-cover">
+                  <a href={activeList && topicId ? `/journey/run?topic=${encodeURIComponent(topicId)}` : "/journey/run"} className="wb-play-card wb-play-cat-notebook has-cover" onClick={() => markPlayed("fort")}>
                     <span className="wb-play-card-cover wb-fort-cover" aria-hidden="true">
                       {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
                       <img src="/journey/thumbs/fortress1.webp" alt="" className="wb-fort-castle" />
@@ -4850,8 +4869,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     </span>
                   </a>
                   {/* "New" comes down by itself after a month (the council, 2026-11-15). */}
-                  {FORT_IS_NEW && <span className="wb-play-step">{gc.fortNew}</span>}
-                  <a href="/journey" className="wb-fort-mine"><span aria-hidden="true">🃏</span> {gc.myCards}</a>
+                  {playedToday.includes("fort") ? <span className="wb-play-done">✓</span> : FORT_IS_NEW && <span className="wb-play-step">{gc.fortNew}</span>}
+                  <a href="/journey" className="wb-fort-mine">{gc.myCards}</a>
                 </li>
               );
             }
@@ -4864,7 +4883,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img className="wb-play-card-cover" src="/worlds/jungle/clearing.webp?v=3" alt="" loading="lazy" width={720} height={480} />
                     <span className="wb-play-card-text">
-                      <span className="wb-play-card-title">🌴 {worldCardCopy(lang).mapTitle}</span>
+                      <span className="wb-play-card-title">{worldCardCopy(lang).mapTitle}</span>
                       <span className="wb-play-card-desc">{worldCardCopy(lang).cardDesc}</span>
                     </span>
                   </Link>
@@ -4925,10 +4944,11 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             return (
               <li key={g.id}>
                 {badge}
+                {playedToday.includes(g.id) && <span className="wb-play-done" aria-hidden="true">✓</span>}
                 <button
                   type="button"
                   className={`wb-play-card wb-play-card-${g.accent} wb-play-cat-${g.category}${GAME_COVERS.has(g.id) ? " has-cover" : ""} ${g.enabled ? "" : "is-disabled"}`}
-                  onClick={() => g.enabled && setStage({ kind: "playing", game: g.id })}
+                  onClick={() => { if (g.enabled) { markPlayed(g.id); setStage({ kind: "playing", game: g.id }); } }}
                   disabled={!g.enabled}
                 >
                   {GAME_COVERS.has(g.id) ? (
@@ -5148,6 +5168,9 @@ html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
 /* A step of the path, on the corner of the card. */
 .wordbook .wb-play-grid li { position: relative; }
 .wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }
+/* Played today: a green tick on the corner of the picture. */
+.wordbook .wb-play-done { position: absolute; z-index: 3; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 16px; font-weight: 800; box-shadow: 0 2px 6px rgba(0,0,0,.25); pointer-events: none; }
+.wordbook .wb-play-grid li:has(.wb-fort-mine) .wb-play-done { inset-inline-end: auto; inset-inline-start: 10px; }
 /* The fortress as a game card: its picture is drawn here, not a photo. */
 .wordbook .wb-fort-cover { position: relative; display: grid; place-items: center; background: radial-gradient(ellipse at 20% 120%, rgba(255,190,90,.5), transparent 60%), linear-gradient(105deg, #1f5a63, #3a3f6e); }
 .wordbook .wb-fort-castle { width: 62%; max-height: 86%; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(0,0,0,.4)); }

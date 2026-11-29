@@ -22,13 +22,17 @@ export type Goal = { id: string; icon: string; path: string[]; more: string[] };
 
 export const GOALS: Goal[] = [
   { id: "letters", icon: "letters", path: ["letters", "letterpairs", "vowels", "wheel"], more: ["syllables"] },
-  { id: "reading", icon: "read", path: ["vowels", "syllables", "fillblank", "context"], more: ["lens", "wheel", "idiom"] },
+  // Reading climbs one step at a time (the council, 2026-11-29: syllables were followed straight by a whole story):
+  // a vowel sign, a syllable, a letter with its vowel said aloud, one sentence, and only then a short story. The idioms come after the path.
+  { id: "reading", icon: "read", path: ["vowels", "syllables", "wheel", "fillblank", "context"], more: ["lens", "idiom"] },
   {
     id: "vocab", icon: "notebook", path: ["flashcards", "memory", "quiz"],
-    more: ["fort", "world", "duel", "truefalse", "speed", "flashdefs", "twin", "friends", "shade", "root", "passport", "time", "artist"],
+    // A goal narrows: the games about similar words and about origins stay under "all games".
+    more: ["fort", "world", "duel", "truefalse", "speed", "flashdefs"],
   },
   { id: "spelling", icon: "test", path: ["anagram", "build", "wordsearch"], more: ["crossword", "arrowword", "catch", "catch-fair"] },
-  { id: "langs", icon: "online", path: ["flashcards", "memory", "quiz", "anagram"], more: ["fort", "world", "truefalse", "catch"] },
+  // Picking this goal also turns the words to the player's other language (PlayClient), so it is not the vocabulary path again.
+  { id: "langs", icon: "online", path: ["flashcards", "memory", "truefalse", "anagram"], more: ["quiz", "fort", "world", "catch"] },
 ];
 export const ALL_GOAL_ICON = "play";
 
