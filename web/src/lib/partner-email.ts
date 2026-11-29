@@ -1,7 +1,7 @@
 import "server-only";
 import { PAY_ORIGIN } from "@/lib/pay-url";
 import { fillOffer, offerCopy, offerValues } from "@/lib/partner-offer-copy";
-import { firstSaleBonusActive } from "@/lib/partners";
+import { EARNED_LIFETIME_RATE, firstSaleBonusActive } from "@/lib/partners";
 import { sendMail } from "@/lib/mail";
 import { emailHeaderHtml, EMAIL_BG, EMAIL_CARD_MAX } from "@/lib/email-brand";
 import { getAdminDb } from "./firebase-admin";
@@ -1163,8 +1163,11 @@ export function buildWelcomeEmail(
   const heOne = lang === "he"
     ? { tier: "הבאת {n} לקוחות משלמים? העמלה אחרי השנה הראשונה עולה ל-15% לכל החיים.", bonus: "והלקוח המשלם הראשון שלך עד {date} מביא לך גם בונוס של {bonus}." }
     : null;
+  // A partner who already has the earned rate (or more) is not promised it
+  // again: since 2026-11-28 every partner starts at 15% after the first year.
+  const alreadyEarned = (partner.rateLifetime ?? 0) >= EARNED_LIFETIME_RATE;
   const offerHtml = [
-    fillOffer(heOne?.tier ?? oc.publicTier, ov),
+    alreadyEarned ? "" : fillOffer(heOne?.tier ?? oc.publicTier, ov),
     firstSaleBonusActive() ? fillOffer(heOne?.bonus ?? oc.publicBonus, ov) : "",
   ].filter(Boolean).map((line) => `<div style="font-size:14px;color:#374151;margin-top:8px;">${esc(line)}</div>`).join("");
   const dir = rtl ? "rtl" : "ltr";
