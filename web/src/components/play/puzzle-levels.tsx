@@ -84,13 +84,17 @@ function writeLevel(uid: string | undefined, l: PuzzleLevel) { try { window.loca
 export function usePuzzleLevel() {
   const { user, memberAge } = useAuth();
   const [kids] = useState(() => readKidsMode());
-  const [level, setLevel] = useState<PuzzleLevel | null>(null);
   const [picked, setPicked] = useState<PuzzleLevel | null>(null);
+  const [reopened, setReopened] = useState(false);
   const uid = user?.uid;
   const stored = useMemo(() => readLevel(uid), [uid]);
   const suggested = picked ?? stored ?? defaultLevel(memberAge, kids);
-  const choose = (l: PuzzleLevel) => { writeLevel(uid, l); setPicked(l); setLevel(l); };
-  return { level, suggested, kids, choose, reopen: () => setLevel(null) };
+  // The question is asked only when nothing answers it (the council, 2026-11-30): a level chosen
+  // before, or the child's age, starts the puzzle straight away; the chip above the grid changes it.
+  const known = stored ?? (typeof memberAge === "number" ? defaultLevel(memberAge, kids) : null);
+  const level = reopened ? null : picked ?? known;
+  const choose = (l: PuzzleLevel) => { writeLevel(uid, l); setPicked(l); setReopened(false); };
+  return { level, suggested, kids, choose, reopen: () => { setPicked(null); setReopened(true); } };
 }
 
 /** about: one line that says what this puzzle is (the council, 2026-11-29: the crossword and the arrowword opened on the same screen). */

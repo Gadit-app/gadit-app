@@ -76,7 +76,7 @@ const COPY: Record<string, Copy> = {
     right: "נכון מאוד", other: "שמענו צליל אחר. הקשיבו ואמרו שוב", notHeard: "לא שמענו. אמרו שוב, קרוב למכשיר",
     tryAgain: "אומרים שוב", hearIt: "לשמוע", iSaidIt: "אמרתי, עכשיו תשמיעו לי", saidRight: "אמרתי נכון", oneMore: "עוד פעם",
     next: "לסיבוב הבא", finish: "סיימנו", done: "קראתם {n} צירופים נכון",
-    round: (n, of) => `סיבוב ${n} מתוך ${of}`, micOff: "אמרו בקול, ואז שמעו ובדקו בעצמכם", useMic: "לשחק עם מיקרופון", micOn: "משחקים עם מיקרופון. לחצו כדי לשחק בלי",
+    round: (n, of) => `סיבוב ${n} מתוך ${of}`, micOff: "אמרו בקול, ואז שמעו ובדקו בעצמכם", useMic: "לשחק עם מיקרופון", micOn: "משחקים עם מיקרופון. לחצו כדי לשחק בלי מיקרופון",
   },
   en: {
     title: "The Letter Wheel", desc: "Spin the wheels and say the letter with its vowel out loud",
@@ -84,7 +84,7 @@ const COPY: Record<string, Copy> = {
     right: "Exactly right", other: "We heard another sound. Listen, then say it again", notHeard: "We did not hear you. Say it again, close to the device",
     tryAgain: "Say it again", hearIt: "Hear it", iSaidIt: "I said it, now play it", saidRight: "I said it right", oneMore: "Once more",
     next: "Next spin", finish: "Done", done: "You read {n} right",
-    round: (n, of) => `Spin ${n} of ${of}`, micOff: "Say it out loud, then listen and check yourself", useMic: "Play with the microphone", micOn: "Playing with the microphone. Tap to play without it",
+    round: (n, of) => `Spin ${n} of ${of}`, micOff: "Say it out loud, then listen and check yourself", useMic: "Play with the microphone", micOn: "Playing with the microphone. Tap to play without the microphone",
   },
 };
 export const letterWheelCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;

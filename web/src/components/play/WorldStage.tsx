@@ -237,6 +237,9 @@ ${S} .duel-rtable-wrap { background: #fff; }
 /* the avatar stands on the ground and reacts */
 ${S} .wst-avatar { position: absolute; z-index: 2; inset-inline-start: 14px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); width: clamp(64px, 18vw, 92px); aspect-ratio: 1; border-radius: 50%; border: 4px solid #fff; background: #fff; box-shadow: 0 6px 14px #0004; overflow: hidden; display: grid; place-items: center; font-size: 40px; pointer-events: none; }
 ${S} .wst-avatar img { width: 100%; height: 100%; object-fit: cover; }
+/* On a phone, while a question waits for an answer, nothing floats over it (the council, 2026-11-30): the avatar and the "found a mistake?" chip come back once the child has answered. */
+@media (max-width: 600px) { ${S}:has(.wb-play-options):not(:has(.wb-play-option.is-correct, .wb-play-option.is-wrong)) .wst-avatar, ${S}:has(.wb-play-options):not(:has(.wb-play-option.is-correct, .wb-play-option.is-wrong)) .wb-report-q { opacity: 0; pointer-events: none; } }
+${S} .wst-avatar, ${S} .wb-report-q { transition: opacity .2s ease; }
 ${S} .wst-avatar.is-happy { animation: wst-jump .5s ease-out 2; }
 ${S} .wst-avatar.is-oops { animation: wst-tilt 1s ease-in-out 1; }
 @keyframes wst-jump { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-26px) scale(1.06); } }

@@ -135,10 +135,10 @@ function RoadLoading({ text, kind }: { text: string; kind: number }) {
 
 /** After a topic run: its words wait on the child's own road now. */
 const TOPIC_JOINED: Record<string, string> = {
-  he: "המילים של הנושא הצטרפו לדרך למבצר שלכם, ושם אוספים עליהן כוכבים",
-  en: "This topic's words joined your own road to the fortress, where they earn stars",
-  de: "Die Wörter dieses Themas sind jetzt auf eurem eigenen Weg zur Festung, dort sammelt ihr Sterne für sie",
-  ar: "كلمات هذا الموضوع انضمّت إلى طريقكم نحو القلعة، وهناك نجمع عليها النجوم",
+  he: "המילים של הנושא מחכות לכם בדרך למבצר. שם אוספים עליהן כוכבים",
+  en: "This topic's words are waiting for you on the road to the fortress. There you collect stars for them",
+  de: "Die Wörter dieses Themas warten auf euch auf dem Weg zur Festung. Dort sammelt ihr Sterne für sie",
+  ar: "كلمات هذا الموضوع تنتظركم في الطريق إلى القلعة. هناك نجمع عليها النجوم",
 };
 
 export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {

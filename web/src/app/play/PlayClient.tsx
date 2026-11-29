@@ -4691,6 +4691,13 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "flashcards" && <GameFlashcards {...props} focusWord={focusWord} mode="words" />}
           {stage.game === "flashdefs" && <GameFlashcards {...props} focusWord={focusWord} mode="meanings" />}
           {stage.game === "truefalse" && <GameTrueFalse {...props} />}
+          {/* One quiz card (the council, 2026-11-30): the quick quiz is the same quiz against a 60-second clock, a switch on its screen. */}
+          {(stage.game === "quiz" || stage.game === "speed") && (
+            <button type="button" className={`wb-quiz-clock${stage.game === "speed" ? " is-on" : ""}`} aria-pressed={stage.game === "speed"} title={t.speedTitle} aria-label={t.speedTitle} onClick={() => setStage({ kind: "playing", game: stage.game === "speed" ? "quiz" : "speed" })}>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2M9.5 2.5h5" /></svg>
+              <bdi>60</bdi>
+            </button>
+          )}
           {stage.game === "quiz" && <GameQuiz {...props} />}
           {stage.game === "fillblank" && <GameFillBlank {...props} />}
           {stage.game === "context" && <GameContextDetective {...props} kids={kidsMode} />}
@@ -4805,7 +4812,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)),
+            (g) => (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
           const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", "duel"] : [])].filter((x) => !(onTopic && OFF_TOPIC.has(x)));
           const topics = TOPICS.map((id) => ({
@@ -5168,6 +5175,9 @@ html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
 /* A step of the path, on the corner of the card. */
 .wordbook .wb-play-grid li { position: relative; }
 .wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }
+/* The 60-second clock of the quiz: a small switch in the top corner of the game. */
+html body .wordbook .wb-quiz-clock { position: fixed; z-index: 70; top: calc(env(safe-area-inset-top, 0px) + 12px); left: 14px; display: inline-flex; align-items: center; gap: 5px; height: 44px; padding: 0 13px; border-radius: 999px; border: 0; background: #fffe; color: #14202b; font: inherit; font-size: 15px; font-weight: 800; box-shadow: 0 2px 8px #0003; cursor: pointer; }
+html body .wordbook .wb-quiz-clock.is-on { background: #ffd23f; color: #6b4e00; }
 /* Played today: a green tick on the corner of the picture. */
 .wordbook .wb-play-done { position: absolute; z-index: 3; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 16px; font-weight: 800; box-shadow: 0 2px 6px rgba(0,0,0,.25); pointer-events: none; }
 .wordbook .wb-play-grid li:has(.wb-fort-mine) .wb-play-done { inset-inline-end: auto; inset-inline-start: 10px; }
