@@ -707,6 +707,8 @@ export const FLASH_CSS = `
 /* The pictures are square: a square frame shows all of it (Gadi 2026-10-11:
    on a tablet the 70% strip cut the top and bottom off). */
 .wb-flash-pic { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #F6FAF9; flex: none; }
+/* A phone (the council, 2026-11-29): a lower picture, so the text under it stays clear of the corner logo and the report chip. */
+@media (max-width: 520px) { .wb-flash-card.has-pics { aspect-ratio: 1 / 1; } .wb-flash-pic { aspect-ratio: 4 / 3; } }
 .wb-flash-front.has-pic .wb-flash-word { font-size: clamp(28px, 7vw, 40px); margin-block: auto; }
 .wb-flash-front.has-pic .wb-flash-meaning { margin-block: auto; }
 .wb-flash-front.has-pic .wb-flash-meaning { padding-inline: 20px; font-size: clamp(15px, 4vw, 18px); }
