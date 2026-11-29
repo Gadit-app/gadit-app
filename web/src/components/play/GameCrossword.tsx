@@ -46,7 +46,7 @@ const cellsOf = (e: Entry) => e.letters.map((_, k) => (e.dir === "across" ? cell
 
 export function GameCrossword(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
   const lv = usePuzzleLevel();
-  if (!lv.level) return <LevelChooser title={crosswordCopy(props.lang).title} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  if (!lv.level) return <LevelChooser title={crosswordCopy(props.lang).title} about={crosswordCopy(props.lang).desc} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
   return <CrosswordBoard key={lv.level} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} />;
 }
 

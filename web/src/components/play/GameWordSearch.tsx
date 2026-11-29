@@ -67,7 +67,7 @@ const COLORS = ["#0EA5A5", "#F59E0B", "#8B5CF6", "#EC4899", "#22C55E", "#3B82F6"
 
 export function GameWordSearch(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
   const lv = usePuzzleLevel();
-  if (!lv.level) return <LevelChooser title={wordSearchCopy(props.lang).title} kind="search" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  if (!lv.level) return <LevelChooser title={wordSearchCopy(props.lang).title} about={wordSearchCopy(props.lang).desc} kind="search" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
   return <WordSearchBoard key={lv.level} {...props} level={lv.level} onLevel={lv.reopen} />;
 }
 

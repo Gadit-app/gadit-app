@@ -93,7 +93,8 @@ export function usePuzzleLevel() {
   return { level, suggested, kids, choose, reopen: () => setLevel(null) };
 }
 
-export function LevelChooser({ title, kind, suggested, onPick, onExit, lang, t }: { title: string; kind: "clue" | "search"; suggested: PuzzleLevel; onPick: (l: PuzzleLevel) => void; onExit: () => void; lang: string; t: PlayT }) {
+/** about: one line that says what this puzzle is (the council, 2026-11-29: the crossword and the arrowword opened on the same screen). */
+export function LevelChooser({ title, about, kind, suggested, onPick, onExit, lang, t }: { title: string; about?: string; kind: "clue" | "search"; suggested: PuzzleLevel; onPick: (l: PuzzleLevel) => void; onExit: () => void; lang: string; t: PlayT }) {
   const c = levelCopy(lang);
   const lines = kind === "clue" ? c.clueLines : c.searchLines;
   return (
@@ -101,6 +102,7 @@ export function LevelChooser({ title, kind, suggested, onPick, onExit, lang, t }
       <style>{LEVEL_CSS}</style>
       <PlayHeader title={title} onExit={onExit} t={t} />
       <div className="wb-play-question pz-levels-q" dir={dirForLang(lang)}>
+        {about ? <p className="pz-levels-about">{about}</p> : null}
         <div className="pz-levels-title">{c.pick}</div>
         {LEVELS.map((l) => (
           <button key={l} type="button" className={`pz-level is-${l}${l === suggested ? " is-suggested" : ""}`} data-level={l} onClick={() => onPick(l)}>
@@ -256,6 +258,7 @@ export function useCluePics(user: User | null, cands: ClueItem[]): { pics: Recor
 }
 
 export const LEVEL_CSS = `
+.pz-levels-about { margin: 0 0 6px; font-size: 15px; line-height: 1.45; text-align: center; color: #33424f; }
 .pz-levels .pz-levels-q { display: grid; gap: 12px; justify-items: stretch; width: min(92vw, 420px); margin-inline: auto; }
 .pz-levels-title { text-align: center; font-size: 22px; font-weight: 800; color: #14202b; }
 .pz-level { display: grid; gap: 2px; text-align: start; padding: 14px 18px; border-radius: 18px; border: 2px solid #d9d2c0; background: #fffdf6; color: #14202b; font: inherit; cursor: pointer; box-shadow: 0 3px 0 #0001; }

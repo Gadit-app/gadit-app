@@ -61,7 +61,7 @@ function Arrow({ dir, kind, rtl }: { dir: "across" | "down"; kind: ArrowKind; rt
 
 export function GameArrowword(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
   const lv = usePuzzleLevel();
-  if (!lv.level) return <LevelChooser title={arrowwordCopy(props.lang).title} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  if (!lv.level) return <LevelChooser title={arrowwordCopy(props.lang).title} about={arrowwordCopy(props.lang).desc} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
   return <ArrowwordBoard key={lv.level} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} />;
 }
 

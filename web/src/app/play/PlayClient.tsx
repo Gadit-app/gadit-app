@@ -4917,7 +4917,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     <span className="wb-play-card-text">
                       <span className="wb-play-card-title">{catchCopy(lang).sceneFair}</span>
                       <span className="wb-play-card-desc">{catchCopy(lang).fairSub}</span>
-                      {inventorName("catch-fair", lang) ? <span className="wb-play-card-by" title={inventedBy("catch-fair", lang) ?? undefined}>💡 {inventorName("catch-fair", lang)}</span> : null}
+                      {inventorName("catch-fair", lang) ? <span className="wb-play-card-by" title={inventedBy("catch-fair", lang) ?? undefined}>{inventedBy("catch-fair", lang)}</span> : null}
                     </span>
                   </Link>
                 </li>
@@ -4961,7 +4961,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     <span className="wb-play-card-title">{g.title}</span>
                     <span className="wb-play-card-desc">{g.desc}</span>
                     {/* a game a child invented carries the child's name (Gadi 2026-11-12) */}
-                    {inventorName(g.id, lang) ? <span className="wb-play-card-by" title={inventedBy(g.id, lang) ?? undefined}>💡 {inventorName(g.id, lang)}</span> : null}
+                    {inventorName(g.id, lang) ? <span className="wb-play-card-by" title={inventedBy(g.id, lang) ?? undefined}>{inventedBy(g.id, lang)}</span> : null}
                   </span>
                   {!g.enabled && (
                     <span className="wb-play-card-locked">{t.comingSoon}</span>
