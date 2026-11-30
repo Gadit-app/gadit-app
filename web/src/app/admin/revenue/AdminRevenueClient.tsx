@@ -23,6 +23,12 @@ function mergeRows(rows: BreakdownEntry[]): BreakdownEntry[] {
   return [...m.values()].sort((a, b) => b.mrr - a.mrr);
 }
 
+/** An amount in the customer's own currency (Gadi 2026-11-30: always, never converted). */
+function nativeMoney(amount: number, currency: string): string {
+  try { return new Intl.NumberFormat("en-US", { style: "currency", currency: currency.toUpperCase() }).format(amount); }
+  catch { return `${amount.toFixed(2)} ${currency.toUpperCase()}`; }
+}
+
 type Subscriber = {
   uid: string;
   email: string | null;
@@ -30,6 +36,9 @@ type Subscriber = {
   billing: "monthly" | "yearly" | "unknown";
   monthlyUsd: number;
   currency: string;
+  /** One invoice in the currency the customer pays in. */
+  amountNative?: number;
+  chargeCurrency?: string;
   status: string;
   cancelAtPeriodEnd: boolean;
   trialEnd: string | null;
@@ -90,7 +99,7 @@ const STRINGS = {
     colCustomer: "Customer",
     colPlan: "Plan",
     colBilling: "Billing",
-    colMRR: "MRR",
+    colMRR: "Charge",
     colStatus: "Status",
     colSignedUp: "Signed up",
     colStripe: "Stripe",
@@ -124,7 +133,7 @@ const STRINGS = {
     colCustomer: "לקוח",
     colPlan: "מסלול",
     colBilling: "חיוב",
-    colMRR: "MRR",
+    colMRR: "סכום החיוב",
     colStatus: "סטטוס",
     colSignedUp: "נרשם",
     colStripe: "Stripe",
@@ -360,7 +369,7 @@ function SubscriberTable({
                     </td>
                     <td style={{ padding: "10px 12px", textAlign: "center", color: "#374151" }}>{billingLabel}</td>
                     <td style={{ padding: "10px 12px", textAlign: "center", color: "#111827", fontWeight: 600 }}>
-                      {r.monthlyUsd > 0 ? `$${r.monthlyUsd.toFixed(2)}` : ", "}
+                      <span dir="ltr">{r.amountNative && r.amountNative > 0 ? nativeMoney(r.amountNative, r.chargeCurrency ?? r.currency) : r.monthlyUsd > 0 ? `$${r.monthlyUsd.toFixed(2)}` : ", "}</span>
                     </td>
                     <td style={{ padding: "10px 12px", textAlign: "center" }}>
                       <span style={{ fontSize: 11, color: r.status === "active" || r.status === "trialing" ? "#0E7490" : "#DC2626", textTransform: "capitalize", fontWeight: 600 }}>

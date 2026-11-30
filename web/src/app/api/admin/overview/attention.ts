@@ -53,7 +53,7 @@ function person(s: RevenueSubscriber, look: UserLookup, date: string | null | un
     tier: s.tier,
     billing: s.billing,
     amount: s.amountNative ?? null,
-    currency: s.currency,
+    currency: s.chargeCurrency ?? s.currency,
     monthlyUsd: Math.round(s.monthlyUsd * 100) / 100,
     status: s.status,
     date: date ?? null,

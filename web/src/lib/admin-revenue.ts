@@ -57,6 +57,10 @@ export type RevenueSubscriber = {
   /** What one invoice charges, native currency, after recurring discounts
    *  (monthly price for monthly, yearly price for yearly). */
   amountNative?: number;
+  /** The currency the customer is charged in, the one `amountNative` is in
+   *  (Gadi 2026-11-30: an Israeli subscriber pays ILS through a currency
+   *  option on a USD price, and the pages showed "$5.99" for a 19.90 ILS charge). */
+  chargeCurrency?: string;
   /** Current billing period (ISO), from the subscription item. */
   periodStart?: string | null;
   periodEnd?: string | null;
@@ -318,6 +322,17 @@ export async function summarizeStripeRevenue(stripe: Stripe): Promise<StripeReve
     if (subs.length >= 2000) break;
   } while (startingAfter);
 
+  // Prices whose subscribers pay in another currency: the local amount lives
+  // in the price's currency_options, which a subscription list cannot expand.
+  const optionPrices = new Map<string, Stripe.Price>();
+  for (const s of subs) for (const item of s.items.data) {
+    const p = item.price;
+    if (p?.id && s.currency && p.currency !== s.currency && !optionPrices.has(p.id)) optionPrices.set(p.id, p);
+  }
+  await Promise.all([...optionPrices.keys()].map(async (id) => {
+    try { optionPrices.set(id, await stripe.prices.retrieve(id, { expand: ["currency_options"] })); } catch { /* the base price stays */ }
+  }));
+
   const now = Date.now();
   const monthStart = monthStartMs(BUSINESS_TZ);
   const weekAgo = now - 7 * 86_400_000;
@@ -394,6 +409,22 @@ export async function summarizeStripeRevenue(stripe: Stripe): Promise<StripeReve
     }
     const monthlyUsd = toUsd(monthlyNative, currency);
 
+    // What one invoice charges, in the currency the customer pays in.
+    let chargeCurrency = (s.currency || currency).toLowerCase();
+    let chargeNative = monthlyNative * (monthsInInterval(primary) || 1);
+    if (chargeCurrency !== currency) {
+      let total = 0; let known = true;
+      for (const item of s.items.data) {
+        const opt = (optionPrices.get(item.price?.id ?? "") as unknown as { currency_options?: Record<string, { unit_amount?: number | null }> } | undefined)?.currency_options?.[chargeCurrency]?.unit_amount;
+        if (opt == null) { known = false; break; }
+        total += (opt * (item.quantity ?? 1)) / 100;
+      }
+      if (known) {
+        const months = monthsInInterval(primary) || 1;
+        chargeNative = coupons.length ? applyDiscounts(total / months, months, coupons) * months : total;
+      } else chargeCurrency = currency; // no local amount found: the base price and its currency
+    }
+
     const prodId = typeof primary?.product === "string" ? primary.product : primary?.product?.id ?? "";
     // Four customer categories only (Gadi 2026-10-10): the legacy Clear and
     // Deep prices are both Individual, and so is an unmapped product.
@@ -432,7 +463,8 @@ export async function summarizeStripeRevenue(stripe: Stripe): Promise<StripeReve
       country,
       name: cust?.name ?? null,
       priceId,
-      amountNative: Math.round(monthlyNative * (monthsInInterval(primary) || 1) * 100) / 100,
+      amountNative: Math.round(chargeNative * 100) / 100,
+      chargeCurrency,
       periodStart: iso(item0?.current_period_start),
       periodEnd: iso(item0?.current_period_end),
       cancelAt: iso(s.cancel_at),
