@@ -72,7 +72,9 @@ export async function autoEnrollPartner(uid: string, email: string | null, phone
     }
 
     // No profile name: stay nameless (the dashboard greets without a name) instead of the e-mail prefix.
-    const name = String(user.displayName || user.name || "").trim();
+    let name = String(user.displayName || user.name || "").trim();
+    // The name often lives only on the sign-in record (36 of 42 nameless partners had one, 2026-11-30).
+    if (!name) { try { name = ((await getAdminAuth().getUser(uid)).displayName ?? "").trim(); } catch { /* no auth record */ } }
     const lang = typeof user.uiLang === "string" && user.uiLang ? user.uiLang : "he";
 
     let code = "";
