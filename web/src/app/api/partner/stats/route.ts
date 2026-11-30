@@ -99,7 +99,10 @@ export async function GET(req: NextRequest) {
       }));
 
     return NextResponse.json({
-      name: partner.name,
+      // A partner enrolled automatically without a profile name got the start of
+      // the e-mail address as a name ("Good evening yafitilove888", Gadi 2026-11-30).
+      // That is not a name: the dashboard then greets without one.
+      name: (partner.name ?? "").trim().toLowerCase() === (partner.email ?? "").split("@")[0].trim().toLowerCase() ? "" : partner.name,
       code: partner.code,
       tier: partner.tier,
       rateYearOne: partner.rateYearOne ?? 0.25,

@@ -71,7 +71,8 @@ export async function autoEnrollPartner(uid: string, email: string | null, phone
       return; // another delivery is enrolling this customer
     }
 
-    const name = String(user.displayName || user.name || mail.split("@")[0]);
+    // No profile name: stay nameless (the dashboard greets without a name) instead of the e-mail prefix.
+    const name = String(user.displayName || user.name || "").trim();
     const lang = typeof user.uiLang === "string" && user.uiLang ? user.uiLang : "he";
 
     let code = "";
