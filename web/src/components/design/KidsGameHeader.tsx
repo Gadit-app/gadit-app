@@ -393,18 +393,20 @@ export function AdultRankLine({
         onClick={() => setOpen(true)}
         className="wb-adult-rank"
         style={{
-          display: "flex", alignItems: "center", gap: 14, width: "100%", maxWidth: 460, margin: "4px 0 18px",
-          padding: "14px 16px", borderRadius: 18, border: "1px solid color-mix(in srgb, #8B5CF6 28%, var(--rule, #E5E7EB))",
+          display: "flex", alignItems: "center", gap: 12, width: "100%", margin: 0,
+          padding: "9px 14px", borderRadius: 14, border: "1px solid color-mix(in srgb, #8B5CF6 28%, var(--rule, #E5E7EB))",
           background: "linear-gradient(135deg, color-mix(in srgb, #8B5CF6 9%, var(--surface, #fff)), var(--surface, #fff))",
           boxShadow: "0 8px 22px -14px rgba(76, 29, 149, 0.45)", cursor: "pointer", font: "inherit", color: "inherit",
           textAlign: dir === "rtl" ? "right" : "left",
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={rankIconSrc(g.rank.key)} alt="" width={60} height={60} style={{ width: 60, height: 60, flexShrink: 0, objectFit: "contain" }} />
-        <div style={{ minWidth: 0, flex: 1, display: "grid", gap: 4 }}>
-          <div style={{ fontSize: 12.5, color: "var(--ink-muted, #6B7280)", fontWeight: 600 }}>{c.rankTitle}</div>
-          <div style={{ fontSize: 17, fontWeight: 800, color: PURPLE, lineHeight: 1.2 }}>{rankLabel(g.rank.key, lang)}</div>
+        <img src={rankIconSrc(g.rank.key)} alt="" width={46} height={46} style={{ width: 46, height: 46, flexShrink: 0, objectFit: "contain" }} />
+        <div style={{ minWidth: 0, flex: 1, display: "grid", gap: 3 }}>
+          <div style={{ display: "flex", alignItems: "baseline", gap: 8, flexWrap: "wrap" }}>
+            <span style={{ fontSize: 12.5, color: "var(--ink-muted, #6B7280)", fontWeight: 600 }}>{c.rankTitle}</span>
+            <span style={{ fontSize: 16, fontWeight: 800, color: PURPLE, lineHeight: 1.2 }}>{rankLabel(g.rank.key, lang)}</span>
+          </div>
           <Bar pct={Math.round(g.rank.progress * 100)} color={PURPLE} />
           <div style={{ fontSize: 12.5, color: "var(--ink-muted, #6B7280)" }}>{g.rank.next === null ? `⭐ ${c.topRank}` : c.toNext(toNext)}</div>
         </div>

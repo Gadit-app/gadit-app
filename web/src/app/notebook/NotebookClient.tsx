@@ -538,7 +538,6 @@ export function NotebookPage() {
   const isKid = familyRole === "kid";
   const tc = TREASURE_COPY[lang] ?? TREASURE_COPY.en;
   const pageTitle = isKid ? tc.title : c.title;
-  const pageSubtitle = isKid ? tc.subtitle : c.subtitle;
 
   const [items, setItems] = useState<NotebookItem[] | null>(null);
   // Lowercase set of every word the user has cached locally — drives
@@ -656,7 +655,8 @@ export function NotebookPage() {
   const q = normalizeNotebookSearch(query);
   const found = items && q ? items.filter((i) => normalizeNotebookSearch(i.word).includes(q) || normalizeNotebookSearch(i.meaning || "").includes(q)) : items;
   const groups = found && found.length > 0 ? groupByLanguage(found) : [];
-  const availableLangs = groups.map(([language]) => language);
+  // The chooser lists every language of the notebook, also while a search narrows the words.
+  const allLangs = items && items.length > 0 ? groupByLanguage(items).map(([language]) => language) : [];
   const visibleGroups = langFilter ? groups.filter(([language]) => language === langFilter) : groups;
 
   return (
@@ -724,12 +724,6 @@ export function NotebookPage() {
       <main className="wb-notebook-main">
         <div className="wb-notebook-hero">
           <h1 className="wb-notebook-title"><GaditIcon name="notebook" size={48} className="wb-title-icon is-3d" />{pageTitle}</h1>
-          <p className="wb-notebook-sub">{pageSubtitle}</p>
-          {/* Smart practice (spaced repetition) lives at /practice; it had no
-              way in from the notebook (Gadi 2026-10-06). Full plans only. */}
-          {plan === "deep" && items && items.length > 0 && (
-            <Link href={href("/practice")} className="wb-notebook-practice">{v2(lang, "notebookPracticeNow")}</Link>
-          )}
         </div>
 
         {/* Free notebook (Gadi 2026-10-06): how full it is, and the plan
@@ -778,14 +772,48 @@ export function NotebookPage() {
           />
         )}
 
-        {/* The rank for grown ups (Gadi 2026-10-18, a full card 2026-10-19):
-            parents and Individual subscribers see their rank and the ladder here. */}
-        {items && items.length > 0 && user && familyRole !== "kid" && (
-          <AdultRankLine
-            addedAtDates={items.map((i) => i.addedAt).filter(Boolean)}
-            lang={lang}
-            dir={dir}
-          />
+        {/* The top of the notebook, one column of one width (Gadi 2026-11-30: the rank
+            first, the search under it, the languages in a chooser, nothing else):
+            the grown-up's rank, then search + language, then the way to smart practice. */}
+        {items && items.length > 0 && (
+          <div className="wb-nb-top">
+            {user && familyRole !== "kid" && (
+              <AdultRankLine
+                addedAtDates={items.map((i) => i.addedAt).filter(Boolean)}
+                lang={lang}
+                dir={dir}
+              />
+            )}
+            <div className="wb-nb-top-row">
+              <div className="wb-subj-search">
+                <svg className="wb-subj-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.5-3.5" />
+                </svg>
+                <input type="search" dir="auto" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={notebookSearchLabel(lang)} aria-label={notebookSearchLabel(lang)} enterKeyHint="search" />
+                {query && (
+                  <button type="button" className="wb-subj-search-clear" onClick={() => setQuery("")} aria-label={allLabel}>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+                      <path d="M6 6l12 12M18 6L6 18" />
+                    </svg>
+                  </button>
+                )}
+              </div>
+              {/* The languages in a chooser, "all" by default; only when there is more than one. */}
+              {allLangs.length > 1 && (
+                <select className="wb-nb-lang" value={langFilter} onChange={(e) => setLangFilter(e.target.value)} aria-label={allLabel}>
+                  <option value="">{allLabel}</option>
+                  {allLangs.map((language) => (
+                    <option key={language} value={language}>{wordLangLabel(language, lang)}</option>
+                  ))}
+                </select>
+              )}
+            </div>
+            {/* Smart practice (spaced repetition) lives at /practice (Gadi 2026-10-06). Full plans only. */}
+            {plan === "deep" && (
+              <Link href={href("/practice")} className="wb-notebook-practice">{v2(lang, "notebookPracticeNow")}</Link>
+            )}
+          </div>
         )}
 
         {/* Family leaderboard (Gadi 2026-10-17): a kid (or a paired second
@@ -804,48 +832,6 @@ export function NotebookPage() {
           <Link href={href("/homework?v=dict")} className="wb-dict-again" style={{ display: "inline-flex", alignItems: "center", gap: 6, margin: "4px 0 14px", fontWeight: 700 }}>
             {ml("myPractices", lang)} ({dictSets.length}) →
           </Link>
-        )}
-
-        {items && items.length > 0 && (
-          <div className="wb-subj-search">
-            <svg className="wb-subj-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="7" />
-              <path d="M20 20l-3.5-3.5" />
-            </svg>
-            <input type="search" dir="auto" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={notebookSearchLabel(lang)} aria-label={notebookSearchLabel(lang)} enterKeyHint="search" />
-            {query && (
-              <button type="button" className="wb-subj-search-clear" onClick={() => setQuery("")} aria-label={allLabel}>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
-                  <path d="M6 6l12 12M18 6L6 18" />
-                </svg>
-              </button>
-            )}
-          </div>
-        )}
-
-        {/* Language filter — only when there's more than one language to pick. */}
-        {availableLangs.length > 1 && (
-          <div className="wb-nb-filter" role="group">
-            <button
-              type="button"
-              className="wb-nb-filter-chip"
-              aria-pressed={langFilter === ""}
-              onClick={() => setLangFilter("")}
-            >
-              {allLabel}
-            </button>
-            {availableLangs.map((language) => (
-              <button
-                key={language}
-                type="button"
-                className="wb-nb-filter-chip"
-                aria-pressed={langFilter === language}
-                onClick={() => setLangFilter(language)}
-              >
-                {wordLangLabel(language, lang)}
-              </button>
-            ))}
-          </div>
         )}
 
         {items && items.length > 0 && (
