@@ -12519,6 +12519,16 @@ html[data-theme="dark"] .wordbook .wb-word-sentence-input::placeholder { color: 
 /* "+" under the idioms: three more at a time, up to nine (2026-11-05). */
 .wordbook .wb-idioms-card .wb-idioms-more { padding-top: 12px; }
 
+/* "More definitions": the word opens on its most common definitions, this button shows the rest (2026-11-30). */
+.wordbook .wb-meanings-more {
+  align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 8px 20px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--teal-deep, #0B8A8A); background: transparent;
+  font: inherit; font-size: 15px; font-weight: 700; color: var(--teal-deep, #0B8A8A);
+}
+.wordbook .wb-meanings-more:hover { background: color-mix(in srgb, var(--teal-deep, #0B8A8A) 10%, transparent); }
+
 /* "Osher's idea": a game a child invented carries the name (2026-11-12). Fixed colours, it sits on every theme and on covers. */
 .wordbook .wb-play-card { position: relative; }
 .wordbook .wb-play-card .wb-play-card-text .wb-play-card-by { position: absolute; top: 8px; inset-inline-start: 8px; margin: 0; padding: 1px 9px; border-radius: 999px; background: #fff3c4e6; color: #5b3a00 !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.6 !important; white-space: nowrap; box-shadow: 0 1px 4px #0003; display: block !important; -webkit-line-clamp: none; }

@@ -77,6 +77,7 @@ import {
   type WordResult,
   type Plan,
 } from "@/components/design/result";
+import { MEANINGS_FIRST_KIDS } from "@/lib/meanings-more-i18n";
 
 // ─── Anonymous search counter ──────────────────────────────────
 // Local-only mirror of the server-side IP quota. Pure UX hint —
@@ -1747,23 +1748,31 @@ export function WordClient({
   // the quota check). Stops early if a call fails (e.g. the monthly image
   // quota) so we never hammer the API. Non-basic only (a Family kid is on
   // "deep"). Classroom has its own single-image effect above.
-  const kidsGenWordRef = useRef<string>("");
+  // Pictures are drawn for the definitions on screen: the first ones, and the
+  // rest only when the child opens them (2026-11-30).
+  const kidsGenRef = useRef<{ word: string; upto: number }>({ word: "", upto: 0 });
+  const [meaningsOpenFor, setMeaningsOpenFor] = useState<string | null>(null);
   useEffect(() => {
     // Complete result only — mid-stream result.word is a partial prefix,
     // so without this we'd generate images for ח, חפ, חפץ.
     if (loading || !kidsMode || classroomMode || (present && setId) || !result?.word || !user || plan === "basic") return;
-    if (kidsGenWordRef.current === result.word) return;
-    kidsGenWordRef.current = result.word;
     const meanings = result.meanings ?? [];
     const w = result.word;
+    const fresh = kidsGenRef.current.word !== w;
+    const from = fresh ? 0 : kidsGenRef.current.upto;
+    const want = meaningsOpenFor === w ? meanings.length : Math.min(meanings.length, MEANINGS_FIRST_KIDS);
+    if (from >= want) return;
+    kidsGenRef.current = { word: w, upto: want };
     const authedUser = user; // narrowed non-null above; keep it for the nested workers
-    let cancelled = false;
-    // Fresh word: clear any stale pictures and mark every meaning as
+    // A run ends when another word took over, not when the rest of this
+    // word's definitions were opened (the first pictures are still on the way).
+    const gone = () => kidsGenRef.current.word !== w;
+    // Fresh word: clear any stale pictures. Mark the meanings of this run as
     // "generating" so each card shows a skeleton until its image lands.
-    setKidsImages({});
-    setKidsImgLoading(() => {
-      const m: Record<number, boolean> = {};
-      for (let i = 0; i < meanings.length; i++) m[i] = true;
+    if (fresh) setKidsImages({});
+    setKidsImgLoading((prev) => {
+      const m: Record<number, boolean> = fresh ? {} : { ...prev };
+      for (let i = from; i < want; i++) m[i] = true;
       return m;
     });
     (async () => {
@@ -1773,12 +1782,12 @@ export function WordClient({
       // cache keys). Cap concurrency so we don't trip the image-API rate limit.
       // Gadi 2026-09-23. On a quota (429) we stop starting new ones.
       const CONCURRENCY = 3;
-      let nextIndex = 0;
+      let nextIndex = from;
       let stop = false;
       async function worker() {
-        while (!cancelled && !stop) {
+        while (!gone() && !stop) {
           const i = nextIndex++;
-          if (i >= meanings.length) return;
+          if (i >= want) return;
           try {
             const idToken = await authedUser.getIdToken();
             const res = await fetch("/api/generate-image", {
@@ -1794,26 +1803,25 @@ export function WordClient({
             });
             if (!res.ok) {
               if (res.status === 429) stop = true; // monthly image quota — stop starting new ones
-              if (!cancelled) setKidsImgLoading((prev) => ({ ...prev, [i]: false }));
+              if (!gone()) setKidsImgLoading((prev) => ({ ...prev, [i]: false }));
               continue;
             }
             const data = (await res.json()) as { url?: string };
-            if (cancelled) return;
+            if (gone()) return;
             if (data.url) setKidsImages((prev) => ({ ...prev, [i]: data.url as string }));
             setKidsImgLoading((prev) => ({ ...prev, [i]: false }));
           } catch {
-            if (!cancelled) setKidsImgLoading((prev) => ({ ...prev, [i]: false }));
+            if (!gone()) setKidsImgLoading((prev) => ({ ...prev, [i]: false }));
             // network hiccup on one image — keep the others going
           }
         }
       }
       await Promise.all(
-        Array.from({ length: Math.min(CONCURRENCY, meanings.length) }, () => worker()),
+        Array.from({ length: Math.min(CONCURRENCY, want - from) }, () => worker()),
       );
     })();
-    return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [kidsMode, classroomMode, result?.word, user, plan, loading]);
+  }, [kidsMode, classroomMode, result?.word, user, plan, loading, meaningsOpenFor]);
 
   // Auto-save every looked-up word to the notebook, silently, once per word.
   // Kids never have to tap "Save" (and the parent dashboard captures what
@@ -2659,6 +2667,7 @@ export function WordClient({
             meaningImagesLoading={meaningImgLoading}
             kidsImages={kidsImages}
             kidsImagesLoading={kidsImgLoading}
+            onShowAllMeanings={() => setMeaningsOpenFor(result?.word ?? null)}
             isSaved={isSaved}
             notebookFull={notebookFull}
             onShare={handleShare}

@@ -52,6 +52,7 @@ import { ImageLightbox } from "@/components/design/ImageLightbox";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { simpleWordsLabel, useSimpleWords } from "@/lib/use-simple-words";
 import { idiomsMoreLabel } from "@/lib/idioms-more-i18n";
+import { meaningsMoreLabel, MEANINGS_FIRST, MEANINGS_FIRST_KIDS } from "@/lib/meanings-more-i18n";
 import { formatPos } from "@/lib/format-pos";
 
 // ─── Types matching the live /api/define schema ────────────────
@@ -1034,11 +1035,14 @@ export function MeaningsBlock({
   kidsImages,
   kidsImagesLoading,
   streaming = false,
+  onShowAll,
 }: {
   meanings: Meaning[];
   word?: string;
   plan?: Plan;
   streaming?: boolean;
+  /** The reader asked for the definitions past the first ones. */
+  onShowAll?: () => void;
   classroomInSession?: boolean;
   imageUrl?: string;
   imageGenerating?: boolean;
@@ -1057,7 +1061,12 @@ export function MeaningsBlock({
   const { lang } = useLang();
   const [kidsOn] = useKidsMode();
   const [simpleOn, setSimpleOn] = useSimpleWords();
+  // The most common definitions first (the engine orders them so): three at
+  // most, two in Kids Mode, and a button for the rest (Gadi 2026-11-30).
+  const [openFor, setOpenFor] = useState<string | null>(null);
   if (!meanings || meanings.length === 0) return null;
+  const first = kidsOn ? MEANINGS_FIRST_KIDS : MEANINGS_FIRST;
+  const shown = openFor === word ? meanings.length : first;
   // "In simple words" right by the definitions (Gadi 2026-11-05), for paid
   // plans; hidden while Kids Mode is on (it already shows the simple text).
   const canSimple = (plan === "clear" || plan === "deep") && !kidsOn && meanings.some((m) => m.kidsExplanation?.explanation?.trim());
@@ -1079,9 +1088,11 @@ export function MeaningsBlock({
         )}
       </div>
       <div className="wb-meanings-stack">
+        {/* Every definition is in the page; the ones past the first are hidden
+            until the button is pressed (a crawler reads them all). */}
         {meanings.map((m, i) => (
+          <div className="wb-meaning-slot" key={i} hidden={i >= shown}>
           <MeaningEntry
-            key={i}
             n={i + 1}
             meaning={m}
             word={word}
@@ -1097,7 +1108,14 @@ export function MeaningsBlock({
             onAction={onAction}
             onReport={onReport}
           />
+          </div>
         ))}
+        {!streaming && meanings.length > shown && (
+          <button type="button" className="wb-meanings-more" onClick={() => { setOpenFor(word); onShowAll?.(); }}>
+            <span aria-hidden="true">+</span>
+            <span>{meaningsMoreLabel(lang)} ({meanings.length - shown})</span>
+          </button>
+        )}
       </div>
     </div>
   );
@@ -1518,6 +1536,7 @@ export function ResultView({
   onReport,
   kidsImages,
   kidsImagesLoading,
+  onShowAllMeanings,
   showNiqqud = false,
   niqqudOn = false,
   onToggleNiqqud,
@@ -1554,6 +1573,8 @@ export function ResultView({
   kidsImages?: Record<number, string>;
   /** Kids Mode: which meaning indexes are still generating a picture. */
   kidsImagesLoading?: Record<number, boolean>;
+  /** The reader opened the definitions past the first ones. */
+  onShowAllMeanings?: () => void;
   /** Niqqud toggle beside the word's speaker (Hebrew word + signed-in). */
   showNiqqud?: boolean;
   niqqudOn?: boolean;
@@ -1672,6 +1693,7 @@ export function ResultView({
         onReport={onReport}
         kidsImages={kidsImages}
         kidsImagesLoading={kidsImagesLoading}
+        onShowAll={onShowAllMeanings}
       />
 
       {allMeaningsHref && !streaming && (
