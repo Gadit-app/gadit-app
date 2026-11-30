@@ -790,7 +790,7 @@ export function NotebookPage() {
                   <circle cx="11" cy="11" r="7" />
                   <path d="M20 20l-3.5-3.5" />
                 </svg>
-                <input type="search" dir="auto" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={notebookSearchLabel(lang)} aria-label={notebookSearchLabel(lang)} enterKeyHint="search" />
+                <input type="search" dir={dir} value={query} onChange={(e) => setQuery(e.target.value)} placeholder={notebookSearchLabel(lang)} aria-label={notebookSearchLabel(lang)} enterKeyHint="search" />
                 {query && (
                   <button type="button" className="wb-subj-search-clear" onClick={() => setQuery("")} aria-label={allLabel}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">

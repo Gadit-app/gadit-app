@@ -3940,14 +3940,18 @@ html[data-theme="dark"] .wordbook .wb-verb-stamp-pos {
 .wordbook .wb-nb-top { max-width: 520px; margin: 0 auto 26px; display: flex; flex-direction: column; gap: 10px; }
 .wordbook .wb-nb-top-row { display: flex; gap: 8px; align-items: stretch; }
 .wordbook .wb-nb-top .wb-subj-search { flex: 1 1 auto; min-width: 0; max-width: none; margin: 0; }
+/* One typeface, one size (16px) and one text colour in the whole block; the small line of the rank is the only smaller text. */
+.wordbook .wb-nb-top, .wordbook .wb-nb-top button, .wordbook .wb-nb-top input, .wordbook .wb-nb-top select, .wordbook .wb-nb-top a { font-family: var(--wb-he); }
+.wordbook .wb-nb-top .wb-subj-search input { font-size: 16px; font-weight: 400; }
 .wordbook .wb-nb-lang {
   flex: 0 1 auto; min-width: 0; max-width: 42%; padding: 0 12px; border-radius: 14px; cursor: pointer;
   border: 1px solid var(--hairline, var(--rule, #E2E5EA)); background: var(--card, var(--surface, #fff));
-  font: inherit; font-size: 15px; font-weight: 600; color: var(--ink, #0B1220);
+  font-size: 16px; font-weight: 400; color: var(--ink, #0B1220);
 }
 .wordbook .wb-nb-top .wb-notebook-practice {
-  align-self: center; margin-top: 2px; padding: 8px 20px; background: transparent; box-shadow: none;
-  border: 1.5px solid #0F6F6C; color: #0F6F6C; font-size: 14.5px;
+  align-self: stretch; margin-top: 0; padding: 12px 14px; border-radius: 14px; text-align: center; box-shadow: none;
+  border: 1px solid var(--hairline, var(--rule, #E2E5EA)); background: var(--card, var(--surface, #fff));
+  color: var(--ink, #0B1220); font-size: 16px; font-weight: 400;
 }
 .wordbook .wb-notebook-title {
   font-family: var(--wb-he);
