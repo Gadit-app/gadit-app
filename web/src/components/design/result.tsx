@@ -1063,9 +1063,11 @@ export function MeaningsBlock({
   const [simpleOn, setSimpleOn] = useSimpleWords();
   // The most common definitions first (the engine orders them so): three at
   // most, two in Kids Mode, and a button for the rest (Gadi 2026-11-30).
+  // Every child gets two: Kids Mode, and a child's profile with Kids Mode off.
   const [openFor, setOpenFor] = useState<string | null>(null);
+  const { familyRole } = useAuth();
   if (!meanings || meanings.length === 0) return null;
-  const first = kidsOn ? MEANINGS_FIRST_KIDS : MEANINGS_FIRST;
+  const first = kidsOn || familyRole === "kid" ? MEANINGS_FIRST_KIDS : MEANINGS_FIRST;
   const shown = openFor === word ? meanings.length : first;
   // "In simple words" right by the definitions (Gadi 2026-11-05), for paid
   // plans; hidden while Kids Mode is on (it already shows the simple text).
@@ -1122,6 +1124,8 @@ export function MeaningsBlock({
 }
 
 const IDIOMS_STEP = 3;
+// A child sees two idioms first and two more with each "+" (Gadi 2026-11-30).
+const IDIOMS_STEP_KIDS = 2;
 const IDIOMS_MAX = 9;
 
 // ─── IdiomsSection — collects per-meaning + general idioms ──────
@@ -1152,7 +1156,7 @@ export function IdiomsSection({
   const [kidsModeOn] = useKidsMode();
   const [simpleOn] = useSimpleWords();
   const kidsOn = kidsModeOn || simpleOn;
-  const { user } = useAuth();
+  const { user, familyRole } = useAuth();
 
   // Idioms embedded in the define result — instant, but the big-prompt model
   // returns them unreliably (often sparse or empty). De-duped by phrase.
@@ -1204,8 +1208,9 @@ export function IdiomsSection({
   // Show the three most common first; "+" adds three more, up to nine
   // (Gadi 2026-11-05: like the examples, never a long list at once). The
   // dedicated set arrives ranked, most common first.
-  const [shownFor, setShownFor] = useState<{ word: string; n: number }>({ word, n: IDIOMS_STEP });
-  const shown = shownFor.word === word ? shownFor.n : IDIOMS_STEP;
+  const step = kidsModeOn || familyRole === "kid" ? IDIOMS_STEP_KIDS : IDIOMS_STEP;
+  const [shownFor, setShownFor] = useState<{ word: string; n: number } | null>(null);
+  const shown = shownFor && shownFor.word === word ? shownFor.n : step;
 
   // Prefer the dedicated set when it arrives non-empty; otherwise define's.
   const full = (fetched && fetched.length > 0 ? fetched : defineIdioms).slice(0, IDIOMS_MAX);
@@ -1269,7 +1274,7 @@ export function IdiomsSection({
         })}
         {full.length > shown && (
           <div className="wb-idioms-more">
-            <button type="button" className="wb-mlink" onClick={() => setShownFor({ word, n: shown + IDIOMS_STEP })}>
+            <button type="button" className="wb-mlink" onClick={() => setShownFor({ word, n: shown + step })}>
               <span aria-hidden="true">+</span>
               <span>{idiomsMoreLabel(lang)}</span>
             </button>

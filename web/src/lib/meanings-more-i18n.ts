@@ -1,7 +1,8 @@
 /**
  * The button under the first definitions (Gadi 2026-11-30, after Romi's note
  * that a word opens with too much): the page shows the most common
- * definitions, three at most and two in Kids Mode, and this button shows the
+ * definitions, three at most and two for a child (Kids Mode or a child's
+ * profile), and this button shows the
  * rest. Every UI language, with each language's own word for a definition.
  */
 export const MEANINGS_FIRST = 3;
