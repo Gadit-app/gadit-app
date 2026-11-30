@@ -15,6 +15,7 @@ import { ToolKidsToggle } from "@/components/design/ToolKidsToggle";
 import { wordLangLabel } from "@/components/design/result";
 import { planCopy, FREE_NOTEBOOK_MAX } from "@/lib/plan-copy";
 import { useEffect, useRef, useState } from "react";
+import { notebookSearchLabel, normalizeNotebookSearch } from "@/lib/notebook-search-i18n";
 import { LANGUAGES, langNameIn } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
@@ -650,7 +651,11 @@ export function NotebookPage() {
   // Language filter (Gadi 2026-09-19): when a kid has words in several
   // languages, let them narrow to one. "" = show all.
   const [langFilter, setLangFilter] = useState<string>("");
-  const groups = items && items.length > 0 ? groupByLanguage(items) : [];
+  // Search inside the notebook: by the word or by its meaning.
+  const [query, setQuery] = useState("");
+  const q = normalizeNotebookSearch(query);
+  const found = items && q ? items.filter((i) => normalizeNotebookSearch(i.word).includes(q) || normalizeNotebookSearch(i.meaning || "").includes(q)) : items;
+  const groups = found && found.length > 0 ? groupByLanguage(found) : [];
   const availableLangs = groups.map(([language]) => language);
   const visibleGroups = langFilter ? groups.filter(([language]) => language === langFilter) : groups;
 
@@ -799,6 +804,23 @@ export function NotebookPage() {
           <Link href={href("/homework?v=dict")} className="wb-dict-again" style={{ display: "inline-flex", alignItems: "center", gap: 6, margin: "4px 0 14px", fontWeight: 700 }}>
             {ml("myPractices", lang)} ({dictSets.length}) →
           </Link>
+        )}
+
+        {items && items.length > 0 && (
+          <div className="wb-subj-search">
+            <svg className="wb-subj-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            <input type="search" dir="auto" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={notebookSearchLabel(lang)} aria-label={notebookSearchLabel(lang)} enterKeyHint="search" />
+            {query && (
+              <button type="button" className="wb-subj-search-clear" onClick={() => setQuery("")} aria-label={allLabel}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+                  <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+              </button>
+            )}
+          </div>
         )}
 
         {/* Language filter — only when there's more than one language to pick. */}
