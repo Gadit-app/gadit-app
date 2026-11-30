@@ -3940,7 +3940,7 @@ html[data-theme="dark"] .wordbook .wb-verb-stamp-pos {
 /* As wide as the words under it. */
 .wordbook .wb-nb-top { margin: 0 0 26px; display: flex; flex-direction: column; gap: 10px; }
 .wordbook .wb-nb-top-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
-@media (max-width: 640px) { .wordbook .wb-adult-rank-bar { display: none; } .wordbook .wb-adult-rank { flex-wrap: wrap; row-gap: 0 !important; } }
+@media (max-width: 640px) { .wordbook .wb-adult-rank-bar { display: none; } .wordbook .wb-adult-rank > span:nth-of-type(2) { flex: 1 1 0; min-width: 0; } }
 .wordbook .wb-nb-top .wb-subj-search { flex: 1 1 180px; width: auto; min-width: 0; max-width: none; margin: 0; }
 /* One typeface, one size (16px) and one text colour in the whole block; the small line of the rank is the only smaller text. */
 .wordbook .wb-nb-top, .wordbook .wb-nb-top button, .wordbook .wb-nb-top input, .wordbook .wb-nb-top select, .wordbook .wb-nb-top a { font-family: var(--wb-he); }
