@@ -190,6 +190,8 @@ export async function GET(req: NextRequest) {
     signupToPaid: pct(signupPaying.size, signupsMonth),
   };
 
+  const attention = buildAttentionLists(rev, look);
+
   return NextResponse.json({
     generatedAt: new Date(now).toISOString(),
     users: {
@@ -241,7 +243,8 @@ export async function GET(req: NextRequest) {
       paymentProblemCount: rev.atRisk.length,
       pastDueCount: rev.pastDueCount,
       scheduledCancelCount: rev.scheduledCancelCount,
-      endedThisWeekCount: rev.endedThisWeekCount,
+      // The chip counts the list under it (a customer who came back is not in it).
+      endedThisWeekCount: attention.ended.length,
       unmappedPriceCount: rev.unmappedPriceCount,
       unmappedPriceIds: rev.unmappedPriceIds,
       atRisk: rev.atRisk.map((s) => ({
@@ -252,7 +255,7 @@ export async function GET(req: NextRequest) {
         status: s.status,
       })),
       // Who is behind each chip (opened inline on the Overview).
-      lists: { ...buildAttentionLists(rev, look), appUpgrade: await buildAppUpgradeList(getAdminDb()).catch(() => []) },
+      lists: { ...attention, appUpgrade: await buildAppUpgradeList(getAdminDb()).catch(() => []) },
     },
     businessTz: rev.businessTz,
     activity: {

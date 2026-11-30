@@ -71,6 +71,10 @@ export function buildAttentionLists(
   rev: Pick<StripeRevenue, "active" | "atRisk" | "recentlyCanceled" | "cardlessTrials">,
   look: UserLookup,
 ): Record<Exclude<AttentionKind, "appUpgrade">, AttentionPerson[]> {
+  // A customer who ended and came back (a new subscription is running) needs no
+  // care: 2026-11-30, a subscriber whose card failed was signed up again on
+  // another card and still sat under "ended this week".
+  const back = new Set(rev.active.map((s) => s.stripeCustomerId).filter(Boolean));
   return {
     // past_due / unpaid / incomplete: the charge that failed opened the
     // current period, so that is the date; the period end is when access stops.
@@ -82,7 +86,7 @@ export function buildAttentionLists(
       .sort(byDateAsc),
     // Ended in the last 7 days (real churn, not a lapsed trial).
     ended: rev.recentlyCanceled
-      .filter((s) => s.endedThisWeek)
+      .filter((s) => s.endedThisWeek && !(s.stripeCustomerId && back.has(s.stripeCustomerId)))
       .map((s) => person(s, look, s.endedAt ?? s.canceledAt, s.canceledAt !== s.endedAt ? s.canceledAt : null))
       .sort(byDateDesc),
     // Paying on a price the MRR engine could not value.
