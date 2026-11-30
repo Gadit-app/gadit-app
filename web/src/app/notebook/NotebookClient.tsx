@@ -808,11 +808,11 @@ export function NotebookPage() {
                   ))}
                 </select>
               )}
+              {/* Smart practice (spaced repetition) lives at /practice (Gadi 2026-10-06). Full plans only. */}
+              {plan === "deep" && (
+                <Link href={href("/practice")} className="wb-notebook-practice">{v2(lang, "notebookPracticeNow")}</Link>
+              )}
             </div>
-            {/* Smart practice (spaced repetition) lives at /practice (Gadi 2026-10-06). Full plans only. */}
-            {plan === "deep" && (
-              <Link href={href("/practice")} className="wb-notebook-practice">{v2(lang, "notebookPracticeNow")}</Link>
-            )}
           </div>
         )}
 

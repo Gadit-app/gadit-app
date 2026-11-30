@@ -395,22 +395,18 @@ export function AdultRankLine({
         style={{
           display: "flex", alignItems: "center", gap: 12, width: "100%", margin: 0,
           // One quiet card, the same frame as the search field under it; the bar is the only colour (Gadi 2026-11-30).
-          padding: "9px 14px", borderRadius: 14, border: "1px solid var(--hairline, var(--rule, #E2E5EA))",
+          // One line, as tall as the search field: the rank's name, how far the next one is, the bar.
+          minHeight: 53, padding: "6px 14px", borderRadius: 14, border: "1px solid var(--hairline, var(--rule, #E2E5EA))",
           background: "var(--card, var(--surface, #fff))",
           cursor: "pointer", font: "inherit", fontSize: 16, color: "var(--ink, #0B1220)",
           textAlign: dir === "rtl" ? "right" : "left",
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={rankIconSrc(g.rank.key)} alt="" width={46} height={46} style={{ width: 46, height: 46, flexShrink: 0, objectFit: "contain" }} />
-        <div style={{ minWidth: 0, flex: 1, display: "grid", gap: 3 }}>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 8, flexWrap: "wrap" }}>
-            <span style={{ fontWeight: 400, color: "var(--ink-muted, #6B7280)" }}>{c.rankTitle}</span>
-            <span style={{ fontWeight: 600, lineHeight: 1.2 }}>{rankLabel(g.rank.key, lang)}</span>
-          </div>
-          <Bar pct={Math.round(g.rank.progress * 100)} color={PURPLE} />
-          <div style={{ fontSize: 14, fontWeight: 400, color: "var(--ink-muted, #6B7280)" }}>{g.rank.next === null ? c.topRank : c.toNext(toNext)}</div>
-        </div>
+        <img src={rankIconSrc(g.rank.key)} alt="" width={36} height={36} style={{ width: 36, height: 36, flexShrink: 0, objectFit: "contain" }} />
+        <span aria-label={c.rankTitle} style={{ fontWeight: 600, lineHeight: 1.25 }}>{rankLabel(g.rank.key, lang)}</span>
+        <span style={{ fontWeight: 400, lineHeight: 1.25, color: "var(--ink-muted, #6B7280)" }}>{g.rank.next === null ? c.topRank : c.toNext(toNext)}</span>
+        <span className="wb-adult-rank-bar" style={{ flex: 1, minWidth: 0 }}><Bar pct={Math.round(g.rank.progress * 100)} color={PURPLE} /></span>
         <span aria-hidden="true" style={{ fontSize: 20, color: "var(--ink-faint, #9CA3AF)", flexShrink: 0 }}>{dir === "rtl" ? "‹" : "›"}</span>
       </button>
       {open && (

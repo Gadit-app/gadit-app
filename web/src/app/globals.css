@@ -3937,8 +3937,10 @@ html[data-theme="dark"] .wordbook .wb-verb-stamp-pos {
 }
 .wordbook .wb-notebook-hero { text-align: center; margin-bottom: 16px; }
 /* The top of the notebook: the rank, the search with the language chooser, and the practice link, one column of one width (2026-11-30). */
-.wordbook .wb-nb-top { max-width: 520px; margin: 0 auto 26px; display: flex; flex-direction: column; gap: 10px; }
-.wordbook .wb-nb-top-row { display: flex; gap: 8px; align-items: stretch; }
+/* As wide as the words under it. */
+.wordbook .wb-nb-top { margin: 0 0 26px; display: flex; flex-direction: column; gap: 10px; }
+.wordbook .wb-nb-top-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+@media (max-width: 640px) { .wordbook .wb-adult-rank-bar { display: none; } .wordbook .wb-adult-rank { flex-wrap: wrap; row-gap: 0 !important; } }
 .wordbook .wb-nb-top .wb-subj-search { flex: 1 1 auto; min-width: 0; max-width: none; margin: 0; }
 /* One typeface, one size (16px) and one text colour in the whole block; the small line of the rank is the only smaller text. */
 .wordbook .wb-nb-top, .wordbook .wb-nb-top button, .wordbook .wb-nb-top input, .wordbook .wb-nb-top select, .wordbook .wb-nb-top a { font-family: var(--wb-he); }
@@ -3948,11 +3950,12 @@ html[data-theme="dark"] .wordbook .wb-verb-stamp-pos {
   border: 1px solid var(--hairline, var(--rule, #E2E5EA)); background: var(--card, var(--surface, #fff));
   font-size: 16px; font-weight: 400; color: var(--ink, #0B1220);
 }
+/* The one button of the block, so the one filled shape (Gadi 2026-11-30: "a colour, so people see it is a button"). */
 .wordbook .wb-nb-top .wb-notebook-practice {
-  align-self: stretch; margin-top: 0; padding: 12px 14px; border-radius: 14px; text-align: center; box-shadow: none;
-  border: 1px solid var(--hairline, var(--rule, #E2E5EA)); background: var(--card, var(--surface, #fff));
-  color: var(--ink, #0B1220); font-size: 16px; font-weight: 400;
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; margin-top: 0; padding: 0 22px; min-height: 53px;
+  border-radius: 14px; box-shadow: none; border: 0; background: #0F6F6C; color: #fff; font-size: 16px; font-weight: 500;
 }
+@media (max-width: 640px) { .wordbook .wb-nb-top .wb-notebook-practice { flex: 1 0 100%; } }
 .wordbook .wb-notebook-title {
   font-family: var(--wb-he);
   font-size: 32px;
