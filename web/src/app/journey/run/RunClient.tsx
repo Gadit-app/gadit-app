@@ -141,6 +141,63 @@ const TOPIC_JOINED: Record<string, string> = {
   ar: "كلمات هذا الموضوع تنتظركم في الطريق إلى القلعة. هناك نجمع عليها النجوم",
 };
 
+/** Going on after today's words: the button, the two labels, the two empty choices, the two age groups. */
+const TOPIC_PICK: Record<"he" | "en" | "de" | "ar", [string, string, string, string, string]> = {
+  he: ["המשך במבצר עם מילים לפי נושא", "בוחרים מקצוע", "בוחרים נושא", "צעירים", "בוגרים"],
+  en: ["Go on with a fortress of words by topic", "Pick a subject", "Pick a topic", "Younger", "Older"],
+  de: ["Weiter mit einer Festung zu Wörtern nach Thema", "Fach wählen", "Thema wählen", "Jüngere", "Ältere"],
+  ar: ["نواصل في قلعة بكلمات حسب الموضوع", "نختار مادة", "نختار موضوعًا", "الصغار", "الكبار"],
+};
+type SubjectCard = { key: string; age: string; name: string; topics: Array<{ id: string; title: string }> };
+
+/**
+ * When today's own words are all free: a fortress on the words of a school
+ * topic. The catalog is the one of /subjects (paying plans); where it is not
+ * offered the button is simply not shown.
+ */
+function TopicPick({ user, lang }: { user: { getIdToken: () => Promise<string> }; lang: string }) {
+  const sl = subjectsLangFor(lang);
+  const [cat, setCat] = useState<SubjectCard[]>([]);
+  const [open, setOpen] = useState(false);
+  const [subj, setSubj] = useState("");
+  useEffect(() => {
+    if (!sl) return;
+    let alive = true;
+    void (async () => {
+      try {
+        const r = await fetch(`/api/subjects?lang=${sl}`, { headers: { Authorization: `Bearer ${await user.getIdToken()}` } });
+        if (!r.ok) return;
+        const d = (await r.json()) as { subjects?: SubjectCard[] };
+        if (alive && Array.isArray(d.subjects)) setCat(d.subjects.filter((x) => x.topics?.length));
+      } catch { /* the button is not shown */ }
+    })();
+    return () => { alive = false; };
+  }, [sl, user]);
+  if (!sl || cat.length === 0) return null;
+  const t = TOPIC_PICK[sl];
+  if (!open) return <button type="button" className="jrn-btn run-go" onClick={() => { sfx.tap(); setOpen(true); }}>{t[0]}</button>;
+  return (
+    <div className="run-pick">
+      <b>{t[0]}</b>
+      <select value={subj} onChange={(e) => setSubj(e.target.value)} aria-label={t[1]}>
+        <option value="">{t[1]}</option>
+        {(["younger", "older"] as const).filter((age) => cat.some((x) => x.age === age)).map((age) => (
+          <optgroup key={age} label={t[age === "younger" ? 3 : 4]}>
+            {cat.filter((x) => x.age === age).map((x) => <option key={`${x.key}|${x.age}`} value={`${x.key}|${x.age}`}>{x.name}</option>)}
+          </optgroup>
+        ))}
+      </select>
+      {subj && (
+        // A full load, so the run starts clean on the topic's words.
+        <select value="" onChange={(e) => { if (e.target.value) window.location.assign(`/journey/run?topic=${encodeURIComponent(e.target.value)}`); }} aria-label={t[2]}>
+          <option value="">{t[2]}</option>
+          {(cat.find((x) => `${x.key}|${x.age}` === subj)?.topics ?? []).map((x) => <option key={x.id} value={x.id}>{x.title}</option>)}
+        </select>
+      )}
+    </div>
+  );
+}
+
 export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {
   // A topic run (Gadi 2026-11-29, words by topic) plays like the sample game:
   // its own words, and nothing of the journey is read or saved.
@@ -565,7 +622,9 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
               <>
                 {!introOn && <Monster kind={stage} sad />}
                 <p className="jrn-note">{data.cards.length < 3 ? c.fewWords : c.noneToday}</p>
-                <Link className="jrn-btn" href="/journey">{c.backIndex}</Link>
+                {/* The game never stops a child who wants to go on (Gadi 2026-12-01): a fortress on the words of a topic, as many as they like. */}
+                {!demo && realUser && <TopicPick user={realUser} lang={lang} />}
+                <Link className="jrn-btn is-ghost" href="/journey">{c.backIndex}</Link>
               </>
             )}
           </section>
@@ -654,6 +713,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
 const RUN_CSS = `
 .run-x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); inset-inline-end: 12px; z-index: 6; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(20,32,43,.72); color: #fff; font-size: 28px; font-weight: 700; line-height: 1; text-decoration: none; }
 .run-x:hover { background: rgba(20,32,43,.9); }
+.run-pick { display: grid; gap: 10px; width: 100%; max-width: 360px; justify-items: stretch; text-align: center; }
+.run-pick select { min-height: 48px; padding: 8px 12px; border: 2px solid var(--j-line); border-radius: 14px; background: #fff; color: var(--j-ink); font: inherit; font-size: 17px; font-weight: 600; }
 .run-after { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 .run-stage { position: fixed; inset: 0; background: #bfe8ff; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
 .run-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
