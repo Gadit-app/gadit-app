@@ -10,7 +10,8 @@
  */
 
 export type CheckItem = { id: string; he: string; en: string };
-export type CheckSection = { id: string; he: string; en: string; where: { he: string; en: string }; together?: boolean; items: CheckItem[]; link?: string };
+/** `how`: numbered steps shown above the checks, when a section needs explaining (Gadi 2026-12-01: how two testers start a duel). */
+export type CheckSection = { id: string; he: string; en: string; where: { he: string; en: string }; together?: boolean; items: CheckItem[]; link?: string; how?: { he: string[]; en: string[] } };
 
 /** The checks every game gets, around its own. */
 function game(id: string, he: string, en: string, where: { he: string; en: string }, own: [string, string][], together = false): CheckSection {
@@ -349,9 +350,27 @@ export const CHECKLIST: CheckSection[] = [
     ["השורש העתיק באמת נתן את המילה", "The old root really gave this word"],
   ]),
 
-  // Play with someone
+  // Play with someone. Each section opens with the steps (Gadi 2026-12-01).
   {
-    id: "duel-same", he: "שחקו עם מישהו: על אותו מכשיר", en: "Play with someone: Same device", where: DUEL, together: true,
+    id: "duel-same", he: "דו קרב: שניכם על אותו מכשיר", en: "Duel: Both of you on one device", where: DUEL, together: true,
+    how: {
+      he: [
+        "יושבים יחד מול מכשיר אחד",
+        "נכנסים למשחקים ולוחצים על הכרטיס 'שחקו עם מישהו'",
+        "לוחצים 'על אותו מכשיר'",
+        "בוחרים על אילו מילים משחקים: 'המילים מהמחברת', 'מילים באנגלית' או אחד המשחקים",
+        "בכל שאלה אחד עונה, ואז מעבירים את המכשיר לשני",
+        "יש 8 שאלות. מי שעונה נכון ומהר יותר מקבל יותר נקודות",
+      ],
+      en: [
+        "Sit together in front of one device",
+        "Open Games and press the card 'Play with someone'",
+        "Press 'On this device'",
+        "Pick the words to play on: 'Words from the notebook', 'English words' or one of the games",
+        "On every question one of you answers, then pass the device to the other",
+        "There are 8 questions. Whoever answers right and faster gets more points",
+      ],
+    },
     items: [
       { id: "duel-same.play", he: "שיחקנו דו קרב שלם על מחשב אחד", en: "We played a whole duel on one device" },
       { id: "duel-same.turns", he: "התורות עברו נכון בינינו", en: "The turns passed between us the right way" },
@@ -361,19 +380,105 @@ export const CHECKLIST: CheckSection[] = [
     ],
   },
   {
-    id: "duel-code", he: "שחקו עם מישהו: עם קוד הזמנה", en: "Play with someone: Invite code", where: DUEL, together: true,
+    id: "duel-code", he: "דו קרב: כל אחד במכשיר שלו, עם קוד", en: "Duel: Each on his own device, with a code", where: DUEL, together: true,
+    how: {
+      he: [
+        "כל אחד נכנס ל-Gadit במכשיר שלו, בפרופיל שלו",
+        "הראשון: משחקים, 'שחקו עם מישהו', ואז 'להזמין למשחק'",
+        "הראשון בוחר על אילו מילים משחקים, ומקבל קוד של 6 ספרות",
+        "הראשון אומר לשני את הקוד בקול (אפשר גם לשלוח את הקישור)",
+        "השני: משחקים, 'שחקו עם מישהו', ואז 'יש לי קוד'. מקליד את 6 הספרות ולוחץ 'הצטרפות'",
+        "המשחק מתחיל לבד כששניכם בפנים. שניכם רואים את אותה שאלה באותו זמן",
+        "בסוף אפשר ללחוץ 'עוד משחק'. המשחק החדש מתחיל רק אחרי שגם השני אישר",
+      ],
+      en: [
+        "Each of you opens Gadit on his own device, in his own profile",
+        "The first one: Games, 'Play with someone', then 'Invite someone'",
+        "The first one picks the words to play on, and gets a 6-digit code",
+        "The first one says the code out loud to the other (the link can be sent too)",
+        "The second one: Games, 'Play with someone', then 'I have a code'. Type the 6 digits and press Join",
+        "The game starts by itself once you are both in. You both see the same question at the same time",
+        "At the end you can press 'Play again'. The new game starts only after the other one agrees too",
+      ],
+    },
     items: [
       { id: "duel-code.join", he: "אחד יצר קוד והשני הצטרף ממכשיר אחר", en: "One of us made a code and the other joined from another device" },
       { id: "duel-code.sync", he: "שנינו ראינו את אותן שאלות", en: "We both saw the same questions" },
       { id: "duel-code.win", he: "בסוף שנינו ראינו את אותה תוצאה", en: "At the end we both saw the same result" },
+      { id: "duel-code.link", he: "ניסינו גם להצטרף דרך הקישור במקום להקליד קוד, וזה עבד", en: "We also tried joining through the link instead of typing the code, and it worked" },
+      { id: "duel-code.bad", he: "הקלדתי בכוונה קוד לא נכון, וכתוב שלא נמצא משחק עם הקוד הזה", en: "I typed a wrong code on purpose, and it says no game was found with that code" },
+      { id: "duel-code.again", he: "לחצנו 'עוד משחק', שנינו אישרנו, והתחיל משחק חדש", en: "We pressed 'Play again', both agreed, and a new game began" },
+      { id: "duel-code.table", he: "בטבלת הניצחונות המספרים של שנינו נכונים", en: "In the wins table the numbers of both of us are right" },
       { id: "duel-code.rate", he: "שלחתי דירוג ב-🧪", en: "I sent a rating with 🧪" },
     ],
   },
   {
-    id: "duel-online", he: "שחקו עם מישהו: מי שמחובר עכשיו", en: "Play with someone: Online now", where: DUEL, together: true,
+    id: "duel-game", he: "חדש! דו קרב בתוך כל משחק", en: "New! A duel inside every game", where: PLAY, together: true,
+    how: {
+      he: [
+        "פותחים משחק מהרשימה למטה ומשחקים סיבוב אחד עד הסוף",
+        "במסך הסיום לוחצים 'שחקו עם מישהו'",
+        "בוחרים 'על אותו מכשיר' (מעבירים את המכשיר בכל שאלה) או 'להזמין למשחק' (קוד למכשיר של השני)",
+        "הדו קרב משחק על השאלות של אותו משחק",
+        "אפשר גם מהכיוון השני: 'שחקו עם מישהו', בוחרים איך משחקים, ואז בוחרים משחק מתחת ל'או אחד המשחקים'",
+        "מסמנים כל משחק אחרי ששיחקתם בו דו קרב שלם",
+      ],
+      en: [
+        "Open a game from the list below and play one round to the end",
+        "On the end screen press 'Play with someone'",
+        "Pick 'On this device' (pass the device on every question) or 'Invite someone' (a code for the other one's device)",
+        "The duel plays on that game's own questions",
+        "It also works the other way: 'Play with someone', pick how to play, then pick a game under 'Or one of the games'",
+        "Tick each game after you played a whole duel in it",
+      ],
+    },
     items: [
-      { id: "duel-online.find", he: "מצאנו אחד את השני ברשימה", en: "We found each other in the list" },
-      { id: "duel-online.play", he: "שיחקנו עד הסוף בלי שהמשחק נתקע", en: "We played to the end without it getting stuck" },
+      { id: "duel-game.btn", he: "בסוף כל משחק ברשימה יש כפתור 'שחקו עם מישהו'", en: "At the end of every game in the list there is a 'Play with someone' button" },
+      { id: "duel-game.quiz", he: "דו קרב ב'חידון הגדרות'", en: "A duel in 'Definition quiz'" },
+      { id: "duel-game.truefalse", he: "דו קרב ב'נכון או לא?'", en: "A duel in 'True or false?'" },
+      { id: "duel-game.fillblank", he: "דו קרב ב'השלמת משפט'", en: "A duel in 'Fill the blank'" },
+      { id: "duel-game.flashcards", he: "דו קרב ב'כרטיסי מילים'", en: "A duel in 'Word cards'" },
+      { id: "duel-game.memory", he: "דו קרב ב'זיכרון'", en: "A duel in 'Memory'" },
+      { id: "duel-game.anagram", he: "דו קרב ב'ערבול אותיות'", en: "A duel in 'Letter scramble'" },
+      { id: "duel-game.twin", he: "דו קרב ב'מלכודת תאומים'", en: "A duel in 'Twin trap'" },
+      { id: "duel-game.time", he: "דו קרב ב'מסע בזמן'", en: "A duel in 'Time travel'" },
+      { id: "duel-game.passport", he: "דו קרב ב'דרכון מילים'", en: "A duel in 'Word passport'" },
+      { id: "duel-game.friends", he: "דו קרב ב'חברים מזויפים'", en: "A duel in 'False friends'" },
+      { id: "duel-game.root", he: "דו קרב ב'ציד שורשים'", en: "A duel in 'Root hunt'" },
+      { id: "duel-game.shade", he: "דו קרב ב'סולם עוצמה'", en: "A duel in 'Strength ladder'" },
+      { id: "duel-game.build", he: "דו קרב ב'בנה מילה'", en: "A duel in 'Build a word'" },
+      { id: "duel-game.idiom", he: "דו קרב ב'מפענח ניבים'", en: "A duel in 'Idiom decoder'" },
+      { id: "duel-game.lens", he: "דו קרב ב'עדשת משמעות'", en: "A duel in 'Meaning lens'" },
+      { id: "duel-game.artist", he: "דו קרב ב'אמן אטימולוגיה'", en: "A duel in 'Etymology artist'" },
+      { id: "duel-game.fit", he: "בכל דו קרב השאלות היו של המשחק שבחרנו, עם תשובה נכונה אחת", en: "In every duel the questions belonged to the game we picked, with one right answer" },
+      { id: "duel-game.rate", he: "שלחתי דירוג ב-🧪 ואמרתי באיזה משחק הדו קרב הכי כיף", en: "I sent a rating with 🧪 and said in which game the duel is the most fun" },
+    ],
+  },
+  {
+    id: "duel-online", he: "דו קרב: מישהו שמחובר עכשיו, ורובוט המילים", en: "Duel: Someone online now, and Word Bot", where: DUEL,
+    how: {
+      he: [
+        "את זה עושים לבד, לא אחד נגד השני: כאן היריב הוא תמיד מישהו ממשפחה אחרת",
+        "'מישהו שמחובר עכשיו' מופיע רק כש-Gadit בעברית, ורק אחרי שאבא או אמא הדליקו את זה בהגדרות המשפחה",
+        "לוחצים 'מישהו שמחובר עכשיו' ומחכים עד חצי דקה",
+        "אם אף אחד לא מחובר, משחקים נגד משחק מוקלט של שחקן אחר או נגד רובוט המילים",
+        "רואים רק כינוי ודמות מצוירת של היריב. אין שמות ואין צ'אט",
+        "'נגד רובוט המילים' עובד תמיד, בלי לחכות",
+      ],
+      en: [
+        "Do this one alone, not against each other: here the other player is always from another family",
+        "'Someone online now' shows only when Gadit is in Hebrew, and only after Dad or Mom turned it on in the family settings",
+        "Press 'Someone online now' and wait up to half a minute",
+        "If nobody is online, you play against a recorded game of another player or against Word Bot",
+        "You see only a nickname and a drawn figure of the other player. No names and no chat",
+        "'Against Word Bot' always works, with no waiting",
+      ],
+    },
+    items: [
+      { id: "duel-online.find", he: "לחצתי 'מישהו שמחובר עכשיו' וקיבלתי יריב תוך חצי דקה", en: "I pressed 'Someone online now' and got an opponent within half a minute" },
+      { id: "duel-online.play", he: "שיחקתי עד הסוף בלי שהמשחק נתקע", en: "I played to the end without it getting stuck" },
+      { id: "duel-online.safe", he: "ראיתי רק כינוי ודמות של היריב, בלי שם אמיתי ובלי תמונה", en: "I saw only the opponent's nickname and figure, no real name and no photo" },
+      { id: "duel-online.bot", he: "שיחקתי 'נגד רובוט המילים': הוא לפעמים טועה ואפשר לנצח אותו", en: "I played 'Against Word Bot': it is sometimes wrong and can be beaten" },
       { id: "duel-online.rate", he: "שלחתי דירוג ב-🧪", en: "I sent a rating with 🧪" },
     ],
   },
