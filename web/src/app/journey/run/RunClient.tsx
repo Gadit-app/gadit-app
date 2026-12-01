@@ -713,8 +713,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
 const RUN_CSS = `
 .run-x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); inset-inline-end: 12px; z-index: 6; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(20,32,43,.72); color: #fff; font-size: 28px; font-weight: 700; line-height: 1; text-decoration: none; }
 .run-x:hover { background: rgba(20,32,43,.9); }
-.run-pick { display: grid; gap: 10px; width: 100%; max-width: 360px; justify-items: stretch; text-align: center; }
-.run-pick select { min-height: 48px; padding: 8px 12px; border: 2px solid var(--j-line); border-radius: 14px; background: #fff; color: var(--j-ink); font: inherit; font-size: 17px; font-weight: 600; }
+.run-pick { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; width: 100%; max-width: 360px; min-width: 0; justify-self: center; text-align: center; }
+.run-pick select { width: 100%; min-width: 0; max-width: 100%; box-sizing: border-box; text-overflow: ellipsis; min-height: 48px; padding: 8px 12px; border: 2px solid var(--j-line); border-radius: 14px; background: #fff; color: var(--j-ink); font: inherit; font-size: 17px; font-weight: 600; }
 .run-after { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 .run-stage { position: fixed; inset: 0; background: #bfe8ff; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
 .run-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
