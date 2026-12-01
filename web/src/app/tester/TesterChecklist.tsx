@@ -88,7 +88,7 @@ export function TesterChecklist({ user, l }: { user: User; l: L }) {
             {isOpen ? (
               <div className="tc-body">
                 <div className="tc-go-row">
-                  {s.link ? <Link href={href(s.link)} className="tc-go">{/^(site-|start|play-page|rewards)/.test(s.id) ? t.there : t.go}</Link> : null}
+                  {s.link ? <Link href={href(s.link)} className="tc-go" target="_blank" rel="noopener">{/^(site-|start|play-page|rewards)/.test(s.id) ? t.there : t.go}</Link> : null}
                   <span className="tc-where">{t.where} {l === "he" ? s.where.he : s.where.en}</span>
                 </div>
                 {s.how ? (
