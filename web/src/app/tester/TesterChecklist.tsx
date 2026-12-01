@@ -10,16 +10,19 @@ import type { User } from "firebase/auth";
 import Link from "next/link";
 import { useHref } from "@/lib/href";
 import { sfx } from "@/lib/game-sfx";
-import { CHECKLIST, CHECK_TOTAL } from "@/lib/tester-checklist";
+import { checklistFor } from "@/lib/tester-checklist";
 
 type L = "he" | "en";
 const T = {
-  he: { done: (n: number, t: number) => `סימנת ${n} מתוך ${t} בדיקות`, where: "איפה:", together: "👥 עם האח", go: "▶ למשחק", how: "איך עושים את זה", open: "לפתוח", close: "לסגור", all: "✅ הכול בוצע!", left: (n: number) => `נשארו ${n}`, tip: "משחקים, בודקים, ומסמנים. כל דבר שמוצאים שולחים ב-🧪.", loading: "טוענים את הרשימה" },
-  en: { done: (n: number, t: number) => `You ticked ${n} of ${t} checks`, where: "Where:", together: "👥 With your brother", go: "▶ Open the game", how: "How to do it", open: "Open", close: "Close", all: "✅ All done!", left: (n: number) => `${n} left`, tip: "Play, check, and tick. Send anything you find with 🧪.", loading: "Loading the list" },
+  he: { done: (n: number, t: number) => `סימנת ${n} מתוך ${t} בדיקות`, where: "איפה:", together: "👥 עם האח", go: "▶ למשחק", there: "▶ לפתוח את המסך", how: "איך עושים את זה", open: "לפתוח", close: "לסגור", all: "✅ הכול בוצע!", left: (n: number) => `נשארו ${n}`, tip: "משחקים, בודקים, ומסמנים. כל דבר שמוצאים שולחים ב-🧪.", loading: "טוענים את הרשימה" },
+  en: { done: (n: number, t: number) => `You ticked ${n} of ${t} checks`, where: "Where:", together: "👥 With your brother", go: "▶ Open the game", there: "▶ Open the screen", how: "How to do it", open: "Open", close: "Close", all: "✅ All done!", left: (n: number) => `${n} left`, tip: "Play, check, and tick. Send anything you find with 🧪.", loading: "Loading the list" },
 };
 
 export function TesterChecklist({ user, l }: { user: User; l: L }) {
   const t = T[l];
+  // Hebrew-only games are left out of an English list (Dean reads English only).
+  const CHECKLIST = useMemo(() => checklistFor(l), [l]);
+  const CHECK_TOTAL = useMemo(() => CHECKLIST.reduce((a, s) => a + s.items.length, 0), [CHECKLIST]);
   const href = useHref();
   const [checks, setChecks] = useState<Record<string, number> | null>(null);
   const [open, setOpen] = useState<string | null>(null);
@@ -34,10 +37,11 @@ export function TesterChecklist({ user, l }: { user: User; l: L }) {
         const c = j.checks ?? {};
         setChecks(c);
         // open the first section that is not finished
-        setOpen(CHECKLIST.find((s) => s.items.some((i) => !c[i.id]))?.id ?? null);
+        setOpen(checklistFor(l).find((s) => s.items.some((i) => !c[i.id]))?.id ?? null);
       } catch { if (alive) setChecks({}); }
     })();
     return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the list is loaded once; switching its language keeps the open section
   }, [user]);
 
   const toggle = useCallback(async (id: string) => {
@@ -58,7 +62,7 @@ export function TesterChecklist({ user, l }: { user: User; l: L }) {
     } catch { /* the tick stays on screen; it saves next time */ }
   }, [checks, user]);
 
-  const count = useMemo(() => (checks ? CHECKLIST.reduce((a, s) => a + s.items.filter((i) => checks[i.id]).length, 0) : 0), [checks]);
+  const count = useMemo(() => (checks ? CHECKLIST.reduce((a, s) => a + s.items.filter((i) => checks[i.id]).length, 0) : 0), [checks, CHECKLIST]);
   if (!checks) return <p className="tp-muted">{t.loading}…</p>;
 
   return (
@@ -84,7 +88,7 @@ export function TesterChecklist({ user, l }: { user: User; l: L }) {
             {isOpen ? (
               <div className="tc-body">
                 <div className="tc-go-row">
-                  {s.link ? <Link href={href(s.link)} className="tc-go">{t.go}</Link> : null}
+                  {s.link ? <Link href={href(s.link)} className="tc-go">{/^(site-|start|play-page|rewards)/.test(s.id) ? t.there : t.go}</Link> : null}
                   <span className="tc-where">{t.where} {l === "he" ? s.where.he : s.where.en}</span>
                 </div>
                 {s.how ? (

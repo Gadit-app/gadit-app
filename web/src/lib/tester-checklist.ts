@@ -11,7 +11,7 @@
 
 export type CheckItem = { id: string; he: string; en: string };
 /** `how`: numbered steps shown above the checks, when a section needs explaining (Gadi 2026-12-01: how two testers start a duel). */
-export type CheckSection = { id: string; he: string; en: string; where: { he: string; en: string }; together?: boolean; items: CheckItem[]; link?: string; how?: { he: string[]; en: string[] } };
+export type CheckSection = { id: string; he: string; en: string; where: { he: string; en: string }; together?: boolean; items: CheckItem[]; link?: string; heOnly?: boolean; how?: { he: string[]; en: string[] } };
 
 /** The checks every game gets, around its own. */
 function game(id: string, he: string, en: string, where: { he: string; en: string }, own: [string, string][], together = false): CheckSection {
@@ -32,7 +32,7 @@ const PLAY = { he: "משחקים ← כל המשחקים", en: "Games → All ga
 const WORDS = { he: "משחקים ← כל המשחקים", en: "Games → All games" };
 const FORT = { he: "משחקים ← הדרך למבצר", en: "Games → The road to the fortress" };
 const INV = { he: "לוחצים כאן על '▶ למשחק' (המשחק עוד לא מופיע בעמוד המשחקים)", en: "Press '▶ Open the game' here (the game is not on the games page yet)" };
-const FIRST = { he: "משחקים ← אותיות וניקוד (רק כש-Gadit בעברית)", en: "Games → Letters and vowel signs (only when Gadit is in Hebrew: switch the language, or skip)" };
+const FIRST = { he: "משחקים ← אותיות וניקוד (רק כש-Gadit בעברית)", en: "Games → Letters and vowel signs (Hebrew screen only)" };
 const SITE = { he: "בכל Gadit, לא רק במשחקים", en: "All over Gadit, not only in the games" };
 const CATCH = { he: "משחקים ← 🧪 תופסים אותיות", en: "Play → 🧪 Letter Catch" };
 const WORLDS = { he: "משחקים ← עולמות המילים", en: "Play → Word Worlds" };
@@ -611,6 +611,13 @@ export function sectionLink(id: string): string {
   return "/";
 }
 for (const s of CHECKLIST) s.link = sectionLink(s.id);
+
+/** Games that exist only on the Hebrew screen. A tester who works in English
+ *  (Dean reads English only, Gadi 2026-12-01) does not get them in his list. */
+const HE_ONLY = new Set(["letters", "letterpairs", "vowels", "syllables", "wheel", "inv-words", "inv-niqqud"]);
+for (const s of CHECKLIST) if (HE_ONLY.has(s.id)) s.heOnly = true;
+/** The list one tester sees, by the language of his list. */
+export const checklistFor = (l: "he" | "en"): CheckSection[] => (l === "he" ? CHECKLIST : CHECKLIST.filter((s) => !s.heOnly));
 
 export const CHECK_IDS: string[] = CHECKLIST.flatMap((s) => s.items.map((i) => i.id));
 export const CHECK_TOTAL = CHECK_IDS.length;
