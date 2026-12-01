@@ -216,6 +216,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
   // coins, and the word still comes back tomorrow.
   const [retry, setRetry] = useState<Array<{ q: Question; i: number }> | null>(null);
   const [retryAt, setRetryAt] = useState(0);
+  // How many words wait in the next fortress today (null: not known yet).
+  const [ahead, setAhead] = useState<number | null>(null);
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const runRef = useRef<RunHandle | null>(null);
@@ -303,7 +305,7 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
   const begin = () => {
     sfx.tap();
     void seeOthers();
-    setQueue(questions); setAt(0); setPicked(null); setResult(null); setMarks([]); setRetry(null); setRetryAt(0);
+    setQueue(questions); setAt(0); setPicked(null); setResult(null); setMarks([]); setRetry(null); setRetryAt(0); setAhead(null);
     setSparks(0); setPlace(1); setPart(0); setFading(false); shown.current = { part: -1, place: 0 };
     setMouse(typeof window !== "undefined" && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
     setPhase("run");
@@ -437,11 +439,23 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
       if (stageKey) { try { window.localStorage.setItem(stageKey, String(stage + 1)); } catch { /* the stage is kept for this visit only */ } }
       if (user && !demo) {
         void user.getIdToken().then((t) => fetch("/api/journey", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${t}` }, body: JSON.stringify({ stage: stage + 1 }) })).catch(() => undefined);
+        void user.getIdToken().then((t) => fetch(`/api/journey?tz=${encodeURIComponent(zone())}&ui=${encodeURIComponent(lang)}`, { headers: { Authorization: `Bearer ${t}` } }))
+          .then((r) => (r.ok ? r.json() : null)).then((d: Data | null) => { if (d && Array.isArray(d.todays)) setAhead(d.todays.length); }).catch(() => undefined);
       }
     }
     setPhase("open");
   };
   const nextFort = () => { sfx.tap(); setStage(stage + 1); setPhase("intro"); };
+  // From the open fortress straight on to the next one (Gadi 2026-12-01: "you
+  // press the road and nothing happens, you must go to the map and press Run
+  // again"). The child's own road is read again, so the next fortress shows
+  // the words that wait in it now.
+  const goOn = () => {
+    if (demo || !user) { nextFort(); return; }
+    sfx.tap(); setStage(stage + 1); setData(null); setState("loading"); setPhase("intro"); void load();
+  };
+  // No word left for today: the road is only chosen for tomorrow.
+  const canGoOn = demo || ahead !== 0;
 
   const freedN = marks.filter(Boolean).length;
   const ready = (user || demo) && data && state === "ready";
@@ -491,6 +505,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
       {/* The arrival line stands on the red carpet, a little above the card (Gadi 2026-11-16). */}
       {hallOn && phase === "fort" && <div className="run-hall-title">{c.arrived(monster)}</div>}
       {phase !== "intro" && <><i className="run-torch is-a" aria-hidden="true" /><i className="run-torch is-b" aria-hidden="true" /></>}
+      {/* A way out on every screen of the game (Gadi 2026-12-01: "there is always a quit or an x"). Every answer is already saved. */}
+      {inside && <Link className="run-x" href="/play" aria-label={c.backGames} title={c.backGames}>×</Link>}
       <div className="jrn-wrap">
         {!demo && !authLoading && !user && <p className="jrn-note">{c.signIn}</p>}
         {/* The road scene from the very first moment, also while we still learn who is signed in, so the first screen is never empty. */}
@@ -616,7 +632,7 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
                 <div className="jrn-small">{picks[String(stage + 1)] !== undefined ? c.picked(c.roads[picks[String(stage + 1)]]) : c.pickRoad}</div>
                 <div className="run-road-row">
                   {[0, 1, 2].filter((t) => t !== themeIdx).map((t) => (
-                    <button key={t} type="button" className={`run-road${picks[String(stage + 1)] === t ? " is-on" : ""}`} onClick={() => pickRoad(t)}>
+                    <button key={t} type="button" className={`run-road${picks[String(stage + 1)] === t ? " is-on" : ""}`} onClick={() => { pickRoad(t); if (canGoOn) goOn(); }}>
                       <i style={{ background: `linear-gradient(${THEMES[t].skyTop} 0%, ${THEMES[t].sky} 56%, #${THEMES[t].ground.toString(16).padStart(6, "0")} 56%)` }} />
                       {c.roads[t]}
                     </button>
@@ -625,9 +641,9 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
               </div>
             )}
             {topic && joined > 0 && <p className="jrn-small run-also">{(TOPIC_JOINED[lang] ?? TOPIC_JOINED.en)}</p>}
-            {demo
-              ? <button type="button" className="jrn-btn" onClick={nextFort}>{c.nextFort}</button>
-              : <><Link className="jrn-btn" href="/journey/map">{c.map}</Link><Link className="jrn-btn is-ghost" href="/journey">{c.backIndex}</Link></>}
+            {freedN === queue.length && !canGoOn && <p className="jrn-small">{c.noneToday}</p>}
+            {freedN === queue.length && canGoOn && <button type="button" className="jrn-btn run-go" onClick={goOn}>{c.nextFort} <span aria-hidden="true">{dir === "rtl" ? "◀" : "▶"}</span></button>}
+            {!demo && <div className="run-after"><Link className="jrn-btn is-ghost" href="/journey/map">{c.map}</Link><Link className="jrn-btn is-ghost" href="/journey">{c.backIndex}</Link></div>}
           </section>
         )}
       </div>
@@ -636,6 +652,9 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
 }
 
 const RUN_CSS = `
+.run-x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); inset-inline-end: 12px; z-index: 6; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(20,32,43,.72); color: #fff; font-size: 28px; font-weight: 700; line-height: 1; text-decoration: none; }
+.run-x:hover { background: rgba(20,32,43,.9); }
+.run-after { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 .run-stage { position: fixed; inset: 0; background: #bfe8ff; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
 .run-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .run-hud { position: absolute; inset-inline: 0; top: calc(env(safe-area-inset-top, 0px) + 12px); display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; padding-inline: 16px; pointer-events: none; }

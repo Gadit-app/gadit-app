@@ -349,7 +349,9 @@ export function JourneyClient({ demo = false }: { demo?: boolean }) {
         )}
 
         {(user || demo) && data && q && (
-          <section className="jrn-play" aria-live="polite">
+          <section className="jrn-play jrn-play-x" aria-live="polite">
+            {/* A way out of the questions, back to the cards (Gadi 2026-12-01). Every answer is already saved. */}
+            <button type="button" className="jrn-x" onClick={() => { sfx.tap(); if (demo) setQueue(null); else { setQueue(null); setState("loading"); void load(); } }} aria-label={c.close} title={c.close}>×</button>
             <div className="jrn-step">{c.of(at + 1, queue!.length)}</div>
             <div className="jrn-ask">{q.format === "build" ? c.whichBuild : q.format === "sense" ? c.whichSense : q.format === "odd" ? c.whichOdd : q.format === "meaning" ? c.whichMeaning : c.whichWord}</div>
             {q.format !== "odd" && (
@@ -633,6 +635,9 @@ export const JRN_CSS = `
 /* The way back, always at the top of a journey screen. */
 .jrn-back { justify-self: start; display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.85); color: var(--j-teal, #0a7472); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 0 0 2px rgba(10,116,114,.35) inset; white-space: nowrap; }
 .jrn-back:hover { background: #fff; }
+.jrn-play-x { position: relative; }
+.jrn-x { position: absolute; top: 8px; inset-inline-end: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--j-soft); font-size: 28px; line-height: 1; cursor: pointer; }
+.jrn-x:hover { background: rgba(20,32,43,.08); }
 .jrn-demo { padding: 4px 14px; border-radius: 999px; background: #e0f2fe; color: #075985; font-size: 14px; font-weight: 700; }
 .jrn-count { font-size: 18px; font-weight: 700; color: var(--j-soft); }
 .jrn-coins { display: inline-flex; gap: 6px; align-items: center; padding: 6px 16px; border-radius: 999px; background: #fff3c4; color: #6b4a00; font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
