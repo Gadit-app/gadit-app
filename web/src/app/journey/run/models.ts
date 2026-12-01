@@ -26,6 +26,20 @@ async function loadRaw(name: ModelName): Promise<THREE.Object3D> {
   const loader = new GLTFLoader();
   loader.setMeshoptDecoder(MeshoptDecoder);
   const gltf = await loader.loadAsync(`/journey/models/${name}.glb`);
+  // A fortress fills half the screen, and the 512 px colour map inside its file
+  // looked soft beside the trees (Gadi 2026-12-01). A 2048 px colour map from a
+  // file of its own is put on it; when it does not load, the model keeps its own.
+  if (name.startsWith("fortress")) {
+    try {
+      const T = await import("three");
+      const tex = await new T.TextureLoader().loadAsync(`/journey/models/${name}-color.webp`);
+      tex.flipY = false; tex.colorSpace = T.SRGBColorSpace; tex.wrapS = tex.wrapT = T.RepeatWrapping; tex.anisotropy = 8;
+      gltf.scene.traverse((o) => {
+        const mat = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
+        if (mat && mat.map) { mat.map = tex; mat.needsUpdate = true; }
+      });
+    } catch { /* the colour map of the file stays */ }
+  }
   return gltf.scene;
 }
 
