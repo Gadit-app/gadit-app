@@ -4864,12 +4864,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
               return (
                 <li key="fort">
                   <a href={activeList && topicId ? `/journey/run?topic=${encodeURIComponent(topicId)}` : "/journey/run"} className="wb-play-card wb-play-cat-notebook has-cover" onClick={() => markPlayed("fort")}>
-                    <span className="wb-play-card-cover wb-fort-cover" aria-hidden="true">
-                      {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
-                      <img src="/journey/thumbs/fortress1.webp" alt="" className="wb-fort-castle" />
-                      {/* eslint-disable-next-line @next/next/no-img-element -- small local pictures */}
-                      <img src="/journey/thumbs/monster1.webp" alt="" className="wb-fort-mon" />
-                    </span>
+                    {/* A drawn scene like every other card (Gadi 2026-12-01: the two small cut-outs on a gradient were not clear). */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="wb-play-card-cover" src={`/play/fort.webp?v=${COVER_V}`} alt="" loading="lazy" width={720} height={480} />
                     <span className="wb-play-card-text">
                       <span className="wb-play-card-title">{gc.fortTitle}</span>
                       <span className="wb-play-card-desc">{gc.fortDesc}</span>
@@ -5182,9 +5179,6 @@ html body .wordbook .wb-quiz-clock.is-on { background: #ffd23f; color: #6b4e00; 
 .wordbook .wb-play-done { position: absolute; z-index: 3; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 16px; font-weight: 800; box-shadow: 0 2px 6px rgba(0,0,0,.25); pointer-events: none; }
 .wordbook .wb-play-grid li:has(.wb-fort-mine) .wb-play-done { inset-inline-end: auto; inset-inline-start: 10px; }
 /* The fortress as a game card: its picture is drawn here, not a photo. */
-.wordbook .wb-fort-cover { position: relative; display: grid; place-items: center; background: radial-gradient(ellipse at 20% 120%, rgba(255,190,90,.5), transparent 60%), linear-gradient(105deg, #1f5a63, #3a3f6e); }
-.wordbook .wb-fort-castle { width: 62%; max-height: 86%; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(0,0,0,.4)); }
-.wordbook .wb-fort-mon { position: absolute; bottom: 8%; inset-inline-end: 12%; width: 24%; }
 .wordbook .wb-fort-mine { position: absolute; z-index: 2; top: 10px; inset-inline-end: 10px; padding: 3px 11px; border-radius: 999px; background: rgba(255,255,255,.92); color: #0a5c5a; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
 .wordbook .wb-fort-mine:hover { background: #fff; }
 .wb-play-idea-foot { display: flex; justify-content: center; margin: 34px 0 0; }
