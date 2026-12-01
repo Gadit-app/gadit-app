@@ -441,11 +441,16 @@ export default async function RootLayout({
     <html
       lang={initialLang}
       dir={initialDir}
+      translate="no"
       {...(playMode ? { "data-play": "1" } : {})}
       className="h-full antialiased"
       suppressHydrationWarning
     >
       <head>
+        {/* No browser auto-translation (Gadi 2026-12-01): a phone with "always translate" turned
+            a Hebrew word page into broken Hebrew and the brand into a translated word. Every page
+            is already served in the language the visitor chose. */}
+        <meta name="google" content="notranslate" />
         {/* First-paint fonts preloaded (Rubik + Inter). Gadi 2026-11-18, speed:
             Heebo is no longer preloaded (no page renders with it; it still
             loads on demand), and Rubik's Hebrew file only on right-to-left
