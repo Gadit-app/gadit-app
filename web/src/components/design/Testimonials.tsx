@@ -179,3 +179,70 @@ export const SCHOOL_TESTIMONIALS_HE: Testimonial[] = [
     who: "רעות ארבל, מורה",
   },
 ];
+
+/** Greenwarth, South Africa (2026-12-02): the principal's letter of
+ *  recommendation of 2026-11-30 and her learners' comments, as written.
+ *  One sentence per line. A child is named by first name and age only.
+ *  English Schools page only. */
+export const SCHOOL_TESTIMONIALS_EN: Testimonial[] = [
+  {
+    quote: [
+      "For several months now, students from Greenwarth have been using Gadit to clear up any misunderstanding which they have regarding the meaning of words that they come across whilst doing their schooling.",
+      "I highly recommend this product as learners are benefitting from using it in their studies.",
+    ].join("\n"),
+    who: "Shannon Green, Principal, Greenwarth, South Africa",
+  },
+  {
+    quote: [
+      "I love Gadit!",
+      "It is very useful!",
+      "I don't need a million dictionaries.",
+      "I just need one: Gadit.",
+      "The photos are also helpful so I can see what I am learning about.",
+      "It's nice and the definitions are great!",
+    ].join("\n"),
+    who: "Romi, 12",
+  },
+  {
+    quote: [
+      "Using this app made it very easy to look up words and clear up their meanings so I understand them and know what I am reading.",
+      "I like that it gives where the word comes from and that the definitions are easy to understand.",
+      "Also, that it makes a game out of clearing the words.",
+      "Simply put, it is very clear and fun to use!",
+    ].join("\n"),
+    who: "Kim, 13",
+  },
+  {
+    quote: [
+      "I think Gadit is great.",
+      "It has very good definitions.",
+      "I've enjoyed using it because the definitions are easy to understand and the examples it gives are great and I love that it gives all the information about the word.",
+      "It's helped me clear up the meaning of words much faster and I understand them well.",
+    ].join("\n"),
+    who: "Ciara, 13",
+  },
+  {
+    quote: [
+      "Gadit is very easy.",
+      "It is just like a dictionary but easier.",
+      "The coolest thing about it is that it has 'kid mode'.",
+      "This is so cool!",
+    ].join("\n"),
+    who: "Ori, 13",
+  },
+  {
+    quote: [
+      "I really liked this dictionary.",
+      "It is very easy to understand and on top of that I can set it to French!",
+    ].join("\n"),
+    who: "Nathael, 13",
+  },
+  {
+    quote: [
+      "Gadit is a very good and easy fun dictionary.",
+      "I really enjoy using it.",
+      "I love everything about it!",
+    ].join("\n"),
+    who: "Tumelo, 16",
+  },
+];

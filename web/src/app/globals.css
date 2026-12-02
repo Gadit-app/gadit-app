@@ -12066,6 +12066,9 @@ html[data-theme="space"] .wb-learn-simple-link, html[data-theme="space"] .wb-dic
 .gt-quote blockquote p { margin: 0; }
 .gt-quote blockquote p:first-child::before { content: "\201D"; display: block; font-size: 44px; line-height: .7; color: #0EA5A5; font-family: Georgia, serif; margin-bottom: 6px; }
 .gt-quote figcaption { font-size: 14px; font-weight: 700; color: #0A7472; }
+/* English quotes open with the left mark (2026-12-02). */
+.gt-quotes-ltr .gt-quote blockquote p:first-child::before { content: "\201C"; }
+.gt-quotes-ltr .gt-quotes { text-align: start; }
 .gt-quote-who { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 4px; }
 .gt-quotes-gap { height: 44px; }
 .gt-quote-photo { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px #fff, 0 0 0 4px rgba(14, 165, 165, .35); }
