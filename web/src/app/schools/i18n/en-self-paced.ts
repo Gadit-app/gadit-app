@@ -36,6 +36,13 @@ const enSelfPaced: SchCopy = {
   },
   tools: [
     {
+      kicker: "A picture for the word",
+      title: "Every meaning comes with a picture",
+      body: "On the school's account, every definition has an Image button. One tap, and the learner sees a picture made for that meaning. A word with several meanings gets a picture for each one.",
+      points: ["A picture for each meaning", "A simpler explanation for younger learners", "A short quiz on the word"],
+      img: "tab-picture",
+    },
+    {
       kicker: "The class notebook",
       title: "Every word a learner looks up is saved",
       body: "Each word goes into the class notebook with the learner's name and the date. A learner can go back to their words, and you can see the words of one learner or of the whole class.",
