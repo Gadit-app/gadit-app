@@ -27,7 +27,6 @@ import { LANGUAGES, langNameIn } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
 import { SchoolOrderForm } from "./SchoolOrderForm";
-import { Testimonials, SCHOOL_TESTIMONIALS_EN } from "@/components/design/Testimonials";
 import { WbShellNav, WbShellBurger } from "@/components/design/WbShellChrome";
 import { WbUserMenu } from "@/components/design/WbUserMenu";
 import { ShareButton, APP_SHARE_COPY } from "@/components/ShareButton";
@@ -1431,17 +1430,6 @@ function SchoolsLanding({ standalone = false }: { standalone?: boolean } = {}) {
           <p className="wb-schools-privacy-kahoot">{t.privKahoot}</p>
         </div>
       </section>
-
-      {/* Real words from a school that uses Gadit (Gadi 2026-12-02): the
-          principal of Greenwarth and six of her learners. English only:
-          the words are shown as they were written. */}
-      {lang === "en" && (
-        <section className="wb-schools-section gt-quotes-ltr" style={{ background: "#FFFFFF" }}>
-          <div className="wb-schools-section-inner">
-            <Testimonials kicker="FROM THE CLASSROOM" title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
-          </div>
-        </section>
-      )}
 
       {/* ─── 6. PRICING ──────────────────────────────────────────── */}
       <section id="schools-pricing" className="wb-schools-section wb-schools-pricing">

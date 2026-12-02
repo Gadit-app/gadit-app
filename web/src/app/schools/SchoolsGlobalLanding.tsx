@@ -10,6 +10,7 @@ import { LangSwitcher } from "@/components/design/LangSwitcher";
 import { useHref } from "@/lib/href";
 import { useAuth } from "@/lib/auth-context";
 import { track } from "@/lib/track";
+import { Testimonials, SCHOOL_TESTIMONIALS_EN } from "@/components/design/Testimonials";
 import { SCHOOLS_TIER_LIST, type SchoolsTierKey, SCHOOLS_TIERS } from "@/lib/schools-prices";
 import { fill, landingDir, landingFont, screensLang } from "@/lib/landing-i18n";
 import type { SchCopy } from "./i18n/types";
@@ -177,6 +178,15 @@ export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: s
             <p className="sch-body sch-center"><Lines text={C.whoBody} /></p>
           </div>
         </section>
+
+        {/* Real words from a school that uses Gadit (Gadi 2026-12-02): the
+            principal of Greenwarth and six of her learners. English only:
+            the words are shown as they were written. */}
+        {lang === "en" && (
+          <section className="sch-band gt-quotes-ltr" style={{ background: "#FFFBEB" }}>
+            <Testimonials kicker="FROM THE CLASSROOM" title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
+          </section>
+        )}
 
         <section className="sch-band sch-white">
           <div className="sch-narrow">
