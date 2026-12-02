@@ -1490,7 +1490,6 @@ function MemberCard({
   pairLabel,
   revokeLabel,
   pairedLabel,
-  ownerLabel,
   roleLabel,
   onEdit,
   editLabel,
@@ -1503,7 +1502,6 @@ function MemberCard({
   pairLabel: string;
   revokeLabel: string;
   pairedLabel: string;
-  ownerLabel: string;
   roleLabel: string;
   onEdit?: () => void;
   editLabel?: string;
@@ -1542,7 +1540,7 @@ function MemberCard({
         <div className="wb-family-member-meta">
           <div className="wb-family-member-name">{m.name || roleLabel}</div>
           <div className="wb-family-member-role">
-            <span>{m.isOwner ? `${roleLabel} · ${ownerLabel}` : roleLabel}</span>
+            <span>{roleLabel}</span>
             {linked && <span className="wb-family-member-paired-dot">{pairedLabel}</span>}
           </div>
         </div>
@@ -2358,7 +2356,6 @@ export function FamilyClient() {
       pairLabel={c.pair}
       revokeLabel={c.revoke}
       pairedLabel={c.paired}
-      ownerLabel={c.owner}
       roleLabel={roleLabel[m.role]}
       onEdit={() => {
         setEditMemberId(m.id);
