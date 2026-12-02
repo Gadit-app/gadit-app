@@ -11,7 +11,7 @@ import en from "./en";
 const enSelfPaced: SchCopy = {
   ...en,
   h1: "Learners look up any word on their own, and keep studying",
-  whatIs: "For schools where every learner studies at their own pace. A learner meets a word they do not understand and types it into Gadit on a tablet. They get a clear definition at their level, a picture, examples and where the word comes from. Then they go back to their work.",
+  whatIs: "For learning centers, where every learner studies at their own pace. A learner meets a word they do not understand and types it into Gadit on a tablet. They get a clear definition at their level, a picture, examples and where the word comes from. Then they go back to their work.",
   heroPoints: ["Learners join with a class code, no accounts", "Works on any tablet or computer", "Explanations in more than 40 languages"],
   pain: {
     title: "Why does a learner get stuck in the middle of a page?",

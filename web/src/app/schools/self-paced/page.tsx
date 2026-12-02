@@ -11,8 +11,8 @@ import { SelfPacedClient } from "./SelfPacedClient";
 /** The link preview says what this page is (Gadi 2026-12-02). */
 const SELF_PACED_OG = {
   en: {
-    title: "Gadit for self-paced schools · Learners look up any word on their own",
-    description: "For schools where every learner studies at their own pace. A learner types a word on a tablet and gets a clear definition at their level, with examples and a picture. Then they go back to their work.",
+    title: "Gadit for Learning Centers · Learners look up any word on their own",
+    description: "For learning centers, where every learner studies at their own pace. A learner types a word on a tablet and gets a clear definition at their level, with examples and a picture. Then they go back to their work.",
   },
 };
 
