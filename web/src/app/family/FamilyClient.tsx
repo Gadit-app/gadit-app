@@ -1542,7 +1542,7 @@ function MemberCard({
         <div className="wb-family-member-meta">
           <div className="wb-family-member-name">{m.name || roleLabel}</div>
           <div className="wb-family-member-role">
-            <span>{m.isOwner ? ownerLabel : roleLabel}</span>
+            <span>{m.isOwner ? `${roleLabel} · ${ownerLabel}` : roleLabel}</span>
             {linked && <span className="wb-family-member-paired-dot">{pairedLabel}</span>}
           </div>
         </div>
@@ -2345,7 +2345,11 @@ export function FamilyClient() {
     roleLabel.mother;
   const totalWords = progress?.totalWords ?? 0;
 
-  const memberCard = (m: FamilyMember) => (
+  // The parent's own card carries their name, never the role word, when the
+  // account has a name (Gadi 2026-12-02: a mother saw "אמא" beside her name).
+  const accountFirst = (user.displayName ?? "").trim().split(/\s+/)[0] || "";
+  const named = (m: FamilyMember): FamilyMember => (m.isOwner && !m.name?.trim() && accountFirst ? { ...m, name: accountFirst } : m);
+  const memberCard = (m0: FamilyMember) => { const m = named(m0); return (
     <MemberCard
       key={m.id}
       m={m}
@@ -2381,7 +2385,7 @@ export function FamilyClient() {
       } : undefined}
       deleteLabel={familyUi(lang).remove}
     />
-  );
+  ); };
 
   async function saveMember() {
     if (!user || !editMemberId || editSaving) return;

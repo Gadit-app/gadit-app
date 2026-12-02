@@ -1,4 +1,4 @@
-import { getAdminDb } from "@/lib/firebase-admin";
+import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { sendMail } from "@/lib/mail";
 import { emailHeaderHtml, EMAIL_BG, EMAIL_CARD_MAX } from "@/lib/email-brand";
 import BILLING_I18N from "@/lib/billing-email-i18n.json";
@@ -19,11 +19,19 @@ export async function bootstrapFamily(ownerUid: string, plan: "monthly" | "yearl
       plan,
       createdAt: new Date().toISOString(),
     });
+    // The parent's profile carries their first name when the account has one,
+    // so no screen falls back to the role word "אמא" (Gadi 2026-12-02).
+    let ownerName = "";
+    try {
+      const doc = (await db.collection("users").doc(ownerUid).get()).data() as { displayName?: string } | undefined;
+      const full = doc?.displayName || (await getAdminAuth().getUser(ownerUid)).displayName || "";
+      ownerName = full.trim().split(/\s+/)[0]?.slice(0, 30) ?? "";
+    } catch { /* no name: the profile starts without one, as before */ }
     // Owner's own member doc — they're a full user inside their own family.
     await familyRef.collection("members").doc(ownerUid).set({
       id: ownerUid,
       role: "mother",
-      name: "",
+      name: ownerName,
       colorIndex: 0,
       isOwner: true,
       userId: ownerUid,
