@@ -706,6 +706,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
     setCreateMsg(t("photoReading", lang));
     try {
       const fd = await ocrForm(file);
+      fd.append("kind", "words"); // a spelling list: Hebrew is read with its niqqud
       const r = await fetch("/api/ocr", { method: "POST", headers: { Authorization: `Bearer ${await user.getIdToken()}` }, body: fd });
       const j = (await r.json().catch(() => ({}))) as { text?: string };
       const text = (j.text ?? "").trim();
@@ -1871,7 +1872,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
 
             {drill === "pick" && (
               <div className="wb-pick">
-                <span ref={hearRef} className="wb-spell-hear"><TTSButton text={pickSide(current)} audioLang={pickAudio} ariaLabel={t("listen", lang)} rate={0.7} /></span>
+                <span ref={hearRef} className="wb-spell-hear"><TTSButton text={pickSide(current)} audioLang={pickAudio} useOpenAI={pickAudio === "he"} ariaLabel={t("listen", lang)} rate={0.7} /></span>
                 <div className="wb-pick-opts">
                   {pickOptions.map((o) => {
                     const right = !!result && norm(o) === norm(pickSide(current));
@@ -1894,7 +1895,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
             {/* Listen and pick the picture: the word plays, three pictures, no text. */}
             {drill === "pic" && (
               <div className="wb-pick">
-                <span ref={hearRef} className="wb-spell-hear"><TTSButton text={pickSide(current)} audioLang={pickAudio} ariaLabel={t("listen", lang)} rate={0.7} /></span>
+                <span ref={hearRef} className="wb-spell-hear"><TTSButton text={pickSide(current)} audioLang={pickAudio} useOpenAI={pickAudio === "he"} ariaLabel={t("listen", lang)} rate={0.7} /></span>
                 <div className="wb-pic-opts" dir="ltr">
                   {picOptions.map((o, i) => {
                     const right = !!result && norm(o) === norm(current.en);
@@ -1917,14 +1918,14 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
               <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 12 }}>
                 {sameLang ? (
                   // Same-language dictation: hear it, don't see it.
-                  <span className="wb-spell-hear"><TTSButton text={promptOf(current)} audioLang={promptLang} ariaLabel={t("listen", lang)} rate={0.7} /></span>
+                  <span className="wb-spell-hear"><TTSButton text={promptOf(current)} audioLang={promptLang} useOpenAI={promptLang === "he"} ariaLabel={t("listen", lang)} rate={0.7} /></span>
                 ) : (
                   <>
                     <span dir={promptRtl ? "rtl" : "ltr"} style={{ fontSize: 30, fontWeight: 800, color: "var(--ink,#0B1220)" }}>{promptOf(current)}</span>
                     {/* Tracing shows the answer word already, so the speaker
                         says THAT word (Gadi 2026-10-27: a mother tracing "trip"
                         heard "טיול"); typing keeps the prompt, the test. */}
-                    <TTSButton text={mode === "type" ? promptOf(current) : answerOf(current)} audioLang={mode === "type" ? promptLang : answerLang} ariaLabel={t("listen", lang)} />
+                    <TTSButton text={mode === "type" ? promptOf(current) : answerOf(current)} audioLang={mode === "type" ? promptLang : answerLang} useOpenAI={(mode === "type" ? promptLang : answerLang) === "he"} ariaLabel={t("listen", lang)} />
                   </>
                 )}
               </div>

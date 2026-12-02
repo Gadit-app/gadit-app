@@ -99,7 +99,7 @@ export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { cop
           <p>Greenwarth, South Africa. The class counter on 2 December 2026.</p>
         </div>
       )}
-      <Testimonials kicker={selfPaced ? "FROM A SCHOOL THAT WORKS THIS WAY" : "FROM THE CLASSROOM"} title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
+      <Testimonials kicker={selfPaced ? "FROM A LEARNING CENTER THAT WORKS THIS WAY" : "FROM THE CLASSROOM"} title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
     </section>
   );
   return (

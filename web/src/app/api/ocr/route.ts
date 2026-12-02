@@ -54,6 +54,17 @@ const OCR_SYSTEM =
   'If there is genuinely no readable text, return {"text": "", "legible": "unreadable"} ' +
   "(never a sentence explaining that you cannot read it).";
 
+/** A photographed spelling list (the dictation tool sends kind=words). A list
+ *  for young children is printed with niqqud in short spelling (חֲנֻכִּיָּה,
+ *  סֻפְגָּנִיָּה); read without the points it came out as other letters
+ *  ("חנפיה", "ספניה") and was then read aloud wrong (Tamar 2026-12-01). */
+const WORDS_NOTE =
+  " THIS IMAGE IS A SPELLING WORD LIST, and for it the Hebrew rule above is " +
+  "replaced: when a Hebrew word is printed WITH niqqud, copy the niqqud exactly " +
+  "as printed, every vowel point and every dagesh. Use the points to read the " +
+  "letters right: a kaf with a dagesh (כּ) is a kaf, not a pe (פ); a gimel with " +
+  "a dagesh (גּ) is a gimel, never dropped. One word or phrase per line, as on the page.";
+
 /** The mark the model writes in place of a word it cannot read (Gadi
  *  2026-10-26: a blurry photo made it invent 12 plausible words instead). */
 const UNSURE = "⟦?⟧";
@@ -123,6 +134,7 @@ export async function POST(req: NextRequest) {
 
     const form = await req.formData();
     const file = form.get("image");
+    const wordList = form.get("kind") === "words";
     if (!(file instanceof Blob)) {
       return NextResponse.json({ error: "no_image" }, { status: 400 });
     }
@@ -181,7 +193,7 @@ export async function POST(req: NextRequest) {
         // One call returns the text AND how legible the photo was.
         response_format: { type: "json_object" },
         messages: [
-          { role: "system", content: OCR_SYSTEM },
+          { role: "system", content: wordList ? OCR_SYSTEM + WORDS_NOTE : OCR_SYSTEM },
           { role: "user", content: userContent },
         ],
       }),
