@@ -55,13 +55,16 @@ function Check() {
   );
 }
 
-export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: string }) {
+/** `selfPaced` (2026-12-02): the page for schools where every learner studies
+ *  alone. The hero shows the learner's own screen and the real words from
+ *  Greenwarth come right after the opening, since that school works this way. */
+export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { copy: SchCopy; lang: string; selfPaced?: boolean }) {
   const href = useHref();
   const { schoolId, promptLogin } = useAuth();
   const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
   const from = SCHOOLS_TIERS.s.usdMonthly;
   const toPricing = (where: string) => {
-    track("schools_order_click", { where, kind: "trial", page: "schools-global", lang });
+    track("schools_order_click", { where, kind: "trial", page: selfPaced ? "schools-self-paced" : "schools-global", lang });
     document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   // The same self-serve path as the old international page: sign up, then
@@ -73,6 +76,14 @@ export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: s
     const go = () => { window.location.href = `${href("/checkout")}?price=${encodeURIComponent(priceId)}`; };
     promptLogin({ mode: "signup", resumeUrl: `${href("/checkout")}?price=${encodeURIComponent(priceId)}`, onSuccess: go });
   };
+  // Real words from a school that uses Gadit (Gadi 2026-12-02): the principal
+  // of Greenwarth and six of her learners. English only: the words are shown
+  // as they were written.
+  const quotes = lang === "en" && (
+    <section className="sch-band gt-quotes-ltr" style={{ background: "#FFFBEB" }}>
+      <Testimonials kicker={selfPaced ? "FROM A SCHOOL THAT WORKS THIS WAY" : "FROM THE CLASSROOM"} title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
+    </section>
+  );
   return (
     <div className="sch" dir={landingDir(lang)} lang={lang} style={{ fontFamily: landingFont(lang) }}>
       <style>{SCH_PAGE_CSS + GLOBAL_CSS}</style>
@@ -110,7 +121,7 @@ export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: s
               </ul>
             </div>
             <div className="sch-hero-visual">
-              <Shot name="stage" priority lang={lang} alt={C.shotAlt} />
+              <Shot name={selfPaced ? "student" : "stage"} phone={selfPaced} priority lang={lang} alt={C.shotAlt} />
             </div>
           </div>
         </section>
@@ -123,6 +134,8 @@ export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: s
             <p className="sch-reframe"><Lines text={C.pain.reframe} /></p>
           </div>
         </section>
+
+        {selfPaced && quotes}
 
         <section className="sch-band sch-tint" id="how">
           <div className="sch-kicker">{C.howKicker}</div>
@@ -179,14 +192,7 @@ export function SchoolsGlobalLanding({ copy: C, lang }: { copy: SchCopy; lang: s
           </div>
         </section>
 
-        {/* Real words from a school that uses Gadit (Gadi 2026-12-02): the
-            principal of Greenwarth and six of her learners. English only:
-            the words are shown as they were written. */}
-        {lang === "en" && (
-          <section className="sch-band gt-quotes-ltr" style={{ background: "#FFFBEB" }}>
-            <Testimonials kicker="FROM THE CLASSROOM" title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
-          </section>
-        )}
+        {!selfPaced && quotes}
 
         <section className="sch-band sch-white">
           <div className="sch-narrow">
