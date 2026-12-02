@@ -27,6 +27,16 @@ import type { SchCopy } from "./i18n/types";
 
 function Shot({ name, phone, priority = false, lang, alt }: { name: string; phone?: boolean; priority?: boolean; lang: string; alt: string }) {
   const src = `/sch/screens/${screensLang(lang)}/${name}.webp`;
+  // A learner's screen on a tablet (2026-12-02: a school gives tablets, not phones).
+  if (name.startsWith("tab-")) {
+    return (
+      <div className="sch-tablet">
+        <div className="sch-tablet-screen">
+          <Image src={src} alt={alt} width={1600} height={1200} sizes="(max-width: 760px) 92vw, 600px" priority={priority} />
+        </div>
+      </div>
+    );
+  }
   if (phone) {
     return (
       <div className="sch-phone">
@@ -81,11 +91,19 @@ export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { cop
   // as they were written.
   const quotes = lang === "en" && (
     <section className="sch-band gt-quotes-ltr" style={{ background: "#FFFBEB" }}>
+      {selfPaced && (
+        <div className="schs-nums">
+          <div className="schs-num" style={{ background: "#0EA5A5" }}><b>895</b><span>words looked up</span></div>
+          <div className="schs-num" style={{ background: "#D9A21B" }}><b>508</b><span>different words</span></div>
+          <div className="schs-num" style={{ background: "#7C3AED" }}><b>3</b><span>months, one class</span></div>
+          <p>Greenwarth, South Africa. The class counter on 2 December 2026.</p>
+        </div>
+      )}
       <Testimonials kicker={selfPaced ? "FROM A SCHOOL THAT WORKS THIS WAY" : "FROM THE CLASSROOM"} title="What a principal and her learners say" items={SCHOOL_TESTIMONIALS_EN} />
     </section>
   );
   return (
-    <div className="sch" dir={landingDir(lang)} lang={lang} style={{ fontFamily: landingFont(lang) }}>
+    <div className={selfPaced ? "sch sch-self" : "sch"} dir={landingDir(lang)} lang={lang} style={{ fontFamily: landingFont(lang) }}>
       <style>{SCH_PAGE_CSS + GLOBAL_CSS}</style>
       <header className="sch-top">
         <Link href={href("/")} className="sch-logo" aria-label="Gadit" dir="ltr" translate="no">
@@ -121,7 +139,7 @@ export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { cop
               </ul>
             </div>
             <div className="sch-hero-visual">
-              <Shot name={selfPaced ? "student" : "stage"} phone={selfPaced} priority lang={lang} alt={C.shotAlt} />
+              <Shot name={selfPaced ? "tab-student" : "stage"} priority lang={lang} alt={C.shotAlt} />
             </div>
           </div>
         </section>
@@ -163,7 +181,7 @@ export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { cop
         </section>
 
         {C.tools.map((t, i) => (
-          <section key={t.img} className={`sch-band ${i % 2 ? "sch-white" : "sch-tint"}`}>
+          <section key={t.img} className={`sch-band ${i % 2 ? "sch-white" : "sch-tint"}`} style={selfPaced ? ({ background: SELF_BANDS[i % 4].band, "--blob": SELF_BANDS[i % 4].blob, "--kc": SELF_BANDS[i % 4].ink } as React.CSSProperties) : undefined}>
             <div className={`sch-feature${t.phone ? " is-phone" : ""}${i % 2 ? " is-flipped" : ""}`}>
               <div className="sch-feature-text">
                 <div className="sch-kicker sch-start">{t.kicker}</div>
@@ -262,7 +280,34 @@ export function SchoolsGlobalLanding({ copy: C, lang, selfPaced = false }: { cop
   );
 }
 
+/** One colour per screen on the self-paced page (Gadi 2026-12-02: more colour, more screens). */
+const SELF_BANDS = [
+  { band: "#FFF6DC", blob: "#FCD34D", ink: "#92400E" },
+  { band: "#EEF1FF", blob: "#A5B4FC", ink: "#4338CA" },
+  { band: "#FDEEF4", blob: "#F9A8D4", ink: "#BE185D" },
+  { band: "#E6F8EF", blob: "#6EE7B7", ink: "#047857" },
+];
+
 const GLOBAL_CSS = `
+.sch-tablet { width: 100%; max-width: 600px; margin: 0 auto; background: #0E1116; border-radius: 26px; padding: 12px; box-shadow: 0 34px 70px -24px rgba(16,40,60,0.50), 0 10px 22px rgba(16,40,60,0.12); box-sizing: border-box; }
+.sch-tablet-screen { border-radius: 14px; overflow: hidden; line-height: 0; background: #F2F6F4; aspect-ratio: 4 / 3; }
+.sch-tablet-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.sch-self .sch-hero { background: radial-gradient(circle at 88% 18%, rgba(252,211,77,0.55) 0, transparent 36%), radial-gradient(circle at 62% 92%, rgba(165,180,252,0.50) 0, transparent 40%), radial-gradient(circle at 6% 8%, rgba(110,231,183,0.45) 0, transparent 38%), #F6FBFA; }
+.sch-self .sch-hero-visual .sch-tablet { max-width: 620px; transform: rotate(1.5deg); }
+.sch-self .sch-feature-visual { background: var(--blob); border-radius: 36px; padding: clamp(16px, 3vw, 30px); }
+.sch-self .sch-feature .sch-kicker { color: var(--kc); background: #fff; display: inline-block; padding: 5px 14px; border-radius: 999px; }
+.sch-self .sch-feature .sch-list li::marker { color: var(--kc); }
+.sch-self .sch-step:nth-child(2) .sch-num { background: #D9A21B; }
+.sch-self .sch-step:nth-child(3) .sch-num { background: #7C3AED; }
+.sch-self .sch-step:nth-child(1) { border-top: 6px solid #0EA5A5; }
+.sch-self .sch-step:nth-child(2) { border-top: 6px solid #D9A21B; }
+.sch-self .sch-step:nth-child(3) { border-top: 6px solid #7C3AED; }
+.schs-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 920px; margin: 0 auto 34px; }
+.schs-num { color: #fff; border-radius: 20px; padding: 18px 20px; text-align: start; min-width: 0; }
+.schs-num b { display: block; font-size: clamp(30px, 5vw, 46px); line-height: 1; font-weight: 800; }
+.schs-num span { display: block; margin-top: 8px; font-size: 15px; font-weight: 600; }
+.schs-nums p { grid-column: 1 / -1; margin: 0; font-size: 13.5px; color: #6B5B2E; text-align: center; }
+@media (max-width: 560px) { .schs-nums { grid-template-columns: 1fr; } }
 /* A long language name (українська, Tshivenḓa) must not push the bar past a phone screen (2026-10-17). */
 @media (max-width: 480px) { .sch .sch-top-lang button[aria-haspopup] > span { display: none; } }
 .schg-toggle { display: flex; justify-content: center; gap: 6px; margin: 22px auto 0; background: #fff; border-radius: 999px; padding: 5px; width: max-content; max-width: 100%; box-shadow: var(--soft); }
