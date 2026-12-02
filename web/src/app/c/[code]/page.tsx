@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { ClassroomKidClient } from "./ClassroomKidClient";
 
 /**
@@ -14,10 +15,15 @@ import { ClassroomKidClient } from "./ClassroomKidClient";
  * one classroom computer." The class code is the only identifier; the
  * URL itself is the credential.
  */
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Classroom, Gadit",
   robots: { index: false, follow: false },
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 export default async function ClassroomKidRoute({
   params,

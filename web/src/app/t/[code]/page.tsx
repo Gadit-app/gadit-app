@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { TeacherByCodeClient } from "./TeacherByCodeClient";
 
 /**
@@ -11,10 +12,15 @@ import { TeacherByCodeClient } from "./TeacherByCodeClient";
  * with no login. Same Kahoot-style trust model as /c/<CODE>: the code
  * is the key.
  */
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Class insights, Gadit",
   robots: { index: false, follow: false },
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 export default async function TeacherByCodeRoute({
   params,

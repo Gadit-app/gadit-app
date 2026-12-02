@@ -30,6 +30,37 @@ export async function resolveShareLang(): Promise<string> {
   return hl || cl || "en";
 }
 
+/**
+ * The link preview of an ordinary page (Gadi 2026-12-02: every Gadit link
+ * shared on WhatsApp must say what that page is). A page that sets only
+ * `title`/`description` kept the root layout's openGraph, so its preview
+ * showed the homepage sentence. This copies the page's own title and
+ * description, already in the UI language, into openGraph and twitter.
+ */
+export async function sharePage(base: Metadata): Promise<Metadata> {
+  const title = typeof base.title === "string" ? base.title : null;
+  if (!title || base.openGraph) return base;
+  const lang = await resolveShareLang();
+  const description = typeof base.description === "string" ? base.description : undefined;
+  const ogImage = `/og/${OG_LANGS.includes(lang) ? lang : "default"}.jpg`;
+  return {
+    ...base,
+    openGraph: {
+      title,
+      ...(description ? { description } : {}),
+      siteName: "Gadit",
+      type: "website",
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      ...(description ? { description } : {}),
+      images: [ogImage],
+    },
+  };
+}
+
 export async function shareMetadata(
   copy: Record<string, ShareCopy>,
   opts: { noindex?: boolean } = {},

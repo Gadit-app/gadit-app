@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { TeacherClassroomClient } from "./TeacherClassroomClient";
 
 /**
@@ -9,10 +10,15 @@ import { TeacherClassroomClient } from "./TeacherClassroomClient";
  * export option. Only the school owner can open this page — auth
  * gating happens in the client.
  */
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Classroom, Gadit",
   robots: { index: false, follow: false },
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 export default async function ClassroomTeacherRoute({
   params,

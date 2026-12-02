@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { FamilyClient } from "./FamilyClient";
 
 /**
@@ -7,10 +8,15 @@ import { FamilyClient } from "./FamilyClient";
  * (generate QR + 6-digit code). All gating happens inside the client
  * (loading auth + family doc).
  */
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Family, Gadit",
   robots: { index: false, follow: false },
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 export default function FamilyRoute() {
   return <FamilyClient />;

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "@/lib/lang-packs-all"; // server: every language of the text packs
 import { headers } from "next/headers";
+import { sharePage } from "@/lib/landing-metadata";
 import { planCopy } from "@/lib/plan-copy";
 import { LANGUAGES } from "@/lib/i18n";
 import { wordIndex } from "@/lib/word-index";
@@ -24,14 +25,14 @@ const hubUrl = (l: string) => (l === "en" ? `${BASE}/words` : `${BASE}/${l}/word
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await pageLang();
-  return {
+  return sharePage({
     title: `${planCopy(lang, "wlHubTitle")}`,
     description: planCopy(lang, "wlHubSub"),
     alternates: {
       canonical: hubUrl(lang),
       languages: { ...Object.fromEntries(ALL_LANGS.map((l) => [l, hubUrl(l)])), "x-default": hubUrl("en") },
     },
-  };
+  });
 }
 
 export default async function WordsHub() {

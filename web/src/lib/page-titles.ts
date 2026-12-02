@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { resolveShareLang } from "./landing-metadata";
+import { resolveShareLang, sharePage } from "./landing-metadata";
 import DESCRIPTIONS from "./page-descriptions-i18n.json";
 
 /**
@@ -79,7 +79,7 @@ const describe = (lang: string, key: string): string | undefined => D[lang]?.[ke
 export async function pageMetadata(key: PageKey, base: Metadata = {}): Promise<Metadata> {
   const lang = await resolveShareLang();
   const description = describe(lang, key);
-  return { ...base, title: (T[lang] ?? T.en)[key], ...(description ? { description } : {}) };
+  return sharePage({ ...base, title: (T[lang] ?? T.en)[key], ...(description ? { description } : {}) });
 }
 
 /** Title and description of /privacy and /terms in the UI language. */
@@ -87,5 +87,5 @@ export async function legalMetadata(key: "privacy" | "terms", base: Metadata): P
   const lang = await resolveShareLang();
   const title = describe(lang, `${key}Title`);
   const description = describe(lang, key);
-  return { ...base, ...(title ? { title } : {}), ...(description ? { description } : {}) };
+  return sharePage({ ...base, ...(title ? { title } : {}), ...(description ? { description } : {}) });
 }

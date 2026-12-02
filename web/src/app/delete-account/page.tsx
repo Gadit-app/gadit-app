@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import type { ReactNode } from "react";
 import LegalPage from "@/components/LegalPage";
 import type { Lang } from "@/lib/i18n";
 
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Delete your account, Gadit",
   description: "How to delete your Gadit account and what data is removed.",
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 const LAST_UPDATED = "2026-08-19"; // ISO day; LegalPage writes it in the document's language
 

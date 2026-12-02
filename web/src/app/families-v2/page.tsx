@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { Suspense } from "react";
 import FamiliesV2Client from "./FamiliesV2Client";
 
@@ -11,10 +12,15 @@ import FamiliesV2Client from "./FamiliesV2Client";
  * new client replaces the live /families client and this route is removed.
  */
 
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: "Gadit for Families (preview)",
   robots: { index: false, follow: false },
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 export default function FamiliesV2Page() {
   return (

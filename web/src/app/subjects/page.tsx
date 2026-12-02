@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { resolveShareLang } from "@/lib/landing-metadata";
+import { resolveShareLang, sharePage } from "@/lib/landing-metadata";
 import { SubjectsClient } from "./SubjectsClient";
 
 /**
@@ -16,7 +16,7 @@ const TITLES: Record<string, string> = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await resolveShareLang();
-  return { title: TITLES[lang] ?? TITLES.en, robots: { index: false, follow: false } };
+  return sharePage({ title: TITLES[lang] ?? TITLES.en, robots: { index: false, follow: false } });
 }
 
 export default function SubjectsPage() {

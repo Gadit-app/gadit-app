@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sharePage } from "@/lib/landing-metadata";
 import { notFound } from "next/navigation";
 import LegalPage from "@/components/LegalPage";
 import { JP_YEN_LIVE } from "@/lib/jp-legal";
@@ -35,10 +36,15 @@ const JPY = {
 
 const TRIAL_DAYS = 14;
 
-export const metadata: Metadata = {
+const PAGE_META: Metadata = {
   title: `${TOKUSHOHO_LABEL}, Gadit`,
   description: "Gadit 特定商取引法に基づく表記 (Legal notice under the Act on Specified Commercial Transactions).",
 };
+
+/** The same title, also as the link preview (2026-12-02). */
+export function generateMetadata(): Promise<Metadata> {
+  return sharePage(PAGE_META);
+}
 
 const LAST_UPDATED = "2026-11-18"; // ISO day; LegalPage writes it in the document's language
 
