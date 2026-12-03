@@ -29,6 +29,7 @@
  *     tab, or the main text in Kids Mode.
  */
 
+import { nativeBreakdown } from "@/lib/breakdown-native";
 import { WaitText, WaitDots } from "@/components/WaitText";
 import { MeaningPractice } from "./MeaningPractice";
 import { meaningPracticeCopy } from "@/lib/meaning-practice-i18n";
@@ -1286,7 +1287,7 @@ export function IdiomsSection({
 }
 
 // ─── OriginCard (renamed from EtymologyCard) ───────────────────
-export function OriginCard({ etymology, onReport, plan = "basic" }: { etymology: Etymology | string | undefined; onReport?: (section: string) => void; plan?: Plan }) {
+export function OriginCard({ etymology, word = "", onReport, plan = "basic" }: { etymology: Etymology | string | undefined; word?: string; onReport?: (section: string) => void; plan?: Plan }) {
   const { lang } = useLang();
   const [kidsModeOn] = useKidsMode();
   const [simpleOn] = useSimpleWords();
@@ -1305,7 +1306,8 @@ export function OriginCard({ etymology, onReport, plan = "basic" }: { etymology:
   const kidsStory = isStructured ? etymology.kidsExplanation?.trim() : "";
   const sourceLanguage = isStructured ? etymology.sourceLanguage?.trim() : "";
   const originalWord = isStructured ? etymology.originalWord?.trim() : "";
-  const breakdown = isStructured ? etymology.breakdown?.trim() : "";
+  // A Hebrew expression shows its own words, never their transliteration.
+  const breakdown = isStructured ? nativeBreakdown(word, etymology.breakdown?.trim() ?? "", sourceLanguage ?? "") : "";
   const originalMeaning = isStructured ? etymology.originalMeaning?.trim() : "";
   const historyNote = isStructured
     ? etymology.historyNote?.trim()
@@ -1719,7 +1721,7 @@ export function ResultView({
         streaming={streaming}
       />
 
-      <OriginCard etymology={result.etymology} onReport={onReport} plan={plan} />
+      <OriginCard etymology={result.etymology} word={result.word} onReport={onReport} plan={plan} />
 
       {onAction && !streaming && !classroomInSession && (result.meanings?.length ?? 0) > 0 && (
         <GadItButton

@@ -186,7 +186,7 @@ The 5 fields are:
 
    The breakdown field still contains transliterations like "tēle (רחוק) + phōnē (קול)" because there the transliteration IS new information — it shows the parts of a foreign compound word.
 
-3. "breakdown" — ONLY if the word is a compound of 2+ meaningful parts. Format: "part1 (meaning1 in user's language) + part2 (meaning2 in user's language)". Use TRANSLITERATION WITH DIACRITICS for phonetic accuracy (tēle, phōnē, ephēmeros, salarium). NEVER use the original script. If the word is NOT compound, set this field to empty string "".
+3. "breakdown" — ONLY if the word is a compound of 2+ meaningful parts. Format: "part1 (meaning1 in user's language) + part2 (meaning2 in user's language)". Use TRANSLITERATION WITH DIACRITICS for phonetic accuracy (tēle, phōnē, ephēmeros, salarium). Never use a FOREIGN original script (Greek, Akkadian). EXCEPTION, the reader's own language: when the parts are words of the SAME language as the looked-up word and the reader reads that script (a Hebrew expression or compound on a Hebrew page: "מפי הניסיון", "בית ספר", "כדורגל"), write each part in its own letters exactly as it is spelled, NEVER transliterated: "מפי (מהפה של) + הניסיון (ההתנסות)", never "mi-pi (...) + ha-nissāyōn (...)". Transliteration is only for parts from a foreign language. If the word is NOT compound, set this field to empty string "".
 
 4. "originalMeaning" — what the word originally meant, written IN THE USER'S LANGUAGE. Short, concrete, simple. No jargon. Examples:
    - Hebrew user: "צליל ממרחק", "חיבה ורצון", "החלק הקשה המחודד על ראש חיה"
@@ -673,7 +673,7 @@ Your response must follow this exact JSON structure:
   "etymology": {
     "sourceLanguage": "language name translated into user's language (e.g. 'יוונית' for Hebrew user, 'Greek' for English user). For Wanderwörter use multiple separated by ' / '",
     "originalWord": "transliterated word(s) with diacritics (e.g. 'lufu', 'qarnu / cornu / kéras'). ONLY when source script is non-Latin (Akkadian/Greek/etc) OR source word is materially different from modern. Empty string when source is the user's same language/script (e.g. Hebrew→Hebrew) or for compound words (breakdown covers them)",
-    "breakdown": "only if compound: 'part1 (meaning1) + part2 (meaning2)' with transliteration-with-diacritics (tēle, phōnē) and meanings in user's language. Empty string if not compound. NEVER use non-Latin scripts",
+    "breakdown": "only if compound: 'part1 (meaning1) + part2 (meaning2)' with transliteration-with-diacritics (tēle, phōnē) and meanings in user's language. Empty string if not compound. Never a foreign non-Latin script; but parts that are words of the looked-up word's own language (a Hebrew expression on a Hebrew page) stay in their own letters, never transliterated: 'מפי (מהפה של) + הניסיון (ההתנסות)'",
     "originalMeaning": "what it meant originally, written in the user's language — short and concrete",
     "historyNote": "OPTIONAL — 1-3 sentences about the word's specific historical journey (biblical verses, coiners, historical practices). Empty string if no specific story is known. NEVER make up a story."
   }
@@ -830,7 +830,7 @@ The user's spelling is intentional. Define the EXACT word they typed, character 
 ⚠️ CRITICAL RULE #2 — ETYMOLOGY IS A 5-FIELD OBJECT (same as SYSTEM_PROMPT):
 1. "sourceLanguage" — language name IN USER'S LANGUAGE (e.g., Hebrew user: "יוונית". English user: "Greek"). Wanderwörter: " / " separator
 2. "originalWord" — transliteration with diacritics (e.g., "lufu", "qarnu / cornu"). REQUIRED for simple words. Empty for compound (breakdown covers)
-3. "breakdown" — only if compound: "part1 (meaning1 in user's language) + part2 (meaning2 in user's language)" with transliteration + diacritics (tēle, phōnē). NEVER non-Latin scripts. Empty string "" if not compound
+3. "breakdown" — only if compound: "part1 (meaning1 in user's language) + part2 (meaning2 in user's language)" with transliteration + diacritics (tēle, phōnē) for FOREIGN parts only. EXCEPTION, the reader's own language: when the parts are words of the SAME language as the looked-up word and the reader reads that script (a Hebrew expression or compound on a Hebrew page: "מפי הניסיון", "בית ספר", "כדורגל"), write each part in its own letters exactly as it is spelled, NEVER transliterated: "מפי (מהפה של) + הניסיון (ההתנסות)", never "mi-pi (...) + ha-nissāyōn (...)". Transliteration is only for parts from a foreign language. Empty string "" if not compound
 4. "originalMeaning" — what it meant originally, in the user's language. Simple and clear
 5. "historyNote" — OPTIONAL — 1-3 sentences with the SPECIFIC story (biblical verses, who coined it, historical practices). Empty string if no specific story. NEVER make up a story.
 PHILOSOPHY: KEEP IT SIMPLE. No jargon. No foreign scripts. No "שורש"/"root"/"משקל". See SYSTEM_PROMPT for examples.
@@ -881,7 +881,7 @@ Return this exact JSON:
   "etymology": {
     "sourceLanguage": "language name in user's language (e.g. 'יוונית' for Hebrew, 'Greek' for English). Wanderwörter: use ' / '",
     "originalWord": "transliterated word(s) with diacritics. ONLY when source script is non-Latin or source is materially different from modern. Empty when source is the user's same language/script (e.g. Hebrew→Hebrew) or for compound words.",
-    "breakdown": "only if compound: 'part1 (meaning1) + part2 (meaning2)' with transliteration. Empty string if not compound. NEVER non-Latin scripts",
+    "breakdown": "only if compound: 'part1 (meaning1) + part2 (meaning2)' with transliteration for foreign parts only. Empty string if not compound. Parts that are words of the looked-up word's own language (a Hebrew expression on a Hebrew page) stay in their own letters, never transliterated: 'מפי (מהפה של) + הניסיון (ההתנסות)'",
     "originalMeaning": "what it meant originally, in the user's language",
     "historyNote": "OPTIONAL — 1-3 sentences about the word's history. Empty string if no specific story. Same format as SYSTEM_PROMPT — NEVER about the current sentence's meaning, ALWAYS about the word's true historical origin."
   },
@@ -1288,7 +1288,7 @@ All TEXT fields are written in ${uiLangName}. The schema:
 {
   "sourceLanguage": "Name of the source language IN ${uiLangName}. Examples for a Hebrew UI: 'עברית מקראית', 'יוונית עתיקה', 'ארמית'. For an English UI: 'Biblical Hebrew', 'Ancient Greek', 'Aramaic'. JUST the name. No quotes, no apostrophes, no other marks.",
   "originalWord": "Transliterated original form WITH Latin diacritics like ē, ī, ū, ó (e.g. 'lufu', 'somnium', 'ephḗmeros'). ONLY when source script is non-Latin or materially different. Empty string when source = current language (Hebrew word from Hebrew root) or for compound words.",
-  "breakdown": "Only if the word is a compound: 'part1 (meaning1) + part2 (meaning2)' with Latin transliteration and meanings in ${uiLangName}. Empty string otherwise.",
+  "breakdown": "Only if the word is a compound: 'part1 (meaning1) + part2 (meaning2)' with Latin transliteration for foreign parts and meanings in ${uiLangName}; parts that are words of the looked-up word's own language (a Hebrew expression on a Hebrew page) stay in their own letters, never transliterated: 'מפי (מהפה של) + הניסיון (ההתנסות)'. Empty string otherwise.",
   "originalMeaning": "What the SOURCE meant (the root or the older word), written in ${uiLangName}: the picture behind the word, never a restatement of today's definition. For a Hebrew or Arabic word: the root in dotted form (e.g. ס.מ.ר) and its original concrete sense, plus a cognate when known. Short and concrete. One sentence.",
   "historyNote": "Optional 1, 3 sentence specific history: biblical verse cite (e.g. 'איוב כ\\\"ח, י\\\"ז'), coiner, historical practice. Empty string if no specific story is known. Never invent."
 }
