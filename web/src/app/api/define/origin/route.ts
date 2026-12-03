@@ -61,9 +61,11 @@ export async function POST(req: NextRequest) {
   const cached = (await ref.get()).data();
   if (!cached) return NextResponse.json({ done: false, reason: "missing" });
   if (!needsOriginRepair(cached)) return NextResponse.json({ done: false, reason: "not_needed" });
+  // The entry's own headword: the key can be a mistyped search ("j,uk" for חתול).
+  const head = typeof cached.word === "string" && cached.word.trim() ? cached.word.trim() : m[2];
   let fixed: { etymology?: Record<string, unknown> };
   try {
-    fixed = (await fixEtymology(cached, m[2], LANG_NAMES[m[1]], { force: true, strict: true })) as typeof fixed;
+    fixed = (await fixEtymology(cached, head, LANG_NAMES[m[1]], { force: true, strict: true })) as typeof fixed;
   } catch {
     // Nothing is written, so the word can be tried again.
     return NextResponse.json({ error: "upstream" }, { status: 503 });
