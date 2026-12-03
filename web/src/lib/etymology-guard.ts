@@ -72,13 +72,15 @@ export function needsOriginRepair(result: unknown): boolean {
 
 /** Rewrites a repeated (or, with force, a missing) origin. The result is
  *  marked etyChecked so a word is repaired at most once. */
-export async function fixEtymology<T>(result: T, word: string, uiLangName: string, opts: { force?: boolean } = {}): Promise<T> {
+export async function fixEtymology<T>(result: T, word: string, uiLangName: string, opts: { force?: boolean; strict?: boolean } = {}): Promise<T> {
   const r = result as unknown as Result;
   if (!r?.etymology || (!opts.force && !repeatsDefinition(r))) return result;
-  return { ...(await repairEtymology(r, word, uiLangName) as object), etyChecked: true } as unknown as T;
+  return { ...(await repairEtymology(r, word, uiLangName, opts.strict === true) as object), etyChecked: true } as unknown as T;
 }
 
-async function repairEtymology<T>(result: T, word: string, uiLangName: string): Promise<T> {
+/** strict: a failed call (no key, an error from the model, a timeout) throws
+ *  instead of counting as "tried", so a sweep can try that word again. */
+async function repairEtymology<T>(result: T, word: string, uiLangName: string, strict = false): Promise<T> {
   const r = result as unknown as Result;
   if (!r?.etymology) return result;
   // Whatever happens below, the definition is never shown again as the origin.
@@ -86,7 +88,7 @@ async function repairEtymology<T>(result: T, word: string, uiLangName: string): 
   // Isaiah that is not there), but gpt-5.4's are sound (the Proverbs verse for
   // "חרולים"), and it is the main model since 2026-10-14.
   const dropped = dropRepeatedOrigin(result);
-  if (!process.env.OPENAI_API_KEY) return dropped;
+  if (!process.env.OPENAI_API_KEY) { if (strict) throw new Error("no_key"); return dropped; }
   const defs = (r.meanings ?? []).map((m) => m?.meaning ?? "").filter(Boolean).join("; ");
   const sys = `You are an etymologist. The user gives a word and its current definitions. Explain WHERE THE WORD CAME FROM, not what it means today. All text in ${uiLangName}. Return JSON only:
 {"sourceLanguage": "<the language the word came from, e.g. Persian, Arabic, Aramaic, Biblical Hebrew, Greek, written in ${uiLangName}>",
@@ -105,7 +107,7 @@ Known traps: "understand" is under (= between, among) + stand, never "stand unde
       signal: AbortSignal.timeout(20000),
       body: JSON.stringify({ model: SMART_MODEL, reasoning_effort: "low", response_format: { type: "json_object" }, messages: [{ role: "system", content: sys }, { role: "user", content: `Word: ${word}\nCurrent definitions (do not repeat): ${defs}` }] }),
     });
-    if (!res.ok) return dropped;
+    if (!res.ok) { if (strict) throw new Error("upstream_" + res.status); return dropped; }
     const data = await res.json();
     const u = usageFrom(data);
     void logAiUsage({ feature: "etymology_fix", model: SMART_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut });
@@ -134,7 +136,8 @@ Known traps: "understand" is under (= between, among) + stand, never "stand unde
     }
     console.info(`[define] etymology rewritten for "${word}" (repeated the definition)`);
     return { ...(r as object), etymology: fixed } as unknown as T;
-  } catch {
+  } catch (e) {
+    if (strict) throw e;
     return dropped;
   }
 }
