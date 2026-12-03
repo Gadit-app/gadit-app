@@ -1862,6 +1862,8 @@ export async function POST(req: NextRequest) {
         // "תכשיט העשוי מחוליות"). Serve it without that line and repair the
         // cache after the response, once per word (crawlers never trigger it).
         let served: object = cached;
+        // The page asks /api/define/origin for the repaired origin (below).
+        let originPending = false;
         const repeats = repeatsDefinition(cached);
         // An entry saved before the self-definition check (2026-11-28) that
         // holds the word inside its own meaning is rewritten the same way,
@@ -1871,6 +1873,7 @@ export async function POST(req: NextRequest) {
         const originFix = repeats || needsOriginRepair(cached);
         if ((originFix || selfDef) && !isBotUA(req.headers.get("user-agent"))) {
           served = repeats ? dropRepeatedOrigin(cached) : cached;
+          originPending = originFix;
           const shown = served;
           after(async () => {
             if (repeats) await setCachedResult(hitKey, shown);
@@ -1884,7 +1887,7 @@ export async function POST(req: NextRequest) {
         // leaves before the page saves it (Gadi 2026-10-22).
         if (userInfo && !userInfo.impersonating) after(() => saveLookupToNotebook(userInfo.userId, userInfo.plan, served as Parameters<typeof saveLookupToNotebook>[2]).catch(() => {}));
         // Cached response — send as a single SSE event so the client can use one code path
-        const payload = { ...served, fromCache: true, ...(headWord !== String(word) ? { inflectedFrom: String(word).trim() } : {}) };
+        const payload = { ...served, fromCache: true, ...(originPending ? { originPending: hitKey } : {}), ...(headWord !== String(word) ? { inflectedFrom: String(word).trim() } : {}) };
         const body = `data: ${JSON.stringify({ type: "done", result: payload })}\n\n`;
         return new Response(body, {
           headers: {

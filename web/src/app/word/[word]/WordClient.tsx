@@ -1655,6 +1655,29 @@ export function WordClient({
 
       if (finalResult) {
         setResult(finalResult);
+        // An older entry whose origin is being repaired right now: ask for
+        // the repaired origin so the first person to open the word sees the
+        // root too, not only the next one (Gadi 2026-12-03, "ערמומי").
+        const pendingKey = (finalResult as { originPending?: string }).originPending;
+        if (pendingKey) {
+          const shownWord = finalResult.word;
+          void (async () => {
+            for (const wait of [6000, 8000, 10000]) {
+              await new Promise((r) => setTimeout(r, wait));
+              if (cancelled) return;
+              try {
+                const j = await (await fetch(`/api/define/origin?k=${encodeURIComponent(pendingKey)}`)).json();
+                if (cancelled) return;
+                if (j?.ready && j.etymology) {
+                  setResult((prev) => (prev && prev.word === shownWord
+                    ? { ...prev, etymology: { ...(typeof prev.etymology === "object" ? prev.etymology : {}), ...j.etymology } }
+                    : prev));
+                  return;
+                }
+              } catch { /* the page keeps what it has */ }
+            }
+          })();
+        }
         // Mark first-successful-search so the PWA install prompt can
         // wake up. Idempotent; safe to set on every successful result.
         try {
