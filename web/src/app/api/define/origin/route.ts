@@ -47,7 +47,7 @@ export async function GET(req: NextRequest) {
 const LANG_NAMES: Record<string, string> = { he: "Hebrew", en: "English", ar: "Arabic", ru: "Russian" };
 
 export async function POST(req: NextRequest) {
-  const token = (req.headers.get("authorization") ?? "").replace(/^Bearers+/i, "");
+  const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
   try {
     const email = String((await getAdminAuth().verifyIdToken(token)).email ?? "").toLowerCase();
     if (!INTERNAL_EMAILS.has(email)) return NextResponse.json({ error: "forbidden" }, { status: 403 });
