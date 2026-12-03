@@ -32,7 +32,12 @@ export function repeatsDefinition(r: Result): boolean {
   if (orig.length < 1) return false;
   const hebrew = /[א-ת]/.test(raw);
   const namesSource = /[א-ת]["'׳]?\.[א-ת]["'׳]?\.[א-ת]/.test(raw) || /[A-Za-zÀ-ɏ]{3,}/.test(raw);
-  if (hebrew && !namesSource) return true;
+  // A borrowed word shows its source word on its own line ("motto"), so a
+  // plain gloss of that word ("אמרה, מילה") IS the origin (Gadi 2026-12-03,
+  // "מוטו": the line was dropped and the origin said nothing about what the
+  // source word means). Only the overlap test below applies to it.
+  const borrowed = /[A-Za-zÀ-ɏ]{2,}/.test(String(r?.etymology?.originalWord ?? ""));
+  if (hebrew && !namesSource && !borrowed) return true;
   const defs = new Set(words((r.meanings ?? []).map((m) => m?.meaning ?? "").join(" ")));
   if (!defs.size) return false;
   const hit = orig.filter((w) => defs.has(w)).length;
