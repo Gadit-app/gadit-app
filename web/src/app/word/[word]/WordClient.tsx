@@ -1662,7 +1662,7 @@ export function WordClient({
         if (pendingKey) {
           const shownWord = finalResult.word;
           void (async () => {
-            for (const wait of [6000, 8000, 10000]) {
+            for (const wait of [6000, 8000, 10000, 12000]) {
               await new Promise((r) => setTimeout(r, wait));
               if (cancelled) return;
               try {
