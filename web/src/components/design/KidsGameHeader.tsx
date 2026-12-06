@@ -121,14 +121,32 @@ function gameFrom(addedAtDates: string[], server: ServerRank | null) {
     : {});
 }
 
+/** True on a phone or tablet (the width where the children's bottom bar shows). */
+function useNarrow(): boolean {
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const q = window.matchMedia("(max-width: 1023px)");
+    const on = () => setNarrow(q.matches);
+    on();
+    q.addEventListener("change", on);
+    return () => q.removeEventListener("change", on);
+  }, []);
+  return narrow;
+}
+
 export function KidsGameHeader({
   addedAtDates,
   lang,
   dir,
+  compact = false,
 }: {
   addedAtDates: string[];
   lang: string;
   dir: "rtl" | "ltr";
+  /** The home page on a phone or tablet: one slim row (rank, streak, weekly goal) the size of
+   *  the sentence box, in place of the four tiles that filled the screen. The skins live on
+   *  the games page there (Gadi 2026-12-06). */
+  compact?: boolean;
 }) {
   // Practice days (games, lessons, homework, reading, "say it") also keep
   // the streak alive (Gadi 2026-10-12); completed practices unlock avatar
@@ -139,6 +157,9 @@ export function KidsGameHeader({
   const g = useMemo(() => gameFrom(addedAtDates, server), [addedAtDates, server]);
 
   const [celebrateId, setCelebrateId] = useState(0);
+  const narrow = useNarrow();
+  // Which caption shows under the slim row: none, the streak's, or the weekly goal's.
+  const [stripCap, setStripCap] = useState<null | "streak" | "goal">(null);
   const [ranksOpen, setRanksOpen] = useState(false);
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -171,6 +192,42 @@ export function KidsGameHeader({
 
   const AMBER = "#F59E0B", TEAL = "#0EA5A5", PURPLE = "#8B5CF6";
   const showSkins = familyRole === "kid" && !!user && !!server;
+
+  if (compact && narrow) {
+    return (
+      <>
+        <div dir={dir} className="wb-kids-strip">
+          <KidsCelebration runId={celebrateId} />
+          <button type="button" className="wb-kids-strip-cell" onClick={() => setRanksOpen(true)}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={rankIconSrc(g.rank.key)} alt="" width={40} height={40} />
+            <span className="wb-kids-strip-label">{c.rankTitle}</span>
+            <span className="wb-kids-strip-val" style={{ color: PURPLE }}>{rankLabel(g.rank.key, lang)}</span>
+          </button>
+          <button type="button" className="wb-kids-strip-cell" aria-expanded={stripCap === "streak"} onClick={() => setStripCap((v) => (v === "streak" ? null : "streak"))}>
+            <span style={{ display: "flex", filter: g.streak === 0 ? "grayscale(1) opacity(0.55)" : "none" }}><GaditIcon name="streak" size={40} /></span>
+            <span className="wb-kids-strip-label">{c.streakTitle}</span>
+            <span className="wb-kids-strip-val" style={{ color: TEAL }}>{g.streak}</span>
+          </button>
+          <button type="button" className="wb-kids-strip-cell" aria-expanded={stripCap === "goal"} onClick={() => setStripCap((v) => (v === "goal" ? null : "goal"))}>
+            <GaditIcon name="goal" size={40} />
+            <span className="wb-kids-strip-label">{c.weeklyTitle}</span>
+            <span className="wb-kids-strip-val"><span style={{ color: weeklyDone ? "#059669" : AMBER }}>{g.weekly}</span>/{g.weeklyGoal}</span>
+          </button>
+        </div>
+        {stripCap && (
+          <p dir={dir} className="wb-kids-strip-cap">
+            {stripCap === "streak"
+              ? (g.streak > 0 ? c.streakDays(g.streak) : c.streakStart)
+              : (weeklyDone ? `✅ ${c.weeklyDone}` : c.weeklyProgress(g.weekly, g.weeklyGoal))}
+          </p>
+        )}
+        {ranksOpen && (
+          <RanksModal onClose={() => setRanksOpen(false)} points={g.points} currentIndex={g.rank.index} lang={lang} dir={dir} />
+        )}
+      </>
+    );
+  }
 
   return (
     <>
@@ -235,6 +292,22 @@ export function KidsGameHeader({
         />
       )}
     </>
+  );
+}
+
+/** "My skins" as a card of its own, for the top of the games page: skins are opened by
+ *  practices and games, so that is where a child looks for them (Gadi 2026-12-06). A child's
+ *  profile only; nothing until the practice count is known. */
+export function KidSkinsCard({ lang, dir }: { lang: string; dir: "rtl" | "ltr" }) {
+  const { user, familyRole, avatarId } = useAuth();
+  const server = useServerRank(user);
+  const [open, setOpen] = useState(false);
+  if (familyRole !== "kid" || !user || !server) return null;
+  return (
+    <div dir={dir} className="wb-kids-skins-card">
+      <NextSkinStrip practices={server.practices} lang={lang} dir={dir} onOpen={() => setOpen(true)} />
+      {open && <SkinsPanel user={user} lang={lang} dir={dir} practices={server.practices} avatarId={avatarId} onClose={() => setOpen(false)} />}
+    </div>
   );
 }
 

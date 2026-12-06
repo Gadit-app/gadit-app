@@ -35,6 +35,7 @@ import { v2 } from "@/lib/i18n-v2";
 import { useHref } from "@/lib/href";
 import { ShareButton, APP_SHARE_COPY } from "@/components/ShareButton";
 import { LangSwitchMobile } from "@/components/LangSwitchMobile";
+import { KidSkinsCard } from "@/components/design/KidsGameHeader";
 import { WbShellNav, WbShellBurger } from "@/components/design/WbShellChrome";
 import { WbUserMenu } from "@/components/design/WbUserMenu";
 import { useKidsMode } from "@/lib/use-kids-mode";
@@ -4761,6 +4762,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           <h1 className="wb-play-title"><GaditIcon name="play" size={48} className="wb-title-icon is-3d" />{t.menuTitle}</h1>
           <p className="wb-play-lede">{t.menuLede}</p>
         </div>
+        {isKidPlayer && <KidSkinsCard lang={lang} dir={dir} />}
 
         {pool === null && !fetchError && (
           <div className="wb-play-loading"><WaitDots className="gd-wait-big" /></div>

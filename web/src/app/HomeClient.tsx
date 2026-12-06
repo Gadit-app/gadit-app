@@ -464,7 +464,7 @@ export function HomePage() {
               weekly goal and explorer rank the moment they open the app. */}
           {familyRole === "kid" && kidDates && kidDates.length > 0 && (
             <div className="wb-home-game">
-              <KidsGameHeader addedAtDates={kidDates} lang={lang} dir={dir} />
+              <KidsGameHeader addedAtDates={kidDates} lang={lang} dir={dir} compact />
             </div>
           )}
 

@@ -804,12 +804,12 @@ export function WbShellBurger({
                 <div className="wb-kidnav-tiles">
                   <Link href={href("/read")} className={active === "read" ? "is-active" : ""} onClick={(e) => { setMoreOpen(false); backToStart(e, href("/read")); }}>
                     {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
-                    <img src="/kidnav/read.webp" alt="" width={56} height={56} />
+                    <img src="/icons/read.webp" alt="" width={56} height={56} />
                     <span>{READ_NAV[lang] ?? READ_NAV.en}</span>
                   </Link>
                   <Link href={href("/say")} className={active === "say" ? "is-active" : ""} onClick={(e) => { setMoreOpen(false); backToStart(e, href("/say")); }}>
                     {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
-                    <img src="/kidnav/say.webp" alt="" width={56} height={56} />
+                    <img src="/icons/say.webp" alt="" width={56} height={56} />
                     <span>{SAY_NAV[lang] ?? SAY_NAV.en}</span>
                   </Link>
                 </div>
@@ -819,14 +819,14 @@ export function WbShellBurger({
           )}
           <nav className="wb-kidnav" aria-label={MORE_NAV[lang] ?? MORE_NAV.en}>
             {([
-              ["search", href("/"), v2(lang, "navSearch"), active === "home"],
-              ["homework", href("/homework"), SPELL_NAV[lang] ?? SPELL_NAV.en, active === "spell" || active === "subjects"],
-              ["games", href("/play"), v2(lang, "navPlay"), active === "play"],
-              ["words", href("/notebook"), TREASURE_NAV[lang] ?? TREASURE_NAV.en, active === "notebook"],
+              ["/kidnav/search.webp", href("/"), v2(lang, "navSearch"), active === "home"],
+              ["/icons/spell.webp", href("/homework"), SPELL_NAV[lang] ?? SPELL_NAV.en, active === "spell" || active === "subjects"],
+              ["/icons/play.webp", href("/play"), v2(lang, "navPlay"), active === "play"],
+              ["/icons/notebook.webp", href("/notebook"), TREASURE_NAV[lang] ?? TREASURE_NAV.en, active === "notebook"],
             ] as [string, string, string, boolean][]).map(([icon, to, label, on]) => (
               <Link key={icon} href={to} className={`wb-kidnav-item${on && !moreOpen ? " is-active" : ""}`} onClick={(e) => { setMoreOpen(false); backToStart(e, to); }}>
                 {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
-                <img src={`/kidnav/${icon}.webp`} alt="" width={34} height={34} />
+                <img src={icon} alt="" width={34} height={34} />
                 <span>{label}</span>
               </Link>
             ))}
