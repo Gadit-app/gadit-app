@@ -80,6 +80,17 @@ function Spinner() {
   );
 }
 
+// A footer label such as "No account? Sign up": the question in grey, the action in teal.
+function QA({ label }: { label: string }) {
+  const m = label.match(/^(.*?[?؟？])\s*(.+)$/);
+  if (!m) return <b>{label}</b>;
+  return (
+    <>
+      <span>{m[1]}</span> <b>{m[2]}</b>
+    </>
+  );
+}
+
 // "Joining a family?" entry to the pairing-code screen. Critical on iOS: a
 // child who paired in Safari and then "Add to Home Screen" gets a standalone
 // PWA with ISOLATED storage — the Safari login does not carry over, so the
@@ -90,7 +101,7 @@ function Spinner() {
 // touching the 12 full v2 locales). Gadi 2026-09-15.
 const JOIN_FAMILY_CTA: Record<string, string> = {
   en: "Joining a family? Enter your code",
-  he: "מצטרפ/ת למשפחה? הזנת קוד",
+  he: "מצטרפים למשפחה? הזנת קוד",
   ar: "الانضمام إلى عائلة؟ أدخل الرمز",
   ru: "Присоединяетесь к семье? Введите код",
   es: "¿Te unes a una familia? Introduce tu código",
@@ -627,7 +638,12 @@ export function LoginModalV2() {
           </div>
 
           <div className="wb-login-field">
-            <label className="wb-login-label">{v2(lang, "loginPasswordLabel")}</label>
+            {/* "Forgot password?" sits on the label row, on the far side (Gadi 2026-12-06:
+                one line less, nothing left-over aligned to one edge). It comes after the
+                field in the page order, so Tab goes email, password, then this. */}
+            <div className="wb-login-label-row">
+              <label className="wb-login-label">{v2(lang, "loginPasswordLabel")}</label>
+            </div>
             <div className="wb-login-pwd-wrap">
               <input
                 ref={passwordRef}
@@ -656,6 +672,11 @@ export function LoginModalV2() {
                 <EyeIcon open={showPwd} />
               </button>
             </div>
+            {mode === "signin" && (
+              <button type="button" className="wb-login-forgot-btn wb-login-forgot-inline" disabled={busy} onClick={() => void sendReset()}>
+                {v2(lang, "loginForgotPassword")}
+              </button>
+            )}
           </div>
 
           {/* Age + terms checkbox now lives ABOVE the Google button , 
@@ -688,38 +709,39 @@ export function LoginModalV2() {
               </svg>
               {lh.magicLink}
             </button>
-            <div className="wb-login-forgot">
-              <button type="button" className="wb-login-forgot-btn" disabled={busy} onClick={() => void sendReset()}>
-                {v2(lang, "loginForgotPassword")}
-              </button>
-            </div>
           </>
         )}
 
-        <div className="wb-login-toggle">
+        {/* Under one line, two centred rows built the same way: the question in grey, the
+            action in teal (Gadi 2026-12-06, the clean layout: one filled colour in the window,
+            the sign-in button). Each label is one string per language, split at its question
+            mark; a language without one shows the whole label as the action. */}
+        <div className="wb-login-foot">
           <button
             type="button"
+            className="wb-login-foot-row"
             onClick={() => {
               setMode((m) => (m === "signin" ? "signup" : "signin"));
               setErrorKey("");
             }}
           >
-            {v2(lang, toggleKey)}
+            <QA label={v2(lang, toggleKey)} />
           </button>
-        </div>
-
-        {/* Family pairing entry — reachable from INSIDE the installed PWA so a
-            child can pair with the 6-digit code where the session will persist
-            (see JOIN_FAMILY_CTA note above). */}
-        <div className="wb-login-toggle" style={{ marginTop: 4 }}>
-          {/* A real button, not a grey footnote (Gadi 2026-10-25: a parent did
-              not see it and thought there was no way to enter a code). */}
-          <a
-            href={href("/join")}
-            onClick={() => setShowLoginModal(false)}
-            style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 6, fontSize: 14.5, fontWeight: 700, color: "var(--teal-deep, #0B8A8A)", border: "1.5px solid var(--teal, #0EA5A5)", borderRadius: 999, padding: "9px 18px", textDecoration: "none", background: "transparent" }}
-          >
-            {JOIN_FAMILY_CTA[lang] ?? JOIN_FAMILY_CTA.en}
+          {/* Family pairing entry, reachable from INSIDE the installed PWA so a child can
+              pair with the 6-digit code where the session will persist (see JOIN_FAMILY_CTA
+              note above). Not a grey footnote (Gadi 2026-10-25: a parent did not see it),
+              and not a second button (Gadi 2026-12-06): the child's face marks the row. */}
+          <a href={href("/join")} onClick={() => setShowLoginModal(false)} className="wb-login-foot-row">
+            <svg aria-hidden="true" width="26" height="26" viewBox="0 0 32 32" style={{ flex: "none" }}>
+              <circle cx="16" cy="16" r="16" fill="#FDE9C4" />
+              <circle cx="16" cy="14.6" r="9.3" fill="#6B3F1D" />
+              <circle cx="16" cy="16.8" r="8" fill="#FFD7B0" />
+              <path d="M8.2 15c1.4-5.2 4.9-7.2 8-7.2 3.7 0 6.4 2.3 7.6 6.9-2.7.2-5.1-1-6.8-3.1-1.6 2.3-5 3.5-8.8 3.4z" fill="#6B3F1D" />
+              <circle cx="13" cy="17.4" r="1.05" fill="#3A2A1A" /><circle cx="19" cy="17.4" r="1.05" fill="#3A2A1A" />
+              <circle cx="11.2" cy="19.9" r="1.5" fill="#FF9E8A" opacity="0.7" /><circle cx="20.8" cy="19.9" r="1.5" fill="#FF9E8A" opacity="0.7" />
+              <path d="M13.3 20.4c.8 1 1.7 1.5 2.7 1.5s1.9-.5 2.7-1.5" fill="none" stroke="#3A2A1A" strokeWidth="1.2" strokeLinecap="round" />
+            </svg>
+            <QA label={JOIN_FAMILY_CTA[lang] ?? JOIN_FAMILY_CTA.en} />
           </a>
         </div>
       </div>

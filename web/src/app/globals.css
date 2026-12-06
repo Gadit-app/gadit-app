@@ -5163,17 +5163,20 @@ html[data-theme="dark"] .wordbook .wb-verb-stamp-pos {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: rgba(14, 165, 165, 0.08);
-  color: #0F6F6C;
+  /* Same family as the Google button: white with a grey frame. The sign-in button is the
+     only filled colour in the window (Gadi 2026-12-06). */
+  background: var(--surface);
+  color: var(--ink);
   font-family: var(--wb-he);
   font-size: 14.5px;
-  font-weight: 600;
+  font-weight: 500;
   padding: 11px 14px;
   border-radius: 10px;
-  border: 1px solid rgba(14, 165, 165, 0.28);
+  border: 1px solid var(--rule);
   cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
-.wordbook .wb-login-magic:hover:not(:disabled) { background: rgba(14, 165, 165, 0.14); }
+.wordbook .wb-login-magic:hover:not(:disabled) { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(14, 165, 165, 0.10); }
 .wordbook .wb-login-magic:disabled { opacity: 0.55; cursor: default; }
 .wordbook .wb-login-error.wb-login-help {
   flex-direction: column;
@@ -5422,6 +5425,37 @@ html[data-theme="dark"] .wordbook .wb-word-searchbar-stage {
 }
 .wordbook .wb-login-forgot-btn:hover:not(:disabled) { color: var(--teal); }
 .wordbook .wb-login-forgot-btn:disabled { opacity: 0.55; cursor: default; }
+/* Password field: the label on one side of its row, "forgot password?" on the other. The
+   link comes after the input in the page (Tab order), and is lifted onto the label row. */
+.wordbook .wb-login-field:has(.wb-login-forgot-inline) { display: grid; grid-template-columns: 1fr auto; align-items: baseline; }
+.wordbook .wb-login-field:has(.wb-login-forgot-inline) .wb-login-label-row { grid-column: 1; grid-row: 1; }
+.wordbook .wb-login-field:has(.wb-login-forgot-inline) .wb-login-pwd-wrap { grid-column: 1 / -1; grid-row: 2; }
+.wordbook .wb-login-forgot-inline { grid-column: 2; grid-row: 1; text-decoration: none; padding: 0 2px; margin-bottom: 6px; }
+/* Footer of the sign-in window: one line, then centred rows, question in grey + action in teal. */
+.wordbook .wb-login-foot {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.wordbook .wb-login-foot-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 3px 6px;
+  font-family: var(--wb-he);
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+.wordbook .wb-login-foot-row b { color: var(--teal-edge, #0B8A8A); font-weight: 700; }
+.wordbook .wb-login-foot-row:hover b { text-decoration: underline; }
 .wordbook .wb-login-toggle {
   margin-top: 16px;
   text-align: center;
