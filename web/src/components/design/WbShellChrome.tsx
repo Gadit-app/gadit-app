@@ -608,7 +608,16 @@ export function WbShellBurger({
   const menuRef = useRef<HTMLDivElement | null>(null);
   // The children's bottom bar (see useKidNav). It is drawn into this page's own .wordbook
   // root, so it keeps the page's colours and skin, and stays fixed to the screen.
-  const kidNavOn = useKidNav() && !hideKidNav;
+  const kidViewer = useKidNav();
+  const kidNavOn = kidViewer && !hideKidNav;
+  // A child at the screen: the page footers (pricing, terms, the "Gad v." line) are hidden,
+  // on every screen size and also while the bar steps aside for a game (Gadi 2026-12-06:
+  // that text is not for children and only confuses them).
+  useEffect(() => {
+    if (!kidViewer) return;
+    document.body.classList.add("is-kid-viewer");
+    return () => document.body.classList.remove("is-kid-viewer");
+  }, [kidViewer]);
   const [moreOpen, setMoreOpen] = useState(false);
   const [navRoot, setNavRoot] = useState<Element | null>(null);
   useEffect(() => {

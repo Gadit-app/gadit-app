@@ -12680,3 +12680,6 @@ html[data-theme="dark"] .wordbook .wb-kids-strip { background: #2A3634; border-c
 .wordbook .wb-kidnav-testers { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-top: 8px; padding: 10px 6px 0; border-top: 1px solid var(--rule, #e3e7ea); font-family: var(--wb-he); font-size: 13.5px; }
 .wordbook .wb-kidnav-testers a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
 @media (max-width: 1023px) { body.has-kid-nav .tst-fab { display: none; } }
+
+/* A child at the screen sees no page footer and no "Gad v." line (see WbShellBurger). */
+body.is-kid-viewer .wordbook .wb-home-footer, body.is-kid-viewer .wordbook .wb-verb-stamp { display: none; }
