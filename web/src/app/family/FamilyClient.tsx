@@ -4384,17 +4384,34 @@ html[data-theme] .wordbook.fam-shell-page {
 
 @media (max-width: 820px) {
   .fam-shell { flex-direction: column; gap: 14px; padding: 14px 12px 40px; }
+  /* Phone: the three tabs fill the width, a third each, icon over the word, so none is
+     ever cut (Gadi 2026-12-06: the row of four scrolled sideways and its last item, the
+     dictionary link, was cut at the edge). The dictionary link leaves the row and sits
+     above it as a small way back. */
   .fam-shell-side {
     width: 100%; position: static; min-height: 0;
-    flex-direction: row; align-items: center; gap: 8px;
-    padding: 10px; overflow-x: auto;
+    flex-direction: column; align-items: stretch; gap: 8px;
+    padding: 0; background: transparent; border: none; box-shadow: none; border-radius: 0;
   }
   .fam-shell-brand { display: none; }
-  .fam-shell-nav { flex-direction: row; gap: 6px; }
-  .fam-nav-item { padding: 9px 13px; white-space: nowrap; }
-  .fam-shell-side-foot {
-    margin-top: 0; padding-top: 0; padding-inline-start: 8px;
-    border-top: none; border-inline-start: 1px solid rgba(31,41,55,0.08);
+  .fam-shell-nav {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;
+    background: #fff; border: 1px solid rgba(31,41,55,0.08); border-radius: 16px;
+    padding: 6px; box-shadow: 0 8px 24px rgba(31,41,55,0.05);
   }
+  .fam-shell-nav .fam-nav-item {
+    flex-direction: column; justify-content: center; gap: 5px;
+    padding: 9px 4px 8px; font-size: 13.5px; line-height: 1.2; text-align: center;
+  }
+  .fam-shell-side-foot { order: -1; margin-top: 0; padding-top: 0; border-top: none; }
+  .fam-nav-back {
+    display: inline-flex; width: auto; gap: 6px; padding: 4px 6px;
+    background: transparent; border: none; color: var(--ink-muted, #5C6270);
+    font-size: 13.5px; font-weight: 600;
+  }
+  .fam-nav-back:hover { background: transparent; color: #0b7d7d; }
+  .fam-nav-back svg { display: none; }
+  .fam-nav-back::before { content: "←"; font-size: 15px; line-height: 1; }
+  [dir="rtl"] .fam-nav-back::before { content: "→"; }
 }
 `;
