@@ -33,6 +33,7 @@
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import Link from "next/link";
 import { createPortal } from "react-dom";
+import { TesterButton } from "@/components/TesterButton";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
 import { useKidsMode } from "@/lib/use-kids-mode";
@@ -581,7 +582,7 @@ export function WbShellBurger({
   hideKidNav?: boolean;
 }) {
   const links = useNavLinks();
-  const { user, promptLogin, familyRole } = useAuth();
+  const { user, promptLogin, familyRole, tester } = useAuth();
   const { lang, setLang, dir } = useLang();
   const href = useHref();
   const router = useRouter();
@@ -814,6 +815,15 @@ export function WbShellBurger({
                   </Link>
                 </div>
                 <div className="wb-shell-mobile-menu wb-kidnav-list">{settings}</div>
+                {/* Testers (the children who test for us): their report button, checklist and pay page
+                    live here, not as round buttons over every screen (Gadi 2026-12-06). */}
+                {tester && (
+                  <div className="wb-kidnav-testers">
+                    <TesterButton game={active ?? "home"} />
+                    <a href={`${href("/tester")}#checks`}>✅ {lang === "he" ? "רשימת הבדיקות שלי" : "My checklist"}</a>
+                    <a href={href("/tester")}>💰 {lang === "he" ? "התשלום החודשי שלי" : "My monthly pay"}</a>
+                  </div>
+                )}
               </div>
             </>
           )}

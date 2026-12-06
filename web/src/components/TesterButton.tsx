@@ -162,6 +162,10 @@ export function TesterButton({ game, word, className, floating }: { game: string
                     </button>
                   ))}
                 </div>
+                {/* The checklist and the pay page were two more round buttons on every screen; they
+                    are links here now, so one button is left (Gadi 2026-12-06: three buttons on
+                    every page hid how the screens really look). */}
+                <a className="tst-pay" href={`${lang === "en" ? "" : `/${lang}`}/tester#checks`}>✅ {lang === "he" ? "רשימת הבדיקות שלי" : "My checklist"}</a>
                 <a className="tst-pay" href={`${lang === "en" ? "" : `/${lang}`}/tester`}>{c.myPay}</a>
                 <button type="button" className="tst-close" onClick={close}>{c.close}</button>
               </>
@@ -219,14 +223,9 @@ export function TesterFab() {
   const lang = hasLang ? segs[0] : "";
   const base = `${lang ? `/${lang}` : ""}/tester`;
   const he = lang === "he";
-  // My checklist and my monthly pay sit right above the 🧪 (Gadi 2026-11-02)
-  return (
-    <>
-      <a className="tst-fab is-checks" href={`${base}#checks`} aria-label={he ? "רשימת הבדיקות שלי" : "My checklist"} title={he ? "רשימת הבדיקות שלי" : "My checklist"}>✅</a>
-      <a className="tst-fab is-pay" href={base} aria-label={he ? "התשלום החודשי שלי" : "My monthly pay"} title={he ? "התשלום החודשי שלי" : "My monthly pay"}>💰</a>
-      <TesterButton game={first || "home"} floating />
-    </>
-  );
+  // One button. My checklist and my monthly pay are links inside its window (Gadi 2026-12-06).
+  // With the children's bottom bar on screen even this one is hidden: its entry is in "More".
+  return <TesterButton game={first || "home"} floating />;
 }
 
 const CSS = `

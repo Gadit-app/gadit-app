@@ -5170,7 +5170,8 @@ html[data-theme] .wordbook .wb-goal-says { color: var(--ink-soft, #5C6B66); }
 .wordbook .wb-play-box .wb-play-pick select { font-size: 14px; width: auto; min-width: 0; max-width: min(64vw, 300px); }
 html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
 /* Phone: the name above its field, so the fields sit side by side and line up on one edge when they wrap (Gadi 2026-11-29). */
-@media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } .wb-play-box { gap: 8px 12px; align-items: flex-start; } .wordbook .wb-play-box .wb-play-pick { flex-direction: column; align-items: flex-start; gap: 3px; font-size: 12.5px; min-width: 0; } .wordbook .wb-play-box .wb-play-pick select { font-size: 13.5px; padding: 6px 8px; max-width: 56vw; } }
+@media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } .wb-play-box { gap: 8px 12px; align-items: center; } .wordbook .wb-play-box .wb-play-pick { flex-direction: row; align-items: center; gap: 5px; font-size: 12.5px; min-width: 0; } .wordbook .wb-play-box .wb-play-pick select { font-size: 13.5px; padding: 6px 8px; max-width: 40vw; text-overflow: ellipsis; } }
+/* On a phone each name sits beside its chooser, and the two choosers share one line (Gadi 2026-12-06). */
 /* A step of the path, on the corner of the card. */
 .wordbook .wb-play-grid li { position: relative; }
 .wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }

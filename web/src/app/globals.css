@@ -12675,3 +12675,8 @@ html[data-theme="dark"] .wordbook .wb-word-sentence-input::placeholder { color: 
 html[data-theme="dark"] .wordbook .wb-kids-strip { background: #2A3634; border-color: rgba(255, 255, 255, .2); }
 /* The skins card at the top of the games page (a child's profile). */
 .wordbook .wb-kids-skins-card { max-width: 420px; margin: 0 auto 18px; }
+
+/* Testers with the children's bottom bar: no round button over the screens; the entry is a row in "More". */
+.wordbook .wb-kidnav-testers { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-top: 8px; padding: 10px 6px 0; border-top: 1px solid var(--rule, #e3e7ea); font-family: var(--wb-he); font-size: 13.5px; }
+.wordbook .wb-kidnav-testers a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+@media (max-width: 1023px) { body.has-kid-nav .tst-fab { display: none; } }
