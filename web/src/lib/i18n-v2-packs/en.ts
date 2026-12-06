@@ -38,7 +38,7 @@ const t: V2Strings = {
  "footerLanguagesNote": "30+ languages",
  "signIn": "Sign in",
  "startFree": "Start free",
- "verbStampDef": "to understand a word, fully",
+ "verbStampDef": "to Gad a word means to fully get it",
  "navSearch": "Search",
  "navNotebook": "Notebook",
  "navPricing": "Pricing",
