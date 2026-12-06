@@ -12598,3 +12598,57 @@ html[data-theme="dark"] .wordbook .wb-word-sentence-input::placeholder { color: 
 @media (max-width: 600px) {
   .gd-wordies-chip { display: none !important; }
 }
+
+/* The children's bottom bar (Gadi 2026-12-06): five drawn icons with a word under each, fixed
+   to the bottom of a phone or tablet, for a child's profile or Kids Mode. "More" opens a sheet
+   with the two reading tools, the language and the account, and takes the place of the three
+   lines for these viewers. Nothing on a computer. */
+.wb-kidnav, .wb-kidnav-scrim, .wb-kidnav-sheet, .wordbook .wb-kid-school-tabs { display: none; }
+@media (max-width: 1023px) {
+  body.has-kid-nav { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  body.has-kid-nav .wordbook .wb-shell-burger { display: none; }
+  .wordbook .wb-kidnav {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px;
+    position: fixed; inset-inline: 0; bottom: 0; z-index: 90;
+    background: var(--surface, #fff); border-top: 1px solid var(--rule, #e3e7ea);
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.06);
+  }
+  .wordbook .wb-kidnav-item {
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+    min-width: 0; padding: 6px 2px 5px; border-radius: 14px; border: none; background: transparent;
+    font-family: var(--wb-he); font-size: 12px; font-weight: 600; line-height: 1.15;
+    color: var(--ink-muted); text-decoration: none; text-align: center; cursor: pointer;
+  }
+  .wordbook .wb-kidnav-item img { width: 34px; height: 34px; }
+  .wordbook .wb-kidnav-item span { max-width: 100%; overflow-wrap: anywhere; }
+  .wordbook .wb-kidnav-item.is-active { background: var(--teal-soft, #E0F6F4); color: var(--teal-edge, #0B8A8A); }
+  .wordbook .wb-kidnav-scrim { display: block; position: fixed; inset: 0; z-index: 88; background: rgba(15, 23, 42, 0.35); }
+  .wordbook .wb-kidnav-sheet {
+    display: block; position: fixed; inset-inline: 0; z-index: 89;
+    bottom: calc(70px + env(safe-area-inset-bottom, 0px));
+    max-height: 70vh; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--surface, #fff); border-radius: 20px 20px 0 0; padding: 16px 14px 18px;
+    box-shadow: 0 -10px 30px rgba(15, 23, 42, 0.16);
+  }
+  .wordbook .wb-kidnav-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+  .wordbook .wb-kidnav-tiles a {
+    display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 8px 12px;
+    border: 1px solid var(--rule, #e3e7ea); border-radius: 16px; background: var(--surface, #fff);
+    font-family: var(--wb-he); font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; text-align: center;
+  }
+  .wordbook .wb-kidnav-tiles a.is-active { background: var(--teal-soft, #E0F6F4); border-color: transparent; color: var(--teal-edge, #0B8A8A); }
+  .wordbook .wb-kidnav-tiles img { width: 56px; height: 56px; }
+  .wordbook .wb-kidnav-list.wb-shell-mobile-menu {
+    position: static; inset: auto; border: none; box-shadow: none; padding: 0; min-width: 0; background: transparent;
+  }
+  .wordbook .wb-kid-school-tabs {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0 0 14px;
+    background: var(--surface, #fff); border: 1px solid var(--rule, #e3e7ea); border-radius: 14px; padding: 4px;
+  }
+  .wordbook .wb-kid-school-tabs a {
+    padding: 9px 6px; border-radius: 10px; text-align: center; text-decoration: none;
+    font-family: var(--wb-he); font-size: 14.5px; font-weight: 600; color: var(--ink-muted);
+  }
+  .wordbook .wb-kid-school-tabs a.is-active { background: var(--teal-soft, #E0F6F4); color: var(--teal-edge, #0B8A8A); }
+}

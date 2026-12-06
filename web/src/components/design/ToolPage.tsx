@@ -20,7 +20,7 @@ import { LangSearchList } from "@/components/LangSearch";
 import { v2 } from "@/lib/i18n-v2";
 import { ShareButton, APP_SHARE_COPY } from "@/components/ShareButton";
 import { LangSwitchMobile } from "@/components/LangSwitchMobile";
-import { WbShellNav, WbShellBurger, type NavKey } from "@/components/design/WbShellChrome";
+import { WbShellNav, WbShellBurger, KidSchoolTabs, type NavKey } from "@/components/design/WbShellChrome";
 import { WbUserMenu } from "@/components/design/WbUserMenu";
 import { AppearancePicker } from "@/components/AppearancePicker";
 import { ToolKidsToggle } from "@/components/design/ToolKidsToggle";
@@ -68,6 +68,7 @@ export function ToolPage({ active, title, titleExtra, sub, width = 880, children
       </header>
 
       <main className="wb-tool-main" style={{ maxWidth: width }}>
+        {(active === "spell" || active === "subjects") && <KidSchoolTabs active={active} />}
         {title && (
           <div className="wb-tool-hero">
             <h1 className="wb-tool-title">

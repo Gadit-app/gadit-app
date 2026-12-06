@@ -32,6 +32,7 @@
 
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import Link from "next/link";
+import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
 import { useKidsMode } from "@/lib/use-kids-mode";
@@ -306,6 +307,46 @@ function anonymousLinks(lang: Lang, href: (p: string) => string): NavLink[] {
   ];
 }
 
+// "More": the last item of the children's bottom bar (Gadi 2026-12-06). Local map, en fallback.
+const MORE_NAV: Record<string, string> = {
+  en: "More", he: "עוד", ar: "المزيد", ru: "Ещё", es: "Más", pt: "Mais", fr: "Plus", de: "Mehr",
+  cs: "Více", sk: "Viac", it: "Altro", nl: "Meer", uk: "Ще", tr: "Daha", pl: "Więcej", fa: "بیشتر",
+  id: "Lainnya", el: "Άλλα", hi: "और", ja: "その他", am: "ተጨማሪ", zu: "Okuningi", xh: "Okungakumbi",
+  nso: "Tše dingwe", tn: "Tse dingwe", st: "Tse ding", ts: "Swin'wana", ss: "Lokunye", ve: "Zwiṅwe",
+  nr: "Okunengi", vi: "Thêm", fil: "Iba pa", af: "Meer", sw: "Zaidi", "zh-CN": "更多", "zh-TW": "更多",
+  ko: "더보기", th: "เพิ่มเติม", bn: "আরও", da: "Mere", hu: "Több",
+};
+
+/** A child at the screen: a child's own profile, or a Family account with Kids Mode on. Such a
+ *  viewer gets the bottom bar on a phone or tablet (Gadi 2026-12-06: a young child does not
+ *  always guess that the games are behind the three lines). Same test as the children's nav. */
+export function useKidNav(): boolean {
+  const { user, plan, familyRole, kidsAccess } = useAuth();
+  const [kidsMode] = useKidsMode();
+  return familyRole === "kid" || (!!user && plan === "deep" && kidsAccess && kidsMode);
+}
+
+/** Homework and Subjects are one item in the children's bottom bar ("the school things"), so
+ *  each of the two pages shows these two tabs on a phone. Nothing in a language without the
+ *  subjects catalog, and nothing for a grown-up. */
+export function KidSchoolTabs({ active }: { active: "spell" | "subjects" }) {
+  const kid = useKidNav();
+  const { lang } = useLang();
+  const href = useHref();
+  const subjLang = subjectsLangFor(lang);
+  if (!kid || !subjLang) return null;
+  return (
+    <div className="wb-kid-school-tabs">
+      <Link href={href("/homework")} className={active === "spell" ? "is-active" : ""} onClick={(e) => backToStart(e, href("/homework"))}>
+        {SPELL_NAV[lang] ?? SPELL_NAV.en}
+      </Link>
+      <Link href={href("/subjects")} className={active === "subjects" ? "is-active" : ""} onClick={(e) => backToStart(e, href("/subjects"))}>
+        {SUBJECTS_NAV[subjLang]}
+      </Link>
+    </div>
+  );
+}
+
 /** `placeholder`: while sign-in resolves, return the anonymous links instead
  *  of none, for the caller to render invisibly (Gadi 2026-11-18, SEO: the
  *  server HTML then holds the links to the landing pages, which search
@@ -532,9 +573,12 @@ export function WbShellNav({ active }: { active?: NavKey }) {
 export function WbShellBurger({
   active,
   extra,
+  hideKidNav = false,
 }: {
   active?: NavKey;
   extra?: (close: () => void) => ReactNode;
+  /** A game or a lesson fills the screen: the children's bottom bar steps aside. */
+  hideKidNav?: boolean;
 }) {
   const links = useNavLinks();
   const { user, promptLogin, familyRole } = useAuth();
@@ -561,6 +605,17 @@ export function WbShellBurger({
   }, []);
   const burgerRef = useRef<HTMLButtonElement | null>(null);
   const menuRef = useRef<HTMLDivElement | null>(null);
+  // The children's bottom bar (see useKidNav). It is drawn into this page's own .wordbook
+  // root, so it keeps the page's colours and skin, and stays fixed to the screen.
+  const kidNavOn = useKidNav() && !hideKidNav;
+  const [moreOpen, setMoreOpen] = useState(false);
+  const [navRoot, setNavRoot] = useState<Element | null>(null);
+  useEffect(() => {
+    if (!kidNavOn) return;
+    setNavRoot(burgerRef.current?.closest(".wordbook") ?? document.body);
+    document.body.classList.add("has-kid-nav");
+    return () => document.body.classList.remove("has-kid-nav");
+  }, [kidNavOn]);
 
   useEffect(() => {
     if (!open) return;
@@ -583,60 +638,9 @@ export function WbShellBurger({
     };
   }, [open]);
 
-  return (
+  // Language, install and account: the same rows in the dropdown and in the children's "More" sheet.
+  const settings = (
     <>
-      <button
-        ref={burgerRef}
-        type="button"
-        className="wb-shell-burger"
-        aria-label={open ? "Close menu" : "Open menu"}
-        aria-expanded={open}
-        onClick={() => setOpen((v) => !v)}
-      >
-        {open ? (
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-            <path d="M6 6l12 12M18 6L6 18" />
-          </svg>
-        ) : (
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        )}
-      </button>
-      {open && (
-        <div ref={menuRef} className="wb-shell-mobile-menu" role="menu">
-          {extra && (
-            <>
-              {extra(() => setOpen(false))}
-              <div className="wb-shell-mobile-menu-sep" />
-            </>
-          )}
-          {active !== "home" && (
-            <Link href={href("/")} className="wb-shell-mobile-link" onClick={() => setOpen(false)}>
-              {v2(lang, "navSearch")}
-            </Link>
-          )}
-          {links.map((l) =>
-            l.key === "affiliates" ? (
-              <button
-                key={l.key}
-                type="button"
-                className={`wb-shell-mobile-link${active === l.key ? " is-active" : ""}`}
-                onClick={async () => { setOpen(false); router.push(await resolvePartnerArea(user, href)); }}
-              >
-                {l.label}
-              </button>
-            ) : (
-              <Link
-                key={l.key}
-                href={l.href}
-                className={`wb-shell-mobile-link${active === l.key ? " is-active" : ""}${BUY_NAV_KEYS.has(l.key) ? " gd-buy" : ""}`}
-                onClick={(e) => { setOpen(false); backToStart(e, l.href); }}
-              >
-                {l.label}
-              </Link>
-            ),
-          )}
           {/* Language — expandable so the 30+ list doesn't dominate the menu.
               Names in the viewer's own language (native label as a hint). */}
           <div className="wb-shell-mobile-menu-sep" />
@@ -710,6 +714,64 @@ export function WbShellBurger({
               {v2(lang, "signIn")}
             </button>
           )}
+    </>
+  );
+
+  return (
+    <>
+      <button
+        ref={burgerRef}
+        type="button"
+        className="wb-shell-burger"
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        {open ? (
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        ) : (
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        )}
+      </button>
+      {open && (
+        <div ref={menuRef} className="wb-shell-mobile-menu" role="menu">
+          {extra && (
+            <>
+              {extra(() => setOpen(false))}
+              <div className="wb-shell-mobile-menu-sep" />
+            </>
+          )}
+          {active !== "home" && (
+            <Link href={href("/")} className="wb-shell-mobile-link" onClick={() => setOpen(false)}>
+              {v2(lang, "navSearch")}
+            </Link>
+          )}
+          {links.map((l) =>
+            l.key === "affiliates" ? (
+              <button
+                key={l.key}
+                type="button"
+                className={`wb-shell-mobile-link${active === l.key ? " is-active" : ""}`}
+                onClick={async () => { setOpen(false); router.push(await resolvePartnerArea(user, href)); }}
+              >
+                {l.label}
+              </button>
+            ) : (
+              <Link
+                key={l.key}
+                href={l.href}
+                className={`wb-shell-mobile-link${active === l.key ? " is-active" : ""}${BUY_NAV_KEYS.has(l.key) ? " gd-buy" : ""}`}
+                onClick={(e) => { setOpen(false); backToStart(e, l.href); }}
+              >
+                {l.label}
+              </Link>
+            ),
+          )}
+          {settings}
           {/* Dark mode also lives here, not only in the avatar menu: people
               open the hamburger looking for settings, so hiding the toggle in
               a different menu made it undiscoverable (Gadi 2026-08-21). Adults
@@ -732,6 +794,50 @@ export function WbShellBurger({
             </>
           )}
         </div>
+      )}
+      {kidNavOn && navRoot && createPortal(
+        <>
+          {moreOpen && (
+            <>
+              <div className="wb-kidnav-scrim" onClick={() => setMoreOpen(false)} />
+              <div className="wb-kidnav-sheet" role="dialog" aria-label={MORE_NAV[lang] ?? MORE_NAV.en}>
+                <div className="wb-kidnav-tiles">
+                  <Link href={href("/read")} className={active === "read" ? "is-active" : ""} onClick={(e) => { setMoreOpen(false); backToStart(e, href("/read")); }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
+                    <img src="/kidnav/read.webp" alt="" width={56} height={56} />
+                    <span>{READ_NAV[lang] ?? READ_NAV.en}</span>
+                  </Link>
+                  <Link href={href("/say")} className={active === "say" ? "is-active" : ""} onClick={(e) => { setMoreOpen(false); backToStart(e, href("/say")); }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
+                    <img src="/kidnav/say.webp" alt="" width={56} height={56} />
+                    <span>{SAY_NAV[lang] ?? SAY_NAV.en}</span>
+                  </Link>
+                </div>
+                <div className="wb-shell-mobile-menu wb-kidnav-list">{settings}</div>
+              </div>
+            </>
+          )}
+          <nav className="wb-kidnav" aria-label={MORE_NAV[lang] ?? MORE_NAV.en}>
+            {([
+              ["search", href("/"), v2(lang, "navSearch"), active === "home"],
+              ["homework", href("/homework"), SPELL_NAV[lang] ?? SPELL_NAV.en, active === "spell" || active === "subjects"],
+              ["games", href("/play"), v2(lang, "navPlay"), active === "play"],
+              ["words", href("/notebook"), TREASURE_NAV[lang] ?? TREASURE_NAV.en, active === "notebook"],
+            ] as [string, string, string, boolean][]).map(([icon, to, label, on]) => (
+              <Link key={icon} href={to} className={`wb-kidnav-item${on && !moreOpen ? " is-active" : ""}`} onClick={(e) => { setMoreOpen(false); backToStart(e, to); }}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
+                <img src={`/kidnav/${icon}.webp`} alt="" width={34} height={34} />
+                <span>{label}</span>
+              </Link>
+            ))}
+            <button type="button" className={`wb-kidnav-item${moreOpen || active === "read" || active === "say" ? " is-active" : ""}`} aria-expanded={moreOpen} onClick={() => setMoreOpen((v) => !v)}>
+              {/* eslint-disable-next-line @next/next/no-img-element -- a small drawn icon */}
+              <img src="/kidnav/more.webp" alt="" width={34} height={34} />
+              <span>{MORE_NAV[lang] ?? MORE_NAV.en}</span>
+            </button>
+          </nav>
+        </>,
+        navRoot,
       )}
     </>
   );

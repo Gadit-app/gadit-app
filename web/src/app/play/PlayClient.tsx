@@ -4751,7 +4751,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           </div>
         )}
         <div className="wb-shell-mobile-menu-cluster">
-          <WbShellBurger active="play" />
+          <WbShellBurger active="play" hideKidNav={stage.kind !== "menu"} />
           <LangSwitchMobile />
         </div>
       </header>
