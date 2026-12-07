@@ -305,9 +305,32 @@ export function KidSkinsCard({ lang, dir }: { lang: string; dir: "rtl" | "ltr" }
   if (familyRole !== "kid" || !user || !server) return null;
   return (
     <div dir={dir} className="wb-kids-skins-card">
-      <NextSkinStrip practices={server.practices} lang={lang} dir={dir} onOpen={() => setOpen(true)} />
+      <SkinsRow practices={server.practices} lang={lang} onOpen={() => setOpen(true)} />
       {open && <SkinsPanel user={user} lang={lang} dir={dir} practices={server.practices} avatarId={avatarId} onClose={() => setOpen(false)} />}
     </div>
+  );
+}
+
+/** "My skins" as one slim row across the games page (Gadi 2026-12-07: the tile took too
+ *  much room there): the next skin, the count, a long low bar, and what is still missing. */
+function SkinsRow({ practices, lang, onOpen }: { practices: number; lang: string; onOpen: () => void }) {
+  const c = skinCopy(lang);
+  const nx = nextLook(practices);
+  const prevAt = nx ? Math.max(0, ...LOOKS.filter((l) => l.unlockAt < nx.look.unlockAt).map((l) => l.unlockAt)) : 0;
+  const pct = nx ? Math.round(((practices - prevAt) / Math.max(1, nx.look.unlockAt - prevAt)) * 100) : 100;
+  const src = avatarUrl(nx ? nx.look.id : LOOKS[LOOKS.length - 1].id);
+  const opened = LOOKS.filter((l) => l.unlockAt <= practices).length;
+  return (
+    <button type="button" className="wb-skins-row" onClick={onOpen}>
+      {src && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className={`wb-skins-row-face${nx ? " is-locked" : ""}`} src={src} alt="" width={36} height={36} />
+      )}
+      <span className="wb-skins-row-name">{c.open}</span>
+      <span className="wb-skins-row-num">{opened}<small>/{LOOKS.length}</small></span>
+      <span className="wb-skins-row-bar"><i style={{ width: `${Math.max(0, Math.min(100, pct))}%` }} /></span>
+      <span className="wb-skins-row-cap">{nx ? c.locked(nx.missing) : c.sub(LOOKS.length, LOOKS.length)}</span>
+    </button>
   );
 }
 

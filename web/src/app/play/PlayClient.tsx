@@ -5169,6 +5169,13 @@ html[data-theme] .wordbook .wb-goal-says { color: var(--ink-soft, #5C6B66); }
 .wordbook .wb-play-box .wb-play-pick { font-size: 14px; }
 .wordbook .wb-play-box .wb-play-pick select { font-size: 14px; width: auto; min-width: 0; max-width: min(64vw, 300px); }
 html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
+/* Computer: the title and its choosers in ONE row, the choosers sharing the width evenly, so nothing drops to a second line (Gadi 2026-12-07). */
+@media (min-width: 900px) {
+  .wb-play-box { display: grid; grid-template-columns: max-content; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 18px; padding: 10px 18px; }
+  .wordbook .wb-play-box .wb-play-pick { display: flex; min-width: 0; gap: 8px; }
+  .wordbook .wb-play-box .wb-play-pick span { flex: none; }
+  .wordbook .wb-play-box .wb-play-pick select { flex: 1; width: 100%; max-width: none; min-width: 0; text-overflow: ellipsis; }
+}
 /* Phone: the name above its field, so the fields sit side by side and line up on one edge when they wrap (Gadi 2026-11-29). */
 @media (max-width: 599px) { .wordbook .wb-play-box-title { flex-basis: 100%; } .wb-play-box { gap: 8px 12px; align-items: center; } .wordbook .wb-play-box .wb-play-pick { flex-direction: row; align-items: center; gap: 5px; font-size: 12.5px; min-width: 0; } .wordbook .wb-play-box .wb-play-pick select { font-size: 13.5px; padding: 6px 8px; max-width: 40vw; text-overflow: ellipsis; } }
 /* On a phone each name sits beside its chooser, and the two choosers share one line (Gadi 2026-12-06). */
