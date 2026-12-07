@@ -186,7 +186,7 @@ const FORM_OF_COPY: Record<string, string> = {
  *  word's full entry (Gadi 2026-11-23: on "עולה" the burnt offering was out
  *  of sight). */
 const ALL_MEANINGS_COPY: Record<string, string> = {
-  en: "All meanings of this word", he: "לכל המשמעויות של המילה", ar: "كل معاني الكلمة", ru: "Все значения слова",
+  en: "All meanings of this word", he: "לכל ההגדרות של המילה", ar: "كل معاني الكلمة", ru: "Все значения слова",
   es: "Todos los significados de la palabra", pt: "Todos os significados da palavra", fr: "Tous les sens du mot", de: "Alle Bedeutungen des Wortes",
   cs: "Všechny významy slova", sk: "Všetky významy slova", it: "Tutti i significati della parola", ja: "このことばのすべての意味",
   hi: "शब्द के सभी अर्थ", am: "የቃሉ ሁሉም ትርጉሞች", uk: "Усі значення слова", tr: "Kelimenin tüm anlamları",

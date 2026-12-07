@@ -719,7 +719,7 @@ const FAM_MOCK: Record<string, FamMock> = {
     dreamEx3: "\"החלום הגדול שלו הוא לטוס לחלל.\"",
     kidsLabel: "מצב ילדים",
     searchHint: "להקליד מילה",
-    tabMeanings: "משמעויות",
+    tabMeanings: "הגדרות",
     tabPicture: "תמונה",
     tabNotebook: "מחברת",
     searchTagline: "הילד מקליד מילה, וזהו.",
