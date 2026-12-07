@@ -11,6 +11,7 @@
 
 import { useMemo, useState } from "react";
 import { TTSButton } from "@/components/design/TTSButton";
+import { QText } from "@/components/play/QText";
 import { lettersOf, tilesOf } from "@/lib/journey/build";
 
 const isHebrew = (t: string) => /[א-ת]/.test(t);
@@ -55,7 +56,7 @@ export function Lesson({ word, meaning, title, hear }: { word: string; meaning: 
     <div className="jrn-lesson">
       <div className="jrn-lesson-title">{title}</div>
       <div className="jrn-lesson-word" dir="auto">{word} <Say text={word} label={hear} /></div>
-      <div className="jrn-lesson-meaning" dir="auto">{meaning}</div>
+      <div className="jrn-lesson-meaning" dir="auto"><QText text={meaning} skip={[word]} /></div>
     </div>
   );
 }

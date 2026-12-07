@@ -32,6 +32,7 @@ import { subjectsLangFor } from "@/lib/subjects-langs";
 import { getCatTitle, getSet } from "@/lib/dictation-sets";
 import { BuildTiles, Lesson, Say, PARTS_CSS } from "../parts";
 import { WaitText } from "@/components/WaitText";
+import { QText } from "@/components/play/QText";
 
 type Copy = {
   title: string; demo: string; holds: (name: string, n: number) => string; goFree: string; how: string; go: string;
@@ -644,10 +645,10 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
             )}
             {retry && <div className="jrn-small run-second">{c.second}</div>}
             <div className="run-askbox">
-              <div className="jrn-ask">{q.format === "build" ? c.whichBuild : q.format === "sense" ? c.whichSense : q.format === "odd" ? c.whichOdd : q.format === "meaning" ? c.whichMeaning : c.whichWord}</div>
+              <div className="jrn-ask"><QText text={q.format === "build" ? c.whichBuild : q.format === "sense" ? c.whichSense : q.format === "odd" ? c.whichOdd : q.format === "meaning" ? c.whichMeaning : c.whichWord} /></div>
               {q.format !== "odd" && (
                 <div className="jrn-prompt-row">
-                  <div className={`jrn-prompt${q.format === "meaning" ? " is-word" : ""}`} dir="auto">{q.format === "sense" ? q.sentence : q.format === "meaning" ? q.card.word : maskedMeaning(q.card)}</div>
+                  <div className={`jrn-prompt${q.format === "meaning" ? " is-word" : ""}`} dir="auto">{q.format === "meaning" ? q.card.word : <QText text={q.format === "sense" ? q.sentence ?? "" : maskedMeaning(q.card)} skip={picked ? [] : [q.card.word]} />}</div>
                   <Say text={q.format === "sense" ? q.sentence ?? "" : q.format === "meaning" ? q.card.word : maskedMeaning(q.card)} label={c.hear} />
                 </div>
               )}
@@ -659,7 +660,12 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
                 const isWrong = picked === o.id && o.id !== q.card.id;
                 return (
                   <button key={o.id} type="button" className={`jrn-option${q.format !== "meaning" ? " is-word" : ""}${isRight ? " is-right" : ""}${isWrong ? " is-other" : ""}`} onClick={() => void choose(o)} aria-disabled={!!picked || undefined} dir="auto">
-                    {q.format === "sense" ? (o.word === "yes" ? c.senseYes : c.senseNo) : q.format === "meaning" ? shortMeaning(o.meaning) : o.word}
+                    {/* Every word can be tapped for its definition (Gadi 2026-12-07). The word on
+                        the card stays plain, and word answers open only once answered: a tapped
+                        word would show its definition, which is the answer. */}
+                    {q.format === "sense" ? <QText text={o.word === "yes" ? c.senseYes : c.senseNo} />
+                      : q.format === "meaning" ? <QText text={shortMeaning(o.meaning)} skip={picked ? [] : [q.card.word]} />
+                      : picked ? <QText text={o.word} /> : o.word}
                   </button>
                 );
               })}

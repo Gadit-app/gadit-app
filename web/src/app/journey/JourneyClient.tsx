@@ -22,6 +22,7 @@ import { useAuth } from "@/lib/auth-context";
 import { useLang } from "@/lib/lang-context";
 import { sfx } from "@/lib/game-sfx";
 import { useKidsMode } from "@/lib/use-kids-mode";
+import { QText } from "@/components/play/QText";
 
 type Frame = "plain" | "silver" | "gold" | "rainbow" | "diamond";
 const FRAMES: Frame[] = ["plain", "silver", "gold", "rainbow", "diamond"];
@@ -353,10 +354,10 @@ export function JourneyClient({ demo = false }: { demo?: boolean }) {
             {/* A way out of the questions, back to the cards (Gadi 2026-12-01). Every answer is already saved. */}
             <button type="button" className="jrn-x" onClick={() => { sfx.tap(); if (demo) setQueue(null); else { setQueue(null); setState("loading"); void load(); } }} aria-label={c.close} title={c.close}>×</button>
             <div className="jrn-step">{c.of(at + 1, queue!.length)}</div>
-            <div className="jrn-ask">{q.format === "build" ? c.whichBuild : q.format === "sense" ? c.whichSense : q.format === "odd" ? c.whichOdd : q.format === "meaning" ? c.whichMeaning : c.whichWord}</div>
+            <div className="jrn-ask"><QText text={q.format === "build" ? c.whichBuild : q.format === "sense" ? c.whichSense : q.format === "odd" ? c.whichOdd : q.format === "meaning" ? c.whichMeaning : c.whichWord} /></div>
             {q.format !== "odd" && (
               <div className="jrn-prompt-row">
-                <div className={`jrn-prompt${q.format === "meaning" ? " is-word" : ""}`} dir="auto">{q.format === "sense" ? q.sentence : q.format === "meaning" ? q.card.word : maskedMeaning(q.card)}</div>
+                <div className={`jrn-prompt${q.format === "meaning" ? " is-word" : ""}`} dir="auto">{q.format === "meaning" ? q.card.word : <QText text={q.format === "sense" ? q.sentence ?? "" : maskedMeaning(q.card)} skip={picked ? [] : [q.card.word]} />}</div>
                 <Say text={q.format === "sense" ? q.sentence ?? "" : q.format === "meaning" ? q.card.word : maskedMeaning(q.card)} label={c.hear} />
               </div>
             )}
@@ -367,7 +368,12 @@ export function JourneyClient({ demo = false }: { demo?: boolean }) {
                 const isWrong = picked === o.id && o.id !== q.card.id;
                 return (
                   <button key={o.id} type="button" className={`jrn-option${q.format !== "meaning" ? " is-word" : ""}${isRight ? " is-right" : ""}${isWrong ? " is-other" : ""}`} onClick={() => void choose(o)} aria-disabled={!!picked || undefined} dir="auto">
-                    {q.format === "sense" ? (o.word === "yes" ? c.senseYes : c.senseNo) : q.format === "meaning" ? shortMeaning(o.meaning) : o.word}
+                    {/* Every word can be tapped for its definition (Gadi 2026-12-07). The word on
+                        the card stays plain, and word answers open only once answered: a tapped
+                        word would show its definition, which is the answer. */}
+                    {q.format === "sense" ? <QText text={o.word === "yes" ? c.senseYes : c.senseNo} />
+                      : q.format === "meaning" ? <QText text={shortMeaning(o.meaning)} skip={picked ? [] : [q.card.word]} />
+                      : picked ? <QText text={o.word} /> : o.word}
                   </button>
                 );
               })}
