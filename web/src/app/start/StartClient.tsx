@@ -6,7 +6,7 @@
  * learned on Yooniz), answered by a tap with no typing.
  *
  * Order, after the research round and the Yooniz lessons:
- *   kids, grade, focus, feature, try (a real word page), like (the game shows
+ *   kids, grade, focus, why (words are like a puzzle), feature, try (a real word page), like (the game shows
  *   on the same screen), week, parents, plan (the child's screen, built),
  *   story (one parent, a screen of her own), signup, then /checkout.
  *
@@ -20,17 +20,18 @@ import Image from "next/image";
 import { useAuth } from "@/lib/auth-context";
 import { useHref } from "@/lib/href";
 import { track } from "@/lib/track";
+import { GaditBrand } from "@/components/BrandMark";
 import DATA from "./start-data.json";
 import "./start.css";
 
 const PRICE_FAMILY_MONTHLY = process.env.NEXT_PUBLIC_STRIPE_PRICE_FAMILY_MONTHLY ?? "";
 const STORE_KEY = "gadit-onboarding";
-const TOTAL = 12; // eleven screens here and the payment page
+const TOTAL = 13; // twelve screens here and the payment page
 
-type Answers = { kids?: string; grade?: string; focus?: string[]; like?: string; week?: string };
+type Answers = { kids?: string; grades?: string[]; focus?: string[]; like?: string; week?: string };
 type Opt = { id: string; label: string };
 
-const STEPS = ["kids", "grade", "focus", "feature", "try", "like", "week", "parents", "plan", "story", "signup"] as const;
+const STEPS = ["kids", "grade", "focus", "why", "feature", "try", "like", "week", "parents", "plan", "story", "signup"] as const;
 type Step = (typeof STEPS)[number];
 
 const KIDS: Opt[] = [
@@ -38,6 +39,7 @@ const KIDS: Opt[] = [
   { id: "2", label: "שניים" },
   { id: "3", label: "שלושה" },
   { id: "4", label: "ארבעה או חמישה" },
+  { id: "6", label: "יותר מחמישה" },
 ];
 
 const GRADES: (Opt & { band: keyof typeof DATA.bands; name: string; game: { title: string; img: string } })[] = [
@@ -72,6 +74,10 @@ const WEEK: Opt[] = [
   { id: "progress", label: "איפה הם התקדמו" },
 ];
 
+/** The "why" screen (Gadi 2026-12-08): a sentence from a school text with
+ *  three words missing, the way it reads to a child who skipped them. */
+const PUZZLE: (string | { w: string })[] = [{ w: "השורשים" }, "של הצמח", { w: "סופגים" }, "מים מן", { w: "הקרקע" }];
+
 const PRICE_LINE = "14 ימים בחינם, אחר כך ₪19.90 לחודש לכל המשפחה";
 
 function load(): Answers {
@@ -100,6 +106,8 @@ export default function StartClient() {
   const [tried, setTried] = useState<number | null>(null);
   const [openWord, setOpenWord] = useState<number | null>(null);
   const [featureTab, setFeatureTab] = useState(0);
+  const [planTab, setPlanTab] = useState(0);
+  const [solved, setSolved] = useState(false);
   const started = useRef(false);
 
   const step: Step = STEPS[i];
@@ -169,7 +177,12 @@ export default function StartClient() {
     [save, go, i]
   );
 
-  const grade = useMemo(() => GRADES.find((g) => g.id === a.grade) ?? GRADES[1], [a.grade]);
+  // Every grade band the parent marked gets its own child's screen on the plan.
+  const grades = useMemo(() => {
+    const picked = GRADES.filter((g) => (a.grades ?? []).includes(g.id));
+    return picked.length > 0 ? picked : [GRADES[1]];
+  }, [a.grades]);
+  const grade = grades[Math.min(planTab, grades.length - 1)];
   const focus = useMemo(() => {
     const picked = FOCUS.filter((f) => (a.focus ?? []).includes(f.id));
     return picked.length > 0 ? picked : [FOCUS[3]];
@@ -188,6 +201,11 @@ export default function StartClient() {
       },
     });
   }, [promptLogin, checkoutUrl]);
+
+  const toggleGrade = (id: string) => {
+    const cur = a.grades ?? [];
+    save({ grades: cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id] });
+  };
 
   const toggleFocus = (id: string) => {
     const cur = a.focus ?? [];
@@ -222,10 +240,17 @@ export default function StartClient() {
     body = (
       <>
         <h1 className="ob-h">באיזו כיתה הם?</h1>
-        {a.kids && a.kids !== "1" && <p className="ob-sub">נתחיל מילד אחד, את השאר מוסיפים אחר כך</p>}
-        {options(GRADES, a.grade, (id) => pick({ grade: id }))}
+        {a.kids !== "1" && <p className="ob-sub">אפשר לסמן כמה כיתות</p>}
+        <div className="ob-opts">
+          {GRADES.map((o) => (
+            <button key={o.id} type="button" className="ob-opt" aria-pressed={(a.grades ?? []).includes(o.id)} onClick={() => toggleGrade(o.id)}>
+              {o.label}
+            </button>
+          ))}
+        </div>
       </>
     );
+    cta = { label: "להמשך", onClick: () => go(i + 1), disabled: (a.grades ?? []).length === 0 };
   } else if (step === "focus") {
     body = (
       <>
@@ -241,6 +266,36 @@ export default function StartClient() {
       </>
     );
     cta = { label: "להמשך", onClick: () => go(i + 1), disabled: (a.focus ?? []).length === 0 };
+  } else if (step === "why") {
+    body = (
+      <>
+        <h1 className="ob-h">מילים הן כמו פאזל</h1>
+        <p className="ob-sub">ככה נראה משפט מספר הלימוד לילד שדילג על שלוש מילים</p>
+        <p className={solved ? "ob-puzzle is-solved" : "ob-puzzle"} aria-live="polite">
+          {PUZZLE.map((x, n) =>
+            typeof x === "string" ? (
+              <span key={n}>{x} </span>
+            ) : (
+              <span key={n} className="ob-piece">
+                <span>{x.w}</span>{" "}
+              </span>
+            )
+          )}
+        </p>
+        {!solved ? (
+          <button type="button" className="ob-solve" onClick={() => { setSolved(true); track("onb_puzzle_solved"); }}>
+            להשלים את החלקים החסרים
+          </button>
+        ) : (
+          <ul className="ob-points">
+            <li>ילד שמדלג על מילה שהוא לא מבין מאבד חלק מהתמונה</li>
+            <li>כמה חלקים חסרים, והוא כבר לא מבין את מה שקרא</li>
+            <li>ב-Gadit הוא משלים כל חלק ברגע שהוא חסר</li>
+          </ul>
+        )}
+      </>
+    );
+    cta = { label: "להמשך", onClick: () => go(i + 1), disabled: !solved };
   } else if (step === "feature") {
     const f = focus[Math.min(featureTab, focus.length - 1)];
     body = (
@@ -344,7 +399,16 @@ export default function StartClient() {
   } else if (step === "plan") {
     body = (
       <>
-        <h1 className="ob-h">המסך של {grade.name} מוכן</h1>
+        <h1 className="ob-h">{grades.length > 1 ? "המסכים של הילדים מוכנים" : `המסך של ${grade.name} מוכן`}</h1>
+        {grades.length > 1 && (
+          <div className="ob-tabs" role="tablist">
+            {grades.map((g, n) => (
+              <button key={g.id} type="button" role="tab" aria-selected={grade.id === g.id} className="ob-tab" onClick={() => { setPlanTab(n); setOpenWord(null); }}>
+                {g.label}
+              </button>
+            ))}
+          </div>
+        )}
         <div className="ob-kid">
           <div className="ob-kid-game">
             <Image src={grade.game.img} alt="" width={960} height={640} unoptimized loading="eager" />
@@ -443,6 +507,10 @@ export default function StartClient() {
             כבר מכירים? להרשמה
           </button>
         )}
+        {/* The logo sits in the middle under the button here, not in the corner (Gadi 2026-12-08). */}
+        <span className="ob-brand">
+          <GaditBrand />
+        </span>
       </footer>
     </main>
   );

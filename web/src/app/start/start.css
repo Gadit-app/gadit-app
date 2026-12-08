@@ -45,7 +45,7 @@
 .ob-opt { min-height: 54px; padding: 10px 14px; border-radius: 16px; border: 1.5px solid var(--ob-line); background: #fff; font-size: 17px; font-weight: 600; text-align: center; transition: background .15s, border-color .15s; }
 .ob-opt[aria-pressed="true"] { background: var(--ob-teal-soft); border-color: var(--ob-teal); color: var(--ob-teal-deep); }
 
-.ob-tabs { display: flex; justify-content: center; gap: 8px; }
+.ob-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 8px; }
 .ob-tab { border: 1.5px solid var(--ob-line); background: #fff; border-radius: 99px; padding: 5px 14px; font-size: 14px; font-weight: 600; }
 .ob-tab[aria-selected="true"] { background: var(--ob-teal); border-color: var(--ob-teal); color: #fff; }
 
@@ -97,7 +97,10 @@
 
 .ob-ready { width: 64px; height: 64px; border-radius: 20px; background: var(--ob-teal); color: #fff; font-size: 34px; font-weight: 800; display: grid; place-items: center; align-self: center; }
 
-.ob-foot { display: grid; gap: 6px; justify-items: center; padding-bottom: 22px; }
+.ob-foot { display: grid; gap: 6px; justify-items: center; padding-bottom: 2px; }
+.ob-brand { margin-top: 4px; }
+/* This page carries its own logo in the middle: the corner one steps aside. */
+body:has(.ob) .gbm { display: none; }
 .ob-cta { width: 100%; min-height: 54px; border: 0; border-radius: 99px; background: var(--ob-teal); color: #fff !important; font-size: 18px; font-weight: 700; transition: opacity .15s; }
 .ob-cta:disabled { opacity: .4; cursor: default; }
 .ob-under { margin: 0; text-align: center; font-size: 13.5px; color: var(--ob-soft); }
@@ -105,6 +108,14 @@
 
 @media (max-height: 640px) {
   .ob-body { gap: 8px; }
-  .ob-opt { min-height: 46px; font-size: 16px; }
+  .ob-opt { min-height: 44px; font-size: 16px; }
+  .ob-opts { gap: 8px; }
   .ob-story blockquote { font-size: 15.5px; }
 }
+
+/* The "why" screen: a sentence with three pieces missing. */
+.ob-puzzle { margin: 4px 0; background: #fff; border: 1px solid var(--ob-line); border-radius: 20px; padding: 22px 16px; text-align: center; font-size: 23px; font-weight: 700; line-height: 1.9; }
+.ob-piece > span { display: inline-block; border-radius: 10px; padding: 0 8px; background: var(--ob-teal-soft); color: transparent; border: 1.5px dashed var(--ob-teal); transition: color .35s ease, background .35s ease, border-color .35s ease; user-select: none; }
+.ob-puzzle.is-solved .ob-piece > span { color: var(--ob-teal-deep); background: transparent; border-color: transparent; user-select: auto; }
+.ob-solve { align-self: center; border: 1.5px solid var(--ob-teal); background: #fff; color: var(--ob-teal-deep) !important; border-radius: 99px; padding: 10px 20px; font-size: 16px; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .ob-piece > span { transition: none; } }
