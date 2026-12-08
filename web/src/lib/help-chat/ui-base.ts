@@ -32,7 +32,7 @@ export const HELP_UI_HE: HelpUi = {
   starters: [
     "איך מחברים את הטלפון של הילד?",
     "איך מוסיפים ילד למשפחה?",
-    "איך יודעים איזו משמעות נכונה במשפט שלי?",
+    "איך יודעים איזו הגדרה מתאימה למשפט שלי?",
     "איך רואים מה הילד חיפש?",
     "המחברת לא שומרת מילים, למה?",
     "איך מבטלים או משהים את המנוי?",
@@ -62,7 +62,7 @@ export const HELP_UI_EN: HelpUi = {
   starters: [
     "How do I connect my child's phone?",
     "How do I add a child to the family?",
-    "Which meaning fits my sentence?",
+    "Which definition fits my sentence?",
     "How do I see what my child looked up?",
     "Why doesn't the notebook save words?",
     "How do I cancel or pause my subscription?",

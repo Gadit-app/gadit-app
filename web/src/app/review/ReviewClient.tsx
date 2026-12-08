@@ -172,7 +172,7 @@ export function ReviewClient() {
               <button key={x.n} type="button" className={`rv-group${x === g ? " is-on" : ""}${full === xs.length ? " is-done" : ""}`} aria-current={x === g ? "true" : undefined} onClick={() => goGroup(i)}>
                 <span>קבוצה {x.n}</span>
                 <small>{x.title}</small>
-                <small>{full} מתוך {xs.length} משמעויות הושלמו</small>
+                <small>{full} מתוך {xs.length} הגדרות הושלמו</small>
               </button>
             );
           })}
@@ -184,7 +184,7 @@ export function ReviewClient() {
           <span>קבוצה {g.n}: {done} מתוך {all} חלקים הוחלטו</span>
         </div>
       )}
-      <nav className="rv-chips" aria-label="המשמעויות">
+      <nav className="rv-chips" aria-label="ההגדרות">
         {shown.map((x, i) => {
           const n = x.parts.filter((p) => isDecided(x.decided[p])).length;
           return (
@@ -210,12 +210,12 @@ export function ReviewClient() {
             </div>
           </div>
           {(groups || hasLevels) && (
-            <p className="rv-version">אתם בודקים את גרסה {cur.meaning.rev ?? 1} של המשמעות (<bdi dir="ltr">{cur.meaning.m}</bdi>).{g && pos >= 0 ? ` משמעות ${pos + 1} מתוך ${shown.length} בקבוצה ${g.n}.` : ""}</p>
+            <p className="rv-version">אתם בודקים את גרסה {cur.meaning.rev ?? 1} של ההגדרה (<bdi dir="ltr">{cur.meaning.m}</bdi>).{g && pos >= 0 ? ` הגדרה ${pos + 1} מתוך ${shown.length} בקבוצה ${g.n}.` : ""}</p>
           )}
-          <p className="rv-muted">כך המורה יקרין את המשמעות לכיתה. התמונה עוד לא נוצרה, ולכן במסך אין תמונה.</p>
+          <p className="rv-muted">כך המורה יקרין את ההגדרה לכיתה. התמונה עוד לא נוצרה, ולכן במסך אין תמונה.</p>
           {questions.length > 0 && (
             <p className="rv-qsum">
-              במשמעות הזאת יש {[nDecisions ? countText(nDecisions, "הכרעה מקצועית אחת", "הכרעות מקצועיות") : "", nQuestions ? countText(nQuestions, "שאלה אחת", "שאלות") : ""].filter(Boolean).join(" ו")} אליכם. כל אחת מופיעה בחלק שהיא עוסקת בו.
+              בהגדרה הזאת יש {[nDecisions ? countText(nDecisions, "הכרעה מקצועית אחת", "הכרעות מקצועיות") : "", nQuestions ? countText(nQuestions, "שאלה אחת", "שאלות") : ""].filter(Boolean).join(" ו")} אליכם. כל אחת מופיעה בחלק שהיא עוסקת בו.
             </p>
           )}
           {questions.filter((q) => !q.part || !cur.parts.includes(q.part as PartId)).map((q, i) => <QuestionBox key={`free-${i}`} q={q} />)}
@@ -228,11 +228,11 @@ export function ReviewClient() {
               onSaved={(d, h) => onSaved(cur.meaning.m, p.id, d, h)} />
           ))}
           {g && groups && (
-            <nav className="rv-next" aria-label="מעבר בין משמעויות">
-              {pos > 0 ? <button type="button" className="rv-btn is-quiet" onClick={() => go(shown[pos - 1].m)}>המשמעות הקודמת: {shown[pos - 1].w}</button> : <span />}
-              {pos >= 0 && pos < shown.length - 1 ? <button type="button" className="rv-btn" onClick={() => go(shown[pos + 1].m)}>המשמעות הבאה: {shown[pos + 1].w}</button>
+            <nav className="rv-next" aria-label="מעבר בין הגדרות">
+              {pos > 0 ? <button type="button" className="rv-btn is-quiet" onClick={() => go(shown[pos - 1].m)}>ההגדרה הקודמת: {shown[pos - 1].w}</button> : <span />}
+              {pos >= 0 && pos < shown.length - 1 ? <button type="button" className="rv-btn" onClick={() => go(shown[pos + 1].m)}>ההגדרה הבאה: {shown[pos + 1].w}</button>
                 : groups.indexOf(g) < groups.length - 1 ? <button type="button" className="rv-btn" onClick={() => goGroup(groups.indexOf(g) + 1)}>לקבוצה {groups[groups.indexOf(g) + 1].n}</button>
-                : <span className="rv-muted">זו המשמעות האחרונה שנטענה לבדיקה.</span>}
+                : <span className="rv-muted">זו ההגדרה האחרונה שנטענה לבדיקה.</span>}
             </nav>
           )}
         </section>
@@ -249,7 +249,7 @@ export function ReviewClient() {
 function LevelBoard({ x, decisions }: { x: Meaning; decisions: Record<string, SavedDecision> }) {
   const rows = projectorByLevel(x, (p) => { const d = decisions[p]; return d && d.rev === x.rev ? d.status : undefined; });
   const decOf = (p: PartId) => { const d = decisions[p]; return d && d.rev === x.rev ? d.decision : undefined; };
-  const why = (r: (typeof rows)[number]) => (r.shows === "none" ? "הגדרת הבסיס עוד לא אושרה, ולכן המשמעות לא תוצג במקרן באף רמה."
+  const why = (r: (typeof rows)[number]) => (r.shows === "none" ? "הגדרת הבסיס עוד לא אושרה, ולכן ההגדרה לא תוצג במקרן באף רמה."
     : !r.own ? "אין נוסח ייעודי לרמה הזאת, ולכן יוצג נוסח הבסיס המאושר."
     : r.status === "approved" ? "נוסח ייעודי, אושר."
     : `יש נוסח ייעודי, והוא ${r.status === "rejected" ? "נדחה" : decOf(`level_${r.id}` as PartId) === "clarify" ? "סומן כדורש בירור" : r.status === "draft" ? "סומן לתיקון" : "עוד לא אושר"}. עד שיאושר, יוצג נוסח הבסיס המאושר.`);
@@ -358,7 +358,7 @@ function PartCard({ part, x, saved, api, onSaved, label, questions = [], history
       </div>
       {questions.map((q, i) => <QuestionBox key={i} q={q} />)}
       {level && <p className="rv-muted">הנוסח הזה יוצג במקרן {level.where} רק אחרי שתאשרו אותו כאן. עד אז מוצג שם נוסח הבסיס.</p>}
-      {!hasQuote ? <p className="rv-muted">אין ציטוט במשמעות הזאת.</p> : (
+      {!hasQuote ? <p className="rv-muted">אין ציטוט בהגדרה הזאת.</p> : (
         <>
           <div className="rv-fields">
             {part.fields.filter((f) => f.set || !f.hideEmpty || f.get(x)).map((f) => f.set ? (

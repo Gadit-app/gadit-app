@@ -11,7 +11,7 @@ import { HomePage } from "./HomeClient";
 const EN_METADATA: Metadata = {
   title: "Gadit, Every word, understood",
   description:
-    "A dictionary that meets you in context, meanings, origins, idioms, and a vivid image, in 30+ languages.",
+    "A dictionary that meets you in context, definitions, origins, idioms, and a vivid image, in 30+ languages.",
 };
 
 /** English keeps its own homepage line; every other UI language inherits the

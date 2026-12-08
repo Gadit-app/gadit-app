@@ -166,8 +166,8 @@ Object.assign(HELP, {
             id: "plan-comparison",
             q: "What's the difference between Basic, Individual and Family?",
             a: [
-              "Basic (free): up to 10 word lookups a day, every meaning, examples, idioms, the word's origin, the right meaning from a sentence, and a notebook of up to 30 words.",
-              "Individual: one person, every learning tool. Unlimited lookups, a picture for every meaning, more examples and questions about every word, compose a sentence with feedback, Every Word, Say it, a natural read-aloud voice and voice search, offline use, games, quizzes and word duels, and smart practice with test prep and dictation.",
+              "Basic (free): up to 10 word lookups a day, every definition, examples, idioms, the word's origin, the right definition from a sentence, and a notebook of up to 30 words.",
+              "Individual: one person, every learning tool. Unlimited lookups, a picture for every definition, more examples and questions about every word, compose a sentence with feedback, Every Word, Say it, a natural read-aloud voice and voice search, offline use, games, quizzes and word duels, and smart practice with test prep and dictation.",
               "Family: everything in Individual for up to 5 children and the parents, plus Kids Mode, a space of its own for every child, homework help, and the parent board with an alert for every word. Schools have a plan of their own. The prices for your country and the 14-day free trial are on the pricing page.",
             ],
           },
@@ -253,7 +253,7 @@ Object.assign(HELP, {
             id: "wrong-definition",
             q: "I think the definition is wrong. What do I do?",
             a: [
-              "Next to every meaning, and on the idioms and word origin cards, there's a small flag icon. Tap it, choose what's wrong, and add a short note if you like. It comes straight to the team, and every report gets reviewed.",
+              "Next to every definition, and on the idioms and word origin cards, there's a small flag icon. Tap it, choose what's wrong, and add a short note if you like. It comes straight to the team, and every report gets reviewed.",
               "Don't worry about being too picky. The dictionary improves from this feedback faster than from anything else.",
             ],
           },
@@ -262,7 +262,7 @@ Object.assign(HELP, {
             q: "Kids Mode isn't changing the explanation",
             a: [
               "Kids Mode only changes the text where the word already has a kid-friendly explanation. For a word you've just looked up for the first time, give it 10 to 15 seconds while the kid-friendly version is prepared.",
-              "Kids Mode is part of the Family plan. On Individual you'll see an \"In simple words\" switch instead, which gives a simpler explanation of each meaning. On Basic or without an account there is no switch. Subscribers who joined Clear or Deep before October 2026 keep Kids Mode. To get it, see Family on the pricing page.",
+              "Kids Mode is part of the Family plan. On Individual you'll see an \"In simple words\" switch instead, which gives a simpler explanation of each definition. On Basic or without an account there is no switch. Subscribers who joined Clear or Deep before October 2026 keep Kids Mode. To get it, see Family on the pricing page.",
             ],
           },
           {
@@ -277,7 +277,7 @@ Object.assign(HELP, {
             id: "no-image",
             q: "I can't get a picture for the word",
             a: [
-              "Pictures are part of the Individual and Family plans, with up to 100 new pictures a month. A picture that already exists for that meaning opens without counting. The older Clear plan has 30 a month, and Basic doesn't include pictures. When the month's pictures are used up you'll see a notice, and the count starts again at the beginning of each month.",
+              "Pictures are part of the Individual and Family plans, with up to 100 new pictures a month. A picture that already exists for that definition opens without counting. The older Clear plan has 30 a month, and Basic doesn't include pictures. When the month's pictures are used up you'll see a notice, and the count starts again at the beginning of each month.",
               "If you're under the quota and still seeing failures, it's usually transient. Try again in 30 seconds. Persistent failures are a bug. Please report from the word page.",
             ],
           },
@@ -389,7 +389,7 @@ Object.assign(HELP, {
             id: "what-is-gadit",
             q: "What is Gadit?",
             a: [
-              "Gadit helps you understand every word all the way through, not just get a one-line definition. Every word opens with all its meanings, real examples for each meaning, idioms and the word's origin. The paid plans add a picture for every meaning, practice, games and more, and Family adds Kids Mode and a space for every child.",
+              "Gadit helps you understand every word all the way through, not just get a one-line definition. Every word opens with all its definitions, real examples for each definition, idioms and the word's origin. The paid plans add a picture for every definition, practice, games and more, and Family adds Kids Mode and a space for every child.",
               "Gadit works in 41 languages. Internally the team calls it GAD a word: to understand a word all the way through, not just translate it. To see what each plan includes, open the pricing page.",
             ],
           },
@@ -398,7 +398,7 @@ Object.assign(HELP, {
             q: "Which languages do you support?",
             a: [
               "Gadit works in 41 languages, including English, Hebrew, Arabic, Spanish, French, German, Russian, Chinese, Japanese, Hindi, isiZulu, isiXhosa and Afrikaans.",
-              "You can look up a word in any of these languages and get the meanings, examples and everything else in the language you chose for the interface. Hebrew, Arabic and Persian read right to left, with their own fonts. To switch, tap the language button at the top of any page.",
+              "You can look up a word in any of these languages and get the definitions, examples and everything else in the language you chose for the interface. Hebrew, Arabic and Persian read right to left, with their own fonts. To switch, tap the language button at the top of any page.",
             ],
           },
           {
@@ -4104,8 +4104,8 @@ Object.assign(HELP, {
             id: "plan-comparison",
             q: "מה ההבדל בין Basic, Individual ו-Family?",
             a: [
-              "Basic (חינם): עד 10 חיפושי מילים ביום, כל המשמעויות, דוגמאות, ניבים, מקור המילה, המשמעות הנכונה לפי המשפט, ומחברת של עד 30 מילים.",
-              "Individual (₪14.90 לחודש או ₪149 לשנה): לאדם אחד, כל כלי הלימוד. חיפושים ללא הגבלה, תמונה לכל משמעות, עוד דוגמאות ושאלות על כל מילה, חיבור משפט עם משוב, כל מילה, תגיד את זה, הקראה בקול טבעי וחיפוש בקול, שימוש בלי אינטרנט, משחקים, חידונים ודו-קרב מילים, ותרגול חכם עם הכנה למבחן והכתבה.",
+              "Basic (חינם): עד 10 חיפושי מילים ביום, כל ההגדרות, דוגמאות, ניבים, מקור המילה, ההגדרה הנכונה לפי המשפט, ומחברת של עד 30 מילים.",
+              "Individual (₪14.90 לחודש או ₪149 לשנה): לאדם אחד, כל כלי הלימוד. חיפושים ללא הגבלה, תמונה לכל הגדרה, עוד דוגמאות ושאלות על כל מילה, חיבור משפט עם משוב, כל מילה, תגיד את זה, הקראה בקול טבעי וחיפוש בקול, שימוש בלי אינטרנט, משחקים, חידונים ודו-קרב מילים, ותרגול חכם עם הכנה למבחן והכתבה.",
               "Family (₪19.90 לחודש או ₪199 לשנה): כל מה שיש ב-Individual לעד 5 ילדים ולהורים, ובנוסף מצב ילדים, אזור משלו לכל ילד, עזרה בשיעורי בית, ולוח הורה עם התראה על כל מילה. לבתי ספר יש מסלול נפרד. כל הפרטים ו-14 ימי הניסיון בחינם מחכים לכם בעמוד המחירים.",
             ],
           },
@@ -4191,7 +4191,7 @@ Object.assign(HELP, {
             id: "wrong-definition",
             q: "ההגדרה לא נכונה. מה לעשות?",
             a: [
-              "ליד כל משמעות, וגם בכרטיסי הניבים ומקור המילה, יש סמל קטן של דגל. לחצו עליו, בחרו מה לא בסדר, ואם רוצים, הוסיפו הערה קצרה. הדיווח מגיע ישירות לצוות, וכל דיווח נבדק.",
+              "ליד כל הגדרה, וגם בכרטיסי הניבים ומקור המילה, יש סמל קטן של דגל. לחצו עליו, בחרו מה לא בסדר, ואם רוצים, הוסיפו הערה קצרה. הדיווח מגיע ישירות לצוות, וכל דיווח נבדק.",
               "אל תדאגו להיות יותר מדי קפדנים. המילון משתפר מהפידבק הזה מהר יותר מכל דבר אחר.",
             ],
           },
@@ -4200,7 +4200,7 @@ Object.assign(HELP, {
             q: "מצב ילדים לא מחליף את ההסבר",
             a: [
               "מצב ילדים מחליף את הטקסט רק כשלמילה כבר יש הסבר מותאם לילדים. אם חיפשתם מילה בפעם הראשונה, חכו 10 עד 15 שניות עד שההסבר לילדים יהיה מוכן.",
-              "מצב ילדים הוא חלק ממסלול Family. ב-Individual מופיע במקומו המתג \"במילים פשוטות\", שמציג הסבר פשוט יותר לכל משמעות. ב-Basic או בלי חשבון אין מתג. מי שנרשמו ל-Clear או ל-Deep לפני אוקטובר 2026 ממשיכים ליהנות ממצב ילדים. כדי לקבל אותו, היכנסו ל-Family בעמוד המחירים.",
+              "מצב ילדים הוא חלק ממסלול Family. ב-Individual מופיע במקומו המתג \"במילים פשוטות\", שמציג הסבר פשוט יותר לכל הגדרה. ב-Basic או בלי חשבון אין מתג. מי שנרשמו ל-Clear או ל-Deep לפני אוקטובר 2026 ממשיכים ליהנות ממצב ילדים. כדי לקבל אותו, היכנסו ל-Family בעמוד המחירים.",
             ],
           },
           {
@@ -4215,7 +4215,7 @@ Object.assign(HELP, {
             id: "no-image",
             q: "לא מצליחים לקבל תמונה למילה",
             a: [
-              "תמונות הן חלק ממסלולי Individual ו-Family, עם עד 100 תמונות חדשות בחודש. תמונה שכבר קיימת למשמעות הזאת נפתחת בלי להיספר. במסלול Clear הישן יש 30 בחודש, ו-Basic לא כולל תמונות. כשהתמונות של החודש נגמרות תופיע הודעה, והספירה מתחילה מחדש בתחילת כל חודש.",
+              "תמונות הן חלק ממסלולי Individual ו-Family, עם עד 100 תמונות חדשות בחודש. תמונה שכבר קיימת להגדרה הזאת נפתחת בלי להיספר. במסלול Clear הישן יש 30 בחודש, ו-Basic לא כולל תמונות. כשהתמונות של החודש נגמרות תופיע הודעה, והספירה מתחילה מחדש בתחילת כל חודש.",
               "אם אתם מתחת למכסה ועדיין רואים כשלים, זה בדרך כלל זמני. נסו שוב בעוד 30 שניות. כשלים מתמשכים זה באג. אנא דווחו מעמוד המילה.",
             ],
           },
@@ -4327,7 +4327,7 @@ Object.assign(HELP, {
             id: "what-is-gadit",
             q: "מה זה Gadit?",
             a: [
-              "Gadit עוזר להבין כל מילה עד הסוף, ולא רק לקבל הגדרה של שורה אחת. כל מילה נפתחת עם כל המשמעויות שלה, דוגמאות אמיתיות לכל משמעות, ניבים ומקור המילה. המסלולים בתשלום מוסיפים תמונה לכל משמעות, תרגול, משחקים ועוד, ו-Family מוסיף מצב ילדים ואזור משלו לכל ילד.",
+              "Gadit עוזר להבין כל מילה עד הסוף, ולא רק לקבל הגדרה של שורה אחת. כל מילה נפתחת עם כל ההגדרות שלה, דוגמאות אמיתיות לכל הגדרה, ניבים ומקור המילה. המסלולים בתשלום מוסיפים תמונה לכל הגדרה, תרגול, משחקים ועוד, ו-Family מוסיף מצב ילדים ואזור משלו לכל ילד.",
               "Gadit עובד ב-41 שפות. אצלנו אומרים לעשות GAD למילה, כלומר להבין אותה עד הסוף, לא רק לתרגם אותה. כדי לראות מה כולל כל מסלול, היכנסו לעמוד המחירים.",
             ],
           },
@@ -4336,7 +4336,7 @@ Object.assign(HELP, {
             q: "באילו שפות Gadit עובד?",
             a: [
               "Gadit עובד ב-41 שפות, ביניהן עברית, אנגלית, ערבית, ספרדית, צרפתית, גרמנית, רוסית, סינית, יפנית, הינדי, זולו, קוסה ואפריקאנס.",
-              "אפשר לחפש מילה בכל אחת מהשפות האלה ולקבל את המשמעויות, הדוגמאות וכל השאר בשפה שבחרתם לממשק. עברית, ערבית ופרסית נכתבות מימין לשמאל, עם הגופנים שלהן. כדי להחליף שפה, לחצו על כפתור השפה בראש כל עמוד.",
+              "אפשר לחפש מילה בכל אחת מהשפות האלה ולקבל את ההגדרות, הדוגמאות וכל השאר בשפה שבחרתם לממשק. עברית, ערבית ופרסית נכתבות מימין לשמאל, עם הגופנים שלהן. כדי להחליף שפה, לחצו על כפתור השפה בראש כל עמוד.",
             ],
           },
           {

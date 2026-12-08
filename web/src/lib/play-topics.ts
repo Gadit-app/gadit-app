@@ -39,15 +39,15 @@ const COPY: Record<string, TopicCopy> = {
   he: {
     letters: ["אותיות וניקוד", "מכירים את האותיות, הצלילים וסימני הניקוד, וקוראים הברות"],
     meaning: ["מילה ופירושה", "לומדים מה כל מילה אומרת וזוכרים אותה"],
-    sentence: ["מילים בתוך משפט", "בוחרים את המילה ואת המשמעות שמתאימות למשפט"],
+    sentence: ["מילים בתוך משפט", "בוחרים את המילה ואת ההגדרה שמתאימות למשפט"],
     spelling: ["איות וכתיב", "בונים את המילה אות אחרי אות"],
     similar: ["מילים דומות ומתבלבלות", "מבחינים בין מילים קרובות ובוחרים את המדויקת"],
     origins: ["מאיפה המילים באות", "שורשים, חלקי מילה והשפות שמהן הגיעו המילים"],
   },
   en: {
     letters: ["Letters and vowel signs", "Meet the letters, their sounds and the vowel signs, and read syllables"],
-    meaning: ["A word and its meaning", "Learn what each word means and remember it"],
-    sentence: ["Words in a sentence", "Pick the word and the meaning that fit the sentence"],
+    meaning: ["A word and its definition", "Learn what each word means and remember it"],
+    sentence: ["Words in a sentence", "Pick the word and the definition that fit the sentence"],
     spelling: ["Spelling", "Build the word letter by letter"],
     similar: ["Similar words that get mixed up", "Tell close words apart and pick the exact one"],
     origins: ["Where words come from", "Roots, word parts and the languages words came from"],

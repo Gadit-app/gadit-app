@@ -82,7 +82,7 @@ export const CHECKLIST: CheckSection[] = [
   {
     id: "fort-open", he: "חדש! הדרך למבצר: השאלות והמבצר", en: "New! The road to the fortress: The questions and the fortress", where: FORT,
     items: [
-      { id: "fort-open.kinds", he: "קיבלתי כמה סוגי שאלות (מה הפירוש, איזו מילה מתאימה, יוצאת דופן, משפט הגיוני) וכולן ברורות", en: "I got several kinds of question (meaning, which word fits, odd one out, does the sentence make sense) and all were clear" },
+      { id: "fort-open.kinds", he: "קיבלתי כמה סוגי שאלות (מה הפירוש, איזו מילה מתאימה, יוצאת דופן, משפט הגיוני) וכולן ברורות", en: "I got several kinds of question (definition, which word fits, odd one out, does the sentence make sense) and all were clear" },
       { id: "fort-open.right", he: "עניתי נכון: המילה שוחררה", en: "I answered right: the word was set free" },
       { id: "fort-open.wrong", he: "טעיתי בכוונה: כתוב שהמפלצת עוד מחזיקה את המילה ושהיא תחכה לי מחר", en: "I got one wrong on purpose: it says the monster still keeps the word and it waits for me tomorrow" },
       { id: "fort-open.answers", he: "בכל שאלה רק תשובה אחת נכונה, והמילים לא חתוכות", en: "Each question has only one right answer, and no word is cut off" },
@@ -113,10 +113,10 @@ export const CHECKLIST: CheckSection[] = [
     items: [
       { id: "inv-words.play", he: "שיחקתי סיבוב שלם עד מסך התוצאה", en: "I played a whole round to the result screen" },
       { id: "inv-words.rule", he: "הבנתי לבד מה צריך לעשות, בלי שמישהו הסביר לי", en: "I understood what to do by myself, with nobody explaining" },
-      { id: "inv-words.all", he: "תפסתי את כל המשמעויות של מילה אחת", en: "I caught every meaning of one word" },
+      { id: "inv-words.all", he: "תפסתי את כל ההגדרות של מילה אחת", en: "I caught every definition of one word" },
       { id: "inv-words.imp", he: "תפסתי פולש בכוונה: הוא התהפך וראיתי שהוא לא שייך למילה", en: "I caught an impostor on purpose: it flipped and I saw it does not belong to the word" },
       { id: "inv-words.pics", he: "התמונות ברורות, ואני מבין למה כל תמונה שייכת למילה", en: "The pictures are clear, and I can tell why each picture belongs to the word" },
-      { id: "inv-words.wrong", he: "חיפשתי משמעות שסומנה כפולש אבל היא כן נכונה (או להפך)", en: "I looked for a meaning marked as an impostor that is really right (or the other way round)" },
+      { id: "inv-words.wrong", he: "חיפשתי הגדרה שסומנה כפולש אבל היא כן נכונה (או להפך)", en: "I looked for a definition marked as an impostor that is really right (or the other way round)" },
       { id: "inv-words.pace", he: "הקצב מתאים לי: לא מהיר מדי ולא איטי מדי", en: "The pace fits me: not too fast and not too slow" },
       { id: "inv-words.wordies", he: "בסוף קיבלתי Wordies והם נוספו למספר שלי", en: "At the end I got Wordies and they were added to my number" },
       { id: "inv-words.x", he: "לחצתי ✕ באמצע וזה יצא מהמשחק", en: "I pressed ✕ in the middle and it left the game" },
@@ -202,7 +202,7 @@ export const CHECKLIST: CheckSection[] = [
   {
     id: "fixed-duel", he: "חדש! תיקנו לפי מה שביקשתם: דו קרב", en: "New! Fixed from your notes: Duel", where: DUEL, together: true,
     items: [
-      { id: "fixed-duel.short", he: "ההגדרות קצרות ומספיקים לקרוא אותן", en: "The meanings are short and I have time to read them" },
+      { id: "fixed-duel.short", he: "ההגדרות קצרות ומספיקים לקרוא אותן", en: "The definitions are short and I have time to read them" },
       { id: "fixed-duel.three", he: "יש 3 תשובות לבחירה ולא 4", en: "There are 3 answers to pick from, not 4" },
       { id: "fixed-duel.time", he: "לכל שאלה יש 20 שניות", en: "Each question has 20 seconds" },
       { id: "fixed-duel.ok", he: "הכול עובד כמו שביקשתי (אם לא, שלחתי הקלטה ב-🧪)", en: "It all works the way I asked (if not, I sent a voice note with 🧪)" },
@@ -293,10 +293,10 @@ export const CHECKLIST: CheckSection[] = [
     ["כפתורי 'ידעתי' ו'לא ידעתי' עובדים", "The 'I knew it' and 'I didn't know' buttons work"],
   ]),
   game("flashdefs", "כרטיסי הגדרות", "Definition cards", PLAY, [
-    ["ההגדרה מתאימה למילה", "The meaning fits the word"],
+    ["ההגדרה מתאימה למילה", "The definition fits the word"],
   ]),
   game("truefalse", "נכון או לא?", "True or false?", PLAY, [
-    ["כשההסבר לא שייך, באמת 'לא נכון' היא התשובה", "When the meaning doesn't belong, 'false' really is the answer"],
+    ["כשההסבר לא שייך, באמת 'לא נכון' היא התשובה", "When the definition doesn't belong, 'false' really is the answer"],
   ]),
   game("quiz", "חידון הגדרות", "Definition quiz", PLAY, [
     ["רק תשובה אחת נכונה בכל שאלה", "Only one answer is right in each question"],
@@ -307,7 +307,7 @@ export const CHECKLIST: CheckSection[] = [
   ]),
   game("context", "בלש ההקשר", "Context detective", PLAY, [
     ["הסיפור ברור ומבינים מה קרה", "The story is clear and I understand what happened"],
-    ["המשמעות הנכונה באמת מתאימה למשפט", "The right meaning really fits the sentence"],
+    ["ההגדרה הנכונה באמת מתאימה למשפט", "The right definition really fits the sentence"],
   ]),
   game("memory", "זיכרון", "Memory", PLAY, [
     ["כל זוג באמת מתאים אחד לשני", "Every pair really goes together"],
@@ -323,7 +323,7 @@ export const CHECKLIST: CheckSection[] = [
     ["רק מילה אחת מתאימה למשפט", "Only one word fits the sentence"],
   ]),
   game("time", "מסע בזמן", "Time travel", WORDS, [
-    ["המשמעות הישנה נשמעת נכונה (אפשר לשאול את אבא)", "The old meaning sounds right (you can ask Dad)"],
+    ["ההגדרה הישנה נשמעת נכונה (אפשר לשאול את אבא)", "The old definition sounds right (you can ask Dad)"],
   ]),
   game("passport", "דרכון מילים", "Word passport", WORDS, [
     ["המדינה והדגל מתאימים למקור של המילה", "The country and flag fit where the word came from"],
@@ -341,10 +341,10 @@ export const CHECKLIST: CheckSection[] = [
     ["החלקים בונים בדיוק את המילה", "The pieces build exactly the word"],
   ]),
   game("idiom", "מפענח ניבים", "Idiom decoder", WORDS, [
-    ["הפירוש של הניב נכון", "The meaning of the idiom is right"],
+    ["הפירוש של הניב נכון", "The definition of the idiom is right"],
   ]),
-  game("lens", "עדשת משמעות", "Meaning lens", WORDS, [
-    ["המשמעות שנבחרה מתאימה למשפט", "The chosen meaning fits the sentence"],
+  game("lens", "עדשת ההגדרות", "Definition lens", WORDS, [
+    ["ההגדרה שנבחרה מתאימה למשפט", "The chosen definition fits the sentence"],
   ]),
   game("artist", "אמן אטימולוגיה", "Etymology artist", WORDS, [
     ["השורש העתיק באמת נתן את המילה", "The old root really gave this word"],
@@ -448,7 +448,7 @@ export const CHECKLIST: CheckSection[] = [
       { id: "duel-game.shade", he: "דו קרב ב'סולם עוצמה'", en: "A duel in 'Strength ladder'" },
       { id: "duel-game.build", he: "דו קרב ב'בנה מילה'", en: "A duel in 'Build a word'" },
       { id: "duel-game.idiom", he: "דו קרב ב'מפענח ניבים'", en: "A duel in 'Idiom decoder'" },
-      { id: "duel-game.lens", he: "דו קרב ב'עדשת משמעות'", en: "A duel in 'Meaning lens'" },
+      { id: "duel-game.lens", he: "דו קרב ב'עדשת ההגדרות'", en: "A duel in 'Definition lens'" },
       { id: "duel-game.artist", he: "דו קרב ב'אמן אטימולוגיה'", en: "A duel in 'Etymology artist'" },
       { id: "duel-game.fit", he: "בכל דו קרב השאלות היו של המשחק שבחרנו, עם תשובה נכונה אחת", en: "In every duel the questions belonged to the game we picked, with one right answer" },
       { id: "duel-game.rate", he: "שלחתי דירוג ב-🧪 ואמרתי באיזה משחק הדו קרב הכי כיף", en: "I sent a rating with 🧪 and said in which game the duel is the most fun" },
@@ -503,8 +503,8 @@ export const CHECKLIST: CheckSection[] = [
   {
     id: "site-search", he: "כל Gadit: מחפשים מילה", en: "All of Gadit: Looking up a word", where: SITE,
     items: [
-      { id: "site-search.he", he: "חיפשתי מילה בעברית וקיבלתי את כל המשמעויות שלה", en: "I looked up a Hebrew word and got all of its meanings" },
-      { id: "site-search.en", he: "חיפשתי מילה באנגלית וקיבלתי את כל המשמעויות שלה", en: "I looked up an English word and got all of its meanings" },
+      { id: "site-search.he", he: "חיפשתי מילה בעברית וקיבלתי את כל ההגדרות שלה", en: "I looked up a Hebrew word and got all of its definitions" },
+      { id: "site-search.en", he: "חיפשתי מילה באנגלית וקיבלתי את כל ההגדרות שלה", en: "I looked up an English word and got all of its definitions" },
       { id: "site-search.school", he: "חיפשתי 5 מילים משיעורי הבית שלי: כל ההסברים נכונים", en: "I looked up 5 words from my homework: every explanation is right" },
       { id: "site-search.hard", he: "חיפשתי מילה שלא הכרתי, והבנתי אותה מההסבר", en: "I looked up a word I did not know, and I understood it from the explanation" },
       { id: "site-search.typo", he: "כתבתי מילה עם שגיאה בכוונה, וברור לי מה קרה", en: "I typed a word with a mistake on purpose, and it was clear what happened" },
@@ -515,15 +515,15 @@ export const CHECKLIST: CheckSection[] = [
     id: "site-word", he: "כל Gadit: עמוד המילה", en: "All of Gadit: The word page", where: SITE,
     items: [
       { id: "site-word.simple", he: "ההסברים קצרים ופשוטים, והמילה עצמה לא מופיעה בתוך ההסבר שלה", en: "The explanations are short and simple, and the word itself is not inside its own explanation" },
-      { id: "site-word.more", he: "לחצתי 'עוד הגדרות' וראיתי עוד משמעויות", en: "I pressed 'More definitions' and saw more meanings" },
-      { id: "site-word.examples", he: "קראתי את הדוגמאות: כל אחת מתאימה למשמעות שלה", en: "I read the examples: each one fits its meaning" },
-      { id: "site-word.pics", he: "לכל משמעות יש תמונה משלה, והיא מתאימה", en: "Each meaning has its own picture, and it fits" },
+      { id: "site-word.more", he: "לחצתי 'עוד הגדרות' וראיתי עוד הגדרות", en: "I pressed 'More definitions' and saw more definitions" },
+      { id: "site-word.examples", he: "קראתי את הדוגמאות: כל אחת מתאימה להגדרה שלה", en: "I read the examples: each one fits its definition" },
+      { id: "site-word.pics", he: "לכל הגדרה יש תמונה משלה, והיא מתאימה", en: "Each definition has its own picture, and it fits" },
       { id: "site-word.origin", he: "קראתי מאיפה המילה באה, וזה מובן", en: "I read where the word comes from, and it makes sense" },
       { id: "site-word.listen", he: "לחצתי על הרמקול: המילה והדוגמאות נקראו נכון", en: "I pressed the speaker: the word and the examples were read right" },
       { id: "site-word.niqqud", he: "הדלקתי ניקוד, והמילים מנוקדות נכון", en: "I turned on vowel signs, and the words have the right signs" },
       { id: "site-word.ask", he: "לחצתי על שאלה מוכנה על המילה וקיבלתי תשובה נכונה", en: "I pressed a ready question about the word and got a right answer" },
       { id: "site-word.idioms", he: "ראיתי ביטויים עם המילה ולחצתי + כדי לקבל עוד", en: "I saw idioms with the word and pressed + to get more" },
-      { id: "site-word.tap", he: "לחצתי על מילה בתוך ההסבר, קיבלתי את הפירוש שלה, וחזרתי", en: "I tapped a word inside the explanation, got its meaning, and came back" },
+      { id: "site-word.tap", he: "לחצתי על מילה בתוך ההסבר, קיבלתי את הפירוש שלה, וחזרתי", en: "I tapped a word inside the explanation, got its definition, and came back" },
     ],
   },
   {
@@ -541,7 +541,7 @@ export const CHECKLIST: CheckSection[] = [
     items: [
       { id: "site-read.text", he: "הכנסתי טקסט קצר משיעורי הבית שלי", en: "I put in a short text from my homework" },
       { id: "site-read.listen", he: "הקשבתי לטקסט: הוא נקרא נכון ובקצב נוח", en: "I listened to the text: it was read right and at a good pace" },
-      { id: "site-read.word", he: "לחצתי על מילה בטקסט וקיבלתי את הפירוש שמתאים למשפט", en: "I tapped a word in the text and got the meaning that fits the sentence" },
+      { id: "site-read.word", he: "לחצתי על מילה בטקסט וקיבלתי את הפירוש שמתאים למשפט", en: "I tapped a word in the text and got the definition that fits the sentence" },
       { id: "site-read.check", he: "עניתי על שאלות ההבנה: השאלות ברורות והתשובות נכונות", en: "I answered the reading questions: the questions are clear and the answers are right" },
     ],
   },

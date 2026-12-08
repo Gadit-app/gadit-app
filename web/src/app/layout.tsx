@@ -52,13 +52,13 @@ const META: Record<Lang, { title: string; description: string; locale: string }>
   he: {
     title: "Gadit, להבין כל מילה עד הסוף",
     description:
-      "כלי חדש שעוזר להבין כל מילה באמת. כל המשמעויות, דוגמאות, ניבים, ומקור המילה. חינמי להתחיל, שדרוג בעלות מאוד נמוכה. שווה לנסות.",
+      "כלי חדש שעוזר להבין כל מילה באמת. כל ההגדרות, דוגמאות, ניבים, ומקור המילה. חינמי להתחיל, שדרוג בעלות מאוד נמוכה. שווה לנסות.",
     locale: "he_IL",
   },
   en: {
     title: "Gadit, Understand words to the end",
     description:
-      "A new tool that helps you really understand every word. All the meanings, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try.",
+      "A new tool that helps you really understand every word. All the definitions, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try.",
     locale: "en_US",
   },
   uk: {

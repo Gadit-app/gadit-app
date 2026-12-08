@@ -146,7 +146,7 @@ const EnglishBody = () => (
         count of your questions, used for the daily limit, is deleted after 3 days.
       </li>
       <li>Questions the Gadit assistant passes to our team: kept in our team&rsquo;s mailbox, like any email you send us.</li>
-      <li>Generated images: kept so the same word+meaning can reuse the cached image. May be retained indefinitely as long as your account is active.</li>
+      <li>Generated images: kept so the same word+definition can reuse the cached image. May be retained indefinitely as long as your account is active.</li>
       <li>Billing and tax records: as required by applicable law (typically 7 years).</li>
       <li>
         Deleted accounts: a short record that the account was deleted (its email address, plan, and the reason and note
@@ -339,7 +339,7 @@ const HebrewBody = () => (
         השאלות שלכם, שמשמשת למגבלה היומית, נמחקת אחרי 3 ימים.
       </li>
       <li>שאלות שהעוזר של Gadit מעביר לצוות: נשמרות בתיבת הדואר של הצוות, כמו כל מייל אחר שאתם שולחים לנו.</li>
-      <li>תמונות שנוצרו: נשמרות כך שלאותה מילה+משמעות אפשר להשתמש בתמונה מהמטמון. עשויות להישמר ללא הגבלה כל עוד החשבון פעיל.</li>
+      <li>תמונות שנוצרו: נשמרות כך שלאותה מילה+הגדרה אפשר להשתמש בתמונה מהמטמון. עשויות להישמר ללא הגבלה כל עוד החשבון פעיל.</li>
       <li>רשומות חיוב ומיסים: כפי שנדרש בחוק (בדרך כלל 7 שנים).</li>
       <li>
         חשבונות שנמחקו: רשומה קצרה על המחיקה (כתובת הדוא״ל, המסלול, והסיבה וההערה שכתבתם, אם כתבתם), שנשמרת כדי שנוכל

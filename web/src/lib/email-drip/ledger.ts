@@ -99,7 +99,7 @@ export const REMINDER_KEYS = [
 
 const SIGNUP_LABELS: Record<string, { he: string; en: string }> = {
   welcome: { he: "ברוכים הבאים (יום 0)", en: "Welcome (day 0)" },
-  meanings: { he: "משמעויות (יום 2)", en: "Meanings (day 2)" },
+  meanings: { he: "הגדרות (יום 2)", en: "Definitions (day 2)" },
   etymology: { he: "אטימולוגיה (יום 5)", en: "Etymology (day 5)" },
   visual: { he: "ויזואלי (יום 9)", en: "Visual (day 9)" },
   summary: { he: "סיכום (יום 14)", en: "Summary (day 14)" },

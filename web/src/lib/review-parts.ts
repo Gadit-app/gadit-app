@@ -116,10 +116,10 @@ export const PARTS: Part[] = [
     field("role", "תפקיד", ["role"]),
     field("definition", "ההגדרה", ["d"], true),
     field("simple_explanation", "הסבר פשוט", ["simple"], true),
-    { key: "forms", label: "כתיבים וקיצורים של אותה משמעות", get: formsText, set: null, hideEmpty: true },
+    { key: "forms", label: "כתיבים וקיצורים של אותה הגדרה", get: formsText, set: null, hideEmpty: true },
     { key: "related_phrases", label: "צירופים קשורים (לא כתיב של המילה)", get: (x) => (x.relatedPhrases ?? []).join(", "), set: null, hideEmpty: true },
   ] },
-  { id: "category", label: "סיווג המשמעות (הצעה)", fields: [
+  { id: "category", label: "סיווג ההגדרה (הצעה)", fields: [
     { key: "category", label: `הסיווג המוצע (${CATEGORIES.join(" / ")})`, get: (x) => String(x.category ?? ""), set: (x, v) => { x.category = v; }, kind: "category" },
     { key: "category_reason", label: "למה הסיווג הזה", get: (x) => String(x.categoryReason ?? ""), set: (x, v) => { x.categoryReason = v; }, long: true },
   ] },

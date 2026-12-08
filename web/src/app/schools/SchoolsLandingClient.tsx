@@ -261,7 +261,7 @@ const COPY: Record<string, T> = {
       },
       {
         q: "How does Gadit explain a word? Is it just a translation?",
-        a: "Gadit is not a translation dictionary. Gadit defines and explains words. For each word it gives every meaning, three example sentences per meaning, etymology, and a context-aware mode where students paste the sentence and Gadit picks the right meaning. The student's UI is in their language, but the explanation depth is the same in every UI language.",
+        a: "Gadit is not a translation dictionary. Gadit defines and explains words. For each word it gives every definition, three example sentences per definition, etymology, and a context-aware mode where students paste the sentence and Gadit picks the right definition. The student's UI is in their language, but the explanation depth is the same in every UI language.",
       },
     ],
     finalH2: "Stop the silent failure mode.",
@@ -371,7 +371,7 @@ const COPY: Record<string, T> = {
       },
       {
         q: "איך Gadit מסביר מילה? זה תרגום?",
-        a: "Gadit הוא לא מילון תרגום. Gadit מגדיר ומסביר מילים. לכל מילה הוא נותן את כל המשמעויות, שלושה משפטי דוגמה לכל משמעות, אטימולוגיה, ומצב הקשרי שבו התלמיד מדביק את המשפט ו-Gadit בוחר את המשמעות הנכונה. ממשק התלמיד בשפה שלו, אבל עומק ההסבר זהה בכל ממשק.",
+        a: "Gadit הוא לא מילון תרגום. Gadit מגדיר ומסביר מילים. לכל מילה הוא נותן את כל ההגדרות, שלושה משפטי דוגמה לכל הגדרה, אטימולוגיה, ומצב הקשרי שבו התלמיד מדביק את המשפט ו-Gadit בוחר את ההגדרה הנכונה. ממשק התלמיד בשפה שלו, אבל עומק ההסבר זהה בכל ממשק.",
       },
     ],
     finalH2: "כאן נעצר כשל הלמידה השקט.",
@@ -636,7 +636,7 @@ const XLANG: Record<string, XLang> = {
     tag: "Cross-language",
     h2: "And when the word is in a language the student hasn't fully mastered?",
     body1: "A child reads the lesson in the language of instruction but still thinks in Russian, Amharic, or Arabic. They hit a word they don't know, don't raise their hand, and drown quietly while the class moves on.",
-    body2: "In Gadit, that student looks the word up and gets the full meaning in their own language, then keeps reading the lesson. The comprehension barrier is gone in one tap.",
+    body2: "In Gadit, that student looks the word up and gets the full definition in their own language, then keeps reading the lesson. The comprehension barrier is gone in one tap.",
     keyline: "Your multilingual students stop falling behind in every other subject, because they can finally read the material.",
     demoWordLabel: "The lesson says",
     demoMeaningLabel: "The student understands",
@@ -646,7 +646,7 @@ const XLANG: Record<string, XLang> = {
     tag: "חוצה שפות",
     h2: "ומה קורה כשהמילה בשפה שהתלמיד עדיין לא שולט בה?",
     body1: "ילד קורא את החומר בשפת ההוראה, אבל עדיין חושב ברוסית, באמהרית או בערבית. הוא נתקל במילה שאינו מכיר, לא מרים יד, וטובע בשקט בזמן שהכיתה ממשיכה הלאה.",
-    body2: "ב-Gadit אותו תלמיד מחפש את המילה ומקבל את המשמעות המלאה בשפה שלו, וממשיך לקרוא את השיעור. מחסום ההבנה נעלם בהקשה אחת.",
+    body2: "ב-Gadit אותו תלמיד מחפש את המילה ומקבל את ההגדרה המלאה בשפה שלו, וממשיך לקרוא את השיעור. מחסום ההבנה נעלם בהקשה אחת.",
     keyline: "התלמידים הרב-לשוניים שלך מפסיקים לפגר בכל מקצוע אחר, כי סוף סוף הם מצליחים לקרוא את החומר.",
     demoWordLabel: "בשיעור כתוב",
     demoMeaningLabel: "התלמיד מבין",
@@ -1035,7 +1035,7 @@ function SchoolsLanding({ standalone = false }: { standalone?: boolean } = {}) {
             <ol className="wb-schools-stages">
               <li className="wb-schools-stage"><span className="wb-schools-stage-num">1</span>המילה, גדולה וברורה על המסך</li>
               <li className="wb-schools-stage"><span className="wb-schools-stage-num">2</span>הסבר בגובה העיניים, בשפה שילד מבין</li>
-              <li className="wb-schools-stage"><span className="wb-schools-stage-num">3</span>תמונה שמראה את המשמעות במבט אחד</li>
+              <li className="wb-schools-stage"><span className="wb-schools-stage-num">3</span>תמונה שמראה את ההגדרה במבט אחד</li>
               <li className="wb-schools-stage"><span className="wb-schools-stage-num">4</span>שלושה משפטי דוגמה שמראים איך משתמשים בה</li>
             </ol>
           </div>
@@ -1052,7 +1052,7 @@ function SchoolsLanding({ standalone = false }: { standalone?: boolean } = {}) {
             <span className="wb-schools-tag">וגם אישית, בשפה של כל תלמיד</span>
             <h2 className="wb-schools-h2">תלמיד שחושב ברוסית, אמהרית או ערבית, מקבל את התשובה בשפה שלו.</h2>
             <p className="wb-schools-body">
-              לא הכל קורה על הלוח. תלמיד שקורא את החומר בעברית אבל עדיין חושב בשפת האם נתקל במילה, לא מרים יד, וטובע בשקט. עכשיו הוא פשוט מחפש אותה לבד, במחשב הכיתה או בטלפון, ומקבל את המשמעות המלאה בשפה שלו.
+              לא הכל קורה על הלוח. תלמיד שקורא את החומר בעברית אבל עדיין חושב בשפת האם נתקל במילה, לא מרים יד, וטובע בשקט. עכשיו הוא פשוט מחפש אותה לבד, במחשב הכיתה או בטלפון, ומקבל את ההגדרה המלאה בשפה שלו.
             </p>
             <p className="wb-schools-body" style={{ fontWeight: 700, color: "#1C1917" }}>
               מחסום ההבנה נעלם בהקשה אחת, והתלמיד ממשיך לקרוא את השיעור עם כל השאר.

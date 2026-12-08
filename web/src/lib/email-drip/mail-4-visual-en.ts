@@ -19,8 +19,8 @@ export function visualEn(opts: { displayName?: string; unsubscribeUrl: string })
     <p style="margin:0 0 16px;">That's why Gadit has Kids Mode. Turn it on, and every word is explained in the language of a five-to-ten-year-old. The same depth, without the big words.</p>
     <p style="margin:0 0 16px;">Take &ldquo;spirit&rdquo;. In regular mode, it's explained in several layers. In Kids Mode, it becomes something a child grasps right away, like the feeling of being part of a team and wanting to do well together.</p>
     <p style="margin:0 0 16px;">And this isn't only for kids. Sometimes, when a word is genuinely hard, the simple explanation is exactly what adults need to grasp it too.</p>
-    <p style="margin:0 0 16px;">Alongside Kids Mode, Gadit also shows a picture for every meaning, so a child can see the word as well as read it. Understanding lands faster and stays longer.</p>
-    <p style="margin:0 0 16px;">Kids Mode is part of the Family plan, made for families with children. A picture for every meaning also comes with the Individual plan.</p>
+    <p style="margin:0 0 16px;">Alongside Kids Mode, Gadit also shows a picture for every definition, so a child can see the word as well as read it. Understanding lands faster and stays longer.</p>
+    <p style="margin:0 0 16px;">Kids Mode is part of the Family plan, made for families with children. A picture for every definition also comes with the Individual plan.</p>
     <p style="margin:0 0 16px;">If there's a child around, sit with them for a minute, turn on Kids Mode, search a word together and look at its picture. This is what the moment of effortless understanding looks like.</p>
   `;
 

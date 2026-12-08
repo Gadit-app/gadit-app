@@ -20,7 +20,7 @@ export function etymologyEn(opts: { displayName?: string; unsubscribeUrl: string
     <p style="margin:0 0 16px;">Spirit is a beautiful example. Its root is the Latin &ldquo;spiritus&rdquo;, which literally meant breath, the air you take in and let out. It's the same root behind &ldquo;respire&rdquo;, &ldquo;inspire&rdquo;, and &ldquo;perspire&rdquo;. All of them, at their core, are about breath.</p>
     <p style="margin:0 0 16px;">From physical breath grew the idea of the life-force inside us, the breath that animates a body. And from that grew something more abstract, the human spirit, the inner essence of a person.</p>
     <p style="margin:0 0 16px;">A whole journey in one word. From the most physical thing, breath, to the most non-physical thing, the spirit of a person. All in one word that has stayed with us for thousands of years.</p>
-    <p style="margin:0 0 16px;">Once you know this, you don't only remember the word better. You also understand why all its meanings are connected. They don't live together by accident.</p>
+    <p style="margin:0 0 16px;">Once you know this, you don't only remember the word better. You also understand why all its definitions are connected. They don't live together by accident.</p>
     <p style="margin:0 0 16px;">In Gadit, under the definitions of each word, there's a section that explains its origin. The historical background, where it came from. That's what turns a dictionary from a list of definitions into a story.</p>
   `;
 

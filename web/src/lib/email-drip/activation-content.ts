@@ -40,7 +40,7 @@ const BY_LANG: Record<"he" | "en", Record<ActivationKey, Mail>> = {
 הדרך הכי טובה להתחיל: לשבת עם הילד חמש דקות ולחפש יחד מילה אחת שהוא פגש היום, בספר, בשיעורי הבית או בשיחה.
 
 - מקלידים את המילה בחיפוש
-- רואים הסבר בגובה של הילד, עם תמונה לכל משמעות
+- רואים הסבר בגובה של הילד, עם תמונה לכל הגדרה
 - שומרים אותה במחברת, ומשם היא נכנסת למשחקים שלו
 
 מילה אחת היום, והילד כבר מתחיל לבנות אוצר מילים משלו.`,
@@ -53,7 +53,7 @@ const BY_LANG: Record<"he" | "en", Record<ActivationKey, Mail>> = {
 
 הדרך הכי טובה להתחיל: לחפש מילה אחת שפגשתם היום, בספר, בעבודה או בשיחה.
 
-- כל המשמעויות שלה, עם תמונה לכל משמעות
+- כל ההגדרות שלה, עם תמונה לכל הגדרה
 - מאיפה היא הגיעה לשפה
 - שומרים אותה במחברת ומתרגלים אותה במשחקים קצרים
 
@@ -67,7 +67,7 @@ const BY_LANG: Record<"he" | "en", Record<ActivationKey, Mail>> = {
 
 הנה רעיון קטן להיום: בוחרים מילה אחת מהספר, משיעורי הבית או מהחדשות, ומחפשים אותה ב-Gadit.
 
-תוך דקה רואים את כל המשמעויות שלה, עם תמונה ודוגמאות, והיא נשמרת במחברת לתרגול.
+תוך דקה רואים את כל ההגדרות שלה, עם תמונה ודוגמאות, והיא נשמרת במחברת לתרגול.
 
 ככה בונים אוצר מילים: מילה אחת בכל פעם.`,
       cta: "לחפש מילה עכשיו",
@@ -118,7 +118,7 @@ Gadit Family בנוי סביב הילדים, ועדיין לא הוספתם יל
 The best way to start: sit with your child for five minutes and look up one word they met today, in a book, in homework or in conversation.
 
 - Type the word in the search
-- See an explanation at your child's level, with a picture for every meaning
+- See an explanation at your child's level, with a picture for every definition
 - Save it to the notebook, and from there it goes into their games
 
 One word today, and your child is already building a vocabulary of their own.`,
@@ -131,7 +131,7 @@ One word today, and your child is already building a vocabulary of their own.`,
 
 The best way to start: look up one word you met today, in a book, at work or in conversation.
 
-- Every meaning of it, with a picture for each one
+- Every definition of it, with a picture for each one
 - Where the word came from
 - Save it to your notebook and practise it in short games
 
@@ -145,7 +145,7 @@ One word today, and your vocabulary is already growing.`,
 
 A small idea for today: pick one word from a book, from homework or from the news, and look it up on Gadit.
 
-In a minute you see every meaning of it, with a picture and examples, and it is saved to the notebook for practice.
+In a minute you see every definition of it, with a picture and examples, and it is saved to the notebook for practice.
 
 That is how a vocabulary grows: one word at a time.`,
       cta: "Look up a word now",

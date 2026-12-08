@@ -607,7 +607,7 @@ const PREPARING_PICTURE_COPY: Record<string, string> = {
 // unit (Gadi 2026-10-17: "דמות" from a theatre unit opened on the dictionary's
 // first sense, the outward look, which has nothing to do with the lesson).
 const LESSON_SENSE_COPY: Record<string, string> = {
-  en: "In this lesson", he: "במשמעות של השיעור", ar: "في هذا الدرس", ru: "В этом уроке", es: "En esta lección",
+  en: "In this lesson", he: "ההגדרה בשיעור", ar: "في هذا الدرس", ru: "В этом уроке", es: "En esta lección",
   pt: "Nesta lição", fr: "Dans cette leçon", de: "In dieser Lektion", cs: "V této lekci", sk: "V tejto lekcii",
   it: "In questa lezione", ja: "このレッスンでは", hi: "इस पाठ में", am: "በዚህ ትምህርት", uk: "У цьому уроці",
   tr: "Bu derste", pl: "W tej lekcji", fa: "در این درس", id: "Dalam pelajaran ini", nl: "In deze les",

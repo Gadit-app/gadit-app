@@ -42,10 +42,10 @@ const NAMES: Record<string, [string, string]> = {
   speed: ["מרוץ מילים", "Speed round"],
   friends: ["חברים מזויפים", "False friends"],
   root: ["מרוץ השורשים", "Root rush"],
-  shade: ["גווני משמעות", "Shade slider"],
+  shade: ["סולם עוצמה", "Shade slider"],
   build: ["בונים מילה", "Build a word"],
   idiom: ["מפענחים ביטויים", "Idiom decoder"],
-  lens: ["עדשת המשמעות", "Meaning lens"],
+  lens: ["עדשת ההגדרות", "Definition lens"],
   artist: ["אמן האטימולוגיה", "Etymology artist"],
 };
 export function gameName(id: string, lang: string): string {

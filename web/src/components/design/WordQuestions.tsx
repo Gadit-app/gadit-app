@@ -119,7 +119,7 @@ const OPPOSITES_LABEL: Dict = {
 
 const CHIP: Record<QuestionId, Dict> = {
   synonyms: {
-    en: "Similar words", he: "מילים דומות במשמעות", ar: "كلمات مشابهة",
+    en: "Similar words", he: "מילים דומות", ar: "كلمات مشابهة",
     ru: "Похожие слова", es: "Palabras similares", fr: "Mots similaires",
     pt: "Palavras semelhantes", de: "Ähnliche Wörter", cs: "Podobná slova", sk: "Podobné slová", it: "Parole simili",
     ja: "似た意味の言葉", hi: "मिलते-जुलते शब्द", am: "ተመሳሳይ ቃላት", uk: "Схожі слова", tr: "Benzer kelimeler",

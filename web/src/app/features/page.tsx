@@ -4,7 +4,7 @@ import { FeaturesPage } from "./FeaturesClient";
 
 const BASE_METADATA: Metadata = {
   title: "Gadit, Features",
-  description: "Everything Gadit does, meanings, examples, idioms, etymology, AI image, kids' explanation, sentence composition, quizzes.",
+  description: "Everything Gadit does, definitions, examples, idioms, etymology, AI image, kids' explanation, sentence composition, quizzes.",
 };
 
 /** Same metadata, with the tab title in the visitor's UI language. */

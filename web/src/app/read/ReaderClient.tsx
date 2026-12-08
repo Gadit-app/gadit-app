@@ -85,7 +85,7 @@ type OcrCopyKey = "editText" | "editDone" | "unreadable" | "unsureNote" | "poorN
 const READER_COPY: Record<string, ReaderStrings> = {
   en: {
     title: "Understand every word",
-    sub: "Paste a text, photograph a page, upload an image or capture your screen.\nTap any word in the text to see its meaning.",
+    sub: "Paste a text, photograph a page, upload an image or capture your screen.\nTap any word in the text to see its definition.",
     placeholder: "Paste text or a screenshot here…",
     load: "Open text",
     photo: "Photo, image or PDF",
@@ -94,7 +94,7 @@ const READER_COPY: Record<string, ReaderStrings> = {
     newText: "New text",
     progress: "{a} of {b} words",
     doneAll: "Nice work. You went over every word.",
-    hint: "Tap any word to see its meaning. Words you've opened turn green.",
+    hint: "Tap any word to see its definition. Words you've opened turn green.",
     loginTitle: "Sign in to read a text",
     loginBtn: "Sign in",
     upgradeBtn: "See plans",

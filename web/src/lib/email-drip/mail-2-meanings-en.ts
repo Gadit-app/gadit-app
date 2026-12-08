@@ -24,7 +24,7 @@ export function meaningsEn(opts: { displayName?: string; unsubscribeUrl: string 
   const signature = `
     <p style="margin:0;">Yours,</p>
     <p style="margin:0 0 12px;">The Gadit team</p>
-    <p style="margin:0;color:#6B7280;font-size:14px;line-height:1.55;">P.S. When you find a surprising meaning, there's a share button next to it. Worth sending to someone who'd appreciate it.</p>
+    <p style="margin:0;color:#6B7280;font-size:14px;line-height:1.55;">P.S. When you find a surprising definition, there's a share button next to it. Worth sending to someone who'd appreciate it.</p>
   `;
 
   return {

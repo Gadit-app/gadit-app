@@ -168,7 +168,7 @@ const DEMO: Record<string, DemoContent> = {
       tierPartner: "Partner",
       searchBtn: "Search",
       meaningsLabel: "Meanings",
-      meaningN: (n) => `Meaning ${n}`,
+      meaningN: (n) => `Definition ${n}`,
       examplesLabel: "Examples",
       idiomsLabel: "Idioms & expressions",
       etymologyLabel: "Word origin",

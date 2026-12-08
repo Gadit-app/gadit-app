@@ -257,7 +257,7 @@ const t: TStrings = {
  "feat1": "Multiple definitions, clearly separated",
  "feat2": "Real examples in context",
  "feat3": "Kid-friendly explanation",
- "feat4": "The meaning that fits the context",
+ "feat4": "The definition that fits the context",
  "feat5": "How words connect to each other",
  "feat6": "Origin & etymology",
  "feat7": "Use the word yourself",

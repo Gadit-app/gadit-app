@@ -26,7 +26,7 @@ const enSelfPaced: SchCopy = {
   howTitle: "Three steps, from a word to understanding",
   steps: [
     { t: "The learner taps their name", b: "The class link is open on the tablet or the computer. No account and no password.", img: "tab-join" },
-    { t: "They type the word", b: "Any word from the page they are studying. They can also add the sentence, to get the one meaning that fits.", img: "tab-home" },
+    { t: "They type the word", b: "Any word from the page they are studying. They can also add the sentence, to get the one definition that fits.", img: "tab-home" },
     { t: "They read, and go back to their work", b: "A simple definition and examples. They can hear the word read aloud and see where it comes from.", img: "tab-student" },
   ],
   prep: {
@@ -37,9 +37,9 @@ const enSelfPaced: SchCopy = {
   tools: [
     {
       kicker: "A picture for the word",
-      title: "Every meaning comes with a picture",
-      body: "On the learning center's account, every definition has an Image button. One tap, and the learner sees a picture made for that meaning. A word with several meanings gets a picture for each one.",
-      points: ["A picture for each meaning", "A simpler explanation for younger learners", "A short quiz on the word"],
+      title: "Every definition comes with a picture",
+      body: "On the learning center's account, every definition has an Image button. One tap, and the learner sees a picture made for that definition. A word with several definitions gets a picture for each one.",
+      points: ["A picture for each definition", "A simpler explanation for younger learners", "A short quiz on the word"],
       img: "tab-picture",
     },
     {
@@ -52,7 +52,7 @@ const enSelfPaced: SchCopy = {
     {
       kicker: "Word games",
       title: "Ten short games, one tap from every word",
-      body: "When a learner finishes their work, the words stay with them. Short games on meanings, word parts, idioms and the origin of words.",
+      body: "When a learner finishes their work, the words stay with them. Short games on definitions, word parts, idioms and the origin of words.",
       points: ["Ten games on the class page", "No ads", "A class word count with goals"],
       img: "tab-games",
     },
@@ -96,7 +96,7 @@ const enSelfPaced: SchCopy = {
     { q: "How are learners counted?", a: "By the number of learners who use Gadit in your learning center.\nYou can move to a bigger plan at any time." },
     { q: "What happens at the end of the trial?", a: "If you do not cancel, the plan you chose starts and the card is charged.\nCancel before the 14 days end and you pay nothing." },
     { q: "Which home languages are there?", a: "The explanation is available in more than 40 languages, among them English, Afrikaans, isiZulu, isiXhosa, Sesotho, Arabic, French, Spanish and Portuguese." },
-    { q: "Is it a translation?", a: "No.\nGadit explains words.\nFor every word it gives the meaning, examples, a picture and the word's origin.\nA learner can read the same explanation in their home language, and the word itself stays at the center." },
+    { q: "Is it a translation?", a: "No.\nGadit explains words.\nFor every word it gives the definition, examples, a picture and the word's origin.\nA learner can read the same explanation in their home language, and the word itself stays at the center." },
     { q: "Can learners keep going at home?", a: "Yes.\nParents can open Gadit Family, and the child keeps going at home with Kids Mode, a personal notebook and practice.\nIt is a separate plan for parents, not part of the learning center's plan." },
   ],
   finalTitle: "The next word a learner gets stuck on can take seconds",

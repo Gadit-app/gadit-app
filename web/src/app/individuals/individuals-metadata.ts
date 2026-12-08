@@ -11,12 +11,12 @@ export async function individualsMetadata(): Promise<Metadata> {
   if (lang === "he") {
     return sharePage({
       title,
-      description: "כל המשמעויות של כל מילה, עם דוגמאות, תמונה ומקור המילה, ומחברת שזוכרת כל מילה. 14 יום ניסיון חינם.",
+      description: "כל ההגדרות של כל מילה, עם דוגמאות, תמונה ומקור המילה, ומחברת שזוכרת כל מילה. 14 יום ניסיון חינם.",
     });
   }
   return sharePage({
     title,
     description:
-      "The dictionary that explains any word at your level, in 30+ languages, saves it, and helps you remember it. Every meaning, examples, an image, games and practice.",
+      "The dictionary that explains any word at your level, in 30+ languages, saves it, and helps you remember it. Every definition, examples, an image, games and practice.",
   });
 }

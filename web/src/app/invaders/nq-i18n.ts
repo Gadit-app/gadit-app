@@ -38,7 +38,7 @@ export type NqCopy = {
 
 const HE: NqCopy = {
   doorWords: "מילים",
-  doorWordsSub: "תופסים את המשמעויות של מילה",
+  doorWordsSub: "תופסים את ההגדרות של מילה",
   doorNiqqud: "ניקוד",
   doorNiqqudSub: "תופסים את סימן הניקוד הנכון",
   stationsTitle: "התחנות של הניקוד",
@@ -101,7 +101,7 @@ const en = (map: Record<string, string>, s: string) => map[s] ?? s;
 
 const EN: NqCopy = {
   doorWords: "Words",
-  doorWordsSub: "Catch the meanings of a word",
+  doorWordsSub: "Catch the definitions of a word",
   doorNiqqud: "Vowel signs",
   doorNiqqudSub: "Catch the right vowel sign",
   stationsTitle: "The vowel sign stations",

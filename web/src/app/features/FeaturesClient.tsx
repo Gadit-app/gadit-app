@@ -481,7 +481,7 @@ const GROUP_COPY: Record<string, GroupCopy> = {
     },
     groupSubs: {
       understand:
-        "כל המשמעויות, דוגמאות בהקשר, ניבים שהיא חיה בהם, והמקור ההיסטורי שלה.",
+        "כל ההגדרות, דוגמאות בהקשר, ניבים שהיא חיה בהם, והמקור ההיסטורי שלה.",
       learn:
         "תמונה למילה, מצב ילדים בשפה פשוטה, מחברת אישית, וכתיבת משפט עם משוב.",
       master:
@@ -529,7 +529,7 @@ const GROUP_COPY: Record<string, GroupCopy> = {
     },
     groupSubs: {
       understand:
-        "Every meaning, real sentences in context, the idioms it lives in, and where it came from.",
+        "Every definition, real sentences in context, the idioms it lives in, and where it came from.",
       learn:
         "An image for the word, a kid-friendly version, a personal notebook, and a sentence you write with feedback.",
       master:
@@ -2111,7 +2111,7 @@ const COPY: Record<string, {
   he: {
     heroEyebrow: "פיצ'רים",
     heroTitle: "סוף סוף מילון שלא עוצר בהגדרה",
-    heroSub: "Gadit מבין כל מילה עד הסוף. כל המשמעויות, דוגמאות בהקשר, ניבים, מקור היסטורי ותרגול. עד שהמילה באמת ברורה. אנחנו קוראים לזה לעשות GAD למילה.",
+    heroSub: "Gadit מבין כל מילה עד הסוף. כל ההגדרות, דוגמאות בהקשר, ניבים, מקור היסטורי ותרגול. עד שהמילה באמת ברורה. אנחנו קוראים לזה לעשות GAD למילה.",
     ctaPrimary: "התחילו חינם",
     ctaSecondary: "צפו בתמחור",
     signin: "התחברות", pricing: "תמחור", search: "חיפוש", features: "פיצ'רים",
@@ -2121,12 +2121,12 @@ const COPY: Record<string, {
     finalCtaBtn: "התחילו עכשיו",
     tierLabel: { basic: "Basic", clear: "Clear", deep: "Deep" },
     list: [
-      { id: "definitions", icon: "definitions", tier: "basic", title: "כל ההגדרות למילה",                  body: "כל המשמעויות של המילה, גם הנדירות, מסודרות לפי שכיחות שימוש." },
-      { id: "examples",    icon: "examples",    tier: "basic", title: "דוגמאות לפי הקשר",                  body: "שלושה משפטים לכל משמעות, כדי שתראו איך המילה חיה בתוך משפט אמיתי." },
+      { id: "definitions", icon: "definitions", tier: "basic", title: "כל ההגדרות למילה",                  body: "כל ההגדרות של המילה, גם הנדירות, מסודרות לפי שכיחות שימוש." },
+      { id: "examples",    icon: "examples",    tier: "basic", title: "דוגמאות לפי הקשר",                  body: "שלושה משפטים לכל הגדרה, כדי שתראו איך המילה חיה בתוך משפט אמיתי." },
       { id: "idioms",      icon: "idioms",      tier: "basic", title: "ניבים וצירופי מילים",               body: "ביטויים שהמילה חלק מהם, יחד עם פירוש הביטוי כולו." },
       { id: "origin",      icon: "origin",      tier: "basic", title: "מקור המילה",                        body: "מאיזו שפה הגיעה המילה, ומה היא במקור הייתה." },
       { id: "kids",        icon: "kids",        tier: "clear", title: "הסבר לילדים",                       body: "הסבר פשוט וברור, בשפה שילד יבין בלי מונחים מסובכים." },
-      { id: "image",       icon: "image",       tier: "clear", title: "המילה כתמונה",                     body: "תמונה ייחודית לכל מילה, לפי המשמעות המדויקת שאתם קוראים." },
+      { id: "image",       icon: "image",       tier: "clear", title: "המילה כתמונה",                     body: "תמונה ייחודית לכל מילה, לפי ההגדרה המדויקת שאתם קוראים." },
       { id: "notebook",    icon: "notebook",    tier: "clear", title: "מחברת מילים אישית",                 body: "שמרו מילים שאתם רוצים לזכור. זמינות גם בלי חיבור לאינטרנט." },
       { id: "compose",     icon: "compose",     tier: "clear", title: "כתבו משפט וקבלו משוב",             body: "כתבו משפט משלכם עם המילה, וקבלו תיקון ומשוב מיידי." },
       { id: "quiz",        icon: "quiz",        tier: "deep",  title: "חידונים מותאמים אישית",             body: "חידון יומי על המילים שלמדתם, כדי שהן יישארו אצלכם לזמן ארוך." },
@@ -2136,7 +2136,7 @@ const COPY: Record<string, {
   en: {
     heroEyebrow: "Features",
     heroTitle: "A dictionary that doesn't stop at the definition",
-    heroSub: "Gadit understands a word all the way through. Every meaning, real sentences in context, idioms, origin and practice. Until the word actually clicks. That's what we call GAD-ing a word.",
+    heroSub: "Gadit understands a word all the way through. Every definition, real sentences in context, idioms, origin and practice. Until the word actually clicks. That's what we call GAD-ing a word.",
     ctaPrimary: "Start free",
     ctaSecondary: "See pricing",
     signin: "Sign in", pricing: "Pricing", search: "Search", features: "Features",
@@ -2146,12 +2146,12 @@ const COPY: Record<string, {
     finalCtaBtn: "Start now",
     tierLabel: { basic: "Basic", clear: "Clear", deep: "Deep" },
     list: [
-      { id: "definitions", icon: "definitions", tier: "basic", title: "Every definition",                 body: "All meanings of the word, even the rare ones, ordered by how often they're used." },
-      { id: "examples",    icon: "examples",    tier: "basic", title: "Real sentences in context",        body: "Three real sentences per meaning, so the context lands immediately." },
-      { id: "idioms",      icon: "idioms",      tier: "basic", title: "Idioms and expressions",           body: "Every expression the word is part of, with the full meaning of the phrase." },
+      { id: "definitions", icon: "definitions", tier: "basic", title: "Every definition",                 body: "All definitions of the word, even the rare ones, ordered by how often they're used." },
+      { id: "examples",    icon: "examples",    tier: "basic", title: "Real sentences in context",        body: "Three real sentences per definition, so the context lands immediately." },
+      { id: "idioms",      icon: "idioms",      tier: "basic", title: "Idioms and expressions",           body: "Every expression the word is part of, with the full definition of the phrase." },
       { id: "origin",      icon: "origin",      tier: "basic", title: "Where the word came from",         body: "The language the word started in, and what it originally meant." },
       { id: "kids",        icon: "kids",        tier: "clear", title: "Kids' explanation",                body: "A clear, simple version a child can read without any jargon." },
-      { id: "image",       icon: "image",       tier: "clear", title: "The word as an image",             body: "A unique image for the word, matched to the exact meaning you're reading." },
+      { id: "image",       icon: "image",       tier: "clear", title: "The word as an image",             body: "A unique image for the word, matched to the exact definition you're reading." },
       { id: "notebook",    icon: "notebook",    tier: "clear", title: "Personal word notebook",           body: "Save the words you want to remember. Available even without internet." },
       { id: "compose",     icon: "compose",     tier: "clear", title: "Write a sentence, get feedback",   body: "Compose your own sentence with the word and get instant correction and feedback." },
       { id: "quiz",        icon: "quiz",        tier: "deep",  title: "Personalized quizzes",             body: "A daily quiz on the words you learned, so they stay with you for the long run." },

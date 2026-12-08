@@ -70,7 +70,7 @@ export const FAMILY_META: FamilyEmailMeta[] = [
   M("fam2-read", "Family · 5 · Every Word (a whole page)", 4, "/read"),
   M("fam2-spell", "Family · 6 · Homework: dictation, lessons, a photo of the page", 5, "/homework"),
   M("fam2-ranks", "Family · 7 · Ranks, streaks, weekly goal", 6, "/family"),
-  M("fam2-context", "Family · 8 · The right meaning from the sentence", 7, "/"),
+  M("fam2-context", "Family · 8 · The right definition from the sentence", 7, "/"),
   M("fam2-say", "Family · 9 · Say it", 8, "/say"),
   // Key words by subject (2026-10-26): the tab exists only in he / en / de.
   { ...M("fam2-subjects", "Family · 9b · Key words by subject", 9, "/subjects"), langs: SUBJECTS_LANGS, skipIfAnnounced: "2026-10-subjects", strictOrder: true },
@@ -91,7 +91,7 @@ export const FAMILY_LABEL_HE: Record<string, string> = {
   "fam2-read": "5 · כל מילה (דף שלם)",
   "fam2-spell": "6 · שיעורי בית",
   "fam2-ranks": "7 · דרגות, רצף ויעד שבועי",
-  "fam2-context": "8 · המשמעות הנכונה לפי המשפט",
+  "fam2-context": "8 · ההגדרה הנכונה לפי המשפט",
   "fam2-say": "9 · תגיד את זה",
   "fam2-subjects": "9b · מילות מפתח במקצועות (רק עברית, אנגלית, גרמנית)",
   "fam2-progress": "10 · השבועיים הראשונים של הילד במספרים",
@@ -267,35 +267,35 @@ One device can work for the whole family:
       "היי {שם}, ככה מבינים מילה עד הסוף",
       `היי {שם},
 
-הלב של Gadit הוא להבין מילה אחת עד הסוף. כל המשמעויות שלה, דוגמאות, תמונה, והסיפור של מאיפה היא הגיעה. מילה שמבינים ככה נשארת.
+הלב של Gadit הוא להבין מילה אחת עד הסוף. כל ההגדרות שלה, דוגמאות, תמונה, והסיפור של מאיפה היא הגיעה. מילה שמבינים ככה נשארת.
 
 ## מה מקבלים על כל מילה
-**הגדרות:** כל המשמעויות של המילה, עם דוגמאות לכל משמעות.
+**הגדרות:** כל ההגדרות של המילה, עם דוגמאות לכל הגדרה.
 
-**תמונה:** תמונה שעוזרת לראות את המשמעות.
+**תמונה:** תמונה שעוזרת לראות את ההגדרה.
 
 **מקור המילה:** מאיפה המילה הגיעה ואיך היא השתנתה בדרך.
 
 ## איך עושים את זה, שלב אחר שלב:
 1. נכנסים ל[דף הבית של Gadit](/).
 2. מקלידים מילה בתיבה "הקלידו מילה".
-3. עוברים על "משמעויות", על התמונה ועל "מקור המילה".
-4. מתחת לכל משמעות יש כפתורים כמו "חידון" ו"חברו משפט", כדי לתרגל אותה מיד.
+3. עוברים על "הגדרות", על התמונה ועל "מקור המילה".
+4. מתחת לכל הגדרה יש כפתורים כמו "חידון" ו"חברו משפט", כדי לתרגל אותה מיד.
 
 **טיפ מהשטח:** לבחור יחד עם הילד מילה אחת מהשיעורים של היום ולחפש אותה. חמש דקות, ומילה חדשה נשארת.`,
       "לחיפוש מילה",
-      "מחר נדבר על מצב ילדים: הסבר פשוט ותמונה לכל משמעות.",
+      "מחר נדבר על מצב ילדים: הסבר פשוט ותמונה לכל הגדרה.",
     ),
     en: C(
       "Hi {name}, here's how to understand a word all the way through",
       `Hi {name},
 
-The heart of Gadit is understanding one word all the way through. All its meanings, examples, a picture, and the story of where it came from. A word understood like this stays.
+The heart of Gadit is understanding one word all the way through. All its definitions, examples, a picture, and the story of where it came from. A word understood like this stays.
 
 ## What you get for every word
-**Definitions:** every meaning of the word, with examples for each one.
+**Definitions:** every definition of the word, with examples for each one.
 
-**Visual:** a picture that helps you see the meaning.
+**Visual:** a picture that helps you see the definition.
 
 **Word Origin:** where the word came from and how it changed along the way.
 
@@ -303,11 +303,11 @@ The heart of Gadit is understanding one word all the way through. All its meanin
 1. Open the [Gadit home page](/).
 2. Type a word in the "Type a word" box.
 3. Go through "Definitions", the picture and "Word Origin".
-4. Under each meaning there are buttons like "Quiz" and "Compose a sentence", to practice it right away.
+4. Under each definition there are buttons like "Quiz" and "Compose a sentence", to practice it right away.
 
 **A tip from other families:** pick one word from today's lessons together with your child and look it up. Five minutes, and a new word stays.`,
       "Look up a word",
-      "Tomorrow we'll look at Kids Mode: a simple explanation and a picture for every meaning.",
+      "Tomorrow we'll look at Kids Mode: a simple explanation and a picture for every definition.",
     ),
   },
 
@@ -319,7 +319,7 @@ The heart of Gadit is understanding one word all the way through. All its meanin
 הגדרה רגילה נכתבת למבוגרים. ילד צריך הסבר אחר, כמו שהורה היה מסביר לו.
 
 ## מצב ילדים
-כשמצב ילדים פועל, כל הגדרה נכתבת בשביל ילד: מילים פשוטות, דוגמאות מהעולם שלו, ותמונה לכל משמעות שמופיעה לבד.
+כשמצב ילדים פועל, כל הגדרה נכתבת בשביל ילד: מילים פשוטות, דוגמאות מהעולם שלו, ותמונה לכל הגדרה שמופיעה לבד.
 
 בפרופיל של ילד, מצב ילדים פועל כברירת מחדל בכל פעם שפותחים את Gadit.
 
@@ -340,7 +340,7 @@ The heart of Gadit is understanding one word all the way through. All its meanin
 A regular definition is written for adults. A child needs a different explanation, the way a parent would explain it.
 
 ## Kids Mode
-With Kids Mode on, every definition is written for a child: simple words, examples from their world, and a picture for every meaning that appears on its own.
+With Kids Mode on, every definition is written for a child: simple words, examples from their world, and a picture for every definition that appears on its own.
 
 On a child's profile, Kids Mode is on by default every time Gadit opens.
 
@@ -407,7 +407,7 @@ When there are words in more than one language, a language filter appears at the
 בשיעורי הבית ובספר, המילים לא מגיעות אחת אחת. הן מגיעות בדף שלם. בשביל זה יש את כל מילה.
 
 ## כל מילה
-מצלמים או מדביקים טקסט, ו-Gadit פותח אותו כך שאפשר ללחוץ על כל מילה ולקבל את המשמעות שלה. המילים הקשות מסומנות בצבע, ומילה שכבר פתחו הופכת לירוקה.
+מצלמים או מדביקים טקסט, ו-Gadit פותח אותו כך שאפשר ללחוץ על כל מילה ולקבל את ההגדרה שלה. המילים הקשות מסומנות בצבע, ומילה שכבר פתחו הופכת לירוקה.
 
 אפשר גם להבין משפט שלם: בסוף כל משפט יש סימן קטן, ולחיצה עליו פותחת "מה המשפט הזה אומר".
 
@@ -419,7 +419,7 @@ When there are words in more than one language, a language filter appears at the
 
 **טיפ מהשטח:** לפני שהילד קורא פרק, לפתוח את "המילים החשובות בקטע" ולעבור עליהן יחד. הקריאה אחרי זה הרבה יותר קלה.`,
       "לכל מילה",
-      "מחר נדבר על איך מקבלים את המשמעות הנכונה לפי המשפט.",
+      "מחר נדבר על איך מקבלים את ההגדרה הנכונה לפי המשפט.",
     ),
     en: C(
       "Hi {name}, here's how to understand a whole page from a book",
@@ -428,7 +428,7 @@ When there are words in more than one language, a language filter appears at the
 In homework and books, words don't come one at a time. They come as a whole page. That's what Every Word is for.
 
 ## Every Word
-Photograph or paste a text, and Gadit opens it so you can tap any word and get its meaning. Hard words are highlighted, and a word you've already opened turns green.
+Photograph or paste a text, and Gadit opens it so you can tap any word and get its definition. Hard words are highlighted, and a word you've already opened turns green.
 
 You can understand a whole sentence too: at the end of every sentence there's a small icon, and tapping it opens "What this sentence means".
 
@@ -440,46 +440,46 @@ You can understand a whole sentence too: at the end of every sentence there's a 
 
 **A tip from other families:** before your child reads a chapter, open "Key words in this text" and go over them together. The reading that follows is much easier.`,
       "Open Every Word",
-      "Tomorrow we'll look at getting the right meaning from the sentence.",
+      "Tomorrow we'll look at getting the right definition from the sentence.",
     ),
   },
 
   "fam2-context": {
     he: C(
-      "היי {שם}, ככה מקבלים את המשמעות הנכונה לפי המשפט",
+      "היי {שם}, ככה מקבלים את ההגדרה הנכונה לפי המשפט",
       `היי {שם},
 
-להרבה מילים יש כמה משמעויות. המשפט שבו המילה הופיעה הוא מה שקובע איזו מהן נכונה עכשיו.
+להרבה מילים יש כמה הגדרות. המשפט שבו המילה הופיעה הוא מה שקובע איזו מהן נכונה עכשיו.
 
 ## מצב הקשר
-כותבים את המשפט שבו המילה הופיעה, ו-Gadit בוחר את המשמעות שמתאימה למשפט הזה. במקום רשימה של משמעויות, מקבלים הגדרה אחת מדויקת.
+כותבים את המשפט שבו המילה הופיעה, ו-Gadit בוחר את ההגדרה שמתאימה למשפט הזה. במקום רשימה של הגדרות, מקבלים הגדרה אחת מדויקת.
 
 ## איך עושים את זה, שלב אחר שלב:
 1. ב[דף הבית](/) מקלידים את המילה בתיבה "הקלידו מילה".
 2. בתיבה שמתחת כותבים את המשפט שבו המילה מופיעה.
 3. מחפשים.
-4. מקבלים את המשמעות שמתאימה בדיוק למשפט.
+4. מקבלים את ההגדרה שמתאימה בדיוק למשפט.
 
-**טיפ מהשטח:** מילים כמו "bank" או "עין" הן הדוגמה הכי טובה. אותה מילה, שני משפטים, שתי משמעויות.`,
+**טיפ מהשטח:** מילים כמו "bank" או "עין" הן הדוגמה הכי טובה. אותה מילה, שני משפטים, שתי הגדרות.`,
       "לחיפוש עם משפט",
       "מחר נדבר על משחקים שנבנים מהמילים של הילד.",
     ),
     en: C(
-      "Hi {name}, here's how to get the right meaning from the sentence",
+      "Hi {name}, here's how to get the right definition from the sentence",
       `Hi {name},
 
-Many words have more than one meaning. The sentence the word appeared in decides which one is right, right now.
+Many words have more than one definition. The sentence the word appeared in decides which one is right, right now.
 
 ## Context mode
-Type the sentence the word appeared in, and Gadit picks the meaning that fits that sentence. Instead of a list of meanings, you get one precise definition.
+Type the sentence the word appeared in, and Gadit picks the definition that fits that sentence. Instead of a list of definitions, you get one precise definition.
 
 ## How to do it, step by step:
 1. On the [home page](/), type the word in the "Type a word" box.
 2. In the box below it, type the sentence where the word appears.
 3. Search.
-4. You get the meaning that fits the sentence exactly.
+4. You get the definition that fits the sentence exactly.
 
-**A tip from other families:** words like "bank" or "bat" are the best example. Same word, two sentences, two meanings.`,
+**A tip from other families:** words like "bank" or "bat" are the best example. Same word, two sentences, two definitions.`,
       "Search with a sentence",
       "Tomorrow we'll look at games built from your child's own words.",
     ),
@@ -778,7 +778,7 @@ There's nothing to set up. It all works on its own from day one.
 בדף של כל מילה יש את החלק "יש לכם שאלה על המילה הזאת?", עם כפתורים מוכנים:
 
 1. "הפכים"
-2. "מילים דומות במשמעות"
+2. "מילים דומות"
 3. "מילים מאותו שורש"
 4. "טעויות נפוצות"
 5. "איך לזכור את המילה"
@@ -823,7 +823,7 @@ Every word's page has the section "Have a question about this word?", with ready
       "היי {שם}, ביטויים שלא מבינים רק מהמילים",
       `היי {שם},
 
-יש ביטויים שכל מילה בהם מוכרת, ובכל זאת המשמעות לא ברורה. "לשבור את הראש" לא קשור לראש שבור.
+יש ביטויים שכל מילה בהם מוכרת, ובכל זאת לא ברור מה הם אומרים. "לשבור את הראש" לא קשור לראש שבור.
 
 ## ניבים וצירופים
 בדף של מילה מופיע החלק "ניבים וצירופים": הביטויים שהמילה מופיעה בהם, ומה כל ביטוי אומר. במצב ילדים ההסבר של כל ביטוי כתוב בשפה של ילדים, וליד כל ביטוי יש כפתור השמעה.
@@ -842,7 +842,7 @@ Every word's page has the section "Have a question about this word?", with ready
       "Hi {name}, expressions you can't understand from the words alone",
       `Hi {name},
 
-Some expressions are made of words you know, and still the meaning isn't clear. "Break a leg" has nothing to do with a broken leg.
+Some expressions are made of words you know, and still it isn't clear what they say. "Break a leg" has nothing to do with a broken leg.
 
 ## Idioms & expressions
 A word's page has the section "Idioms & expressions": the expressions the word appears in, and what each one means. In Kids Mode, each explanation is written for kids, and every expression has a listen button.

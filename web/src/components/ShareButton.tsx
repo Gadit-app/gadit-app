@@ -150,13 +150,13 @@ export const APP_SHARE_COPY: Record<
 > = {
   he: {
     title: "Gadit, להבין כל מילה עד הסוף",
-    text: "כלי חדש שעוזר להבין כל מילה באמת. כל המשמעויות, דוגמאות, ניבים, ומקור המילה. חינמי להתחיל, שדרוג בעלות מאוד נמוכה. שווה לנסות:",
+    text: "כלי חדש שעוזר להבין כל מילה באמת. כל ההגדרות, דוגמאות, ניבים, ומקור המילה. חינמי להתחיל, שדרוג בעלות מאוד נמוכה. שווה לנסות:",
     shareLabel: "שתפו את Gadit",
     copiedLabel: "הקישור הועתק",
   },
   en: {
     title: "Gadit, Understand words to the end",
-    text: "A new tool that helps you really understand every word. All the meanings, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try:",
+    text: "A new tool that helps you really understand every word. All the definitions, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try:",
     shareLabel: "Share Gadit",
     copiedLabel: "Link copied",
   },

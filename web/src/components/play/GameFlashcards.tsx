@@ -105,7 +105,7 @@ type DefDir = "mix" | "word" | "meaning";
 type DirCopy = { mix: string; word: string; meaning: string; askMeaning: string; askWord: string };
 const DIR_COPY: Record<string, DirCopy> = {
   he: { mix: "מעורב", word: "מילה ← הגדרה", meaning: "הגדרה ← מילה", askMeaning: "מה המילה אומרת?", askWord: "איזו מילה מתאימה להגדרה?" },
-  en: { mix: "Mixed", word: "Word → meaning", meaning: "Meaning → word", askMeaning: "What does the word mean?", askWord: "Which word fits this meaning?" },
+  en: { mix: "Mixed", word: "Word → definition", meaning: "Definition → word", askMeaning: "What does the word mean?", askWord: "Which word fits this definition?" },
   ar: { mix: "مختلط", word: "كلمة ← معنى", meaning: "معنى ← كلمة", askMeaning: "ماذا تعني الكلمة؟", askWord: "أي كلمة تناسب هذا المعنى؟" },
   ru: { mix: "Вперемешку", word: "Слово → значение", meaning: "Значение → слово", askMeaning: "Что значит это слово?", askWord: "Какое слово подходит к значению?" },
   es: { mix: "Mezclado", word: "Palabra → significado", meaning: "Significado → palabra", askMeaning: "¿Qué significa la palabra?", askWord: "¿Qué palabra encaja con el significado?" },

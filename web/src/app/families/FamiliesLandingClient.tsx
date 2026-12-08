@@ -159,7 +159,7 @@ const COPY: Record<string, Copy> = {
       },
       relief: {
         h1: "די להיות המילון הפרטי של הבית",
-        sub: "מהיום, כשהילד שואל \"מה זה אומר?\", יש לו מקום אחד שבו הוא מוצא את התשובה לבד: כל המשמעויות, תמונה לכל משמעות, והסבר בגובה העיניים של הילד. בלי צ'אט פתוח ובלי פרסומות.",
+        sub: "מהיום, כשהילד שואל \"מה זה אומר?\", יש לו מקום אחד שבו הוא מוצא את התשובה לבד: כל ההגדרות, תמונה לכל הגדרה, והסבר בגובה העיניים של הילד. בלי צ'אט פתוח ובלי פרסומות.",
       },
       anxiety: {
         h1: "הילד קורא כל מילה נכון, אבל לא באמת מבין",
@@ -173,7 +173,7 @@ const COPY: Record<string, Copy> = {
     heroCta: "התחילו 14 ימי ניסיון חינם",
     heroTrust: "בלי צ'אט פתוח · בלי פרסומות · ביטול בלחיצה אחת",
     ownerCta: "לאזור המשפחה שלכם",
-    stats: ["יותר מ-40 שפות ממשק", "תמונה לכל משמעות", "עד 5 ילדים", "ביטול בלחיצה אחת"],
+    stats: ["יותר מ-40 שפות ממשק", "תמונה לכל הגדרה", "עד 5 ילדים", "ביטול בלחיצה אחת"],
     demoKicker: "התוצאה",
     demoTitle: "הילד מבין כל מילה ואוצר המילים שלו גדל כל יום",
     painKicker: "שיעורי הבית",
@@ -199,8 +199,8 @@ const COPY: Record<string, Copy> = {
       { t: "הקלדת המילה", b: "הילד מקליד כל מילה שהוא לא מבין, במצב ילדים, במקום נקי ובטוח." },
       { t: "הגדרה ברורה", b: "הסבר בגובה העיניים של הילד, בלי מילים קשות שמסבירות מילים קשות." },
       { t: "שלוש דוגמאות", b: "משפטים אמיתיים שמראים איך המילה חיה בתוך טקסט, לצד תמונה שממחישה אותה." },
-      { t: "תמונה לכל משמעות", b: "תמונה עוזרת לילד לחבר בין המילה למשמעות שלה." },
-      { t: "הבנת הקשר", b: "מדביקים משפט מהספר, ו-Gadit מסמן בדיוק את המשמעות שמתאימה לו." },
+      { t: "תמונה לכל הגדרה", b: "תמונה עוזרת לילד לחבר בין המילה להגדרה שלה." },
+      { t: "הבנת הקשר", b: "מדביקים משפט מהספר, ו-Gadit מסמן בדיוק את ההגדרה שמתאימה לו." },
       { t: "מחברת אישית", b: "כל מילה שהילד חיפש נשמרת במחברת האישית שלו." },
       { t: "חידון קצר", b: "שאלה קצרה שמחזירה את המילה בדיוק כשהיא עומדת להישכח." },
       { t: "משחק", b: "לומדים תוך כדי משחק, על המילים שהילד עצמו חיפש." },
@@ -222,9 +222,9 @@ const COPY: Record<string, Copy> = {
     featuresKicker: "מה יש בפנים",
     features: [
       {
-        kicker: "כל המשמעויות",
+        kicker: "כל ההגדרות",
         title: "מילה אחת. כל הפירושים. תמונה לכל אחד.",
-        body: "למילה אחת יש הרבה פעמים כמה משמעויות שונות, ושם ילדים מתבלבלים. Gadit מציג את כולן במקום אחד, כל אחת עם שלוש דוגמאות אמיתיות ותמונה משלה, כי מוח של ילד זוכר תמונות הרבה יותר טוב ממילים.",
+        body: "למילה אחת יש הרבה פעמים כמה הגדרות שונות, ושם ילדים מתבלבלים. Gadit מציג את כולן במקום אחד, כל אחת עם שלוש דוגמאות אמיתיות ותמונה משלה, כי מוח של ילד זוכר תמונות הרבה יותר טוב ממילים.",
       },
       {
         kicker: "מצב ילדים",
@@ -234,7 +234,7 @@ const COPY: Record<string, Copy> = {
       {
         kicker: "הבנת הקשר",
         title: "מדביקים משפט ומקבלים את הפירוש הנכון",
-        body: "לרוב המילים יש יותר מפירוש אחד, ושם ילדים הולכים לאיבוד. מדביקים את המשפט מהספר או מדף העבודה, ו-Gadit מסמן בדיוק איזו משמעות מתאימה להקשר הזה.",
+        body: "לרוב המילים יש יותר מפירוש אחד, ושם ילדים הולכים לאיבוד. מדביקים את המשפט מהספר או מדף העבודה, ו-Gadit מסמן בדיוק איזו הגדרה מתאימה להקשר הזה.",
       },
       {
         kicker: "מחברת אישית",
@@ -266,7 +266,7 @@ const COPY: Record<string, Copy> = {
     compareRows: [
       { label: "עמוד אחד נקי לכל מילה", gadit: true, other: false },
       { label: "הסבר בגובה העיניים של הילד", gadit: true, other: false },
-      { label: "תמונה לכל משמעות", gadit: true, other: false },
+      { label: "תמונה לכל הגדרה", gadit: true, other: false },
       { label: "מחברת ותרגול שנשארים", gadit: true, other: false },
       { label: "פרסומות וקישורים לכל כיוון", gadit: false, other: true },
       { label: "צ'אט פתוח בלי גבולות", gadit: false, other: true },
@@ -277,7 +277,7 @@ const COPY: Record<string, Copy> = {
     stackTitle: "מה מקבלים במסלול המשפחתי",
     stackItems: [
       "חיפושים בלי הגבלה לכל המשפחה",
-      "כל המשמעויות עם תמונה לכל משמעות",
+      "כל ההגדרות עם תמונה לכל הגדרה",
       "מצב ילדים לקטנים והסבר מלא לגדולים",
       "מחברת אישית ותרגול חכם לכל ילד",
       "לוח בקרה להורה עם התראות על כל מה שהילד סיים",
@@ -306,7 +306,7 @@ const COPY: Record<string, Copy> = {
     faq: [
       {
         q: "מה תקבלו ב-Gadit?",
-        a: "כל מילה שהילד מחפש מקבלת עמוד אחד נקי: כל המשמעויות, הסבר בגובה העיניים של הילד, שלוש דוגמאות ותמונה לכל משמעות. ומעבר לזה: מחברת אישית עם תרגול, משחקים, צילום דף, תרגול הכתבה ולוח בקרה להורה. עד 5 ילדים, במרחב סגור ובטוח.",
+        a: "כל מילה שהילד מחפש מקבלת עמוד אחד נקי: כל ההגדרות, הסבר בגובה העיניים של הילד, שלוש דוגמאות ותמונה לכל הגדרה. ומעבר לזה: מחברת אישית עם תרגול, משחקים, צילום דף, תרגול הכתבה ולוח בקרה להורה. עד 5 ילדים, במרחב סגור ובטוח.",
       },
       {
         q: "למה לא פשוט לשאול צ'אט או גוגל?",
@@ -326,7 +326,7 @@ const COPY: Record<string, Copy> = {
       },
       {
         q: "הילד עוד לא קורא טוב. זה מתאים?",
-        a: "כן. כל מילה, כל הסבר וכל דוגמה אפשר לשמוע בקול, ולכל משמעות יש תמונה. לקטנים יש גם משחק הקשיבו ובחרו: שומעים מילה ובוחרים את התמונה הנכונה.",
+        a: "כן. כל מילה, כל הסבר וכל דוגמה אפשר לשמוע בקול, ולכל הגדרה יש תמונה. לקטנים יש גם משחק הקשיבו ובחרו: שומעים מילה ובוחרים את התמונה הנכונה.",
       },
       {
         q: "איך שומרים על המוטיבציה של הילד?",
@@ -366,7 +366,7 @@ const COPY: Record<string, Copy> = {
       },
       {
         q: "ההסברים באמת מדויקים?",
-        a: "הצוות של Gadit בנה את ההסברים לפי כללים חינוכיים ברורים: הסבר בגובה העיניים, כל המשמעויות, דוגמאות ומקור המילה. בכל עמוד יש כפתור דיווח, וכל דיווח נבדק ומתוקן.",
+        a: "הצוות של Gadit בנה את ההסברים לפי כללים חינוכיים ברורים: הסבר בגובה העיניים, כל ההגדרות, דוגמאות ומקור המילה. בכל עמוד יש כפתור דיווח, וכל דיווח נבדק ומתוקן.",
       },
       {
         q: "איזה מידע נשמר על הילד?",
@@ -402,7 +402,7 @@ const COPY: Record<string, Copy> = {
       },
       relief: {
         h1: "Stop being the family dictionary",
-        sub: "From today, when your kid asks \"what does this mean?\", they have one place to find the answer alone: every meaning, a picture for each one, and an explanation at kid level. No open chat, no ads.",
+        sub: "From today, when your kid asks \"what does this mean?\", they have one place to find the answer alone: every definition, a picture for each one, and an explanation at kid level. No open chat, no ads.",
       },
       anxiety: {
         h1: "Your child reads every word right, but does not really understand",
@@ -416,7 +416,7 @@ const COPY: Record<string, Copy> = {
     heroCta: "Start your 14-day free trial",
     heroTrust: "No open chat · No ads · Cancel in one click",
     ownerCta: "Go to your family space",
-    stats: ["30+ languages", "A picture per meaning", "Up to 5 kids", "Cancel in one click"],
+    stats: ["30+ languages", "A picture per definition", "Up to 5 kids", "Cancel in one click"],
     demoKicker: "The result",
     demoTitle: "Your child understands every word, and their vocabulary grows every day",
     painKicker: "The real pain",
@@ -442,8 +442,8 @@ const COPY: Record<string, Copy> = {
       { t: "Type the word", b: "Your child types any word they don't understand, in Kids Mode, in a clean and safe place." },
       { t: "A clear definition", b: "An explanation at the child's eye level, no hard words explaining hard words." },
       { t: "Three examples", b: "Real sentences that show how the word lives inside a text, with an image, not just a definition." },
-      { t: "A picture for every meaning", b: "Because children remember what they see far better than what is written to them." },
-      { t: "Context", b: "Paste a sentence from the book and Gadit marks exactly the meaning that fits it." },
+      { t: "A picture for every definition", b: "Because children remember what they see far better than what is written to them." },
+      { t: "Context", b: "Paste a sentence from the book and Gadit marks exactly the definition that fits it." },
       { t: "A personal notebook", b: "Every word your child looked up is saved in their notebook, and doesn't run away." },
       { t: "A short quiz", b: "A quick question that brings the word back right before it slips away." },
       { t: "A game", b: "Learning through play, on the words your child looked up themselves." },
@@ -465,9 +465,9 @@ const COPY: Record<string, Copy> = {
     featuresKicker: "What's inside",
     features: [
       {
-        kicker: "Every meaning",
-        title: "One word. Every meaning. A picture for each.",
-        body: "One word often has several different meanings, and that is where kids get confused. Gadit shows them all in one place, each with three real examples and its own picture, because a child's brain remembers images far better than words.",
+        kicker: "Every definition",
+        title: "One word. Every definition. A picture for each.",
+        body: "One word often has several different definitions, and that is where kids get confused. Gadit shows them all in one place, each with three real examples and its own picture, because a child's brain remembers images far better than words.",
       },
       {
         kicker: "Kids Mode",
@@ -476,8 +476,8 @@ const COPY: Record<string, Copy> = {
       },
       {
         kicker: "Context",
-        title: "Paste a sentence, get the right meaning",
-        body: "Most words have more than one meaning, and that is where kids get lost. Paste the sentence from the book or worksheet, and Gadit marks exactly which meaning fits.",
+        title: "Paste a sentence, get the right definition",
+        body: "Most words have more than one definition, and that is where kids get lost. Paste the sentence from the book or worksheet, and Gadit marks exactly which definition fits.",
       },
       {
         kicker: "Personal notebook",
@@ -509,7 +509,7 @@ const COPY: Record<string, Copy> = {
     compareRows: [
       { label: "One clean page per word", gadit: true, other: false },
       { label: "Explanations at kid level", gadit: true, other: false },
-      { label: "A picture for every meaning", gadit: true, other: false },
+      { label: "A picture for every definition", gadit: true, other: false },
       { label: "A notebook and practice that stick", gadit: true, other: false },
       { label: "Ads and links in every direction", gadit: false, other: true },
       { label: "Open-ended chat with no bounds", gadit: false, other: true },
@@ -520,7 +520,7 @@ const COPY: Record<string, Copy> = {
     stackTitle: "What the Family plan includes",
     stackItems: [
       "Unlimited searches for the whole family",
-      "Every meaning, with a picture for each",
+      "Every definition, with a picture for each",
       "Kids Mode for every age",
       "Sentence checking with instant feedback",
       "A personal notebook and smart practice per child",
@@ -547,7 +547,7 @@ const COPY: Record<string, Copy> = {
     faq: [
       {
         q: "What do I get with Gadit?",
-        a: "Every word your child looks up gets one clean page: every meaning, a kid-level explanation (Kids Mode), three real examples, and a picture per meaning. Plus context (paste a sentence and get the right meaning), a personal word notebook with smart practice, word games and quizzes, a parent dashboard showing how much each child has learned, up to 5 kids on separate profiles, all in 30+ languages, in a closed, safe space with no open chat and no ads.",
+        a: "Every word your child looks up gets one clean page: every definition, a kid-level explanation (Kids Mode), three real examples, and a picture per definition. Plus context (paste a sentence and get the right definition), a personal word notebook with smart practice, word games and quizzes, a parent dashboard showing how much each child has learned, up to 5 kids on separate profiles, all in 30+ languages, in a closed, safe space with no open chat and no ads.",
       },
       {
         q: "Why not just ask a chatbot or Google?",
@@ -648,7 +648,7 @@ const FAM_MOCK: Record<string, FamMock> = {
     meaning2Ex: "\"She swung the bat and hit the ball.\"",
     kidsBubble: "\"Reluctant\" is when you don't really want to do something, and your feet go slow. Like walking to the dentist.",
     contextSentence: "My biggest {dream} is to be a doctor",
-    contextMeaning: "The meaning here: a hope or goal you want to reach",
+    contextMeaning: "The definition here: a hope or goal you want to reach",
     notebookTitle: "Noa's notebook",
     notebookDue: "practice today",
     profile1Name: "Noa",
@@ -692,7 +692,7 @@ const FAM_MOCK: Record<string, FamMock> = {
     meaning2Ex: "\"מילאנו בקבוקים ממי העין הקרירים.\"",
     kidsBubble: "\"reluctant\" זה כשלא ממש בא לך לעשות משהו, והרגליים נגררות לאט. כמו ללכת לרופא שיניים.",
     contextSentence: "{החלום} הכי גדול שלי הוא להיות רופא",
-    contextMeaning: "המשמעות כאן: תקווה או מטרה שרוצים להגשים",
+    contextMeaning: "ההגדרה כאן: תקווה או מטרה שרוצים להגשים",
     notebookTitle: "המחברת של נועה",
     notebookDue: "לתרגל היום",
     profile1Name: "נועה",

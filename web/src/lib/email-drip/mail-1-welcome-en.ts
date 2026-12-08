@@ -14,7 +14,7 @@ export function welcomeEn(opts: { displayName?: string; unsubscribeUrl: string }
   const bodyHtml = `
     <p style="margin:0 0 16px;">${greeting}</p>
     <p style="margin:0 0 16px;">Welcome to Gadit, and thanks for joining.</p>
-    <p style="margin:0 0 16px;">Gadit is a dictionary with one mission: to crack a word fully. Not a one-line definition, not a dry translation. All the meanings, the idioms, the word's origin, and the ways people actually use it today.</p>
+    <p style="margin:0 0 16px;">Gadit is a dictionary with one mission: to crack a word fully. Not a one-line definition, not a dry translation. All the definitions, the idioms, the word's origin, and the ways people actually use it today.</p>
     <p style="margin:0 0 16px;">Your free account includes 10 searches a day and a notebook of up to 30 words.</p>
     <p style="margin:0 0 16px;">When you grasp a word completely, the idea behind it becomes clear, and with it the way you think, learn, and decide.</p>
     <p style="margin:0 0 16px;">Gadit is a living platform that keeps growing. If you spot a mistake in any definition, example, or other part, there's a report button worth pressing. Our team reads everything and fixes it.</p>

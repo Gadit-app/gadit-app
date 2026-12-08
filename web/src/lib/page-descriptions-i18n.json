@@ -1,9 +1,9 @@
 {
  "he": {
   "pricing": "אפשר להתחיל בחינם עם Basic. ב-Individual כל הכלים לאדם אחד, וב-Family לכל המשפחה: ההורים ועד 5 ילדים, עם לוח בקרה להורים. יש גם מנוי לבתי ספר.",
-  "features": "מילון שלא עוצר בהגדרה, בכל שפה: כל המשמעויות, 3 דוגמאות לכל משמעות, ניבים ומקור המילה. וגם תמונה לכל משמעות, הסבר פשוט לילדים ולוח בקרה להורים.",
+  "features": "מילון שלא עוצר בהגדרה אחת, בכל שפה: כל ההגדרות, 3 דוגמאות לכל הגדרה, ניבים ומקור המילה. וגם תמונה לכל הגדרה, הסבר פשוט לילדים ולוח בקרה להורים.",
   "help": "מדריכים קצרים, מסך אחרי מסך, לכל פעולה ב-Gadit: מחפשים מילה, מתקינים בטלפון, מחברים את המכשירים של הילדים ועוקבים אחרי ההתקדמות שלהם.",
-  "read": "מדביקים טקסט, מצלמים עמוד או מעלים צילום מסך, ולוחצים על כל מילה כדי לראות את המשמעות שלה. בסוף בודקים את הבנת הנקרא.",
+  "read": "מדביקים טקסט, מצלמים עמוד או מעלים צילום מסך, ולוחצים על כל מילה כדי לראות את ההגדרה שלה. בסוף בודקים את הבנת הנקרא.",
   "say": "תרגול הגייה: מקלידים משפט, בוחרים שפה ושומעים איך אומרים אותו. אחר כך אומרים אותו בעצמכם ומקבלים ציון על ההגייה.",
   "contact": "תשובות מהירות על מנוי וחיוב, חשבון וכניסה, שימוש ב-Gadit ובטיחות הילדים. לא מצאתם תשובה? כתבו לנו, והצוות עונה בדרך כלל תוך יום או יומיים.",
   "privacyTitle": "מדיניות פרטיות, Gadit",
@@ -13,9 +13,9 @@
  },
  "en": {
   "pricing": "Start free with Basic. Individual includes all tools for one person. Family is for parents and up to 5 kids, with a parent dashboard. School plans too.",
-  "features": "A dictionary that goes beyond a definition, in any language: every meaning, 3 examples per meaning, idioms, origin, a picture, kids' explanations and a parent dashboard.",
+  "features": "A dictionary that goes beyond one definition, in any language: every definition, 3 examples per definition, idioms, origin, a picture, kids' explanations and a parent dashboard.",
   "help": "Short guides, screen by screen, for every action in Gadit: search a word, install on a phone, connect kids' devices and follow their progress.",
-  "read": "Paste text, scan a page or upload a screenshot, then tap any word to see its meaning. At the end, check reading comprehension.",
+  "read": "Paste text, scan a page or upload a screenshot, then tap any word to see its definition. At the end, check reading comprehension.",
   "say": "Pronunciation practice: type a sentence, choose a language and hear how to say it. Then say it yourself and get a pronunciation score.",
   "contact": "Quick answers about plans and billing, account and login, using Gadit and child safety. Didn't find it? Write to us. We usually reply in a day or two.",
   "privacyTitle": "Privacy Policy, Gadit",

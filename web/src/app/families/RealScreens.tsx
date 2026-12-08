@@ -56,7 +56,7 @@ export type RealCopy = {
 
 export const REAL_COPY: Record<string, RealCopy> = {
   he: {
-    heroPoints: ["עד 5 ילדים", "תמונה לכל משמעות", "לוח בקרה להורה"],
+    heroPoints: ["עד 5 ילדים", "תמונה לכל הגדרה", "לוח בקרה להורה"],
     devices: ["במחשב", "בטאבלט", "בטלפון"],
     cardsKicker: "מילון חזותי וחכם שבונה אוצר מילים",
     cardsTitle: "כל מילה מוסברת בגובה העיניים של הילד",
@@ -87,7 +87,7 @@ export const REAL_COPY: Record<string, RealCopy> = {
     steps: [
       { t: "מוסיפים את\nבני המשפחה", s: "ההורה השני ועד 5 ילדים", b: "לכל ילד שם, גיל וצבע. זה לוקח פחות מדקה. עד 5 ילדים וגם ההורה השני.", img: "add" },
       { t: "מחברים את\nהמכשירים", s: "מחשב, טאבלט או טלפון", b: "הילד נכנס מהמחשב, מהטאבלט או מהטלפון שלו עם קוד QR או קוד בן 6 ספרות, בלי סיסמה. אין לו מכשיר משלו? יש מסך משותף לילדים.", img: "pair" },
-      { t: "הילדים מתחילים\nלהבין", s: "פירושים, דוגמאות ותמונות", b: "כל מילה מוסברת בשפה של ילדים עם תמונה לכל משמעות, דוגמאות ומקור המילה.", img: "word" },
+      { t: "הילדים מתחילים\nלהבין", s: "פירושים, דוגמאות ותמונות", b: "כל מילה מוסברת בשפה של ילדים עם תמונה לכל הגדרה, דוגמאות ומקור המילה.", img: "word" },
       { t: "מתרגלים עד שהמילה\nנכנסת לזיכרון", s: "משחקי מילים ותרגולים", b: "משחקים וחידונים שנבנים מהמילים שהילד עצמו חיפש.", img: "play" },
       { t: "כל מילה\nנשמרת", s: "אוצר המילים גדל מיום ליום", b: "בלי ללחוץ על כלום. המחברת גדלה מילה אחרי מילה עם רצף ימים ויעד שבועי.", img: "notebook" },
     ],
@@ -166,7 +166,7 @@ export const REAL_COPY: Record<string, RealCopy> = {
     },
   },
   en: {
-    heroPoints: ["Up to 5 children", "A picture for every meaning", "30+ interface languages"],
+    heroPoints: ["Up to 5 children", "A picture for every definition", "30+ interface languages"],
     credPill: "15 years of experience with more than 15,000 parents and students",
     howCta: "How it works",
     topCta: "Start now",
@@ -186,7 +186,7 @@ export const REAL_COPY: Record<string, RealCopy> = {
     steps: [
       { t: "Add your family members", b: "Each child with a name, age and color, in under a minute. Up to 5 children, plus the other parent.", img: "add" },
       { t: "Connect your children's devices", b: "Your child signs in on their own phone or tablet with a QR code or a 6-digit code, no password. No device of their own? There's a shared kids screen.", img: "pair" },
-      { t: "Your child looks up a word", b: "Every word is explained in kids' language, with a picture for every meaning, examples and the word's origin.", img: "word" },
+      { t: "Your child looks up a word", b: "Every word is explained in kids' language, with a picture for every definition, examples and the word's origin.", img: "word" },
       { t: "Every word is saved to their notebook", b: "Without tapping anything. The notebook grows word by word, with a day streak and a weekly goal.", img: "notebook" },
       { t: "Practice until the word stays", b: "Games and quizzes built from the words your child looked up.", img: "play" },
     ],
@@ -202,7 +202,7 @@ export const REAL_COPY: Record<string, RealCopy> = {
       {
         kicker: "Every Word",
         title: "Photograph a page, and understand every word on it",
-        body: "Photograph or paste a text, and Gadit opens it so you can tap any word and get its meaning. Hard words are highlighted, and a word you've opened turns green.",
+        body: "Photograph or paste a text, and Gadit opens it so you can tap any word and get its definition. Hard words are highlighted, and a word you've opened turns green.",
         points: ["Photograph a page with the camera", "Tap any word", "Understand a whole sentence"],
         img: "read",
         img2: "read-word",
@@ -222,9 +222,9 @@ export const REAL_COPY: Record<string, RealCopy> = {
         img: "say",
       },
       {
-        kicker: "The meaning from the sentence",
-        title: "One word, the right meaning",
-        body: "Many words have more than one meaning. Type the sentence the word appeared in, and Gadit picks the meaning that fits it exactly.",
+        kicker: "The definition from the sentence",
+        title: "One word, the right definition",
+        body: "Many words have more than one definition. Type the sentence the word appeared in, and Gadit picks the definition that fits it exactly.",
         points: ["One precise definition", "Works in any language"],
         img: "context",
       },

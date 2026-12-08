@@ -24,7 +24,7 @@ Object.assign(CONTACT, {
     faq: [
       {
         q: "What is Gadit?",
-        a: "Gadit is a dictionary for truly understanding a word. You get meanings, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
+        a: "Gadit is a dictionary for truly understanding a word. You get definitions, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
       },
       {
         q: "Which languages does Gadit support?",
@@ -32,7 +32,7 @@ Object.assign(CONTACT, {
       },
       {
         q: "How is Gadit different from a regular dictionary?",
-        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every meaning, get the meaning that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
+        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every definition, get the definition that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
       },
       {
         q: "What subscription plans are available?",
@@ -456,7 +456,7 @@ Object.assign(CONTACT, {
     faq: [
       {
         q: "מה זה Gadit?",
-        a: "Gadit הוא מילון להבנת מילה עד הסוף. אנחנו קוראים לזה לעשות GAD למילה. מקבלים את כל המשמעויות, דוגמאות מהחיים, אטימולוגיה (מקור המילה), ניבים וצירופי מילים, הסבר לילדים, תמונה, תרגול משפטים עם פידבק, וחידונים קצרים. הכל במקום אחד.",
+        a: "Gadit הוא מילון להבנת מילה עד הסוף. אנחנו קוראים לזה לעשות GAD למילה. מקבלים את כל ההגדרות, דוגמאות מהחיים, אטימולוגיה (מקור המילה), ניבים וצירופי מילים, הסבר לילדים, תמונה, תרגול משפטים עם פידבק, וחידונים קצרים. הכל במקום אחד.",
       },
       {
         q: "באילו שפות Gadit תומך?",
@@ -464,7 +464,7 @@ Object.assign(CONTACT, {
       },
       {
         q: "במה Gadit שונה ממילון רגיל?",
-        a: "מילון רגיל נותן הגדרה. Gadit עוזר לכם לעשות GAD למילה: לראות את כל המשמעויות, לקבל את ההגדרה שמתאימה למשפט שלכם, לראות את המילה כתמונה, לכתוב משפט משלכם ולקבל פידבק, ולעבור חידון קצר עד שהיא נדבקת.",
+        a: "מילון רגיל נותן הגדרה. Gadit עוזר לכם לעשות GAD למילה: לראות את כל ההגדרות, לקבל את ההגדרה שמתאימה למשפט שלכם, לראות את המילה כתמונה, לכתוב משפט משלכם ולקבל פידבק, ולעבור חידון קצר עד שהיא נדבקת.",
       },
       {
         q: "מה הם סוגי המנויים הקיימים?",
@@ -695,7 +695,7 @@ Object.assign(CONTACT, {
     faq: [
       {
         q: "What is Gadit?",
-        a: "Gadit is a dictionary for truly understanding a word. You get meanings, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
+        a: "Gadit is a dictionary for truly understanding a word. You get definitions, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
       },
       {
         q: "Which languages does Gadit support?",
@@ -703,7 +703,7 @@ Object.assign(CONTACT, {
       },
       {
         q: "How is Gadit different from a regular dictionary?",
-        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every meaning, get the meaning that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
+        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every definition, get the definition that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
       },
       {
         q: "What subscription plans are available?",
@@ -734,7 +734,7 @@ Object.assign(CONTACT, {
     faq: [
       {
         q: "What is Gadit?",
-        a: "Gadit is a dictionary for truly understanding a word. You get meanings, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
+        a: "Gadit is a dictionary for truly understanding a word. You get definitions, real-life examples, etymology, idioms and expressions, kids' explanations, an image, sentence practice with feedback, and short quizzes. All in one place.",
       },
       {
         q: "Which languages does Gadit support?",
@@ -742,7 +742,7 @@ Object.assign(CONTACT, {
       },
       {
         q: "How is Gadit different from a regular dictionary?",
-        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every meaning, get the meaning that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
+        a: "A regular dictionary gives you a definition. Gadit helps you GAD the word: see every definition, get the definition that fits your sentence, view the word as an image, write your own sentence and get feedback, and quiz yourself until it sticks.",
       },
       {
         q: "What subscription plans are available?",

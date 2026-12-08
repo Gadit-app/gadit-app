@@ -26,7 +26,7 @@ export const runtime = "nodejs";
  */
 const SIGNUP_STEPS: { step: string; dayOffset: number; label: string; labelHe: string }[] = [
   { step: "welcome", dayOffset: 0, label: "Signup · 1 · Welcome", labelHe: "1 · ברוכים הבאים" },
-  { step: "meanings", dayOffset: 2, label: "Signup · 2 · Meanings", labelHe: "2 · משמעויות" },
+  { step: "meanings", dayOffset: 2, label: "Signup · 2 · Meanings", labelHe: "2 · הגדרות" },
   { step: "etymology", dayOffset: 5, label: "Signup · 3 · Etymology", labelHe: "3 · מקור המילה" },
   { step: "visual", dayOffset: 9, label: "Signup · 4 · Visual", labelHe: "4 · תמונות" },
   { step: "summary", dayOffset: 14, label: "Signup · 5 · Summary", labelHe: "5 · סיכום" },

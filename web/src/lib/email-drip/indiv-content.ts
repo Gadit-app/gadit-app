@@ -44,7 +44,7 @@ export const INDIV_META: IndivEmailMeta[] = [
   M("ind-start", "Individual · 1 · Getting started, first word", 0, "/"),
   M("ind-word", "Individual · 2 · Understand a word all the way", 1, "/"),
   M("ind-notebook", "Individual · 3 · The notebook", 2, "/notebook"),
-  M("ind-context", "Individual · 4 · The right meaning from the sentence", 3, "/"),
+  M("ind-context", "Individual · 4 · The right definition from the sentence", 3, "/"),
   M("ind-read", "Individual · 5 · Every Word (a whole page)", 4, "/read"),
   M("ind-compose", "Individual · 6 · Compose a sentence, get feedback", 5, "/"),
   M("ind-say", "Individual · 7 · Say it", 6, "/say"),
@@ -62,7 +62,7 @@ export const INDIV_LABEL_HE: Record<string, string> = {
   "ind-start": "1 · התחלה, מילה ראשונה",
   "ind-word": "2 · להבין מילה עד הסוף",
   "ind-notebook": "3 · המחברת",
-  "ind-context": "4 · המשמעות הנכונה לפי המשפט",
+  "ind-context": "4 · ההגדרה הנכונה לפי המשפט",
   "ind-read": "5 · כל מילה (דף שלם)",
   "ind-compose": "6 · חברו משפט ומשוב",
   "ind-say": "7 · תגיד את זה",
@@ -139,11 +139,11 @@ ${HOME_SCREEN_HE}
 ## המילה הראשונה
 1. נכנסים ל[דף הבית של Gadit](/).
 2. מקלידים בתיבה "הקלידו מילה" מילה אחת שפגשתם היום: בעבודה, בלימודים, בספר או בחדשות. אפשר בכל שפה.
-3. קוראים את כל המשמעויות שלה, ולא רק את הראשונה.
+3. קוראים את כל ההגדרות שלה, ולא רק את הראשונה.
 4. המילה נשמרת לבד במחברת שלכם.
 
 **טיפ מהשטח:**
-כדאי להתחיל ממילה שעד היום רק ניחשתם את המשמעות שלה.
+כדאי להתחיל ממילה שעד היום רק ניחשתם מה היא אומרת.
 דווקא שם מגלים הכי הרבה.`,
       "לחיפוש המילה הראשונה",
       "מחר נדבר על הלב של Gadit: איך מבינים מילה עד הסוף.",
@@ -171,11 +171,11 @@ ${HOME_SCREEN_EN}
 ## Your first word
 1. Open the [Gadit home page](/).
 2. In the "Type a word" box, type one word you came across today: at work, in your studies, in a book or in the news. Any language works.
-3. Read all its meanings, not just the first one.
+3. Read all its definitions, not just the first one.
 4. The word is saved to your notebook on its own.
 
 **A tip from other users:**
-Start with a word whose meaning you have only ever guessed.
+Start with a word you have only ever guessed at.
 That's where you discover the most.`,
       "Look up your first word",
       "Tomorrow we'll look at the heart of Gadit: understanding a word all the way through.",
@@ -190,24 +190,24 @@ That's where you discover the most.`,
 להבין את כל המילים בטקסט זה כמו להשיג את כל החלקים בפאזל.
 כשחסר חלק אחד, לא רואים את התמונה כולה.
 
-מילה אחת שלא הבנו עד הסוף יכולה לשנות את המשמעות של משפט שלם, של מייל מהעבודה או של שאלה במבחן.
+מילה אחת שלא הבנו עד הסוף יכולה לשנות משפט שלם, של מייל מהעבודה או של שאלה במבחן.
 
 הלב של Gadit הוא להבין כל מילה עד הסוף.
 
 ## מה מקבלים בכל מילה
-**הגדרות:** כל המשמעויות של המילה, ולא רק הראשונה.
+**הגדרות:** כל ההגדרות של המילה, ולא רק הראשונה.
 
-**דוגמאות:** משפטי דוגמה לכל משמעות.
+**דוגמאות:** משפטי דוגמה לכל הגדרה.
 
-**תמונה:** תמונה שעוזרת לראות את המשמעות.
+**תמונה:** תמונה שעוזרת לראות את ההגדרה.
 
 **מקור המילה:** מאיפה המילה הגיעה ואיך היא השתנתה בדרך.
 
 ## איך עושים את זה, שלב אחר שלב:
 1. נכנסים ל[דף הבית של Gadit](/).
 2. מקלידים מילה בתיבה "הקלידו מילה".
-3. עוברים על "משמעויות", על התמונה ועל "מקור המילה".
-4. רוצים תמונה למשמעות מסוימת? לוחצים על "צרו תמונה".
+3. עוברים על "הגדרות", על התמונה ועל "מקור המילה".
+4. רוצים תמונה להגדרה מסוימת? לוחצים על "צרו תמונה".
 
 **טיפ מהשטח:**
 "מקור המילה" הוא הדרך הכי טובה לזכור מילה.
@@ -222,16 +222,16 @@ That's where you discover the most.`,
 Understanding every word in a text is like having every piece of a puzzle.
 When one piece is missing, you can't see the whole picture.
 
-One word you didn't fully understand can change the meaning of a whole sentence, a work email or an exam question.
+One word you didn't fully understand can change a whole sentence, a work email or an exam question.
 
 The heart of Gadit is understanding every word all the way through.
 
 ## What you get for every word
-**Definitions:** every meaning of the word, not just the first one.
+**Definitions:** every definition of the word, not just the first one.
 
-**Examples:** example sentences for each meaning.
+**Examples:** example sentences for each definition.
 
-**Visual:** a picture that helps you see the meaning.
+**Visual:** a picture that helps you see the definition.
 
 **Word Origin:** where the word came from and how it changed along the way.
 
@@ -239,7 +239,7 @@ The heart of Gadit is understanding every word all the way through.
 1. Open the [Gadit home page](/).
 2. Type a word in the "Type a word" box.
 3. Go through "Definitions", the picture and "Word Origin".
-4. Want a picture for a particular meaning? Tap "Generate image".
+4. Want a picture for a particular definition? Tap "Generate image".
 
 **A tip from other users:**
 "Word Origin" is the best way to remember a word.
@@ -270,7 +270,7 @@ A word whose origin you know is hard to forget.`,
 לנסות להסביר כל אחת במילים שלכם, בלי להציץ.
 מילה שקשה להסביר, שווה לפתוח שוב.`,
       "למחברת שלי",
-      "מחר נדבר על מילה עם כמה משמעויות, ואיך מקבלים את המשמעות הנכונה לפי המשפט.",
+      "מחר נדבר על מילה עם כמה הגדרות, ואיך מקבלים את ההגדרה הנכונה לפי המשפט.",
     ),
     en: C(
       "Hi {name}, every word you look up is saved to your notebook",
@@ -292,68 +292,68 @@ Once a week, go through the notebook and pick three words.
 Try to explain each one in your own words, without peeking.
 A word that's hard to explain is worth opening again.`,
       "Open my notebook",
-      "Tomorrow we'll look at words with several meanings, and how to get the right one from the sentence.",
+      "Tomorrow we'll look at words with several definitions, and how to get the right one from the sentence.",
     ),
   },
 
   "ind-context": {
     he: C(
-      "היי {שם}, ככה מקבלים את המשמעות הנכונה לפי המשפט",
+      "היי {שם}, ככה מקבלים את ההגדרה הנכונה לפי המשפט",
       `היי {שם},
 
-להרבה מילים יש כמה משמעויות.
+להרבה מילים יש כמה הגדרות.
 
 המשפט שבו המילה הופיעה הוא מה שקובע איזו מהן נכונה.
 
-## המשמעות לפי המשפט
-כותבים את המשפט שבו המילה הופיעה, ו-Gadit בוחר את המשמעות שמתאימה למשפט הזה.
+## ההגדרה לפי המשפט
+כותבים את המשפט שבו המילה הופיעה, ו-Gadit בוחר את ההגדרה שמתאימה למשפט הזה.
 
-במקום רשימה של משמעויות, מקבלים הגדרה אחת מדויקת.
+במקום רשימה של הגדרות, מקבלים הגדרה אחת מדויקת.
 
 ## איך עושים את זה, שלב אחר שלב:
 1. ב[דף הבית](/) מקלידים את המילה בתיבה "הקלידו מילה".
 2. בתיבה שמתחת כותבים את המשפט שבו המילה מופיעה.
-3. מקבלים את המשמעות שמתאימה בדיוק למשפט.
+3. מקבלים את ההגדרה שמתאימה בדיוק למשפט.
 
 **בעבודה ובלימודים:**
 כשמילה במסמך או בשאלה יכולה להיות כמה דברים, מדביקים את כל המשפט בתיבת המשפט.
-ככה מקבלים את המשמעות שהכותב התכוון אליה, ולא משמעות אחרת.
+ככה מקבלים את ההגדרה שהכותב התכוון אליה, ולא הגדרה אחרת.
 
 **טיפ מהשטח:**
-כדאי לנסות עם מילה שיש לה כמה משמעויות, למשל "קרן".
+כדאי לנסות עם מילה שיש לה כמה הגדרות, למשל "קרן".
 במשפט "לקרנף יש קרן גדולה על האף" מקבלים את הקרן של בעל החיים.
 במשפט "קרן שמש נכנסה דרך החלון" מקבלים קרן של אור.
-אותה מילה, שני משפטים, שתי משמעויות.`,
+אותה מילה, שני משפטים, שתי הגדרות.`,
       "לחיפוש עם משפט",
       "מחר נדבר על כל מילה: איך מבינים דף שלם, מילה אחרי מילה.",
     ),
     en: C(
-      "Hi {name}, here's how to get the right meaning from the sentence",
+      "Hi {name}, here's how to get the right definition from the sentence",
       `Hi {name},
 
-Many words have more than one meaning.
+Many words have more than one definition.
 
 The sentence the word appeared in is what decides which one is right.
 
-## The meaning from the sentence
-Type the sentence the word appeared in, and Gadit picks the meaning that fits that sentence.
+## The definition from the sentence
+Type the sentence the word appeared in, and Gadit picks the definition that fits that sentence.
 
-Instead of a list of meanings, you get one precise definition.
+Instead of a list of definitions, you get one precise definition.
 
 ## How to do it, step by step:
 1. On the [home page](/), type the word in the "Type a word" box.
 2. In the box below it, type the sentence where the word appears.
-3. You get the meaning that fits the sentence exactly.
+3. You get the definition that fits the sentence exactly.
 
 **At work and in your studies:**
 When a word in a document or a question could mean several things, paste the whole sentence into the sentence box.
-That way you get the meaning the writer had in mind, not a different one.
+That way you get the definition the writer had in mind, not a different one.
 
 **A tip from other users:**
-Try it with a word that has several meanings, for example "bank".
+Try it with a word that has several definitions, for example "bank".
 In "We sat on the bank of the river" you get the side of a river.
 In "I opened an account at the bank" you get the place that keeps money.
-One word, two sentences, two meanings.`,
+One word, two sentences, two definitions.`,
       "Search with a sentence",
       "Tomorrow we'll look at Every Word: how to understand a whole page, word by word.",
     ),
@@ -368,9 +368,9 @@ One word, two sentences, two meanings.`,
 
 בשביל זה בנינו את **כל מילה**.
 
-מצלמים או מדביקים את הטקסט, ו-Gadit פותח אותו כך שאפשר ללחוץ על כל מילה ולקבל את המשמעות שלה.
+מצלמים או מדביקים את הטקסט, ו-Gadit פותח אותו כך שאפשר ללחוץ על כל מילה ולקבל את ההגדרה שלה.
 
-המילים הקשות מסומנות בצבע, ומילה שכבר בדקנו את המשמעות שלה הופכת לירוקה.
+המילים הקשות מסומנות בצבע, ומילה שכבר בדקנו את ההגדרה שלה הופכת לירוקה.
 
 אפשר גם להבין משפט שלם:
 בסוף כל משפט יש סימן קטן, ולחיצה עליו פותחת את "מה המשפט הזה אומר".
@@ -399,9 +399,9 @@ In books, articles and documents, words don't come one at a time. They come as a
 
 That's why we built **Every Word**.
 
-Photograph or paste the text, and Gadit opens it so you can tap any word and get its meaning.
+Photograph or paste the text, and Gadit opens it so you can tap any word and get its definition.
 
-Hard words are highlighted, and a word whose meaning you've already checked turns green.
+Hard words are highlighted, and a word whose definition you've already checked turns green.
 
 You can also understand a whole sentence:
 at the end of every sentence there's a small mark, and tapping it opens "What this sentence means".
@@ -433,12 +433,12 @@ The reading afterwards is much easier and faster.`,
 מילה באמת נשארת כשמשתמשים בה בעצמכם.
 
 ## חברו משפט
-מתחת לכל משמעות יש כפתור "חברו משפט".
+מתחת לכל הגדרה יש כפתור "חברו משפט".
 כותבים משפט משלכם עם המילה, ו-Gadit בודק אותו ונותן משוב מיד: על הדקדוק, על הטון, ועל ההתאמה של המילה למשפט.
 
 ## איך עושים את זה, שלב אחר שלב:
 1. [מחפשים מילה](/).
-2. מתחת למשמעות שרוצים לתרגל, לוחצים על "חברו משפט".
+2. מתחת להגדרה שרוצים לתרגל, לוחצים על "חברו משפט".
 3. כותבים משפט משלכם, ולוחצים על "בדיקת המשפט".
 4. מקבלים "מצוין", "כמעט שם" או "לא מדויק", ולפעמים גם "ניסוח מומלץ".
 5. כדי לנסות שוב, לוחצים על "ננסה משפט נוסף".
@@ -457,12 +457,12 @@ Understanding a word is the first step.
 A word really stays when you use it yourself.
 
 ## Compose a sentence
-Under every meaning there's a "Compose a sentence" button.
+Under every definition there's a "Compose a sentence" button.
 Write a sentence of your own with the word, and Gadit checks it and gives feedback right away: on the grammar, the tone, and how well the word fits the sentence.
 
 ## How to do it, step by step:
 1. [Look up a word](/).
-2. Under the meaning you want to practice, tap "Compose a sentence".
+2. Under the definition you want to practice, tap "Compose a sentence".
 3. Write a sentence of your own and tap "Check sentence".
 4. You get "Perfect", "Almost there" or "Not quite", and sometimes a "Suggested rewrite" too.
 5. To try again, tap "Try another sentence".
@@ -647,7 +647,7 @@ It's a good moment to see what you've already built.
 
 לפעמים ההגדרה לא מספיקה, ורוצים לדעת עוד: מה ההפך, איך לא לטעות, ואיך לזכור.
 
-ויש ביטויים שכל מילה בהם מוכרת, ובכל זאת המשמעות לא ברורה.
+ויש ביטויים שכל מילה בהם מוכרת, ובכל זאת לא ברור מה הם אומרים.
 
 לדוגמה: "לשבור את הראש" לא קשור לראש שבור.
 
@@ -655,7 +655,7 @@ It's a good moment to see what you've already built.
 בעמוד של כל מילה יש שאלה בחלק התחתון: "יש לכם שאלה על המילה הזאת?", עם כפתורים מוכנים:
 
 1. "הפכים"
-2. "מילים דומות במשמעות"
+2. "מילים דומות"
 3. "מילים מאותו שורש"
 4. "טעויות נפוצות"
 5. "איך לזכור את המילה"
@@ -685,7 +685,7 @@ It's a good moment to see what you've already built.
 
 Sometimes the definition isn't enough, and you want to know more: what's the opposite, how not to get it wrong, and how to remember it.
 
-And there are expressions where you know every word, and the meaning still isn't clear.
+And there are expressions where you know every word, and it still isn't clear what they say.
 
 For example: "break the ice" has nothing to do with ice.
 
@@ -736,7 +736,7 @@ Simple words like "break", "hand" and "head" open up a lot of them.`,
 
 **טיפ מהשטח:**
 לומדים שפה חדשה? מחפשים בה מילים ומקבלים את ההסבר בשפה שלכם.
-ככה מבינים את המילה עד הסוף, עם כל המשמעויות והדוגמאות, ולא רק מילה אחת מקבילה.`,
+ככה מבינים את המילה עד הסוף, עם כל ההגדרות והדוגמאות, ולא רק מילה אחת מקבילה.`,
       "לחיפוש מילה בכל שפה",
       "במייל הבא נדבר על Gadit לכל המשפחה, ועל Gadit לבתי ספר.",
     ),
@@ -756,7 +756,7 @@ On Gadit you can look up a word in any language. The explanation is always writt
 
 **A tip from other users:**
 If you're learning a new language, look up words in it and get the explanation in your own.
-That way you understand the word all the way through, with every meaning and example, not just one matching word.`,
+That way you understand the word all the way through, with every definition and example, not just one matching word.`,
       "Look up a word in any language",
       "In the next email we'll look at Gadit for the whole family, and Gadit for schools.",
     ),
@@ -774,7 +774,7 @@ That way you understand the word all the way through, with every meaning and exa
 חבילה אחת לכל המשפחה: עד 5 ילדים, וגם ההורה השני.
 
 1. לכל ילד אזור אישי משלו, עם מחברת שנקראת **אוצר המילים שלי**.
-2. מצב ילדים פועל אצל הילד כברירת מחדל: הסבר פשוט ותמונה לכל משמעות.
+2. מצב ילדים פועל אצל הילד כברירת מחדל: הסבר פשוט ותמונה לכל הגדרה.
 3. משחקים, חידונים ותרגול הכתבה מהמילים שהילד עצמו חיפש.
 4. בלוח ההורה רואים את כל הילדים במסך אחד, ואפשר לקבל התראה על כל מה שהילד סיים.
 5. מקום סגור ובטוח: בלי צ'אט, בלי פרסומות ובלי קישורים החוצה.
@@ -807,7 +807,7 @@ A child who understands every word in the lesson understands the material too.
 One plan for the whole family: up to 5 children, plus the other parent.
 
 1. Each child gets a space of their own, with a notebook called **My words**.
-2. Kids Mode is on by default for the child: a simple explanation and a picture for every meaning.
+2. Kids Mode is on by default for the child: a simple explanation and a picture for every definition.
 3. Games, quizzes and dictation practice built from the words the child looked up.
 4. The parent dashboard shows all the children on one screen, and you can get an alert for everything your child finishes.
 5. A closed, safe place: no chat, no ads and no links out.
@@ -840,8 +840,8 @@ You can also send them [the Gadit for schools page](/schools).`,
 זה הזמן לסכם את כל מה שיש לכם ב-Gadit.
 
 ## כל הכלים, במקום אחד
-1. [חיפוש מילה](/) עד הסוף: כל המשמעויות, תמונה ומקור המילה.
-2. המשמעות הנכונה לפי המשפט.
+1. [חיפוש מילה](/) עד הסוף: כל ההגדרות, תמונה ומקור המילה.
+2. ההגדרה הנכונה לפי המשפט.
 3. [מחברת](/notebook) עם כל המילים שחיפשתם.
 4. [כל מילה](/read): דף שלם, מילה אחרי מילה.
 5. "חברו משפט", עם משוב על המשפט שלכם.
@@ -866,8 +866,8 @@ It's been almost a month since you joined.
 A good moment to sum up everything you have on Gadit.
 
 ## All the tools, in one place
-1. [Look up a word](/) all the way through: every meaning, a picture and the word's origin.
-2. The right meaning from the sentence.
+1. [Look up a word](/) all the way through: every definition, a picture and the word's origin.
+2. The right definition from the sentence.
 3. A [notebook](/notebook) with every word you've looked up.
 4. [Every Word](/read): a whole page, word by word.
 5. "Compose a sentence", with feedback on your sentence.

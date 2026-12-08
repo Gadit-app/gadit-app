@@ -126,7 +126,7 @@ const G: Dict = {
   "ui.originWord": { en: "Original word", he: "מילה מקורית" },
   "ui.originMeant": { en: "Originally meant", he: "המקור" },
   "ui.gadHint": { en: "Tap when you've understood, and the word is marked as understood in your notebook", he: "לחצו כשהבנתם, והמילה תסומן במחברת שלכם כמילה שהבנתם" },
-  "ui.savedNote": { en: "This word and its meanings are saved in your notebook, and available offline too", he: "המילה והפירושים שלה נשמרו במחברת שלכם, וזמינים גם בלי אינטרנט" },
+  "ui.savedNote": { en: "This word and its definitions are saved in your notebook, and available offline too", he: "המילה והפירושים שלה נשמרו במחברת שלכם, וזמינים גם בלי אינטרנט" },
   "ui.niqqud": { en: "Niqqud", he: "ניקוד" },
   "ui.moreExamples": { en: "+ More example sentences", he: "+ עוד משפטים לדוגמה" },
   "ui.compose": { en: "Write a sentence of your own and check you understood", he: "חברו משפט משלכם ובדקו שהבנתם" },
@@ -134,7 +134,7 @@ const G: Dict = {
   "ui.perfect": { en: "Perfect", he: "מצוין" },
   "ui.wqTitle": { en: "Have a question about this word?", he: "יש לכם שאלה על המילה הזאת?" },
   "ui.oppos": { en: "Opposites", he: "הפכים" },
-  "ui.similar": { en: "Similar words", he: "מילים דומות במשמעות" },
+  "ui.similar": { en: "Similar words", he: "מילים דומות" },
   "ui.wordFamily": { en: "Word family", he: "מילים מאותו שורש" },
   "ui.mistakes": { en: "Common mistakes", he: "טעויות נפוצות" },
   "ui.remember": { en: "How to remember it", he: "איך לזכור את המילה" },
@@ -275,7 +275,7 @@ const G: Dict = {
   "ui.openText": { en: "Open text", he: "פתחו את הטקסט" },
   "ui.keyWords": { en: "Key words in this text", he: "המילים החשובות בקטע" },
   "ui.worthLearning": { en: "Words worth learning", he: "מילים שכדאי ללמוד" },
-  "ui.tapHint": { en: "Tap any word to see its meaning. Words you've opened turn green.", he: "לוחצים על כל מילה כדי לראות את ההסבר שלה. מילים שפתחת נצבעות בירוק." },
+  "ui.tapHint": { en: "Tap any word to see its definition. Words you've opened turn green.", he: "לוחצים על כל מילה כדי לראות את ההסבר שלה. מילים שפתחת נצבעות בירוק." },
   "ui.openFull": { en: "Open full definition →", he: "פתחו את ההגדרה המלאה ←" },
   "ui.checkWords": { en: "Words from the text", he: "מילים מהטקסט" },
   "ui.aOfB": { en: "{a} of {b}", he: "{a} מתוך {b}" },
@@ -382,7 +382,7 @@ const G: Dict = {
   "demo.originWord": { en: "curiosus", he: "סְקַר" },
   "demo.originMeant": { en: "careful, eager to know", he: "להביט, להסתכל" },
   "demo.mySentence": { en: "My curious cat opened every box in the house.", he: "החתול הסקרן שלי פתח כל קופסה בבית." },
-  "demo.feedbackMsg": { en: "Great, you used 'curious' in exactly the right sense.", he: "מצוין, השתמשתם ב'סקרן' בדיוק במשמעות הנכונה." },
+  "demo.feedbackMsg": { en: "Great, you used 'curious' in exactly the right sense.", he: "מצוין, השתמשתם ב'סקרן' בדיוק לפי ההגדרה הנכונה." },
   "demo.moreEx1": { en: "She was curious about the old map.", he: "היא הייתה סקרנית לגבי המפה הישנה." },
   "demo.moreEx2": { en: "Curious students learn faster.", he: "תלמידים סקרנים לומדים מהר יותר." },
   "demo.familyAnswer": { en: "curiosity, curiously", he: "סקרנות, להסתקרן, סקרנית" },
@@ -417,10 +417,10 @@ const G: Dict = {
 
   // ── guide: search ──
   "search.title": { en: "Search a word", he: "איך מחפשים מילה" },
-  "search.desc": { en: "Type or say a word and get all its meanings, examples, a picture and its origin.", he: "מקלידים או אומרים מילה ומקבלים את כל המשמעויות, דוגמאות, תמונה ומקור." },
+  "search.desc": { en: "Type or say a word and get all its definitions, examples, a picture and its origin.", he: "מקלידים או אומרים מילה ומקבלים את כל ההגדרות, דוגמאות, תמונה ומקור." },
   "search.s1": { en: "Type a word in the search box, or tap the mic and say it.", he: "מקלידים מילה בתיבת החיפוש, או לוחצים על המיקרופון ואומרים אותה." },
-  "search.s2": { en: "Gadit shows every meaning, not just one, each with examples.", he: "Gadit מראה את כל המשמעויות, לא רק אחת, כל אחת עם דוגמאות." },
-  "search.s3": { en: "Tap 'Image' under a meaning to see a picture of it.", he: "לוחצים 'תמונה' מתחת למשמעות כדי לראות תמונה שלה." },
+  "search.s2": { en: "Gadit shows every definition, not just one, each with examples.", he: "Gadit מראה את כל ההגדרות, לא רק אחת, כל אחת עם דוגמאות." },
+  "search.s3": { en: "Tap 'Image' under a definition to see a picture of it.", he: "לוחצים 'תמונה' מתחת להגדרה כדי לראות תמונה שלה." },
   "search.s4": { en: "At the end: where the word comes from, then the '{btn}' button.", he: "בסוף: מקור המילה, ואחריו הכפתור '{btn}'." },
 
   // ── guide: listen ──
@@ -445,16 +445,16 @@ const G: Dict = {
   "save.s4": { en: "On Basic, the free notebook keeps up to 30 words.", he: "ב-Basic, המחברת החינמית שומרת עד 30 מילים." },
 
   // ── guide: context (the sentence field) ──
-  "context.title": { en: "The right meaning for your sentence", he: "המשמעות הנכונה למשפט שלכם" },
-  "context.desc": { en: "Add the sentence where the word appears and get the one meaning that fits.", he: "מוסיפים את המשפט שבו מופיעה המילה ומקבלים את המשמעות שמתאימה לו." },
+  "context.title": { en: "The right definition for your sentence", he: "ההגדרה הנכונה למשפט שלכם" },
+  "context.desc": { en: "Add the sentence where the word appears and get the one definition that fits.", he: "מוסיפים את המשפט שבו מופיעה המילה ומקבלים את ההגדרה שמתאימה לו." },
   "context.s1": { en: "Type the word, and in the field below it, the sentence where it appears.", he: "מקלידים את המילה, ובשדה שמתחת את המשפט שבו היא מופיעה." },
-  "context.s2": { en: "Gadit gives the one meaning that fits that sentence.", he: "Gadit נותן את המשמעות האחת שמתאימה למשפט." },
+  "context.s2": { en: "Gadit gives the one definition that fits that sentence.", he: "Gadit נותן את ההגדרה האחת שמתאימה למשפט." },
   "context.s3": { en: "The same field is under the search bar on every word page.", he: "אותו שדה נמצא מתחת לשורת החיפוש בכל עמוד מילה." },
 
   // ── guide: wordpage (more on every word) ──
   "wordpage.title": { en: "More on every word", he: "עוד בכל מילה" },
   "wordpage.desc": { en: "Write your own sentence, get more examples and mark the word as understood.", he: "כותבים משפט משלכם, מקבלים עוד דוגמאות ומסמנים שהבנתם." },
-  "wordpage.s1": { en: "Under a meaning, tap 'Write a sentence of your own and check you understood'.", he: "מתחת למשמעות, לוחצים 'חברו משפט משלכם ובדקו שהבנתם'." },
+  "wordpage.s1": { en: "Under a definition, tap 'Write a sentence of your own and check you understood'.", he: "מתחת להגדרה, לוחצים 'חברו משפט משלכם ובדקו שהבנתם'." },
   "wordpage.s2": { en: "Write or say your sentence, tap 'Check sentence' and get feedback right there.", he: "כותבים או מקליטים את המשפט, לוחצים 'בדיקת המשפט' ומקבלים משוב במקום." },
   "wordpage.s3": { en: "On paid plans, '+ More example sentences' adds three new examples.", he: "במנויים בתשלום, '+ עוד משפטים לדוגמה' מוסיף שלוש דוגמאות חדשות." },
   "wordpage.s4": { en: "At the end, tap '{btn}' and the word is marked as understood in your notebook.", he: "בסוף, לוחצים '{btn}' והמילה מסומנת במחברת כמילה שהבנתם." },
@@ -538,7 +538,7 @@ const G: Dict = {
   "reader.desc": { en: "Photograph, paste or upload a text, tap any word, then check you understood.", he: "מצלמים, מדביקים או מעלים טקסט, לוחצים על כל מילה, ובסוף בודקים שהבנתם." },
   "reader.s1": { en: "In 'Every Word', paste a text, photograph a page, upload an image or PDF, or share your screen.", he: "ב'כל מילה' מדביקים טקסט, מצלמים עמוד, מעלים תמונה או PDF, או משתפים מסך." },
   "reader.s2": { en: "'Key words in this text' shows the words worth learning first.", he: "'המילים החשובות בקטע' מראה את המילים שכדאי ללמוד קודם." },
-  "reader.s3": { en: "Tap any word for its meaning, and every word you open turns green.", he: "לוחצים על כל מילה כדי לראות את ההסבר שלה, וכל מילה שפתחתם נצבעת בירוק." },
+  "reader.s3": { en: "Tap any word for its definition, and every word you open turns green.", he: "לוחצים על כל מילה כדי לראות את ההסבר שלה, וכל מילה שפתחתם נצבעת בירוק." },
   "reader.s4": { en: "At the end, the reading check asks what the words mean in the text.", he: "בסוף, בדיקת ההבנה שואלת מה פירוש המילים בתוך הטקסט." },
 
   // ── guide: say ──

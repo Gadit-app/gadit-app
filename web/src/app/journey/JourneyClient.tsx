@@ -80,7 +80,7 @@ const COPY: Record<string, Copy> = {
     loading: "Opening your cards", failed: "Your cards did not load", retry: "Try again",
     todayTitle: "Today's cards", todayCount: (n) => (n === 1 ? "One card is waiting" : `${n} cards are waiting`), start: "Start",
     doneToday: "Done for today. The next cards wait for tomorrow", fewWords: "The cards open once you have three words", noWords: "Every word you look up in Gadit becomes a card here",
-    whichMeaning: "What does the word mean?", whichWord: "Which word fits the meaning?", whichOdd: "Which word does not belong?", whichSense: "Does this sentence make sense?", senseYes: "It makes sense", senseNo: "It does not", whichBuild: "Build the word that fits the meaning", hear: "Listen", lesson: "This is the right one", next: "Next card", finish: "Back to my cards", of: (n, of) => `${n} of ${of}`,
+    whichMeaning: "What does the word mean?", whichWord: "Which word fits the definition?", whichOdd: "Which word does not belong?", whichSense: "Does this sentence make sense?", senseYes: "It makes sense", senseNo: "It does not", whichBuild: "Build the word that fits the definition", hear: "Listen", lesson: "This is the right one", next: "Next card", finish: "Back to my cards", of: (n, of) => `${n} of ${of}`,
     star: (n, of) => `Star ${n} of ${of}`, known: "The word is in your collection", kept: "You remembered", again: "The card comes back tomorrow. Nothing was lost", practice: "Practice",
     frameUp: (f) => `New frame: ${f}`, coinsUp: (n) => `+${n} Wordies`,
     frames: { plain: "Plain", silver: "Silver", gold: "Gold", rainbow: "Rainbow", diamond: "Diamond" },

@@ -22,7 +22,7 @@ export function meaningsHe(opts: { displayName?: string; unsubscribeUrl: string 
   const signature = `
     <p style="margin:0;">שלכם,</p>
     <p style="margin:0 0 12px;">הצוות של Gadit</p>
-    <p style="margin:0;color:#6B7280;font-size:14px;line-height:1.6;">נ.ב. כשתמצאו משמעות מפתיעה, יש לידה כפתור שיתוף. שווה לשלוח אותה למישהו שיעריך.</p>
+    <p style="margin:0;color:#6B7280;font-size:14px;line-height:1.6;">נ.ב. כשתמצאו הגדרה מפתיעה, יש לידה כפתור שיתוף. שווה לשלוח אותה למישהו שיעריך.</p>
   `;
 
   return {

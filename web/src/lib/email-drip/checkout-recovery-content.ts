@@ -65,7 +65,7 @@ const BY_LANG: Record<"he" | "en", LangContent> = {
 
 רצינו לספר לכם בקצרה מה מחכה לילדים שלכם. כל מילה שהם פוגשים, בספר, בשיעורי הבית או בשיחה, הופכת למילה שהם באמת מבינים.
 
-- הסבר בגובה של הילד, עם תמונה לכל משמעות
+- הסבר בגובה של הילד, עם תמונה לכל הגדרה
 - משחקים ותרגול מהמילים שלהם עצמם
 - לוח הורים שמראה לכם את ההתקדמות של כל ילד
 
@@ -79,7 +79,7 @@ const BY_LANG: Record<"he" | "en", LangContent> = {
 
 רצינו לספר לכם בקצרה מה מחכה לכם. כל מילה שאתם פוגשים, בספר, בעבודה או בשיחה, הופכת למילה שאתם באמת מבינים.
 
-- כל המשמעויות של המילה, עם תמונה לכל משמעות
+- כל ההגדרות של המילה, עם תמונה לכל הגדרה
 - משחקים ותרגול מהמילים שלכם עצמכם
 - מחברת מילים אישית ששומרת את כל מה שלמדתם
 
@@ -121,7 +121,7 @@ We wanted to tell you briefly what is waiting for your kids at Gadit:
 
 Every word they meet, in a book, in homework or in conversation, becomes a word they truly understand.
 
-- An explanation at your child's level, with a picture for every meaning
+- An explanation at your child's level, with a picture for every definition
 - Games and practice made from their own words
 - Help with homework
 - A parent dashboard that shows you each child's progress
@@ -138,7 +138,7 @@ We wanted to tell you briefly what is waiting for you at Gadit:
 
 Every word, in a book, at work or in conversation, becomes a word you understand all the way.
 
-- Every meaning of the word, with a picture for each one
+- Every definition of the word, with a picture for each one
 - Games and practice made from your own words
 - A personal word notebook that keeps everything you learned
 

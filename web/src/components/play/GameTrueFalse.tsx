@@ -22,8 +22,8 @@ import { QText } from "./QText";
 type TfCopy = { title: string; desc: string; ask: string; yes: string; no: string; right: string; wrong: string; real: string };
 
 export const TF_COPY: Record<string, TfCopy> = {
-  he: { title: "נכון או לא?", desc: "מילה והסבר. האם ההסבר שייך למילה?", ask: "האם זה מה שהמילה אומרת?", yes: "נכון", no: "לא נכון", right: "צדקתם!", wrong: "לא הפעם.", real: "המשמעות של המילה:" },
-  en: { title: "True or false?", desc: "A word and a meaning. Does the meaning belong to the word?", ask: "Is this what the word means?", yes: "True", no: "False", right: "You got it!", wrong: "Not this time.", real: "What the word means:" },
+  he: { title: "נכון או לא?", desc: "מילה והסבר. האם ההסבר שייך למילה?", ask: "האם זה מה שהמילה אומרת?", yes: "נכון", no: "לא נכון", right: "צדקתם!", wrong: "לא הפעם.", real: "ההגדרה של המילה:" },
+  en: { title: "True or false?", desc: "A word and a definition. Does the definition belong to the word?", ask: "Is this what the word means?", yes: "True", no: "False", right: "You got it!", wrong: "Not this time.", real: "What the word means:" },
   ar: { title: "صح أم خطأ؟", desc: "كلمة وشرح. هل الشرح يخص الكلمة؟", ask: "هل هذا ما تعنيه الكلمة؟", yes: "صح", no: "خطأ", right: "أحسنت!", wrong: "ليس هذه المرة.", real: "معنى الكلمة:" },
   ru: { title: "Верно или нет?", desc: "Слово и значение. Подходит ли значение к слову?", ask: "Это значение этого слова?", yes: "Верно", no: "Неверно", right: "Правильно!", wrong: "Не в этот раз.", real: "Что значит слово:" },
   es: { title: "¿Verdadero o falso?", desc: "Una palabra y un significado. ¿El significado es de esa palabra?", ask: "¿Es esto lo que significa la palabra?", yes: "Verdadero", no: "Falso", right: "¡Correcto!", wrong: "Esta vez no.", real: "Lo que significa la palabra:" },
