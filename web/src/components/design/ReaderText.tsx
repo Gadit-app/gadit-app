@@ -107,6 +107,13 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
+/** "Make the text simple" (Gadi 2026-12-10). Hebrew and English until the
+ *  wording is approved; then the other languages. */
+const SIMPLE_UI: Record<"he" | "en", { make: string; making: string; orig: string; simple: string; both: string }> = {
+  en: { make: "Make the text simple", making: "Writing the text in simple words", orig: "The original", simple: "In simple words", both: "Line by line" },
+  he: { make: "להפוך לטקסט פשוט", making: "כותבים את הטקסט בשפה פשוטה", orig: "המקור", simple: "בשפה פשוטה", both: "שורה מול שורה" },
+};
+
 /** The opening words of a line, to say where a picture starts. */
 function firstWords(t: string | undefined): string {
   const w = (t ?? "").replace(/\s+/g, " ").trim().split(" ");
@@ -245,6 +252,44 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
     }
   }
 
+  // "Make the text simple": every line rewritten in everyday words, in the
+  // text's own language, from the checked study (/api/reader-simple). On only
+  // with /read?simple=1 (kept on the device) until Gadi approves the wording.
+  const [simpleOn] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      const q = new URLSearchParams(window.location.search).get("simple");
+      if (q === "1") window.localStorage.setItem("gadit-reader-simple", "1");
+      if (q === "0") window.localStorage.removeItem("gadit-reader-simple");
+      return window.localStorage.getItem("gadit-reader-simple") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const sui = SIMPLE_UI[lang === "he" ? "he" : "en"];
+  const [simple, setSimple] = useState<{ for: string; state: "loading" | "ready" | "error"; lines?: Record<number, string> } | null>(null);
+  const simpleNow = simple && simple.for === textId ? simple : null;
+  const [view, setView] = useState<"orig" | "simple" | "both">("orig");
+  async function makeSimple() {
+    if (!user) return;
+    setSimple({ for: textId, state: "loading" });
+    try {
+      const res = await fetch("/api/reader-simple", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ sentences: sentTexts, lang, textLang }),
+      });
+      const json = res.ok ? ((await res.json()) as { lines?: { i: number; simple: string }[] }) : null;
+      if (json?.lines?.length) {
+        setSimple({ for: textId, state: "ready", lines: Object.fromEntries(json.lines.map((l) => [l.i, l.simple])) });
+        setView("simple");
+      } else setSimple({ for: textId, state: "error" });
+    } catch {
+      setSimple({ for: textId, state: "error" });
+    }
+  }
+  const simpleShown = view !== "orig" && simpleNow?.state === "ready" && !!simpleNow.lines;
+
   // The phrase around a tapped word, so the definition is the sense that fits
   // THIS passage (Gadit's promise), not the word's generic first meaning.
   function contextAround(i: number): string {
@@ -284,17 +329,67 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                   {ui.ready}{st.data.checked ? ` ${ui.checked}` : ""}
                 </div>
               )}
-              {st.state === "ready" && !artNow && (
-                <button type="button" onClick={illustrate} className="wb-reader-illustrate" style={{ marginTop: 10, font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer" }}>
-                  {ui.illustrate}
-                </button>
+              {st.state === "ready" && (
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 10, alignItems: "center" }}>
+                  {simpleOn && !simpleNow && (
+                    <button type="button" onClick={makeSimple} className="wb-reader-simplify" style={{ font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "var(--teal-deep, #0E7490)", color: "#fff", cursor: "pointer" }}>
+                      {sui.make}
+                    </button>
+                  )}
+                  {!artNow && (
+                    <button type="button" onClick={illustrate} className="wb-reader-illustrate" style={{ font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer" }}>
+                      {ui.illustrate}
+                    </button>
+                  )}
+                </div>
+              )}
+              {simpleNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={sui.making} live /></div>}
+              {simpleNow?.state === "error" && (
+                <div style={{ marginTop: 8 }}>
+                  {ui.failed}{" "}
+                  <button type="button" onClick={makeSimple} style={{ font: "inherit", fontWeight: 700, border: 0, background: "none", color: "var(--teal-deep, #0E7490)", textDecoration: "underline", cursor: "pointer", padding: 0 }}>{ui.again}</button>
+                </div>
               )}
             </>
           )}
         </div>
       )}
+      {simpleNow?.state === "ready" && (
+        <div className="wb-reader-views" role="tablist" style={{ display: "flex", gap: 6, marginBottom: 12, flexWrap: "wrap" }}>
+          {(["simple", "both", "orig"] as const).map((v) => (
+            <button
+              key={v}
+              type="button"
+              role="tab"
+              aria-selected={view === v}
+              onClick={() => setView(v)}
+              style={{ font: "inherit", fontWeight: 700, fontSize: 14, padding: "6px 14px", borderRadius: 999, cursor: "pointer", border: "1.5px solid var(--teal-deep, #0E7490)", background: view === v ? "var(--teal-deep, #0E7490)" : "#fff", color: view === v ? "#fff" : "var(--teal-deep, #0E7490)" }}
+            >
+              {v === "simple" ? sui.simple : v === "both" ? sui.both : sui.orig}
+            </button>
+          ))}
+        </div>
+      )}
+      {simpleShown && simpleNow?.lines && (
+        // The text in everyday words, line by line in the text's own language;
+        // "line by line" shows each original line with its simple line under it.
+        <div className="wb-reader-body wb-reader-simple" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
+          {sentences.map((s, si) => {
+            const gap = s.toks.some(({ tok }) => /\n\s*\n/.test(tok.value));
+            if (!s.text) return gap ? <div key={si} style={{ height: "0.9em" }} /> : null;
+            const sim = simpleNow.lines?.[si];
+            return (
+              <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
+                {view === "both" && <div style={{ opacity: 0.75, fontSize: "0.92em" }}>{s.text}</div>}
+                <div style={view === "both" ? { color: "var(--teal-deep, #0E7490)", fontWeight: 600 } : undefined}>{sim ?? s.text}</div>
+              </div>
+            );
+          })}
+        </div>
+      )}
       {/* The passage's own direction, set from its script (dir="auto" on a
           wrapper still read English right-to-left inside the Hebrew UI). */}
+      {!simpleShown && (
       <div className="wb-reader-body" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
         {sentences.map((s, si) => {
           // The bubble sits right after the last word or mark of the sentence,
@@ -361,6 +456,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
           );
         })}
       </div>
+      )}
       {popover && (
         // Portal events still bubble up the React tree: keep a tap inside the
         // popover from reaching what holds the text (an option button, a card).

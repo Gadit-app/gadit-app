@@ -3,7 +3,7 @@
  * reading (Gadi 2026-12-09: "there must be a test that checks this"). Run it
  * before every change to the prompts in lib/reader-study.ts or to the model.
  *
- *   npx tsx scripts/reader-study-eval.ts [--case akeda] [--json out.json]
+ *   npx tsx scripts/reader-study-eval.ts [--case akeda] [--json out.json] [--study earlier.json]
  *
  * Needs OPENAI_API_KEY in the environment. Calls the study engine directly (no
  * route, nothing stored). Each case gives the text and, per line, what the
@@ -12,12 +12,12 @@
  * explanation without vowel marks. Exit code 1 when a check fails.
  */
 import fs from "node:fs";
-import { buildStudy, studyKey, type Study, type Usage } from "@/lib/reader-study";
+import { buildStudy, simplifyText, studyKey, type Study, type Usage } from "@/lib/reader-study";
 import { chatCostUsd } from "@/lib/ai-cost";
 
 type LineCheck = { n: number; must?: RegExp[]; never?: RegExp[] };
 type WordCheck = { n: number; w: string; must?: RegExp[]; never?: RegExp[] };
-type Case = { id: string; lang: string; text: string; lines: LineCheck[]; words: WordCheck[]; about?: RegExp[] };
+type Case = { id: string; lang: string; text: string; lines: LineCheck[]; words: WordCheck[]; about?: RegExp[]; simple?: LineCheck[] };
 
 // "אם אפס רובע הקן", R. Ephraim of Bonn, as printed in the student's reader (one line per row).
 const AKEDA = `אִם אָפֵס רֹבַע הַקֵּן, אֹהֶל שִׁכֵּן אִם רִקֵּן
@@ -86,12 +86,26 @@ const CASES: Case[] = [
       { n: 15, w: "לְהוֹרוֹ", must: [/אב|אבא|הורה|הורו/], never: [/מורה/] },
       { n: 13, w: "אֵד", must: [/ענן|ערפל|אד|אדים/], never: [/אסון|צרה/] },
     ],
+    // "Make the text simple": the rewrite keeps the reading of the study.
+    simple: [
+      { n: 6, must: [FIRE], never: [/אשתו|אישה|אשה/] },
+      { n: 13, never: [/אסון|צרה/] },
+      { n: 15, must: [/אב|אבא|אביו|אברהם/], never: [/מורה/] },
+      { n: 16, must: [/(לא|בלי|אל|שלא|ש)\s?(ירחם|תרחם|לרחם|רחמים|יחמול|תחמול|לחמול|לחוס|יחוס|תחוס|תחמל)/] },
+      { n: 19, never: [/תקפ|תקף|פגע בו|הכה|דקר/] },
+      { n: 26, must: [/איל/] },
+      // Simple means everyday words: the line's hard words are gone.
+      { n: 11, never: [/מהרהר/] },
+      { n: 13, never: [new RegExp(`${B}אד${E}`), /תלולה/] },
+      { n: 14, never: [/ערבה/] },
+      { n: 20, never: [/שקד/] },
+    ],
   },
 ];
 
 const plainOf = (s: string) => s.replace(/[֑-ׇ]/g, "");
 
-function run(c: Case, st: Study): { pass: number; fail: string[] } {
+function run(c: Case, st: Study, simple: { i: number; simple: string }[] = []): { pass: number; fail: string[] } {
   const fail: string[] = [];
   let pass = 0;
   const line = (n: number) => st.lines.find((l) => l.i === n - 1);
@@ -116,6 +130,13 @@ function run(c: Case, st: Study): { pass: number; fail: string[] } {
     const bad = [...(ch.must ?? []).filter((r) => !r.test(t)).map((r) => `missing ${r}`), ...(ch.never ?? []).filter((r) => r.test(t)).map((r) => `says ${r}`)];
     if (bad.length) fail.push(`word ${ch.w}: ${bad.join(", ")} | "${t}"`); else pass++;
   }
+  for (const ch of c.simple ?? []) {
+    const l = simple.find((x) => x.i === ch.n - 1);
+    if (!l) { fail.push(`simple ${ch.n}: no line`); continue; }
+    const t = plainOf(l.simple);
+    const bad = [...(ch.must ?? []).filter((r) => !r.test(t)).map((r) => `missing ${r}`), ...(ch.never ?? []).filter((r) => r.test(t)).map((r) => `says ${r}`)];
+    if (bad.length) fail.push(`simple ${ch.n}: ${bad.join(", ")} | "${t}"`); else pass++;
+  }
   return { pass, fail };
 }
 
@@ -123,20 +144,25 @@ async function main() {
   const args = process.argv.slice(2);
   const only = args.includes("--case") ? args[args.indexOf("--case") + 1] : "";
   const out = args.includes("--json") ? args[args.indexOf("--json") + 1] : "";
+  // --study run.json: reuse the studies of an earlier run (to test the simple rewrite alone).
+  const saved = args.includes("--study") ? (JSON.parse(fs.readFileSync(args[args.indexOf("--study") + 1], "utf8")) as Record<string, { study: Study }>) : null;
   let failed = 0;
   const dump: Record<string, unknown> = {};
   for (const c of CASES.filter((x) => !only || x.id === only)) {
     const usage: Usage[] = [];
     const t0 = Date.now();
-    const st = await buildStudy(c.text.split("\n"), c.lang, (u) => usage.push(u));
+    const st = saved?.[c.id]?.study ?? (await buildStudy(c.text.split("\n"), c.lang, (u) => usage.push(u)));
     const secs = ((Date.now() - t0) / 1000).toFixed(1);
+    const t1 = Date.now();
+    const simple = c.simple ? await simplifyText(c.text.split("\n"), st, c.lang, (u) => usage.push(u)) : [];
+    const simpleSecs = ((Date.now() - t1) / 1000).toFixed(1);
     const cost = usage.reduce((s, u) => s + chatCostUsd("gpt-5.4", u.tokensIn, u.tokensOut), 0);
-    const r = run(c, st);
+    const r = run(c, st, simple);
     const total = r.pass + r.fail.length;
-    console.log(`${c.id}: ${r.pass}/${total} checks pass, ${st.lines.length} lines, fixed by the second reader: ${st.fixes.map((i) => i + 1).join(",") || "none"}, ${secs}s, $${cost.toFixed(3)}`);
+    console.log(`${c.id}: ${r.pass}/${total} checks pass, ${st.lines.length} lines, fixed by the second reader: ${st.fixes.map((i) => i + 1).join(",") || "none"}, study ${secs}s, simple ${simpleSecs}s, $${cost.toFixed(3)}`);
     for (const f of r.fail) console.log("  FAIL " + f);
     failed += r.fail.length;
-    dump[c.id] = { study: st, checks: r, secs, cost };
+    dump[c.id] = { study: st, simple, checks: r, secs, cost };
   }
   if (out) fs.writeFileSync(out, JSON.stringify(dump, null, 1), "utf8");
   process.exit(failed ? 1 : 0);

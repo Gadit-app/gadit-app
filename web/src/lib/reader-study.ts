@@ -240,3 +240,43 @@ ${notes}` },
     .filter((x) => x.caption && x.brief)
     .slice(0, 8);
 }
+
+/** "Make the text simple" (Gadi 2026-12-10): the text rewritten line by line in
+ *  plain, modern words, in the TEXT's own language (a Hebrew poem in simple
+ *  Hebrew), so Gadit stays a reading help and not a translator. Built on the
+ *  checked study, so every line keeps the reading the study settled on. */
+export async function simplifyText(sentences: string[], study: Study, textLang: string, onUsage?: (u: Usage) => void): Promise<{ i: number; simple: string }[]> {
+  const asked = study.lines.map((l) => l.i).filter((i) => /\p{L}/u.test(sentences[i] ?? ""));
+  const notes = new Map(study.lines.map((l) => [l.i, l.plain]));
+  const chunks: number[][] = [];
+  for (let k = 0; k < asked.length; k += 7) chunks.push(asked.slice(k, k + 7));
+  const text = sentences.map((s, i) => `[${i + 1}] ${s}${notes.has(i) ? `\n    note: ${notes.get(i)}` : ""}`).join("\n");
+  const done = await Promise.all(
+    chunks.map(async (nums) => {
+      const j = await ask(
+        [
+          {
+            role: "system",
+            content:
+              `You rewrite a text that a school student studies into simple, modern ${textLang}, line by line, so a 12-year-old reads it easily without a dictionary. You get the whole text, what it is, and a checked note on what each line means. For each asked line write "simple":\n` +
+              `1. The meaning the line has in this text (follow the note), the same speaker and the same order of events.\n` +
+              `2. Only words a 12-year-old uses every day. Replace EVERY old, rare, poetic or biblical word or phrase with an everyday word, even when the line gets longer; do not keep a hard word from the line and do not keep its old word order. Names stay.\n` +
+              `3. Plain full sentences, at most two short ones. Name a person when "he" or "you" would be unclear.\n` +
+              `4. It is the line rewritten, not explained: no "here the poet says", no commentary, no sources. A poem stays a poem: one simple line for each line. Never add anything that is not in the line.\n` +
+              `5. No em dashes or en dashes.\n` +
+              `Return JSON {"lines": [{"n": <line number>, "simple": ""}]}, one item per asked line.`,
+          },
+          { role: "user", content: `What the text is: ${aboutLine(study.about)}\n\nThe text with its notes:\n${text}\n\nRewrite lines: ${nums.map((n) => n + 1).join(", ")}` },
+        ],
+        2000,
+        "reader_simple",
+        onUsage,
+      ).catch(() => ({}) as Record<string, unknown>);
+      const idx = new Set(nums);
+      return (Array.isArray(j.lines) ? (j.lines as Array<Record<string, unknown>>) : [])
+        .map((o) => ({ i: Number(o.n) - 1, simple: str(o.simple, 400) }))
+        .filter((x) => idx.has(x.i) && x.simple);
+    }),
+  );
+  return done.flat().sort((a, b) => a.i - b.i);
+}
