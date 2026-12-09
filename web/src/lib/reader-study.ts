@@ -27,7 +27,8 @@ export type Usage = { feature: string; tokensIn: number; tokensOut: number };
 
 export const STUDY_MAX_LINES = 90;
 export const STUDY_MAX_CHARS = 9000;
-const CHUNK = 4;
+// Small chunks run side by side: the wait is set by the slowest chunk (Gadi 2026-12-10: "it takes long").
+const CHUNK = 3;
 
 type Msg = { role: "system" | "user"; content: string };
 
@@ -163,8 +164,11 @@ async function checkChunk(all: string[], about: StudyAbout, got: StudyLine[], la
   return fixed.filter((l) => l.plain);
 }
 
+/** Steps of a study as they finish, so the Reader can show them at once. */
+export type StudyHooks = { about?: (a: StudyAbout, lines: number) => void; lines?: (l: StudyLine[]) => void };
+
 /** The whole study of a text: what it is, every line in context, checked. */
-export async function buildStudy(sentences: string[], lang: string, onUsage?: (u: Usage) => void): Promise<Study> {
+export async function buildStudy(sentences: string[], lang: string, onUsage?: (u: Usage) => void, hooks?: StudyHooks): Promise<Study> {
   let total = 0;
   const all: string[] = [];
   for (const s of sentences.slice(0, STUDY_MAX_LINES)) {
@@ -177,12 +181,15 @@ export async function buildStudy(sentences: string[], lang: string, onUsage?: (u
   const chunks: number[][] = [];
   const asked = all.map((s, i) => ({ s, i })).filter((x) => /\p{L}/u.test(x.s)).map((x) => x.i);
   for (let k = 0; k < asked.length; k += CHUNK) chunks.push(asked.slice(k, k + CHUNK));
+  hooks?.about?.(about, asked.length);
   const done = await Promise.all(
     chunks.map(async (nums) => {
       const got = await explainChunk(all, about, nums, lang, onUsage).catch(() => [] as StudyLine[]);
       const fixes = await checkChunk(all, about, got, lang, onUsage).catch(() => [] as StudyLine[]);
       const byI = new Map(fixes.map((f) => [f.i, f]));
-      return { lines: got.map((l) => byI.get(l.i) ?? l), fixed: fixes.map((f) => f.i), checked: got.length > 0 };
+      const lines = got.map((l) => byI.get(l.i) ?? l);
+      if (lines.length) hooks?.lines?.(lines);
+      return { lines, fixed: fixes.map((f) => f.i), checked: got.length > 0 };
     }),
   );
   const lines = done.flatMap((d) => d.lines).sort((a, b) => a.i - b.i);

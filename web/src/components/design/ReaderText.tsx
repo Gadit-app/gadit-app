@@ -94,7 +94,7 @@ function toSentences(tokens: Tok[]): Sentence[] {
  *  for now; the other interface languages fall back to English until the
  *  wording is approved and translated. The study itself is written in the
  *  interface language. */
-const STUDY_UI: Record<string, { reading: string; ready: string; checked: string; illustrate: string; drawing: string; artTitle: string; lines: (a: string, b: string) => string; failed: string; again: string }> = {
+const STUDY_UI: Record<string, { reading: string; ready: string; checked: string; illustrate: string; drawing: string; artTitle: string; progress: (a: number, b: number) => string; lines: (a: string, b: string) => string; failed: string; again: string }> = {
   en: {
     reading: "Reading the whole text and explaining every line in it",
     ready: "Every line is explained from the whole text. Tap the bubble after a line, or any word.",
@@ -102,6 +102,7 @@ const STUDY_UI: Record<string, { reading: string; ready: string; checked: string
     illustrate: "Illustrate the text",
     drawing: "Drawing the text, about half a minute",
     artTitle: "The text in pictures",
+    progress: (a, b) => (b ? `${a} of ${b} lines explained, the rest are on their way` : "Explaining the lines"),
     lines: (a, b) => (a === b ? `The line: ${a}` : `From: ${a}`),
     failed: "That did not work this time.",
     again: "Try again",
@@ -113,6 +114,7 @@ const STUDY_UI: Record<string, { reading: string; ready: string; checked: string
     illustrate: "להמחיש את הטקסט",
     drawing: "מציירים את הטקסט, כחצי דקה",
     artTitle: "הטקסט בתמונות",
+    progress: (a, b) => (b ? `הוסברו ${a} מתוך ${b} שורות, השאר בדרך` : "מסבירים את השורות"),
     lines: (a, b) => (a === b ? `השורה: ${a}` : `מהשורה: ${a}`),
     failed: "זה לא הצליח הפעם.",
     again: "לנסות שוב",
@@ -186,7 +188,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
     }
   });
   const studyable = useMemo(() => studyOn && sentences.filter((s) => s.words >= 3).length >= 2, [studyOn, sentences]);
-  const [study, setStudy] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Study } | null>(null);
+  const [study, setStudy] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Study; total?: number } | null>(null);
   const textId = useMemo(() => lang + "\n" + sentTexts.join("\n"), [lang, sentTexts]);
   useEffect(() => {
     if (!user || !studyable) return;
@@ -199,8 +201,50 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
           headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
           body: JSON.stringify({ sentences: sentTexts, lang }),
         });
-        const json = res.ok ? ((await res.json()) as Study) : null;
-        if (!cancelled) setStudy(json?.lines?.length ? { for: textId, state: "ready", data: json } : { for: textId, state: "error" });
+        if (!res.ok || !res.body) { if (!cancelled) setStudy({ for: textId, state: "error" }); return; }
+        // A text read before comes back whole; a new one streams its steps
+        // (the overview, then each checked group of lines as it is ready).
+        if (!(res.headers.get("content-type") ?? "").includes("ndjson")) {
+          const json = (await res.json()) as Study;
+          if (!cancelled) setStudy(json?.lines?.length ? { for: textId, state: "ready", data: json } : { for: textId, state: "error" });
+          return;
+        }
+        const reader = res.body.getReader();
+        const dec = new TextDecoder();
+        let buf = "";
+        let partial: Study | null = null;
+        let total = 0;
+        let finished = false;
+        for (;;) {
+          const { done, value } = await reader.read();
+          if (done || cancelled) break;
+          buf += dec.decode(value, { stream: true });
+          let nl: number;
+          while ((nl = buf.indexOf("\n")) >= 0) {
+            const row = buf.slice(0, nl).trim();
+            buf = buf.slice(nl + 1);
+            if (!row) continue;
+            let m: { t?: string; about?: Study["about"]; lines?: Study["lines"] | number; study?: Study };
+            try { m = JSON.parse(row); } catch { continue; }
+            if (m.t === "about" && m.about) {
+              total = typeof m.lines === "number" ? m.lines : 0;
+              partial = { v: 1, about: m.about, lines: [], checked: false, fixes: [], cut: false };
+            } else if (m.t === "lines" && Array.isArray(m.lines)) {
+              const got = m.lines;
+              const base = partial as Study | null;
+              if (base) partial = { ...base, lines: [...base.lines.filter((l) => !got.some((g) => g.i === l.i)), ...got].sort((a, b) => a.i - b.i) };
+            } else if (m.t === "done" && m.study) {
+              partial = m.study;
+              finished = true;
+            }
+            if (!cancelled) {
+              const ok = !!partial?.lines.length;
+              setStudy(finished ? { for: textId, state: "ready", data: partial ?? undefined } : { for: textId, state: "loading", data: partial ?? undefined, total });
+              if (m.t === "error") setStudy(ok ? { for: textId, state: "ready", data: partial ?? undefined } : { for: textId, state: "error" });
+            }
+          }
+        }
+        if (!cancelled && !finished) setStudy(partial?.lines.length ? { for: textId, state: "ready", data: partial } : { for: textId, state: "error" });
       } catch {
         if (!cancelled) setStudy({ for: textId, state: "error" });
       }
@@ -250,8 +294,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
     <>
       {studyable && user && st && (
         <div className="wb-reader-study" style={{ marginBottom: 14, padding: "12px 14px", borderRadius: 14, background: "rgba(14,165,165,0.07)", border: "1px solid rgba(14,165,165,0.22)", fontSize: 14.5, lineHeight: 1.55 }}>
-          {st.state === "loading" && <WaitText text={ui.reading} live />}
-          {st.state === "ready" && st.data && (
+          {st.state === "loading" && !st.data && <WaitText text={ui.reading} live />}
+          {st.data && (
             <>
               {(st.data.about.title || st.data.about.author) && (
                 <div style={{ fontWeight: 700, marginBottom: 2 }}>
@@ -259,10 +303,16 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                 </div>
               )}
               {st.data.about.about && <div style={{ marginBottom: 6 }}>{st.data.about.about}</div>}
-              <div style={{ color: "var(--ink-soft, #3F4856)", fontSize: 13.5 }}>
-                {ui.ready}{st.data.checked ? ` ${ui.checked}` : ""}
-              </div>
-              {!artNow && (
+              {st.state === "loading" ? (
+                <div style={{ color: "var(--ink-soft, #3F4856)", fontSize: 13.5 }}>
+                  <WaitText text={ui.progress(st.data.lines.length, st.total ?? 0)} live />
+                </div>
+              ) : (
+                <div style={{ color: "var(--ink-soft, #3F4856)", fontSize: 13.5 }}>
+                  {ui.ready}{st.data.checked ? ` ${ui.checked}` : ""}
+                </div>
+              )}
+              {st.state === "ready" && !artNow && (
                 <button type="button" onClick={illustrate} className="wb-reader-illustrate" style={{ marginTop: 10, font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer" }}>
                   {ui.illustrate}
                 </button>
@@ -361,7 +411,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
           anchor={sentPop.anchor}
           lang={lang}
           study={lineOf(sentPop.si)}
-          studyWaiting={st?.state === "loading"}
+          studyWaiting={st?.state === "loading" && !lineOf(sentPop.si)}
           onClose={() => setSentPop(null)}
         />
       )}

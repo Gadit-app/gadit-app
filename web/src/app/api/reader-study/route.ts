@@ -61,16 +61,33 @@ export async function POST(req: NextRequest) {
   // A ceiling per account per day, far above a student's real use.
   if ((await limitBump("reader-study", uid, 86400)) > 40) return NextResponse.json({ error: "rate_limited" }, { status: 429 });
 
-  try {
-    const study = await buildStudy(sentences, langName(lang), (u) => {
-      void logAiUsage({ feature: u.feature, model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut });
-    });
-    if (!study.lines.length) return NextResponse.json({ error: "empty" }, { status: 502 });
-    try {
-      await ref.set({ study, lang, lines: sentences.length, at: new Date().toISOString(), uid });
-    } catch { /* ignore */ }
-    return NextResponse.json(study);
-  } catch {
-    return NextResponse.json({ error: "generate_failed" }, { status: 502 });
-  }
+  // A new text streams its steps as lines of JSON (Gadi 2026-12-10: the wait
+  // felt long): {t:"about"} first, then {t:"lines"} for every checked group of
+  // lines as it finishes, then {t:"done"} with the whole study, which is saved.
+  // A cached text comes back above as one plain JSON object.
+  const enc = new TextEncoder();
+  const stream = new ReadableStream<Uint8Array>({
+    async start(controller) {
+      const send = (o: unknown) => { try { controller.enqueue(enc.encode(JSON.stringify(o) + "\n")); } catch { /* closed by the reader */ } };
+      try {
+        const study = await buildStudy(
+          sentences,
+          langName(lang),
+          (u) => { void logAiUsage({ feature: u.feature, model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut }); },
+          { about: (about, lines) => send({ t: "about", about, lines }), lines: (lines) => send({ t: "lines", lines }) },
+        );
+        if (!study.lines.length) send({ t: "error", error: "empty" });
+        else {
+          try {
+            await ref.set({ study, lang, lines: sentences.length, at: new Date().toISOString(), uid });
+          } catch { /* ignore */ }
+          send({ t: "done", study });
+        }
+      } catch {
+        send({ t: "error", error: "generate_failed" });
+      }
+      controller.close();
+    },
+  });
+  return new Response(stream, { headers: { "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store", "X-Accel-Buffering": "no" } });
 }
