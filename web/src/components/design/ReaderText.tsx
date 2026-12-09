@@ -17,6 +17,7 @@ import { useLang } from "@/lib/lang-context";
 import { useAuth } from "@/lib/auth-context";
 import { WaitText } from "@/components/WaitText";
 import { studyKey, type Study } from "@/lib/reader-study-shared";
+import STUDY_I18N from "@/lib/reader-study-i18n.json";
 import { WordPopover } from "./WordPopover";
 import { stopBubble } from "@/components/play/QText";
 import { SentencePopover } from "./SentencePopover";
@@ -90,36 +91,19 @@ function toSentences(tokens: Tok[]): Sentence[] {
   return out;
 }
 
-/** The whole-text study and its pictures (Gadi 2026-12-09). Hebrew and English
- *  for now; the other interface languages fall back to English until the
- *  wording is approved and translated. The study itself is written in the
- *  interface language. */
-const STUDY_UI: Record<string, { reading: string; ready: string; checked: string; illustrate: string; drawing: string; artTitle: string; progress: (a: number, b: number) => string; lines: (a: string, b: string) => string; failed: string; again: string }> = {
-  en: {
-    reading: "Reading the whole text and explaining every line in it",
-    ready: "Every line is explained from the whole text. Tap the bubble after a line, or any word.",
-    checked: "A second reading checked every explanation.",
-    illustrate: "Illustrate the text",
-    drawing: "Drawing the text, about half a minute",
-    artTitle: "The text in pictures",
-    progress: (a, b) => (b ? `${a} of ${b} lines explained, the rest are on their way` : "Explaining the lines"),
-    lines: (a, b) => (a === b ? `The line: ${a}` : `From: ${a}`),
-    failed: "That did not work this time.",
-    again: "Try again",
-  },
-  he: {
-    reading: "קוראים את כל הטקסט ומסבירים כל שורה בו",
-    ready: "כל שורה מוסברת מתוך הטקסט כולו. נוגעים בבועה שאחרי שורה, או בכל מילה.",
-    checked: "קריאה שנייה בדקה כל הסבר.",
-    illustrate: "להמחיש את הטקסט",
-    drawing: "מציירים את הטקסט, כחצי דקה",
-    artTitle: "הטקסט בתמונות",
-    progress: (a, b) => (b ? `הוסברו ${a} מתוך ${b} שורות, השאר בדרך` : "מסבירים את השורות"),
-    lines: (a, b) => (a === b ? `השורה: ${a}` : `מהשורה: ${a}`),
-    failed: "זה לא הצליח הפעם.",
-    again: "לנסות שוב",
-  },
-};
+/** The whole-text study and its pictures (Gadi 2026-12-09). The study itself
+ *  is written in the interface language. */
+type StudyCopy = (typeof STUDY_I18N)["en"];
+const fill = (t: string, a: string | number, b: string | number = "") => t.replace("{a}", String(a)).replace("{b}", String(b));
+/** The study's labels in the interface language (lib/reader-study-i18n.json, 41 languages, Gadi approved 2026-12-10). */
+function studyUi(lang: string) {
+  const t = (STUDY_I18N as Record<string, StudyCopy>)[lang] ?? STUDY_I18N.en;
+  return {
+    ...t,
+    progress: (a: number, b: number) => (b ? fill(t.progress, a, b) : t.explaining),
+    lines: (first: string, only: string) => (only ? fill(t.theLine, first) : fill(t.fromLine, first)),
+  };
+}
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
@@ -169,25 +153,13 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   const [popover, setPopover] = useState<{ word: string; anchor: HTMLElement; context: string; preset?: string } | null>(null);
   const [sentPop, setSentPop] = useState<{ sentence: string; anchor: HTMLElement; si: number } | null>(null);
   const { user } = useAuth();
-  const ui = STUDY_UI[lang] ?? STUDY_UI.en;
+  const ui = studyUi(lang);
 
   // The whole text is read once, line by line in context (lib/reader-study.ts).
   // The lines are sent exactly as shown, so line i of the study is sentence i.
   const sentTexts = useMemo(() => sentences.map((s) => s.text), [sentences]);
-  // On only where it was opened with ?study=1 (kept on the device; ?study=0
-  // turns it off) until Gadi approves the wording (2026-12-10).
-  const [studyOn] = useState(() => {
-    if (typeof window === "undefined") return false;
-    try {
-      const q = new URLSearchParams(window.location.search).get("study");
-      if (q === "1") window.localStorage.setItem("gadit-reader-study", "1");
-      if (q === "0") window.localStorage.removeItem("gadit-reader-study");
-      return window.localStorage.getItem("gadit-reader-study") === "1";
-    } catch {
-      return false;
-    }
-  });
-  const studyable = useMemo(() => studyOn && sentences.filter((s) => s.words >= 3).length >= 2, [studyOn, sentences]);
+  // Every text of two or more real sentences is studied (Gadi 2026-12-10: open to all subscribers).
+  const studyable = useMemo(() => sentences.filter((s) => s.words >= 3).length >= 2, [sentences]);
   const [study, setStudy] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Study; total?: number } | null>(null);
   const textId = useMemo(() => lang + "\n" + sentTexts.join("\n"), [lang, sentTexts]);
   useEffect(() => {

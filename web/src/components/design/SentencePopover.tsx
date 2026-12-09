@@ -18,6 +18,7 @@ import { useLang } from "@/lib/lang-context";
 import { useAuth } from "@/lib/auth-context";
 import type { Lang } from "@/lib/i18n";
 import { QText } from "@/components/play/QText";
+import STUDY_I18N from "@/lib/reader-study-i18n.json";
 
 type Props = {
   sentence: string;
@@ -83,11 +84,6 @@ const COPY: Record<string, { title: string; loading: string; error: string; logi
   hu: { title: "Mit jelent ez a mondat", loading: "Olvasás…", error: "Nem sikerült betölteni. Próbáld újra.", login: "Jelentkezz be a használathoz." },
 };
 
-/** Labels of the study parts (Hebrew and English for now; the rest fall back to English). */
-const STUDY_COPY: Record<string, { source: string; words: string; waiting: string }> = {
-  en: { source: "Where it comes from", words: "Words in this line", waiting: "Reading the whole text…" },
-  he: { source: "מאיפה זה לקוח", words: "מילים בשורה", waiting: "קוראים את כל הטקסט…" },
-};
 
 export function SentencePopover({ sentence, anchor, lang, onClose, study, studyWaiting }: Props) {
   const { dir } = useLang();
@@ -151,7 +147,7 @@ export function SentencePopover({ sentence, anchor, lang, onClose, study, studyW
   }, [anchor, state, study, studyWaiting]);
 
   const c = COPY[lang] ?? COPY.en;
-  const sc = STUDY_COPY[lang] ?? STUDY_COPY.en;
+  const sc = (STUDY_I18N as Record<string, (typeof STUDY_I18N)["en"]>)[lang] ?? STUDY_I18N.en;
   if (typeof window === "undefined") return null;
 
   return createPortal(
