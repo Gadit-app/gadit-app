@@ -32,6 +32,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { isIosAppUA } from "@/lib/native-app";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import MetaPixel from "@/components/MetaPixel";
+import { AiDataConsent } from "@/components/AiDataConsent";
 import TikTokPixel from "@/components/TikTokPixel";
 import AffonsoPixel from "@/components/AffonsoPixel";
 
@@ -518,6 +519,8 @@ export default async function RootLayout({
               {/* The Gadit logo on every page without a header logo (2026-11-15; the rights line was dropped 2026-11-18). */}
               <BrandMark />
               <GuideOverlay />
+              {/* iOS app: ask before what the user types, says or photographs goes to OpenAI or Google (App Review 2026-12-09). */}
+              {iosApp && <AiDataConsent />}
               {!iosApp && <InstallPwaPrompt />}
               {/* GA4 (G-28987K226D). Inside AuthProvider: it waits for the
                   role, and never loads or sends a hit for a child (kid
