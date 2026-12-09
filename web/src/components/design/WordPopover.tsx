@@ -13,7 +13,7 @@
  */
 
 import { WaitText } from "@/components/WaitText";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { createPortal } from "react-dom";
 import { useLang } from "@/lib/lang-context";
@@ -49,6 +49,9 @@ type Props = {
   wordLang?: string;
   /** Close-on-outside-click / Escape / link-tap. */
   onClose: () => void;
+  /** The word's meaning HERE from the Reader's whole-text study (Gadi
+   *  2026-12-09): shown as is, without asking the quick definition. */
+  preset?: string;
 };
 
 type QuickDef =
@@ -142,11 +145,13 @@ const LISTEN: Record<string, string> = {
 /* The one popover on screen: opening another closes it (2026-11-12). */
 let closeOpenPopover: (() => void) | null = null;
 
-export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTab, wordLang, onClose }: Props) {
+export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTab, wordLang, onClose, preset }: Props) {
   const { dir } = useLang();
   const href = useHref();
   const [kidsOn] = useKidsMode();
-  const [def, setDef] = useState<QuickDef>({ status: "loading" });
+  const [fetched, setDef] = useState<QuickDef>({ status: "loading" });
+  // A meaning from the Reader's whole-text study is shown as is.
+  const def = useMemo<QuickDef>(() => (preset ? { status: "ready", meaning: preset, example: "", language: "" } : fetched), [preset, fetched]);
   const popRef = useRef<HTMLDivElement | null>(null);
   // The full definition over the screen (FullWordSheet). While it is open the
   // popover's own outside-click / Escape closing is paused.
@@ -165,6 +170,7 @@ export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTa
   // without a preview. No fresh OpenAI calls fire from the popover.
   useEffect(() => {
     let cancelled = false;
+    if (preset) return () => { cancelled = true; };
     (async () => {
       try {
         const ctxParam = context && context.trim()
@@ -196,7 +202,7 @@ export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTa
       }
     })();
     return () => { cancelled = true; };
-  }, [lookupWord, lang, context, kidsOn]);
+  }, [lookupWord, lang, context, kidsOn, preset]);
 
   // One popover at a time (Gadi 2026-11-12: word popups stacked on top of each other). A tap
   // elsewhere already closes this one, but a word opened from the keyboard or by a screen

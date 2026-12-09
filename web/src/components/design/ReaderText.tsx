@@ -12,8 +12,11 @@
  * the page for the progress bar. Gadi 2026-09-03.
  */
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLang } from "@/lib/lang-context";
+import { useAuth } from "@/lib/auth-context";
+import { WaitText } from "@/components/WaitText";
+import { studyKey, type Study } from "@/lib/reader-study-shared";
 import { WordPopover } from "./WordPopover";
 import { stopBubble } from "@/components/play/QText";
 import { SentencePopover } from "./SentencePopover";
@@ -87,6 +90,43 @@ function toSentences(tokens: Tok[]): Sentence[] {
   return out;
 }
 
+/** The whole-text study and its pictures (Gadi 2026-12-09). Hebrew and English
+ *  for now; the other interface languages fall back to English until the
+ *  wording is approved and translated. The study itself is written in the
+ *  interface language. */
+const STUDY_UI: Record<string, { reading: string; ready: string; checked: string; illustrate: string; drawing: string; artTitle: string; lines: (a: string, b: string) => string; failed: string; again: string }> = {
+  en: {
+    reading: "Reading the whole text and explaining every line in it",
+    ready: "Every line is explained from the whole text. Tap the bubble after a line, or any word.",
+    checked: "A second reading checked every explanation.",
+    illustrate: "Illustrate the text",
+    drawing: "Drawing the text, about half a minute",
+    artTitle: "The text in pictures",
+    lines: (a, b) => (a === b ? `The line: ${a}` : `From: ${a}`),
+    failed: "That did not work this time.",
+    again: "Try again",
+  },
+  he: {
+    reading: "קוראים את כל הטקסט ומסבירים כל שורה בו",
+    ready: "כל שורה מוסברת מתוך הטקסט כולו. נוגעים בבועה שאחרי שורה, או בכל מילה.",
+    checked: "קריאה שנייה בדקה כל הסבר.",
+    illustrate: "להמחיש את הטקסט",
+    drawing: "מציירים את הטקסט, כחצי דקה",
+    artTitle: "הטקסט בתמונות",
+    lines: (a, b) => (a === b ? `השורה: ${a}` : `מהשורה: ${a}`),
+    failed: "זה לא הצליח הפעם.",
+    again: "לנסות שוב",
+  },
+};
+
+type ArtScene = { from: number; to: number; caption: string; url: string };
+
+/** The opening words of a line, to say where a picture starts. */
+function firstWords(t: string | undefined): string {
+  const w = (t ?? "").replace(/\s+/g, " ").trim().split(" ");
+  return w.length > 5 ? w.slice(0, 5).join(" ").replace(/[,.;:]$/, "") + "…" : w.join(" ");
+}
+
 /** Plain text, with every unread-word mark (⟦?⟧ from /api/ocr) shown as a
  *  highlighted "?" that is never a tappable word (Gadi 2026-10-26). */
 function OtherText({ value, label }: { value: string; label: string }) {
@@ -124,72 +164,180 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   const textLang = useMemo(() => detectTextLang(text), [text]);
   const sentences = useMemo(() => toSentences(tokens), [tokens]);
 
-  const [popover, setPopover] = useState<{ word: string; anchor: HTMLElement; context: string } | null>(null);
-  const [sentPop, setSentPop] = useState<{ sentence: string; anchor: HTMLElement } | null>(null);
+  const [popover, setPopover] = useState<{ word: string; anchor: HTMLElement; context: string; preset?: string } | null>(null);
+  const [sentPop, setSentPop] = useState<{ sentence: string; anchor: HTMLElement; si: number } | null>(null);
+  const { user } = useAuth();
+  const ui = STUDY_UI[lang] ?? STUDY_UI.en;
+
+  // The whole text is read once, line by line in context (lib/reader-study.ts).
+  // The lines are sent exactly as shown, so line i of the study is sentence i.
+  const sentTexts = useMemo(() => sentences.map((s) => s.text), [sentences]);
+  // On only where it was opened with ?study=1 (kept on the device; ?study=0
+  // turns it off) until Gadi approves the wording (2026-12-10).
+  const [studyOn] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      const q = new URLSearchParams(window.location.search).get("study");
+      if (q === "1") window.localStorage.setItem("gadit-reader-study", "1");
+      if (q === "0") window.localStorage.removeItem("gadit-reader-study");
+      return window.localStorage.getItem("gadit-reader-study") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const studyable = useMemo(() => studyOn && sentences.filter((s) => s.words >= 3).length >= 2, [studyOn, sentences]);
+  const [study, setStudy] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Study } | null>(null);
+  const textId = useMemo(() => lang + "\n" + sentTexts.join("\n"), [lang, sentTexts]);
+  useEffect(() => {
+    if (!user || !studyable) return;
+    let cancelled = false;
+    const t = window.setTimeout(async () => {
+      setStudy({ for: textId, state: "loading" });
+      try {
+        const res = await fetch("/api/reader-study", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+          body: JSON.stringify({ sentences: sentTexts, lang }),
+        });
+        const json = res.ok ? ((await res.json()) as Study) : null;
+        if (!cancelled) setStudy(json?.lines?.length ? { for: textId, state: "ready", data: json } : { for: textId, state: "error" });
+      } catch {
+        if (!cancelled) setStudy({ for: textId, state: "error" });
+      }
+    }, 400);
+    return () => { cancelled = true; window.clearTimeout(t); };
+  }, [user, studyable, textId, sentTexts, lang]);
+  const st = study && study.for === textId ? study : null;
+  const lineOf = (si: number) => st?.data?.lines.find((l) => l.i === si) ?? null;
+
+  // "Illustrate the text": the scenes of the text, one picture each.
+  const [art, setArt] = useState<{ for: string; state: "loading" | "ready" | "error"; scenes?: ArtScene[] } | null>(null);
+  const artNow = art && art.for === textId ? art : null;
+  async function illustrate() {
+    if (!user) return;
+    setArt({ for: textId, state: "loading" });
+    try {
+      const res = await fetch("/api/reader-illustrate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ sentences: sentTexts, lang }),
+      });
+      const json = res.ok ? ((await res.json()) as { scenes?: ArtScene[] }) : null;
+      setArt(json?.scenes?.length ? { for: textId, state: "ready", scenes: json.scenes } : { for: textId, state: "error" });
+    } catch {
+      setArt({ for: textId, state: "error" });
+    }
+  }
 
   // The phrase around a tapped word, so the definition is the sense that fits
   // THIS passage (Gadit's promise), not the word's generic first meaning.
   function contextAround(i: number): string {
     return tokens.slice(Math.max(0, i - 25), i + 26).map((t) => t.value).join("").trim();
   }
-  function openWord(word: string, i: number, anchor: HTMLElement) {
+  function openWord(word: string, i: number, anchor: HTMLElement, si: number) {
     onReview(word);
-    setPopover({ word, anchor, context: contextAround(i) });
+    // The study's meaning of this word in this line, when it has one. Else the
+    // quick definition, with the line's explanation in front of the words
+    // around it, so the sense is the one of this text.
+    const line = lineOf(si);
+    const k = studyKey(word);
+    const hit = line?.words.find((w) => studyKey(w.w) === k) ?? line?.words.find((w) => w.w.split(/\s+/).map(studyKey).includes(k));
+    const ctx = line ? `${line.plain} | ${sentences[si]?.text ?? ""}` : contextAround(i);
+    setPopover({ word, anchor, context: ctx, preset: hit?.m });
   }
 
   return (
     <>
+      {studyable && user && st && (
+        <div className="wb-reader-study" style={{ marginBottom: 14, padding: "12px 14px", borderRadius: 14, background: "rgba(14,165,165,0.07)", border: "1px solid rgba(14,165,165,0.22)", fontSize: 14.5, lineHeight: 1.55 }}>
+          {st.state === "loading" && <WaitText text={ui.reading} live />}
+          {st.state === "ready" && st.data && (
+            <>
+              {(st.data.about.title || st.data.about.author) && (
+                <div style={{ fontWeight: 700, marginBottom: 2 }}>
+                  {[st.data.about.title, st.data.about.author, st.data.about.era].filter(Boolean).join(" · ")}
+                </div>
+              )}
+              {st.data.about.about && <div style={{ marginBottom: 6 }}>{st.data.about.about}</div>}
+              <div style={{ color: "var(--ink-soft, #3F4856)", fontSize: 13.5 }}>
+                {ui.ready}{st.data.checked ? ` ${ui.checked}` : ""}
+              </div>
+              {!artNow && (
+                <button type="button" onClick={illustrate} className="wb-reader-illustrate" style={{ marginTop: 10, font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer" }}>
+                  {ui.illustrate}
+                </button>
+              )}
+            </>
+          )}
+        </div>
+      )}
       {/* The passage's own direction, set from its script (dir="auto" on a
           wrapper still read English right-to-left inside the Hebrew UI). */}
       <div className="wb-reader-body" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
-        {sentences.map((s, si) => (
+        {sentences.map((s, si) => {
+          // The bubble sits right after the last word or mark of the sentence,
+          // before the line break that closes it, so it stays at the end of its
+          // own line (Gadi 2026-12-09: in a poem it jumped to the next line).
+          const showBubble = s.words >= 4 && !!s.text;
+          let lastVisible = -1;
+          s.toks.forEach(({ tok }, ti) => { if (tok.type === "word" || /\S/.test(tok.value)) lastVisible = ti; });
+          const bubble = (
+            <button
+              key="bubble"
+              type="button"
+              className="wb-sentence-understand"
+              aria-haspopup="dialog"
+              aria-label={understandLabel}
+              title={understandLabel}
+              onClick={(e) => { e.stopPropagation(); setSentPop({ sentence: s.text, anchor: e.currentTarget, si }); }}
+              style={{
+                display: "inline-flex", alignItems: "center", justifyContent: "center",
+                width: 19, height: 19, marginInline: "3px 1px", verticalAlign: "middle",
+                padding: 0, border: "1px solid rgba(14,165,165,0.35)", borderRadius: "50%",
+                background: "rgba(14,165,165,0.10)", color: "var(--teal-deep,#0E7490)",
+                cursor: "pointer", opacity: 0.6, lineHeight: 0,
+              }}
+            >
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </button>
+          );
+          return (
           <span key={si}>
-            {s.toks.map(({ tok, gi }) => {
-              if (tok.type === "other") return <span key={gi}><OtherText value={tok.value} label={unsureLabel} /></span>;
+            {s.toks.map(({ tok, gi }, ti) => {
+              const after = showBubble && ti === lastVisible ? bubble : null;
+              if (tok.type === "other") {
+                // A mark that carries the line break with it (a period, then the
+                // break): the bubble goes after the mark, before the break.
+                const brk = after ? (tok.value.match(/\s*$/)?.[0] ?? "") : "";
+                const shown = brk ? tok.value.slice(0, tok.value.length - brk.length) : tok.value;
+                return <span key={gi}><OtherText value={shown} label={unsureLabel} />{after}{brk}</span>;
+              }
               const wk = wordKey(tok.value);
               const done = reviewed.has(wk);
               const hard = !done && !!hardKeys?.has(wk);
               return (
+                <span key={gi}>
                 <span
-                  key={gi}
                   className={"wb-tappable-word" + (done ? " wb-reader-done" : "") + (hard ? " wb-reader-hard" : "")}
                   tabIndex={0}
                   role="button"
                   aria-haspopup="dialog"
-                  onClick={(e) => { e.stopPropagation(); openWord(tok.value, gi, e.currentTarget); }}
+                  onClick={(e) => { e.stopPropagation(); openWord(tok.value, gi, e.currentTarget, si); }}
                   onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openWord(tok.value, gi, e.currentTarget); }
+                    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openWord(tok.value, gi, e.currentTarget, si); }
                   }}
                 >
                   {tok.value}
                 </span>
+                {after}
+                </span>
               );
             })}
-            {/* Sentence-level understanding: only for a real sentence (>= 4
-                words), so single words / stray punctuation don't get a control. */}
-            {s.words >= 4 && s.text && (
-              <button
-                type="button"
-                className="wb-sentence-understand"
-                aria-haspopup="dialog"
-                aria-label={understandLabel}
-                title={understandLabel}
-                onClick={(e) => { e.stopPropagation(); setSentPop({ sentence: s.text, anchor: e.currentTarget }); }}
-                style={{
-                  display: "inline-flex", alignItems: "center", justifyContent: "center",
-                  width: 19, height: 19, marginInline: "3px 1px", verticalAlign: "middle",
-                  padding: 0, border: "1px solid rgba(14,165,165,0.35)", borderRadius: "50%",
-                  background: "rgba(14,165,165,0.10)", color: "var(--teal-deep,#0E7490)",
-                  cursor: "pointer", opacity: 0.6, lineHeight: 0,
-                }}
-              >
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-                </svg>
-              </button>
-            )}
           </span>
-        ))}
+          );
+        })}
       </div>
       {popover && (
         // Portal events still bubble up the React tree: keep a tap inside the
@@ -200,6 +348,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             anchor={popover.anchor}
             lang={lang}
             context={popover.context}
+            preset={popover.preset}
             wordLang={textLang}
             fullInNewTab
             onClose={() => setPopover(null)}
@@ -211,8 +360,36 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
           sentence={sentPop.sentence}
           anchor={sentPop.anchor}
           lang={lang}
+          study={lineOf(sentPop.si)}
+          studyWaiting={st?.state === "loading"}
           onClose={() => setSentPop(null)}
         />
+      )}
+      {artNow && (
+        <section className="wb-reader-art" style={{ marginTop: 22, display: "grid", gap: 14 }} aria-live="polite">
+          {artNow.state === "loading" && <WaitText text={ui.drawing} live />}
+          {artNow.state === "error" && (
+            <div style={{ fontSize: 14.5 }}>
+              {ui.failed}{" "}
+              <button type="button" onClick={illustrate} style={{ font: "inherit", fontWeight: 700, border: 0, background: "none", color: "var(--teal-deep, #0E7490)", textDecoration: "underline", cursor: "pointer", padding: 0 }}>{ui.again}</button>
+            </div>
+          )}
+          {artNow.state === "ready" && artNow.scenes && (
+            <>
+              <h3 style={{ margin: 0, fontSize: 19, fontWeight: 800 }}>{ui.artTitle}</h3>
+              {artNow.scenes.map((sc, n) => (
+                <figure key={n} style={{ margin: 0, display: "grid", gap: 8, background: "#fff", border: "1px solid var(--hairline, #E5E7EB)", borderRadius: 16, padding: 10 }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={sc.url} alt="" width={1024} height={1024} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 12, display: "block" }} />
+                  <figcaption style={{ display: "grid", gap: 2, padding: "0 4px 4px", fontSize: 15, lineHeight: 1.55 }}>
+                    <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--teal-deep, #0E7490)" }}>{ui.lines(firstWords(sentences[sc.from]?.text), sc.from === sc.to ? firstWords(sentences[sc.from]?.text) : "")}</span>
+                    <span>{sc.caption}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </>
+          )}
+        </section>
       )}
     </>
   );

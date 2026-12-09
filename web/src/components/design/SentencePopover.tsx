@@ -24,6 +24,13 @@ type Props = {
   anchor: HTMLElement;
   lang: Lang;
   onClose: () => void;
+  /** The line's note from the whole-text study (lib/reader-study.ts, Gadi
+   *  2026-12-09): shown instead of the one-sentence explanation, with the
+   *  source of a quoted verse and the words that mean something special here. */
+  study?: { plain: string; source: string; words: { w: string; m: string }[] } | null;
+  /** The whole-text study is still being written: wait for it, do not ask the
+   *  one-sentence explanation (it reads the line without its text). */
+  studyWaiting?: boolean;
 };
 
 type State =
@@ -76,7 +83,13 @@ const COPY: Record<string, { title: string; loading: string; error: string; logi
   hu: { title: "Mit jelent ez a mondat", loading: "Olvasás…", error: "Nem sikerült betölteni. Próbáld újra.", login: "Jelentkezz be a használathoz." },
 };
 
-export function SentencePopover({ sentence, anchor, lang, onClose }: Props) {
+/** Labels of the study parts (Hebrew and English for now; the rest fall back to English). */
+const STUDY_COPY: Record<string, { source: string; words: string; waiting: string }> = {
+  en: { source: "Where it comes from", words: "Words in this line", waiting: "Reading the whole text…" },
+  he: { source: "מאיפה זה לקוח", words: "מילים בשורה", waiting: "קוראים את כל הטקסט…" },
+};
+
+export function SentencePopover({ sentence, anchor, lang, onClose, study, studyWaiting }: Props) {
   const { dir } = useLang();
   const { user } = useAuth();
   const [state, setState] = useState<State>({ status: "loading" });
@@ -84,6 +97,7 @@ export function SentencePopover({ sentence, anchor, lang, onClose }: Props) {
 
   useEffect(() => {
     let cancelled = false;
+    if (study || studyWaiting) return () => { cancelled = true; };
     (async () => {
       try {
         if (!user) { if (!cancelled) setState({ status: "login" }); return; }
@@ -103,7 +117,7 @@ export function SentencePopover({ sentence, anchor, lang, onClose }: Props) {
       }
     })();
     return () => { cancelled = true; };
-  }, [sentence, lang, user]);
+  }, [sentence, lang, user, study, studyWaiting]);
 
   // Close on outside click + Escape.
   useEffect(() => {
@@ -134,9 +148,10 @@ export function SentencePopover({ sentence, anchor, lang, onClose }: Props) {
     let left = a.left + a.width / 2 - p.width / 2;
     left = Math.max(8, Math.min(window.innerWidth - p.width - 8, left));
     setPosition({ position: "absolute", top: top + window.scrollY, left: left + window.scrollX, visibility: "visible" });
-  }, [anchor, state]);
+  }, [anchor, state, study, studyWaiting]);
 
   const c = COPY[lang] ?? COPY.en;
+  const sc = STUDY_COPY[lang] ?? STUDY_COPY.en;
   if (typeof window === "undefined") return null;
 
   return createPortal(
@@ -169,11 +184,32 @@ export function SentencePopover({ sentence, anchor, lang, onClose }: Props) {
         </button>
       </div>
       <div style={{ fontSize: 15, color: "var(--ink, #0B1220)", lineHeight: 1.6 }}>
-        {state.status === "loading" ? <WaitText text={c.loading} />
+        {study ? <QText text={study.plain} />
+          : studyWaiting ? <WaitText text={sc.waiting} />
+          : state.status === "loading" ? <WaitText text={c.loading} />
           : state.status === "ready" ? <QText text={state.meaning} />
             : state.status === "login" ? c.login
               : c.error}
       </div>
+      {study?.source && (
+        <div style={{ marginTop: 10, fontSize: 13.5, lineHeight: 1.55, color: "var(--ink-soft, #3F4856)" }}>
+          <div style={{ fontSize: 12, fontWeight: 700, color: "var(--teal-deep, #0E7490)", marginBottom: 2 }}>{sc.source}</div>
+          <QText text={study.source} />
+        </div>
+      )}
+      {!!study?.words.length && (
+        <div style={{ marginTop: 10 }}>
+          <div style={{ fontSize: 12, fontWeight: 700, color: "var(--teal-deep, #0E7490)", marginBottom: 4 }}>{sc.words}</div>
+          <ul style={{ margin: 0, padding: 0, listStyle: "none", display: "grid", gap: 4, fontSize: 14, lineHeight: 1.5 }}>
+            {study.words.map((w) => (
+              <li key={w.w}>
+                <b style={{ fontWeight: 700 }}>{w.w}</b>
+                <span style={{ color: "var(--ink-soft, #3F4856)" }}> · {w.m}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>,
     document.body,
   );

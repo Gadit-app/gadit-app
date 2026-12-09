@@ -1,0 +1,76 @@
+/**
+ * POST /api/reader-study  — body { sentences: string[], lang } → Study
+ *
+ * The Reader's whole-text study (Gadi 2026-12-09): what the text is, every line
+ * explained inside the whole text with the words that mean something special
+ * there, and a second reader that fixes the lines that do not fit. The engine
+ * and its rules are in lib/reader-study.ts; its test is
+ * scripts/reader-study-eval.ts.
+ *
+ * `sentences` are the sentences exactly as the Reader shows them (ReaderText),
+ * so line i here is sentence i on the screen. Cached per (lang, text) in
+ * Firestore readerStudy/, shared by everyone who reads the same text. Auth:
+ * any signed-in user, with a daily ceiling per account (a study costs about
+ * 20 to 25 cents for a 28-line poem).
+ */
+import { NextRequest, NextResponse } from "next/server";
+import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
+import { limitBump } from "@/lib/rate-limit";
+import { logAiUsage, TEXT_MODEL } from "@/lib/ai-cost";
+import { buildStudy, STUDY_MAX_CHARS, STUDY_MAX_LINES, type Study } from "@/lib/reader-study";
+import { langName, studyKeyOf } from "@/lib/reader-study-server";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+// The lines run in parallel chunks, each explained and then checked; a long
+// text with a slow model can take a minute or two.
+export const maxDuration = 300;
+
+export async function POST(req: NextRequest) {
+  const authHeader = req.headers.get("authorization") || "";
+  const idToken = authHeader.toLowerCase().startsWith("bearer ") ? authHeader.slice(7).trim() : "";
+  if (!idToken) return NextResponse.json({ error: "login_required" }, { status: 401 });
+  let uid = "";
+  try {
+    uid = (await getAdminAuth().verifyIdToken(idToken)).uid;
+  } catch {
+    return NextResponse.json({ error: "login_required" }, { status: 401 });
+  }
+
+  let sentences: string[] = [];
+  let lang = "en";
+  try {
+    const b = (await req.json()) as { sentences?: unknown; lang?: unknown };
+    if (Array.isArray(b.sentences)) sentences = b.sentences.filter((s): s is string => typeof s === "string").map((s) => s.trim().slice(0, 600));
+    if (typeof b.lang === "string" && /^[a-z]{2,3}(-[A-Z]{2})?$/.test(b.lang)) lang = b.lang;
+  } catch {
+    return NextResponse.json({ error: "bad_body" }, { status: 400 });
+  }
+  sentences = sentences.slice(0, STUDY_MAX_LINES + 20);
+  if (sentences.filter((s) => /\p{L}/u.test(s)).length < 2) return NextResponse.json({ error: "too_short" }, { status: 400 });
+  if (sentences.join("").length > STUDY_MAX_CHARS * 2) sentences = sentences.slice(0, STUDY_MAX_LINES);
+
+  const db = getAdminDb();
+  const ref = db.collection("readerStudy").doc(studyKeyOf(lang, sentences));
+  try {
+    const snap = await ref.get();
+    const cached = snap.exists ? (snap.data() as { study?: Study }).study : undefined;
+    if (cached?.lines?.length) return NextResponse.json({ ...cached, cached: true });
+  } catch { /* cache read best-effort */ }
+
+  // A ceiling per account per day, far above a student's real use.
+  if ((await limitBump("reader-study", uid, 86400)) > 40) return NextResponse.json({ error: "rate_limited" }, { status: 429 });
+
+  try {
+    const study = await buildStudy(sentences, langName(lang), (u) => {
+      void logAiUsage({ feature: u.feature, model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut });
+    });
+    if (!study.lines.length) return NextResponse.json({ error: "empty" }, { status: 502 });
+    try {
+      await ref.set({ study, lang, lines: sentences.length, at: new Date().toISOString(), uid });
+    } catch { /* ignore */ }
+    return NextResponse.json(study);
+  } catch {
+    return NextResponse.json({ error: "generate_failed" }, { status: 502 });
+  }
+}

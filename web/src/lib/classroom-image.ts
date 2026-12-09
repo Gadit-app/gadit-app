@@ -186,6 +186,14 @@ export async function kidsBriefImage(briefText: string): Promise<{ b64: string; 
   return render(prompt.replace(/\s+/g, " "), refs, "low");
 }
 
+/** One scene of a text the Reader illustrates (Gadi 2026-12-09: "a student
+ *  presses illustrate and the pictures of the poem appear"): the house look
+ *  for older students, drawn from an English brief of the scene. */
+export async function readerSceneImage(briefText: string): Promise<{ b64: string; cost?: number }> {
+  const b = briefText.replace(/\s+/g, " ").trim();
+  return render(`${TEEN} A scene from a story, with depth and warm light, the people as stylized friendly 3D figures. Draw this: ${b} ${NO_TEXT}`.replace(/\s+/g, " "), [], "low");
+}
+
 /** A game scene or character from a full prompt (The Invading Words' sky and
  *  its unmasked impostor), in the same soft 3D film look. No text in it. */
 export async function kidsSceneImage(prompt: string, quality: "low" | "medium" = "low"): Promise<{ b64: string; cost?: number }> {
