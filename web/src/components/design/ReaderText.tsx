@@ -401,9 +401,12 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
         // "line by line" shows each original line with its simple line under it.
         <div className="wb-reader-body wb-reader-simple" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
           {sentences.map((s, si) => {
-            const gap = s.toks.some(({ tok }) => BLANK_LINE.test(tok.value));
-            // A line of only invisible marks is a blank line, not a row.
-            if (!/[\p{L}\p{N}]/u.test(s.text)) return gap ? <div key={si} style={{ height: "0.9em" }} /> : null;
+            const raw = s.toks.map(({ tok }) => tok.value).join("");
+            const letters = /[\p{L}\p{N}]/u.test(s.text);
+            // A line of its own with only invisible marks on it is a blank line too.
+            const startsLine = si === 0 || /\n\s*$/.test(sentences[si - 1].toks.map(({ tok }) => tok.value).join(""));
+            const gap = BLANK_LINE.test(raw) || (!letters && startsLine && raw.includes("\n"));
+            if (!letters) return gap ? <div key={si} style={{ height: "0.9em" }} /> : null;
             const sim = simpleNow.lines?.[si];
             return (
               <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
