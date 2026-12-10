@@ -609,7 +609,9 @@ function TopicView({ ui, T, deep, topicId, getToken, subject, onBack }: {
   if (err) return <div className="wb-subj">{back}<p className="wb-subj-note">{T.loadErr}</p></div>;
   if (!data) return <div className="wb-subj">{back}<div className="wb-subj-wait"><WaitDots className="gd-wait-big" /></div></div>;
 
-  const icon = data.icon ?? subject?.icon ?? `/subjects/${data.subject}.webp`;
+  // The card the reader came from: a topic of נביא is also in תנ"ך (Gadi 2026-12-10).
+  const icon = subject?.icon ?? data.icon ?? `/subjects/${data.subject}.webp`;
+  const subjectName = subject?.name ?? data.subjectName;
   const wq = normalizeSearch(wordQuery);
   const shown = wq ? data.words.filter((x) => normalizeSearch(x.w).includes(wq) || normalizeSearch(x.d).includes(wq)) : data.words;
   return (
@@ -618,7 +620,7 @@ function TopicView({ ui, T, deep, topicId, getToken, subject, onBack }: {
       <div className="wb-subj-hero">
         <span className="wb-subj-hero-img"><img src={icon} alt="" width={88} height={88} /></span>
         <div>
-          <div className="wb-subj-hero-cat">{data.subjectName}</div>
+          <div className="wb-subj-hero-cat">{subjectName}</div>
           <h2 className="wb-subj-h2">{data.title}</h2>
           <div className="wb-subj-meta">{T.words(data.words.length)}</div>
         </div>
@@ -637,7 +639,7 @@ function TopicView({ ui, T, deep, topicId, getToken, subject, onBack }: {
         {shown.map((x, i) => {
           // Context mode on the word page: the subject and the word open the
           // sentence (the dictionary caches context answers by its first 60 characters).
-          const ctx = `${data.subjectName}: ${x.w}, ${x.d}`;
+          const ctx = `${subjectName}: ${x.w}, ${x.d}`;
           return (
             <li key={`${x.w}-${i}`} className="wb-subj-word">
               <div className="wb-subj-word-head">

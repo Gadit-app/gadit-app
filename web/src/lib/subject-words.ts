@@ -82,6 +82,10 @@ const HE_CARDS: Record<SubjectAge, Card[]> = {
     card("homeland-society-and-civics", "מולדת"),
     card("geography", "גאוגרפיה"),
     card("bible", "תנ\"ך"),
+    // תורה and נביא as a religious school's timetable names them (Gadi 2026-12-10):
+    // their topics stay in תנ"ך too.
+    card("torah", "תורה"),
+    card("navi", "נביא"),
     card("mishna", "משנה"),
     // Gemara for everyone, younger and older (Gadi 2026-11-05)
     card("gemara", "גמרא"),
@@ -103,6 +107,8 @@ const HE_CARDS: Record<SubjectAge, Card[]> = {
     card("civics", "אזרחות"),
     card("geography", "גאוגרפיה"),
     card("bible", "תנ\"ך"),
+    card("torah", "תורה"),
+    card("navi", "נביא"),
     card("mishna", "משנה"),
     card("gemara", "גמרא"),
     card("chassidut", "חסידות"),
@@ -119,6 +125,33 @@ const HE_GEOMETRY = new Set([
   "גופים במרחב: נפח ושטח פנים", "גאומטריה אוקלידית: משולשים ומעגל", "גאומטריה אנליטית",
 ]);
 
+/** The Bible topics of the Torah and of the Prophets, by their catalog titles
+ *  (Gadi 2026-12-10: Adel's timetable has תורה and נביא, not תנ"ך). A topic
+ *  of these is also listed under its own card; תנ"ך keeps every topic. */
+const HE_TORAH = new Set([
+  // elementary
+  "בריאת העולם", "גן עדן וקין והבל", "נח והמבול ומגדל בבל", "סיפורי האבות: אברהם, יצחק ויעקב", "יוסף ואחיו",
+  "שעבוד מצרים ויציאת מצרים", "מעמד הר סיני ועשרת הדיברות", "הנדודים במדבר",
+  // middle + high
+  "ספר בראשית: סיפורי ראשית", "חוקי התורה: משפט וצדק", "חומש עם רש\"י: פרקים נבחרים",
+  "סיפורי הבריאה והאבות בספר בראשית", "משה ויציאת מצרים", "חוקי התורה ופרשת משפטים", "ספר דברים והברית",
+  "חומש עם פרשנים: רש\"י, רמב\"ן ואבן עזרא",
+]);
+const HE_NAVI = new Set([
+  // elementary
+  "חציית הירדן וכיבוש הארץ", "ספר שופטים: דבורה, גדעון ושמשון", "שמואל ושאול", "דוד המלך", "שלמה ובניין המקדש",
+  "פילוג הממלכה ואליהו הנביא",
+  // middle
+  "חטאי בית עלי", "המעבר משלטון שבטי לשלטון מלוכה", "שאול, המלך הראשון", "משיחת דוד למלך", "דוד וגלית", "שמואל א-ב",
+  "דוד המלך ובית דוד", "חטא דוד ובת שבע", "מרד אבשלום", "פילוג הממלכה", "אליהו הנביא ואחאב", "מלכים א",
+  "נבואת עמוס וצדק חברתי", "ישעיהו וחזון אחרית הימים", "חורבן ממלכת ישראל וממלכת יהודה",
+  "נביאים אחרונים: ישעיהו, ירמיהו ויחזקאל", "תרי עשר: יונה, עמוס ומיכה", "יהושע ושופטים",
+  "נבואות קלאסיות: עמוס, ישעיהו וירמיהו", "ספר מלכים ופרקי נבואה", "נביאים ראשונים",
+  // high
+  "נבואה ונביאים: מושגי יסוד", "שמואל ומלכים: המלוכה בישראל", "ספר מלכים ב", "ספר ישעיהו", "ספר ירמיהו",
+  "נבואת עמוס והושע", "נביאים ראשונים ואחרונים: פרקים נבחרים",
+]);
+
 function heRows(): Row[] {
   const rows: Row[] = [];
   CUR_TOPICS.forEach((t, i) => {
@@ -127,7 +160,13 @@ function heRows(): Row[] {
     const key = t.s === "mathematics" && HE_GEOMETRY.has(t.t.trim()) ? "geometry" : t.s;
     if (!HE_CARDS[age].some((c) => c.key === key)) return;
     const [g1, g2] = heGrades(t.g);
-    rows.push({ id: t.id, title: t.t, age, card: key, sort: [HE_LEVEL_RANK[t.l] ?? 9, g1, g2, i] });
+    const sort = [HE_LEVEL_RANK[t.l] ?? 9, g1, g2, i];
+    rows.push({ id: t.id, title: t.t, age, card: key, sort });
+    // The same topic under תורה or נביא as well (after its תנ"ך row, which stays its home).
+    if (t.s === "bible") {
+      const also = HE_TORAH.has(t.t.trim()) ? "torah" : HE_NAVI.has(t.t.trim()) ? "navi" : null;
+      if (also && HE_CARDS[age].some((c) => c.key === also)) rows.push({ id: t.id, title: t.t, age, card: also, sort });
+    }
   });
   return rows;
 }
@@ -357,7 +396,10 @@ function staticRows(lang: SubjectsLang) {
   let s = STATIC[lang];
   if (!s) {
     const rows = CATALOGS[lang].rows().sort(bySort);
-    s = { rows, byId: new Map(rows.map((r) => [r.id, r])) };
+    // A topic listed under two cards (תנ"ך and נביא) keeps its first row as its home.
+    const byId = new Map<string, Row>();
+    for (const r of rows) if (!byId.has(r.id)) byId.set(r.id, r);
+    s = { rows, byId };
     STATIC[lang] = s;
   }
   return s;
@@ -386,7 +428,7 @@ async function availableIds(lang: SubjectsLang): Promise<Set<string>> {
   } else {
     ids = new Set<string>();
     const db = getAdminDb();
-    const refs = staticRows(lang).rows.map((r) => db.collection("curriculumSets").doc(r.id));
+    const refs = [...staticRows(lang).byId.keys()].map((id) => db.collection("curriculumSets").doc(id));
     for (let i = 0; i < refs.length; i += 300) {
       const snaps = await db.getAll(...refs.slice(i, i + 300), { fieldMask: ["set.words"] });
       for (const s of snaps) {
