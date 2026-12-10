@@ -39,8 +39,8 @@ export async function POST(req: NextRequest) {
   }
   const key = studyKeyOf(lang, sentences);
   const db = getAdminDb();
-  // _v2: the shorter takeaway of 2026-12-11.
-  const ref = db.collection("readerTakeaway").doc(`${key}_v2`);
+  // _v3: "how can you use this in life?" (2026-12-11), use first.
+  const ref = db.collection("readerTakeaway").doc(`${key}_v3`);
   try {
     const t = (await ref.get()).data() as { takeaway?: Takeaway } | undefined;
     if (t?.takeaway?.message) return NextResponse.json({ takeaway: t.takeaway, cached: true });

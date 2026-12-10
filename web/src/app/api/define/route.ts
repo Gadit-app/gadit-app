@@ -936,6 +936,43 @@ const HEBREW_FORM = /^[א-ת]{2,}$/;
 /** Prefix letters a Hebrew word carries (and, with, to, from, that, as, the), longest first. */
 const HE_PREFIXES = ["וה", "וב", "ול", "וכ", "ומ", "וש", "שה", "כש", "מה", "ו", "ה", "ב", "ל", "מ", "ש", "כ"];
 
+/** The letters of a Hebrew word that carry its root: final forms made plain,
+ *  the vowel letters (א ה ו י) and marks out. */
+function heSkeleton(w: string): string {
+  return w
+    .replace(/ך/g, "כ").replace(/ם/g, "מ").replace(/ן/g, "נ").replace(/ף/g, "פ").replace(/ץ/g, "צ")
+    .replace(/[^א-ת]/g, "")
+    .replace(/[אהוי]/g, "");
+}
+
+/**
+ * Whether a headword from heForms can really be the dictionary form of a typed
+ * form (Gadi 2026-12-11: "עקדת" was routed to עוצרת). The list holds many
+ * pairs with no relation at all (מהעובדים → רעיון, חקה → חרא: about 15% of
+ * the pairs sampled on 2026-12-11). The headword's root letters must appear
+ * in order in the form, at most one missing in a long one; an infinitive
+ * (ללכת, לצאת) is compared without its ל and final ת; a one- or two-letter
+ * root may not be lost in a much longer form. A pair that fails is not
+ * routed, and the word is then defined on its own.
+ */
+function plausibleHead(form: string, head: string): boolean {
+  let h = head.normalize("NFC").replace(/[֑-ׇ]/g, "");
+  if (h.length >= 3 && h.startsWith("ל")) h = h.slice(1).replace(/ת$/, "");
+  const hs = heSkeleton(h);
+  const fs = heSkeleton(form);
+  if (!hs) return true;
+  if (hs.length === 1 && fs.length - hs.length > 2) return false;
+  if (hs.length === 2 && fs.length - hs.length > 4) return false;
+  let at = 0;
+  let missing = 0;
+  for (const ch of hs) {
+    const k = fs.indexOf(ch, at);
+    if (k < 0) missing++;
+    else at = k + 1;
+  }
+  return missing === 0 || (hs.length >= 3 && missing <= 1);
+}
+
 /**
  * The dictionary headwords a typed Hebrew form belongs to: "עורקים" → עורק,
  * "ובמהלך" → מהלך. The `heForms` collection (built 2026-11-10 from a
@@ -952,13 +989,13 @@ async function hebrewHeads(typed: string): Promise<string[]> {
   const col = getAdminDb().collection("heForms");
   try {
     const own = (await col.doc(form).get()).data() as FormDoc | undefined;
-    if (own) return own.head ? [] : (own.h ?? []).filter((h) => h !== form);
+    if (own) return own.head ? [] : (own.h ?? []).filter((h) => h !== form && plausibleHead(form, h));
     const rests = HE_PREFIXES.filter((p) => form.startsWith(p) && form.length - p.length >= 3).map((p) => form.slice(p.length));
     if (!rests.length) return [];
     const snaps = await getAdminDb().getAll(...rests.map((r) => col.doc(r)));
     for (let i = 0; i < snaps.length; i++) {
       const d = snaps[i].data() as FormDoc | undefined;
-      if (d) return d.head ? [rests[i]] : (d.h ?? []);
+      if (d) return d.head ? [rests[i]] : (d.h ?? []).filter((h) => plausibleHead(rests[i], h));
     }
   } catch (e) {
     console.error("heForms lookup error:", e);

@@ -289,25 +289,26 @@ export async function simplifyText(sentences: string[], study: Study, textLang: 
  *  Built on the checked study, in the interface language. */
 export async function takeawayOf(sentences: string[], study: Study, lang: string, onUsage?: (u: Usage) => void): Promise<Takeaway> {
   const notes = study.lines.map((l) => `[${l.i + 1}] ${sentences[l.i] ?? ""}\n    note: ${l.plain}`).join("\n");
-  const j = await ask(
-    [
+  const messages: Msg[] = [
       {
         role: "system",
         content:
-          `You help a school student (about 12 to 17) take something real from a text they just studied: we study in order to use what we learn. You get the text, what it is, and a checked note on what every line means. Return JSON {"message": "", "understand": ["", ""], "life": ["", ""], "ask": ""}:\n` +
-          `"message": the main message of the WHOLE text in 1 or 2 short sentences, at most 40 words: what the writer wanted the reader to understand or feel. Build it from the whole text and the notes, not from one line.\n` +
-          `"understand": 2 or 3 points a student should come away with, ONE short sentence each: the key ideas, and, when it is known, the time and situation the text was written in and why it matters for the meaning.\n` +
-          `"life": 2 or 3 concrete moments from a student's own life today (school, friends, family, a hard moment, a choice) where this message helps. Each one is ONE or two short sentences: the moment in a few words, then what the message says to do or think there. Real and specific, never a slogan.\n` +
+          `You help a school student (about 12 to 17) take something real from a text they just studied: we study in order to use what we learn. You get the text, what it is, and a checked note on what every line means. What matters most is how the student can USE it in their own life. Return JSON {"message": "", "life": ["", "", ""], "ask": ""}:\n` +
+          `"message": the main message of the WHOLE text in ONE short sentence, at most 30 words, that names what the text is about (its story or subject): what the writer wanted the reader to understand or feel. Build it from the whole text and the notes, not from one line.\n` +
+          `"life": the heart of the answer: 3 concrete moments from a student's own life today (school, friends, family, a hard moment, a choice) where they can use this message. Each one is ONE or two short sentences: the moment in a few words, then what to DO there, a real step they could take today. Specific, never a slogan or a moral.\n` +
           `"ask": one open question that asks the student to find an example of the message in their own life.\n` +
           `Rules: Speak of the text's beliefs as the text's ("the poet asks God", "in the story") and never tell the reader what to believe. Take the value under the story, not the act: when a text praises giving up a life, harming someone, dying for a cause or obeying blindly, never offer that as something to do; take the value under it (trust, loyalty, courage, keeping a promise, remembering where you come from), and keep every moment safe and kind. Do not preach: talk like a good teacher with a student. Speak to the reader directly; in Hebrew in the plural (אתם). ` +
           STYLE(lang),
       },
       { role: "user", content: `What the text is: ${aboutLine(study.about)}\n\nThe text with its notes:\n${notes}` },
-    ],
-    1400,
-    "reader_takeaway",
-    onUsage,
-  );
-  const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => str(x, 400)).filter(Boolean).slice(0, 3) : []);
-  return { message: str(j.message, 500), understand: list(j.understand), life: list(j.life), ask: str(j.ask, 300) };
+  ];
+  // A broken answer (cut short, or a note to itself in place of a moment) is asked once more.
+  const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => str(x, 400)).filter((x) => x && !/json|message\?/i.test(x)).slice(0, 3) : []);
+  let out: Takeaway = { message: "", understand: [], life: [], ask: "" };
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const j = await ask(messages, 2400, "reader_takeaway", onUsage);
+    out = { message: str(j.message, 400), understand: [], life: list(j.life), ask: str(j.ask, 300) };
+    if (out.message && out.life.length >= 2 && out.ask) break;
+  }
+  return out;
 }

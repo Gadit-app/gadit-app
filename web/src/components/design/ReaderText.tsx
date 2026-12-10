@@ -107,11 +107,11 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
-/** "What to take from this text" (Gadi 2026-12-11). Hebrew and English until the
- *  wording is approved; then the other languages. */
-const TAKE_UI: Record<"he" | "en", { title: string; making: string; message: string; understand: string; life: string; ask: string }> = {
-  en: { title: "What to take from this text", making: "Thinking about the message of the text", message: "The message", understand: "What is worth understanding", life: "Where it meets your life", ask: "A question to think about" },
-  he: { title: "מה לוקחים מהטקסט הזה?", making: "חושבים מה המסר של הטקסט", message: "המסר", understand: "מה חשוב להבין", life: "איך זה נוגע בחיים שלכם", ask: "שאלה לחשוב עליה" },
+/** "How can you use this in life?" (Gadi 2026-12-11: using it in life is what
+ *  matters). Hebrew and English until the wording is approved; then the other languages. */
+const TAKE_UI: Record<"he" | "en", { title: string; making: string; message: string; life: string; ask: string }> = {
+  en: { title: "How can you use this in life?", making: "Thinking how to use this in life", message: "The message", life: "In your life", ask: "A question to think about" },
+  he: { title: "איך אפשר להשתמש בזה בחיים?", making: "חושבים איך משתמשים בזה בחיים", message: "המסר", life: "בחיים שלכם", ask: "שאלה לחשוב עליה" },
 };
 
 /** The opening words of a line, to say where a picture starts. */
@@ -278,8 +278,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   }
   const simpleShown = view !== "orig" && simpleNow?.state === "ready" && !!simpleNow.lines;
 
-  // "What to take from this text" at the end of the text: the message, what to
-  // understand, where it meets the reader's life, a question back
+  // "How can you use this in life?" at the end of the text: the message in one
+  // sentence, moments from the reader's own life to use it in, a question back
   // (/api/reader-takeaway). Made as soon as the study is ready. On
   // only with /read?takeaway=1 (kept on the device) until Gadi approves the wording.
   const [takeOn] = useState(() => {
@@ -496,7 +496,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
       </div>
       )}
       {takeWanted && (
-        // At the end of the text: what to take from it (Gadi 2026-12-11).
+        // At the end of the text: how to use it in life (Gadi 2026-12-11).
         <section className="wb-reader-takeaway" aria-live="polite" style={{ marginTop: 22, padding: "14px 16px", borderRadius: 16, background: "#fff", border: "1.5px solid rgba(14,165,165,0.35)", fontSize: 15, lineHeight: 1.6 }}>
           <h3 style={{ margin: "0 0 8px", fontSize: 18, fontWeight: 800 }}>{tui.title}</h3>
           {(!takeNow || takeNow.state === "loading") && <WaitText text={tui.making} live />}
@@ -510,18 +510,12 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             <div style={{ display: "grid", gap: 12 }}>
               <div>
                 <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.message}</div>
-                <div style={{ fontWeight: 600 }}><QText text={takeNow.data.message} /></div>
+                <div><QText text={takeNow.data.message} /></div>
               </div>
-              {takeNow.data.understand.length > 0 && (
-                <div>
-                  <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.understand}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.understand.map((x, n) => <li key={n}><QText text={x} /></li>)}</ul>
-                </div>
-              )}
               {takeNow.data.life.length > 0 && (
                 <div>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.life}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.life.map((x, n) => <li key={n}><QText text={x} /></li>)}</ul>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 8, fontWeight: 600 }}>{takeNow.data.life.map((x, n) => <li key={n}><QText text={x} /></li>)}</ul>
                 </div>
               )}
               {takeNow.data.ask && (
