@@ -200,7 +200,7 @@ export function SentencePopover({ sentence, anchor, lang, onClose, study, studyW
             {study.words.map((w) => (
               <li key={w.w}>
                 <b style={{ fontWeight: 700 }}>{w.w}</b>
-                <span style={{ color: "var(--ink-soft, #3F4856)" }}> · {w.m}</span>
+                <span style={{ color: "var(--ink-soft, #3F4856)" }}> · <QText text={w.m} /></span>
               </li>
             ))}
           </ul>

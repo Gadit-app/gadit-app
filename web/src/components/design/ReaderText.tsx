@@ -19,7 +19,7 @@ import { WaitText } from "@/components/WaitText";
 import { studyKey, type Study, type Takeaway } from "@/lib/reader-study-shared";
 import STUDY_I18N from "@/lib/reader-study-i18n.json";
 import { WordPopover } from "./WordPopover";
-import { stopBubble } from "@/components/play/QText";
+import { QText, stopBubble } from "@/components/play/QText";
 import { SentencePopover } from "./SentencePopover";
 import { tokenizeWords, wordKey, UNSURE_MARK } from "@/lib/tokenize-words";
 
@@ -280,7 +280,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
 
   // "What to take from this text" at the end of the text: the message, what to
   // understand, where it meets the reader's life, a question back
-  // (/api/reader-takeaway). Made when the end of the text comes into view. On
+  // (/api/reader-takeaway). Made as soon as the study is ready. On
   // only with /read?takeaway=1 (kept on the device) until Gadi approves the wording.
   const [takeOn] = useState(() => {
     if (typeof window === "undefined") return false;
@@ -296,33 +296,36 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   const tui = TAKE_UI[lang === "he" ? "he" : "en"];
   const [take, setTake] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Takeaway } | null>(null);
   const takeNow = take && take.for === textId ? take : null;
-  const takeRef = useRef<HTMLElement | null>(null);
   const takeWanted = takeOn && !!user && st?.state === "ready";
   async function loadTakeaway() {
     if (!user) return;
     setTake({ for: textId, state: "loading" });
+    // Never a wait without end (Gadi 2026-12-11: "thinking for minutes"): after
+    // 90 seconds the card says so and offers to try again.
+    const ctl = new AbortController();
+    const timer = window.setTimeout(() => ctl.abort(), 90000);
     try {
       const res = await fetch("/api/reader-takeaway", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
         body: JSON.stringify({ sentences: sentTexts, lang }),
+        signal: ctl.signal,
       });
       const json = res.ok ? ((await res.json()) as { takeaway?: Takeaway }) : null;
       setTake(json?.takeaway?.message ? { for: textId, state: "ready", data: json.takeaway } : { for: textId, state: "error" });
     } catch {
       setTake({ for: textId, state: "error" });
+    } finally {
+      window.clearTimeout(timer);
     }
   }
   const loadTakeRef = useRef(loadTakeaway);
   useEffect(() => { loadTakeRef.current = loadTakeaway; });
+  // Made as soon as the study is ready, so it waits at the end of the text.
   useEffect(() => {
-    const el = takeRef.current;
-    if (!takeWanted || takeNow || !el) return;
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); void loadTakeRef.current(); }
-    }, { rootMargin: "0px 0px 200px 0px" });
-    io.observe(el);
-    return () => io.disconnect();
+    if (!takeWanted || takeNow) return;
+    const t = window.setTimeout(() => { void loadTakeRef.current(); }, 300);
+    return () => window.clearTimeout(t);
   }, [takeWanted, takeNow, textId]);
 
   // The phrase around a tapped word, so the definition is the sense that fits
@@ -351,10 +354,10 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             <>
               {(st.data.about.title || st.data.about.author) && (
                 <div style={{ fontWeight: 700, marginBottom: 2 }}>
-                  {[st.data.about.title, st.data.about.author, st.data.about.era].filter(Boolean).join(" · ")}
+                  <QText text={[st.data.about.title, st.data.about.author, st.data.about.era].filter(Boolean).join(" · ")} />
                 </div>
               )}
-              {st.data.about.about && <div style={{ marginBottom: 6 }}>{st.data.about.about}</div>}
+              {st.data.about.about && <div style={{ marginBottom: 6 }}><QText text={st.data.about.about} /></div>}
               {st.state === "loading" ? (
                 <div style={{ color: "var(--ink-soft, #3F4856)", fontSize: 13.5 }}>
                   <WaitText text={ui.progress(st.data.lines.length, st.total ?? 0)} live />
@@ -415,8 +418,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             const sim = simpleNow.lines?.[si];
             return (
               <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
-                {view === "both" && <div style={{ opacity: 0.75, fontSize: "0.92em" }}>{s.text}</div>}
-                <div style={view === "both" ? { color: "var(--teal-deep, #0E7490)", fontWeight: 600 } : undefined}>{sim ?? s.text}</div>
+                {view === "both" && <div style={{ opacity: 0.75, fontSize: "0.92em" }}><QText text={s.text} wordLang={textLang} /></div>}
+                <div style={view === "both" ? { color: "var(--teal-deep, #0E7490)", fontWeight: 600 } : undefined}><QText text={sim ?? s.text} wordLang={textLang} /></div>
               </div>
             );
           })}
@@ -494,7 +497,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
       )}
       {takeWanted && (
         // At the end of the text: what to take from it (Gadi 2026-12-11).
-        <section ref={takeRef} className="wb-reader-takeaway" aria-live="polite" style={{ marginTop: 22, padding: "14px 16px", borderRadius: 16, background: "#fff", border: "1.5px solid rgba(14,165,165,0.35)", fontSize: 15, lineHeight: 1.6 }}>
+        <section className="wb-reader-takeaway" aria-live="polite" style={{ marginTop: 22, padding: "14px 16px", borderRadius: 16, background: "#fff", border: "1.5px solid rgba(14,165,165,0.35)", fontSize: 15, lineHeight: 1.6 }}>
           <h3 style={{ margin: "0 0 8px", fontSize: 18, fontWeight: 800 }}>{tui.title}</h3>
           {(!takeNow || takeNow.state === "loading") && <WaitText text={tui.making} live />}
           {takeNow?.state === "error" && (
@@ -507,24 +510,24 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             <div style={{ display: "grid", gap: 12 }}>
               <div>
                 <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.message}</div>
-                <div style={{ fontWeight: 600 }}>{takeNow.data.message}</div>
+                <div style={{ fontWeight: 600 }}><QText text={takeNow.data.message} /></div>
               </div>
               {takeNow.data.understand.length > 0 && (
                 <div>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.understand}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.understand.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.understand.map((x, n) => <li key={n}><QText text={x} /></li>)}</ul>
                 </div>
               )}
               {takeNow.data.life.length > 0 && (
                 <div>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.life}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.life.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.life.map((x, n) => <li key={n}><QText text={x} /></li>)}</ul>
                 </div>
               )}
               {takeNow.data.ask && (
                 <div style={{ padding: "10px 12px", borderRadius: 12, background: "rgba(14,165,165,0.08)" }}>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.ask}</div>
-                  <div style={{ fontWeight: 600 }}>{takeNow.data.ask}</div>
+                  <div style={{ fontWeight: 600 }}><QText text={takeNow.data.ask} /></div>
                 </div>
               )}
             </div>
@@ -575,7 +578,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                   <img src={sc.url} alt="" width={1024} height={1024} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 12, display: "block" }} />
                   <figcaption style={{ display: "grid", gap: 2, padding: "0 4px 4px", fontSize: 15, lineHeight: 1.55 }}>
                     <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--teal-deep, #0E7490)" }}>{ui.lines(firstWords(sentences[sc.from]?.text), sc.from === sc.to ? firstWords(sentences[sc.from]?.text) : "")}</span>
-                    <span>{sc.caption}</span>
+                    <span><QText text={sc.caption} /></span>
                   </figcaption>
                 </figure>
               ))}
