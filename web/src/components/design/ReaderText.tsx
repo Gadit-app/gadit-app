@@ -109,12 +109,6 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
-/** "Listen to the text" (Gadi 2026-12-10). Hebrew and English until the
- *  wording is approved; then the other languages. */
-const AUDIO_UI: Record<"he" | "en", { listen: string; making: string; title: string; download: string }> = {
-  en: { listen: "Listen to the text", making: "Reading the text aloud, a few seconds", title: "The text read aloud", download: "Download the audio file" },
-  he: { listen: "לשמוע את הטקסט", making: "מקריאים את הטקסט בקול, כמה שניות", title: "הטקסט בקול", download: "להוריד את קובץ האודיו" },
-};
 
 /** A blank line between two lines of the text, also when the empty line holds
  *  invisible marks (a right-to-left mark or a zero-width space, common in text
@@ -264,20 +258,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
 
   // "Listen to the text" (Gadi 2026-12-10): the whole text read aloud in its
   // own language, made into one audio file to play while following the text
-  // or to download (/api/reader-audio). On only with /read?audio=1 (kept on
-  // the device) until Gadi approves the wording; Hebrew and English till then.
-  const [audioOn] = useState(() => {
-    if (typeof window === "undefined") return false;
-    try {
-      const q = new URLSearchParams(window.location.search).get("audio");
-      if (q === "1") window.localStorage.setItem("gadit-reader-audio", "1");
-      if (q === "0") window.localStorage.removeItem("gadit-reader-audio");
-      return window.localStorage.getItem("gadit-reader-audio") === "1";
-    } catch {
-      return false;
-    }
-  });
-  const aui = AUDIO_UI[lang === "he" ? "he" : "en"];
+  // or to download (/api/reader-audio). Open to all with the study, labels in
+  // 41 languages (Gadi approved after listening, 2026-12-10).
   const [audio, setAudio] = useState<{ for: string; state: "loading" | "ready" | "error"; url?: string } | null>(null);
   const audioNow = audio && audio.for === textId ? audio : null;
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -419,19 +401,19 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                       {ui.illustrate}
                     </button>
                   )}
-                  {audioOn && !audioNow && (
+                  {!audioNow && (
                     <button type="button" onClick={makeAudio} className="wb-reader-listen" style={{ font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }}>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M11 5 6 9H2v6h4l5 4V5z" />
                         <path d="M15.5 8.5a5 5 0 0 1 0 7" />
                         <path d="M19 5a10 10 0 0 1 0 14" />
                       </svg>
-                      {aui.listen}
+                      {ui.listen}
                     </button>
                   )}
                 </div>
               )}
-              {audioNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={aui.making} live /></div>}
+              {audioNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={ui.listenMaking} live /></div>}
               {audioNow?.state === "error" && (
                 <div style={{ marginTop: 8 }}>
                   {ui.failed}{" "}
@@ -440,10 +422,10 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
               )}
               {audioNow?.state === "ready" && audioNow.url && (
                 <div className="wb-reader-audio" style={{ marginTop: 10, display: "grid", gap: 8 }}>
-                  <div style={{ fontWeight: 700 }}>{aui.title}</div>
+                  <div style={{ fontWeight: 700 }}>{ui.listenTitle}</div>
                   <audio ref={audioRef} controls preload="auto" src={audioNow.url} style={{ width: "100%" }} />
                   <a href={audioNow.url} target="_blank" rel="noopener noreferrer" style={{ justifySelf: "start", fontWeight: 700, color: "var(--teal-deep, #0E7490)", textDecoration: "underline" }}>
-                    {aui.download}
+                    {ui.listenDownload}
                   </a>
                 </div>
               )}
