@@ -41,8 +41,8 @@ export async function POST(req: NextRequest) {
   }
   const key = studyKeyOf(lang, sentences);
   const db = getAdminDb();
-  // _v2: the rules of 2026-12-11 (who speaks, names, the line's strength); older rewrites are made again.
-  const ref = db.collection("readerSimple").doc(`${key}_${textLang}_v2`);
+  // _v3 (2026-12-11): who speaks, names, the line's strength, and each special word only in its sense here; older rewrites are made again.
+  const ref = db.collection("readerSimple").doc(`${key}_${textLang}_v3`);
   try {
     const snap = await ref.get();
     const lines = snap.exists ? (snap.data() as { lines?: { i: number; simple: string }[] }).lines : undefined;

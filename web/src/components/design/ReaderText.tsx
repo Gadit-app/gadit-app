@@ -410,7 +410,30 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
             const sim = simpleNow.lines?.[si];
             return (
               <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
-                {view === "both" && <div style={{ opacity: 0.75, fontSize: "0.92em" }}><QText text={s.text} wordLang={textLang} /></div>}
+                {view === "both" && (
+                  // The original line's words open as in the original view: in
+                  // their sense HERE from the study (Gadi 2026-12-11: עוֹלָה is
+                  // the offering, not "going up").
+                  <div style={{ opacity: 0.75, fontSize: "0.92em" }}>
+                    {s.toks.map(({ tok, gi }) =>
+                      tok.type === "word" ? (
+                        <span
+                          key={gi}
+                          className="wb-tappable-word wb-q-word"
+                          role="button"
+                          tabIndex={0}
+                          aria-haspopup="dialog"
+                          onClick={(e) => { e.stopPropagation(); openWord(tok.value, gi, e.currentTarget, si); }}
+                          onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openWord(tok.value, gi, e.currentTarget, si); } }}
+                        >
+                          {tok.value}
+                        </span>
+                      ) : (
+                        <span key={gi}>{tok.value.replace(/\s*\n\s*/g, " ")}</span>
+                      ),
+                    )}
+                  </div>
+                )}
                 <div style={view === "both" ? { color: "var(--teal-deep, #0E7490)", fontWeight: 600 } : undefined}><QText text={sim ?? s.text} wordLang={textLang} /></div>
               </div>
             );

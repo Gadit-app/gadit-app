@@ -247,7 +247,9 @@ ${notes}` },
  *  checked study, so every line keeps the reading the study settled on. */
 export async function simplifyText(sentences: string[], study: Study, textLang: string, onUsage?: (u: Usage) => void): Promise<{ i: number; simple: string }[]> {
   const asked = study.lines.map((l) => l.i).filter((i) => /\p{L}/u.test(sentences[i] ?? ""));
-  const notes = new Map(study.lines.map((l) => [l.i, l.plain]));
+  // The note and the meaning of each special word HERE (Gadi 2026-12-11: עֲצֵי עוֹלָה,
+  // the wood for the offering, came back as "hurried to go up with the wood").
+  const notes = new Map(study.lines.map((l) => [l.i, l.plain + (l.words.length ? `\n    words here: ${l.words.map((w) => `${w.w} = ${w.m}`).join("; ")}` : "")]));
   const chunks: number[][] = [];
   for (let k = 0; k < asked.length; k += 7) chunks.push(asked.slice(k, k + 7));
   const text = sentences.map((s, i) => `[${i + 1}] ${s}${notes.has(i) ? `\n    note: ${notes.get(i)}` : ""}`).join("\n");
@@ -259,7 +261,7 @@ export async function simplifyText(sentences: string[], study: Study, textLang: 
             role: "system",
             content:
               `You rewrite a text that a school student studies into simple, modern ${textLang}, line by line, so a 12-year-old reads it easily without a dictionary. You get the whole text, what it is, and a checked note on what each line means. For each asked line write "simple":\n` +
-              `1. The meaning the line has in this text (follow the note), the same speaker and the same order of events.\n` +
+              `1. The meaning the line has in this text (follow the note), the same speaker and the same order of events. A word listed under "words here" has ONLY that meaning in this line: write its meaning in plain words, and never also bring in another sense of the same word or a word that only sounds like it (when "crane" here is the bird, nothing is lifted).\n` +
               `2. Only words a 12-year-old uses every day. Replace EVERY old, rare, poetic or biblical word or phrase with an everyday word, even when the line gets longer; do not keep a hard word from the line and do not keep its old word order. Names stay.\n` +
               `3. Plain full sentences, at most two short ones. Name a person when "he" or "you" would be unclear, and say a person's name instead of a title or a nickname the reader may not know (when "the shepherd boy" means David, write David).\n` +
               `4. When the line quotes someone or gives an order, make clear who speaks to whom (the king says to his servant: ...).\n` +

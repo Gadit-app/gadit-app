@@ -102,7 +102,7 @@ const CASES: Case[] = [
       { n: 20, never: [/שקד/] },
       // Gadi 2026-12-11: say the name, not "an old father"; the cloud, not "a sign".
       { n: 2, must: [ABRAHAM] },
-      { n: 13, must: [/ענן|ערפל/] },
+      { n: 13, must: [/ענן|ערפל/], never: [/לעלות/] },
     ],
     // "What to take from this text": the message of the whole poem, and a life part that
     // takes the value under the story, never the act.
