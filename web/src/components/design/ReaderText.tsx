@@ -37,6 +37,8 @@ type Props = {
   understandLabel?: string;
   /** aria-label of a word the photo reader could not read (⟦?⟧). */
   unsureLabel?: string;
+  /** The whole-text study once it is ready (the reading check uses its word meanings). */
+  onStudy?: (study: Study | null) => void;
 };
 
 /** Detect the passage's dominant script so TTS speaks each word in the text's
@@ -150,7 +152,7 @@ function OtherText({ value, label }: { value: string; label: string }) {
   );
 }
 
-export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel = "Understand this sentence", unsureLabel = "Unclear word" }: Props) {
+export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel = "Understand this sentence", unsureLabel = "Unclear word", onStudy }: Props) {
   const { lang } = useLang();
   const tokens = useMemo(() => tokenizeWords(text), [text]);
   const textLang = useMemo(() => detectTextLang(text), [text]);
@@ -231,6 +233,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   }, [user, studyable, textId, sentTexts, lang]);
   const st = study && study.for === textId ? study : null;
   const lineOf = (si: number) => st?.data?.lines.find((l) => l.i === si) ?? null;
+  const readyStudy = st?.state === "ready" ? st.data ?? null : null;
+  useEffect(() => { onStudy?.(readyStudy); }, [readyStudy, onStudy]);
 
   // "Illustrate the text": the scenes of the text, one picture each.
   const [art, setArt] = useState<{ for: string; state: "loading" | "ready" | "error"; scenes?: ArtScene[] } | null>(null);

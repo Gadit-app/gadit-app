@@ -53,6 +53,7 @@ Return ONLY a JSON object:
 
 Rules:
 - Each word is explained in the meaning it has IN THAT SENTENCE, not its most common meaning. The correct option is that meaning, said with OTHER, simpler words: never the word itself or another form of the same root. A word with a prefix or an ending (for example Hebrew ו, ה, ב, ל, מ, ש, כ) is explained as it is used in the sentence.
+- MEANINGS HERE, when given for a word, come from a checked reading of this text: the correct option says that meaning in other, simpler words and the explanation follows it. Never contradict it, and never make it one of the wrong options.
 - The three wrong options are plausible but clearly wrong: real meanings of other words, another meaning this word has elsewhere, or the meaning of a word that looks or sounds similar. Never a trick, never "all of the above", never two options that could both be right.
 - The four options of one item are about the same length and style, so the right one does not stand out.
 - The questions are answerable ONLY from the text, each with exactly one clearly correct answer. No outside knowledge, no opinions, no trick questions. Ask about the important things in the text, not tiny details. Do not ask about the meaning of the listed words again.
@@ -63,7 +64,7 @@ Rules:
 }
 
 /** The exact chat-completions body the route sends (model = SMART_MODEL). */
-export function readingCheckRequest(model: string, text: string, lang: string, kids: boolean, words: string[]) {
+export function readingCheckRequest(model: string, text: string, lang: string, kids: boolean, words: string[], meanings: Record<string, string> = {}) {
   return {
     model,
     temperature: 0.3,
@@ -71,7 +72,7 @@ export function readingCheckRequest(model: string, text: string, lang: string, k
     response_format: { type: "json_object" },
     messages: [
       { role: "system", content: buildPrompt(LANG_NAME[lang] ?? "English", kids, lang) },
-      { role: "user", content: `TEXT:\n<<<\n${text}\n>>>\n\nWORDS: ${JSON.stringify(words)}` },
+      { role: "user", content: `TEXT:\n<<<\n${text}\n>>>\n\nWORDS: ${JSON.stringify(words)}${Object.keys(meanings).length ? `\n\nMEANINGS HERE: ${JSON.stringify(meanings)}` : ""}` },
     ],
   };
 }

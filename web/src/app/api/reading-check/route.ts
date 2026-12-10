@@ -25,6 +25,7 @@ import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
 import { logAiUsage, costWithCache, SMART_MODEL } from "@/lib/ai-cost";
 import { tokenizeWords, wordKey } from "@/lib/tokenize-words";
 import { LANG_NAME, noDashes, readingCheckRequest } from "@/lib/reading-check-prompt";
+import { goldMeanings } from "@/lib/reader-gold";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -38,9 +39,10 @@ type CheckWord = { word: string; sentence: string; options: string[]; answer: nu
 type CheckQuestion = { q: string; options: string[]; answer: number };
 type Check = { language: string; words: CheckWord[]; questions: CheckQuestion[] };
 
-function cacheKey(lang: string, kids: boolean, text: string, words: string[]): string {
+function cacheKey(lang: string, kids: boolean, text: string, words: string[], meanings: Record<string, string>): string {
   const sorted = [...words].map(wordKey).sort().join(",");
-  return crypto.createHash("sha256").update(`rc1|${lang}|${kids ? 1 : 0}|${text}|${sorted}`).digest("hex");
+  const m = Object.keys(meanings).sort().map((k) => `${wordKey(k)}=${meanings[k]}`).join(";");
+  return crypto.createHash("sha256").update(`rc2|${lang}|${kids ? 1 : 0}|${text}|${sorted}|${m}`).digest("hex");
 }
 
 function cleanStr(v: unknown, max: number): string {
@@ -131,11 +133,11 @@ function forClient(c: Check): Check {
   return { language: c.language, words: c.words.map(shuffled), questions: c.questions.map(shuffled) };
 }
 
-async function generate(text: string, lang: string, kids: boolean, words: string[], plan: string): Promise<{ raw: unknown; cost: number }> {
+async function generate(text: string, lang: string, kids: boolean, words: string[], plan: string, meanings: Record<string, string>): Promise<{ raw: unknown; cost: number }> {
   const res = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
-    body: JSON.stringify(readingCheckRequest(SMART_MODEL, text, lang, kids, words)),
+    body: JSON.stringify(readingCheckRequest(SMART_MODEL, text, lang, kids, words, meanings)),
   });
   if (!res.ok) throw new Error("openai_" + res.status);
   const json = (await res.json()) as {
@@ -189,8 +191,15 @@ export async function POST(req: NextRequest) {
   let kids = false;
   let tapped: string[] = [];
   let hard: string[] = [];
+  let given: Record<string, string> = {};
   try {
-    const b = (await req.json()) as { text?: unknown; lang?: unknown; kids?: unknown; tapped?: unknown; hard?: unknown };
+    const b = (await req.json()) as { text?: unknown; lang?: unknown; kids?: unknown; tapped?: unknown; hard?: unknown; meanings?: unknown };
+    // The Reader's study meaning of each word in THIS text, so the check and the explanation agree.
+    if (b.meanings && typeof b.meanings === "object" && !Array.isArray(b.meanings)) {
+      for (const [k, v] of Object.entries(b.meanings as Record<string, unknown>).slice(0, 20)) {
+        if (typeof v === "string" && k.length <= 60) given[k] = v.slice(0, 200);
+      }
+    }
     if (typeof b.text === "string") text = b.text.trim().slice(0, 4000);
     if (typeof b.lang === "string" && LANG_NAME[b.lang]) lang = b.lang;
     kids = b.kids === true;
@@ -218,6 +227,10 @@ export async function POST(req: NextRequest) {
   // Only words that are really in the text.
   const inText = new Set(tokenizeWords(text).filter((t) => t.type === "word").map((t) => wordKey(t.value)));
   const words = [...tapped, ...hard].filter((w) => inText.has(wordKey(w)));
+  // A known work's verified meanings win over the study's (lib/reader-gold.ts).
+  const asked = new Set(words.map(wordKey));
+  given = Object.fromEntries(Object.entries(given).filter(([k]) => asked.has(wordKey(k))));
+  const meanings: Record<string, string> = { ...given, ...goldMeanings(text, words) };
   if (text.split(/\s+/).filter(Boolean).length < 12) {
     return NextResponse.json({ error: "too_short" }, { status: 400 });
   }
@@ -227,7 +240,7 @@ export async function POST(req: NextRequest) {
   }
 
   const db = getAdminDb();
-  const ref = db.collection("readingChecks").doc(cacheKey(lang, kids, text, words));
+  const ref = db.collection("readingChecks").doc(cacheKey(lang, kids, text, words, meanings));
   try {
     const snap = await ref.get();
     if (snap.exists) {
@@ -255,10 +268,10 @@ export async function POST(req: NextRequest) {
   } catch { /* counter best-effort: never block a child on a Firestore hiccup */ }
 
   try {
-    let { check, complete } = validate((await generate(text, lang, kids, words, userInfo.plan)).raw, text, words);
+    let { check, complete } = validate((await generate(text, lang, kids, words, userInfo.plan, meanings)).raw, text, words);
     if (!complete) {
       // One more try; keep whichever came out fuller.
-      const second = validate((await generate(text, lang, kids, words, userInfo.plan)).raw, text, words);
+      const second = validate((await generate(text, lang, kids, words, userInfo.plan, meanings)).raw, text, words);
       const score = (c: Check) => c.words.length + c.questions.length;
       if (second.complete || score(second.check) > score(check)) ({ check, complete } = second);
     }

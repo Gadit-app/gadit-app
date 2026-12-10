@@ -13,7 +13,7 @@
  * engine as the reading to follow (lib/reader-study.ts translates them).
  */
 import AKEDA from "@/lib/reader-gold/akeda.json";
-import type { Study, StudyAbout, StudyWord } from "@/lib/reader-study-shared";
+import { wordMeanings, type Study, type StudyAbout, type StudyWord } from "@/lib/reader-study-shared";
 
 type GoldLine = { t: string; plain: string; source?: string; words?: StudyWord[]; simple?: string };
 type GoldWork = { id: string; lang: string; about: StudyAbout; lines: GoldLine[] };
@@ -90,4 +90,12 @@ export function goldHints(sentences: string[]): { about: string; lines: Map<numb
     lines.set(i, `${gl.plain}${gl.source ? ` Source: ${gl.source}` : ""}${words ? ` Words: ${words}` : ""}`);
   }
   return { about: `${a.title}, ${a.author}, ${a.era}. ${a.about}`, lines };
+}
+
+/** Verified meanings of the given words in a raw text of a known work (the
+ *  reading check gets the text whole; its lines are matched as above). */
+export function goldMeanings(text: string, words: string[]): Record<string, string> {
+  const g = goldFor(text.split(/\n/));
+  if (!g) return {};
+  return wordMeanings([...g.lines.values()].map((l) => ({ words: l.words ?? [] })), words);
 }

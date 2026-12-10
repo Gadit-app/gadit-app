@@ -35,6 +35,8 @@ type Props = {
   tapped: string[];
   /** Hard words from the passage the child did not tap (max 3). */
   hard: string[];
+  /** The Reader's study meaning of each word in this text, the answer key. */
+  meanings?: Record<string, string>;
   /** Opened from Homework: the summary offers the way back. */
   fromHw: boolean;
   homeHref: string;
@@ -87,7 +89,7 @@ function Sentence({ sentence, word }: { sentence: string; word: string }) {
   );
 }
 
-export function ReadingCheck({ text, lang, dir, tapped, hard, fromHw, homeHref, homeLabel, onReadAgain }: Props) {
+export function ReadingCheck({ text, lang, dir, tapped, hard, meanings, fromHw, homeHref, homeLabel, onReadAgain }: Props) {
   const { user } = useAuth();
   const [kids] = useKidsMode();
   const c = readingCheckCopy(lang);
@@ -117,7 +119,7 @@ export function ReadingCheck({ text, lang, dir, tapped, hard, fromHw, homeHref, 
         const res = await fetch("/api/reading-check", {
           method: "POST",
           headers,
-          body: JSON.stringify({ text, lang, kids, tapped, hard }),
+          body: JSON.stringify({ text, lang, kids, tapped, hard, meanings }),
         });
         const j = (await res.json().catch(() => ({}))) as Partial<CheckData> & { error?: string };
         if (cancelled) return;

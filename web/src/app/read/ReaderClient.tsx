@@ -14,6 +14,7 @@ import { PassageKeyWords } from "@/components/design/PassageKeyWords";
 import { ReadingCheck } from "@/components/design/ReadingCheck";
 import { GuideButton } from "@/components/GuideButton";
 import { distinctWordCount, tokenizeWords, wordKey, UNSURE_MARK } from "@/lib/tokenize-words";
+import { wordMeanings, type Study } from "@/lib/reader-study-shared";
 import { readingCheckCopy } from "@/lib/reading-check-i18n";
 import { notifyActivity } from "@/lib/notify-activity-client";
 import { type Lang } from "@/lib/i18n";
@@ -609,7 +610,9 @@ export function ReaderClient() {
   // The reading check ("done reading, let's check", Gadi 2026-10-20): the
   // words the child tapped plus a few hard ones they did not, then questions
   // on the content. Null while reading.
-  const [check, setCheck] = useState<{ tapped: string[]; hard: string[]; n: number } | null>(null);
+  const [check, setCheck] = useState<{ tapped: string[]; hard: string[]; meanings: Record<string, string>; n: number } | null>(null);
+  // The Reader's study of this text: its word meanings are the check's answer key (Gadi 2026-12-10).
+  const [study, setStudy] = useState<Study | null>(null);
   const rc = readingCheckCopy(lang);
 
   function startCheck() {
@@ -625,7 +628,9 @@ export function ReaderClient() {
     // More than 8 tapped: the hard ones first, then in reading order.
     const tapped = [...tappedKeys.filter((k) => hardKeys.has(k)), ...tappedKeys.filter((k) => !hardKeys.has(k))].slice(0, 8);
     const hard = order.filter((k) => hardKeys.has(k) && !reviewed.has(k)).slice(0, 3);
-    setCheck({ tapped: tapped.map((k) => forms.get(k)!), hard: hard.map((k) => forms.get(k)!), n: Date.now() });
+    const tw = tapped.map((k) => forms.get(k)!);
+    const hw = hard.map((k) => forms.get(k)!);
+    setCheck({ tapped: tw, hard: hw, meanings: study ? wordMeanings(study.lines, [...tw, ...hw]) : {}, n: Date.now() });
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch { /* ignore */ }
   }
 
@@ -1055,6 +1060,7 @@ export function ReaderClient() {
             dir={dir}
             tapped={check.tapped}
             hard={check.hard}
+            meanings={check.meanings}
             fromHw={fromHw}
             homeHref={href(homePath)}
             homeLabel={hc.home}
@@ -1145,7 +1151,7 @@ export function ReaderClient() {
               {/* The text's own direction (English inside the Hebrew UI read
                   right-to-left, so a full stop jumped to the line start). */}
               <div dir="auto" style={{ textAlign: "start" }}>
-                <ReaderText text={text} reviewed={reviewed} onReview={markReviewed} hardKeys={hardKeys} understandLabel={t.understandSentence ?? READER_COPY.en.understandSentence} unsureLabel={oc("unsureWord")} />
+                <ReaderText text={text} reviewed={reviewed} onReview={markReviewed} hardKeys={hardKeys} onStudy={setStudy} understandLabel={t.understandSentence ?? READER_COPY.en.understandSentence} unsureLabel={oc("unsureWord")} />
               </div>
             </div>
             {/* Done reading: check the words and the content (everyone, not

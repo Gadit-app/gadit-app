@@ -16,3 +16,28 @@ export function studyKey(w: string): string {
     .replace(/['"׳״]/g, "")
     .toLowerCase();
 }
+
+/** The study's meaning of each given word HERE (an exact match first, then a
+ *  word inside a listed phrase), for the reading check's answer key (Gadi
+ *  2026-12-10: the word quiz and the explanation must not disagree). */
+export function wordMeanings(lines: { words: StudyWord[] }[], words: string[]): Record<string, string> {
+  const exact = new Map<string, string>();
+  const part = new Map<string, string>();
+  for (const l of lines) {
+    for (const w of l.words) {
+      const k = studyKey(w.w);
+      if (k && !exact.has(k)) exact.set(k, w.m);
+      for (const p of w.w.split(/\s+/)) {
+        const pk = studyKey(p);
+        if (pk && !part.has(pk)) part.set(pk, w.m);
+      }
+    }
+  }
+  const out: Record<string, string> = {};
+  for (const word of words) {
+    const k = studyKey(word);
+    const m = exact.get(k) ?? part.get(k);
+    if (m) out[word] = m;
+  }
+  return out;
+}
