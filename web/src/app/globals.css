@@ -9668,6 +9668,19 @@ html[data-theme="dark"] .wordbook .wb-dym-chip {
   color: #EF4444;
 }
 .wordbook[dir="rtl"] .wb-family-error { font-family: var(--wb-he); }
+.wordbook .wb-family-hint {
+  font-family: var(--wb-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--wb-canvas);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 10px 14px;
+  width: 100%;
+  text-align: center;
+}
+.wordbook[dir="rtl"] .wb-family-hint { font-family: var(--wb-he); }
 .wordbook .wb-family-join-success {
   font-family: var(--wb-sans);
   font-size: 16px;

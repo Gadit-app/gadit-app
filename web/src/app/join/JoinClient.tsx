@@ -32,6 +32,8 @@ const COPY: Record<string, {
   errExpired: string;
   errNotFound: string;
   errGeneric: string;
+  /** Shown when a letter is typed or pasted: only digits fit, and where the code comes from. */
+  hint: string;
 }> = {
   he: {
     title: "כניסה למשפחה",
@@ -44,6 +46,7 @@ const COPY: Record<string, {
     errExpired: "הקוד פג. בקשו מההורה לייצר חדש.",
     errNotFound: "הקוד לא קיים",
     errGeneric: "משהו השתבש. נסו שוב.",
+    hint: "הקוד הוא 6 ספרות. מקבלים אותו מההורה, במסך המשפחה.",
   },
   en: {
     title: "Join a family",
@@ -56,6 +59,7 @@ const COPY: Record<string, {
     errExpired: "Code expired. Ask your parent to generate a new one.",
     errNotFound: "Code not found",
     errGeneric: "Something went wrong. Please try again.",
+    hint: "The code is 6 digits. You get it from your parent, on the family screen.",
   },
   zu: {
     title: "Joyina umndeni",
@@ -68,6 +72,7 @@ const COPY: Record<string, {
     errExpired: "Ikhodi iphelelwe yisikhathi. Cela umzali wakho enze entsha.",
     errNotFound: "Ikhodi ayitholakalanga",
     errGeneric: "Kukhona okungahambanga kahle. Sicela uzame futhi.",
+    hint: "Ikhodi inezinombolo ezingu-6. Uyithola kumzali wakho, esikrinini somndeni.",
   },
   xh: {
     title: "Joyina usapho",
@@ -80,6 +85,7 @@ const COPY: Record<string, {
     errExpired: "Ikhowudi iphelelwe lixesha. Cela umzali wakho enze entsha.",
     errNotFound: "Ikhowudi ayifumaneki",
     errGeneric: "Kukho into engahambanga kakuhle. Nceda uzame kwakhona.",
+    hint: "Ikhowudi inamanani ama-6. Uyifumana kumzali wakho, kwiscreen sosapho.",
   },
   nso: {
     title: "Tsena lapeng",
@@ -92,6 +98,7 @@ const COPY: Record<string, {
     errExpired: "Nako ya khoutu e fedile. Kgopela motswadi wa gago go dira ye mpsha.",
     errNotFound: "Khoutu ga e a hwetšwa",
     errGeneric: "Go na le se se senyegilego. Hle leka gape.",
+    hint: "Khoutu e na le dinomoro tše 6. O e hwetša go motswadi wa gago, sekirining sa lapa.",
   },
   tn: {
     title: "Tsena mo lelapeng",
@@ -104,6 +111,7 @@ const COPY: Record<string, {
     errExpired: "Khoutu e fedile. Kopa motsadi wa gago go dira e ntšha.",
     errNotFound: "Khoutu ga e a bonwa",
     errGeneric: "Go na le sengwe se se sa tsamaeng sentle. Tsweetswee leka gape.",
+    hint: "Khoutu e na le dinomoro di le 6. O e bona mo motsading wa gago, mo sekirining sa lelapa.",
   },
   st: {
     title: "Kena lelapeng",
@@ -116,6 +124,7 @@ const COPY: Record<string, {
     errExpired: "Khoutu e feletswe ke nako. Kopa motswadi wa hao hore a etse e ntjha.",
     errNotFound: "Khoutu ha e a fumanwa",
     errGeneric: "Ho na le se sa tsamayang hantle. Ka kopo leka hape.",
+    hint: "Khoutu e na le dinomoro tse 6. O e fumana ho motswadi wa hao, skrineng sa lelapa.",
   },
   ts: {
     title: "Nghena endyangwini",
@@ -128,6 +137,7 @@ const COPY: Record<string, {
     errExpired: "Khodi yi herile. Kombela mutswari wa wena a endla yintshwa.",
     errNotFound: "Khodi a yi kumekanga",
     errGeneric: "Ku na leswi hoxekeke. Hi kombela u ringeta nakambe.",
+    hint: "Khodi yi na tinomboro ta 6. U yi kuma eka mutswari wa wena, eka xikirini xa ndyangu.",
   },
   ss: {
     title: "Joyina umndeni",
@@ -140,6 +150,7 @@ const COPY: Record<string, {
     errExpired: "Ikhodi iphelelwe sikhatsi. Cela umtali wakho adale lensha.",
     errNotFound: "Ikhodi ayitfolakalanga",
     errGeneric: "Kukhona lokungakahambi kahle. Sicela uphindze uzame.",
+    hint: "Ikhodi inetinombolo leti-6. Uyitfola kumtali wakho, esikrinini semndeni.",
   },
   ve: {
     title: "Dzhenani kha muṱa",
@@ -152,6 +163,7 @@ const COPY: Record<string, {
     errExpired: "Khoudu yo fhela. Humbelani mubebi waṋu uri a ite iṅwe ntswa.",
     errNotFound: "Khoudu a i wanali",
     errGeneric: "Ho khakhea zwiṅwe. Ri humbela ni lingedze hafhu.",
+    hint: "Khoudu i na nomboro dza 6. Ni i wana kha mubebi waṋu, kha sikirini ya muṱa.",
   },
   nr: {
     title: "Joyina umndeni",
@@ -164,6 +176,7 @@ const COPY: Record<string, {
     errExpired: "Ikhowudi iphelelwe sikhathi. Bawa umbelethi wakho bona enze etjha.",
     errNotFound: "Ikhowudi ayitholakalanga",
     errGeneric: "Kukhona okungakahambi kuhle. Sibawa ulinge godu.",
+    hint: "Ikhowudi ineenomboro ezi-6. Uyithola kumbelethi wakho, esikrinini somndeni.",
   },
   el: {
     title: "Μπες σε μια οικογένεια",
@@ -176,6 +189,7 @@ const COPY: Record<string, {
     errExpired: "Ο κωδικός έληξε. Ζήτησε από τον γονιό σου να δημιουργήσει νέο.",
     errNotFound: "Ο κωδικός δεν βρέθηκε",
     errGeneric: "Κάτι πήγε στραβά. Δοκίμασε ξανά.",
+    hint: "Ο κωδικός έχει 6 ψηφία. Τον παίρνεις από τον γονιό σου, στην οθόνη της οικογένειας.",
   },
   hi: {
     title: "परिवार में जुड़ें",
@@ -188,6 +202,7 @@ const COPY: Record<string, {
     errExpired: "कोड समाप्त। अपने माता-पिता से नया कोड बनवाएँ।",
     errNotFound: "कोड नहीं मिला",
     errGeneric: "कुछ ग़लत हुआ। फिर से कोशिश करें।",
+    hint: "कोड में 6 अंक होते हैं। यह आपको अपने माता-पिता से, परिवार वाली स्क्रीन पर मिलता है।",
   },
   am: {
     title: "ቤተሰብ ጋር ተቀላቀሉ",
@@ -200,6 +215,7 @@ const COPY: Record<string, {
     errExpired: "ኮዱ ጊዜው አልፎበታል። ወላጃችሁ አዲስ ኮድ እንዲያዘጋጅ ጠይቁ።",
     errNotFound: "ኮዱ አልተገኘም",
     errGeneric: "የሆነ ስህተት ተፈጥሯል። እንደገና ሞክሩ።",
+    hint: "ኮዱ 6 አሃዝ ነው። ከወላጃችሁ፣ በቤተሰብ ገጽ ላይ ታገኙታላችሁ።",
   },
   ar: {
     title: "الانضمام إلى عائلة",
@@ -212,6 +228,7 @@ const COPY: Record<string, {
     errExpired: "انتهت صلاحية الرمز. اطلب من أحد والديك إنشاء رمز جديد.",
     errNotFound: "الرمز غير موجود",
     errGeneric: "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    hint: "الرمز مكوّن من 6 أرقام. تحصل عليه من أحد والديك، في شاشة العائلة.",
   },
   ru: {
     title: "Присоединиться к семье",
@@ -224,6 +241,7 @@ const COPY: Record<string, {
     errExpired: "Срок действия кода истёк. Попроси родителя создать новый.",
     errNotFound: "Код не найден",
     errGeneric: "Что-то пошло не так. Попробуй ещё раз.",
+    hint: "Код состоит из 6 цифр. Его даёт родитель, на экране семьи.",
   },
   es: {
     title: "Únete a una familia",
@@ -236,6 +254,7 @@ const COPY: Record<string, {
     errExpired: "El código caducó. Pide a tu papá o tu mamá que cree uno nuevo.",
     errNotFound: "Código no encontrado",
     errGeneric: "Algo salió mal. Inténtalo de nuevo.",
+    hint: "El código tiene 6 dígitos. Te lo da tu papá o tu mamá, en la pantalla de la familia.",
   },
   pt: {
     title: "Entrar em uma família",
@@ -248,6 +267,7 @@ const COPY: Record<string, {
     errExpired: "O código expirou. Peça ao seu pai ou à sua mãe para gerar um novo.",
     errNotFound: "Código não encontrado",
     errGeneric: "Algo deu errado. Tente novamente.",
+    hint: "O código tem 6 dígitos. Você o recebe do seu pai ou da sua mãe, na tela da família.",
   },
   fr: {
     title: "Rejoindre une famille",
@@ -260,6 +280,7 @@ const COPY: Record<string, {
     errExpired: "Le code a expiré. Demande à ton parent d'en créer un nouveau.",
     errNotFound: "Code introuvable",
     errGeneric: "Une erreur s'est produite. Réessaie.",
+    hint: "Le code a 6 chiffres. Ton parent te le donne, depuis l'écran de la famille.",
   },
   de: {
     title: "Einer Familie beitreten",
@@ -272,6 +293,7 @@ const COPY: Record<string, {
     errExpired: "Der Code ist abgelaufen. Bitte deine Eltern, einen neuen zu erstellen.",
     errNotFound: "Code nicht gefunden",
     errGeneric: "Etwas ist schiefgelaufen. Bitte versuche es noch einmal.",
+    hint: "Der Code hat 6 Ziffern. Du bekommst ihn von deinen Eltern, auf dem Familienbildschirm.",
   },
   cs: {
     title: "Připojit se k rodině",
@@ -284,6 +306,7 @@ const COPY: Record<string, {
     errExpired: "Platnost kódu vypršela. Požádej rodiče, ať vytvoří nový.",
     errNotFound: "Kód nebyl nalezen",
     errGeneric: "Něco se pokazilo. Zkus to znovu.",
+    hint: "Kód má 6 číslic. Dostaneš ho od rodiče, na obrazovce rodiny.",
   },
   sk: {
     title: "Pripojiť sa k rodine",
@@ -296,6 +319,7 @@ const COPY: Record<string, {
     errExpired: "Platnosť kódu vypršala. Požiadaj rodiča, nech vytvorí nový.",
     errNotFound: "Kód sa nenašiel",
     errGeneric: "Niečo sa pokazilo. Skús to znova.",
+    hint: "Kód má 6 číslic. Dostaneš ho od rodiča, na obrazovke rodiny.",
   },
   it: {
     title: "Unisciti a una famiglia",
@@ -308,6 +332,7 @@ const COPY: Record<string, {
     errExpired: "Il codice è scaduto. Chiedi al tuo genitore di crearne uno nuovo.",
     errNotFound: "Codice non trovato",
     errGeneric: "Qualcosa è andato storto. Riprova.",
+    hint: "Il codice ha 6 cifre. Te lo dà il tuo genitore, dalla schermata della famiglia.",
   },
   ja: {
     title: "家族に参加する",
@@ -320,6 +345,7 @@ const COPY: Record<string, {
     errExpired: "コードの有効期限が切れました。保護者に新しいコードを発行してもらってください。",
     errNotFound: "コードが見つかりません",
     errGeneric: "問題が発生しました。もう一度お試しください。",
+    hint: "コードは6桁の数字です。保護者が家族の画面で発行します。",
   },
   uk: {
     title: "Приєднатися до родини",
@@ -332,6 +358,7 @@ const COPY: Record<string, {
     errExpired: "Термін дії коду минув. Попроси батьків створити новий.",
     errNotFound: "Код не знайдено",
     errGeneric: "Щось пішло не так. Спробуй ще раз.",
+    hint: "Код має 6 цифр. Його дають батьки, на екрані родини.",
   },
   tr: {
     title: "Bir aileye katıl",
@@ -344,6 +371,7 @@ const COPY: Record<string, {
     errExpired: "Kodun süresi doldu. Ebeveyninden yeni bir kod oluşturmasını iste.",
     errNotFound: "Kod bulunamadı",
     errGeneric: "Bir şeyler ters gitti. Lütfen tekrar dene.",
+    hint: "Kod 6 hanelidir. Onu ebeveyninden, aile ekranında alırsın.",
   },
   pl: {
     title: "Dołącz do rodziny",
@@ -356,6 +384,7 @@ const COPY: Record<string, {
     errExpired: "Kod wygasł. Poproś rodzica o wygenerowanie nowego.",
     errNotFound: "Nie znaleziono kodu",
     errGeneric: "Coś poszło nie tak. Spróbuj ponownie.",
+    hint: "Kod ma 6 cyfr. Dostajesz go od rodzica, na ekranie rodziny.",
   },
   fa: {
     title: "پیوستن به خانواده",
@@ -368,6 +397,7 @@ const COPY: Record<string, {
     errExpired: "کد منقضی شده است. از والدینت بخواه یک کد جدید بسازند.",
     errNotFound: "کد پیدا نشد",
     errGeneric: "مشکلی پیش آمد. لطفاً دوباره امتحان کن.",
+    hint: "کد 6 رقم است. آن را از والدینت، در صفحهٔ خانواده می‌گیری.",
   },
   id: {
     title: "Bergabung dengan keluarga",
@@ -380,6 +410,7 @@ const COPY: Record<string, {
     errExpired: "Kode sudah kedaluwarsa. Minta orang tuamu membuat kode baru.",
     errNotFound: "Kode tidak ditemukan",
     errGeneric: "Terjadi kesalahan. Silakan coba lagi.",
+    hint: "Kodenya 6 digit. Kamu mendapatkannya dari orang tuamu, di layar keluarga.",
   },
   nl: {
     title: "Word lid van een gezin",
@@ -392,6 +423,7 @@ const COPY: Record<string, {
     errExpired: "De code is verlopen. Vraag je ouder om een nieuwe te maken.",
     errNotFound: "Code niet gevonden",
     errGeneric: "Er ging iets mis. Probeer het opnieuw.",
+    hint: "De code heeft 6 cijfers. Je krijgt hem van je ouder, op het gezinsscherm.",
   },
   vi: {
     title: "Tham gia gia đình",
@@ -404,6 +436,7 @@ const COPY: Record<string, {
     errExpired: "Mã đã hết hạn. Hãy nhờ bố mẹ tạo mã mới.",
     errNotFound: "Không tìm thấy mã",
     errGeneric: "Đã có lỗi xảy ra. Vui lòng thử lại.",
+    hint: "Mã gồm 6 chữ số. Bạn nhận mã từ bố mẹ, trên màn hình gia đình.",
   },
   fil: {
     title: "Sumali sa isang pamilya",
@@ -416,6 +449,7 @@ const COPY: Record<string, {
     errExpired: "Nag-expire na ang code. Hilingin sa magulang mo na gumawa ng bago.",
     errNotFound: "Hindi nahanap ang code",
     errGeneric: "May nangyaring mali. Pakisubukan ulit.",
+    hint: "Ang code ay 6 na digit. Makukuha mo ito sa magulang mo, sa screen ng pamilya.",
   },
   af: {
     title: "Sluit by 'n gesin aan",
@@ -428,6 +462,7 @@ const COPY: Record<string, {
     errExpired: "Die kode het verval. Vra jou ouer om 'n nuwe een te skep.",
     errNotFound: "Kode nie gevind nie",
     errGeneric: "Iets het verkeerd geloop. Probeer asseblief weer.",
+    hint: "Die kode het 6 syfers. Jy kry dit by jou ouer, op die gesinskerm.",
   },
   sw: {
     title: "Jiunge na familia",
@@ -440,6 +475,7 @@ const COPY: Record<string, {
     errExpired: "Muda wa msimbo umeisha. Mwombe mzazi wako aunde mpya.",
     errNotFound: "Msimbo haukupatikana",
     errGeneric: "Hitilafu imetokea. Tafadhali jaribu tena.",
+    hint: "Msimbo una tarakimu 6. Unaupata kutoka kwa mzazi wako, kwenye skrini ya familia.",
   },
   "zh-CN": {
     title: "加入家庭",
@@ -452,6 +488,7 @@ const COPY: Record<string, {
     errExpired: "代码已过期。请让家长生成一个新代码。",
     errNotFound: "找不到该代码",
     errGeneric: "出了点问题，请重试。",
+    hint: "代码是 6 位数字，由家长在家庭页面上提供给你。",
   },
   "zh-TW": {
     title: "加入家庭",
@@ -464,6 +501,7 @@ const COPY: Record<string, {
     errExpired: "代碼已過期。請家長產生一組新代碼。",
     errNotFound: "找不到此代碼",
     errGeneric: "發生了一點問題，請再試一次。",
+    hint: "代碼是 6 位數字，由家長在家庭頁面上提供給你。",
   },
   ko: {
     title: "가족에 참여하기",
@@ -476,6 +514,7 @@ const COPY: Record<string, {
     errExpired: "코드가 만료되었어요. 부모님께 새 코드를 만들어 달라고 하세요.",
     errNotFound: "코드를 찾을 수 없어요",
     errGeneric: "문제가 발생했어요. 다시 시도해 주세요.",
+    hint: "코드는 6자리 숫자예요. 부모님이 가족 화면에서 만들어 줘요.",
   },
   th: {
     title: "เข้าร่วมครอบครัว",
@@ -488,6 +527,7 @@ const COPY: Record<string, {
     errExpired: "รหัสหมดอายุแล้ว ขอให้ผู้ปกครองสร้างรหัสใหม่",
     errNotFound: "ไม่พบรหัสนี้",
     errGeneric: "เกิดข้อผิดพลาด โปรดลองอีกครั้ง",
+    hint: "รหัสมี 6 หลัก รับได้จากผู้ปกครอง ในหน้าจอครอบครัว",
   },
   bn: {
     title: "পরিবারে যোগ দাও",
@@ -500,6 +540,7 @@ const COPY: Record<string, {
     errExpired: "কোডের মেয়াদ শেষ। মা-বাবাকে নতুন কোড তৈরি করতে বলো।",
     errNotFound: "কোড পাওয়া যায়নি",
     errGeneric: "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করো।",
+    hint: "কোডটি 6 সংখ্যার। এটি মা-বাবার কাছ থেকে পাবে, পরিবারের স্ক্রিনে।",
   },
   da: {
     title: "Bliv en del af en familie",
@@ -512,6 +553,7 @@ const COPY: Record<string, {
     errExpired: "Koden er udløbet. Bed din forælder om at lave en ny.",
     errNotFound: "Koden blev ikke fundet",
     errGeneric: "Noget gik galt. Prøv igen.",
+    hint: "Koden har 6 cifre. Du får den af din forælder, på familieskærmen.",
   },
   hu: {
     title: "Csatlakozás egy családhoz",
@@ -524,6 +566,7 @@ const COPY: Record<string, {
     errExpired: "A kód lejárt. Kérd meg a szülődet, hogy hozzon létre újat.",
     errNotFound: "A kód nem található",
     errGeneric: "Valami hiba történt. Próbáld újra.",
+    hint: "A kód 6 számjegyből áll. A szülődtől kapod meg, a család képernyőjén.",
   },
 };
 
@@ -534,9 +577,23 @@ export function JoinClient() {
   const href = useHref();
   const c = COPY[lang] ?? COPY.en;
 
-  const [code, setCode] = useState<string>(search.get("code") ?? "");
+  // The field holds digits only. A code with letters (a parent once sent
+  // a different code, Gadi 2026-12-10) used to vanish without a word;
+  // now the hint says what fits and where the code comes from.
+  const rawParam = search.get("code") ?? "";
+  const [code, setCode] = useState<string>(rawParam.replace(/\D/g, "").slice(0, 6));
+  const [showHint, setShowHint] = useState<boolean>(/[^\d\s-]/.test(rawParam));
   const [status, setStatus] = useState<"idle" | "joining" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
+
+  function onCodeChange(raw: string) {
+    const next = raw.replace(/\D/g, "").slice(0, 6);
+    setCode(next);
+    // Spaces and dashes ("560 868", "560-868") are dropped quietly, and a
+    // pasted message that holds the 6 digits ("הקוד: 560868") just works.
+    if (next.length === 6) setShowHint(false);
+    else if (/[^\d\s-]/.test(raw)) setShowHint(true);
+  }
 
   // Auto-submit if a code came in via the QR link.
   useEffect(() => {
@@ -603,14 +660,14 @@ export function JoinClient() {
                   type="text"
                   inputMode="numeric"
                   pattern="\d*"
-                  maxLength={6}
                   value={code}
-                  onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
+                  onChange={(e) => onCodeChange(e.target.value)}
                   className="wb-family-code-input"
                   autoFocus
                   dir="ltr"
                 />
               </label>
+              {showHint && <div className="wb-family-hint" role="status">{c.hint}</div>}
               {errorMsg && <div className="wb-family-error">{errorMsg}</div>}
               <button
                 type="button"
