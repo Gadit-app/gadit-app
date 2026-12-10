@@ -109,6 +109,13 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
+/** "Listen to the text" (Gadi 2026-12-10). Hebrew and English until the
+ *  wording is approved; then the other languages. */
+const AUDIO_UI: Record<"he" | "en", { listen: string; making: string; title: string; download: string }> = {
+  en: { listen: "Listen to the text", making: "Reading the text aloud, a few seconds", title: "The text read aloud", download: "Download the audio file" },
+  he: { listen: "לשמוע את הטקסט", making: "מקריאים את הטקסט בקול, כמה שניות", title: "הטקסט בקול", download: "להוריד את קובץ האודיו" },
+};
+
 /** A blank line between two lines of the text, also when the empty line holds
  *  invisible marks (a right-to-left mark or a zero-width space, common in text
  *  copied from a web page): Gadi 2026-12-10, the gap after a poem's title and
@@ -255,6 +262,47 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
     }
   }
 
+  // "Listen to the text" (Gadi 2026-12-10): the whole text read aloud in its
+  // own language, made into one audio file to play while following the text
+  // or to download (/api/reader-audio). On only with /read?audio=1 (kept on
+  // the device) until Gadi approves the wording; Hebrew and English till then.
+  const [audioOn] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      const q = new URLSearchParams(window.location.search).get("audio");
+      if (q === "1") window.localStorage.setItem("gadit-reader-audio", "1");
+      if (q === "0") window.localStorage.removeItem("gadit-reader-audio");
+      return window.localStorage.getItem("gadit-reader-audio") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const aui = AUDIO_UI[lang === "he" ? "he" : "en"];
+  const [audio, setAudio] = useState<{ for: string; state: "loading" | "ready" | "error"; url?: string } | null>(null);
+  const audioNow = audio && audio.for === textId ? audio : null;
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  async function makeAudio() {
+    if (!user) return;
+    setAudio({ for: textId, state: "loading" });
+    try {
+      const res = await fetch("/api/reader-audio", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        // Each sentence as it stands, line breaks included, so a blank line
+        // between stanzas is a longer pause.
+        body: JSON.stringify({ sentences: sentences.map((s) => s.toks.map(({ tok }) => tok.value).join("")), textLang, title: st?.data?.about.title ?? "" }),
+      });
+      const json = res.ok ? ((await res.json()) as { url?: string }) : null;
+      setAudio(json?.url ? { for: textId, state: "ready", url: json.url } : { for: textId, state: "error" });
+    } catch {
+      setAudio({ for: textId, state: "error" });
+    }
+  }
+  // It starts on its own once it is ready (a browser that blocks that leaves the play button).
+  useEffect(() => {
+    if (audioNow?.state === "ready") audioRef.current?.play().catch(() => {});
+  }, [audioNow?.state, audioNow?.url]);
+
   // "Make the text simple": every line rewritten in everyday words, in the
   // text's own language, from the checked study (/api/reader-simple).
   // Open to all with the study (Gadi approved the wording 2026-12-10).
@@ -371,6 +419,32 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                       {ui.illustrate}
                     </button>
                   )}
+                  {audioOn && !audioNow && (
+                    <button type="button" onClick={makeAudio} className="wb-reader-listen" style={{ font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "#fff", color: "var(--teal-deep, #0E7490)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }}>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                        <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                        <path d="M19 5a10 10 0 0 1 0 14" />
+                      </svg>
+                      {aui.listen}
+                    </button>
+                  )}
+                </div>
+              )}
+              {audioNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={aui.making} live /></div>}
+              {audioNow?.state === "error" && (
+                <div style={{ marginTop: 8 }}>
+                  {ui.failed}{" "}
+                  <button type="button" onClick={makeAudio} style={{ font: "inherit", fontWeight: 700, border: 0, background: "none", color: "var(--teal-deep, #0E7490)", textDecoration: "underline", cursor: "pointer", padding: 0 }}>{ui.again}</button>
+                </div>
+              )}
+              {audioNow?.state === "ready" && audioNow.url && (
+                <div className="wb-reader-audio" style={{ marginTop: 10, display: "grid", gap: 8 }}>
+                  <div style={{ fontWeight: 700 }}>{aui.title}</div>
+                  <audio ref={audioRef} controls preload="auto" src={audioNow.url} style={{ width: "100%" }} />
+                  <a href={audioNow.url} target="_blank" rel="noopener noreferrer" style={{ justifySelf: "start", fontWeight: 700, color: "var(--teal-deep, #0E7490)", textDecoration: "underline" }}>
+                    {aui.download}
+                  </a>
                 </div>
               )}
               {simpleNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={ui.simplifying} live /></div>}
