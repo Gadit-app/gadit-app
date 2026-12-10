@@ -107,12 +107,11 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
-/** "How can you use this in life?" (Gadi 2026-12-11: using it in life is what
- *  matters). Hebrew and English until the wording is approved; then the other languages. */
-const TAKE_UI: Record<"he" | "en", { title: string; making: string; message: string; life: string; ask: string }> = {
-  en: { title: "How can you use this in life?", making: "Thinking how to use this in life", message: "The message", life: "In your life", ask: "A question to think about" },
-  he: { title: "איך אפשר להשתמש בזה בחיים?", making: "חושבים איך משתמשים בזה בחיים", message: "המסר", life: "בחיים שלכם", ask: "שאלה לחשוב עליה" },
-};
+/** A blank line between two lines of the text, also when the empty line holds
+ *  invisible marks (a right-to-left mark or a zero-width space, common in text
+ *  copied from a web page): Gadi 2026-12-11, the gap after a poem's title and
+ *  author was lost in the simple view. */
+const BLANK_LINE = /\n[\s​-‏‪-‮⁠-⁩﻿]*\n/;
 
 /** The opening words of a line, to say where a picture starts. */
 function firstWords(t: string | undefined): string {
@@ -280,23 +279,12 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
 
   // "How can you use this in life?" at the end of the text: the message in one
   // sentence, moments from the reader's own life to use it in, a question back
-  // (/api/reader-takeaway). Made as soon as the study is ready. On
-  // only with /read?takeaway=1 (kept on the device) until Gadi approves the wording.
-  const [takeOn] = useState(() => {
-    if (typeof window === "undefined") return false;
-    try {
-      const q = new URLSearchParams(window.location.search).get("takeaway");
-      if (q === "1") window.localStorage.setItem("gadit-reader-takeaway", "1");
-      if (q === "0") window.localStorage.removeItem("gadit-reader-takeaway");
-      return window.localStorage.getItem("gadit-reader-takeaway") === "1";
-    } catch {
-      return false;
-    }
-  });
-  const tui = TAKE_UI[lang === "he" ? "he" : "en"];
+  // (/api/reader-takeaway). Made as soon as the study is ready. Open to all with
+  // the study, labels in 41 languages (Gadi approved 2026-12-11).
+  const tui = { title: ui.takeTitle, making: ui.takeMaking, message: ui.takeMessage, life: ui.takeLife, ask: ui.takeAsk };
   const [take, setTake] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Takeaway } | null>(null);
   const takeNow = take && take.for === textId ? take : null;
-  const takeWanted = takeOn && !!user && st?.state === "ready";
+  const takeWanted = !!user && st?.state === "ready";
   async function loadTakeaway() {
     if (!user) return;
     setTake({ for: textId, state: "loading" });
@@ -413,8 +401,9 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
         // "line by line" shows each original line with its simple line under it.
         <div className="wb-reader-body wb-reader-simple" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
           {sentences.map((s, si) => {
-            const gap = s.toks.some(({ tok }) => /\n\s*\n/.test(tok.value));
-            if (!s.text) return gap ? <div key={si} style={{ height: "0.9em" }} /> : null;
+            const gap = s.toks.some(({ tok }) => BLANK_LINE.test(tok.value));
+            // A line of only invisible marks is a blank line, not a row.
+            if (!/[\p{L}\p{N}]/u.test(s.text)) return gap ? <div key={si} style={{ height: "0.9em" }} /> : null;
             const sim = simpleNow.lines?.[si];
             return (
               <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
