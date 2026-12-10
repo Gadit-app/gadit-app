@@ -12,11 +12,11 @@
  * the page for the progress bar. Gadi 2026-09-03.
  */
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useLang } from "@/lib/lang-context";
 import { useAuth } from "@/lib/auth-context";
 import { WaitText } from "@/components/WaitText";
-import { studyKey, type Study } from "@/lib/reader-study-shared";
+import { studyKey, type Study, type Takeaway } from "@/lib/reader-study-shared";
 import STUDY_I18N from "@/lib/reader-study-i18n.json";
 import { WordPopover } from "./WordPopover";
 import { stopBubble } from "@/components/play/QText";
@@ -107,11 +107,11 @@ function studyUi(lang: string) {
 
 type ArtScene = { from: number; to: number; caption: string; url: string };
 
-/** "Make the text simple" (Gadi 2026-12-10). Hebrew and English until the
+/** "What to take from this text" (Gadi 2026-12-11). Hebrew and English until the
  *  wording is approved; then the other languages. */
-const SIMPLE_UI: Record<"he" | "en", { make: string; making: string; orig: string; simple: string; both: string }> = {
-  en: { make: "Make the text simple", making: "Writing the text in simple words", orig: "The original", simple: "In simple words", both: "Line by line" },
-  he: { make: "להפוך לטקסט פשוט", making: "כותבים את הטקסט בשפה פשוטה", orig: "המקור", simple: "בשפה פשוטה", both: "שורה מול שורה" },
+const TAKE_UI: Record<"he" | "en", { title: string; making: string; message: string; understand: string; life: string; ask: string }> = {
+  en: { title: "What to take from this text", making: "Thinking about the message of the text", message: "The message", understand: "What is worth understanding", life: "Where it meets your life", ask: "A question to think about" },
+  he: { title: "מה לוקחים מהטקסט הזה?", making: "חושבים מה המסר של הטקסט", message: "המסר", understand: "מה חשוב להבין", life: "איך זה נוגע בחיים שלכם", ask: "שאלה לחשוב עליה" },
 };
 
 /** The opening words of a line, to say where a picture starts. */
@@ -253,20 +253,8 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   }
 
   // "Make the text simple": every line rewritten in everyday words, in the
-  // text's own language, from the checked study (/api/reader-simple). On only
-  // with /read?simple=1 (kept on the device) until Gadi approves the wording.
-  const [simpleOn] = useState(() => {
-    if (typeof window === "undefined") return false;
-    try {
-      const q = new URLSearchParams(window.location.search).get("simple");
-      if (q === "1") window.localStorage.setItem("gadit-reader-simple", "1");
-      if (q === "0") window.localStorage.removeItem("gadit-reader-simple");
-      return window.localStorage.getItem("gadit-reader-simple") === "1";
-    } catch {
-      return false;
-    }
-  });
-  const sui = SIMPLE_UI[lang === "he" ? "he" : "en"];
+  // text's own language, from the checked study (/api/reader-simple).
+  // Open to all with the study (Gadi approved the wording 2026-12-11).
   const [simple, setSimple] = useState<{ for: string; state: "loading" | "ready" | "error"; lines?: Record<number, string> } | null>(null);
   const simpleNow = simple && simple.for === textId ? simple : null;
   const [view, setView] = useState<"orig" | "simple" | "both">("orig");
@@ -289,6 +277,53 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
     }
   }
   const simpleShown = view !== "orig" && simpleNow?.state === "ready" && !!simpleNow.lines;
+
+  // "What to take from this text" at the end of the text: the message, what to
+  // understand, where it meets the reader's life, a question back
+  // (/api/reader-takeaway). Made when the end of the text comes into view. On
+  // only with /read?takeaway=1 (kept on the device) until Gadi approves the wording.
+  const [takeOn] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      const q = new URLSearchParams(window.location.search).get("takeaway");
+      if (q === "1") window.localStorage.setItem("gadit-reader-takeaway", "1");
+      if (q === "0") window.localStorage.removeItem("gadit-reader-takeaway");
+      return window.localStorage.getItem("gadit-reader-takeaway") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const tui = TAKE_UI[lang === "he" ? "he" : "en"];
+  const [take, setTake] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Takeaway } | null>(null);
+  const takeNow = take && take.for === textId ? take : null;
+  const takeRef = useRef<HTMLElement | null>(null);
+  const takeWanted = takeOn && !!user && st?.state === "ready";
+  async function loadTakeaway() {
+    if (!user) return;
+    setTake({ for: textId, state: "loading" });
+    try {
+      const res = await fetch("/api/reader-takeaway", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ sentences: sentTexts, lang }),
+      });
+      const json = res.ok ? ((await res.json()) as { takeaway?: Takeaway }) : null;
+      setTake(json?.takeaway?.message ? { for: textId, state: "ready", data: json.takeaway } : { for: textId, state: "error" });
+    } catch {
+      setTake({ for: textId, state: "error" });
+    }
+  }
+  const loadTakeRef = useRef(loadTakeaway);
+  useEffect(() => { loadTakeRef.current = loadTakeaway; });
+  useEffect(() => {
+    const el = takeRef.current;
+    if (!takeWanted || takeNow || !el) return;
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); void loadTakeRef.current(); }
+    }, { rootMargin: "0px 0px 200px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [takeWanted, takeNow, textId]);
 
   // The phrase around a tapped word, so the definition is the sense that fits
   // THIS passage (Gadit's promise), not the word's generic first meaning.
@@ -331,9 +366,9 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
               )}
               {st.state === "ready" && (
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 10, alignItems: "center" }}>
-                  {simpleOn && !simpleNow && (
+                  {!simpleNow && (
                     <button type="button" onClick={makeSimple} className="wb-reader-simplify" style={{ font: "inherit", fontWeight: 700, fontSize: 14.5, padding: "8px 16px", borderRadius: 999, border: "1.5px solid var(--teal-deep, #0E7490)", background: "var(--teal-deep, #0E7490)", color: "#fff", cursor: "pointer" }}>
-                      {sui.make}
+                      {ui.simplify}
                     </button>
                   )}
                   {!artNow && (
@@ -343,7 +378,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
                   )}
                 </div>
               )}
-              {simpleNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={sui.making} live /></div>}
+              {simpleNow?.state === "loading" && <div style={{ marginTop: 8 }}><WaitText text={ui.simplifying} live /></div>}
               {simpleNow?.state === "error" && (
                 <div style={{ marginTop: 8 }}>
                   {ui.failed}{" "}
@@ -365,7 +400,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
               onClick={() => setView(v)}
               style={{ font: "inherit", fontWeight: 700, fontSize: 14, padding: "6px 14px", borderRadius: 999, cursor: "pointer", border: "1.5px solid var(--teal-deep, #0E7490)", background: view === v ? "var(--teal-deep, #0E7490)" : "#fff", color: view === v ? "#fff" : "var(--teal-deep, #0E7490)" }}
             >
-              {v === "simple" ? sui.simple : v === "both" ? sui.both : sui.orig}
+              {v === "simple" ? ui.viewSimple : v === "both" ? ui.viewBoth : ui.viewOrig}
             </button>
           ))}
         </div>
@@ -456,6 +491,45 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
           );
         })}
       </div>
+      )}
+      {takeWanted && (
+        // At the end of the text: what to take from it (Gadi 2026-12-11).
+        <section ref={takeRef} className="wb-reader-takeaway" aria-live="polite" style={{ marginTop: 22, padding: "14px 16px", borderRadius: 16, background: "#fff", border: "1.5px solid rgba(14,165,165,0.35)", fontSize: 15, lineHeight: 1.6 }}>
+          <h3 style={{ margin: "0 0 8px", fontSize: 18, fontWeight: 800 }}>{tui.title}</h3>
+          {(!takeNow || takeNow.state === "loading") && <WaitText text={tui.making} live />}
+          {takeNow?.state === "error" && (
+            <div>
+              {ui.failed}{" "}
+              <button type="button" onClick={loadTakeaway} style={{ font: "inherit", fontWeight: 700, border: 0, background: "none", color: "var(--teal-deep, #0E7490)", textDecoration: "underline", cursor: "pointer", padding: 0 }}>{ui.again}</button>
+            </div>
+          )}
+          {takeNow?.state === "ready" && takeNow.data && (
+            <div style={{ display: "grid", gap: 12 }}>
+              <div>
+                <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.message}</div>
+                <div style={{ fontWeight: 600 }}>{takeNow.data.message}</div>
+              </div>
+              {takeNow.data.understand.length > 0 && (
+                <div>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.understand}</div>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20 }}>{takeNow.data.understand.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                </div>
+              )}
+              {takeNow.data.life.length > 0 && (
+                <div>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.life}</div>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20 }}>{takeNow.data.life.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                </div>
+              )}
+              {takeNow.data.ask && (
+                <div style={{ padding: "10px 12px", borderRadius: 12, background: "rgba(14,165,165,0.08)" }}>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.ask}</div>
+                  <div style={{ fontWeight: 600 }}>{takeNow.data.ask}</div>
+                </div>
+              )}
+            </div>
+          )}
+        </section>
       )}
       {popover && (
         // Portal events still bubble up the React tree: keep a tap inside the

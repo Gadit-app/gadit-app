@@ -20,8 +20,8 @@
  */
 import { TEXT_MODEL } from "@/lib/ai-cost";
 
-import type { Study, StudyAbout, StudyLine, StudyWord } from "@/lib/reader-study-shared";
-export type { Study, StudyAbout, StudyLine, StudyWord } from "@/lib/reader-study-shared";
+import type { Study, StudyAbout, StudyLine, StudyWord, Takeaway } from "@/lib/reader-study-shared";
+export type { Study, StudyAbout, StudyLine, StudyWord, Takeaway } from "@/lib/reader-study-shared";
 export { studyKey } from "@/lib/reader-study-shared";
 export type Usage = { feature: string; tokensIn: number; tokensOut: number };
 
@@ -261,9 +261,11 @@ export async function simplifyText(sentences: string[], study: Study, textLang: 
               `You rewrite a text that a school student studies into simple, modern ${textLang}, line by line, so a 12-year-old reads it easily without a dictionary. You get the whole text, what it is, and a checked note on what each line means. For each asked line write "simple":\n` +
               `1. The meaning the line has in this text (follow the note), the same speaker and the same order of events.\n` +
               `2. Only words a 12-year-old uses every day. Replace EVERY old, rare, poetic or biblical word or phrase with an everyday word, even when the line gets longer; do not keep a hard word from the line and do not keep its old word order. Names stay.\n` +
-              `3. Plain full sentences, at most two short ones. Name a person when "he" or "you" would be unclear.\n` +
-              `4. It is the line rewritten, not explained: no "here the poet says", no commentary, no sources. A poem stays a poem: one simple line for each line. Never add anything that is not in the line.\n` +
-              `5. No em dashes or en dashes.\n` +
+              `3. Plain full sentences, at most two short ones. Name a person when "he" or "you" would be unclear, and say a person's name instead of a title or a nickname the reader may not know (when "the shepherd boy" means David, write David).\n` +
+              `4. When the line quotes someone or gives an order, make clear who speaks to whom (the king says to his servant: ...).\n` +
+              `5. Keep the line's strength: never make a person sound crueler, kinder or surer than the line does ("she was strict with him" is not "she was cruel to him"). Say the concrete thing the note names (a river), never a vague word for it (a place).\n` +
+              `6. It is the line rewritten, not explained: no "here the poet says", no commentary, no sources. A poem stays a poem: one simple line for each line. Never add anything that is not in the line.\n` +
+              `7. No em dashes or en dashes.\n` +
               `Return JSON {"lines": [{"n": <line number>, "simple": ""}]}, one item per asked line.`,
           },
           { role: "user", content: `What the text is: ${aboutLine(study.about)}\n\nThe text with its notes:\n${text}\n\nRewrite lines: ${nums.map((n) => n + 1).join(", ")}` },
@@ -279,4 +281,33 @@ export async function simplifyText(sentences: string[], study: Study, textLang: 
     }),
   );
   return done.flat().sort((a, b) => a.i - b.i);
+}
+
+/** "What to take from this text" (Gadi 2026-12-11: "we study in order to use what we
+ *  learn"): the text's message, what a student should understand from it, where it
+ *  meets their own life today, and one question that asks for their own example.
+ *  Built on the checked study, in the interface language. */
+export async function takeawayOf(sentences: string[], study: Study, lang: string, onUsage?: (u: Usage) => void): Promise<Takeaway> {
+  const notes = study.lines.map((l) => `[${l.i + 1}] ${sentences[l.i] ?? ""}\n    note: ${l.plain}`).join("\n");
+  const j = await ask(
+    [
+      {
+        role: "system",
+        content:
+          `You help a school student (about 12 to 17) take something real from a text they just studied: we study in order to use what we learn. You get the text, what it is, and a checked note on what every line means. Return JSON {"message": "", "understand": ["", ""], "life": ["", ""], "ask": ""}:\n` +
+          `"message": the main message of the WHOLE text in 1 or 2 short sentences: what the writer wanted the reader to understand or feel. Build it from the whole text and the notes, not from one line.\n` +
+          `"understand": 2 or 3 short points a student should come away with: the key ideas, and, when it is known, the time and situation the text was written in and why it matters for the meaning.\n` +
+          `"life": 2 or 3 concrete moments from a student's own life today (school, friends, family, a hard moment, a choice) where this message helps. Each one: the moment in a few words, then what the message says to do or think there. Real and specific, never a slogan.\n` +
+          `"ask": one open question that asks the student to find an example of the message in their own life.\n` +
+          `Rules: Speak of the text's beliefs as the text's ("the poet asks God", "in the story") and never tell the reader what to believe. Take the value under the story, not the act: when a text praises giving up a life, harming someone, dying for a cause or obeying blindly, never offer that as something to do; take the value under it (trust, loyalty, courage, keeping a promise, remembering where you come from), and keep every moment safe and kind. Do not preach: talk like a good teacher with a student. Speak to the reader directly; in Hebrew in the plural (אתם). ` +
+          STYLE(lang),
+      },
+      { role: "user", content: `What the text is: ${aboutLine(study.about)}\n\nThe text with its notes:\n${notes}` },
+    ],
+    1400,
+    "reader_takeaway",
+    onUsage,
+  );
+  const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => str(x, 400)).filter(Boolean).slice(0, 3) : []);
+  return { message: str(j.message, 500), understand: list(j.understand), life: list(j.life), ask: str(j.ask, 300) };
 }

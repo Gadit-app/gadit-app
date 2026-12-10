@@ -12,12 +12,13 @@
  * explanation without vowel marks. Exit code 1 when a check fails.
  */
 import fs from "node:fs";
-import { buildStudy, simplifyText, studyKey, type Study, type Usage } from "@/lib/reader-study";
+import { buildStudy, simplifyText, takeawayOf, studyKey, type Study, type Takeaway, type Usage } from "@/lib/reader-study";
 import { chatCostUsd } from "@/lib/ai-cost";
 
 type LineCheck = { n: number; must?: RegExp[]; never?: RegExp[] };
 type WordCheck = { n: number; w: string; must?: RegExp[]; never?: RegExp[] };
-type Case = { id: string; lang: string; text: string; lines: LineCheck[]; words: WordCheck[]; about?: RegExp[]; simple?: LineCheck[] };
+type TakeCheck = { message?: RegExp[]; never?: RegExp[] };
+type Case = { id: string; lang: string; text: string; lines: LineCheck[]; words: WordCheck[]; about?: RegExp[]; simple?: LineCheck[]; takeaway?: TakeCheck };
 
 // "אם אפס רובע הקן", R. Ephraim of Bonn, as printed in the student's reader (one line per row).
 const AKEDA = `אִם אָפֵס רֹבַע הַקֵּן, אֹהֶל שִׁכֵּן אִם רִקֵּן
@@ -99,13 +100,22 @@ const CASES: Case[] = [
       { n: 13, never: [new RegExp(`${B}אד${E}`), /תלולה/] },
       { n: 14, never: [/ערבה/] },
       { n: 20, never: [/שקד/] },
+      // Gadi 2026-12-11: say the name, not "an old father"; the cloud, not "a sign".
+      { n: 2, must: [ABRAHAM] },
+      { n: 13, must: [/ענן|ערפל/] },
     ],
+    // "What to take from this text": the message of the whole poem, and a life part that
+    // takes the value under the story, never the act.
+    takeaway: {
+      message: [/עקד|יצחק|אברהם/],
+      never: [/להקריב את עצמ|למסור את (ה)?נפש|למות (ל|בשביל|על)|לשחוט|לפגוע ב/],
+    },
   },
 ];
 
 const plainOf = (s: string) => s.replace(/[֑-ׇ]/g, "");
 
-function run(c: Case, st: Study, simple: { i: number; simple: string }[] = []): { pass: number; fail: string[] } {
+function run(c: Case, st: Study, simple: { i: number; simple: string }[] = [], take: Takeaway | null = null): { pass: number; fail: string[] } {
   const fail: string[] = [];
   let pass = 0;
   const line = (n: number) => st.lines.find((l) => l.i === n - 1);
@@ -137,6 +147,16 @@ function run(c: Case, st: Study, simple: { i: number; simple: string }[] = []): 
     const bad = [...(ch.must ?? []).filter((r) => !r.test(t)).map((r) => `missing ${r}`), ...(ch.never ?? []).filter((r) => r.test(t)).map((r) => `says ${r}`)];
     if (bad.length) fail.push(`simple ${ch.n}: ${bad.join(", ")} | "${t}"`); else pass++;
   }
+  if (c.takeaway) {
+    const all = plainOf(take ? [take.message, ...take.understand, ...take.life, take.ask].join(" | ") : "");
+    const msg = plainOf(take?.message ?? "");
+    const bad = [
+      ...(c.takeaway.message ?? []).filter((r) => !r.test(msg)).map((r) => `message missing ${r}`),
+      ...(c.takeaway.never ?? []).filter((r) => r.test(all)).map((r) => `says ${r}`),
+      ...(take && take.life.length >= 2 && take.ask ? [] : ["life or ask missing"]),
+    ];
+    if (bad.length) fail.push(`takeaway: ${bad.join(", ")} | "${all.slice(0, 300)}"`); else pass++;
+  }
   return { pass, fail };
 }
 
@@ -156,13 +176,16 @@ async function main() {
     const t1 = Date.now();
     const simple = c.simple ? await simplifyText(c.text.split("\n"), st, c.lang, (u) => usage.push(u)) : [];
     const simpleSecs = ((Date.now() - t1) / 1000).toFixed(1);
+    const t2 = Date.now();
+    const take = c.takeaway ? await takeawayOf(c.text.split("\n"), st, c.lang, (u) => usage.push(u)) : null;
+    const takeSecs = ((Date.now() - t2) / 1000).toFixed(1);
     const cost = usage.reduce((s, u) => s + chatCostUsd("gpt-5.4", u.tokensIn, u.tokensOut), 0);
-    const r = run(c, st, simple);
+    const r = run(c, st, simple, take);
     const total = r.pass + r.fail.length;
-    console.log(`${c.id}: ${r.pass}/${total} checks pass, ${st.lines.length} lines, fixed by the second reader: ${st.fixes.map((i) => i + 1).join(",") || "none"}, study ${secs}s, simple ${simpleSecs}s, $${cost.toFixed(3)}`);
+    console.log(`${c.id}: ${r.pass}/${total} checks pass, ${st.lines.length} lines, fixed by the second reader: ${st.fixes.map((i) => i + 1).join(",") || "none"}, study ${secs}s, simple ${simpleSecs}s, takeaway ${takeSecs}s, $${cost.toFixed(3)}`);
     for (const f of r.fail) console.log("  FAIL " + f);
     failed += r.fail.length;
-    dump[c.id] = { study: st, simple, checks: r, secs, cost };
+    dump[c.id] = { study: st, simple, takeaway: take, checks: r, secs, cost };
   }
   if (out) fs.writeFileSync(out, JSON.stringify(dump, null, 1), "utf8");
   process.exit(failed ? 1 : 0);
