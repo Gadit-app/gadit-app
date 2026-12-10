@@ -109,7 +109,7 @@ type ArtScene = { from: number; to: number; caption: string; url: string };
 
 /** A blank line between two lines of the text, also when the empty line holds
  *  invisible marks (a right-to-left mark or a zero-width space, common in text
- *  copied from a web page): Gadi 2026-12-11, the gap after a poem's title and
+ *  copied from a web page): Gadi 2026-12-10, the gap after a poem's title and
  *  author was lost in the simple view. */
 const BLANK_LINE = /\n[\s​-‏‪-‮⁠-⁩﻿]*\n/;
 
@@ -253,7 +253,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
 
   // "Make the text simple": every line rewritten in everyday words, in the
   // text's own language, from the checked study (/api/reader-simple).
-  // Open to all with the study (Gadi approved the wording 2026-12-11).
+  // Open to all with the study (Gadi approved the wording 2026-12-10).
   const [simple, setSimple] = useState<{ for: string; state: "loading" | "ready" | "error"; lines?: Record<number, string> } | null>(null);
   const simpleNow = simple && simple.for === textId ? simple : null;
   const [view, setView] = useState<"orig" | "simple" | "both">("orig");
@@ -280,7 +280,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   // "How can you use this in life?" at the end of the text: the message in one
   // sentence, moments from the reader's own life to use it in, a question back
   // (/api/reader-takeaway). Made as soon as the study is ready. Open to all with
-  // the study, labels in 41 languages (Gadi approved 2026-12-11).
+  // the study, labels in 41 languages (Gadi approved 2026-12-10).
   const tui = { title: ui.takeTitle, making: ui.takeMaking, message: ui.takeMessage, life: ui.takeLife, ask: ui.takeAsk };
   const [take, setTake] = useState<{ for: string; state: "loading" | "ready" | "error"; data?: Takeaway } | null>(null);
   const takeNow = take && take.for === textId ? take : null;
@@ -288,7 +288,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
   async function loadTakeaway() {
     if (!user) return;
     setTake({ for: textId, state: "loading" });
-    // Never a wait without end (Gadi 2026-12-11: "thinking for minutes"): after
+    // Never a wait without end (Gadi 2026-12-10: "thinking for minutes"): after
     // 90 seconds the card says so and offers to try again.
     const ctl = new AbortController();
     const timer = window.setTimeout(() => ctl.abort(), 90000);
@@ -412,7 +412,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
               <div key={si} style={{ marginBottom: gap ? "1.1em" : view === "both" ? "0.7em" : "0.15em" }}>
                 {view === "both" && (
                   // The original line's words open as in the original view: in
-                  // their sense HERE from the study (Gadi 2026-12-11: עוֹלָה is
+                  // their sense HERE from the study (Gadi 2026-12-10: עוֹלָה is
                   // the offering, not "going up").
                   <div style={{ opacity: 0.75, fontSize: "0.92em" }}>
                     {s.toks.map(({ tok, gi }) =>
@@ -511,7 +511,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
       </div>
       )}
       {takeWanted && (
-        // At the end of the text: how to use it in life (Gadi 2026-12-11).
+        // At the end of the text: how to use it in life (Gadi 2026-12-10).
         <section className="wb-reader-takeaway" aria-live="polite" style={{ marginTop: 22, padding: "14px 16px", borderRadius: 16, background: "#fff", border: "1.5px solid rgba(14,165,165,0.35)", fontSize: 15, lineHeight: 1.6 }}>
           <h3 style={{ margin: "0 0 8px", fontSize: 18, fontWeight: 800 }}>{tui.title}</h3>
           {(!takeNow || takeNow.state === "loading") && <WaitText text={tui.making} live />}

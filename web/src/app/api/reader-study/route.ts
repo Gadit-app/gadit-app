@@ -19,6 +19,7 @@ import { limitBump } from "@/lib/rate-limit";
 import { logAiUsage, TEXT_MODEL } from "@/lib/ai-cost";
 import { buildStudy, STUDY_MAX_CHARS, STUDY_MAX_LINES, type Study } from "@/lib/reader-study";
 import { langName, studyKeyOf } from "@/lib/reader-study-server";
+import { applyGold, goldFor, goldHints } from "@/lib/reader-gold";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -55,7 +56,7 @@ export async function POST(req: NextRequest) {
   try {
     const snap = await ref.get();
     const cached = snap.exists ? (snap.data() as { study?: Study }).study : undefined;
-    if (cached?.lines?.length) return NextResponse.json({ ...cached, cached: true });
+    if (cached?.lines?.length) return NextResponse.json({ ...applyGold(cached, sentences, lang), cached: true });
   } catch { /* cache read best-effort */ }
 
   // A ceiling per account per day, far above a student's real use.
@@ -70,12 +71,21 @@ export async function POST(req: NextRequest) {
     async start(controller) {
       const send = (o: unknown) => { try { controller.enqueue(enc.encode(JSON.stringify(o) + "\n")); } catch { /* closed by the reader */ } };
       try {
-        const study = await buildStudy(
+        // A known work (lib/reader-gold.ts): its verified reading is shown as is in
+        // Hebrew and followed by the engine in any other interface language.
+        const gold = lang === "he" ? goldFor(sentences) : null;
+        const goldLine = (l: Study["lines"][number]) => {
+          const g = gold?.lines.get(l.i);
+          return g ? { i: l.i, plain: g.plain, source: g.source ?? "", words: g.words ?? [] } : l;
+        };
+        const built = await buildStudy(
           sentences,
           langName(lang),
           (u) => { void logAiUsage({ feature: u.feature, model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut }); },
-          { about: (about, lines) => send({ t: "about", about, lines }), lines: (lines) => send({ t: "lines", lines }) },
+          { about: (about, lines) => send({ t: "about", about: gold ? gold.work.about : about, lines }), lines: (lines) => send({ t: "lines", lines: lines.map(goldLine) }) },
+          goldHints(sentences),
         );
+        const study = applyGold(built, sentences, lang);
         if (!study.lines.length) send({ t: "error", error: "empty" });
         else {
           try {

@@ -947,9 +947,9 @@ function heSkeleton(w: string): string {
 
 /**
  * Whether a headword from heForms can really be the dictionary form of a typed
- * form (Gadi 2026-12-11: "עקדת" was routed to עוצרת). The list holds many
+ * form (Gadi 2026-12-10: "עקדת" was routed to עוצרת). The list holds many
  * pairs with no relation at all (מהעובדים → רעיון, חקה → חרא: about 15% of
- * the pairs sampled on 2026-12-11). The headword's root letters must appear
+ * the pairs sampled on 2026-12-10). The headword's root letters must appear
  * in order in the form, at most one missing in a long one; an infinitive
  * (ללכת, לצאת) is compared without its ל and final ת; a one- or two-letter
  * root may not be lost in a much longer form. A pair that fails is not

@@ -15,6 +15,7 @@ import { limitBump } from "@/lib/rate-limit";
 import { IMAGE_MODEL, logAiUsage, TEXT_MODEL } from "@/lib/ai-cost";
 import { planScenes, type Study } from "@/lib/reader-study";
 import { langName, studyKeyOf } from "@/lib/reader-study-server";
+import { applyGold } from "@/lib/reader-gold";
 import { readerSceneImage } from "@/lib/classroom-image";
 import { toWebp } from "@/lib/image-webp";
 
@@ -57,6 +58,8 @@ export async function POST(req: NextRequest) {
   let study: Study | undefined;
   try {
     study = ((await db.collection("readerStudy").doc(key).get()).data() as { study?: Study } | undefined)?.study;
+    // A verified work keeps its checked reading (lib/reader-gold.ts).
+    if (study) study = applyGold(study, sentences, lang);
   } catch { /* handled below */ }
   if (!study?.lines?.length) return NextResponse.json({ error: "study_first" }, { status: 409 });
 

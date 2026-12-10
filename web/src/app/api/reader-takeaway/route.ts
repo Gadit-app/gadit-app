@@ -1,7 +1,7 @@
 /**
  * POST /api/reader-takeaway  — body { sentences: string[], lang } → { takeaway: Takeaway }
  *
- * "What to take from this text" at the end of the Reader (Gadi 2026-12-11): the
+ * "What to take from this text" at the end of the Reader (Gadi 2026-12-10): the
  * message of the studied text, what to understand from it, where it meets the
  * student's own life, and one question back. Built on the checked study
  * (/api/reader-study), in the interface language. Cached per text in readerTakeaway/.
@@ -12,6 +12,7 @@ import { limitBump } from "@/lib/rate-limit";
 import { logAiUsage, TEXT_MODEL } from "@/lib/ai-cost";
 import { takeawayOf, type Study, type Takeaway } from "@/lib/reader-study";
 import { langName, studyKeyOf } from "@/lib/reader-study-server";
+import { applyGold } from "@/lib/reader-gold";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,8 +40,8 @@ export async function POST(req: NextRequest) {
   }
   const key = studyKeyOf(lang, sentences);
   const db = getAdminDb();
-  // _v3: "how can you use this in life?" (2026-12-11), use first.
-  const ref = db.collection("readerTakeaway").doc(`${key}_v3`);
+  // _v4 (2026-12-10): built on the verified reading of a known work as well.
+  const ref = db.collection("readerTakeaway").doc(`${key}_v4`);
   try {
     const t = (await ref.get()).data() as { takeaway?: Takeaway } | undefined;
     if (t?.takeaway?.message) return NextResponse.json({ takeaway: t.takeaway, cached: true });
@@ -49,6 +50,8 @@ export async function POST(req: NextRequest) {
   let study: Study | undefined;
   try {
     study = ((await db.collection("readerStudy").doc(key).get()).data() as { study?: Study } | undefined)?.study;
+    // A verified work keeps its checked reading (lib/reader-gold.ts).
+    if (study) study = applyGold(study, sentences, lang);
   } catch { /* handled below */ }
   if (!study?.lines?.length) return NextResponse.json({ error: "study_first" }, { status: 409 });
 

@@ -68,7 +68,7 @@ function numbered(lines: string[]): string {
 const STYLE = (lang: string) =>
   `Write in ${lang}. Plain words a 13-year-old understands, short sentences, warm and clear like a good teacher. No em dashes or en dashes. Never invent a fact, a name or a source: if you are not sure, leave it out.`;
 
-export async function studyAbout(lines: string[], lang: string, onUsage?: (u: Usage) => void): Promise<StudyAbout> {
+export async function studyAbout(lines: string[], lang: string, onUsage?: (u: Usage) => void, verified?: string): Promise<StudyAbout> {
   const j = await ask(
     [
       {
@@ -78,7 +78,7 @@ export async function studyAbout(lines: string[], lang: string, onUsage?: (u: Us
           `title, author, era: only when you recognize the text with certainty, else "". about: 2 or 3 short sentences that orient a student before reading: what kind of text, what happens or what it asks for, and the one thing to keep in mind while reading (for example, that it retells a Bible story to ask for mercy). literary: true for poetry, a piyyut, a prayer, a story or any text with figurative language. ` +
           STYLE(lang),
       },
-      { role: "user", content: numbered(lines) },
+      { role: "user", content: `${verified ? `A teacher's verified overview of this work (follow it, in ${lang}): ${verified}\n\n` : ""}${numbered(lines)}` },
     ],
     700,
     "reader_study_about",
@@ -126,11 +126,13 @@ const LINE_RULES = (lang: string) =>
 ${STYLE(lang)}
 Return JSON {"lines": [{"n": <line number>, "plain": "", "source": "", "words": [{"w": "", "m": ""}]}]} with one item for each asked line, in order.`;
 
-async function explainChunk(all: string[], about: StudyAbout | null, nums: number[], lang: string, onUsage?: (u: Usage) => void): Promise<StudyLine[]> {
+async function explainChunk(all: string[], about: StudyAbout | null, nums: number[], lang: string, onUsage?: (u: Usage) => void, verified?: Map<number, string>): Promise<StudyLine[]> {
+  // A teacher's verified reading of a line (lib/reader-gold.ts) is followed, in the asked language.
+  const known = nums.filter((n) => verified?.has(n)).map((n) => `[${n + 1}] ${verified?.get(n)}`);
   const j = await ask(
     [
       { role: "system", content: LINE_RULES(lang) },
-      { role: "user", content: `${about ? `What the text is: ${aboutLine(about)}\n\n` : ""}The whole text:\n${numbered(all)}\n\nExplain lines: ${nums.map((n) => n + 1).join(", ")}` },
+      { role: "user", content: `${about ? `What the text is: ${aboutLine(about)}\n\n` : ""}The whole text:\n${numbered(all)}\n\nExplain lines: ${nums.map((n) => n + 1).join(", ")}${known.length ? `\n\nA teacher's verified reading of these lines (in Hebrew). Follow it exactly, meaning, source and word meanings, and write it in ${lang}:\n${known.join("\n")}` : ""}` },
     ],
     3200,
     "reader_study_lines",
@@ -168,7 +170,7 @@ async function checkChunk(all: string[], about: StudyAbout, got: StudyLine[], la
 export type StudyHooks = { about?: (a: StudyAbout, lines: number) => void; lines?: (l: StudyLine[]) => void };
 
 /** The whole study of a text: what it is, every line in context, checked. */
-export async function buildStudy(sentences: string[], lang: string, onUsage?: (u: Usage) => void, hooks?: StudyHooks): Promise<Study> {
+export async function buildStudy(sentences: string[], lang: string, onUsage?: (u: Usage) => void, hooks?: StudyHooks, verified?: { about: string; lines: Map<number, string> } | null): Promise<Study> {
   let total = 0;
   const all: string[] = [];
   for (const s of sentences.slice(0, STUDY_MAX_LINES)) {
@@ -180,17 +182,18 @@ export async function buildStudy(sentences: string[], lang: string, onUsage?: (u
   // The overview and the lines start together (Gadi 2026-12-10: faster first
   // lines); every line already sees the whole text, and the second reader,
   // who waits for the overview, checks each line against it.
-  const aboutP = studyAbout(all, lang, onUsage);
+  const aboutP = studyAbout(all, lang, onUsage, verified?.about);
   const chunks: number[][] = [];
   const asked = all.map((s, i) => ({ s, i })).filter((x) => /\p{L}/u.test(x.s)).map((x) => x.i);
   for (let k = 0; k < asked.length; k += CHUNK) chunks.push(asked.slice(k, k + CHUNK));
   void aboutP.then((a) => hooks?.about?.(a, asked.length)).catch(() => {});
   const done = await Promise.all(
     chunks.map(async (nums) => {
-      const got = await explainChunk(all, null, nums, lang, onUsage).catch(() => [] as StudyLine[]);
+      const got = await explainChunk(all, null, nums, lang, onUsage, verified?.lines).catch(() => [] as StudyLine[]);
       const about = await aboutP;
       const fixes = await checkChunk(all, about, got, lang, onUsage).catch(() => [] as StudyLine[]);
-      const byI = new Map(fixes.map((f) => [f.i, f]));
+      // A verified line keeps its reading; the second reader does not rewrite it.
+      const byI = new Map(fixes.filter((f) => !verified?.lines.has(f.i)).map((f) => [f.i, f]));
       const lines = got.map((l) => byI.get(l.i) ?? l);
       if (lines.length) hooks?.lines?.(lines);
       return { lines, fixed: fixes.map((f) => f.i), checked: got.length > 0 };
@@ -247,7 +250,7 @@ ${notes}` },
  *  checked study, so every line keeps the reading the study settled on. */
 export async function simplifyText(sentences: string[], study: Study, textLang: string, onUsage?: (u: Usage) => void): Promise<{ i: number; simple: string }[]> {
   const asked = study.lines.map((l) => l.i).filter((i) => /\p{L}/u.test(sentences[i] ?? ""));
-  // The note and the meaning of each special word HERE (Gadi 2026-12-11: עֲצֵי עוֹלָה,
+  // The note and the meaning of each special word HERE (Gadi 2026-12-10: עֲצֵי עוֹלָה,
   // the wood for the offering, came back as "hurried to go up with the wood").
   const notes = new Map(study.lines.map((l) => [l.i, l.plain + (l.words.length ? `\n    words here: ${l.words.map((w) => `${w.w} = ${w.m}`).join("; ")}` : "")]));
   const chunks: number[][] = [];
@@ -285,7 +288,7 @@ export async function simplifyText(sentences: string[], study: Study, textLang: 
   return done.flat().sort((a, b) => a.i - b.i);
 }
 
-/** "What to take from this text" (Gadi 2026-12-11: "we study in order to use what we
+/** "What to take from this text" (Gadi 2026-12-10: "we study in order to use what we
  *  learn"): the text's message, what a student should understand from it, where it
  *  meets their own life today, and one question that asks for their own example.
  *  Built on the checked study, in the interface language. */

@@ -100,7 +100,7 @@ const CASES: Case[] = [
       { n: 13, never: [new RegExp(`${B}אד${E}`), /תלולה/] },
       { n: 14, never: [/ערבה/] },
       { n: 20, never: [/שקד/] },
-      // Gadi 2026-12-11: say the name, not "an old father"; the cloud, not "a sign".
+      // Gadi 2026-12-10: say the name, not "an old father"; the cloud, not "a sign".
       { n: 2, must: [ABRAHAM] },
       { n: 13, must: [/ענן|ערפל/], never: [/לעלות/] },
     ],
