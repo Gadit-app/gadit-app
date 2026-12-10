@@ -512,13 +512,13 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
               {takeNow.data.understand.length > 0 && (
                 <div>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.understand}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20 }}>{takeNow.data.understand.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.understand.map((x, n) => <li key={n}>{x}</li>)}</ul>
                 </div>
               )}
               {takeNow.data.life.length > 0 && (
                 <div>
                   <div style={{ fontSize: 13, fontWeight: 800, color: "var(--teal-deep, #0E7490)" }}>{tui.life}</div>
-                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20 }}>{takeNow.data.life.map((x, n) => <li key={n}>{x}</li>)}</ul>
+                  <ul style={{ margin: "2px 0 0", paddingInlineStart: 20, listStyle: "disc", display: "grid", gap: 6 }}>{takeNow.data.life.map((x, n) => <li key={n}>{x}</li>)}</ul>
                 </div>
               )}
               {takeNow.data.ask && (
