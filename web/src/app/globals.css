@@ -12616,9 +12616,10 @@ html[data-theme="dark"] .wordbook .wb-word-sentence-input::placeholder { color: 
 /* The children's bottom bar (Gadi 2026-12-06): five drawn icons with a word under each, fixed
    to the bottom of a phone or tablet, for a child's profile or Kids Mode. "More" opens a sheet
    with the two reading tools, the language and the account, and takes the place of the three
-   lines for these viewers. Nothing on a computer. */
+   lines for these viewers. Nothing on a computer, even zoomed in: a zoomed desktop browser is
+   as narrow as a tablet, so the test is a touch screen, not the width (Gadi 2026-12-10). */
 .wb-kidnav, .wb-kidnav-scrim, .wb-kidnav-sheet, .wordbook .wb-kid-school-tabs { display: none; }
-@media (max-width: 1023px) {
+@media (max-width: 1023px) and (pointer: coarse) {
   body.has-kid-nav { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
   body.has-kid-nav .wordbook .wb-shell-burger { display: none; }
   .wordbook .wb-kidnav {
@@ -12716,7 +12717,7 @@ html[data-theme="dark"] .wordbook .wb-kids-strip { background: #2A3634; border-c
 /* Testers with the children's bottom bar: no round button over the screens; the entry is a row in "More". */
 .wordbook .wb-kidnav-testers { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-top: 8px; padding: 10px 6px 0; border-top: 1px solid var(--rule, #e3e7ea); font-family: var(--wb-he); font-size: 13.5px; }
 .wordbook .wb-kidnav-testers a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
-@media (max-width: 1023px) { body.has-kid-nav .tst-fab { display: none; } }
+@media (max-width: 1023px) and (pointer: coarse) { body.has-kid-nav .tst-fab { display: none; } }
 
 /* A child at the screen sees no page footer and no "Gad v." line (see WbShellBurger). */
 body.is-kid-viewer .wordbook .wb-home-footer, body.is-kid-viewer .wordbook .wb-verb-stamp { display: none; }

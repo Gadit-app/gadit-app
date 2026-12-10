@@ -121,11 +121,12 @@ function gameFrom(addedAtDates: string[], server: ServerRank | null) {
     : {});
 }
 
-/** True on a phone or tablet (the width where the children's bottom bar shows). */
+/** True on a phone or tablet (where the children's bottom bar shows): narrow AND a touch screen,
+ *  so a computer zoomed in keeps its four tiles (Gadi 2026-12-10). Same query as globals.css. */
 function useNarrow(): boolean {
   const [narrow, setNarrow] = useState(false);
   useEffect(() => {
-    const q = window.matchMedia("(max-width: 1023px)");
+    const q = window.matchMedia("(max-width: 1023px) and (pointer: coarse)");
     const on = () => setNarrow(q.matches);
     on();
     q.addEventListener("change", on);
