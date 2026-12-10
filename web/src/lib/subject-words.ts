@@ -82,19 +82,30 @@ const HE_CARDS: Record<SubjectAge, Card[]> = {
     card("homeland-society-and-civics", "מולדת"),
     card("geography", "גאוגרפיה"),
     card("bible", "תנ\"ך"),
+    card("mishna", "משנה"),
     // Gemara for everyone, younger and older (Gadi 2026-11-05)
     card("gemara", "גמרא"),
     card("history", "היסטוריה"),
   ],
+  // Every subject of a high school timetable (Gadi 2026-12-10, Adel's week:
+  // לשון, ספרות, אנגלית, תורה and נביא, משנה, חסידות, אזרחות...). Their
+  // catalog topics already had words; חסידות is new in the catalog.
   older: [
     card("mathematics", "מתמטיקה"),
     card("geometry", "גאומטריה", GEO_ICON),
+    card("hebrew", "לשון"),
+    card("literature", "ספרות"),
+    card("english", "אנגלית"),
     card("chemistry", "כימיה"),
     card("physics", "פיזיקה"),
     card("biology", "ביולוגיה"),
     card("history", "היסטוריה"),
+    card("civics", "אזרחות"),
     card("geography", "גאוגרפיה"),
+    card("bible", "תנ\"ך"),
+    card("mishna", "משנה"),
     card("gemara", "גמרא"),
+    card("chassidut", "חסידות"),
   ],
 };
 /** The geometry topics of mathematics, by their catalog titles. */
