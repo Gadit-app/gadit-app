@@ -107,6 +107,10 @@ export const GAME_BANDS: Record<string, Band[]> = {
   opposites: range("g12", "high"),
   forms: range("g12", "high"),
   riddles: range("g12", "mid"),
+  sounds: range("pre1", "g12"),
+  oddone: range("pre1", "g12"),
+  ladder: range("pre1", "g12"),
+  mysentence: range("g34", "high"),
   // precision, origins and structure
   arrowword: range("g56", "high"),
   twin: range("g56", "high"),

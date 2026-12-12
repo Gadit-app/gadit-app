@@ -21,11 +21,12 @@ export const goalsOnFor = (lang: string) => lang === "he" || lang === "en" || Ar
 export type Goal = { id: string; icon: string; path: string[]; more: string[] };
 
 export const GOALS: Goal[] = [
-  { id: "letters", icon: "letters", path: ["letters", "letterpairs", "vowels", "wheel"], more: ["syllables"] },
+  // Sound games and odd one out (2026-12-13) come before the letters: they need no reading.
+  { id: "letters", icon: "letters", path: ["letters", "letterpairs", "vowels", "wheel"], more: ["sounds", "oddone", "syllables"] },
   // Reading climbs one step at a time (the council, 2026-11-29: syllables were followed straight by a whole story):
   // a vowel sign, a syllable, a letter with its vowel said aloud, one sentence, and only then a short story. The idioms come after the path.
   // Build a sentence and connectives (2026-12-12, from the Mehadedim scan) sit with the sentence games.
-  { id: "reading", icon: "read", path: ["vowels", "syllables", "wheel", "fillblank", "context"], more: ["scramble", "connect", "forms", "lens", "idiom"] },
+  { id: "reading", icon: "read", path: ["vowels", "syllables", "wheel", "fillblank", "context"], more: ["ladder", "scramble", "connect", "forms", "mysentence", "lens", "idiom"] },
   {
     id: "vocab", icon: "notebook", path: ["flashcards", "memory", "quiz"],
     // A goal narrows: the games about similar words and about origins stay under "all games".

@@ -25,7 +25,13 @@ export function noDashes(s: string): string {
     .trim();
 }
 
-export function buildPrompt(langName: string, kids: boolean, lang: string): string {
+/** The comprehension skills a question may be tagged with (2026-12-13, the Mehadedim scan: their reading pages by skill). */
+export const RC_SKILLS = ["detail", "main", "cause", "sequence", "who", "opinion"] as const;
+export type RcSkill = (typeof RC_SKILLS)[number];
+const SKILL_RULE = `
+- Every question also has "skill", the reading skill it checks: "detail" (a fact the text states), "main" (what the text is mainly about, its main idea), "cause" (why something happened, or what it caused), "sequence" (what happened first, next or last), "who" (who or what a word like he, she, it, they or this refers to), "opinion" (whether a sentence states a fact or an opinion; only when the text holds both). Mix the skills: always one "main" question; add "cause", "sequence" or "who" when the text allows; at most two "detail" questions. The rule against opinion questions does not cover an "opinion" skill question: it asks whether a sentence of the text states a fact or an opinion, and its answer is clear from the text.`;
+
+export function buildPrompt(langName: string, kids: boolean, lang: string, skills = false): string {
   const audience = kids
     ? `The reader is a CHILD (about 7 to 11) who read the text alone. Every question, option and explanation uses very simple, short, everyday words a child knows. Short sentences. Nothing scary or grown-up.`
     : `The reader may be an older student or an adult learner. Use clear, plain, short language.`;
@@ -59,19 +65,19 @@ Rules:
 - The questions are answerable ONLY from the text, each with exactly one clearly correct answer. No outside knowledge, no opinions, no trick questions. Ask about the important things in the text, not tiny details. Do not ask about the meaning of the listed words again.
 - Never mention AI, a model, a computer or "the text says" style meta talk inside the options.
 - The name Gadit, if it ever appears, stays in Latin letters.
-- Never use the em dash or en dash characters. Use a comma or a colon instead.${hebrew}
+- Never use the em dash or en dash characters. Use a comma or a colon instead.${skills ? SKILL_RULE : ""}${hebrew}
 - Output ONLY the JSON object. No markdown, no preamble.`;
 }
 
 /** The exact chat-completions body the route sends (model = SMART_MODEL). */
-export function readingCheckRequest(model: string, text: string, lang: string, kids: boolean, words: string[], meanings: Record<string, string> = {}) {
+export function readingCheckRequest(model: string, text: string, lang: string, kids: boolean, words: string[], meanings: Record<string, string> = {}, skills = false) {
   return {
     model,
     temperature: 0.3,
     max_completion_tokens: 3500,
     response_format: { type: "json_object" },
     messages: [
-      { role: "system", content: buildPrompt(LANG_NAME[lang] ?? "English", kids, lang) },
+      { role: "system", content: buildPrompt(LANG_NAME[lang] ?? "English", kids, lang, skills) },
       { role: "user", content: `TEXT:\n<<<\n${text}\n>>>\n\nWORDS: ${JSON.stringify(words)}${Object.keys(meanings).length ? `\n\nMEANINGS HERE: ${JSON.stringify(meanings)}` : ""}` },
     ],
   };

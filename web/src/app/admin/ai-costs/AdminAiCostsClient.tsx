@@ -69,6 +69,7 @@ const FEATURE_LABELS: Record<string, { he: string; en: string; note?: { he: stri
   play_pairs: { he: "משחק זוגות", en: "Pairs game" },
   play_scramble: { he: "בונים משפט (בדיקת סדר)", en: "Build a sentence (order check)" },
   play_riddles: { he: "מי אני? (חידות)", en: "Who am I? (riddles)" },
+  play_my_sentence: { he: "משפט משלי (משוב)", en: "My own sentence (feedback)" },
   passage_words: { he: "מילים מטקסט", en: "Passage words" },
   reading_check: { he: "בדיקת הבנה אחרי קריאה", en: "Reading check" },
   image_classroom: { he: "תמונה (כיתה)", en: "Image (classroom)" },

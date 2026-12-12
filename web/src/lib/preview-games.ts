@@ -11,4 +11,6 @@
 export const WAVE1_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאשר הכל")
 /** Wave 2 (opposites and synonyms, word forms, spelling twins, "who am I?", holidays): waits for its wording sheet. */
 export const WAVE2_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאשר הכל")
+/** Wave 3 (first reading: sound games, odd one out, the reading ladder; my own sentence): waits for its wording sheet. */
+export const WAVE3_OPEN = false;
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

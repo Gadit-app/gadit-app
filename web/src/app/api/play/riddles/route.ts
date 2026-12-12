@@ -15,6 +15,7 @@ import { createHash } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
 import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
+import { takeDaily } from "@/lib/play-limits";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -22,13 +23,17 @@ export const maxDuration = 60;
 
 const LANG_NAME: Record<string, string> = { he: "Hebrew", en: "English" };
 const MAX_ITEMS = 8;
+/** Fresh riddle writes a user may ask for a day (each writes up to MAX_ITEMS riddles; cached ones are free). */
+const DAILY_CAP = 25;
 
 const tokens = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().split(/[^\p{L}]+/u).filter(Boolean);
 /** True when a clue holds the word, alone or with Hebrew prefix letters (הכלב, וכלב, שבכלב). */
 function leaks(clue: string, word: string): boolean {
   const w = tokens(word);
   if (w.length !== 1) return tokens(clue).join(" ").includes(w.join(" "));
-  return tokens(clue).some((t) => t === w[0] || (t.endsWith(w[0]) && /^[והבלמשכ]{1,3}$/.test(t.slice(0, t.length - w[0].length))));
+  // The word itself, with prefix letters (הכלב), or with an ending (כלבים, dogs) when it has 3 letters or more.
+  const stem = (t: string) => t.replace(/^[והבלמשכ]{1,3}(?=.{3,})/, "");
+  return tokens(clue).some((t) => t === w[0] || stem(t) === w[0] || (t.endsWith(w[0]) && /^[והבלמשכ]{1,3}$/.test(t.slice(0, t.length - w[0].length))) || ([...w[0]].length >= 3 && (t.startsWith(w[0]) || stem(t).startsWith(w[0]))));
 }
 const ok = (clues: unknown, word: string): clues is string[] =>
   Array.isArray(clues) && clues.length === 3 && clues.every((c) => typeof c === "string" && c.trim().length > 3 && c.trim().split(/\s+/).length <= 14 && !leaks(c, word));
@@ -38,6 +43,7 @@ export async function POST(req: NextRequest) {
   const idToken = authHeader.toLowerCase().startsWith("bearer ") ? authHeader.slice(7).trim() : null;
   const user = await verifyUserAndGetPlan(idToken);
   if (!user) return NextResponse.json({ error: "login_required" }, { status: 401 });
+  if (user.plan === "basic") return NextResponse.json({ error: "upgrade_required" }, { status: 402 });
 
   let lang = "he";
   let items: Array<{ word: string; meaning: string }> = [];
@@ -67,7 +73,7 @@ export async function POST(req: NextRequest) {
     need.push(it);
   }));
 
-  if (need.length && process.env.OPENAI_API_KEY) {
+  if (need.length && process.env.OPENAI_API_KEY && (await takeDaily(user.userId, "riddles", DAILY_CAP)) === "ok") {
     try {
       const he = lang === "he";
       const res = await fetch("https://api.openai.com/v1/chat/completions", {

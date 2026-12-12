@@ -81,7 +81,12 @@ import { GameConnectives, connectivesCopy } from "@/components/play/GameConnecti
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN } from "@/lib/preview-games";
+import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
+import { GameOddOne, oddOneCopy } from "@/components/play/GameOddOne";
+import { GameLadder, ladderCopy } from "@/components/play/GameLadder";
+import { ladderStages } from "@/lib/play-content/ladder";
+import { GameMySentence, mySentenceCopy, mySentenceWordCount } from "@/components/play/GameMySentence";
 import { nextHoliday } from "@/lib/holidays";
 import { lessonCopy } from "@/components/play/learn/lesson-i18n";
 import { GameLetterWheel, letterWheelCopy } from "@/components/play/GameLetterWheel";
@@ -3577,7 +3582,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3605,7 +3610,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3618,7 +3623,7 @@ const GAME_COVERS = new Set<GameId>([
   "flashcards", "flashdefs", "quiz", "fillblank", "memory", "anagram", "speed",
   "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "truefalse", "context",
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
-  "scramble", "connect", "opposites", "forms", "riddles",
+  "scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
 ]);
 
 /** Games whose cover has a second drawing for children (Gadi 2026-11-12: the
@@ -4109,6 +4114,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     () => gamePool.filter((p) => usableFillBlankExamples(p).length > 0).length,
     [gamePool],
   );
+  // My own sentence needs words with a definition, in one language.
+  const mySentenceCount = useMemo(() => mySentenceWordCount(gamePool), [gamePool]);
   // Who am I? needs words with a definition, in one language.
   const riddleCount = useMemo(() => riddleWordCount(gamePool), [gamePool]);
   // Build a sentence plays one sentence per word, in one language.
@@ -4179,6 +4186,60 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           <rect x="3" y="4" width="11" height="14" rx="3" />
           <path d="M17 9a3 3 0 0 1 0 6" />
           <path d="M19.5 6.5a6.5 6.5 0 0 1 0 11" />
+        </svg>
+      ),
+    },
+    {
+      // Sound games before reading (2026-12-13, the Mehadedim scan, wave 3):
+      // pictures and voice only, for a child who cannot read yet.
+      id: "sounds",
+      title: soundsCopy(lang).title,
+      desc: soundsCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE3_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 10v4h4l5 4V6L8 10H4z" />
+          <path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" />
+        </svg>
+      ),
+    },
+    {
+      // The reading ladder (2026-12-13, the Mehadedim scan, wave 3): words,
+      // sentences and a short story with only the vowels already learned.
+      id: "ladder",
+      title: ladderCopy(lang).title,
+      desc: ladderCopy(lang).desc,
+      enabled: ladderStages().length > 0,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE3_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10" />
+        </svg>
+      ),
+    },
+    {
+      // Odd one out (2026-12-13, wave 3): four pictures, then name the group.
+      id: "oddone",
+      title: oddOneCopy(lang).title,
+      desc: oddOneCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE3_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="7" cy="7" r="3" /><circle cx="17" cy="7" r="3" /><circle cx="7" cy="17" r="3" /><rect x="14" y="14" width="6" height="6" rx="1" />
         </svg>
       ),
     },
@@ -4448,12 +4509,32 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
     {
+      // My own sentence (2026-12-13, the Mehadedim scan, wave 3): a sentence with a
+      // notebook word, and a warm hint on whether it shows the definition.
+      id: "mysentence",
+      title: mySentenceCopy(lang).title,
+      desc: mySentenceCopy(lang).desc,
+      // Each check is a model call: paid plans only.
+      enabled: isPaid && mySentenceCount >= MIN_WORDS_FOR_GAME.mysentence,
+      accent: "indigo",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE3_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 20h4L19 9l-4-4L4 16v4z" /><path d="M13 7l4 4" />
+        </svg>
+      ),
+    },
+    {
       // Who am I? (2026-12-12, the Mehadedim scan, wave 2): first-person riddles
       // written from the notebook's own definitions.
       id: "riddles",
       title: riddlesCopy(lang).title,
       desc: riddlesCopy(lang).desc,
-      enabled: riddleCount >= MIN_WORDS_FOR_GAME.riddles,
+      // Riddles are written by a model call: paid plans only (2026-12-13 night review).
+      enabled: isPaid && riddleCount >= MIN_WORDS_FOR_GAME.riddles,
       accent: "violet",
       category: "notebook",
       kidsFriendly: true,
@@ -4680,6 +4761,14 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
   ];
+  // A game hidden from this player (waiting for approval, or Hebrew only) never opens,
+  // whatever link or path asked for it (2026-12-13 night review).
+  useEffect(() => {
+    if (stage.kind !== "playing") return;
+    const g = games.find((x) => x.id === stage.game);
+    if (g && ((g.preview && !(tester || PREVIEW_LOCAL)) || (g.heOnly && lang !== "he"))) setStage({ kind: "menu" });
+  }, [stage, tester, lang]); // eslint-disable-line react-hooks/exhaustive-deps
+
 
   // Word Duel questions for one game, and "play this against someone" on
   // the results screen of a duel-able game (Gadi 2026-10-11: no chips on
@@ -4781,6 +4870,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       lens: <GameMeaningLens {...curatedProps} />,
       artist: <GameEtymologyArtist {...curatedProps} />,
       syllables: <GameSyllables {...curatedProps} />,
+      sounds: <GameSounds {...curatedProps} />,
+      oddone: <GameOddOne {...curatedProps} />,
+      ladder: <GameLadder {...curatedProps} />,
       wheel: <GameLetterWheel {...curatedProps} />,
       vowels: <GameVowelSteps {...curatedProps} />,
       letters: <GameLetterSounds {...curatedProps} />,
@@ -4827,6 +4919,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "opposites" && <GameRelations band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "forms" && <GameForms band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "riddles" && <GameRiddles {...props} />}
+          {stage.game === "mysentence" && <GameMySentence {...props} />}
           {stage.game === "memory" && <GameMemory {...props} />}
           {stage.game === "wordsearch" && <GameWordSearch {...props} />}
           {stage.game === "crossword" && <GameCrossword {...props} />}

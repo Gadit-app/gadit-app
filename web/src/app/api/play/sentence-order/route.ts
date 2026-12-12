@@ -15,6 +15,7 @@ import { createHash } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
 import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
+import { takeDaily } from "@/lib/play-limits";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -60,7 +61,8 @@ export async function POST(req: NextRequest) {
     if (hit.exists && typeof hit.data()?.ok === "boolean") return NextResponse.json({ ok: hit.data()!.ok });
   } catch { /* fall through to the check */ }
 
-  if (!process.env.OPENAI_API_KEY) return NextResponse.json({ ok: false });
+  // A fresh check costs one call: at most 150 a user a day (2026-12-13 night review). Over it, the written order stands.
+  if (user.plan === "basic" || !process.env.OPENAI_API_KEY || (await takeDaily(user.userId, "sentenceOrder", 150)) !== "ok") return NextResponse.json({ ok: false });
   let ok = false;
   try {
     const res = await fetch("https://api.openai.com/v1/chat/completions", {

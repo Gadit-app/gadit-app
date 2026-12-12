@@ -18,7 +18,7 @@
 import { useMemo, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
-import { shuffle } from "@/lib/play-engine";
+import { dirForLang, shuffle } from "@/lib/play-engine";
 import { PlayHeader, type PlayT } from "../GameQuiz";
 import { GameResult } from "../GameResult";
 import { TTSButton } from "@/components/design/TTSButton";
@@ -72,7 +72,7 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
   // What the child built, when it was right in another order than the workbook's.
   const [builtRight, setBuiltRight] = useState<string | null>(null);
   // Hebrew is built right to left (Gadi's son, 2026-10-17: the sentence came out reversed).
-  const textDir = audioLang.startsWith("he") ? "rtl" : "ltr";
+  const textDir = dirForLang(audioLang.split("-")[0]);
   const [score, setScore] = useState(0);
   const [missed, setMissed] = useState<string[]>([]);
 

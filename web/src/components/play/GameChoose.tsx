@@ -68,7 +68,11 @@ export function GameChoose({ title, prompt, rounds, contentLang, onExit, onRepla
     if (picked !== null) return;
     setPicked(i);
     if (i === r.correct) { sfx.correct(); setScore((s) => s + 1); }
-    else { sfx.wrong(); setMissed((m) => [...m, { word: r.options[r.correct], meaning: r.note }]); }
+    else {
+      sfx.wrong();
+      const right = r.options[r.correct];
+      setMissed((m) => [...m, { word: right, meaning: r.note.startsWith(`${right}:`) ? r.note.slice(right.length + 1).trim() : r.note }]);
+    }
   };
   const next = () => { setIdx((n) => n + 1); setPicked(null); };
 

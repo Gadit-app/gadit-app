@@ -28,6 +28,10 @@ export type GameId =
   | "opposites"  // Opposites and synonyms (הפכים ונרדפות), Hebrew bank by grade band (2026-12-12)
   | "forms"      // Word forms (צורות המילה), Hebrew bank by grade band (2026-12-12)
   | "riddles"    // Who am I? (מי אני?): first-person riddles from the notebook's definitions (2026-12-12)
+  | "sounds"     // Sound games before reading (משחקי צלילים): first sound, last sound, rhyme, syllables (2026-12-13)
+  | "oddone"     // Odd one out (מה לא שייך?), pictures, then name the group (2026-12-13)
+  | "ladder"     // The reading ladder (מדרגות קריאה) by vowel stage (2026-12-13)
+  | "mysentence" // My own sentence (משפט משלי): write a sentence with a notebook word, get a warm hint (2026-12-13)
   | "memory"
   | "anagram"
   | "speed"
@@ -102,6 +106,10 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   opposites: 0, // its own bank
   forms: 0,     // its own bank
   riddles: 4,   // words with a definition, in one language
+  sounds: 0,    // its own bank
+  oddone: 0,    // its own bank
+  ladder: 0,    // its own bank
+  mysentence: 4, // words with a definition, in one language
   memory: 4,
   anagram: 1,
   speed: 4,
@@ -139,6 +147,10 @@ export const SESSION_SIZE: Record<GameId, number> = {
   opposites: 8, // 4 opposites and 4 synonyms
   forms: 8,     // 8 sentences
   riddles: 6,   // 6 riddles
+  sounds: 6,    // 6 rounds of the chosen game
+  oddone: 6,    // 6 rounds
+  ladder: 13,   // 6 words, 4 sentences, a story with 2 questions
+  mysentence: 4, // 4 words
   memory: 4, // 4 pairs = 8 cards
   anagram: 5,
   speed: 999, // continuous until timer

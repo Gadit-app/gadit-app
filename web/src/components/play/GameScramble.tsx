@@ -12,11 +12,13 @@
  * is checked on the server (/api/play/sentence-order) before the child is
  * told it is wrong: Hebrew allows several.
  */
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { shuffle, usableFillBlankExamples, wordLangOf, SESSION_SIZE, type PlayWord } from "@/lib/play-engine";
 import { GameSentenceBuilder } from "./learn/GameSentenceBuilder";
 import type { PlayT } from "./GameQuiz";
+
+const ORDER_LANGS = new Set(["he", "en", "ar", "ru", "es", "pt", "fr", "de", "it", "nl", "pl", "uk", "tr", "cs", "sk", "el", "hu", "da", "af", "id", "vi", "fil", "sw", "zu", "xh", "fa", "hi"]);
 
 /** Tokens of a sentence without its closing punctuation. */
 const tokens = (s: string) => s.trim().replace(/[.!?…]+$/, "").split(/\s+/).filter(Boolean);
@@ -37,6 +39,8 @@ export function scrambleSentences(pool: PlayWord[]): { lang: string; sentences: 
     const options = usableFillBlankExamples(p).filter(fits);
     if (!options.length) continue;
     const code = wordLangOf(p);
+    // Only the languages the order check knows (/api/play/sentence-order).
+    if (!ORDER_LANGS.has(code)) continue;
     const g = groups.get(code) ?? [];
     g.push({ word: p.word, options });
     groups.set(code, g);
@@ -61,6 +65,8 @@ export function GameScramble({ pool, onExit, lang, t }: { pool: PlayWord[]; onEx
   // background, and a new pool mid-game swapped the sentence under the
   // tiles (QA 2026-12-12: round 2 showed one sentence and judged another).
   const [set] = useState(() => scrambleSentences(pool));
+  // Opened by a link on a notebook with no usable sentence: back to the menu, never an empty 0/0.
+  useEffect(() => { if (!set.sentences.length) onExit(); }, [set, onExit]);
   const checkAlt = useCallback(async (sentence: string, built: string) => {
     if (!user) return false;
     try {
