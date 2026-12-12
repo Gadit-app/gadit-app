@@ -25,11 +25,11 @@ export const GOALS: Goal[] = [
   // Reading climbs one step at a time (the council, 2026-11-29: syllables were followed straight by a whole story):
   // a vowel sign, a syllable, a letter with its vowel said aloud, one sentence, and only then a short story. The idioms come after the path.
   // Build a sentence and connectives (2026-12-12, from the Mehadedim scan) sit with the sentence games.
-  { id: "reading", icon: "read", path: ["vowels", "syllables", "wheel", "fillblank", "context"], more: ["scramble", "connect", "lens", "idiom"] },
+  { id: "reading", icon: "read", path: ["vowels", "syllables", "wheel", "fillblank", "context"], more: ["scramble", "connect", "forms", "lens", "idiom"] },
   {
     id: "vocab", icon: "notebook", path: ["flashcards", "memory", "quiz"],
     // A goal narrows: the games about similar words and about origins stay under "all games".
-    more: ["fort", "world", "duel", "truefalse", "speed", "flashdefs"],
+    more: ["riddles", "opposites", "fort", "world", "duel", "truefalse", "speed", "flashdefs"],
   },
   { id: "spelling", icon: "test", path: ["anagram", "build", "wordsearch"], more: ["crossword", "arrowword", "catch", "catch-fair"] },
   // Picking this goal also turns the words to the player's other language (PlayClient), so it is not the vocabulary path again.

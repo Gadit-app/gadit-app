@@ -1,0 +1,109 @@
+/**
+ * POST /api/play/riddles  { lang, items: [{ word, meaning }] }  → { riddles: { [word]: string[] } }
+ *
+ * "Who am I?" (מי אני?, 2026-12-12, the Mehadedim scan, wave 2): a word's
+ * definition turned into three short clues in the first person, from
+ * general to specific, for the child to guess the word. Written from the
+ * definition the child's notebook already holds, so the riddle says nothing
+ * the dictionary did not.
+ *
+ * Checked in code: three clues, each short, and none holding the word or the
+ * word with a prefix letter. Each (lang, word, meaning) is written once and
+ * kept in `riddles`; one call writes all the missing ones of a request.
+ */
+import { createHash } from "node:crypto";
+import { NextRequest, NextResponse } from "next/server";
+import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
+import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+export const maxDuration = 60;
+
+const LANG_NAME: Record<string, string> = { he: "Hebrew", en: "English" };
+const MAX_ITEMS = 8;
+
+const tokens = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().split(/[^\p{L}]+/u).filter(Boolean);
+/** True when a clue holds the word, alone or with Hebrew prefix letters (הכלב, וכלב, שבכלב). */
+function leaks(clue: string, word: string): boolean {
+  const w = tokens(word);
+  if (w.length !== 1) return tokens(clue).join(" ").includes(w.join(" "));
+  return tokens(clue).some((t) => t === w[0] || (t.endsWith(w[0]) && /^[והבלמשכ]{1,3}$/.test(t.slice(0, t.length - w[0].length))));
+}
+const ok = (clues: unknown, word: string): clues is string[] =>
+  Array.isArray(clues) && clues.length === 3 && clues.every((c) => typeof c === "string" && c.trim().length > 3 && c.trim().split(/\s+/).length <= 14 && !leaks(c, word));
+
+export async function POST(req: NextRequest) {
+  const authHeader = req.headers.get("authorization") || "";
+  const idToken = authHeader.toLowerCase().startsWith("bearer ") ? authHeader.slice(7).trim() : null;
+  const user = await verifyUserAndGetPlan(idToken);
+  if (!user) return NextResponse.json({ error: "login_required" }, { status: 401 });
+
+  let lang = "he";
+  let items: Array<{ word: string; meaning: string }> = [];
+  try {
+    const b = (await req.json()) as { lang?: unknown; items?: unknown };
+    if (typeof b.lang === "string" && LANG_NAME[b.lang]) lang = b.lang;
+    if (Array.isArray(b.items)) {
+      items = b.items
+        .map((x) => (x ?? {}) as { word?: unknown; meaning?: unknown })
+        .filter((x) => typeof x.word === "string" && x.word.trim() && typeof x.meaning === "string" && x.meaning.trim())
+        .map((x) => ({ word: String(x.word).trim().slice(0, 60), meaning: String(x.meaning).trim().slice(0, 400) }))
+        .slice(0, MAX_ITEMS);
+    }
+  } catch {
+    return NextResponse.json({ error: "bad_body" }, { status: 400 });
+  }
+  const db = getAdminDb();
+  const keyOf = (w: string, m: string) => `${lang}_${createHash("sha1").update(`${w}\u0001${m}`).digest("hex").slice(0, 20)}`;
+  const riddles: Record<string, string[]> = {};
+  const need: typeof items = [];
+  await Promise.all(items.map(async (it) => {
+    try {
+      const d = await db.collection("riddles").doc(keyOf(it.word, it.meaning)).get();
+      const clues = d.exists ? d.data()?.clues : null;
+      if (ok(clues, it.word)) { riddles[it.word] = clues; return; }
+    } catch { /* write it below */ }
+    need.push(it);
+  }));
+
+  if (need.length && process.env.OPENAI_API_KEY) {
+    try {
+      const he = lang === "he";
+      const res = await fetch("https://api.openai.com/v1/chat/completions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
+        body: JSON.stringify({
+          model: TEXT_MODEL_FAST,
+          temperature: 0.4,
+          max_completion_tokens: 1500,
+          response_format: { type: "json_object" },
+          messages: [
+            {
+              role: "system",
+              content: `You write "Who am I?" riddles for children, in ${LANG_NAME[lang]}. For each numbered word and its definition, write exactly 3 short clues in the FIRST PERSON, spoken by the thing itself, from general to specific, so that the third clue makes the word clear. Use only what the definition says or what every child knows. Never write the word itself or any form of it, and never hint at its letters. Each clue at most 12 simple words.${he ? " Match the grammatical gender of the word in the first person (for a feminine noun: \"אני גדלה\", for a masculine one: \"אני גדל\"). No niqqud." : ""} Reply as JSON: {"1":["...","...","..."]}`,
+            },
+            { role: "user", content: need.map((n, i) => `${i + 1}. ${n.word}: ${n.meaning}`).join("\n") },
+          ],
+        }),
+      });
+      if (res.ok) {
+        const json = await res.json();
+        const u = usageFrom(json);
+        void logAiUsage({ feature: "play_riddles", model: TEXT_MODEL_FAST, tokensIn: u.tokensIn, tokensOut: u.tokensOut, plan: user.plan });
+        let map: Record<string, unknown> = {};
+        try { map = JSON.parse(json.choices?.[0]?.message?.content ?? "{}"); } catch { /* nothing usable */ }
+        await Promise.all(need.map(async (n, i) => {
+          const clues = map[String(i + 1)];
+          if (!ok(clues, n.word)) return;
+          const clean = clues.map((c) => c.trim());
+          riddles[n.word] = clean;
+          try { await db.collection("riddles").doc(keyOf(n.word, n.meaning)).set({ lang, word: n.word, meaning: n.meaning, clues: clean, at: new Date().toISOString() }); } catch { /* ignore */ }
+        }));
+      }
+    } catch (e) {
+      console.error("[play/riddles]", e);
+    }
+  }
+  return NextResponse.json({ riddles });
+}

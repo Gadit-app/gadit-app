@@ -90,6 +90,9 @@ const HE_CARDS: Record<SubjectAge, Card[]> = {
     // Gemara for everyone, younger and older (Gadi 2026-11-05)
     card("gemara", "גמרא"),
     card("history", "היסטוריה"),
+    // A topic per holiday (2026-12-12, the Mehadedim scan: holiday pages in every grade). The games
+    // offer the holiday that is on or near (lib/holidays.ts).
+    card("israeli-holidays-and-festivals", "חגים"),
   ],
   // Every subject of a high school timetable (Gadi 2026-12-10, Adel's week:
   // לשון, ספרות, אנגלית, תורה and נביא, משנה, חסידות, אזרחות...). Their

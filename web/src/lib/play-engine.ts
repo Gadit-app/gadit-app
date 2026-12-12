@@ -25,6 +25,9 @@ export type GameId =
   | "context"    // Context Detective: a short story with 2 or 3 blanks, written for the word set
   | "scramble"   // Build a sentence: an example sentence of a notebook word, its words shuffled (2026-12-12)
   | "connect"    // Connectives (מילות קישור), Hebrew bank by grade band (2026-12-12)
+  | "opposites"  // Opposites and synonyms (הפכים ונרדפות), Hebrew bank by grade band (2026-12-12)
+  | "forms"      // Word forms (צורות המילה), Hebrew bank by grade band (2026-12-12)
+  | "riddles"    // Who am I? (מי אני?): first-person riddles from the notebook's definitions (2026-12-12)
   | "memory"
   | "anagram"
   | "speed"
@@ -96,6 +99,9 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   context: 4,   // words in one language; the stories are written for them
   scramble: 4,  // words with a usable example sentence, in one language
   connect: 0,   // its own bank
+  opposites: 0, // its own bank
+  forms: 0,     // its own bank
+  riddles: 4,   // words with a definition, in one language
   memory: 4,
   anagram: 1,
   speed: 4,
@@ -130,6 +136,9 @@ export const SESSION_SIZE: Record<GameId, number> = {
   context: 3,   // 3 stories, each with 2 or 3 blanks
   scramble: 6,  // 6 sentences, one per word
   connect: 8,   // 8 sentences
+  opposites: 8, // 4 opposites and 4 synonyms
+  forms: 8,     // 8 sentences
+  riddles: 6,   // 6 riddles
   memory: 4, // 4 pairs = 8 cards
   anagram: 5,
   speed: 999, // continuous until timer

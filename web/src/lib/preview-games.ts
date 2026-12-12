@@ -9,4 +9,6 @@
  * Hebrew interface (the copy is Hebrew first).
  */
 export const WAVE1_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאשר הכל")
+/** Wave 2 (opposites and synonyms, word forms, spelling twins, "who am I?", holidays): waits for its wording sheet. */
+export const WAVE2_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאשר הכל")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

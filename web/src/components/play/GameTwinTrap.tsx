@@ -25,6 +25,8 @@ import {
   type TwinTrapRound,
 } from "@/lib/play-content/twin-trap";
 import { QText } from "./QText";
+import { useAuth } from "@/lib/auth-context";
+import { PREVIEW_LOCAL, WAVE2_OPEN } from "@/lib/preview-games";
 import { caseOpt } from "@/lib/play-engine";
 
 type RuntimeRound = {
@@ -37,8 +39,8 @@ type RuntimeRound = {
   explain: string;
 };
 
-function buildRuntimeRounds(uiLang: string, kids: boolean): { rounds: RuntimeRound[]; contentLang: string } {
-  const { rounds: source, contentLang } = pickTwinTrapRounds(SESSION_SIZE.twin, uiLang, kids);
+function buildRuntimeRounds(uiLang: string, kids: boolean, withSpelling: boolean): { rounds: RuntimeRound[]; contentLang: string } {
+  const { rounds: source, contentLang } = pickTwinTrapRounds(SESSION_SIZE.twin, uiLang, kids, withSpelling);
   return {
     contentLang,
     rounds: source.map((r): RuntimeRound => {
@@ -64,7 +66,10 @@ export function GameTwinTrap({
   lang: string;
   t: PlayT;
 }) {
-  const built = useMemo(() => buildRuntimeRounds(lang, readKidsMode()), [lang]);
+  // Hebrew spelling twins join the rounds (2026-12-12, wave 2): testers until its wording is approved.
+  const { tester } = useAuth();
+  const withSpelling = tester || PREVIEW_LOCAL || WAVE2_OPEN;
+  const built = useMemo(() => buildRuntimeRounds(lang, readKidsMode(), withSpelling), [lang, withSpelling]);
   const rounds = built.rounds;
   const contentLang = built.contentLang;
   const contentDir = dirForLang(contentLang);

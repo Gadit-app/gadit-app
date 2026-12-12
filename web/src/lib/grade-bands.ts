@@ -104,6 +104,9 @@ export const GAME_BANDS: Record<string, Band[]> = {
   // sentences (2026-12-12): connectives have a set for every grade from the first
   scramble: range("g12", "high"),
   connect: range("g12", "high"),
+  opposites: range("g12", "high"),
+  forms: range("g12", "high"),
+  riddles: range("g12", "mid"),
   // precision, origins and structure
   arrowword: range("g56", "high"),
   twin: range("g56", "high"),

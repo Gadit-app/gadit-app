@@ -20,14 +20,14 @@ const GAME_TOPIC: Record<string, Topic> = {
   letterpairs: "letters", letters: "letters", vowels: "letters", syllables: "letters", wheel: "letters",
   // a word and its meaning
   world: "meaning", duel: "meaning", flashcards: "meaning", flashdefs: "meaning", memory: "meaning",
-  quiz: "meaning", truefalse: "meaning", speed: "meaning",
+  quiz: "meaning", truefalse: "meaning", speed: "meaning", riddles: "meaning",
   // words in a sentence
-  fillblank: "sentence", context: "sentence", lens: "sentence", idiom: "sentence", scramble: "sentence", connect: "sentence",
+  fillblank: "sentence", context: "sentence", lens: "sentence", idiom: "sentence", scramble: "sentence", connect: "sentence", forms: "sentence",
   // spelling
   catch: "spelling", "catch-fair": "spelling", wordsearch: "spelling", crossword: "spelling",
   arrowword: "spelling", anagram: "spelling",
   // similar words
-  twin: "similar", friends: "similar", shade: "similar",
+  twin: "similar", friends: "similar", shade: "similar", opposites: "similar",
   // where words come from
   root: "origins", build: "origins", passport: "origins", time: "origins", artist: "origins",
 };

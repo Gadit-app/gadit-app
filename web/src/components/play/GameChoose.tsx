@@ -28,6 +28,8 @@ export type ChooseRound = {
   filled: string;
   /** One line on why the right option fits. */
   note: string;
+  /** This round's question, when rounds of one game ask different things. */
+  prompt?: string;
 };
 
 export function GameChoose({ title, prompt, rounds, contentLang, onExit, onReplay, lang, t }: {
@@ -75,7 +77,7 @@ export function GameChoose({ title, prompt, rounds, contentLang, onExit, onRepla
       <style>{CH_CSS}</style>
       <PlayHeader title={title} progress={`${idx + 1}/${rounds.length}`} score={score} onExit={onExit} t={t} />
       <div className="wb-play-question">
-        <div className="wb-play-question-eyebrow">{prompt}</div>
+        <div className="wb-play-question-eyebrow">{r.prompt ?? prompt}</div>
         <div className="wb-play-prompt wb-play-prompt-sentence" lang={contentLang} dir={dir}>
           {parts.map((part, i) => (
             <span key={i}>

@@ -15,6 +15,8 @@
  * (b) risk inconsistent quality, (c) sometimes invent fake pairs.
  */
 
+import spellingTwinsHe from "./spelling-twins-he.json";
+
 export type TwinTrapRound = {
   /** The sentence with `____` where one of the two options goes. */
   sentence: string;
@@ -790,11 +792,34 @@ export function registerTwinTrapRounds(lang: string, rounds: TwinTrapRound[], ki
   if (kids?.length) ROUNDS_BY_LANG_KIDS[lang] = kids;
 }
 
+// ─── Hebrew spelling twins (2026-12-12, the Mehadedim scan: "איפה זה כתוב נכון?") ──
+// Letters that sound alike: ט/ת, א/ע, ק and a word-initial כ, ח and a final ך (ב/ו was dropped: a final ו is read as a vowel).
+// The bank is written by a script and kept only when, in code, exactly one letter differs, the
+// pair sounds alike at that position, the right word is in our Hebrew forms list or dictionary
+// cache and the misspelling in neither; then a blind solve and a judge of the sentence.
+type SpellingTwin = { c: string; m: string; s: string; L: string; set: "kids" | "regular" };
+function spellingRounds(kids: boolean): TwinTrapRound[] {
+  return (spellingTwinsHe as SpellingTwin[])
+    .filter((x) => x.set === (kids ? "kids" : "regular"))
+    .map((x) => ({ sentence: x.s, options: [x.c, x.m], correctIdx: 0, explain: `כותבים ${x.c} באות ${x.L}` }));
+}
+
 export function pickTwinTrapRounds(
   count: number,
   lang: string = "en",
   kids: boolean = false,
+  /** Mix the Hebrew spelling twins in (a third of the rounds), until wave 2 opens only for testers. */
+  withSpelling: boolean = false,
 ): { rounds: TwinTrapRound[]; contentLang: string } {
+  if (withSpelling && lang === "he") {
+    const base = pickTwinTrapRounds(count, lang, kids, false);
+    const spell = spellingRounds(kids).sort(() => Math.random() - 0.5).slice(0, Math.round(count / 3));
+    if (base.contentLang === "he" && spell.length) {
+      const mixed = [...base.rounds.slice(0, count - spell.length), ...spell].sort(() => Math.random() - 0.5);
+      return { rounds: mixed, contentLang: "he" };
+    }
+    return base;
+  }
   if (kids) {
     // A language with its own content but no kids set plays the regular
     // set in its own language, never English (Gadi 2026-10-11: ar, ru).

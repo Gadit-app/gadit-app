@@ -78,7 +78,11 @@ import { DuelHub } from "@/components/play/duel/DuelHub";
 import { GameSyllables, syllablesCopy } from "@/components/play/GameSyllables";
 import { GameScramble, scrambleSentences } from "@/components/play/GameScramble";
 import { GameConnectives, connectivesCopy } from "@/components/play/GameConnectives";
-import { PREVIEW_LOCAL, WAVE1_OPEN } from "@/lib/preview-games";
+import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
+import { GameForms, formsCopy } from "@/components/play/GameForms";
+import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN } from "@/lib/preview-games";
+import { nextHoliday } from "@/lib/holidays";
 import { lessonCopy } from "@/components/play/learn/lesson-i18n";
 import { GameLetterWheel, letterWheelCopy } from "@/components/play/GameLetterWheel";
 import { GameVowelSteps, vowelStepsCopy } from "@/components/play/GameVowelSteps";
@@ -3573,7 +3577,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3601,7 +3605,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3614,7 +3618,7 @@ const GAME_COVERS = new Set<GameId>([
   "flashcards", "flashdefs", "quiz", "fillblank", "memory", "anagram", "speed",
   "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "truefalse", "context",
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
-  "scramble", "connect",
+  "scramble", "connect", "opposites", "forms", "riddles",
 ]);
 
 /** Games whose cover has a second drawing for children (Gadi 2026-11-12: the
@@ -4105,6 +4109,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     () => gamePool.filter((p) => usableFillBlankExamples(p).length > 0).length,
     [gamePool],
   );
+  // Who am I? needs words with a definition, in one language.
+  const riddleCount = useMemo(() => riddleWordCount(gamePool), [gamePool]);
   // Build a sentence plays one sentence per word, in one language.
   const scrambleCount = useMemo(() => scrambleSentences(gamePool).sentences.length, [gamePool]);
   // Context Detective writes its stories in ONE language: the biggest
@@ -4134,8 +4140,10 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
      *  mechanic is understandable to a 6-12 year old. When Kids Mode
      *  is on, the menu shows only these games. */
     kidsFriendly?: boolean;
-    /** Waits for Gadi's approval of its wording: testers only until its switch in lib/preview-games.ts is on. */
+    /** Waits for Gadi's approval of its wording: testers only until its wave's switch in lib/preview-games.ts is on. */
     preview?: boolean;
+    /** Hebrew content and copy only (the Mehadedim-inspired games, 2026-12-12). */
+    heOnly?: boolean;
   }> = [
     {
       // Letter memory (Gadi 2026-11-14, Shani Kosta's idea): print and script
@@ -4372,7 +4380,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       accent: "indigo",
       category: "notebook",
       kidsFriendly: true,
-      preview: true,
+      preview: !WAVE1_OPEN,
+      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="5" width="7" height="5" rx="1.5" />
@@ -4392,12 +4401,68 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       accent: "violet",
       category: "notebook",
       kidsFriendly: true,
-      preview: true,
+      preview: !WAVE1_OPEN,
+      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="2.5" y="8" width="7" height="8" rx="2" />
           <rect x="14.5" y="8" width="7" height="8" rx="2" />
           <path d="M9.5 12h5" />
+        </svg>
+      ),
+    },
+    {
+      // Opposites and synonyms (2026-12-12, the Mehadedim scan, wave 2): a
+      // Hebrew bank by grade band.
+      id: "opposites",
+      title: relationsCopy(lang).title,
+      desc: relationsCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE2_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 8h13l-3-3M20 16H7l3 3" />
+        </svg>
+      ),
+    },
+    {
+      // Word forms (2026-12-12, the Mehadedim scan, wave 2): a Hebrew bank by grade band.
+      id: "forms",
+      title: formsCopy(lang).title,
+      desc: formsCopy(lang).desc,
+      enabled: true,
+      accent: "indigo",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE2_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="6" r="2.5" />
+          <path d="M12 8.5v3M12 11.5l-6 6M12 11.5l6 6M12 11.5v6" />
+        </svg>
+      ),
+    },
+    {
+      // Who am I? (2026-12-12, the Mehadedim scan, wave 2): first-person riddles
+      // written from the notebook's own definitions.
+      id: "riddles",
+      title: riddlesCopy(lang).title,
+      desc: riddlesCopy(lang).desc,
+      enabled: riddleCount >= MIN_WORDS_FOR_GAME.riddles,
+      accent: "violet",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE2_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5M12 17v.01" />
         </svg>
       ),
     },
@@ -4759,6 +4824,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "context" && <GameContextDetective {...props} kids={kidsMode} />}
           {stage.game === "scramble" && <GameScramble {...props} />}
           {stage.game === "connect" && <GameConnectives band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "opposites" && <GameRelations band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "forms" && <GameForms band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "riddles" && <GameRiddles {...props} />}
           {stage.game === "memory" && <GameMemory {...props} />}
           {stage.game === "wordsearch" && <GameWordSearch {...props} />}
           {stage.game === "crossword" && <GameCrossword {...props} />}
@@ -4871,7 +4939,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!g.preview || ((tester || PREVIEW_LOCAL || WAVE1_OPEN) && lang === "he")) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
+            (g) => (!g.heOnly || lang === "he") && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
           const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", "duel"] : [])].filter((x) => !(onTopic && OFF_TOPIC.has(x)));
           const topics = TOPICS.map((id) => ({
@@ -5095,6 +5163,12 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                         </select>
                       </label>
                     )}
+                    {/* Words for the holiday that is on or near (2026-12-12, wave 2): one tap picks its topic. */}
+                    {subjLang === "he" && isPaid && (tester || PREVIEW_LOCAL || WAVE2_OPEN) && (() => {
+                      const hol = nextHoliday(new Date());
+                      if (!hol || topicId === hol.topic) return null;
+                      return <button type="button" className="wb-play-holiday" onClick={() => chooseSource(`topic:${hol.topic}`)}>{`מילים ל${hol.name}`}</button>;
+                    })()}
                     {showLang && !(topicMode && subjLang) && (
                       <label className="wb-play-pick">
                         <span>{gc.language}</span>
@@ -5224,6 +5298,7 @@ html[data-theme] .wordbook .wb-goal-says { color: var(--ink-soft, #5C6B66); }
 .wb-play-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; padding: 10px 16px; border-radius: 14px; background: rgba(15,111,108,.09); }
 .wordbook .wb-play-box-title { font-size: 14.5px; font-weight: 700; color: #0F6F6C; }
 .wordbook .wb-play-box .wb-play-pick { font-size: 14px; }
+.wordbook .wb-play-holiday { font: inherit; font-size: 14px; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 1.5px solid #0a7472; background: transparent; color: #0a7472; cursor: pointer; }
 .wordbook .wb-play-box .wb-play-pick select { font-size: 14px; width: auto; min-width: 0; max-width: min(64vw, 300px); }
 html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
 /* Computer: the title and its choosers in ONE row, the choosers sharing the width evenly, so nothing drops to a second line (Gadi 2026-12-07). */
