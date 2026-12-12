@@ -23,6 +23,8 @@ export type GameId =
   | "truefalse"  // True or false: does this meaning belong to this word?
   | "fillblank"
   | "context"    // Context Detective: a short story with 2 or 3 blanks, written for the word set
+  | "scramble"   // Build a sentence: an example sentence of a notebook word, its words shuffled (2026-12-12)
+  | "connect"    // Connectives (מילות קישור), Hebrew bank by grade band (2026-12-12)
   | "memory"
   | "anagram"
   | "speed"
@@ -92,6 +94,8 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   truefalse: 2,
   fillblank: 4, // and we need examples, checked separately
   context: 4,   // words in one language; the stories are written for them
+  scramble: 4,  // words with a usable example sentence, in one language
+  connect: 0,   // its own bank
   memory: 4,
   anagram: 1,
   speed: 4,
@@ -124,6 +128,8 @@ export const SESSION_SIZE: Record<GameId, number> = {
   truefalse: 10,
   fillblank: 5,
   context: 3,   // 3 stories, each with 2 or 3 blanks
+  scramble: 6,  // 6 sentences, one per word
+  connect: 8,   // 8 sentences
   memory: 4, // 4 pairs = 8 cards
   anagram: 5,
   speed: 999, // continuous until timer

@@ -22,7 +22,7 @@ const GAME_TOPIC: Record<string, Topic> = {
   world: "meaning", duel: "meaning", flashcards: "meaning", flashdefs: "meaning", memory: "meaning",
   quiz: "meaning", truefalse: "meaning", speed: "meaning",
   // words in a sentence
-  fillblank: "sentence", context: "sentence", lens: "sentence", idiom: "sentence",
+  fillblank: "sentence", context: "sentence", lens: "sentence", idiom: "sentence", scramble: "sentence", connect: "sentence",
   // spelling
   catch: "spelling", "catch-fair": "spelling", wordsearch: "spelling", crossword: "spelling",
   arrowword: "spelling", anagram: "spelling",

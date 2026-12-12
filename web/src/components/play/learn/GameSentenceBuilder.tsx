@@ -9,6 +9,11 @@
  * The full stop (or ? / !) is not on a tile, it gave the last word away: it
  * waits at the end of the line. A lesson may list other right word orders
  * (`alt`), since Hebrew allows several (2026-11-12).
+ *
+ * The standalone game (2026-12-12, משפט מבולבל) plays the example sentences
+ * of the child's own words, which list no other orders: `checkAlt` asks the
+ * server whether a different order is also a right sentence before the
+ * child is told it is wrong.
  */
 import { useMemo, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
@@ -42,10 +47,14 @@ function makeRounds(sentences: string[]): Round[] {
   });
 }
 
-export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang }: {
+export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, lang, t, audioLang }: {
   sentences: string[];
   /** Other word orders that are also right, as whole sentences. */
   alt?: string[];
+  /** Asked when the built order is not the written one: is it right too? */
+  checkAlt?: (sentence: string, built: string) => Promise<boolean>;
+  /** The header title, when the game is not the lesson's step. */
+  title?: string;
   onExit: () => void;
   lang: string;
   t: PlayT;
@@ -58,7 +67,7 @@ export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang
   const rounds = useMemo(() => makeRounds(sentences), [sentences, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const [idx, setIdx] = useState(0);
   const [placed, setPlaced] = useState<number[]>([]);
-  const [verdict, setVerdict] = useState<"right" | "wrong" | null>(null);
+  const [verdict, setVerdict] = useState<"right" | "wrong" | "checking" | null>(null);
   const accepted = useMemo(() => new Set((alt ?? []).map(norm)), [alt]);
   // What the child built, when it was right in another order than the workbook's.
   const [builtRight, setBuiltRight] = useState<string | null>(null);
@@ -70,7 +79,7 @@ export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang
   if (idx >= rounds.length) {
     return (
       <GameResult
-        data={{ title: c.buildTitle, score, total: rounds.length, missed: missed.map((m) => ({ word: m, meaning: "" })) }}
+        data={{ title: title ?? c.buildTitle, score, total: rounds.length, missed: missed.map((m) => ({ word: m, meaning: "" })) }}
         onExit={onExit}
         onReplay={() => { setSeed((x) => x + 1); setIdx(0); setPlaced([]); setVerdict(null); setBuiltRight(null); setScore(0); setMissed([]); }}
         lang={lang}
@@ -88,12 +97,17 @@ export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang
     setPlaced(next);
     if (next.length === r.tiles.length) {
       const built = next.map((i) => byId.get(i)).join(" ") + r.end;
+      const settle = (ok: boolean) => {
+        setVerdict(ok ? "right" : "wrong");
+        setBuiltRight(ok ? built : null);
+        setTimeout(() => (ok ? sfx.correct() : sfx.wrong()), 200);
+        if (ok) setScore((s) => s + 1);
+        else setMissed((m) => [...m, r.sentence]);
+      };
       const ok = built === norm(r.sentence) || accepted.has(built);
-      setVerdict(ok ? "right" : "wrong");
-      setBuiltRight(ok ? built : null);
-      setTimeout(() => (ok ? sfx.correct() : sfx.wrong()), 200);
-      if (ok) setScore((s) => s + 1);
-      else setMissed((m) => [...m, r.sentence]);
+      if (ok || !checkAlt) { settle(ok); return; }
+      setVerdict("checking");
+      checkAlt(r.sentence, built).then(settle, () => settle(false));
     }
   };
   const unplace = (pos: number) => {
@@ -102,11 +116,12 @@ export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang
   };
   const next = () => { setIdx((i) => i + 1); setPlaced([]); setVerdict(null); setBuiltRight(null); };
   const shown = builtRight ?? r.sentence;
+  const done = verdict === "right" || verdict === "wrong";
 
   return (
     <div className="wb-play-stage">
       <style>{SB_CSS}</style>
-      <PlayHeader title={c.buildTitle} progress={`${idx + 1}/${rounds.length}`} score={score} onExit={onExit} t={t} />
+      <PlayHeader title={title ?? c.buildTitle} progress={`${idx + 1}/${rounds.length}`} score={score} onExit={onExit} t={t} />
       <div className="wb-play-question">
         <div className="wb-play-question-eyebrow">{c.buildPrompt}</div>
         <div className={`wb-sb-line${verdict ? ` is-${verdict}` : ""}`} dir={textDir} lang={audioLang}>
@@ -124,7 +139,7 @@ export function GameSentenceBuilder({ sentences, alt, onExit, lang, t, audioLang
           ))}
         </div>
       )}
-      {verdict && (
+      {done && (
         <div className="wb-sb-reveal">
           <div className={verdict === "right" ? "wb-sb-right" : "wb-sb-wrong"}>{verdict === "right" ? c.buildRight : c.buildWrong}</div>
           <div className="wb-sb-answer" dir={textDir} lang={audioLang}>
@@ -142,6 +157,9 @@ const SB_CSS = `
 .wb-sb-line { min-height: 64px; margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; padding: 10px; border-radius: 14px; border: 2px dashed var(--wb-border, #D1D5DB); }
 .wb-sb-line.is-right { border-style: solid; border-color: #10B981; }
 .wb-sb-line.is-wrong { border-style: solid; border-color: #F43F5E; }
+.wb-sb-line.is-checking { border-style: solid; border-color: #60A5FA; animation: wb-sb-think 1s ease-in-out infinite alternate; }
+@keyframes wb-sb-think { from { opacity: 1; } to { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .wb-sb-line.is-checking { animation: none; } }
 .wb-sb-hint { color: var(--wb-ink-soft, #6B7280); font-size: 20px; }
 .wb-sb-end { font-size: 24px; font-weight: 800; color: var(--wb-ink, #0f172a); }
 .wb-sb-pool { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }

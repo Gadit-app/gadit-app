@@ -1,0 +1,12 @@
+/**
+ * Games that wait for Gadi's approval of their wording (2026-12-12, wave 1 of
+ * the Mehadedim-inspired games: build a sentence, connectives, printing).
+ * Until then only testers see them; a local test server with
+ * NEXT_PUBLIC_SHOW_PREVIEW=1 shows them to anyone.
+ *
+ * Flip WAVE1_OPEN to true once the wording is approved: the cards, their
+ * /play?game= links and the print button then open to every family on the
+ * Hebrew interface (the copy is Hebrew first).
+ */
+export const WAVE1_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאשר הכל")
+export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

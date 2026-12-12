@@ -37,6 +37,8 @@ const NAMES: Record<string, [string, string]> = {
   flashdefs: ["כרטיסי הגדרות", "Definition cards"],
   truefalse: ["נכון או לא", "True or false"],
   fillblank: ["השלימו את החסר", "Fill the blank"],
+  scramble: ["בונים משפט", "Build a sentence"],
+  connect: ["מילות קישור", "Connecting words"],
   memory: ["זיכרון", "Memory"],
   anagram: ["ערבוב אותיות", "Anagram"],
   speed: ["מרוץ מילים", "Speed round"],

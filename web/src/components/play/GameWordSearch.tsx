@@ -24,6 +24,7 @@ import { PlayHeader, type PlayT } from "./GameQuiz";
 import { QText } from "./QText";
 import { LEVEL_CSS, LevelChip, LevelChooser, usePuzzleLevel, type PuzzleLevel } from "./puzzle-levels";
 import { TTSButton } from "@/components/design/TTSButton";
+import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 
 type Copy = { title: string; desc: string; prompt: string; found: (n: number, of: number) => string; hint: string; done: string; wordsToFind: string };
 const COPY: Record<string, Copy> = {
@@ -97,6 +98,7 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: Play
   // arrive before the last move has rendered.
   const pathRef = useRef<Cell[]>([]);
   const wordLang = puzzle.rtl ? "he" : "en";
+  const printOpen = usePrintOpen(lang);
 
   // Geometry from the first and last cells (the grid has padding and gaps).
   const cellAt = useCallback((x: number, y: number): Cell | null => {
@@ -201,8 +203,37 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: Play
           })}
         </div>
         <button type="button" className="ws-hint" onClick={hint}>💡 {c.hint}</button>
+        {printOpen && (
+          <>
+            <PrintButton lang={lang} />
+            <PrintSheet
+              title={c.title}
+              game="wordsearch"
+              lang={lang}
+              dir={dirForLang(lang)}
+              puzzle={<WsPrint grid={puzzle.grid} words={puzzle.items.map((x) => nq(x.word))} wordLang={wordLang} />}
+              answers={<WsPrint grid={puzzle.grid} words={[]} wordLang={wordLang} on={new Set(puzzle.placed.flatMap((p) => p.cells.map(([r, cc]) => `${r},${cc}`)))} />}
+            />
+          </>
+        )}
       </div>
     </div>
+  );
+}
+
+/** The grid and the words, black on white, for the printed page (answers: the words' cells shaded). */
+function WsPrint({ grid, words, wordLang, on }: { grid: string[][]; words: string[]; wordLang: string; on?: Set<string> }) {
+  return (
+    <>
+      <table className="gp-grid" lang={wordLang}>
+        <tbody>
+          {grid.map((row, r) => (
+            <tr key={r}>{row.map((ch, cc) => <td key={cc} className={on?.has(`${r},${cc}`) ? "is-on" : undefined}>{ch}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+      {words.length > 0 && <div className="gp-words" dir={dirForLang(wordLang)} lang={wordLang}>{words.map((w) => <span key={w}>{w}</span>)}</div>}
+    </>
   );
 }
 

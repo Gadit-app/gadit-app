@@ -18,7 +18,8 @@ import { useAuth } from "@/lib/auth-context";
 import { sfx } from "@/lib/game-sfx";
 import type { PlayWord } from "@/lib/play-engine";
 import { dirForLang } from "@/lib/play-engine";
-import { makeCrossword, type Entry } from "@/lib/puzzles/crossword";
+import { makeCrossword, type Crossword, type Entry } from "@/lib/puzzles/crossword";
+import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
@@ -80,6 +81,7 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const [cursor, setCursor] = useState<string | null>(null);
   const [shake, setShake] = useState<string | null>(null);
   const wordLang = rtl ? "he" : "en";
+  const printOpen = usePrintOpen(lang);
 
   // the first entry starts selected, cursor on its first cell
   useEffect(() => { const e = cw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }, [cw]);
@@ -227,8 +229,66 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
           ))}
           <div className="cw-keyrow"><button type="button" className="cw-key is-hint" onClick={hint}>💡 {c.hint}</button></div>
         </div>
+        {printOpen && ready && cw.entries.length > 0 && (
+          <>
+            <PrintButton lang={lang} />
+            <PrintSheet
+              title={c.title}
+              game="crossword"
+              lang={lang}
+              dir={dirForLang(lang)}
+              puzzle={<CwPrint cw={cw} rtl={rtl} fill={false} across={c.across} down={c.down} clues={cw.entries.map((e) => {
+                const it = puzzle.byWord.get(e.word);
+                return { number: e.number, dir: e.dir, len: e.letters.length, text: it?.clue ? nq(it.clue) : undefined, pic: it?.pic ? pics[it.pic.toLowerCase()] : undefined };
+              })} />}
+              answers={<CwPrint cw={cw} rtl={rtl} fill across={c.across} down={c.down} clues={[]} />}
+            />
+          </>
+        )}
       </div>
     </div>
+  );
+}
+
+type PrintClue = { number: number; dir: "across" | "down"; len: number; text?: string; pic?: string };
+
+/** The crossword black on white for the printed page: numbered squares, then the clues (answers: the letters filled in). */
+function CwPrint({ cw, rtl, fill, clues, across, down }: { cw: Crossword; rtl: boolean; fill: boolean; clues: PrintClue[]; across: string; down: string }) {
+  return (
+    <>
+      <table className="gp-grid gp-cw" style={{ direction: rtl ? "rtl" : "ltr" }}>
+        <tbody>
+          {cw.cells.map((row, r) => (
+            <tr key={r}>
+              {row.map((ch, cc) => {
+                if (ch === null) return <td key={cc} className="is-void" />;
+                const num = cw.entries.find((e) => e.row === r && e.col === cc)?.number;
+                return <td key={cc}>{num && <i>{num}</i>}{fill ? ch : ""}</td>;
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {clues.length > 0 && (
+        <div className="gp-clues">
+          {(["across", "down"] as const).map((d) => {
+            const list = clues.filter((x) => x.dir === d).sort((a, b) => a.number - b.number);
+            if (!list.length) return null;
+            return (
+              <div key={d}>
+                <h2>{d === "across" ? across : down}</h2>
+                <ol className="gp-defs">
+                  {list.map((x) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <li key={x.number}><b>{x.number}.</b> {x.text ?? (x.pic ? <img src={x.pic} alt="" /> : null)} ({x.len})</li>
+                  ))}
+                </ol>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </>
   );
 }
 
