@@ -14,7 +14,7 @@ import { soundBankWords, type SoundWord } from "./sounds";
 /** The name of each group, as the second question offers it. */
 export const GROUP_LABEL: Record<string, string> = {
   animals: "בעלי חיים", food: "אוכל", clothes: "בגדים", transport: "כלי תחבורה", body: "חלקי הגוף",
-  family: "בני משפחה", colors: "צבעים", jobs: "מקצועות", home: "דברים בבית", weather: "מזג אוויר",
+  family: "בני משפחה", colors: "צבעים", jobs: "מקצועות", home: "דברים בבית", weather: "מזג אוויר ועונות",
   nature: "טבע",
 };
 // "School" (teachers, pupils, lessons and pencils) and "play" (a ball, a team, a prize) mix kinds; they stay out
