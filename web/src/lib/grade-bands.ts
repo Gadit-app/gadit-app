@@ -111,6 +111,10 @@ export const GAME_BANDS: Record<string, Band[]> = {
   oddone: range("pre1", "g12"),
   ladder: range("pre1", "g12"),
   mysentence: range("g34", "high"),
+  // dictionary skills and the strong letters (2026-12-13, from the lesson on teaching language skills)
+  abc: range("pre1", "g34"),
+  dagesh: range("g12", "g34"),
+  guide: range("g34", "g56"),
   // precision, origins and structure
   arrowword: range("g56", "high"),
   twin: range("g56", "high"),

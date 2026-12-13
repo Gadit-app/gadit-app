@@ -19,6 +19,7 @@ const GAME_TOPIC: Record<string, Topic> = {
   // letters and vowel signs (Hebrew first readers)
   letterpairs: "letters", letters: "letters", vowels: "letters", syllables: "letters", wheel: "letters",
   sounds: "letters", oddone: "meaning", ladder: "letters", mysentence: "sentence",
+  abc: "letters", dagesh: "letters", guide: "spelling",
   // a word and its meaning
   world: "meaning", duel: "meaning", flashcards: "meaning", flashdefs: "meaning", memory: "meaning",
   quiz: "meaning", truefalse: "meaning", speed: "meaning", riddles: "meaning",

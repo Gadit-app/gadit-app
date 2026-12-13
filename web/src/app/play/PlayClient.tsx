@@ -81,8 +81,11 @@ import { GameConnectives, connectivesCopy } from "@/components/play/GameConnecti
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN } from "@/lib/preview-games";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
+import { GameAbc, abcCopy } from "@/components/play/GameAbc";
+import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
+import { GameDagesh, dageshCopy } from "@/components/play/GameDagesh";
 import { GameOddOne, oddOneCopy } from "@/components/play/GameOddOne";
 import { GameLadder, ladderCopy } from "@/components/play/GameLadder";
 import { ladderStages } from "@/lib/play-content/ladder";
@@ -3582,7 +3585,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3610,7 +3613,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3624,6 +3627,7 @@ const GAME_COVERS = new Set<GameId>([
   "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "truefalse", "context",
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
   "scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
+  "abc", "guide", "dagesh",
 ]);
 
 /** Games whose cover has a second drawing for children (Gadi 2026-11-12: the
@@ -4240,6 +4244,59 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="7" cy="7" r="3" /><circle cx="17" cy="7" r="3" /><circle cx="7" cy="17" r="3" /><rect x="14" y="14" width="6" height="6" rx="1" />
+        </svg>
+      ),
+    },
+    {
+      // Alphabet order (2026-12-13, wave 4, from the lesson on teaching language
+      // skills): after, before and between, then letters put in order both ways.
+      id: "abc",
+      title: abcCopy(lang).title,
+      desc: abcCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE4_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="5" width="7" height="7" rx="2" /><rect x="14" y="12" width="7" height="7" rx="2" /><path d="M10 9h3a2 2 0 0 1 2 2v1" />
+        </svg>
+      ),
+    },
+    {
+      // A strong or a weak letter (2026-12-13, wave 4): בּ or ב, כּ or כ, פּ or פ, by ear.
+      id: "dagesh",
+      title: dageshCopy(lang).title,
+      desc: dageshCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE4_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 6h10a3 3 0 0 1 3 3v9" /><path d="M5 18h15" /><circle cx="11.5" cy="12" r="1.4" fill="currentColor" />
+        </svg>
+      ),
+    },
+    {
+      // Guide words (2026-12-13, wave 4): which word comes first in a dictionary,
+      // and whether a word is on the page between two guide words.
+      id: "guide",
+      title: guideCopy(lang).title,
+      desc: guideCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE4_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z" /><path d="M12 6v13" /><path d="M6 8h3M15 8h3" />
         </svg>
       ),
     },
@@ -4872,6 +4929,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       syllables: <GameSyllables {...curatedProps} />,
       sounds: <GameSounds {...curatedProps} />,
       oddone: <GameOddOne {...curatedProps} />,
+      abc: <GameAbc {...curatedProps} />,
+      guide: <GameGuideWords {...curatedProps} />,
+      dagesh: <GameDagesh {...curatedProps} />,
       ladder: <GameLadder {...curatedProps} />,
       wheel: <GameLetterWheel {...curatedProps} />,
       vowels: <GameVowelSteps {...curatedProps} />,
