@@ -3821,6 +3821,15 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the device
     try { const v = localStorage.getItem("gadit.play.source"); if (v) { setSource(v); setSourceChosen(true); } } catch { /* private mode */ }
   }, []);
+  // A link straight to one topic's words (2026-12-13, the words for the Tnufa test:
+  // /play?topic=<id>). For this visit only: the device keeps its own choice.
+  useEffect(() => {
+    try {
+      const tp = new URLSearchParams(window.location.search).get("topic") ?? "";
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the link
+      if (/^cur-[0-9a-z-]{4,40}$/.test(tp)) { setSource(`topic:${tp}`); setSourceChosen(true); }
+    } catch { /* no link */ }
+  }, []);
   // What was played today, on this device: a tick on the card and on the step of a path
   // (the council, 2026-11-29: the menu showed no sign of progress).
   const [playedToday, setPlayedToday] = useState<string[]>([]);
