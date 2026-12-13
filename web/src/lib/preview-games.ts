@@ -14,5 +14,5 @@ export const WAVE2_OPEN = true; // Gadi approved the wording 2026-12-12 ("מאש
 /** Wave 3 (first reading: sound games, odd one out, the reading ladder; my own sentence): waits for its wording sheet. */
 export const WAVE3_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאשר הכל")
 /** Wave 4 (alphabet order, guide words, a strong or a weak letter; from the lesson on teaching language skills): waits for its wording sheet. */
-export const WAVE4_OPEN = false;
+export const WAVE4_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאשר את הכל")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";
