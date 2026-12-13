@@ -43,7 +43,7 @@ function Bold({ text }: { text: string }) {
 }
 
 export function HelpChat() {
-  const { user, familyRole } = useAuth();
+  const { user, familyRole, classroom } = useAuth();
   const [kidsMode] = useKidsMode();
   const { lang, dir } = useLang();
   const href = useHref();
@@ -177,7 +177,7 @@ export function HelpChat() {
     if (window.innerWidth < 640) setOpen(false);
   };
 
-  if (!cfg || (!user && !demo) || hiddenHere || kid) return null;
+  if (!cfg || (!user && !demo) || hiddenHere || kid || classroom) return null;
   const ui = cfg.ui;
 
   return (

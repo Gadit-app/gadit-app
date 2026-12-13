@@ -36,6 +36,8 @@ import { createPortal } from "react-dom";
 import { TesterButton } from "@/components/TesterButton";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
+import { CLASSROOM_HUB_PATH } from "@/lib/classroom-account";
+import { classroomCopy } from "@/lib/classroom-i18n";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { resolvePartnerArea } from "@/lib/partner-nav";
 import { useLang } from "@/lib/lang-context";
@@ -127,6 +129,7 @@ export type NavKey =
   | "families"
   | "pricing"
   | "plans"
+  | "class"
   | "affiliates";
 
 type NavLink = { key: NavKey; href: string; label: string };
@@ -354,7 +357,7 @@ export function KidSchoolTabs({ active }: { active: "spell" | "subjects" }) {
  *  engines read before any script runs; nothing shows until it is known
  *  who is signed in, so no one sees the wrong nav). */
 function useNavLinks(placeholder = false): NavLink[] {
-  const { user, plan, planReady, loading, familyRole, kidsAccess } = useAuth();
+  const { user, plan, planReady, loading, familyRole, kidsAccess, classroom } = useAuth();
   const [kidsMode] = useKidsMode();
   const { lang } = useLang();
   const href = useHref();
@@ -400,6 +403,18 @@ function useNavLinks(placeholder = false): NavLink[] {
       { key: "read", href: href("/read"), label: READ_NAV[lang] ?? READ_NAV.en },
       { key: "say", href: href("/say"), label: SAY_NAV[lang] ?? SAY_NAV.en },
       { key: "play", href: href("/play"), label: v2(lang, "navPlay") },
+    ];
+  }
+
+  // The school's classroom account (2026-12-13): the class hub first, then
+  // the tools a lesson uses. No notebook, homework or anything to buy.
+  if (classroom) {
+    return [
+      { key: "class", href: href(CLASSROOM_HUB_PATH), label: classroomCopy(lang).menuHub },
+      ...subjects,
+      { key: "read", href: href("/read"), label: READ_NAV[lang] ?? READ_NAV.en },
+      { key: "say", href: href("/say"), label: SAY_NAV[lang] ?? SAY_NAV.en },
+      { key: "play", href: href("/play?present=1"), label: v2(lang, "navPlay") },
     ];
   }
 
@@ -582,7 +597,7 @@ export function WbShellBurger({
   hideKidNav?: boolean;
 }) {
   const links = useNavLinks();
-  const { user, promptLogin, familyRole, tester } = useAuth();
+  const { user, promptLogin, familyRole, tester, classroom } = useAuth();
   const { lang, setLang, dir } = useLang();
   const href = useHref();
   const router = useRouter();
@@ -604,6 +619,8 @@ export function WbShellBurger({
     // Never inside the native iOS app: it IS the installed app (App Review, 2026-11-11).
     setShowInstall(isMobile && !isPwaInstalledOrDone() && !isInAppBrowser() && !isIosApp());
   }, []);
+  // A classroom computer is not installed by a family (2026-12-13).
+  const installOffer = showInstall && !classroom;
   const burgerRef = useRef<HTMLButtonElement | null>(null);
   const menuRef = useRef<HTMLDivElement | null>(null);
   // The children's bottom bar (see useKidNav). It is drawn into this page's own .wordbook
@@ -693,7 +710,7 @@ export function WbShellBurger({
               </LangSearchList>
             </div>
           )}
-          {showInstall && (
+          {installOffer && (
             <>
               <div className="wb-shell-mobile-menu-sep" />
               <button
@@ -709,7 +726,7 @@ export function WbShellBurger({
             </>
           )}
           <div className="wb-shell-mobile-menu-sep" />
-          {user ? (
+          {user && classroom ? null : user ? (
             <Link href={href("/account")} onClick={() => setOpen(false)}>
               {(user.email?.[0] || "G").toUpperCase()} · {user.email ?? "Account"}
             </Link>

@@ -24,6 +24,8 @@ import { NextRequest, NextResponse } from "next/server";
 import crypto from "node:crypto";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
+import { isClassroomUid } from "@/lib/classroom-account";
+import { logClassActivity } from "@/lib/classroom-device";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -130,6 +132,11 @@ export async function POST(req: NextRequest) {
   // Nothing to summarise for a stray word or two — the tap-a-word flow covers that.
   if (text.split(/\s+/).filter(Boolean).length < 6) {
     return NextResponse.json({ error: "too_short" }, { status: 400 });
+  }
+  // A text read in class on the school's classroom account (2026-12-13):
+  // counted once a day per text for the class picked in the hub.
+  if (isClassroomUid(uid) && (await limitBump("classRead", `${uid}_${hashKey(lang, text)}`, 86400)) === 1) {
+    await logClassActivity(uid, "read");
   }
 
   const db = getAdminDb();

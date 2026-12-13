@@ -103,6 +103,8 @@ export async function GET(req: NextRequest) {
       ? new Date(u.metadata.creationTime).getTime()
       : 0;
     if (created < sinceMs) continue;
+    // A school's classroom account (2026-12-13) is ours, not a signup.
+    if (u.uid.startsWith("class-")) continue;
 
     const d = userDocs.get(u.uid) ?? {};
     const plan = (d.plan as Plan) || "basic";

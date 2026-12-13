@@ -19,6 +19,7 @@ import { playUpgradeDue, buildPlayUpgrade } from "@/lib/email-drip/play-upgrade"
 import { loginReminderDue, buildLoginReminder } from "@/lib/email-drip/login-reminder";
 import { SCHOOL_DRIP, SCHOOL_SERIES_LIVE, SCHOOL_SERIES_FROM, schoolDripLang, buildSchoolMail } from "@/lib/email-drip/school-drip";
 import { isInternalEmail } from "@/lib/internal-accounts";
+import { isClassroomUid } from "@/lib/classroom-account";
 import { seriesGateSkips } from "@/lib/email-drip/series-gates";
 import { announcedOnIlDay } from "@/lib/email-drip/announce-send";
 
@@ -150,6 +151,8 @@ export async function GET(req: NextRequest) {
     const email = u.email;
     if (!email) continue;
     const d = userDocs.get(u.uid) ?? {};
+    // A school's classroom account (2026-12-13) gets no mail of any kind.
+    if (isClassroomUid(u.uid) || d.role === "classroom") continue;
     // One email per person per day: set when the billing reminder below went out.
     let mailedToday = false;
 

@@ -3678,8 +3678,26 @@ function usePickedBand(): [Band | null, (b: Band | null) => void] {
 }
 
 export function PlayPage({ openingLesson = false, openingGame = false }: { openingLesson?: boolean; openingGame?: boolean } = {}) {
-  const { user, plan, planReady, loading, promptLogin, familyRole, kidsAccess, tester, memberBand } = useAuth();
+  const { user, plan, planReady, loading, promptLogin, familyRole, kidsAccess, tester, memberBand, classroom } = useAuth();
   const isKidPlayer = familyRole === "kid";
+  // Projector mode (2026-12-13): /play?present=1, kept for this visit, and
+  // always on the school's classroom account. Larger type and tap targets
+  // for the class screen, nothing personal (globals.css, data-play-present).
+  // The games themselves are unchanged.
+  const [present, setPresent] = useState(false);
+  useEffect(() => {
+    let on = classroom;
+    try {
+      const q = new URLSearchParams(window.location.search).get("present");
+      if (q === "1") sessionStorage.setItem("gadit.play.present", "1");
+      else if (q === "0") sessionStorage.removeItem("gadit.play.present");
+      on = on || sessionStorage.getItem("gadit.play.present") === "1";
+    } catch { /* private mode */ }
+    setPresent(on);
+    const el = document.documentElement;
+    if (on) el.setAttribute("data-play-present", "1");
+    return () => el.removeAttribute("data-play-present");
+  }, [classroom]);
   const [pickedBand, setPickedBand] = usePickedBand();
   // The topic tab that is open; kept for this visit so coming back from a game lands on it.
   const [topic, setTopic] = useState("");
@@ -5405,7 +5423,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                     </label>
                   )}
                   {/* Invent your learning game (Gadi 2026-11-12): subscribers tell us a game idea. A small chip, not a banner (Gadi 2026-11-26). */}
-                  {isPaid && planReady ? <GameIdea lang={lang} dir={dir} compact /> : null}
+                  {isPaid && planReady && !present ? <GameIdea lang={lang} dir={dir} compact /> : null}
                 </div>
               </>
             )}
@@ -5421,7 +5439,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             })}
           </div>
           {/* Invent your learning game: at the foot of the page, out of the way of the choices (Gadi 2026-11-29). */}
-          {goalsOn && isPaid && planReady ? <div className="wb-play-idea-foot"><GameIdea lang={lang} dir={dir} compact /></div> : null}
+          {goalsOn && isPaid && planReady && !present ? <div className="wb-play-idea-foot"><GameIdea lang={lang} dir={dir} compact /></div> : null}
           </>;
         })()}
       </main>

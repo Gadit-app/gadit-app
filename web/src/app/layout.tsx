@@ -25,6 +25,7 @@ import { GuideOverlay } from "@/components/GuideOverlay";
 import { HelpChat } from "@/components/HelpChat";
 import { BrandMark } from "@/components/BrandMark";
 import { KidRouteGuard } from "@/components/KidRouteGuard";
+import { ClassroomGuard } from "@/components/classroom/ClassroomGuard";
 import { TwaInit } from "@/components/TwaInit";
 import { NativeAppBridge } from "@/components/NativeAppBridge";
 import { SessionBridge } from "@/components/SessionBridge";
@@ -501,6 +502,8 @@ export default async function RootLayout({
                   inside AuthProvider + LangProvider (not next to
                   RefCapture, which is provider-free). */}
               <KidRouteGuard />
+              {/* The school's classroom account (2026-12-13): device check, notice, no family pages. */}
+              <ClassroomGuard />
               <TwaInit />
               {/* iOS App Store app: auth state + Expo push token bridge (no-op elsewhere). */}
               <NativeAppBridge />

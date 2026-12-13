@@ -53,6 +53,11 @@ async function sendNow(key: string, msg: MailMsg): Promise<MailResult> {
 export async function sendMail(msg: MailMsg): Promise<MailResult> {
   const key = process.env.RESEND_API_KEY;
   if (!key) return { data: null, error: { message: "RESEND_API_KEY not configured" } };
+  // A school's classroom account (classroom+<schoolId>@gadit.app, 2026-12-13)
+  // never gets mail: it is a computer in a classroom, not a person.
+  const to = (Array.isArray(msg.to) ? msg.to : [msg.to]).filter((a) => !/^classroom\+[^@]*@gadit\.app$/i.test(String(a).trim()));
+  if (!to.length) return { data: null, error: { message: "classroom_account" } };
+  if (to.length !== (Array.isArray(msg.to) ? msg.to.length : 1)) msg = { ...msg, to };
   if (msg.scheduled && isShabbatIL()) {
     try {
       const ref = await getAdminDb().collection("deferredEmails").add({

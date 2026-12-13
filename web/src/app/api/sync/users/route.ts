@@ -88,6 +88,8 @@ export async function GET(req: NextRequest) {
 
   const rows: Row[] = [];
   for (const u of authUsers) {
+    // A school's classroom account (2026-12-13) is a computer, not a person.
+    if (u.uid.startsWith("class-")) continue;
     const d = docs.get(u.uid) ?? {};
     const email = u.email ?? (typeof d.email === "string" ? (d.email as string) : null);
     if (!email) continue; // no email = useless for cross-referencing

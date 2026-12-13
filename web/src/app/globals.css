@@ -11674,6 +11674,27 @@ html[data-play="1"] .gd-buy { display: none !important; }
    upgrade wall inside the Android and iOS apps, lib/play-copy.ts). */
 html:not([data-play="1"]) .gd-play-only { display: none !important; }
 
+/* The school's classroom account (2026-12-13): ClassroomGuard stamps
+   data-classroom="1" on <html>. Nothing on its screens is for sale, so every
+   buying surface (.gd-buy: pricing links, upgrade and trial CTAs) is hidden,
+   as inside the Play app. */
+html[data-classroom="1"] .gd-buy { display: none !important; }
+
+/* Games on the classroom projector (/play?present=1, 2026-12-13): larger
+   type and tap targets on a wide screen, and nothing personal (the idea chip,
+   the footer, share and account buttons). The games themselves are unchanged. */
+@media (min-width: 900px) {
+  html[data-play-present="1"] .wb-play-page .wb-play-main,
+  html[data-play-present="1"] .wb-play-page .wst,
+  html[data-play-present="1"] .wb-play-page > .wb-play-stage,
+  html[data-play-present="1"] .wb-play-page .wb-play-stage-wrap { zoom: 1.3; }
+}
+html[data-play-present="1"] .wb-play-page .wb-home-footer,
+html[data-play-present="1"] .wb-play-page .wb-play-idea-foot,
+html[data-play-present="1"] .wb-play-page .wb-shell-actions .wb-shell-share,
+html[data-play-present="1"] .wb-play-page .wb-shell-mobile-identity .wb-shell-share,
+html[data-play-present="1"] .wb-play-result-duel { display: none !important; }
+
 /* Narrow phones (360 to 430px): the signed-out topbar (wordmark + sign-in
    icon + Start pill + Kids toggle + burger + language chip) needs ~440px in
    Spanish/French/German, so the Start pill spilled over the Kids toggle

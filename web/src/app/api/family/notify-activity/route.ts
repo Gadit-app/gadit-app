@@ -3,6 +3,8 @@ import { getAdminAuth } from "@/lib/firebase-admin";
 import { kidOf, recordKidActivity } from "@/lib/kid-activity";
 import { practiceDayFrom, recordPracticeDay } from "@/lib/practice-days";
 import { recordPractice } from "@/lib/rank-points";
+import { isClassroomUid } from "@/lib/classroom-account";
+import { logClassActivity } from "@/lib/classroom-device";
 
 /**
  * Called by the client when a CHILD finishes a learning ACTIVITY that isn't a
@@ -43,6 +45,14 @@ export async function POST(req: NextRequest) {
     if (!kind) return NextResponse.json({ ok: true, skipped: "bad_kind" });
     const score = typeof body?.score === "number" ? Math.max(0, Math.floor(body.score)) : undefined;
     const total = typeof body?.total === "number" ? Math.max(0, Math.floor(body.total)) : undefined;
+
+    // A school's classroom account (2026-12-13): a finished game goes to the
+    // school, by class (a text read is counted when it opens, in
+    // /api/passage-words). No streak, rank or family feed.
+    if (isClassroomUid(uid)) {
+      if (kind === "game" || kind === "lesson" || kind === "pick" || kind === "spell") await logClassActivity(uid, "game", total ?? 0);
+      return NextResponse.json({ ok: true, skipped: "classroom" });
+    }
 
     // A practice day for the streak and a completed practice for the rank,
     // for anyone signed in.

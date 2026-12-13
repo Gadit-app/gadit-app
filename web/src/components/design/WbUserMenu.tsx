@@ -37,6 +37,8 @@ import { TopRankBadge } from "./KidsGameHeader";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { WordiesChip } from "@/components/WordiesChip";
 import { resolvePartnerArea } from "@/lib/partner-nav";
+import { CLASSROOM_HUB_PATH, isClassroomUid } from "@/lib/classroom-account";
+import { classroomCopy } from "@/lib/classroom-i18n";
 
 // Per-uid cache of "is this user a registered partner", so the menu doesn't
 // refetch /api/partner/me on every page (it mounts in the topbar everywhere).
@@ -170,7 +172,7 @@ import { FamilyProfileSwitcher, prefetchSwitchMembers } from "./FamilyProfileSwi
 const COACH_LINK: Record<string, string> = {"en": "My students", "he": "התלמידים שלי", "ar": "طلابي", "ru": "Мои ученики", "es": "Mis alumnos", "pt": "Meus alunos", "fr": "Mes élèves", "de": "Meine Schüler", "cs": "Moji žáci", "sk": "Moji žiaci", "it": "I miei studenti", "ja": "私の生徒", "hi": "मेरे छात्र", "am": "የእኔ ተማሪዎች", "uk": "Мої учні", "tr": "Öğrencilerim", "pl": "Moi uczniowie", "fa": "شاگردان من", "id": "Murid saya", "nl": "Mijn leerlingen", "el": "Οι μαθητές μου", "zu": "Abafundi bami", "xh": "Abafundi bam", "nso": "Baithuti ba ka", "tn": "Baithuti ba me", "st": "Baithuti ba ka", "ts": "Vadyondzi va mina", "ss": "Bafundzi bami", "ve": "Vhagudi vhanga", "nr": "Abafundi bami", "vi": "Học sinh của tôi", "fil": "Aking mga estudyante", "af": "My leerders", "sw": "Wanafunzi wangu", "zh-CN": "我的学生", "zh-TW": "我的學生", "ko": "내 학생", "th": "นักเรียนของฉัน", "bn": "আমার শিক্ষার্থীরা", "da": "Mine elever", "hu": "Tanítványaim"};
 
 export function WbUserMenu() {
-  const { user, plan, planReady, familyId, schoolId, familyRole, avatarId, avatarPhotoUrl, memberName, logout, isIndividual } = useAuth();
+  const { user, plan, planReady, familyId, schoolId, familyRole, avatarId, avatarPhotoUrl, memberName, logout, isIndividual, classroom } = useAuth();
   const { lang, dir } = useLang();
   const [theme, setTheme] = useTheme();
   const router = useRouter();
@@ -181,7 +183,7 @@ export function WbUserMenu() {
   // menu. Checked once per visit, the first time the menu opens.
   const [coachN, setCoachN] = useState<number>(() => { try { return Number(sessionStorage.getItem("gadit-coach-n") ?? "0") || 0; } catch { return 0; } });
   useEffect(() => {
-    if (!open || !user || familyRole === "kid") return;
+    if (!open || !user || familyRole === "kid" || classroom) return;
     try { if (sessionStorage.getItem("gadit-coach-n") !== null) return; } catch { /* check */ }
     void (async () => {
       try {
@@ -191,14 +193,14 @@ export function WbUserMenu() {
         try { sessionStorage.setItem("gadit-coach-n", String(n)); } catch { /* this visit */ }
       } catch { /* no link */ }
     })();
-  }, [open, user, familyRole]);
+  }, [open, user, familyRole, classroom]);
 
   // An expert with an open content review (Gemara pilot, Gadi 2026-10-20)
   // sees "Content review" in the menu, so the review is one tap away from
   // their own account. Checked once per visit, the first time the menu opens.
   const [reviewOpen, setReviewOpen] = useState<boolean>(() => { try { return sessionStorage.getItem("gadit-review-open") === "1"; } catch { return false; } });
   useEffect(() => {
-    if (!open || !user || familyRole === "kid") return;
+    if (!open || !user || familyRole === "kid" || classroom) return;
     try { if (sessionStorage.getItem("gadit-review-open") !== null) return; } catch { /* check */ }
     void (async () => {
       try {
@@ -208,7 +210,7 @@ export function WbUserMenu() {
         try { sessionStorage.setItem("gadit-review-open", ok ? "1" : "0"); } catch { /* this visit */ }
       } catch { /* no link */ }
     })();
-  }, [open, user, familyRole]);
+  }, [open, user, familyRole, classroom]);
 
   // Warm the family-switcher cache as soon as we know there's a family, so the
   // menu opens with the members already in place instead of popping them in.
@@ -222,7 +224,8 @@ export function WbUserMenu() {
   // "Partner area" entry instead (Gadi 2026-08-27).
   const [isPartner, setIsPartner] = useState<boolean>(() => (user ? partnerStatusCache.get(user.uid) ?? false : false));
   useEffect(() => {
-    if (!user) { setIsPartner(false); return; }
+    // The classroom account is never a partner (2026-12-13): no call at all.
+    if (!user || isClassroomUid(user.uid)) { setIsPartner(false); return; }
     const cached = partnerStatusCache.get(user.uid);
     if (cached !== undefined) { setIsPartner(cached); return; } // known — no refetch on every page
     let cancelled = false;
@@ -309,6 +312,12 @@ export function WbUserMenu() {
   const sideOffset: React.CSSProperties = alignStart
     ? { insetInlineStart: 0 }
     : { insetInlineEnd: 0 };
+
+  // The school's classroom account (2026-12-13): the class hub and signing
+  // out, nothing about plans, family, partners or the account.
+  if (classroom) {
+    return <ClassroomUserMenu open={open} wrapRef={wrapRef} toggleOpen={toggleOpen} sideOffset={sideOffset} onSignOut={onSignOut} close={() => setOpen(false)} signOutLabel={c.signOut} openLabel={c.openMenu} />;
+  }
 
   const tier = tierStyle(plan, { familyId, schoolId, individual: isIndividual });
 
@@ -694,6 +703,49 @@ export function WbUserMenu() {
           >
             {c.signOut}
           </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** The menu of a classroom computer (2026-12-13): "בכיתה" and sign out. */
+function ClassroomUserMenu({ open, wrapRef, toggleOpen, sideOffset, onSignOut, close, signOutLabel, openLabel }: {
+  open: boolean;
+  wrapRef: React.RefObject<HTMLDivElement | null>;
+  toggleOpen: () => void;
+  sideOffset: React.CSSProperties;
+  onSignOut: () => void;
+  close: () => void;
+  signOutLabel: string;
+  openLabel: string;
+}) {
+  const { lang, dir } = useLang();
+  const href = useHref();
+  const cc = classroomCopy(lang);
+  const item: React.CSSProperties = {
+    display: "block", width: "100%", textAlign: dir === "rtl" ? "right" : "left", padding: "10px 12px", borderRadius: 8,
+    background: "transparent", border: "none", cursor: "pointer", color: "var(--ink, #111827)", fontSize: 14, fontWeight: 500,
+    fontFamily: "inherit", textDecoration: "none",
+  };
+  return (
+    <div ref={wrapRef} style={{ position: "relative", display: "inline-flex", alignItems: "center", gap: 8 }}>
+      <Link href={href(CLASSROOM_HUB_PATH)} className="wb-tier-chip" style={{ padding: "4px 10px", borderRadius: 999, background: "#E0F6F4", color: "#0E7490", fontSize: 12, fontWeight: 700, textDecoration: "none", whiteSpace: "nowrap" }}>
+        {cc.menuHub}
+      </Link>
+      <button type="button" className="wb-avatar" aria-label={openLabel} aria-haspopup="menu" aria-expanded={open} onClick={toggleOpen} style={{ border: "none", padding: 0, cursor: "pointer" }}>
+        <span aria-hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>
+        </span>
+      </button>
+      {open && (
+        <div role="menu" style={{
+          position: "absolute", insetBlockStart: "calc(100% + 8px)", ...sideOffset, minWidth: 180,
+          background: "var(--surface, #FFFFFF)", color: "var(--ink, #111827)", border: "1px solid var(--hairline, #E5E7EB)",
+          borderRadius: 12, boxShadow: "0 12px 32px rgba(13, 22, 38, 0.10), 0 2px 6px rgba(13, 22, 38, 0.06)", padding: 6, zIndex: 100, direction: dir,
+        }}>
+          <Link role="menuitem" href={href(CLASSROOM_HUB_PATH)} onClick={close} style={item}>{cc.menuHub}</Link>
+          <button role="menuitem" type="button" onClick={onSignOut} style={item}>{signOutLabel}</button>
         </div>
       )}
     </div>

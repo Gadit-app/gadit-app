@@ -6,6 +6,8 @@ import { FieldValue } from "firebase-admin/firestore";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { verifiedSchoolId } from "@/lib/school-identity";
 import { gemaraCatalogClosed } from "@/lib/gemara-catalog-gate";
+import { isClassroomUid } from "@/lib/classroom-account";
+import { logClassActivity } from "@/lib/classroom-device";
 
 /**
  * POST /api/schools/projection  { kind, setId, word, subject, title, grade }
@@ -79,5 +81,8 @@ export async function POST(req: NextRequest) {
     const cur = ((await school.get()).data()?.checklist ?? {}) as Record<string, unknown>;
     if (!cur.activity) await school.set({ checklist: { activity: new Date(now).toISOString() } }, { merge: true });
   }
+  // On the classroom account, the class picked in the hub gets it too
+  // (a projected word, or a class quiz or game).
+  if (isClassroomUid(uid)) await logClassActivity(uid, kind === "word" ? "word" : "game", kind === "word" ? 1 : 0);
   return NextResponse.json({ ok: true });
 }

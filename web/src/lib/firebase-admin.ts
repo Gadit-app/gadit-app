@@ -2,6 +2,7 @@ import { initializeApp, getApps, cert, App } from "firebase-admin/app";
 import { getFirestore } from "firebase-admin/firestore";
 import { getAuth, type Auth } from "firebase-admin/auth";
 import { getStorage } from "firebase-admin/storage";
+import { isClassroomUid } from "./classroom-account";
 
 let adminApp: App | null = null;
 
@@ -98,6 +99,14 @@ export function getAdminAuth(): Auth {
         return async (idToken: string, checkRevoked?: boolean) => {
           const decoded = await target.verifyIdToken(idToken, checkRevoked);
           if (!(await coachSessionLive(decoded))) throw new Error(COACH_SESSION_ENDED);
+          // A school's classroom account (2026-12-13) works only from a
+          // computer the principal approved, inside the school hours when
+          // they are on (lib/classroom-device.ts). Ordinary tokens skip this:
+          // the test is on the uid, with no read.
+          if (isClassroomUid(decoded.uid)) {
+            const { assertClassroomRequest } = await import("./classroom-device");
+            await assertClassroomRequest(decoded.uid);
+          }
           return decoded;
         };
       }
@@ -138,7 +147,10 @@ export async function verifyUserAndGetPlan(idToken: string | undefined | null): 
     const plan = (userDoc.data()?.plan as UserPlan) || "basic";
     return { userId, plan, impersonating: decoded.adminImpersonation === true };
   } catch (e) {
-    console.error("verifyUserAndGetPlan failed:", e);
+    // A classroom computer that is not approved (or outside the school hours)
+    // is an expected refusal, not a failure worth a log line.
+    const m = (e as Error)?.message;
+    if (m !== "classroom_device" && m !== "classroom_hours") console.error("verifyUserAndGetPlan failed:", e);
     return null;
   }
 }

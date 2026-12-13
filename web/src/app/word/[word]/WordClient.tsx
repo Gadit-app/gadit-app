@@ -41,7 +41,7 @@ import { WbShellNav, WbShellBurger } from "@/components/design/WbShellChrome";
 import { StartFreeCTA } from "@/components/StartFreeCTA";
 import { GadVerbStamp } from "@/components/GadVerbStamp";
 import { WbUserMenu } from "@/components/design/WbUserMenu";
-import { getWordSet, classroomDef, registerWordSet, isCurriculumSetId, isGemaraSet, setItems, type WordSet, type SetExtras } from "@/lib/word-sets";
+import { getWordSet, classroomDef, registerWordSet, isCurriculumSetId, isGemaraSet, setItems, sameSetWord, type WordSet, type SetExtras } from "@/lib/word-sets";
 import { isBandSetId } from "@/lib/band-sets";
 import { isPilotTopicId } from "@/lib/pilot-topics";
 import { isSchoolSetId } from "@/lib/school-set-ids";
@@ -976,6 +976,9 @@ export function WordClient({
   // show a prev/next stepper (and arrow-key paging) that keeps present +
   // set params so the whole lesson stays clean on the projector.
   const setId = searchParams?.get("set")?.trim() || "";
+  // The hub's class quiz / class game tiles open the stage on that activity.
+  const actParam = searchParams?.get("act");
+  const stageAct = actParam === "quiz" || actParam === "game" ? actParam : undefined;
   // Curriculum sets (cur-...) are generated server side; fetch and register
   // them once so getWordSet / classroomDef see them (Gadi 2026-10-03).
   const [, setCurLoaded] = useState(0);
@@ -1018,7 +1021,8 @@ export function WordClient({
       const r = JSON.parse(sessionStorage.getItem("gadit-sets-return") || "null") as { setId?: string; url?: string } | null;
       // Step back when the unit list is the previous page (Back then keeps
       // going back instead of reopening the projector).
-      if (r?.url && r.setId === setId && r.url.includes("/sets")) return goBackOr(router, r.url);
+      // The "בכיתה" hub (2026-12-13) is a unit list too.
+      if (r?.url && r.setId === setId && (r.url.includes("/sets") || /\/class(\?|$)/.test(r.url))) return goBackOr(router, r.url);
     } catch { /* storage blocked */ }
     if (setId && openedPresent) return goBackOr(router, href("/sets"));
     setPresent(false);
@@ -2654,6 +2658,8 @@ export function WordClient({
             onExit={exitPresent}
             onSearch={(q) => router.push(href(`/word/${encodeURIComponent(q)}?present=1`))}
             progress={classProgress}
+            startPanel={stageAct}
+            setWord={items ? undefined : wordSet.words.find((w) => sameSetWord(w, initialWord))}
           />
         ) : classroomMode && isCurriculumSetId(setId) && !wordSet && curFailed !== setId ? (
           // The projector waits for its unit, so the class never sees the

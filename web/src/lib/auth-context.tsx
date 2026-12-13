@@ -35,6 +35,7 @@ import { isBlockedSignupEmail } from "@/lib/signup-guard";
 import { nativeAuthAvailable, requestNativeAuth, type NativeAuthProvider } from "@/lib/native-auth";
 import { isIosApp } from "@/lib/native-app";
 import { installSessionBlackbox, blackboxOnAuth, noteSignOutReason } from "@/lib/session-blackbox";
+import { isClassroomUid } from "@/lib/classroom-account";
 
 function getFirebaseAuth() {
   const firebaseConfig = {
@@ -132,6 +133,9 @@ interface AuthContextType {
   kidsAccess: boolean;
   /** On the Individual plan (Gadi 2026-10-06), shown as "Individual". */
   isIndividual: boolean;
+  /** The school's classroom account on an approved computer (uid "class-...",
+   *  2026-12-13): the school's Gadit without anything family or commercial. */
+  classroom: boolean;
   /** A game tester (Gadi 2026-11-02: Osher and Din): sees games before
    *  everyone else and a feedback button inside them. users/{uid}.tester. */
   tester: boolean;
@@ -701,7 +705,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     track("signup_started", { mode, reason: reason.slice(0, 40) });
   }
 
-  const kidsAccess = !!familyId || !!schoolId || ((plan === "clear" || plan === "deep") && !isIndividualPriceId(priceId));
+  // The classroom account has no Kids Mode, child profiles or family tools.
+  const classroom = !!user && isClassroomUid(user.uid);
+  const kidsAccess = !classroom && (!!familyId || !!schoolId || ((plan === "clear" || plan === "deep") && !isIndividualPriceId(priceId)));
   // Close the Kids Mode gate only once the plan is known, for a signed-in
   // account without the Family tools (dynamic import, same as the profile
   // sync above, to keep the hook module out of this one's import graph).
@@ -715,6 +721,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       user, loading, plan, planReady, pastDue, graceUntil, familyId, schoolId, familyRole, avatarId, avatarPhotoUrl, memberName, memberAge, memberBand,
       kidsAccess,
       isIndividual: !familyId && !schoolId && isIndividualPriceId(priceId),
+      classroom,
       tester,
       signInWithGoogle, signInWithApple, signInWithEmail, signUpWithEmail, sendPasswordReset, logout,
       showLoginModal, setShowLoginModal,

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useLang } from "@/lib/lang-context";
+import { useAuth } from "@/lib/auth-context";
 import { track } from "@/lib/track";
 import { consumePendingInstallOpen, subscribeInstallOpen } from "@/lib/install-bus";
 
@@ -601,6 +602,8 @@ function isSafari(): boolean {
 
 export function InstallPwaPrompt() {
   const { lang, dir } = useLang();
+  // A school's classroom computer (2026-12-13): no install prompt for families.
+  const { classroom } = useAuth();
   const t = COPY[lang] ?? COPY.en;
 
   const [visible, setVisible] = useState(false);
@@ -779,7 +782,7 @@ export function InstallPwaPrompt() {
     };
   }, [platform, deferred, handleInstall]);
 
-  if (!visible && !showIosSheet) return null;
+  if (classroom || (!visible && !showIosSheet)) return null;
 
   return (
     <>

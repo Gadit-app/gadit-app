@@ -51,6 +51,9 @@ export function internalUids(rows: Array<{ uid: string; email?: string | null; f
   const out = new Set<string>();
   const fams = new Set<string>();
   for (const r of rows) {
+    // A school's classroom account (uid "class-<schoolId>", 2026-12-13) is
+    // ours even when its email is not on the row.
+    if (r.uid.startsWith("class-")) { out.add(r.uid); continue; }
     if (!isInternalEmail(r.email)) continue;
     out.add(r.uid);
     if (typeof r.familyId === "string" && r.familyId) fams.add(r.familyId);

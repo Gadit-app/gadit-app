@@ -1,7 +1,7 @@
 "use client";
 
 import { WaitText } from "@/components/WaitText";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { KidsCelebration } from "@/components/design/KidsCelebration";
 import { TTSButton } from "@/components/design/TTSButton";
 import { ClassProgressChip, type ClassProgress } from "@/components/design/ClassMilestone";
@@ -1062,6 +1062,13 @@ type StageProps = {
   /** Content review (2026-10-15): the activity comes in with the props; the
    *  stage asks the server for nothing and reports no projection. */
   preview?: Activity;
+  /** Open the class quiz or game as soon as it is ready (the "בכיתה" hub's
+   *  tiles, 2026-12-13: /word/...?present=1&set=...&act=quiz). Once. */
+  startPanel?: "quiz" | "game";
+  /** The word as the unit lists it, when the dictionary shows another form
+   *  (the unit's "הסבירו" shown as "להסביר"): the class quiz and game and the
+   *  projector log ask for the unit's word, which the server finds in the set. */
+  setWord?: string;
 };
 
 /** A managed Gemara unit (2026-10-18): the pilot unit, or a Gemara unit that
@@ -1084,7 +1091,7 @@ export function ClassroomStage(props: StageProps) {
 }
 
 function StageInner({
-  word, definition, imageUrl, imageGenerating, examples, quote, set, idx, items, m, lang, onNavigate, onExit, onSearch, progress, preview,
+  word, definition, imageUrl, imageGenerating, examples, quote, set, idx, items, m, lang, onNavigate, onExit, onSearch, progress, preview, startPanel, setWord,
 }: {
   word: string;
   definition: string;
@@ -1102,8 +1109,12 @@ function StageInner({
   onSearch: (q: string) => void;
   progress?: ClassProgress | null;
   preview?: Activity;
+  startPanel?: "quiz" | "game";
+  setWord?: string;
 }) {
   const L = set.lang || lang;
+  // The unit's own word for the server (activity, projector log); the screen shows `word`.
+  const unitWord = setWord || word;
   const he = L === "he";
   const c: C = L === "he" || L === "en" || L === "ar" ? COPY[L] : COPY_MORE[L] ?? COPY.en;
   const dir = L === "he" || L === "ar" || L === "fa" ? "rtl" : "ltr";
@@ -1130,11 +1141,12 @@ function StageInner({
   // open only once their approved content is known to be there.
   const managed = isManagedGemara(set, items);
   const pilotUser = withToken ? authUser : null;
+  const startedRef = useRef(false);
   const loadActivity = useCallback(async () => {
     if (preview) { setActivity(preview); setActState("ready"); return; }
     setActState("loading");
     try {
-      const p = new URLSearchParams({ set: set.id, word, meaning: definition });
+      const p = new URLSearchParams({ set: set.id, word: unitWord, meaning: definition });
       if (m) p.set("m", m);
       const headers: Record<string, string> = {};
       if (pilotUser) headers.Authorization = `Bearer ${await pilotUser.getIdToken()}`;
@@ -1146,10 +1158,15 @@ function StageInner({
       const d = (await r.json()) as Activity;
       setActivity(d);
       setActState("ready");
+      // The hub's "class quiz" / "class game" tile: open it once it is ready.
+      if (startPanel && !startedRef.current) {
+        startedRef.current = true;
+        if (d[startPanel]?.length) setPanel(startPanel);
+      }
     } catch {
       setActState("error");
     }
-  }, [set.id, word, definition, m, pilot, withToken, pilotUser, preview, isMeaning]);
+  }, [set.id, unitWord, definition, m, pilot, withToken, pilotUser, preview, isMeaning, startPanel]);
 
   // Prepare the activities as soon as the word is on screen, so the
   // buttons open instantly when the teacher taps them.
@@ -1191,10 +1208,10 @@ function StageInner({
     void user.getIdToken().then((t) => fetch("/api/schools/projection", {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${t}` },
-      body: JSON.stringify({ kind, word, setId: set.id, subject: set.subject, title: set.title, grade: set.grade ?? "", ...(m && isMeaning ? { m } : {}) }),
+      body: JSON.stringify({ kind, word: unitWord, setId: set.id, subject: set.subject, title: set.title, grade: set.grade ?? "", ...(m && isMeaning ? { m } : {}) }),
     })).catch(() => {});
-  }, [user, word, set.id, set.subject, set.title, set.grade, m, preview, isMeaning]);
-  useEffect(() => { report("word"); }, [word, set.id, user, m]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [user, unitWord, set.id, set.subject, set.title, set.grade, m, preview, isMeaning]);
+  useEffect(() => { report("word"); }, [unitWord, set.id, user, m]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (panel === "quiz" || panel === "game") report(panel);
   }, [panel]); // eslint-disable-line react-hooks/exhaustive-deps

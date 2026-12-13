@@ -77,6 +77,8 @@ export async function GET(req: NextRequest) {
     const x = doc.data() as { kind?: string; count?: number; uid?: string | null; ua?: string | null; country?: string | null; isBot?: boolean; atMs?: number; word?: string };
     if (x.isBot) continue;
     if (x.uid && (internal.has(x.uid) || internal.has(x.uid.split("_")[0]))) continue;
+    // A school's classroom account (uid "class-...", 2026-12-13) is ours too.
+    if (x.uid?.startsWith("class-")) continue;
     const b = B.get(bucketKey(x.atMs ?? 0, range));
     if (!b) continue;
     const n = Number(x.count ?? 1);

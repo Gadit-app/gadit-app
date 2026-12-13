@@ -7,6 +7,7 @@ import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { isDisposableEmail } from "@/lib/email/disposable";
 import { REFERRAL_USER_COOKIE } from "@/lib/referral";
 import { autoEnrollPartner } from "@/lib/partner-auto";
+import { isClassroomUid } from "@/lib/classroom-account";
 
 /**
  * One-shot notify Gadi by email when a brand-new user signs up.
@@ -41,6 +42,11 @@ export async function POST(req: NextRequest) {
     const decoded = await getAdminAuth().verifyIdToken(idToken);
     const uid = decoded.uid;
     const email = decoded.email ?? null;
+    // A school's classroom account is ours, not a signup (2026-12-13): no
+    // mail, no partner or referral counter, no ad event.
+    if (isClassroomUid(uid)) {
+      return NextResponse.json({ sent: false, reason: "classroom" });
+    }
 
     // Optional UTM payload from the client — first-touch attribution
     // captured at landing (gadit.app/he?utm_source=instagram&...).
