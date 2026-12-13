@@ -49,6 +49,7 @@ const NAMES: Record<string, [string, string]> = {
   abc: ["סדר האלף-בית", "Alphabet order"],
   guide: ["מילים מנחות", "Guide words"],
   dagesh: ["דגושה או רפויה?", "Strong or weak letter"],
+  echo: ["זוכרים את הרצף", "Remember the sequence"],
   memory: ["זיכרון", "Memory"],
   anagram: ["ערבוב אותיות", "Anagram"],
   speed: ["מרוץ מילים", "Speed round"],

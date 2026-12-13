@@ -115,6 +115,7 @@ export const GAME_BANDS: Record<string, Band[]> = {
   abc: range("pre1", "g34"),
   dagesh: range("g12", "g34"),
   guide: range("g34", "g56"),
+  echo: range("pre1", "g56"),
   // precision, origins and structure
   arrowword: range("g56", "high"),
   twin: range("g56", "high"),

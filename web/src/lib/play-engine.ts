@@ -35,6 +35,7 @@ export type GameId =
   | "abc"        // Alphabet order (סדר האלף-בית): after, before, between, and putting letters in order (2026-12-13)
   | "guide"      // Guide words (מילים מנחות): which word comes first in a dictionary, and on which page (2026-12-13)
   | "dagesh"     // A strong or a weak letter (דגושה או רפויה?): בּ or ב, כּ or כ, פּ or פ, by ear (2026-12-13)
+  | "echo"       // Remember the sequence (זוכרים את הרצף): repeat a growing sequence of sounds or syllables (2026-12-13)
   | "memory"
   | "anagram"
   | "speed"
@@ -116,6 +117,7 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   abc: 0,       // computed in code
   guide: 0,     // its own bank
   dagesh: 0,    // its own bank
+  echo: 0,      // its own tiles
   memory: 4,
   anagram: 1,
   speed: 4,
@@ -160,6 +162,7 @@ export const SESSION_SIZE: Record<GameId, number> = {
   abc: 10,      // 3 after, 3 before, 2 between, 2 putting in order
   guide: 9,     // 5 which first, 3 guide-word pages, 1 putting in order
   dagesh: 8,    // 8 words, about half strong and half weak
+  echo: 20,     // the longest sequence
   memory: 4, // 4 pairs = 8 cards
   anagram: 5,
   speed: 999, // continuous until timer
