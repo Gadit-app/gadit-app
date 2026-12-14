@@ -17,4 +17,6 @@ export const WAVE3_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאש
 export const WAVE4_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאשר את הכל")
 /** Wave 5 (remember the sequence: sounds and syllables, the lesson's duplication exercise): waits for its wording sheet. */
 export const WAVE5_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאשר את הכל")
+/** Arrowwords by topic (תשחצים לפי נושא, 2026-12-14): the topic screen of the arrowword, Hebrew; waits for its wording sheet. */
+export const ARROW_THEMES_OPEN = true; // Gadi approved the wording 2026-12-14 ("מאשר לכם את הטקסט לגבי התשחצים")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

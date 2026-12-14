@@ -126,6 +126,13 @@ const PRINT_CSS = `
   .gp-aw-part img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .gp-aw .aw-arrow { position: absolute; bottom: 0.2mm; inset-inline-end: 0.2mm; width: 2.6mm; height: 2.6mm; }
   .gp-aw-pic { width: 18mm; height: 18mm; object-fit: contain; vertical-align: middle; }
+  .gp-grid.gp-aw td.is-hid { outline: 0.6mm solid #000; outline-offset: -1.2mm; }
+  .gp-grid.gp-aw td b.gp-hid { position: absolute; bottom: 0.4mm; inset-inline-end: 0.8mm; font-size: 7pt; font-weight: 700; }
+  .gp-hidden { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4mm; margin: 0 0 6mm; font-size: 12pt; font-weight: 700; }
+  .gp-hidden-boxes { display: flex; gap: 1.5mm; direction: rtl; }
+  .gp-hidden-boxes span { position: relative; width: 10mm; height: 10mm; border: 0.5mm solid #000; display: grid; place-items: center; font-size: 15pt; }
+  .gp-hidden-boxes i { position: absolute; bottom: 0.3mm; inset-inline-end: 0.6mm; font-size: 6.5pt; font-style: normal; font-weight: 400; }
+  .gp-bank { text-align: center; font-size: 13pt; margin: 0 0 6mm; }
   /* a choose-the-right-word sheet: numbered sentences, the options to circle under each */
   .gp-choose { margin: 0; padding: 0; list-style: none; }
   .gp-choose li { break-inside: avoid; margin-bottom: 4mm; }

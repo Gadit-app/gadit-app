@@ -27,6 +27,8 @@ import { QText } from "./QText";
 import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, levelCopy, useCluePics, usePuzzleLevel, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
 import { WaitText } from "@/components/WaitText";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
+import { ARROW_THEMES, THEME_GROUPS, arrowTheme, pickThemeEntries, themeSettings, type ArrowTheme, type ThemeEntry, type ThemeGroup, themeEntries, givesAway, loadThemeSets, themeSetsReady } from "@/lib/play-content/arrowword-themes";
+import { ARROW_THEMES_OPEN, PREVIEW_LOCAL } from "@/lib/preview-games";
 
 type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string };
 const COPY: Record<string, Copy> = {
@@ -60,34 +62,143 @@ function Arrow({ dir, kind, rtl }: { dir: "across" | "down"; kind: ArrowKind; rt
   return <svg className={`aw-arrow is-${dir}-${kind}`} viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
 }
 
+/** The topic screen's wording (Hebrew; the topics are Hebrew puzzles). */
+const TCOPY = {
+  pick: "איזה תשחץ?",
+  mine: "מהמילים שלכם",
+  mineLine: "תשחץ מהמילים שחיפשתם ושמרתם",
+  groups: { topics: "נושאים", holidays: "חגים", knowledge: "ידע כללי", language: "שפה" } as Record<ThemeGroup, string>,
+  topic: "נושא",
+  hidden: "המילה הנסתרת",
+  hiddenLine: "האותיות במשבצות הממוספרות יוצרות עוד מילה מהנושא",
+  bank: "מאגר מילים",
+};
+
+/** Arrowwords by topic: the Hebrew interface, testers until the wording is approved. */
+function useThemesOpen(lang: string): boolean {
+  const { tester } = useAuth();
+  return lang === "he" && ARROW_THEMES.length > 0 && (tester || PREVIEW_LOCAL || ARROW_THEMES_OPEN);
+}
+
 export function GameArrowword(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
   const lv = usePuzzleLevel();
-  if (!lv.level) return <LevelChooser title={arrowwordCopy(props.lang).title} about={arrowwordCopy(props.lang).desc} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
-  return <ArrowwordBoard key={lv.level} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} />;
+  const themesOn = useThemesOpen(props.lang);
+  // undefined: not chosen yet; null: the player's own words; a key: that topic.
+  // /play?game=arrowword&set=<topic> opens a topic straight away (a link a teacher or a parent can send).
+  const [themeKey, setThemeKey] = useState<string | null | undefined>(() => {
+    try { const k = new URLSearchParams(window.location.search).get("set"); return arrowTheme(k) ? k : undefined; } catch { return undefined; }
+  });
+  const c = arrowwordCopy(props.lang);
+  // The topics' words load when a topic is opened, not with the games page.
+  const [setsReady, setSetsReady] = useState(themeSetsReady);
+  const wantSets = themesOn && !!arrowTheme(themeKey);
+  useEffect(() => {
+    if (!wantSets || setsReady) return;
+    let alive = true;
+    void loadThemeSets().then(() => { if (alive) setSetsReady(true); }, () => { if (alive) setThemeKey(null); });
+    return () => { alive = false; };
+  }, [wantSets, setsReady]);
+  if (themesOn && themeKey === undefined) return <ThemeChooser onPick={setThemeKey} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  const theme = themesOn ? arrowTheme(themeKey) : undefined;
+  if (theme && !setsReady) return (
+    <div className="wb-play-stage aw">
+      <style>{AW_CSS + LEVEL_CSS}</style>
+      <PlayHeader by={inventedBy("arrowword", props.lang)} title={`${c.title}: ${theme.t}`} onExit={props.onExit} t={props.t} />
+      <div className="pz-wait" dir={dirForLang(props.lang)}><WaitText text={levelCopy(props.lang).building} live /></div>
+    </div>
+  );
+  if (!lv.level) return <LevelChooser title={theme ? `${c.title}: ${theme.t}` : c.title} about={theme ? undefined : c.desc} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  return <ArrowwordBoard key={`${lv.level}-${theme?.k ?? ""}`} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} theme={theme} onTheme={themesOn ? () => setThemeKey(undefined) : undefined} />;
 }
+
+/** The first screen when topics are open: the player's own words, or a topic by group. */
+function ThemeChooser({ onPick, onExit, lang, t }: { onPick: (k: string | null) => void; onExit: () => void; lang: string; t: PlayT }) {
+  return (
+    <div className="wb-play-stage pz-levels aw-themes">
+      <style>{LEVEL_CSS + THEME_CSS}</style>
+      <PlayHeader by={inventedBy("arrowword", lang)} title={arrowwordCopy(lang).title} onExit={onExit} t={t} />
+      <div className="wb-play-question aw-themes-q" dir="rtl">
+        <div className="pz-levels-title">{TCOPY.pick}</div>
+        <button type="button" className="aw-mine" data-theme="" onClick={() => onPick(null)}>
+          <b>{TCOPY.mine}</b>
+          <span>{TCOPY.mineLine}</span>
+        </button>
+        {THEME_GROUPS.map((g) => {
+          const list = ARROW_THEMES.filter((x) => x.g === g);
+          if (!list.length) return null;
+          return (
+            <section key={g} className="aw-theme-group">
+              <h3>{TCOPY.groups[g]}</h3>
+              <div className="aw-theme-grid">
+                {list.map((x) => (
+                  <button key={x.k} type="button" className="aw-theme" data-theme={x.k} onClick={() => onPick(x.k)}>
+                    <span className="aw-theme-icon" aria-hidden="true">{x.i}</span>
+                    <span className="aw-theme-name">{x.t}</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+const THEME_CSS = `
+.aw-themes .aw-themes-q { display: grid; gap: 14px; width: min(94vw, 640px); margin-inline: auto; }
+.aw-mine { display: grid; gap: 2px; text-align: start; padding: 14px 18px; border-radius: 18px; border: 2px solid #0a7472; background: #e6f6f4; color: #14202b; font: inherit; cursor: pointer; box-shadow: 0 3px 0 #0a747233; }
+.aw-mine b { font-size: 20px; font-weight: 800; color: #0a7472; }
+.aw-mine span { font-size: 15px; color: #374151; }
+.aw-theme-group h3 { margin: 4px 0 8px; font-size: 17px; font-weight: 800; color: #14202b; }
+.aw-theme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.aw-theme { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 8px 12px; border-radius: 14px; border: 1.5px solid #d9d2c0; background: #fffdf6; color: #14202b; font: inherit; font-size: 15px; font-weight: 700; text-align: start; cursor: pointer; box-shadow: 0 2px 0 #0001; }
+.aw-theme:active, .aw-mine:active { transform: translateY(1px); box-shadow: none; }
+.aw-theme-icon { font-size: 24px; line-height: 1; }
+.aw-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.aw-hidden { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.aw-hidden-label { font-size: 14px; font-weight: 800; color: #7a5326; }
+.aw-hidden-boxes { display: flex; gap: 4px; }
+.aw-hidden-box { position: relative; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 7px; border: 2px dashed #c9a227; background: #fffdf6; font-weight: 800; font-size: 18px; color: #2b2418; }
+.aw-hidden-box i { position: absolute; bottom: 1px; inset-inline-end: 3px; font-style: normal; font-size: 9px; font-weight: 700; color: #a07a1a; }
+.aw-hidden-box.is-on { border-style: solid; background: #fff3c4; }
+.aw-cell.is-hidden { box-shadow: inset 0 0 0 2px #c9a227; }
+.aw-hid { position: absolute; bottom: 1px; inset-inline-end: 2px; font-style: normal; font-size: 9px; font-weight: 700; color: #a07a1a; line-height: 1; }
+.aw-bank { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; max-width: 520px; }
+.aw-bank-label { font-size: 13px; font-weight: 800; color: #374151; }
+.aw-bank-word { padding: 3px 10px; border-radius: 999px; background: #fff; border: 1.5px solid #d9d2c0; font-weight: 700; font-size: 15px; color: #14202b; }
+.aw-bank-word.is-done { text-decoration: line-through; color: #8a8f98; background: #f1f5f9; }
+`;
 
 const EMPTY = makeArrowword([], { rtl: false, maxSide: 5 });
 
-function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; kids: boolean; onLevel: () => void }) {
+function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, onTheme }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; kids: boolean; onLevel: () => void; theme?: ArrowTheme; onTheme?: () => void }) {
   const c = arrowwordCopy(lang);
+  const title = theme ? `${c.title}: ${theme.t}` : c.title;
   const lc = levelCopy(lang);
   const { user } = useAuth();
   const { nq } = useNiqqud();
   const printOpen = usePrintOpen(lang);
   // one more row and column than the crossword of the level: the clue cells
-  const set = useMemo(() => { const x = clueSettings(level, kids, 12); return { ...x, maxSide: x.maxSide + 1 }; }, [level, kids]);
+  const set = useMemo(() => {
+    if (theme) { const x = themeSettings(level); return { maxLen: 12, n: x.n, maxSide: x.maxSide + 1 }; }
+    const x = clueSettings(level, kids, 12); return { ...x, maxSide: x.maxSide + 1 };
+  }, [level, kids, theme]);
   const [seed, setSeed] = useState(0);
   const [startPool] = useState(pool);
-  const cands = useMemo(() => clueCandidates(startPool, lang, level, set), [startPool, lang, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  // A topic puzzle: its own checked words and clues, more than fit; the layout keeps as many as cross.
+  const themedPick = useMemo(() => (theme ? themeLayout(theme.k, level, set) : null), [theme, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const themed = themedPick?.entries ?? null;
+  const cands = useMemo(() => (themed ? themed.map((e): ClueItem => ({ word: e.w, lang: "he", clue: e.f })) : clueCandidates(startPool, lang, level, set)), [themed, startPool, lang, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const { pics, ready } = useCluePics(user, cands);
   const puzzle = useMemo(() => {
     if (!ready) return { aw: EMPTY, rtl: lang === "he", byWord: new Map<string, ClueItem>() };
-    const items = clueItems(cands, pics, level, set.n);
+    const items = themed ? cands : clueItems(cands, pics, level, set.n);
     const rtl = (items[0]?.lang ?? (lang === "he" ? "he" : "en")) === "he";
-    const aw = makeArrowword(items.map((x) => x.word), { rtl, maxSide: set.maxSide });
+    const aw = themedPick ? themedPick.aw : makeArrowword(items.map((x) => x.word), { rtl, maxSide: set.maxSide });
     const byWord = new Map(items.map((x) => [x.word, x]));
     return { aw, rtl, byWord };
-  }, [ready, cands, pics, level, set, lang]);
+  }, [ready, cands, pics, level, set, lang, themed, themedPick]);
   const [stage, setStage] = useState<Map<string, number>>(new Map()); // word → hints asked for it
   const [hintsUsed, setHintsUsed] = useState(0);
   const { aw, rtl } = puzzle;
@@ -96,12 +207,14 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const [sel, setSel] = useState(0);
   const [cursor, setCursor] = useState<string | null>(null);
   const [shake, setShake] = useState<string | null>(null);
-  const [short, setShort] = useState<Record<string, string>>({});
+  const [fetched, setShort] = useState<Record<string, string>>({});
+  // A topic's short clues come with it; the player's own words get theirs from the server.
+  const short = useMemo(() => (themed ? Object.fromEntries(themed.map((e) => [e.w, e.c])) : fetched), [themed, fetched]);
   const wordLang = rtl ? "he" : "en";
 
   // the short in-grid clues, cached on the server
   useEffect(() => {
-    if (!user || !ready) return;
+    if (!user || !ready || themed) return;
     let alive = true;
     const words = aw.entries.map((e) => e.word);
     if (!words.length) return;
@@ -112,7 +225,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
       } catch { /* the meaning's first words stand in */ }
     })();
     return () => { alive = false; };
-  }, [user, ready, aw, wordLang]);
+  }, [user, ready, aw, wordLang, themed]);
 
   useEffect(() => { const e = aw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }, [aw]);
 
@@ -120,6 +233,12 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const entryCells = entry ? cellsOf(entry) : [];
   const lockedCells = useMemo(() => { const s = new Set<string>(); for (const e of aw.entries) if (solved.has(e.word)) for (const k of cellsOf(e)) s.add(k); return s; }, [aw, solved]);
   const shown = (r: number, cc: number) => lockedCells.has(cellKey(r, cc)) ? aw.cells[r][cc] ?? "" : typed.get(cellKey(r, cc)) ?? "";
+  // A topic puzzle hides one more word of the topic (the puzzle books' "hidden word"): its letters sit
+  // in numbered squares of the grid, and the row under the panel fills as those squares are solved.
+  const hidden = useMemo(() => (theme && themed ? hideWord([...themed, ...themeEntries(theme.k, level)], aw, themed) : null), [theme, level, themed, aw]);
+  const hidNo = useMemo(() => new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1])), [hidden]);
+  // The youngest get the answers as a word bank under the panel, crossed out as they are solved (as beginners' puzzle books print).
+  const wordBank = useMemo(() => (level === "easy" ? aw.entries.map((e) => e.word).sort((a, b) => a.localeCompare(b, wordLang)) : []), [level, aw, wordLang]);
 
   const select = (i: number, k?: string) => { setSel(i); setCursor(k ?? cellsOf(aw.entries[i]).find((x) => !lockedCells.has(x)) ?? cellsOf(aw.entries[i])[0]); sfx.tap(); };
   const tapCell = (r: number, cc: number) => {
@@ -185,22 +304,22 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
 
   const total = aw.entries.length;
   if (total > 0 && solved.size === total) {
-    return <GameResult data={{ title: c.title, score: total, total, headline: c.done, note: lc.hints(hintsUsed) }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
+    return <GameResult data={{ title, score: total, total, headline: c.done, note: hidden ? `${TCOPY.hidden}: ${hidden.word} · ${lc.hints(hintsUsed)}` : lc.hints(hintsUsed) }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
   }
   if (!ready) return (
     <div className="wb-play-stage aw">
-      <style>{AW_CSS + LEVEL_CSS}</style>
-      <PlayHeader by={inventedBy("arrowword", lang)} title={c.title} onExit={onExit} t={t} />
+      <style>{AW_CSS + LEVEL_CSS + THEME_CSS}</style>
+      <PlayHeader by={inventedBy("arrowword", lang)} title={title} onExit={onExit} t={t} />
       <div className="pz-wait" dir={dirForLang(lang)}><WaitText text={lc.building} live /></div>
     </div>
   );
   // No word has a clue (the pictures did not come, no words of the child's own): a way out and another level, not an empty screen.
   if (!entry) return (
     <div className="wb-play-stage aw">
-      <style>{AW_CSS + LEVEL_CSS}</style>
-      <PlayHeader by={inventedBy("arrowword", lang)} title={c.title} onExit={onExit} t={t} />
+      <style>{AW_CSS + LEVEL_CSS + THEME_CSS}</style>
+      <PlayHeader by={inventedBy("arrowword", lang)} title={title} onExit={onExit} t={t} />
       <div className="wb-play-question aw-q">
-        <LevelChip level={level} onChange={onLevel} lang={lang} />
+        <div className="aw-chips"><LevelChip level={level} onChange={onLevel} lang={lang} />{onTheme && <ThemeChip theme={theme} onChange={onTheme} />}</div>
         <div className="pz-wait" dir={dirForLang(lang)}>{t.notEnoughWords}</div>
       </div>
     </div>
@@ -223,10 +342,10 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   };
   return (
     <div className="wb-play-stage aw">
-      <style>{AW_CSS + LEVEL_CSS}</style>
-      <PlayHeader by={inventedBy("arrowword", lang)} title={c.title} progress={c.solved(solved.size, total)} onExit={onExit} t={t} />
+      <style>{AW_CSS + LEVEL_CSS + THEME_CSS}</style>
+      <PlayHeader by={inventedBy("arrowword", lang)} title={title} progress={c.solved(solved.size, total)} onExit={onExit} t={t} />
       <div className="wb-play-question aw-q">
-        <LevelChip level={level} onChange={onLevel} lang={lang} />
+        <div className="aw-chips"><LevelChip level={level} onChange={onLevel} lang={lang} />{onTheme && <ThemeChip theme={theme} onChange={onTheme} />}</div>
         <div className={`aw-panel${level === "easy" && pic ? " is-pic-first" : ""}`} dir={dirForLang(lang)}>
           {panelClue ? <span className="aw-panel-text" lang={wordLang} dir={dirForLang(wordLang)}><QText text={nq(panelClue)} skip={[entry.word]} /></span> : <span className="aw-panel-text">{pic ? c.picClue : c.tap}</span>}
           <span className="aw-panel-len">{entry.letters.length}</span>
@@ -234,6 +353,20 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
           {pic && <img className="aw-pic" src={pic} alt="" width={96} height={96} draggable={false} />}
           {sentence && <span className="pz-hintbox" lang={wordLang} dir={dirForLang(wordLang)}><small dir={dirForLang(lang)}>{lc.sentence}</small>{nq(sentence)}</span>}
         </div>
+        {hidden && (
+          <div className="aw-hidden" dir="rtl" title={TCOPY.hiddenLine}>
+            <span className="aw-hidden-label">{TCOPY.hidden}</span>
+            <span className="aw-hidden-boxes">
+              {hidden.cells.map((k, i) => <span key={i} className={`aw-hidden-box${lockedCells.has(k) ? " is-on" : ""}`}><i>{i + 1}</i>{lockedCells.has(k) ? [...hidden.word][i] : ""}</span>)}
+            </span>
+          </div>
+        )}
+        {wordBank.length > 0 && (
+          <div className="aw-bank" dir={rtl ? "rtl" : "ltr"} lang={wordLang}>
+            <span className="aw-bank-label" dir={dirForLang(lang)}>{TCOPY.bank}</span>
+            {wordBank.map((w) => <span key={w} className={`aw-bank-word${solved.has(w) ? " is-done" : ""}`}>{nq(w)}</span>)}
+          </div>
+        )}
         <div className="aw-grid" dir={rtl ? "rtl" : "ltr"} lang={wordLang} style={{ gridTemplateColumns: `repeat(${aw.cols}, minmax(0, 1fr))`, ["--cols" as string]: aw.cols }}>
           {aw.cells.map((row, r) => row.map((ch, cc) => {
             const k = cellKey(r, cc);
@@ -259,7 +392,8 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
             }
             const inEntry = entryCells.includes(k);
             const cls = `aw-cell${inEntry ? " is-entry" : ""}${cursor === k ? " is-cursor" : ""}${lockedCells.has(k) ? " is-solved" : ""}${shake === entry.word && inEntry ? " is-shake" : ""}`;
-            return <button key={k} type="button" className={cls} onClick={() => tapCell(r, cc)}><span>{shown(r, cc)}</span></button>;
+            const hn = hidNo.get(k);
+            return <button key={k} type="button" className={`${cls}${hn ? " is-hidden" : ""}`} onClick={() => tapCell(r, cc)}><span>{shown(r, cc)}</span>{hn && <i className="aw-hid">{hn}</i>}</button>;
           }))}
         </div>
         <div className="aw-keys" dir={rtl ? "rtl" : "ltr"} lang={wordLang}>
@@ -275,17 +409,73 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
           <>
             <PrintButton lang={lang} />
             <PrintSheet
-              title={c.title}
-              game="arrowword"
+              title={title}
+              game={theme ? `arrowword&set=${theme.k}` : "arrowword"}
               lang={lang}
               dir={dirForLang(lang)}
-              puzzle={<AwPrint aw={aw} rtl={rtl} fill={false} clueOf={printClue} />}
-              answers={<AwPrint aw={aw} rtl={rtl} fill clueOf={printClue} />}
+              puzzle={<AwPrint aw={aw} rtl={rtl} fill={false} clueOf={printClue} hidden={hidden} bank={wordBank} />}
+              answers={<AwPrint aw={aw} rtl={rtl} fill clueOf={printClue} hidden={hidden} />}
             />
           </>
         )}
       </div>
     </div>
+  );
+}
+
+/** The fewest words a topic board should have; below it the layout is tried again with other words. */
+const THEME_FLOOR: Record<PuzzleLevel, number> = { easy: 5, medium: 6, hard: 8 };
+
+/**
+ * A topic puzzle's words and layout: up to five tries with other words of the
+ * topic, keeping the fullest board (measured on the bank 2026-12-14: one draw
+ * in a few left only 2 to 4 words that cross).
+ */
+function themeLayout(key: string, level: PuzzleLevel, set: { n: number; maxSide: number }): { entries: ThemeEntry[]; aw: Arrowword } {
+  let best: { entries: ThemeEntry[]; aw: Arrowword } | null = null;
+  for (let i = 0; i < 5; i++) {
+    const entries = pickThemeEntries(key, level, set.n);
+    const aw = makeArrowword(entries.map((x) => x.w), { rtl: true, maxSide: set.maxSide, attempts: 150 });
+    if (!best || aw.entries.length > best.aw.entries.length) best = { entries, aw };
+    if (aw.entries.length >= THEME_FLOOR[level]) break;
+  }
+  return best!;
+}
+
+/**
+ * The hidden word of a topic puzzle: a word of the topic (this puzzle's own
+ * words first, then the rest of the level's) that is not in the grid, that
+ * no clue on the board gives away, and whose letters can each be read from a
+ * different square of the grid.
+ */
+function hideWord(cands: ThemeEntry[], aw: Arrowword, themed: ThemeEntry[]): { word: string; cells: string[] } | null {
+  if (aw.entries.length < 3) return null;
+  const placed = new Set(aw.entries.map((e) => e.word));
+  const onBoard = themed.filter((e) => placed.has(e.w)).map((e) => `${e.c} ${e.f}`).join(" ");
+  const cells: Array<{ k: string; ch: string }> = [];
+  const seen = new Set<string>();
+  for (const e of aw.entries) cellsOf(e).forEach((k, i) => { if (!seen.has(k)) { seen.add(k); cells.push({ k, ch: base(e.letters[i]) }); } });
+  for (const cand of cands) {
+    if (placed.has(cand.w) || cand.w.length < 3 || cand.w.length > 7 || givesAway(onBoard, cand.w)) continue;
+    const used = new Set<string>();
+    const out: string[] = [];
+    for (const ch of [...cand.w]) {
+      const pool = cells.filter((x) => x.ch === base(ch) && !used.has(x.k));
+      if (!pool.length) break;
+      const pick = pool[(out.length * 5 + 3) % pool.length];
+      used.add(pick.k); out.push(pick.k);
+    }
+    if (out.length === cand.w.length) return { word: cand.w, cells: out };
+  }
+  return null;
+}
+
+/** Above the grid, next to the level: the topic being played; a tap leads back to the topic screen. */
+function ThemeChip({ theme, onChange }: { theme?: ArrowTheme; onChange: () => void }) {
+  return (
+    <button type="button" className="pz-chip" onClick={onChange} dir="rtl">
+      {TCOPY.topic}: <b>{theme ? theme.t : TCOPY.mine}</b> <span aria-hidden="true">⇄</span>
+    </button>
   );
 }
 
@@ -299,7 +489,8 @@ type PrintClue = { cell: string; full: string; pic?: string };
  * no cell in the grid gets a number in its first square and its clue under
  * the grid, as in the game's panel.
  */
-function AwPrint({ aw, rtl, fill, clueOf }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue }) {
+function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue; hidden?: { word: string; cells: string[] } | null; bank?: string[] }) {
+  const hidNo = new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1]));
   // as wide as the page allows: about 180mm across, never above 17mm a square
   const side = Math.min(17, Math.floor((178 / Math.max(aw.cols, 1)) * 10) / 10);
   const loose = [...aw.panelOnly].sort((a, b) => a - b);
@@ -332,12 +523,20 @@ function AwPrint({ aw, rtl, fill, clueOf }: { aw: Arrowword; rtl: boolean; fill:
                   );
                 }
                 const n = startOf.get(k);
-                return <td key={cc}>{n && <i>{n}</i>}{fill ? ch : ""}</td>;
+                const hn = hidNo.get(k);
+                return <td key={cc} className={hn ? "is-hid" : undefined}>{n && <i>{n}</i>}{hn && <b className="gp-hid">{hn}</b>}{fill ? ch : ""}</td>;
               })}
             </tr>
           ))}
         </tbody>
       </table>
+      {hidden && (
+        <div className="gp-hidden">
+          <span>{TCOPY.hidden}{fill ? "" : `: ${TCOPY.hiddenLine}`}</span>
+          <span className="gp-hidden-boxes">{hidden.cells.map((_, i) => <span key={i}><i>{i + 1}</i>{fill ? [...hidden.word][i] : ""}</span>)}</span>
+        </div>
+      )}
+      {!fill && bank && bank.length > 0 && <p className="gp-bank"><b>{TCOPY.bank}:</b> {bank.join("  ·  ")}</p>}
       {!fill && loose.length > 0 && (
         <ol className="gp-defs">
           {loose.map((i) => {
