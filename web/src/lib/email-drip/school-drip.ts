@@ -9,10 +9,11 @@ import { EMAIL_BASE } from "./family-content";
  * series days, like the Family series. Hebrew for Israeli curricula,
  * Arabic for the Arab curriculum (il-ar, 2026-11-09), English for the rest.
  *
- * Written for what the product really is today: one school login that the
- * teachers share (there are no teacher accounts), and for Israeli schools no
- * student codes, so the principal's insights stay empty; the mid-pilot
- * email measures by the class dictionary instead.
+ * Written for what the product really is today: no teacher accounts, the
+ * teachers work on classroom computers the principal approves (the "בכיתה"
+ * tab, 2026-12-14), and for Israeli schools no student codes, so the
+ * principal's insights stay empty; the mid-pilot email measures by the class
+ * dictionary instead.
  */
 
 export const SCHOOL_SERIES_LIVE = true;
@@ -76,28 +77,35 @@ export const SCHOOL_DRIP: SchoolMail[] = [
       "يُفضَّل البدء بموضوع يتعلّمه الصف هذا الأسبوع.") },
   },
   {
-    key: "sch-teachers", dayOffset: 3, path: "/schools/manage",
-    he: { subject: "מכניסים את המורים", cta: "ללוח הבקרה", body: P(
+    key: "sch-teachers", dayOffset: 3, path: "/schools/manage?tab=class",
+    he: { subject: "מכניסים את המורים", cta: "לאישור מחשב כיתה", body: P(
       "Gadit בבית ספר הוא כלי של המורה.",
       "התלמידים לא צריכים מכשירים או חשבונות.",
-      "כל המורים בשכבות המשתתפות נכנסים עם פרטי הכניסה של בית הספר, ומקבלים גישה לכל המקצועות.",
+      "המורים עובדים עם Gadit של בית הספר במחשב שבכיתה, זה שמחובר למקרן.",
+      "כל מחשב כיתה מאשרים פעם אחת בלוח הבקרה.",
+      "בלשונית \"בכיתה\" לוחצים \"אישור מחשב חדש\", ובמחשב שבכיתה פותחים את gadit.app/class-login ומקלידים את הקוד.",
+      "הכניסה הזו עובדת רק במחשבים שאישרתם, ולא בבית.",
       "כדאי להתחיל עם שניים או שלושה מורים שמלמדים השבוע נושא חדש.",
-      "בקשו מהם להקרין את המילים בתחילת השיעור.",
-      "כל מה שצריך בכיתה הוא מחשב ומקרן או מסך.") },
-    en: { subject: "Bring your teachers in", cta: "Open the dashboard", body: P(
+      "בקשו מהם להקרין את המילים בתחילת השיעור.") },
+    en: { subject: "Bring your teachers in", cta: "Approve a computer", body: P(
       "At school, Gadit is the teacher's tool.",
       "Students don't need devices or accounts.",
-      "Teachers in the participating grades sign in with the school's login and get every subject.",
+      "Teachers use the school's Gadit on the classroom computer, the one connected to the projector.",
+      "Approve each classroom computer once, from the dashboard.",
+      "In the \"In class\" tab, press \"Approve a new computer\", then open gadit.app/class-login on the classroom computer and type the code.",
+      "This sign-in works only on computers you approved, never at home.",
       "Start with two or three teachers who begin a new topic this week.",
-      "Ask them to project the words at the start of the lesson.",
-      "All a classroom needs is a computer and a projector or screen.") },
-    ar: { subject: "إدخال المعلّمين", cta: "إلى لوحة التحكم", body: P(
+      "Ask them to project the words at the start of the lesson.") },
+    ar: { subject: "إدخال المعلّمين", cta: "إلى حواسيب الصفوف", body: P(
       "Gadit في المدرسة هو أداة المعلّم.",
       "لا يحتاج الطلاب إلى أجهزة أو حسابات.",
-      "يدخل كل المعلّمين في الطبقات المشاركة ببيانات الدخول الخاصة بالمدرسة ويحصلون على كل المواد.",
+      "يعمل المعلّمون مع Gadit الخاص بالمدرسة على حاسوب الصف المتصل بجهاز العرض.",
+      "يُعتمد كل حاسوب صفّ مرة واحدة من لوحة التحكم.",
+      "الزر أدناه يفتح صفحة حواسيب الصفوف، وفيها تحصلون على رمز من ستة أرقام.",
+      "على حاسوب الصف افتحوا gadit.app/class-login واكتبوا الرمز.",
+      "هذا الدخول يعمل فقط على الحواسيب التي اعتمدتموها، وليس في البيت.",
       "يجدر البدء بمعلّمَين أو ثلاثة يبدؤون هذا الأسبوع موضوعًا جديدًا.",
-      "اطلبوا منهم عرض الكلمات في بداية الدرس.",
-      "كل ما يحتاجه الصف هو حاسوب وجهاز عرض أو شاشة.") },
+      "اطلبوا منهم عرض الكلمات في بداية الدرس.") },
   },
   {
     key: "sch-quiz", dayOffset: 6, path: "/sets",

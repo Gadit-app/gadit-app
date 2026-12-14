@@ -94,7 +94,8 @@ function inline(l: LangArg, s: string): string {
     // Wrap runs of Latin letters/digits (and internal spaces/&/./slash) so an
     // embedded brand name or address (gadit.app/join) keeps its own
     // left-to-right order inside RTL text.
-    out = out.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .&/][A-Za-z0-9]+)*/g, (m) => `<span dir="ltr">${m}</span>`);
+    // A hyphen inside a Latin run stays in it ("class-login"), 2026-12-14.
+    out = out.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .&/-][A-Za-z0-9]+)*/g, (m) => `<span dir="ltr">${m}</span>`);
   }
   out = out.replace(/\uE002/g, "<b>").replace(/\uE003/g, "</b>");
   out = out.replace(/\uE000(\d+)\uE001/g, (_, i) => {
@@ -103,7 +104,7 @@ function inline(l: LangArg, s: string): string {
   });
   out = out.replace(/\uE004(\d+)\uE005/g, (_, i) => {
     const { text, url } = named[Number(i)];
-    const label = L.rtl ? text.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .&/][A-Za-z0-9]+)*/g, (m) => `<span dir="ltr">${m}</span>`) : text;
+    const label = L.rtl ? text.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .&/-][A-Za-z0-9]+)*/g, (m) => `<span dir="ltr">${m}</span>`) : text;
     return `<a href="${url}" style="color:#0E7490;font-weight:600;text-decoration:underline;">${label}</a>`;
   });
   return out;
