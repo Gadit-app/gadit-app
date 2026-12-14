@@ -9,7 +9,7 @@
  *
  * A dataset gives rounds already checked; this screen only plays them.
  */
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { dirForLang } from "@/lib/play-engine";
@@ -32,7 +32,7 @@ export type ChooseRound = {
   prompt?: string;
 };
 
-export function GameChoose({ title, prompt, rounds, contentLang, onExit, onReplay, lang, t }: {
+export function GameChoose({ title, prompt, rounds, contentLang, onExit, onReplay, lang, t, footer }: {
   title: string;
   prompt: string;
   rounds: ChooseRound[];
@@ -42,6 +42,8 @@ export function GameChoose({ title, prompt, rounds, contentLang, onExit, onRepla
   onReplay: () => void;
   lang: string;
   t: PlayT;
+  /** Shown under the question while playing (a game's print button and sheet). */
+  footer?: ReactNode;
 }) {
   const { nq } = useNiqqud();
   const dir = dirForLang(contentLang);
@@ -125,6 +127,7 @@ export function GameChoose({ title, prompt, rounds, contentLang, onExit, onRepla
           </button>
         </>
       )}
+      {footer}
     </div>
   );
 }

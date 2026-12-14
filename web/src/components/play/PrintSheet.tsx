@@ -114,5 +114,26 @@ const PRINT_CSS = `
   .gp-clues h2 { font-size: 14pt; margin: 0 0 2mm; break-after: avoid; }
   .gp-clues li { break-inside: avoid; }
   .gp-clues img { width: 18mm; height: 18mm; object-fit: contain; vertical-align: middle; }
+  /* the arrowword: clue cells shaded with tiny words (or a picture) and the arrow in the corner nearest the word */
+  .gp-grid.gp-aw td { width: var(--aw-side); height: var(--aw-side); padding: 0; position: relative; font-size: 15pt; }
+  .gp-grid.gp-aw td.is-void { border: none; }
+  .gp-grid.gp-aw td.is-clue { background: #e3e3e3 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; vertical-align: top; }
+  .gp-grid.gp-aw td i { position: absolute; top: 0.4mm; inset-inline-start: 0.8mm; font-size: 7pt; font-style: normal; font-weight: 400; }
+  .gp-aw-part { position: relative; box-sizing: border-box; height: var(--aw-side); display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 0.5mm 0.7mm 2.6mm; }
+  .gp-aw td.is-two .gp-aw-part { height: calc(var(--aw-side) / 2); padding-bottom: 2.2mm; }
+  .gp-aw-part + .gp-aw-part { border-top: 0.3mm solid #000; }
+  .gp-aw-part span { font-size: 6.5pt; font-weight: 700; line-height: 1.1; text-align: center; word-break: break-word; }
+  .gp-aw-part img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .gp-aw .aw-arrow { position: absolute; bottom: 0.2mm; inset-inline-end: 0.2mm; width: 2.6mm; height: 2.6mm; }
+  .gp-aw-pic { width: 18mm; height: 18mm; object-fit: contain; vertical-align: middle; }
+  /* a choose-the-right-word sheet: numbered sentences, the options to circle under each */
+  .gp-choose { margin: 0; padding: 0; list-style: none; }
+  .gp-choose li { break-inside: avoid; margin-bottom: 4mm; }
+  .gp-choose .gp-sent { font-size: 14pt; line-height: 1.45; }
+  .gp-choose .gp-blank { display: inline-block; min-width: 26mm; border-bottom: 0.4mm solid #000; margin: 0 1.5mm; }
+  .gp-choose .gp-opts { display: flex; gap: 9mm; margin-top: 1.5mm; padding-inline-start: 7mm; font-size: 13pt; }
+  .gp-choose .gp-opts span::before { content: "○"; margin-inline-end: 1.5mm; }
+  .gp-choose .gp-right { font-weight: 700; text-decoration: underline; }
+  .gp-sub { font-size: 14pt; margin: -3mm 0 5mm; }
 }
 `;

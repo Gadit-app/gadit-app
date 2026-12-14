@@ -19,13 +19,14 @@ import { sfx } from "@/lib/game-sfx";
 import type { PlayWord } from "@/lib/play-engine";
 import { dirForLang } from "@/lib/play-engine";
 import type { Entry } from "@/lib/puzzles/crossword";
-import { makeArrowword, type ArrowKind } from "@/lib/puzzles/arrowword";
+import { makeArrowword, type ArrowKind, type Arrowword } from "@/lib/puzzles/arrowword";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { QText } from "./QText";
 import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, levelCopy, useCluePics, usePuzzleLevel, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
 import { WaitText } from "@/components/WaitText";
+import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 
 type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string };
 const COPY: Record<string, Copy> = {
@@ -72,6 +73,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const lc = levelCopy(lang);
   const { user } = useAuth();
   const { nq } = useNiqqud();
+  const printOpen = usePrintOpen(lang);
   // one more row and column than the crossword of the level: the clue cells
   const set = useMemo(() => { const x = clueSettings(level, kids, 12); return { ...x, maxSide: x.maxSide + 1 }; }, [level, kids]);
   const [seed, setSeed] = useState(0);
@@ -211,6 +213,14 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const keys = rtl ? HE_KEYS : EN_KEYS;
   // The panel has room for the full clue; the short one is for the cell (and stands in when there is no full one).
   const panelClue = item?.clue || short[entry.word] || "";
+  // On paper the youngest get the picture in the clue cell, as the game shows it first; everyone else the words.
+  const printClue = (i: number): PrintClue => {
+    const w = aw.entries[i].word;
+    const it = puzzle.byWord.get(w);
+    const url = it?.pic ? pics[it.pic.toLowerCase()] : undefined;
+    const cell = cellClue(short[w], it?.clue ?? "");
+    return { cell: nq(cell), full: nq(it?.clue || short[w] || ""), pic: url && (level === "easy" || !cell) ? url : undefined };
+  };
   return (
     <div className="wb-play-stage aw">
       <style>{AW_CSS + LEVEL_CSS}</style>
@@ -261,8 +271,83 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
           ))}
           <div className="aw-keyrow"><button type="button" className="aw-key is-hint" onClick={hint}>💡 {c.hint}</button></div>
         </div>
+        {printOpen && (
+          <>
+            <PrintButton lang={lang} />
+            <PrintSheet
+              title={c.title}
+              game="arrowword"
+              lang={lang}
+              dir={dirForLang(lang)}
+              puzzle={<AwPrint aw={aw} rtl={rtl} fill={false} clueOf={printClue} />}
+              answers={<AwPrint aw={aw} rtl={rtl} fill clueOf={printClue} />}
+            />
+          </>
+        )}
       </div>
     </div>
+  );
+}
+
+/** A clue on paper: the short text for the cell, the full one for the list under the grid, or the picture. */
+type PrintClue = { cell: string; full: string; pic?: string };
+
+/**
+ * The arrowword black on white for the printed page (2026-12-14): the clue
+ * cells shaded with their clue (the picture, for the youngest) and arrow, the
+ * letter cells empty (on the answers page, filled). A word whose clue found
+ * no cell in the grid gets a number in its first square and its clue under
+ * the grid, as in the game's panel.
+ */
+function AwPrint({ aw, rtl, fill, clueOf }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue }) {
+  // as wide as the page allows: about 180mm across, never above 17mm a square
+  const side = Math.min(17, Math.floor((178 / Math.max(aw.cols, 1)) * 10) / 10);
+  const loose = [...aw.panelOnly].sort((a, b) => a - b);
+  const looseNo = new Map(loose.map((i, k) => [i, k + 1]));
+  const startOf = new Map(loose.map((i) => [cellKey(aw.entries[i].row, aw.entries[i].col), looseNo.get(i)!]));
+  return (
+    <>
+      <table className="gp-grid gp-aw" style={{ direction: rtl ? "rtl" : "ltr", ["--aw-side" as string]: `${side}mm` }}>
+        <tbody>
+          {aw.cells.map((row, r) => (
+            <tr key={r}>
+              {row.map((ch, cc) => {
+                const k = cellKey(r, cc);
+                const slots = aw.clueCells.get(k);
+                if (ch === null && !slots) return <td key={cc} className="is-void" />;
+                if (ch === null && slots) {
+                  return (
+                    <td key={cc} className={`is-clue${slots.length > 1 ? " is-two" : ""}`}>
+                      {slots.map((sl) => {
+                        const x = clueOf(sl.entry);
+                        return (
+                          <div key={sl.entry} className="gp-aw-part">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            {x.pic ? <img src={x.pic} alt="" /> : <span>{x.cell}</span>}
+                            <Arrow dir={sl.dir} kind={sl.kind} rtl={rtl} />
+                          </div>
+                        );
+                      })}
+                    </td>
+                  );
+                }
+                const n = startOf.get(k);
+                return <td key={cc}>{n && <i>{n}</i>}{fill ? ch : ""}</td>;
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {!fill && loose.length > 0 && (
+        <ol className="gp-defs">
+          {loose.map((i) => {
+            const x = clueOf(i);
+            // eslint-disable-next-line @next/next/no-img-element
+            return <li key={i}><b>{looseNo.get(i)}.</b> {x.full || (x.pic ? <img className="gp-aw-pic" src={x.pic} alt="" /> : x.cell)} ({aw.entries[i].letters.length})</li>;
+          })}
+        </ol>
+      )}
+    </>
   );
 }
 

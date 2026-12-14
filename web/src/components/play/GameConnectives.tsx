@@ -11,6 +11,7 @@ import { SESSION_SIZE } from "@/lib/play-engine";
 import { connectiveBandOf, fillConnective, pickConnectives, ROLE_NOTE } from "@/lib/play-content/connectives";
 import { GameChoose, type ChooseRound } from "./GameChoose";
 import type { PlayT } from "./GameQuiz";
+import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 
 type Copy = { title: string; desc: string; prompt: string };
 const COPY: Record<string, Copy> = {
@@ -33,6 +34,7 @@ export function GameConnectives({ band, onExit, lang, t }: { band: Band | null; 
   const [rounds, setRounds] = useState(() => makeRounds(band));
   const [round, setRound] = useState(0);
   const c = connectivesCopy(lang);
+  const printOpen = usePrintOpen(lang);
   return (
     <GameChoose
       key={round}
@@ -44,6 +46,54 @@ export function GameConnectives({ band, onExit, lang, t }: { band: Band | null; 
       onReplay={() => { setRounds(makeRounds(band)); setRound((n) => n + 1); }}
       lang={lang}
       t={t}
+      footer={printOpen && (
+        <>
+          <PrintButton lang={lang} />
+          <PrintSheet
+            title={c.title}
+            game="connect"
+            lang={lang}
+            dir="rtl"
+            puzzle={<ChoosePrint rounds={rounds} prompt={c.prompt} answers={false} />}
+            answers={<ChoosePrint rounds={rounds} prompt={c.prompt} answers />}
+          />
+        </>
+      )}
     />
+  );
+}
+
+/**
+ * This session's sentences on paper (2026-12-14): each with a line for the
+ * blank and its four words to circle; the answers page has the sentences
+ * whole with the right word underlined.
+ */
+function ChoosePrint({ rounds, prompt, answers }: { rounds: ChooseRound[]; prompt: string; answers: boolean }) {
+  return (
+    <>
+      {!answers && <p className="gp-sub">{prompt}</p>}
+      <ol className="gp-choose" lang="he">
+        {rounds.map((r, i) => {
+          const parts = r.sentence.split("____");
+          const right = r.options[r.correct];
+          const joins = / [שו]$/.test(right);
+          return (
+            <li key={i}>
+              <div className="gp-sent">
+                <b>{i + 1}.</b>{" "}
+                {parts.map((p, k) => (
+                  <span key={k}>
+                    {/* "למרות ש" and "הואיל ו" join the next word, as fillConnective writes it */}
+                    {answers && k > 0 && joins ? p.replace(/^\s+/, "") : p}
+                    {k < parts.length - 1 && (answers ? <span className="gp-right">{right}</span> : <span className="gp-blank" />)}
+                  </span>
+                ))}
+              </div>
+              {!answers && <div className="gp-opts">{r.options.map((o) => <span key={o}>{o}</span>)}</div>}
+            </li>
+          );
+        })}
+      </ol>
+    </>
   );
 }
