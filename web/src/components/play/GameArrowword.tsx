@@ -28,7 +28,8 @@ import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSett
 import { WaitText } from "@/components/WaitText";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 import { ARROW_THEMES, THEME_GROUPS, arrowTheme, pickThemeEntries, themeSettings, type ArrowTheme, type ThemeEntry, type ThemeGroup, themeEntries, givesAway, loadThemeSets, themeSetsReady } from "@/lib/play-content/arrowword-themes";
-import { ARROW_THEMES_OPEN, PREVIEW_LOCAL } from "@/lib/preview-games";
+import { ARROW_SAYINGS_OPEN, ARROW_THEMES_OPEN, PREVIEW_LOCAL } from "@/lib/preview-games";
+import { placeSaying, sayingGroups, sayingLetters, type Saying } from "@/lib/play-content/sayings";
 
 type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string };
 const COPY: Record<string, Copy> = {
@@ -71,8 +72,22 @@ const TCOPY = {
   topic: "נושא",
   hidden: "המילה הנסתרת",
   hiddenLine: "האותיות במשבצות הממוספרות יוצרות עוד מילה מהנושא",
+  saying: "הפתגם הנסתר",
+  sayingLine: "האותיות במשבצות הממוספרות יוצרות פתגם",
+  meaning: "פירוש",
   bank: "מאגר מילים",
+  // A topic puzzle's levels (QA 2026-12-14: the usual lines spoke of pictures and of the player's own words).
+  levelLines: { easy: "לוח קטן, מילים קצרות ומאגר מילים מתחת ללוח", medium: "לוח בינוני ומילים ארוכות יותר", hard: "לוח גדול ומילים קשות יותר" } as Record<PuzzleLevel, string>,
 };
+
+/** What the numbered squares spell: a hidden word of the topic, or a saying with its meaning (word lengths for the boxes). */
+type Hidden = { word: string; cells: string[]; saying?: Saying; groups?: number[] };
+
+/** The hidden saying (2026-12-14, from the nirim4kids scan): the Hebrew interface, testers until the wording is approved. */
+function useSayingsOpen(lang: string): boolean {
+  const { tester } = useAuth();
+  return lang === "he" && (tester || PREVIEW_LOCAL || ARROW_SAYINGS_OPEN);
+}
 
 /** Arrowwords by topic: the Hebrew interface, testers until the wording is approved. */
 function useThemesOpen(lang: string): boolean {
@@ -107,7 +122,7 @@ export function GameArrowword(props: { pool: PlayWord[]; onExit: () => void; lan
       <div className="pz-wait" dir={dirForLang(props.lang)}><WaitText text={levelCopy(props.lang).building} live /></div>
     </div>
   );
-  if (!lv.level) return <LevelChooser title={theme ? `${c.title}: ${theme.t}` : c.title} about={theme ? undefined : c.desc} kind="clue" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  if (!lv.level) return <LevelChooser title={theme ? `${c.title}: ${theme.t}` : c.title} about={theme ? undefined : c.desc} kind="clue" lines={theme ? TCOPY.levelLines : undefined} suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
   return <ArrowwordBoard key={`${lv.level}-${theme?.k ?? ""}`} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} theme={theme} onTheme={themesOn ? () => setThemeKey(undefined) : undefined} />;
 }
 
@@ -163,6 +178,12 @@ const THEME_CSS = `
 .aw-hidden-box i { position: absolute; bottom: 1px; inset-inline-end: 3px; font-style: normal; font-size: 9px; font-weight: 700; color: #a07a1a; }
 .aw-hidden-box.is-on { border-style: solid; background: #fff3c4; }
 .aw-cell.is-hidden { box-shadow: inset 0 0 0 2px #c9a227; }
+.aw-hidden.is-saying { flex-direction: column; gap: 6px; }
+.aw-hidden-boxes.is-saying { flex-wrap: wrap; justify-content: center; gap: 6px 14px; max-width: 520px; }
+.aw-saying-word { display: flex; gap: 3px; }
+.aw-hidden-boxes.is-saying .aw-hidden-box { width: 27px; height: 29px; font-size: 17px; }
+.aw-saying-meaning { max-width: 520px; text-align: center; font-size: 15px; font-weight: 600; color: #4a3514; line-height: 1.5; }
+.aw-saying-meaning b { font-weight: 800; }
 .aw-hid { position: absolute; bottom: 1px; inset-inline-end: 2px; font-style: normal; font-size: 9px; font-weight: 700; color: #a07a1a; line-height: 1; }
 .aw-bank { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; max-width: 520px; }
 .aw-bank-label { font-size: 13px; font-weight: 800; color: #374151; }
@@ -179,6 +200,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   const { user } = useAuth();
   const { nq } = useNiqqud();
   const printOpen = usePrintOpen(lang);
+  const sayingsOn = useSayingsOpen(lang);
   // one more row and column than the crossword of the level: the clue cells
   const set = useMemo(() => {
     if (theme) { const x = themeSettings(level); return { maxLen: 12, n: x.n, maxSide: x.maxSide + 1 }; }
@@ -235,7 +257,15 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   const shown = (r: number, cc: number) => lockedCells.has(cellKey(r, cc)) ? aw.cells[r][cc] ?? "" : typed.get(cellKey(r, cc)) ?? "";
   // A topic puzzle hides one more word of the topic (the puzzle books' "hidden word"): its letters sit
   // in numbered squares of the grid, and the row under the panel fills as those squares are solved.
-  const hidden = useMemo(() => (theme && themed ? hideWord([...themed, ...themeEntries(theme.k, level)], aw, themed) : null), [theme, level, themed, aw]);
+  // On a medium or hard Hebrew board the squares spell a saying instead, when the board's letters allow it (2026-12-14).
+  const hidden = useMemo((): Hidden | null => {
+    if (sayingsOn && rtl && level !== "easy") {
+      const s = hideSaying(aw, level);
+      if (s) return s;
+    }
+    return theme && themed ? hideWord([...themed, ...themeEntries(theme.k, level)], aw, themed) : null;
+  }, [sayingsOn, rtl, theme, level, themed, aw]);
+  const sayingDone = !!hidden?.saying && hidden.cells.every((k) => lockedCells.has(k));
   const hidNo = useMemo(() => new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1])), [hidden]);
   // The youngest get the answers as a word bank under the panel, crossed out as they are solved (as beginners' puzzle books print).
   const wordBank = useMemo(() => (level === "easy" ? aw.entries.map((e) => e.word).sort((a, b) => a.localeCompare(b, wordLang)) : []), [level, aw, wordLang]);
@@ -304,7 +334,8 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
 
   const total = aw.entries.length;
   if (total > 0 && solved.size === total) {
-    return <GameResult data={{ title, score: total, total, headline: c.done, note: hidden ? `${TCOPY.hidden}: ${hidden.word} · ${lc.hints(hintsUsed)}` : lc.hints(hintsUsed) }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
+    const hiddenNote = hidden?.saying ? `${TCOPY.saying}: ${hidden.saying.p} ${TCOPY.meaning}: ${hidden.saying.m} · ` : hidden ? `${TCOPY.hidden}: ${hidden.word} · ` : "";
+    return <GameResult data={{ title, score: total, total, headline: c.done, note: `${hiddenNote}${lc.hints(hintsUsed)}` }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
   }
   if (!ready) return (
     <div className="wb-play-stage aw">
@@ -353,12 +384,25 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
           {pic && <img className="aw-pic" src={pic} alt="" width={96} height={96} draggable={false} />}
           {sentence && <span className="pz-hintbox" lang={wordLang} dir={dirForLang(wordLang)}><small dir={dirForLang(lang)}>{lc.sentence}</small>{nq(sentence)}</span>}
         </div>
-        {hidden && (
+        {hidden && !hidden.saying && (
           <div className="aw-hidden" dir="rtl" title={TCOPY.hiddenLine}>
             <span className="aw-hidden-label">{TCOPY.hidden}</span>
             <span className="aw-hidden-boxes">
               {hidden.cells.map((k, i) => <span key={i} className={`aw-hidden-box${lockedCells.has(k) ? " is-on" : ""}`}><i>{i + 1}</i>{lockedCells.has(k) ? [...hidden.word][i] : ""}</span>)}
             </span>
+          </div>
+        )}
+        {hidden?.saying && (
+          <div className="aw-hidden is-saying" dir="rtl" title={TCOPY.sayingLine}>
+            <span className="aw-hidden-label">{TCOPY.saying}</span>
+            <span className="aw-hidden-boxes is-saying">
+              {wordsOf(hidden).map((w, wi) => (
+                <span key={wi} className="aw-saying-word">
+                  {w.map((i) => { const k = hidden.cells[i]; return <span key={i} className={`aw-hidden-box${lockedCells.has(k) ? " is-on" : ""}`}><i>{i + 1}</i>{lockedCells.has(k) ? [...hidden.word][i] : ""}</span>; })}
+                </span>
+              ))}
+            </span>
+            {sayingDone && <span className="aw-saying-meaning" aria-live="polite"><b>{hidden.saying.p}</b> {TCOPY.meaning}: {hidden.saying.m}</span>}
           </div>
         )}
         {wordBank.length > 0 && (
@@ -470,6 +514,34 @@ function hideWord(cands: ThemeEntry[], aw: Arrowword, themed: ThemeEntry[]): { w
   return null;
 }
 
+/** The board's letter squares, each once, with its letter. */
+function boardCells(aw: Arrowword): Array<{ k: string; ch: string }> {
+  const seen = new Set<string>();
+  const out: Array<{ k: string; ch: string }> = [];
+  for (const e of aw.entries) cellsOf(e).forEach((k, i) => { if (!seen.has(k)) { seen.add(k); out.push({ k, ch: e.letters[i] }); } });
+  return out;
+}
+
+/**
+ * The hidden saying of a board (lib/play-content/sayings.ts): picked from the
+ * board itself, so the same board always hides the same saying.
+ */
+function hideSaying(aw: Arrowword, level: PuzzleLevel): Hidden | null {
+  if (aw.entries.length < 3) return null;
+  const seed = aw.entries.reduce((a, e) => a + e.word.length * 7 + e.row * 3 + e.col, 0);
+  const s = placeSaying(boardCells(aw), level, seed);
+  return s ? { word: sayingLetters(s.saying.p).join(""), cells: s.cells, saying: s.saying, groups: sayingGroups(s.saying.p) } : null;
+}
+
+/** The boxes' indexes, word by word (a saying), or all in one word. */
+function wordsOf(h: Hidden): number[][] {
+  const groups = h.groups ?? [h.cells.length];
+  const out: number[][] = [];
+  let at = 0;
+  for (const n of groups) { out.push(Array.from({ length: n }, (_, k) => at + k)); at += n; }
+  return out;
+}
+
 /** Above the grid, next to the level: the topic being played; a tap leads back to the topic screen. */
 function ThemeChip({ theme, onChange }: { theme?: ArrowTheme; onChange: () => void }) {
   return (
@@ -489,7 +561,7 @@ type PrintClue = { cell: string; full: string; pic?: string };
  * no cell in the grid gets a number in its first square and its clue under
  * the grid, as in the game's panel.
  */
-function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue; hidden?: { word: string; cells: string[] } | null; bank?: string[] }) {
+function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue; hidden?: Hidden | null; bank?: string[] }) {
   const hidNo = new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1]));
   // as wide as the page allows: about 180mm across, never above 17mm a square
   const side = Math.min(17, Math.floor((178 / Math.max(aw.cols, 1)) * 10) / 10);
@@ -532,8 +604,11 @@ function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: 
       </table>
       {hidden && (
         <div className="gp-hidden">
-          <span>{TCOPY.hidden}{fill ? "" : `: ${TCOPY.hiddenLine}`}</span>
-          <span className="gp-hidden-boxes">{hidden.cells.map((_, i) => <span key={i}><i>{i + 1}</i>{fill ? [...hidden.word][i] : ""}</span>)}</span>
+          <span>{hidden.saying ? TCOPY.saying : TCOPY.hidden}{fill ? "" : `: ${hidden.saying ? TCOPY.sayingLine : TCOPY.hiddenLine}`}</span>
+          {wordsOf(hidden).map((w, wi) => (
+            <span key={wi} className="gp-hidden-boxes">{w.map((i) => <span key={i}><i>{i + 1}</i>{fill ? [...hidden.word][i] : ""}</span>)}</span>
+          ))}
+          {fill && hidden.saying && <span className="gp-saying-meaning">{TCOPY.meaning}: {hidden.saying.m}</span>}
         </div>
       )}
       {!fill && bank && bank.length > 0 && <p className="gp-bank"><b>{TCOPY.bank}:</b> {bank.join("  ·  ")}</p>}
