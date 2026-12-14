@@ -192,6 +192,9 @@ ${S} .wb-play-shade-slot { background: #ffffffcc; border: 2px dashed #9fb3bd; co
 /* the reveal keeps its right and wrong colours over the world (QA 2026-12-14: they were lost here) */
 ${S} .wb-play-shade-slot.is-correct { background: #d1fae5; border: 2px solid #10b981; }
 ${S} .wb-play-shade-slot.is-wrong { background: #ffe4e6; border: 2px solid #e11d48; }
+${S} .wb-play-shade-canonical { background: #fffffff2; border-radius: 16px; padding: 10px 14px; box-shadow: 0 2px 8px #0002; }
+${S} .wb-play-shade-canonical-word { color: #065f46; font-weight: 800; }
+${S} .wb-play-shade-canonical-sep { color: #334155; }
 ${S} .wb-play-shade-pool button { background: #fff; border: 3px solid #f08c00; box-shadow: 0 4px 0 #b86a00; color: #14202b; font-weight: 800; }
 
 /* speed: the countdown in big gold */

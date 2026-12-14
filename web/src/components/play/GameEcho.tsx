@@ -358,7 +358,7 @@ export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string
     return (
       <GameResult
         // The badge is the sequence reached out of the one missed, and the headline says it in words (it read "perfect" every time, QA 2026-12-14).
-        data={{ title: `${c.title}: ${c.modes[mode]}`, score, total: score + 1, headline: c.reached(score), note }}
+        data={{ title: `${c.title}: ${c.modes[mode]}`, score, total: score >= ECHO_CAP ? score : score + 1, headline: c.reached(score), note }}
         onExit={onExit}
         onReplay={backToStart}
         lang={lang}

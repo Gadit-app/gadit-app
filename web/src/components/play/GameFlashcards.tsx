@@ -242,7 +242,9 @@ export function GameFlashcards({
   const [listText, setListText] = useState("");
   const [busy, setBusy] = useState("");
   const [pickErr, setPickErr] = useState("");
-  const mineTotal = useMemo(() => new Set(startPool.filter((w) => w.meaning).map((w) => w.word.trim().toLowerCase())).size, [startPool]);
+  // Word cards on the English interface skip English words (they have no pair): the count says so too
+  // (QA 2026-12-14: "16 words", then "no words for cards yet").
+  const mineTotal = useMemo(() => new Set(startPool.filter((w) => w.meaning && !(mode === "words" && lang === "en" && wordLangOf(w) === "en")).map((w) => w.word.trim().toLowerCase())).size, [startPool, mode, lang]);
 
   // The sets saved with the dictation trainer (and by this game).
   useEffect(() => {
