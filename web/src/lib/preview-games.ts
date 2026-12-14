@@ -20,5 +20,5 @@ export const WAVE5_OPEN = true; // Gadi approved the wording 2026-12-13 ("מאש
 /** Arrowwords by topic (תשחצים לפי נושא, 2026-12-14): the topic screen of the arrowword, Hebrew; waits for its wording sheet. */
 export const ARROW_THEMES_OPEN = true; // Gadi approved the wording 2026-12-14 ("מאשר לכם את הטקסט לגבי התשחצים")
 /** Wave 6 (from the nirim4kids scan: niqqud to full spelling, a story in order, sort into groups, a word chain, the translation word search): waits for its wording sheet. */
-export const WAVE6_OPEN = false;
+export const WAVE6_OPEN = true; // Gadi approved the wording 2026-12-14 ("מאשר את הנוסח. תפתח עכשיו")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";
