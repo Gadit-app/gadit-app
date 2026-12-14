@@ -183,7 +183,7 @@ const THEME_CSS = `
 .aw-saying-word { display: flex; gap: 3px; }
 .aw-hidden-boxes.is-saying .aw-hidden-box { width: 27px; height: 29px; font-size: 17px; }
 .aw-saying-meaning { max-width: 520px; text-align: center; font-size: 15px; font-weight: 600; color: #4a3514; line-height: 1.5; }
-.aw-saying-meaning b { font-weight: 800; }
+.aw-saying-meaning b { display: block; font-weight: 800; font-size: 17px; }
 .aw-hid { position: absolute; bottom: 1px; inset-inline-end: 2px; font-style: normal; font-size: 9px; font-weight: 700; color: #a07a1a; line-height: 1; }
 .aw-bank { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; max-width: 520px; }
 .aw-bank-label { font-size: 13px; font-weight: 800; color: #374151; }
@@ -334,7 +334,8 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
 
   const total = aw.entries.length;
   if (total > 0 && solved.size === total) {
-    const hiddenNote = hidden?.saying ? `${TCOPY.saying}: ${hidden.saying.p} ${TCOPY.meaning}: ${hidden.saying.m} · ` : hidden ? `${TCOPY.hidden}: ${hidden.word} · ` : "";
+    const sayingEnd = (p: string) => (/[.?!]$/.test(p) ? p : `${p}.`);
+    const hiddenNote = hidden?.saying ? `${TCOPY.saying}: ${sayingEnd(hidden.saying.p)} ${TCOPY.meaning}: ${hidden.saying.m} · ` : hidden ? `${TCOPY.hidden}: ${hidden.word} · ` : "";
     return <GameResult data={{ title, score: total, total, headline: c.done, note: `${hiddenNote}${lc.hints(hintsUsed)}` }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
   }
   if (!ready) return (
