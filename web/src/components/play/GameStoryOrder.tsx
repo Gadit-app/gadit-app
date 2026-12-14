@@ -21,7 +21,7 @@ import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 
-type Copy = { title: string; desc: string; ask: string; check: string; again: string; done: string; hear: string; printAsk: string; dir: "rtl" | "ltr" };
+type Copy = { title: string; desc: string; ask: string; check: string; again: string; retry: string; done: string; hear: string; printAsk: string; dir: "rtl" | "ltr" };
 const COPY: Record<string, Copy> = {
   he: {
     title: "סיפור ברצף",
@@ -29,6 +29,7 @@ const COPY: Record<string, Copy> = {
     ask: "מה קרה קודם? הקישו על המשפטים לפי הסדר",
     check: "בדיקה",
     again: "המשפטים שבמקום נשארו. נסו לסדר את השאר",
+    retry: "נסו שוב: מה קרה קודם?",
     done: "הסיפור מסודר",
     hear: "לשמוע את המשפט",
     printAsk: "כתבו בכל משבצת את מספר המשפט לפי סדר הסיפור",
@@ -40,6 +41,7 @@ const COPY: Record<string, Copy> = {
     ask: "What happened first? Tap the sentences in order",
     check: "Check",
     again: "The sentences in place stayed. Try to order the rest",
+    retry: "Try again: what happened first?",
     done: "The story is in order",
     hear: "Hear the sentence",
     printAsk: "Write in each box the sentence's number in the story",
@@ -142,7 +144,7 @@ function StoryBoard({ story, mix, c, onSolved, onNext, last, t }: {
     <>
       <div className="wb-play-question so-card">
         <div className="so-title"><span aria-hidden="true">{story.e}</span> {nq(story.t)}</div>
-        <div className="wb-play-question-eyebrow">{solved ? c.done : checks > 0 && placed.length < n ? c.again : c.ask}</div>
+        <div className="wb-play-question-eyebrow">{solved ? c.done : checks > 0 && placed.length < n ? (locked.size ? c.again : c.retry) : c.ask}</div>
         <ol className="so-slots" dir="rtl" lang="he">
           {Array.from({ length: n }, (_, pos) => {
             const i = placed[pos];

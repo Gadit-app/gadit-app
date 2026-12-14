@@ -43,6 +43,7 @@ type Copy = {
   /** The picture tiles' names, in PICTURE_TILES order (for screen readers). */
   names: string[];
   best: (n: number) => string;
+  reached: (n: number) => string;
   newBestIs: (n: number) => string;
   prep: string; watch: string; turn: string; again: string; good: string; newBest: string; wasNext: string;
 };
@@ -55,6 +56,7 @@ const COPY: Record<string, Copy> = {
     modes: { tones: "צלילים", syllables: "הברות" },
     names: ["פיל", "כלב", "חתול", "ציפור"],
     best: (n) => `השיא שלכם: ${n}`,
+    reached: (n) => `זכרתם רצף של ${n}`,
     newBestIs: (n) => `שיא חדש: ${n}!`,
     prep: "מתכוננים",
     watch: "הקשיבו והסתכלו",
@@ -72,6 +74,7 @@ const COPY: Record<string, Copy> = {
     modes: { tones: "Sounds", syllables: "Syllables" },
     names: ["elephant", "dog", "cat", "bird"],
     best: (n) => `Your best: ${n}`,
+    reached: (n) => `You remembered a sequence of ${n}`,
     newBestIs: (n) => `New best: ${n}!`,
     prep: "Getting ready",
     watch: "Watch and listen",
@@ -354,7 +357,8 @@ export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string
     const note = score > prevBest ? (prevBest > 0 ? c.newBestIs(score) : c.best(score)) : prevBest > 0 ? c.best(prevBest) : undefined;
     return (
       <GameResult
-        data={{ title: `${c.title}: ${c.modes[mode]}`, score, total: score, note }}
+        // The badge is the sequence reached out of the one missed, and the headline says it in words (it read "perfect" every time, QA 2026-12-14).
+        data={{ title: `${c.title}: ${c.modes[mode]}`, score, total: score + 1, headline: c.reached(score), note }}
         onExit={onExit}
         onReplay={backToStart}
         lang={lang}

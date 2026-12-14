@@ -122,7 +122,16 @@ function LadderRun({ stage, c, onExit, onStages, lang, t }: { stage: LadderStage
 
   const it = items[idx];
   // A question is read aloud as it opens: the child read the story, the question is about it.
-  useEffect(() => { if (it?.kind === "question") void say(it.q); }, [it, say]);
+  // The answers are read too, one after another (QA 2026-12-14: they may use vowels not learned yet).
+  useEffect(() => {
+    if (it?.kind !== "question") return;
+    let alive = true;
+    void (async () => {
+      if (!(await say(it.q)) || !alive) return;
+      for (const o of it.o) { if (!alive || !(await say(o))) return; }
+    })();
+    return () => { alive = false; };
+  }, [it, say]);
 
   if (!it) {
     return (

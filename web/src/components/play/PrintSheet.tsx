@@ -133,6 +133,7 @@ const PRINT_CSS = `
   .gp-hidden-boxes span { position: relative; width: 10mm; height: 10mm; border: 0.5mm solid #000; display: grid; place-items: center; font-size: 15pt; }
   .gp-hidden-boxes i { position: absolute; bottom: 0.3mm; inset-inline-end: 0.6mm; font-size: 6.5pt; font-style: normal; font-weight: 400; }
   .gp-bank { text-align: center; font-size: 13pt; margin: 0 0 6mm; }
+  .gp-saying-meaning { flex-basis: 100%; text-align: center; font-size: 12pt; font-weight: 400; }
   /* a choose-the-right-word sheet: numbered sentences, the options to circle under each */
   .gp-choose { margin: 0; padding: 0; list-style: none; }
   .gp-choose li { break-inside: avoid; margin-bottom: 4mm; }
@@ -142,5 +143,21 @@ const PRINT_CSS = `
   .gp-choose .gp-opts span::before { content: "○"; margin-inline-end: 1.5mm; }
   .gp-choose .gp-right { font-weight: 700; text-decoration: underline; }
   .gp-sub { font-size: 14pt; margin: -3mm 0 5mm; }
+  /* from niqqud to full spelling: each pointed word with a line to write it */
+  .gp-fs { margin: 0; padding-inline-start: 9mm; columns: 2; column-gap: 14mm; }
+  .gp-fs li { break-inside: avoid; margin-bottom: 8mm; font-size: 18pt; }
+  .gp-fs-nq { display: inline-block; min-width: 30mm; font-weight: 700; }
+  .gp-fs-line { display: inline-block; width: 40mm; height: 9mm; margin-inline-start: 4mm; border-bottom: 0.4mm solid #000; vertical-align: bottom; font-size: 17pt; text-align: center; }
+  /* a story in order: a box for each sentence's number */
+  .gp-story { break-inside: avoid; margin-bottom: 8mm; }
+  .gp-story h2 { font-size: 15pt; margin: 0 0 3mm; }
+  .gp-story ul { list-style: none; margin: 0; padding: 0; }
+  .gp-story li { display: flex; align-items: flex-start; gap: 4mm; margin-bottom: 3mm; font-size: 13pt; line-height: 1.5; }
+  .gp-box { flex: none; width: 9mm; height: 9mm; border: 0.5mm solid #000; display: inline-grid; place-items: center; font-size: 13pt; font-weight: 700; }
+  /* sort into groups: the words, then a column per group with ruled rows */
+  .gp-sort { break-inside: avoid; margin-bottom: 10mm; }
+  .gp-sort table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .gp-sort th, .gp-sort td { border: 0.4mm solid #000; padding: 1.5mm 3mm; text-align: center; font-size: 13pt; height: 10mm; }
+  .gp-sort th { font-size: 14pt; }
 }
 `;

@@ -322,7 +322,8 @@ export function GameLetterSounds({ onExit, lang, t }: { onExit: () => void; lang
   );
 
   if (screen === "done") {
-    const allDone = passedNow && step === STEPS - 1;
+    // Every group passed (this one now, the others before), not just the last one (QA 2026-12-14).
+    const allDone = passedNow && Array.from({ length: STEPS }, (_, i) => i === step || !!known[stepKey(i)]).every(Boolean);
     return (
       <GameResult
         data={{ title: c.title, score, total: step === 0 ? WORD_ROUNDS : LISTEN_ROUNDS, headline: allDone ? c.passedAll : passedNow ? (step === 0 ? c.wordsDone : c.passed) : c.again }}

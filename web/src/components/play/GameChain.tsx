@@ -30,8 +30,8 @@ const COPY: Record<string, Copy> = {
     desc: "כל מילה מתחילה באות שבה נגמרה המילה הקודמת",
     ask: (w) => `איזו מילה מתחילה באות שבה נגמרת המילה ${w}?`,
     hear: "לשמוע את המילה",
-    final: (w, last, name, first, next) => `${w} נגמרת באות ${last}, ${name}. בתחילת מילה כותבים ${first}, כמו ב${next}`,
-    plain: (w, last, next) => `${w} נגמרת באות ${last}, ו${next} מתחילה באות ${last}`,
+    final: (w, last, name, first, next) => `המילה ${w} נגמרת באות ${last}, ${name}. בתחילת מילה כותבים ${first}, כמו ב${next}`,
+    plain: (w, last, next) => `המילה ${w} נגמרת באות ${last}, והמילה ${next} מתחילה באות ${last}`,
   },
   en: {
     title: "Word chain",
@@ -96,7 +96,7 @@ export function GameChain({ band, onExit, lang, t }: { band: Band | null; onExit
   const pick = (i: number) => {
     if (picked !== null) return;
     setPicked(i);
-    if (i === l.correct) { sfx.correct(); setScore((s) => s + 1); } else { sfx.wrong(); setMissed((m) => [...m, { word: right.w, meaning: `${l.from.w} → ${right.w}` }]); }
+    if (i === l.correct) { sfx.correct(); setScore((s) => s + 1); } else { sfx.wrong(); setMissed((m) => [...m, { word: right.w, meaning: `${l.from.w} ← ${right.w}` }]); }
     void speech.speak(right.nq);
   };
   const next = () => { speech.stop(); setIdx((n) => n + 1); setPicked(null); };

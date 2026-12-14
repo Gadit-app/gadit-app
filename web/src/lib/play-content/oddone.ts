@@ -22,7 +22,7 @@ export const GROUP_LABEL: Record<string, string> = {
 // QA 2026-12-14: words of a topic that are not one of the group (a friend is not family, a wing not an animal,
 // a traffic light, a ticket and a trip not vehicles, a pocket not clothes, light and dark not colours, a flat not a thing in the home).
 const NOT_A_PICTURE_OF_THE_GROUP = new Set(["משפחה", "הורים", "עבודה", "מקצוע", "בגדים", "ירקות", "פירות", "חיה", "צבע", "גוף", "טבע", "רהיטים", "תחבורה", "מזג אוויר",
-  "חבר", "כנף", "רמזור", "כרטיס", "טיול", "כיס", "בהיר", "כהה", "דירה"]);
+  "חבר", "ילד", "ילדה", "כנף", "רמזור", "כרטיס", "טיול", "כיס", "בהיר", "כהה", "דירה"]);
 const CLOSE: Array<[string, string]> = [["nature", "weather"], ["family", "jobs"], ["food", "nature"], ["body", "family"]];
 const close = (a: string, b: string) => a === b || CLOSE.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
 

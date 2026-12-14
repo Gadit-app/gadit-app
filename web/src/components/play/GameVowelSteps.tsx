@@ -53,11 +53,14 @@ const shuffle = <T,>(a: T[]): T[] => { const b = a.slice(); for (let i = b.lengt
 const syl = (letter: string, v: V, mark = pick(MARKS[v])): Syl => ({ key: `${letter}|${v}`, text: letter + mark, say: sayOf(letter, mark), v });
 
 type Round = { target: Syl; options: Syl[] };
+const SOUND_ALIKE = [["ט", "תּ"], ["כּ", "ק"], ["ס", "שׂ"]];
 function makeRound(step: number, lastLetter: string): Round {
   if (step === 0) {
     // One vowel so far: the ear looks for the letter.
     const mark = pick(MARKS.a);
-    const ls = shuffle(LETTERS.filter((l) => l !== lastLetter)).slice(0, 3);
+    // Never two letters that sound the same in one round (טָ and תָּ, QA 2026-12-14).
+    const ls: string[] = [];
+    for (const l of shuffle(LETTERS.filter((x) => x !== lastLetter))) { if (ls.length < 3 && !ls.some((y) => SOUND_ALIKE.some((p) => p.includes(l) && p.includes(y)))) ls.push(l); }
     const options = ls.map((l) => ({ ...syl(l, "a", mark), key: l }));
     return { target: options[0], options: shuffle(options) };
   }
