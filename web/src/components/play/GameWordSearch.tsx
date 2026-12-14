@@ -35,6 +35,29 @@ const COPY: Record<string, Copy> = {
 };
 export const wordSearchCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
 
+/**
+ * The translation word search (תפזורת תרגום, 2026-12-14, from the scan of
+ * nirim4kids.com): the list is in the child's language and the words hidden
+ * in the grid are their English translations, from the built-in English bank.
+ */
+const TRANS_COPY: Record<string, Copy> = {
+  he: { title: "תפזורת תרגום", desc: "הרשימה בעברית, והמילים בלוח באנגלית", prompt: "מוצאים בלוח את המילה באנגלית וגוררים עליה אצבע", found: (n, of) => `נמצאו ${n} מתוך ${of}`, hint: "רמז", done: "מצאתם את כל המילים באנגלית", wordsToFind: "מה מחפשים באנגלית" },
+  en: { title: "Translation word search", desc: "The list in your language, the words in the grid in English", prompt: "Find the English word in the grid and drag your finger along it", found: (n, of) => `Found ${n} of ${of}`, hint: "Hint", done: "You found every English word", wordsToFind: "Find in English" },
+};
+export const transSearchCopy = (lang: string): Copy => TRANS_COPY[lang] ?? TRANS_COPY.en;
+
+/** English words of the bank with a one-word translation in the UI language, by level. */
+function translationItems(ui: string, level: PuzzleLevel, maxLen: number, n: number): Item[] {
+  const maxD = level === "easy" ? 1 : level === "medium" ? 2 : 3;
+  const tr = (x: (typeof ENGLISH_BANK)[number]) => (ui === "ar" ? x.ar : ui === "ru" ? x.ru : x.he);
+  const fits = ENGLISH_BANK.filter((x) => x.d <= maxD && /^[a-z]+$/i.test(x.w) && tr(x) && !/[,/(]/.test(tr(x)))
+    .map((x) => ({ word: x.w, meaning: tr(x), lang: "en" }))
+    .filter((x) => { const k = gridLetters(x.word, false).length; return k >= 3 && k <= maxLen; });
+  // One translation shows once (two English words with the same Hebrew would be a riddle with two answers).
+  const seen = new Set<string>();
+  return shuffle(fits).filter((x) => !seen.has(x.meaning) && seen.add(x.meaning)).slice(0, n);
+}
+
 type Item = { word: string; meaning: string; lang: string };
 
 /** Single words of one language from the pool (the language with the most), else the bank. */
@@ -66,14 +89,15 @@ function pickItems(pool: PlayWord[], ui: string, maxLen: number, n: number, bank
 
 const COLORS = ["#0EA5A5", "#F59E0B", "#8B5CF6", "#EC4899", "#22C55E", "#3B82F6", "#EF4444", "#14B8A6", "#F97316", "#6366F1"];
 
-export function GameWordSearch(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
+export function GameWordSearch(props: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; translate?: boolean }) {
   const lv = usePuzzleLevel();
-  if (!lv.level) return <LevelChooser title={wordSearchCopy(props.lang).title} about={wordSearchCopy(props.lang).desc} kind="search" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
+  const copy = props.translate ? transSearchCopy(props.lang) : wordSearchCopy(props.lang);
+  if (!lv.level) return <LevelChooser title={copy.title} about={copy.desc} kind="search" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
   return <WordSearchBoard key={lv.level} {...props} level={lv.level} onLevel={lv.reopen} />;
 }
 
-function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; onLevel: () => void }) {
-  const c = wordSearchCopy(lang);
+function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = false }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; onLevel: () => void; translate?: boolean }) {
+  const c = translate ? transSearchCopy(lang) : wordSearchCopy(lang);
   const { nq } = useNiqqud();
   // easy: a small grid of short first words; medium: the kids grid; hard: the big grid, words backwards too
   const size = level === "easy" ? 6 : level === "medium" ? 8 : 10;
@@ -82,7 +106,7 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: Play
   // The pool as it was when the game opened: a notebook refresh mid-game must not redraw the grid.
   const [startPool] = useState(pool);
   const puzzle = useMemo(() => {
-    const items = pickItems(startPool, lang, level === "easy" ? 4 : size, count, level === "easy");
+    const items = translate ? translationItems(lang, level, level === "easy" ? 5 : size, count) : pickItems(startPool, lang, level === "easy" ? 4 : size, count, level === "easy");
     const rtl = (items[0]?.lang ?? (lang === "he" ? "he" : "en")) === "he";
     const ws = makeWordSearch(items.map((x) => x.word), size, { rtl, backwards: level === "hard" });
     const byWord = new Map(items.map((x) => [x.word, x]));
@@ -195,11 +219,11 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: Play
             </>
           )}
         </div>
-        <div className="ws-words" dir={dirForLang(wordLang)} lang={wordLang}>
+        <div className="ws-words" dir={dirForLang(translate ? lang : wordLang)} lang={translate ? lang : wordLang}>
           <span className="ws-words-label">{c.wordsToFind}:</span>
           {puzzle.items.map((it) => {
             const ci = found.get(it.word)?.ci;
-            return <span key={it.word} className={`ws-chip${ci !== undefined ? " is-found" : ""}`} style={ci !== undefined ? { background: COLORS[ci] } : undefined}>{nq(it.word)}</span>;
+            return <span key={it.word} className={`ws-chip${ci !== undefined ? " is-found" : ""}`} style={ci !== undefined ? { background: COLORS[ci] } : undefined} lang={translate ? lang : undefined} dir={translate ? dirForLang(lang) : undefined}>{translate ? <>{nq(it.meaning)}{ci !== undefined && <i className="ws-chip-en" lang="en" dir="ltr">{it.word}</i>}</> : nq(it.word)}</span>;
           })}
         </div>
         <button type="button" className="ws-hint" onClick={hint}>💡 {c.hint}</button>
@@ -208,10 +232,10 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel }: { pool: Play
             <PrintButton lang={lang} />
             <PrintSheet
               title={c.title}
-              game="wordsearch"
+              game={translate ? "transsearch" : "wordsearch"}
               lang={lang}
               dir={dirForLang(lang)}
-              puzzle={<WsPrint grid={puzzle.grid} words={puzzle.items.map((x) => nq(x.word))} wordLang={wordLang} />}
+              puzzle={<WsPrint grid={puzzle.grid} words={puzzle.items.map((x) => nq(translate ? x.meaning : x.word))} wordLang={translate ? lang : wordLang} />}
               answers={<WsPrint grid={puzzle.grid} words={[]} wordLang={wordLang} on={new Set(puzzle.placed.flatMap((p) => p.cells.map(([r, cc]) => `${r},${cc}`)))} />}
             />
           </>
@@ -254,6 +278,7 @@ html body .wordbook .wst .ws-q { padding-inline: 10px; }
 .ws-words-label { align-self: center; font-size: 14px; color: #4b5563; font-weight: 700; }
 .ws-chip { padding: 6px 12px; border-radius: 999px; background: #fff; color: #14202b; border: 1px solid #cfc8b8; font-weight: 700; font-size: 16px; color: #14202b; }
 .ws-chip.is-found { color: #fff; border-color: transparent; text-decoration: line-through; opacity: 0.85; }
+.ws-chip-en { font-style: normal; font-weight: 600; display: inline-block; margin-right: 8px; }
 .ws-hint { font: inherit; font-weight: 700; padding: 8px 18px; border-radius: 999px; border: 1.5px solid #0a7472; background: transparent; color: #0a7472; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .ws-cell { transition: none; } .ws-cell.is-hint { animation: none; background: #ffd23f; } }
 `;

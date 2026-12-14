@@ -81,12 +81,16 @@ import { GameConnectives, connectivesCopy } from "@/components/play/GameConnecti
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN } from "@/lib/preview-games";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
 import { GameAbc, abcCopy } from "@/components/play/GameAbc";
 import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
 import { GameDagesh, dageshCopy } from "@/components/play/GameDagesh";
 import { GameEcho, echoCopy } from "@/components/play/GameEcho";
+import { GameFullSpell, fullSpellCopy } from "@/components/play/GameFullSpell";
+import { GameStoryOrder, storyOrderCopy } from "@/components/play/GameStoryOrder";
+import { GameGroups, groupsCopy } from "@/components/play/GameGroups";
+import { GameChain, chainCopy } from "@/components/play/GameChain";
 import { GameOddOne, oddOneCopy } from "@/components/play/GameOddOne";
 import { GameLadder, ladderCopy } from "@/components/play/GameLadder";
 import { ladderStages } from "@/lib/play-content/ladder";
@@ -99,7 +103,7 @@ import { GameLetterSounds, letterSoundsCopy } from "@/components/play/GameLetter
 import { GameLetterPairs, letterPairsCopy } from "@/components/play/GameLetterPairs";
 import { GameIdea } from "@/components/play/GameIdea";
 import { inventedBy, inventorName } from "@/lib/game-inventors";
-import { GameWordSearch, wordSearchCopy } from "@/components/play/GameWordSearch";
+import { GameWordSearch, transSearchCopy, wordSearchCopy } from "@/components/play/GameWordSearch";
 import { GameCrossword, crosswordCopy } from "@/components/play/GameCrossword";
 import { GameArrowword, arrowwordCopy } from "@/components/play/GameArrowword";
 import { worldCardCopy } from "@/lib/world/world-card-i18n";
@@ -3586,7 +3590,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3614,7 +3618,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3629,6 +3633,7 @@ const GAME_COVERS = new Set<GameId>([
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
   "scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
   "abc", "guide", "dagesh", "echo",
+  "fullspell", "storyorder", "groups", "chain", "transsearch",
 ]);
 
 /** Games whose cover has a second drawing for children (Gadi 2026-11-12: the
@@ -4403,6 +4408,99 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
     {
+      // From niqqud to full spelling (2026-12-14, wave 6, from the nirim4kids scan):
+      // a word as a children's book prints it with niqqud, and how it is written without.
+      id: "fullspell",
+      title: fullSpellCopy(lang).title,
+      desc: fullSpellCopy(lang).desc,
+      enabled: true,
+      accent: "sky",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE6_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 8h7M7.5 8v8" /><circle cx="7.5" cy="19" r="0.8" fill="currentColor" />
+          <path d="M13 12h3l-1.5-1.5M16 12l-1.5 1.5" /><path d="M18 7v10" /><path d="M20.5 7v10" />
+        </svg>
+      ),
+    },
+    {
+      // A story in order (2026-12-14, wave 6, from the nirim4kids scan): a short
+      // story's sentences, mixed, tapped back into the order things happened.
+      id: "storyorder",
+      title: storyOrderCopy(lang).title,
+      desc: storyOrderCopy(lang).desc,
+      enabled: true,
+      accent: "violet",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE6_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="4" width="4" height="4" rx="1" /><rect x="3" y="10" width="4" height="4" rx="1" /><rect x="3" y="16" width="4" height="4" rx="1" />
+          <path d="M10 6h11M10 12h11M10 18h8" />
+        </svg>
+      ),
+    },
+    {
+      // Sort into groups (2026-12-14, wave 6, from the nirim4kids scan): one word
+      // at a time into its basket; things, holidays, feelings, science and grammar.
+      id: "groups",
+      title: groupsCopy(lang).title,
+      desc: groupsCopy(lang).desc,
+      enabled: true,
+      accent: "emerald",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE6_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M3 13h7l-1 7H4l-1-7zM14 13h7l-1 7h-5l-1-7z" /><rect x="9" y="3" width="6" height="5" rx="1.5" /><path d="M12 8v3" />
+        </svg>
+      ),
+    },
+    {
+      // A word chain (2026-12-14, wave 6, from the nirim4kids scan): each word starts
+      // with the letter the one before it ended with; the final letters on the way.
+      id: "chain",
+      title: chainCopy(lang).title,
+      desc: chainCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE6_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="2.5" y="8.5" width="9" height="7" rx="3.5" /><rect x="12.5" y="8.5" width="9" height="7" rx="3.5" />
+        </svg>
+      ),
+    },
+    {
+      // The translation word search (2026-12-14, wave 6, from the nirim4kids scan):
+      // the list in Hebrew, the words in the grid in English.
+      id: "transsearch",
+      title: transSearchCopy(lang).title,
+      desc: transSearchCopy(lang).desc,
+      enabled: true,
+      accent: "lime",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE6_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="3" /><path d="M9 3v18M15 3v18M3 9h18M3 15h18" />
+          <path d="M5 21l3-3" />
+        </svg>
+      ),
+    },
+    {
       // Word search (Gadi 2026-11-11, Osher's idea): the practice words hidden in
       // a grid; the UI language's bank fills in when the notebook is small.
       id: "wordsearch",
@@ -5025,6 +5123,11 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "connect" && <GameConnectives band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "opposites" && <GameRelations band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "forms" && <GameForms band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "fullspell" && <GameFullSpell band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "storyorder" && <GameStoryOrder band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "groups" && <GameGroups band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "chain" && <GameChain band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "transsearch" && <GameWordSearch {...props} translate />}
           {stage.game === "riddles" && <GameRiddles {...props} />}
           {stage.game === "mysentence" && <GameMySentence {...props} />}
           {stage.game === "memory" && <GameMemory {...props} />}

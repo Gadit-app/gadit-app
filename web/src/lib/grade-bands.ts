@@ -116,6 +116,12 @@ export const GAME_BANDS: Record<string, Band[]> = {
   dagesh: range("g12", "g34"),
   guide: range("g34", "g56"),
   echo: range("pre1", "g56"),
+  // from the nirim4kids scan (2026-12-14)
+  fullspell: range("g12", "g34"),
+  storyorder: range("g12", "g56"),
+  groups: range("g12", "g56"),
+  chain: range("g12", "g34"),
+  transsearch: range("g34", "mid"),
   // precision, origins and structure
   arrowword: range("g56", "high"),
   twin: range("g56", "high"),

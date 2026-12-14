@@ -36,6 +36,11 @@ export type GameId =
   | "guide"      // Guide words (מילים מנחות): which word comes first in a dictionary, and on which page (2026-12-13)
   | "dagesh"     // A strong or a weak letter (דגושה או רפויה?): בּ or ב, כּ or כ, פּ or פ, by ear (2026-12-13)
   | "echo"       // Remember the sequence (זוכרים את הרצף): repeat a growing sequence of sounds or syllables (2026-12-13)
+  | "fullspell"  // From niqqud to full spelling (מניקוד לכתיב מלא): a pointed word and how it is written without niqqud (2026-12-14)
+  | "storyorder" // A story in order (סיפור ברצף): a short story's sentences back in order (2026-12-14)
+  | "groups"     // Sort into groups (מיון לקבוצות): each word into its basket (2026-12-14)
+  | "chain"      // A word chain (שרשרת מילים): each word starts with the last letter of the one before (2026-12-14)
+  | "transsearch" // The translation word search (תפזורת תרגום): the list in Hebrew, the grid in English (2026-12-14)
   | "memory"
   | "anagram"
   | "speed"
@@ -118,6 +123,11 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   guide: 0,     // its own bank
   dagesh: 0,    // its own bank
   echo: 0,      // its own tiles
+  fullspell: 0, // its own bank
+  storyorder: 0, // its own bank
+  groups: 0,    // its own bank
+  chain: 0,     // computed from the picture words
+  transsearch: 0, // the English bank
   memory: 4,
   anagram: 1,
   speed: 4,
@@ -163,6 +173,11 @@ export const SESSION_SIZE: Record<GameId, number> = {
   guide: 9,     // 5 which first, 3 guide-word pages, 1 putting in order
   dagesh: 8,    // 8 words, about half strong and half weak
   echo: 20,     // the longest sequence
+  fullspell: 8, // 8 words
+  storyorder: 3, // 3 stories
+  groups: 2,    // 2 sorts
+  chain: 8,     // 8 links
+  transsearch: 1, // one grid
   memory: 4, // 4 pairs = 8 cards
   anagram: 5,
   speed: 999, // continuous until timer
