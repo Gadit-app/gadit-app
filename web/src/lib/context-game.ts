@@ -58,7 +58,7 @@ export function contextMessages(words: string[], lang: string, kids: boolean) {
   const system = `You write a reading game for ${reader}. Return JSON only.
 
 Write ${count} different short stories in ${L}. Each story is ${length} and has exactly ${blanks} blanks. Write the whole story with the answers in it, and put each answer inside double square brackets, like this: She [[stumbled]] on a stone. Every story has exactly ${blanks} words in double square brackets, no more and no fewer.
-The answer of every blank is one of the practice words below, in the form the sentence needs (a past tense, a plural, an ending). The story is natural, correct ${L}: change the form of the word whenever the grammar needs it, never bend the sentence around the given form. Inside one story every blank has a different practice word. Spread the practice words over the stories (with ${needed} or more words, use each one once), but never force a word into a story where it does not sit naturally: skip that word.
+The answer of every blank is one of the practice words below, in the form the sentence needs (a past tense, a plural, an ending). In Hebrew and Arabic every verb and adjective agrees with its noun in gender and number (QA 2026-12-14: "האוטובוס עוצרת" is wrong, "האוטובוס עוצר" is right), and a prefix letter (ה, ו, ב, כ, ל, מ, ש or ال) belongs inside the brackets with its word. The story is natural, correct ${L}: change the form of the word whenever the grammar needs it, never bend the sentence around the given form. Inside one story every blank has a different practice word. Spread the practice words over the stories (with ${needed} or more words, use each one once), but never force a word into a story where it does not sit naturally: skip that word.
 Use for the blanks only words whose meaning a reader can work out from a story. Leave out numbers, names of people, places or brands, greetings and small grammar words (like "the", "of", "את", "של"), and build the stories from the other words. The brackets hold the whole word with its endings, never part of a word.
 The answer of a blank never appears anywhere else in its story, outside its brackets.
 Each story makes only one answer right for each blank, and the clues are spread over the whole story, so the reader has to read all of it, not only the sentence with the blank.
@@ -193,6 +193,8 @@ function cleanStory(raw: unknown, words: string[], lang: string): ContextRound |
   if (new Set(answers.map(norm)).size !== answers.length) return null;
   // A blank that holds only part of a word ("[[אל]]יה") reads as a broken word.
   if (!NO_SPACES.has(lang) && segments.slice(1).some((s) => /^[\p{L}\p{M}]/u.test(s))) return null;
+  // A Hebrew prefix left alone before a blank ("כל ה [[קבוצה]]", QA 2026-12-14) reads as a broken word.
+  if (lang === "he" && segments.slice(0, -1).some((s) => /(^|\s)[הובכלמש]\s*$/.test(s))) return null;
   // Up to 4 distractors: the blind check removes any that also fit a blank.
   const seen = new Set(answers.map(norm));
   const distractors = arr(o.distractors).filter((d) => {

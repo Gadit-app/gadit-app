@@ -98,7 +98,7 @@ export function GameWordPassport({
       total: rounds.length,
       missed: missed.map((r) => ({
         word: r.word,
-        meaning: `${getLangLabel(r.displayed[r.correctIdx], contentLang)} — ${r.story}`,
+        meaning: `${getLangLabel(r.displayed[r.correctIdx], contentLang)}: ${r.story}`,
       })),
     };
     return (

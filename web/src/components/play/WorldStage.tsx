@@ -189,6 +189,9 @@ ${S} .wb-play-root-tile.is-correct, ${S} .wb-play-root-tile.is-correct-reveal { 
 ${S} .wb-play-root-tile.is-wrong { background: #fa5252; border-color: #fa5252; color: #fff; box-shadow: 0 4px 0 #c92a2a; }
 ${S} .wb-play-root-card { background: #fff; border: 3px solid #7048e8; box-shadow: 0 5px 0 #5332b8, 0 9px 14px #0003; color: #14202b; }
 ${S} .wb-play-shade-slot { background: #ffffffcc; border: 2px dashed #9fb3bd; color: #14202b; }
+/* the reveal keeps its right and wrong colours over the world (QA 2026-12-14: they were lost here) */
+${S} .wb-play-shade-slot.is-correct { background: #d1fae5; border: 2px solid #10b981; }
+${S} .wb-play-shade-slot.is-wrong { background: #ffe4e6; border: 2px solid #e11d48; }
 ${S} .wb-play-shade-pool button { background: #fff; border: 3px solid #f08c00; box-shadow: 0 4px 0 #b86a00; color: #14202b; font-weight: 800; }
 
 /* speed: the countdown in big gold */
@@ -275,6 +278,8 @@ ${T} .wb-play-option.is-correct, ${T} .wb-play-root-tile.is-correct, ${T} .wb-pl
 ${T} .wb-play-option.is-wrong, ${T} .wb-play-root-tile.is-wrong { background: #c92a2a; border-color: #c92a2a; color: #fff; box-shadow: 0 2px 6px #0003; }
 ${T} .wb-play-root-card { background: #fffdf8; border: 1px solid #d9cdb6; box-shadow: 0 2px 6px #0003; color: #1f2a30; }
 ${T} .wb-play-shade-slot, ${T} .wb-play-anagram-slot, ${T} .wb-play-build-slot { background: #fffdf8d9; border: 1px dashed #b8a888; border-radius: 10px; color: #5a4630; }
+${T} .wb-play-shade-slot.is-correct { background: #d1fae5; border: 1px solid #10b981; }
+${T} .wb-play-shade-slot.is-wrong { background: #ffe4e6; border: 1px solid #e11d48; }
 ${T} .wb-play-anagram-tray, ${T} .wb-play-build-pool { background: #0000002e; }
 ${T} .wb-play-next, ${T} .wb-play-cta-primary { background: #0a7472; border-radius: 12px; font-size: 16px; font-weight: 700; padding: 12px 26px; box-shadow: 0 2px 8px #0004; }
 ${T} .wb-play-cta-ghost { background: #fffdf8; color: #0a7472; border-radius: 12px; font-weight: 700; box-shadow: 0 0 0 1px #0a7472 inset, 0 2px 8px #0003; }

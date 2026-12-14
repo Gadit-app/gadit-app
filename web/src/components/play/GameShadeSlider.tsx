@@ -126,7 +126,7 @@ export function GameShadeSlider({
       total: rounds.length * 5,
       missed: missed.map((rr) => ({
         word: rr.axis,
-        meaning: rr.canonical.join(" → ") + ". " + rr.story,
+        meaning: rr.canonical.join(dirForLang(built.contentLang) === "rtl" ? " ← " : " → ") + ". " + rr.story,
       })),
     };
     return (
@@ -159,7 +159,7 @@ export function GameShadeSlider({
         </div>
         <div className="wb-play-shade-axis-labels">
           <span>{t.shadeMild}</span>
-          <span className="wb-play-shade-arrow" aria-hidden="true">→</span>
+          <span className="wb-play-shade-arrow" aria-hidden="true">{contentDir === "rtl" ? "←" : "→"}</span>
           <span>{t.shadeStrong}</span>
         </div>
       </div>
@@ -225,7 +225,7 @@ export function GameShadeSlider({
               {r.canonical.map((w, i) => (
                 <span key={i} className="wb-play-shade-canonical-word">
                   <QText text={nq(w)} wordLang={contentLang} context={r.canonical.join(", ")} />
-                  {i < 4 && <span className="wb-play-shade-canonical-sep">→</span>}
+                  {i < 4 && <span className="wb-play-shade-canonical-sep">{contentDir === "rtl" ? "←" : "→"}</span>}
                 </span>
               ))}
             </div>

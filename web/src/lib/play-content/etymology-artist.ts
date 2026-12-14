@@ -89,13 +89,6 @@ const ETYMOLOGY_ARTIST_ROUNDS_EN: EtymologyArtistRound[] = [
     story: "Coined 1875, before cars were common. Auto- means self (any motion, any context); mobile means moving. The horse no longer needed.",
   },
   {
-    literal: "knowing nothing",
-    origin: "Latin nescius",
-    options: ["nice", "naive", "ignorant", "innocent"],
-    correctIdx: 0,
-    story: "Latin nescius (not knowing). It drifted from 'foolish' to 'shy' to 'precise' to 'pleasant' over 500 years. Nice has had a wild career.",
-  },
-  {
     literal: "fear of strangers",
     origin: "Greek xenos + phobos",
     options: ["agoraphobia", "claustrophobia", "xenophobia", "acrophobia"],
@@ -132,13 +125,6 @@ const ETYMOLOGY_ARTIST_ROUNDS_HE: EtymologyArtistRound[] = [
     story: "היוונים העתיקים ראו את הבהמה השמנה במים, וקראו לו 'סוס נהר'. השם נדבק בלי שינוי דרך הלטינית עד לעברית.",
   },
   {
-    literal: "איש ים",
-    origin: "ערבית/ארמית mallāḥ",
-    options: ["שיוט", "מלח (איש ים)", "אונייה", "ספן"],
-    correctIdx: 1,
-    story: "מַלָּח היא מילה שמית עתיקה ל'ספן' או 'איש ים'; אין קשר ל'מלאך הים'.",
-  },
-  {
     literal: "על שם אמריגו",
     origin: "לטינית חדשה, על שם אמריגו וספוצ'י",
     options: ["דרום", "אמריקה", "אוסטרליה", "אוצר"],
@@ -167,13 +153,6 @@ const ETYMOLOGY_ARTIST_ROUNDS_HE: EtymologyArtistRound[] = [
     story: "לווייתן הוא יצור ימי מקראי ענק. המילה עברית עתיקה, וכנראה קשורה לפיתול או לליפוף.",
   },
   {
-    literal: "מי ששונה בעל־פה",
-    origin: "ארמית תנא (לחזור)",
-    options: ["תנא", "סופר", "פילוסוף", "רב"],
-    correctIdx: 0,
-    story: "תנא = מי שמכיר על-פה את המסורת ושנה אותה לתלמידיו. השורש הארמי שׁנ״י = לחזור, ללמד שוב ושוב.",
-  },
-  {
     literal: "שיטפון",
     origin: "אכדית abubu",
     options: ["מבול", "סופה", "גשם", "ים"],
@@ -200,13 +179,6 @@ const ETYMOLOGY_ARTIST_ROUNDS_HE: EtymologyArtistRound[] = [
     options: ["טבעוני", "צמחוני", "אוכל-כל", "צרכן"],
     correctIdx: 2,
     story: "omni = הכול, vorare = לבלוע. מכאן omnivore, ובעברית 'אוכל־כל'.",
-  },
-  {
-    literal: "הים של שלמה",
-    origin: "עברית, על שם ספרו של רבי שלמה לוריא",
-    options: ["ים-בני", "ים-תלמיד", "ים-של-שלמה", "תלמיד-חכם"],
-    correctIdx: 2,
-    story: "'ים של שלמה' הוא ספר הלכה של רבי שלמה לוריא. השם רומז לשפע ולעומק, וגם ל'ים של שלמה' שבמקדש.",
   },
 ];
 

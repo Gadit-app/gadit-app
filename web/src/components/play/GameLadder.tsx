@@ -147,6 +147,8 @@ function LadderRun({ stage, c, onExit, onStages, lang, t }: { stage: LadderStage
   const stepOf = (x: Item) => (x.kind === "word" ? 0 : x.kind === "sentence" ? 1 : 2);
   const pick = (v: boolean | number) => {
     if (answer !== null) return;
+    // A tap ends the reading of the answers (QA 2026-12-14: the rest kept being read after the choice).
+    if (it.kind === "question") speech.stop();
     setAnswer(v);
     const right = it.kind === "word" ? v === it.real : it.kind === "sentence" ? v === it.silly : it.kind === "question" ? v === it.a : true;
     if (right) { sfx.correct(); setScore((s) => s + 1); } else sfx.tap();

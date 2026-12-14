@@ -183,11 +183,12 @@ export function GameTwinTrap({
               // Inert, not `disabled`, once answered: a disabled button eats
               // the clicks of the option's tappable words.
               aria-disabled={picked !== null || undefined}
-              lang="en"
-              dir="ltr"
+              // The options' own language (QA 2026-12-14: Hebrew options were marked English, so read with an English voice).
+              lang={contentLang}
+              dir={contentDir}
             >
               {picked !== null
-                ? <QText text={nq(caseOpt(opt))} wordLang="en" context={r.sentence.replace("____", opt)} />
+                ? <QText text={nq(caseOpt(opt))} wordLang={contentLang} context={r.sentence.replace("____", opt)} />
                 : nq(caseOpt(opt))}
             </button>
           );

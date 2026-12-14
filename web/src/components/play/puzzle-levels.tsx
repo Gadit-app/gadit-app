@@ -98,9 +98,10 @@ export function usePuzzleLevel() {
 }
 
 /** about: one line that says what this puzzle is (the council, 2026-11-29: the crossword and the arrowword opened on the same screen). */
-export function LevelChooser({ title, about, kind, suggested, onPick, onExit, lang, t }: { title: string; about?: string; kind: "clue" | "search"; suggested: PuzzleLevel; onPick: (l: PuzzleLevel) => void; onExit: () => void; lang: string; t: PlayT }) {
+export function LevelChooser({ title, about, kind, suggested, onPick, onExit, lang, t, lines: own }: { title: string; about?: string; kind: "clue" | "search"; suggested: PuzzleLevel; onPick: (l: PuzzleLevel) => void; onExit: () => void; lang: string; t: PlayT; lines?: Record<PuzzleLevel, string> }) {
   const c = levelCopy(lang);
-  const lines = kind === "clue" ? c.clueLines : c.searchLines;
+  // A puzzle that differs from the usual (a topic arrowword) says what its own levels are.
+  const lines = own ?? (kind === "clue" ? c.clueLines : c.searchLines);
   return (
     <div className="wb-play-stage pz-levels">
       <style>{LEVEL_CSS}</style>

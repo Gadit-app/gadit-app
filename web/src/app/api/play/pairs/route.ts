@@ -79,9 +79,12 @@ export async function POST(req: NextRequest) {
   const need: Array<{ word: string; target: string; wordLang: string }> = [];
   await Promise.all(items.map(async ({ word, language }) => {
     const script = SCRIPT[uiLang];
-    const foreign = script ? !script.test(word) : !!language && language !== uiName;
+    // The word's language may come as a code ("en") or a name ("English"): compare names (QA 2026-12-14: on
+    // the English interface "en" !== "English" made English words "foreign", and the card paired concise with brief).
+    const langName = LANG_NAME[language] ?? language;
+    const foreign = script ? !script.test(word) : !!langName && langName !== uiName;
     const target = foreign ? uiName : uiLang === "en" ? "" : "English";
-    const wordLang = foreign ? (language && language !== uiName ? language : "English") : uiName;
+    const wordLang = foreign ? (langName && langName !== uiName ? langName : "English") : uiName;
     if (!target) return;
     const w = word.toLowerCase();
     if (foreign) {

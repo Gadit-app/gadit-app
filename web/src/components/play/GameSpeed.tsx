@@ -12,7 +12,7 @@
  * question doesn't burn 2 seconds of read time.
  */
 
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useFrozenPool } from "./use-frozen-pool";
 import { sfx } from "@/lib/game-sfx";
 import type { PlayWord, QuizQuestion } from "@/lib/play-engine";
@@ -40,7 +40,9 @@ export function GameSpeed({
 }) {
   const { nq } = useNiqqud(); // display-only vowel points
   const { pool: startPool, touch } = useFrozenPool(pool);
-  const deck = useMemo(() => buildSpeedDeck(startPool), [startPool]);
+  // A fast player can go through the deck before the minute ends (QA 2026-12-14: it ended at 30 seconds):
+  // a fresh shuffled deck is added at the end, so the clock alone ends the round.
+  const [deck, setDeck] = useState(() => buildSpeedDeck(startPool));
   const [stage, setStage] = useState<"countdown" | "playing" | "done">("countdown");
   const [countdown, setCountdown] = useState(3);
   const [timeLeft, setTimeLeft] = useState(DURATION);
@@ -92,11 +94,9 @@ export function GameSpeed({
     else { sfx.wrong(); setTimeLeft((t) => Math.max(0, t - WRONG_PENALTY)); }
     // Quick advance — 220ms reveal then next.
     advanceRef.current = window.setTimeout(() => {
-      if (idx + 1 >= deck.length) setStage("done");
-      else {
-        setIdx((n) => n + 1);
-        setPicked(null);
-      }
+      if (idx + 1 >= deck.length) setDeck((d) => [...d, ...buildSpeedDeck(startPool)]);
+      setIdx((n) => n + 1);
+      setPicked(null);
     }, 220);
   }
 

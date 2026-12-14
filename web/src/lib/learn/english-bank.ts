@@ -492,7 +492,7 @@ export const ENGLISH_BANK: LearnWord[] = [
   { w: "grow", he: "לגדול", ar: "ينمو", ru: "расти", topic: "verbs", d: 4 },
   { w: "win", he: "לנצח", ar: "يفوز", ru: "побеждать", topic: "verbs", d: 4 },
   { w: "lose", he: "להפסיד", ar: "يخسر", ru: "проигрывать", topic: "verbs", d: 4 },
-  { w: "hard", he: "קשה", ar: "صلب", ru: "твёрдый", topic: "adjectives", d: 4 },
+  { w: "hard", he: "קשה", ar: "صعب", ru: "трудный", topic: "adjectives", d: 4 },
   { w: "important", he: "חשוב", ar: "مهم", ru: "важный", topic: "adjectives", d: 4 },
   { w: "different", he: "שונה", ar: "مختلف", ru: "разный", topic: "adjectives", d: 4 },
   { w: "easy", he: "קל", ar: "سهل", ru: "лёгкий", topic: "adjectives", d: 4 },
