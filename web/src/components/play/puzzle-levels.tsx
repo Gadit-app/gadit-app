@@ -234,7 +234,17 @@ export function clueItems(cands: ClueItem[], pics: Record<string, string>, level
   // Never back to all the candidates: that placed words with nothing to go on. A small puzzle is fine.
   const from = usable;
   const one = from[0]?.lang;
-  return from.filter((x) => x.lang === one).slice(0, n + 3);
+  // No answer inside another word's clue (QA 2026-12-14: "שפה" was the answer and "...בשפה" another clue),
+  // as the topic puzzles already guard: a word that would give one away, or be given away, is left out.
+  const fold = (t: string) => t.toLowerCase().replace(/[ךםןףץ]/g, (c) => ({ "ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ" })[c] ?? c);
+  const kept: ClueItem[] = [];
+  for (const x of from.filter((y) => y.lang === one)) {
+    const w = fold(x.word), c = fold(x.clue ?? "");
+    const leaks = kept.some((k) => (w.length >= 3 && fold(k.clue ?? "").includes(w)) || (k.word.length >= 3 && c.includes(fold(k.word))));
+    if (!leaks) kept.push(x);
+    if (kept.length >= n + 3) break;
+  }
+  return kept;
 }
 
 /** Pictures of the candidate words (a read-only lookup). `ready` turns true when they arrived, or could not. */

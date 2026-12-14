@@ -82,6 +82,8 @@ export function GameRootRush({
   const [taps, setTaps] = useState<Array<{ tileIdx: number; correct: boolean }>>([]);
   /** Total score across rounds. +1 per correctly identified tile. */
   const [score, setScore] = useState(0);
+  /** Wrong taps over the session: each takes a point off at the end (QA 2026-12-14: one wrong tap still ended 15/15). */
+  const [wrongTaps, setWrongTaps] = useState(0);
   const [missed, setMissed] = useState<RuntimeRound[]>([]);
   const [done, setDone] = useState(false);
   /** True once we've recorded the round outcome into missed[] — one-shot. */
@@ -122,13 +124,14 @@ export function GameRootRush({
       setScore((s) => s + 1);
     } else {
       sfx.wrong();
+      setWrongTaps((n) => n + 1);
     }
   }
 
   if (done) {
     const data: GameResultData = {
       title: t.rootTitle,
-      score,
+      score: Math.max(0, score - wrongTaps),
       total: rounds.length * 3,
       missed: missed.map((rr) => ({
         word: rr.root,

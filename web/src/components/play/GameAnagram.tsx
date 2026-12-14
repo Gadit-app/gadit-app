@@ -192,6 +192,10 @@ export function GameAnagram({
       <button type="button" className="wb-play-anagram-reset" onClick={reset} disabled={resultState !== "none"}>
         {t.anagramReset}
       </button>
+      {/* A wrong word shows the right one at once (QA 2026-12-14: it showed only in the result list). */}
+      {resultState === "wrong" && (
+        <div className="wb-play-explain wb-play-anagram-answer" dir="auto"><b>{word.word.word}</b></div>
+      )}
       {resultState !== "none" && (
         <button type="button" className="wb-play-next" onClick={advance}>
           {roundIdx + 1 >= rounds.length ? t.playFinish : t.playNext}

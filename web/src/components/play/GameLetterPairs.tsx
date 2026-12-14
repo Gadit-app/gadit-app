@@ -197,7 +197,7 @@ export function GameLetterPairs({ onExit, lang, t }: { onExit: () => void; lang:
   return (
     <div className="wb-play-stage lpr">
       <style>{LPR_CSS}</style>
-      <PlayHeader title={c.title} progress={screen === "play" ? `${matched.length}/${totalPairs}` : undefined} score={screen === "play" ? moves : undefined} onExit={screen === "play" ? () => setScreen("pick") : onExit} t={t} />
+      <PlayHeader title={c.title} progress={screen === "play" ? `${matched.length}/${totalPairs}` : undefined} score={screen === "play" ? matched.length : undefined} onExit={screen === "play" ? () => setScreen("pick") : onExit} t={t} />
       {screen === "pick" && (
         <div className="wb-play-question lpr-q">
           <div className="lpr-h">{c.choose}</div>

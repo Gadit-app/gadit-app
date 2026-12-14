@@ -78,6 +78,10 @@ export function pickThemeEntries(key: string, level: PuzzleLevel, n: number): Th
     const j = Math.floor(Math.random() * (i + 1));
     [all[i], all[j]] = [all[j], all[i]];
   }
+  // A harder level puts first the words the easier levels do not have (QA 2026-12-14: a medium board
+  // reused 6 of the easy board's 10 words); the shared ones still fill in when the new ones run out.
+  const lower = new Set((level === "hard" ? ["easy", "medium"] : level === "medium" ? ["easy"] : []).flatMap((l) => themeEntries(key, l as PuzzleLevel).map((e) => norm(e.w))));
+  if (lower.size) all.sort((a, b) => Number(lower.has(norm(a.w))) - Number(lower.has(norm(b.w))));
   const out: ThemeEntry[] = [];
   const leaks = (a: ThemeEntry, b: ThemeEntry) => norm(`${b.c} ${b.f}`).includes(norm(a.w));
   for (const e of all) {

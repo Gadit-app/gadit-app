@@ -112,7 +112,7 @@ export function GameMemory({
 
   return (
     <div className="wb-play-stage" onPointerDownCapture={touch} onKeyDownCapture={touch}>
-      <PlayHeader title={t.memoryTitle} progress={`${matched.length}/${totalPairs}`} score={moves} onExit={onExit} t={t} />
+      <PlayHeader title={t.memoryTitle} progress={`${matched.length}/${totalPairs}`} score={matched.length} onExit={onExit} t={t} />
       <div className="wb-play-question">
         <div className="wb-play-question-eyebrow"><QText text={t.memoryFlipPrompt} /></div>
       </div>
