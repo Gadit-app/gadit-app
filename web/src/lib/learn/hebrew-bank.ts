@@ -233,7 +233,7 @@ export const HEBREW_BANK: LearnWordHe[] = [
   { w: "תוכי", nq: "תּוּכִּי", ar: "ببغاء", ru: "попугай", en: "parrot", topic: "animals", d: 3 },
   { w: "זנב", nq: "זָנָב", ar: "ذيل", ru: "хвост", en: "tail", topic: "animals", d: 3 },
   { w: "כנף", nq: "כָּנָף", ar: "جناح", ru: "крыло", en: "wing", topic: "animals", d: 3 },
-  { w: "צבי", nq: "צְבִי", ar: "غزال", ru: "олень", en: "deer", topic: "animals", d: 4 },
+  { w: "צבי", nq: "צְבִי", ar: "غزال", ru: "газель", en: "gazelle", topic: "animals", d: 4 },
   { w: "נשר", nq: "נֶשֶׁר", ar: "نسر", ru: "орёл", en: "eagle", topic: "animals", d: 4 },
   { w: "חרק", nq: "חֶרֶק", ar: "حشرة", ru: "насекомое", en: "insect", topic: "animals", d: 4 },
 

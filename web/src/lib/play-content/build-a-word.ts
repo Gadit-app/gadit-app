@@ -53,14 +53,14 @@ const BUILD_A_WORD_ROUNDS_EN: BuildAWordRound[] = [
     clue: "to look at before",
     correct: ["pre", "view"],
     pool: ["pre", "re", "view", "spect", "post", "ist"],
-    story: "pre- (before) + view (look). Two pieces, but the meaning is precise: not just to look — to look ahead of the moment.",
+    story: "pre- (before) + view (look). Two pieces, but the meaning is precise: not just to look, to look ahead of the moment.",
   },
   {
     target: "predict",
     clue: "to say something before it happens",
     correct: ["pre", "dict"],
     pool: ["pre", "post", "dict", "vis", "tion", "able"],
-    story: "pre- (before) + dict (say, from Latin dicere). To say something before — a prediction. Contradict shares the dict.",
+    story: "pre- (before) + dict (say, from Latin dicere). To say something before, a prediction. Contradict shares the dict.",
   },
   {
     target: "telephone",
@@ -81,7 +81,7 @@ const BUILD_A_WORD_ROUNDS_EN: BuildAWordRound[] = [
     clue: "not at ease",
     correct: ["un", "comfort", "able"],
     pool: ["un", "re", "comfort", "spect", "able", "ful"],
-    story: "un- (not) + comfort (ease) + -able. Notice English happily stacks negatives — un- can sit on top of any -able adjective.",
+    story: "un- (not) + comfort (ease) + -able. Notice English happily stacks negatives, un- can sit on top of any -able adjective.",
   },
   {
     target: "international",
@@ -102,7 +102,7 @@ const BUILD_A_WORD_ROUNDS_EN: BuildAWordRound[] = [
     clue: "a protein that fights against invaders",
     correct: ["anti", "body"],
     pool: ["anti", "pro", "body", "graph", "ist", "tion"],
-    story: "anti- (against) + body. Direct and concrete. Pro- would mean for, supporting — pro-biotic vs. anti-biotic.",
+    story: "anti- (against) + body. Direct and concrete. Pro- would mean for, supporting, pro-biotic vs. anti-biotic.",
   },
   {
     target: "microscope",
@@ -120,7 +120,7 @@ const BUILD_A_WORD_ROUNDS_EN: BuildAWordRound[] = [
   },
   {
     target: "republic",
-    clue: "a public matter — government by the people",
+    clue: "a public matter, government by the people",
     correct: ["re", "public"],
     pool: ["re", "anti", "public", "private", "an", "ist"],
     story: "From Latin res publica, 'the public thing'. In English it splits neatly into re + public, though the Latin re here is res (thing), not 'again'.",
@@ -148,32 +148,11 @@ const BUILD_A_WORD_ROUNDS_HE: BuildAWordRound[] = [
     story: "מ + כתב. הקידומת 'מ' מציינת כלי או מקום שעוסקים בו (מ-קום, מ-קרר). כתב = כותב או מסר. ביחד: כלי לתקשורת.",
   },
   {
-    target: "תלמיד",
-    clue: "מי שלומד",
-    correct: ["ת", "למ", "יד"],
-    pool: ["ת", "מ", "למ", "מד", "יד", "ון"],
-    story: "תלמיד היא מילה מן השורש ל.מ.ד. כיום לא מפרקים אותה לקידומת 'ת' ולסיומת 'יד'; זו פשוט צורת המילה לציון מי שלומד.",
-  },
-  {
     target: "ספרייה",
     clue: "מקום שמרכז ספרים לקריאה",
     correct: ["ספר", "ייה"],
     pool: ["ספר", "ה", "ייה", "ות", "ית", "ים"],
     story: "ספר + ייה. הסיומת '-ייה' מציינת מקום (פיצוצייה, ספרייה, מאפייה). שורש ספר עם סיומת מקום = ספרייה.",
-  },
-  {
-    target: "סופר",
-    clue: "מי שכותב ספרים",
-    correct: ["סופ", "ר"],
-    pool: ["סופ", "כתב", "ר", "ה", "מ", "ים"],
-    story: "סופר היא מילה מן השורש ס.פ.ר. היא קשורה גם ל'לספור' וגם ל'לספר', ובימינו פירושה בדרך כלל אדם שכותב ספרים.",
-  },
-  {
-    target: "מורה",
-    clue: "מי שמלמד",
-    correct: ["מ", "ור", "ה"],
-    pool: ["מ", "ה", "ור", "מד", "ית", "ים"],
-    story: "מורה היא צורת הבינוני של הפועל הורה מן השורש י.ר.ה: מי שמורה ומלמד אחרים.",
   },
   {
     target: "מנהל",
@@ -202,13 +181,6 @@ const BUILD_A_WORD_ROUNDS_HE: BuildAWordRound[] = [
     correct: ["כתיב", "ה"],
     pool: ["כתיב", "כתב", "ה", "ון", "ים", "ות"],
     story: "כתיבה היא שם פעולה מן השורש כ.ת.ב: הפעולה של כתיבת מילים וסימנים על דף או מסך.",
-  },
-  {
-    target: "מערכה",
-    clue: "אוסף של דברים שמסודרים בסדר",
-    correct: ["מ", "ערכ", "ה"],
-    pool: ["מ", "ה", "ערכ", "סדר", "ים", "ות"],
-    story: "מערכה היא מילה מן השורש ע.ר.כ. פירושה יכול להיות סידור או פריסה של דברים, ובשימושים אחרים גם שלב במחזה או מסע לחימה.",
   },
 ];
 
@@ -300,7 +272,7 @@ const BUILD_A_WORD_ROUNDS_RU: BuildAWordRound[] = [
     clue: "завершить процесс письма",
     correct: ["на", "пис", "ать"],
     pool: ["на", "пере", "пис", "учи", "ать", "тель"],
-    story: "на + пис + ать. Приставка «на» добавляет завершённость (совершенный вид). Корень «пис» отвечает за смысл письма. «Ать» — глагольное окончание.",
+    story: "на + пис + ать. Приставка «на» добавляет завершённость (совершенный вид). Корень «пис» отвечает за смысл письма. «Ать», глагольное окончание.",
   },
   {
     target: "переписать",
@@ -314,7 +286,7 @@ const BUILD_A_WORD_ROUNDS_RU: BuildAWordRound[] = [
     clue: "тот, кто учит",
     correct: ["учи", "тель"],
     pool: ["учи", "пис", "тель", "ник", "ение", "ость"],
-    story: "учи + тель. Корень «уч» отвечает за обучение. Суффикс «тель» обозначает деятеля (тот, кто делает). Учитель, писатель, водитель — одна модель.",
+    story: "учи + тель. Корень «уч» отвечает за обучение. Суффикс «тель» обозначает деятеля (тот, кто делает). Учитель, писатель, водитель, одна модель.",
   },
   {
     target: "ученик",
@@ -349,14 +321,14 @@ const BUILD_A_WORD_ROUNDS_RU: BuildAWordRound[] = [
     clue: "девушка, с которой вы дружите",
     correct: ["по", "друг", "а"],
     pool: ["по", "под", "друг", "а", "ка", "ник"],
-    story: "по + друг + а. «По» — приставка, добавляющая оттенок. «Друг» — основа. «А» — окончание женского рода. Друг → подруга.",
+    story: "по + друг + а. «По», приставка, добавляющая оттенок. «Друг», основа. «А», окончание женского рода. Друг → подруга.",
   },
   {
     target: "работник",
     clue: "человек, выполняющий труд",
     correct: ["работ", "ник"],
     pool: ["работ", "учи", "ник", "тель", "к", "а"],
-    story: "работ + ник. «Работ» — основа труда. «Ник» — суффикс деятеля. Работник, школьник, ученик — стандартная модель.",
+    story: "работ + ник. «Работ», основа труда. «Ник», суффикс деятеля. Работник, школьник, ученик, стандартная модель.",
   },
   {
     target: "выходной",

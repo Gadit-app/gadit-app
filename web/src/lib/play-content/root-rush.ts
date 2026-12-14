@@ -54,7 +54,7 @@ const ROOT_RUSH_ROUNDS_EN: RootRushRound[] = [
     meaning: "to carry",
     correct: ["transport", "import", "portable"],
     distractors: ["portrait", "porch", "porridge"],
-    story: "From portare (to carry). Transport = carry across; import = carry in. Portrait LOOKS like it fits but comes from a different Latin word — protrahere (to draw forth).",
+    story: "From portare (to carry). Transport = carry across; import = carry in. Portrait LOOKS like it fits but comes from a different Latin word, protrahere (to draw forth).",
   },
   {
     root: "TELE",
@@ -70,7 +70,7 @@ const ROOT_RUSH_ROUNDS_EN: RootRushRound[] = [
     meaning: "water",
     correct: ["aquarium", "aqueduct", "aquatic"],
     distractors: ["acquire", "acrobat", "accent"],
-    story: "Latin aqua = water. Aqueduct = water-leader (carries water). Acquire LOOKS like a match but it's ad + quaerere (to seek toward) — different family altogether.",
+    story: "Latin aqua = water. Aqueduct = water-leader (carries water). Acquire LOOKS like a match but it's ad + quaerere (to seek toward), different family altogether.",
   },
   {
     root: "BIO",
@@ -86,7 +86,7 @@ const ROOT_RUSH_ROUNDS_EN: RootRushRound[] = [
     meaning: "star",
     correct: ["astronaut", "astronomy", "asterisk"],
     distractors: ["asthma", "astray", "astonish"],
-    story: "Greek aster = star. Astronaut = star-sailor (literally). Asterisk = little star. Astonish actually comes from Latin tonare (thunder) — different cosmic source.",
+    story: "Greek aster = star. Astronaut = star-sailor (literally). Asterisk = little star. Astonish actually comes from Latin tonare (thunder), different cosmic source.",
   },
   {
     root: "GEO",
@@ -102,7 +102,7 @@ const ROOT_RUSH_ROUNDS_EN: RootRushRound[] = [
     meaning: "to hear",
     correct: ["audio", "audience", "auditorium"],
     distractors: ["author", "auction", "August"],
-    story: "Latin audire = to hear. An audience is literally 'those who hear'. Author comes from auctor (originator) — totally different. August is from Augustus the emperor.",
+    story: "Latin audire = to hear. An audience is literally 'those who hear'. Author comes from auctor (originator), totally different. August is from Augustus the emperor.",
   },
   {
     root: "MAN / MANU",
@@ -118,7 +118,7 @@ const ROOT_RUSH_ROUNDS_EN: RootRushRound[] = [
     meaning: "to write, to draw",
     correct: ["photograph", "autograph", "telegraph"],
     distractors: ["grape", "gravity", "grass"],
-    story: "Greek graphein = to write. Photograph = writing with light. Autograph = self-written. The GR distractors are all unrelated — gravity is from Latin gravis (heavy).",
+    story: "Greek graphein = to write. Photograph = writing with light. Autograph = self-written. The GR distractors are all unrelated, gravity is from Latin gravis (heavy).",
   },
   {
     root: "PHONE",
@@ -349,7 +349,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "писать, записывать",
     correct: ["писатель", "письмо", "описание"],
     distractors: ["писк", "пища", "пистолет"],
-    story: "Корень ПИС восходит к индоевропейскому *peik (резать, метить). Писатель, письмо, описание — все от одного корня. Писк, пища и пистолет — другие истории.",
+    story: "Корень ПИС восходит к индоевропейскому *peik (резать, метить). Писатель, письмо, описание, все от одного корня. Писк, пища и пистолет, другие истории.",
   },
   {
     root: "ХОД-",
@@ -357,7 +357,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "идти, двигаться",
     correct: ["ходить", "поход", "выход"],
     distractors: ["хобби", "холод", "хорошо"],
-    story: "ХОД — один из самых продуктивных корней русского языка. Ходить, поход, выход, переход, заход. Хобби, холод, хорошо — совсем другие корни.",
+    story: "ХОД, один из самых продуктивных корней русского языка. Ходить, поход, выход, переход, заход. Хобби, холод, хорошо, совсем другие корни.",
   },
   {
     root: "УЧ-",
@@ -365,7 +365,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "учить, учиться, знание",
     correct: ["учитель", "ученик", "наука"],
     distractors: ["участок", "удача", "узел"],
-    story: "От УЧ происходят: учитель (тот, кто учит), ученик (тот, кто учится), учёба, наука, изучение. Участок — от ЧАСТ, удача — от ДА, узел — от УЗ.",
+    story: "От УЧ происходят: учитель (тот, кто учит), ученик (тот, кто учится), учёба, наука, изучение. Участок, от ЧАСТ, удача, от ДА, узел, от УЗ.",
   },
   {
     root: "ВОД-",
@@ -373,7 +373,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "вести, направлять",
     correct: ["водитель", "проводник", "руководитель"],
     distractors: ["вода", "вода (питьё)", "водоросль"],
-    story: "Тонкий случай: ВОД может значить «вести» (водитель) или «воду» (вода). По форме почти одинаковы, по происхождению — разные. Водитель ведёт, вода — пьём.",
+    story: "Тонкий случай: ВОД может значить «вести» (водитель) или «воду» (вода). По форме почти одинаковы, по происхождению, разные. Водитель ведёт, вода, пьём.",
   },
   {
     root: "ДОМ-",
@@ -381,7 +381,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "жилище, дом",
     correct: ["домашний", "домовой", "домовладелец"],
     distractors: ["думать", "доход", "дорога"],
-    story: "От ДОМ — самый родной корень. Домашний, домовой, домохозяйка, бездомный. Думать и доход — от других корней, лишь созвучных.",
+    story: "От ДОМ, самый родной корень. Домашний, домовой, домохозяйка, бездомный. Думать и доход, от других корней, лишь созвучных.",
   },
   {
     root: "РУК-",
@@ -389,7 +389,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "рука, действие рукой",
     correct: ["ручка", "поручение", "рукопожатие"],
     distractors: ["румяный", "руины", "рубль"],
-    story: "РУК даёт ручку, рукопожатие, рукав, поручение. Румяный — от РУМ (красный цвет щёк), руины — латинское заимствование, рубль — от РУБ (рубить).",
+    story: "РУК даёт ручку, рукопожатие, рукав, поручение. Румяный, от РУМ (красный цвет щёк), руины, латинское заимствование, рубль, от РУБ (рубить).",
   },
   {
     root: "ИГР-",
@@ -397,7 +397,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "играть, развлекаться",
     correct: ["игра", "игрушка", "выигрыш"],
     distractors: ["игла", "иго", "идея"],
-    story: "От ИГР: игра, игрушка, играть, выигрыш, проигрыш, разыграть. Игла — от ИГЛ (острый предмет), иго — от ИГ (бремя), идея — греческое.",
+    story: "От ИГР: игра, игрушка, играть, выигрыш, проигрыш, разыграть. Игла, от ИГЛ (острый предмет), иго, от ИГ (бремя), идея, греческое.",
   },
   {
     root: "СВЕТ-",
@@ -405,7 +405,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "свет, светить",
     correct: ["светлый", "рассвет", "освещение"],
     distractors: ["свежий", "сверло", "святой"],
-    story: "СВЕТ даёт светлый, рассвет, освещение, светофор. Свеча от того же корня — она светит. Свежий и святой — разные корни, лишь похожие звуком.",
+    story: "СВЕТ даёт светлый, рассвет, освещение, светофор. Свеча от того же корня, она светит. Свежий и святой, разные корни, лишь похожие звуком.",
   },
   {
     root: "РАБОТ-",
@@ -413,7 +413,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "работать, труд",
     correct: ["рабочий", "заработок", "обработка"],
     distractors: ["рабица", "радость", "ракета"],
-    story: "Корень РАБОТ происходит от РАБ (раб делал работу). Раб, рабство — однокоренные. Радость и ракета — совершенно разные источники.",
+    story: "Корень РАБОТ происходит от РАБ (раб делал работу). Раб, рабство, однокоренные. Радость и ракета, совершенно разные источники.",
   },
   {
     root: "ЛЕС-",
@@ -421,7 +421,7 @@ const ROOT_RUSH_ROUNDS_RU: RootRushRound[] = [
     meaning: "лес, древесина",
     correct: ["лесной", "лесник", "лесопилка"],
     distractors: ["лестница", "лето", "лесть"],
-    story: "ЛЕС даёт лесной, лесник, лесопилка, перелесок. Лестница — от ЛЕЗТ (лезть наверх), лето — от ЛЕТ, лесть — от ЛЕСТ (хитрость).",
+    story: "ЛЕС даёт лесной, лесник, лесопилка, перелесок. Лестница, от ЛЕЗТ (лезть наверх), лето, от ЛЕТ, лесть, от ЛЕСТ (хитрость).",
   },
 ];
 

@@ -351,7 +351,7 @@ const TWIN_TRAP_ROUNDS_HE: TwinTrapRound[] = [
     sentence: "יש לי ילד ____ ויפה.",
     options: ["אחד", "אחת"],
     correctIdx: 0,
-    explain: "אחד מתאים לזכר. ילדה אחת — לנקבה.",
+    explain: "אחד מתאים לזכר. ילדה אחת, לנקבה.",
   },
   {
     sentence: "יש לי ילדה ____ ויפה.",
@@ -390,12 +390,6 @@ const TWIN_TRAP_ROUNDS_HE: TwinTrapRound[] = [
     explain: "בא = פועל הגעה. בה = מילת יחס (ב+ה), כמו בה תלינו תקווה.",
   },
   {
-    sentence: "תלינו ב____ תקווה רבה.",
-    options: ["בא", "בה"],
-    correctIdx: 1,
-    explain: "בה = בתוכה (ב + נטיית הגוף). בא = פועל ההגעה.",
-  },
-  {
     sentence: "תן ____ את הספר, בבקשה.",
     options: ["לי", "שלי"],
     correctIdx: 0,
@@ -408,34 +402,10 @@ const TWIN_TRAP_ROUNDS_HE: TwinTrapRound[] = [
     explain: "שלי מציין בעלות. לי הוא מילת יחס שמכוונת אליי.",
   },
   {
-    sentence: "____ הוא הגיע, התחלנו לאכול.",
-    options: ["אז", "אש"],
-    correctIdx: 0,
-    explain: "אז = ציר זמן (אחר כך). אש = להבה. שתי מילים שונות לחלוטין.",
-  },
-  {
-    sentence: "ב____ ירוקה ניזון הצמח.",
-    options: ["אז", "אש"],
-    correctIdx: 1,
-    explain: "אש = להבה / חום. אז = מילת זמן (אז־אחרי כן). אל תתבלבל באותיות הדומות.",
-  },
-  {
     sentence: "הגעתי לקולנוע ____ שהסרט התחיל.",
     options: ["לפני", "בפני"],
     correctIdx: 0,
     explain: "לפני = קודם בזמן. בפני = מול אדם או בנוכחות.",
-  },
-  {
-    sentence: "עמדתי ____ קהל גדול והתרגשתי.",
-    options: ["לפני", "בפני"],
-    correctIdx: 1,
-    explain: "בפני = מול / בנוכחות. לפני = קודם. שניהם נכונים אבל בהקשרים שונים.",
-  },
-  {
-    sentence: "זה ____ דווקא נכון, יש גם דעות אחרות.",
-    options: ["לא", "לאו"],
-    correctIdx: 1,
-    explain: "לאו דווקא = ביטוי קבוע. לא לבד מציין שלילה פשוטה.",
   },
   {
     sentence: "ביקשתי ממנו לא לבוא, והוא ____ בא.",
@@ -552,31 +522,31 @@ const TWIN_TRAP_ROUNDS_RU: TwinTrapRound[] = [
     sentence: "Утром мама помогла мне ____ свитер.",
     options: ["одеть", "надеть"],
     correctIdx: 1,
-    explain: "Надеть — одежду на себя. Одеть — кого-то другого. Помнят так: надеть надежду, одеть Надежду.",
+    explain: "Надеть, одежду на себя. Одеть, кого-то другого. Помнят так: надеть надежду, одеть Надежду.",
   },
   {
     sentence: "Мама должна ____ маленького брата быстро.",
     options: ["одеть", "надеть"],
     correctIdx: 0,
-    explain: "Одеть — другого человека. Надеть — вещь на себя. Самая частая ошибка в русском языке.",
+    explain: "Одеть, другого человека. Надеть, вещь на себя. Самая частая ошибка в русском языке.",
   },
   {
     sentence: "Можно ____ у тебя сто рублей до зарплаты?",
     options: ["занять", "одолжить"],
     correctIdx: 0,
-    explain: "Занять — взять у другого. Одолжить — дать другому. Часто путают именно эту пару.",
+    explain: "Занять, взять у другого. Одолжить, дать другому. Часто путают именно эту пару.",
   },
   {
     sentence: "Не мог бы ты ____ мне свой словарь?",
     options: ["занять", "одолжить"],
     correctIdx: 1,
-    explain: "Одолжить — дать другому в долг. Занять — взять у другого. Запомните по адресату действия.",
+    explain: "Одолжить, дать другому в долг. Занять, взять у другого. Запомните по адресату действия.",
   },
   {
     sentence: "Он спросил, ____ ли я знаком с этим автором.",
     options: ["вообще", "в общем"],
     correctIdx: 0,
-    explain: "Вообще — наречие («совсем», «в принципе»). В общем — оборот для подведения итога.",
+    explain: "Вообще, наречие («совсем», «в принципе»). В общем, оборот для подведения итога.",
   },
   {
     sentence: "____, нам пора заканчивать обсуждение.",
@@ -588,55 +558,55 @@ const TWIN_TRAP_ROUNDS_RU: TwinTrapRound[] = [
     sentence: "Мне ____ заниматься, я очень занят на работе.",
     options: ["никогда", "некогда"],
     correctIdx: 1,
-    explain: "Некогда — нет времени. Никогда — ни разу, ни в какой момент. Разные части речи.",
+    explain: "Некогда, нет времени. Никогда, ни разу, ни в какой момент. Разные части речи.",
   },
   {
     sentence: "Я ____ не был в Париже, очень хочу поехать.",
     options: ["никогда", "некогда"],
     correctIdx: 0,
-    explain: "Никогда — отрицание во времени. Некогда — отсутствие времени для действия.",
+    explain: "Никогда, отрицание во времени. Некогда, отсутствие времени для действия.",
   },
   {
     sentence: "Он ____ пишет, что забыл словари дома.",
     options: ["мне", "ко мне"],
     correctIdx: 0,
-    explain: "Мне (дательный без предлога) — кому пишет. Ко мне — направление движения.",
+    explain: "Мне (дательный без предлога), кому пишет. Ко мне, направление движения.",
   },
   {
     sentence: "Завтра друзья придут ____ в гости.",
     options: ["мне", "ко мне"],
     correctIdx: 1,
-    explain: "Ко мне — куда придут. Мне — кому действие. Предлог меняет смысл.",
+    explain: "Ко мне, куда придут. Мне, кому действие. Предлог меняет смысл.",
   },
   {
     sentence: "Я хочу, ____ ты пришёл вовремя.",
     options: ["что", "чтобы"],
     correctIdx: 1,
-    explain: "Чтобы — союз цели или желания. Что — относительное местоимение или союз факта.",
+    explain: "Чтобы, союз цели или желания. Что, относительное местоимение или союз факта.",
   },
   {
     sentence: "Расскажи мне, ____ случилось вчера.",
     options: ["что", "чтобы"],
     correctIdx: 0,
-    explain: "Что — для уточняющего вопроса о факте. Чтобы — для цели или желания.",
+    explain: "Что, для уточняющего вопроса о факте. Чтобы, для цели или желания.",
   },
   {
     sentence: "Этот ученик умный, а ____ трудолюбивый.",
     options: ["тоже", "также"],
     correctIdx: 1,
-    explain: "Также — дополнение в перечислении. Тоже — присоединение к уже сказанному, обычно с глаголом.",
+    explain: "Также, дополнение в перечислении. Тоже, присоединение к уже сказанному, обычно с глаголом.",
   },
   {
     sentence: "Мой брат любит читать, и я ____.",
     options: ["тоже", "также"],
     correctIdx: 0,
-    explain: "Тоже — то же самое делает другой субъект. Также — добавление к перечислению.",
+    explain: "Тоже, то же самое делает другой субъект. Также, добавление к перечислению.",
   },
   {
     sentence: "Мне очень нравит____ читать русскую литературу.",
     options: ["ся", "ться"],
     correctIdx: 0,
-    explain: "Нравится — что делает? — без ь. Нравиться (что делать?) — с ь. Классический тест русского правописания.",
+    explain: "Нравится, что делает?, без ь. Нравиться (что делать?), с ь. Классический тест русского правописания.",
   },
 ];
 
@@ -655,7 +625,7 @@ const TWIN_TRAP_ROUNDS_KIDS_EN: TwinTrapRound[] = [
     sentence: "The children took ____ backpacks to school.",
     options: ["their", "there"],
     correctIdx: 0,
-    explain: "The backpacks belong to the children — that's whose. 'Their' means 'belonging to them'. 'There' would mean a place.",
+    explain: "The backpacks belong to the children, that's whose. 'Their' means 'belonging to them'. 'There' would mean a place.",
   },
   {
     sentence: "You have ____ hide when we play tag.",
@@ -673,7 +643,7 @@ const TWIN_TRAP_ROUNDS_KIDS_EN: TwinTrapRound[] = [
     sentence: "Can I have a ____ of that cake?",
     options: ["piece", "peace"],
     correctIdx: 0,
-    explain: "A piece is a part of something you can hold or eat. Peace means quiet or no war. Both sound the same — cake gives us the food clue.",
+    explain: "A piece is a part of something you can hold or eat. Peace means quiet or no war. Both sound the same, cake gives us the food clue.",
   },
   {
     sentence: "After the loud storm, the forest went back to ____.",
@@ -685,7 +655,7 @@ const TWIN_TRAP_ROUNDS_KIDS_EN: TwinTrapRound[] = [
     sentence: "I ____ the ball straight into the goal!",
     options: ["through", "threw"],
     correctIdx: 1,
-    explain: "'Threw' is the past of 'throw' — what your arm did. 'Through' means going in and out the other side. Both sound the same but do very different jobs.",
+    explain: "'Threw' is the past of 'throw', what your arm did. 'Through' means going in and out the other side. Both sound the same but do very different jobs.",
   },
   {
     sentence: "The little rabbit ran ____ the tunnel.",
@@ -703,7 +673,7 @@ const TWIN_TRAP_ROUNDS_KIDS_EN: TwinTrapRound[] = [
     sentence: "The turtle pulled ____ head inside its shell.",
     options: ["It's", "Its"],
     correctIdx: 1,
-    explain: "The head belongs to the turtle — that's 'its' with no apostrophe. 'It's' would mean 'it is', which doesn't fit here.",
+    explain: "The head belongs to the turtle, that's 'its' with no apostrophe. 'It's' would mean 'it is', which doesn't fit here.",
   },
 ];
 
@@ -715,12 +685,6 @@ const TWIN_TRAP_ROUNDS_KIDS_HE: TwinTrapRound[] = [
     explain: "\"את\" מציין מה אני אוהב. \"אט\" זה לאט. הבית זה משהו שאני אוהב, אז המילה שמצביעה עליו זה \"את\".",
   },
   {
-    sentence: "התינוק הולך ____ לאט.",
-    options: ["את", "אט"],
-    correctIdx: 1,
-    explain: "\"אט\" זה מילה נרדפת ללאט. \"אט אט\" זה בעצם לאט לאט. \"את\" זו מילה שמציגה מושא — לא מתאימה כאן.",
-  },
-  {
     sentence: "____ מהילדים מגיע לבית הספר?",
     options: ["מה", "מי"],
     correctIdx: 1,
@@ -730,7 +694,7 @@ const TWIN_TRAP_ROUNDS_KIDS_HE: TwinTrapRound[] = [
     sentence: "____ יש היום לארוחת צהריים?",
     options: ["מה", "מי"],
     correctIdx: 0,
-    explain: "\"מה\" שואל על דבר — אוכל, חפץ, פעולה. \"מי\" שואל רק על בני אדם. אוכל זה \"מה\".",
+    explain: "\"מה\" שואל על דבר, אוכל, חפץ, פעולה. \"מי\" שואל רק על בני אדם. אוכל זה \"מה\".",
   },
   {
     sentence: "אמא ____ לי לישון מוקדם.",
@@ -739,22 +703,10 @@ const TWIN_TRAP_ROUNDS_KIDS_HE: TwinTrapRound[] = [
     explain: "\"אמרה\" היא צורת עבר של \"לומר\". כאן אמא דיברה, לכן צריך \"אמרה\" בא'.",
   },
   {
-    sentence: "אני יודע ____ הטלפון שלך.",
-    options: ["מספר", "משפר"],
-    correctIdx: 0,
-    explain: "\"מספר\" זה ספרה או קוד. \"משפר\" זה מהשורש שפ\"ר, לעשות משהו טוב יותר. טלפון יש לו מספר, לא משפר.",
-  },
-  {
     sentence: "החתול ישב ____ העץ.",
     options: ["על", "אל"],
     correctIdx: 0,
-    explain: "\"על\" מציין למעלה — החתול הגיע לגובה על העץ. \"אל\" מציין כיוון — לכיוון העץ. פה החתול כבר על העץ.",
-  },
-  {
-    sentence: "רץ מהר ____ ההורים שלי!",
-    options: ["על", "אל"],
-    correctIdx: 1,
-    explain: "\"אל\" מציין כיוון של תנועה — רץ לכיוון ההורים. \"על\" מציין מיקום למעלה. פה זו תנועה, אז \"אל\".",
+    explain: "\"על\" מציין למעלה, החתול הגיע לגובה על העץ. \"אל\" מציין כיוון, לכיוון העץ. פה החתול כבר על העץ.",
   },
   {
     sentence: "התפוח נופל ____ העץ אל האדמה.",
@@ -766,7 +718,7 @@ const TWIN_TRAP_ROUNDS_KIDS_HE: TwinTrapRound[] = [
     sentence: "____ נתן לך את המתנה הזאת?",
     options: ["מן", "מי"],
     correctIdx: 1,
-    explain: "\"מי\" שואל על אדם. \"מן\" זה מ- ארוך למוצא. שואלים על מי שנתן — אדם — אז \"מי\".",
+    explain: "\"מי\" שואל על אדם. \"מן\" זה מ- ארוך למוצא. שואלים על מי שנתן, אדם, אז \"מי\".",
   },
 ];
 

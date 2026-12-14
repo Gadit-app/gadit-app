@@ -36,14 +36,14 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     era: "13th century",
   },
   {
-    oldMeaning: "Inspiring awe — full of wonder and reverence.",
+    oldMeaning: "Inspiring awe, full of wonder and reverence.",
     options: ["amazing", "awful", "horrid"],
     correctIdx: 1,
     story: "Awful = 'awe-ful'. Shakespeare meant 'majestic'. By the 1800s the negative sense took over. Awesome kept the positive job.",
     era: "13th century",
   },
   {
-    oldMeaning: "Causing terror — frightening to behold.",
+    oldMeaning: "Causing terror, frightening to behold.",
     options: ["terrible", "thrilling", "terrific"],
     correctIdx: 2,
     story: "Same root as terror. Both 'terrific' and 'terrible' started as fear words; only terrific flipped to positive in the 1880s.",
@@ -60,7 +60,7 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     oldMeaning: "Showing skill, learning, and sophistication. A compliment.",
     options: ["wise", "clever", "cunning"],
     correctIdx: 2,
-    story: "Cunning was praise — meant 'knowing one's craft'. Only after 1600 did it pick up the sneaky edge it has today.",
+    story: "Cunning was praise, meant 'knowing one's craft'. Only after 1600 did it pick up the sneaky edge it has today.",
     era: "12th-16th century",
   },
   {
@@ -85,17 +85,17 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     era: "14th century",
   },
   {
-    oldMeaning: "Worthy of mention — notable or remarkable.",
+    oldMeaning: "Worthy of mention, notable or remarkable.",
     options: ["egregious", "elegant", "exquisite"],
     correctIdx: 0,
-    story: "Egregious = ex grege ('outside the flock' — i.e. standing out). Originally praise. Now means 'shockingly bad'. Total 180 since the 1500s.",
+    story: "Egregious = ex grege ('outside the flock', i.e. standing out). Originally praise. Now means 'shockingly bad'. Total 180 since the 1500s.",
     era: "16th century",
   },
   {
     oldMeaning: "A young man, especially a servant.",
     options: ["boy", "knight", "knave"],
     correctIdx: 2,
-    story: "Knave used to be the German Knabe — just a boy. Card decks still use it for the Jack. The 'scoundrel' sense is a downgrade.",
+    story: "Knave used to be the German Knabe, just a boy. Card decks still use it for the Jack. The 'scoundrel' sense is a downgrade.",
     era: "Old English",
   },
   {
@@ -106,7 +106,7 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     era: "16th century",
   },
   {
-    oldMeaning: "Decisive, final — having reached an end.",
+    oldMeaning: "Decisive, final, having reached an end.",
     options: ["terminal", "ultimate", "definite"],
     correctIdx: 1,
     story: "From Latin ultimus ('last'). In formal English it still means 'final'; everyday use later broadened to 'best' or 'most extreme'.",
@@ -116,7 +116,7 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     oldMeaning: "Wide-awake; keen and energetic.",
     options: ["smart", "alert", "savvy"],
     correctIdx: 0,
-    story: "Smart originally meant 'sharp, stinging' (think 'a smart slap'). 'Clever' is a relative newcomer — only since the 1800s.",
+    story: "Smart originally meant 'sharp, stinging' (think 'a smart slap'). 'Clever' is a relative newcomer, only since the 1800s.",
     era: "Old English",
   },
   {
@@ -127,7 +127,7 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     era: "Old English",
   },
   {
-    oldMeaning: "A meal — what you sat down and chewed.",
+    oldMeaning: "A meal, what you sat down and chewed.",
     options: ["meat", "snack", "supper"],
     correctIdx: 0,
     story: "Meat originally meant any solid food. 'Sweetmeats' kept the old sense. The flesh-only meaning narrowed in the 1300s.",
@@ -151,14 +151,14 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     oldMeaning: "Perceptible by the senses; capable of being felt.",
     options: ["sane", "obvious", "sensible"],
     correctIdx: 2,
-    story: "Sensible meant 'evident to the senses'. Drifted to 'showing good sense'. The shoe brand picks the second meaning — sensible shoes, not perceivable ones.",
+    story: "Sensible meant 'evident to the senses'. Drifted to 'showing good sense'. The shoe brand picks the second meaning, sensible shoes, not perceivable ones.",
     era: "15th century",
   },
   {
     oldMeaning: "Natural, innocent, and unaffected.",
     options: ["kind", "gentle", "naive"],
     correctIdx: 2,
-    story: "Naive comes from Latin nativus — 'native, natural'. Originally meant unspoiled by city tricks. Now means gullible. Same word, harsher world.",
+    story: "Naive comes from Latin nativus, 'native, natural'. Originally meant unspoiled by city tricks. Now means gullible. Same word, harsher world.",
     era: "16th century",
   },
   {
@@ -172,7 +172,7 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
     oldMeaning: "Madness or insanity. A serious medical condition.",
     options: ["fury", "frenzy", "fanatic"],
     correctIdx: 1,
-    story: "Frenzy comes from Greek phrēn (mind) + dis-ease. Once a clinical term. Now means any wild excitement — 'shopping frenzy'. The Romans wouldn't be amused.",
+    story: "Frenzy comes from Greek phrēn (mind) + dis-ease. Once a clinical term. Now means any wild excitement, 'shopping frenzy'. The Romans wouldn't be amused.",
     era: "14th century",
   },
   {
@@ -191,13 +191,6 @@ const TIME_TRAVELER_ROUNDS_EN: TimeTravelerRound[] = [
 // Hebrew linguistic history.
 const TIME_TRAVELER_ROUNDS_HE: TimeTravelerRound[] = [
   {
-    oldMeaning: "אדם בעל מנוחה ויישוב — עשיר, בעל הון.",
-    options: ["מסכן", "עני", "אביון"],
-    correctIdx: 0,
-    story: "מ-מ׳ + שכן (יישוב, מנוחה). פעם 'מסכן' היה מי שיש לו ישוב יציב. דרך לטינית miser (אומלל) המשמעות התהפכה.",
-    era: "תקופת המקרא",
-  },
-  {
     oldMeaning: "ידיד קרוב או בן ברית.",
     options: ["אלוף", "מפקד", "מאמן"],
     correctIdx: 0,
@@ -212,39 +205,11 @@ const TIME_TRAVELER_ROUNDS_HE: TimeTravelerRound[] = [
     era: "תנ״כית",
   },
   {
-    oldMeaning: "אצל, ליד — מילת מקום.",
-    options: ["איתו", "אצלו", "עמו"],
-    correctIdx: 1,
-    story: "בעברית מקראית 'אצל' היה רק מקומי ('אצל הבאר'). המשמעות 'בבעלות / בידיעת' היא חידוש של ימי הביניים.",
-    era: "ימי הביניים",
-  },
-  {
-    oldMeaning: "פעולת הריגה והשמדה.",
-    options: ["אוכל", "טורף", "אופה"],
-    correctIdx: 0,
-    story: "'אש אוכלת' = אש משמידה. 'חרב אוכלת' = חרב הורגת. רק במאות האחרונות 'אוכל' התמקד במזון אדם.",
-    era: "תנ״כית",
-  },
-  {
-    oldMeaning: "חדר פנימי או נסתר בבית.",
-    options: ["חדר", "בית", "אולם"],
-    correctIdx: 0,
-    story: "במקרא 'חדר' היה לרוב חדר פנימי, לעיתים מוצנע. בעברית החדשה התרחבה המילה לכל חלל נפרד.",
-    era: "מקראית מאוחרת",
-  },
-  {
-    oldMeaning: "אדם שאינו זר — בן הארץ.",
+    oldMeaning: "אדם שאינו זר, בן הארץ.",
     options: ["אזרח", "תושב", "אורח"],
     correctIdx: 0,
     story: "'אזרח' במקרא = 'ילד הארץ' לעומת 'גר'. השפה החדשה אימצה את המילה למעמד פוליטי-משפטי.",
     era: "תקופת המקרא",
-  },
-  {
-    oldMeaning: "לחפש, לדרוש בהתמדה.",
-    options: ["צוהר", "שחר", "כוכב"],
-    correctIdx: 1,
-    story: "במקרא 'שיחר' פירושו לדרוש או לחפש בהתמדה, לעיתים משעת בוקר מוקדמת. בעברית החדשה 'שחר' מזוהה בעיקר עם הבוקר המוקדם.",
-    era: "מקראית מוקדמת",
   },
   {
     oldMeaning: "אישה שמניקה תינוק שאינו שלה.",
@@ -254,25 +219,11 @@ const TIME_TRAVELER_ROUNDS_HE: TimeTravelerRound[] = [
     era: "תקופת המקרא",
   },
   {
-    oldMeaning: "מי שמלמד דבריו על-פה.",
-    options: ["משנן", "מורה", "תנא"],
-    correctIdx: 2,
-    story: "'תנא' מהשורש שנ״י (לחזור, לשנן). תנא במשנה = מי שמכיר את הטקסטים על-פה. הפך למלומד היסטורי.",
-    era: "תקופת המשנה",
-  },
-  {
     oldMeaning: "חלק, גורל, חבל ארץ.",
     options: ["חבל", "גזרה", "מנה"],
     correctIdx: 1,
     story: "'גזרה' פעם הייתה חבל ארץ ('גזרה לבת ים'). הפך אחר כך ל'גזרת דין', 'גזרת חוק', וגם 'גזרת אישה'.",
     era: "תנ״כית-תלמודית",
-  },
-  {
-    oldMeaning: "מחסן או בית אוצר לתבואה ולמטבעות.",
-    options: ["מטמון", "אסם", "אוצר"],
-    correctIdx: 2,
-    story: "'אוצר' במקרא = מחסן פיזי לתבואה או מטבעות. המשמעות הפיגורטיבית ('אוצר בלום') מאוחרת.",
-    era: "תקופת המקרא",
   },
   {
     oldMeaning: "פלא, נס שמיימי.",
@@ -390,14 +341,14 @@ const TIME_TRAVELER_ROUNDS_RU: TimeTravelerRound[] = [
     oldMeaning: "Красота, очарование, привлекательность.",
     options: ["краса", "зараза", "уродство"],
     correctIdx: 1,
-    story: "В 18 веке «зараза» значила обаяние, чары. От «заразить» — поразить (взгляд, красоту). К концу 19 века смысл сполз к болезни.",
+    story: "В 18 веке «зараза» значила обаяние, чары. От «заразить», поразить (взгляд, красоту). К концу 19 века смысл сполз к болезни.",
     era: "18 век",
   },
   {
     oldMeaning: "Заклинатель, заговаривающий болезни.",
     options: ["доктор", "врач", "целитель"],
     correctIdx: 1,
-    story: "Слово «врач» от «врать» — в древности значило «говорить заклинания», шептать. Лекари-шаманы заговаривали болезни. Со временем «врать» стало ложью, а «врач» остался медиком.",
+    story: "Слово «врач» от «врать», в древности значило «говорить заклинания», шептать. Лекари-шаманы заговаривали болезни. Со временем «врать» стало ложью, а «врач» остался медиком.",
     era: "Древняя Русь",
   },
   {
@@ -418,7 +369,7 @@ const TIME_TRAVELER_ROUNDS_RU: TimeTravelerRound[] = [
     oldMeaning: "Свободный человек, кочевник.",
     options: ["казак", "странник", "беглец"],
     correctIdx: 0,
-    story: "От тюркского «казак» — свободный, не подчинённый никому. Только в Российской империи термин стал означать военное сословие.",
+    story: "От тюркского «казак», свободный, не подчинённый никому. Только в Российской империи термин стал означать военное сословие.",
     era: "16 век",
   },
   {
@@ -432,14 +383,14 @@ const TIME_TRAVELER_ROUNDS_RU: TimeTravelerRound[] = [
     oldMeaning: "Девственная, юная женщина.",
     options: ["девушка", "женщина", "невеста"],
     correctIdx: 0,
-    story: "Корень «дева» в древнерусском — нетронутая, чистая. Современное «девушка» сохранило только возрастной оттенок, потеряв исходную семантику.",
+    story: "Корень «дева» в древнерусском, нетронутая, чистая. Современное «девушка» сохранило только возрастной оттенок, потеряв исходную семантику.",
     era: "Древняя Русь",
   },
   {
     oldMeaning: "Непригодный для воинской службы.",
     options: ["лентяй", "негодяй", "трус"],
     correctIdx: 1,
-    story: "«Негодяй» в 18 веке — рекрут, не годный к службе. Постепенно слово приобрело моральную окраску и стало означать подлеца.",
+    story: "«Негодяй» в 18 веке, рекрут, не годный к службе. Постепенно слово приобрело моральную окраску и стало означать подлеца.",
     era: "18 век",
   },
   {
@@ -447,13 +398,13 @@ const TIME_TRAVELER_ROUNDS_RU: TimeTravelerRound[] = [
     options: ["мещанин", "горожанин", "купец"],
     correctIdx: 0,
     story: "«Мещанин» от польск. mieszczanin, «горожанин». В России так называли сословие городских жителей; позже слово получило оттенок «обывателя».",
-    era: "17–18 век",
+    era: "17, 18 век",
   },
   {
     oldMeaning: "Маленькая, изящная вещь.",
     options: ["игрушка", "сундук", "пустяк"],
     correctIdx: 2,
-    story: "«Пустяк» от «пустой». Изначально нейтрально — что-то небольшое, пустотелое. С 19 века значит «несущественное», часто с пренебрежением.",
+    story: "«Пустяк» от «пустой». Изначально нейтрально, что-то небольшое, пустотелое. С 19 века значит «несущественное», часто с пренебрежением.",
     era: "18 век",
   },
   {
@@ -467,7 +418,7 @@ const TIME_TRAVELER_ROUNDS_RU: TimeTravelerRound[] = [
     oldMeaning: "Маленькое окошко, отверстие в стене.",
     options: ["окно", "проём", "форточка"],
     correctIdx: 0,
-    story: "«Окно» от «око» — маленький глаз дома. В древности окна были крошечными — для тепла. Современный размер — заслуга стекла Нового времени.",
+    story: "«Окно» от «око», маленький глаз дома. В древности окна были крошечными, для тепла. Современный размер, заслуга стекла Нового времени.",
     era: "Древняя Русь",
   },
 ];

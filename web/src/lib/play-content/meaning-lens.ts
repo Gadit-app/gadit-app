@@ -62,7 +62,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "a natural water source",
     ],
     correctIdx: 1,
-    story: "'In the chair' + 'snapped' locks the mechanical sense. All four meanings share an Old English root meaning to leap or burst forth — water, season, spring, all leaping.",
+    story: "'In the chair' + 'snapped' locks the mechanical sense. All four meanings share an Old English root meaning to leap or burst forth, water, season, spring, all leaping.",
   },
   {
     word: "spring",
@@ -98,7 +98,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "an academic emblem on clothing",
     ],
     correctIdx: 1,
-    story: "Quoting 'Q' and 'u' is the giveaway — those are characters, not envelope content. English uses the same word for both for historical reasons.",
+    story: "Quoting 'Q' and 'u' is the giveaway, those are characters, not envelope content. English uses the same word for both for historical reasons.",
   },
   {
     word: "ring",
@@ -122,7 +122,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "clever or stylish (informal slang)",
     ],
     correctIdx: 1,
-    story: "'Buzzing' is the lock — only insects do that. The verb 'fly' and the noun 'fly' (insect) share a deep ancestor; the others are later add-ons.",
+    story: "'Buzzing' is the lock, only insects do that. The verb 'fly' and the noun 'fly' (insect) share a deep ancestor; the others are later add-ons.",
   },
   {
     word: "light",
@@ -134,7 +134,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "free from worry (light-hearted)",
     ],
     correctIdx: 1,
-    story: "'Backpack' + comparative 'lighter than' fixes weight. English bundled weight, brightness, and colour into one word — they come from two separate Old English roots that fused.",
+    story: "'Backpack' + comparative 'lighter than' fixes weight. English bundled weight, brightness, and colour into one word, they come from two separate Old English roots that fused.",
   },
   {
     word: "head",
@@ -146,7 +146,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "the foam on a glass of beer",
     ],
     correctIdx: 2,
-    story: "Verb-form 'heads' + 'company' + 'team' fixes leadership. From the body-part meaning English derives 'leader' (the leading head) — same metaphor as Spanish jefe.",
+    story: "Verb-form 'heads' + 'company' + 'team' fixes leadership. From the body-part meaning English derives 'leader' (the leading head), same metaphor as Spanish jefe.",
   },
   {
     word: "trunk",
@@ -170,7 +170,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "to resize while keeping proportions",
     ],
     correctIdx: 3,
-    story: "Verb 'scale' + 'fit the page' fixes the resize sense. The same word in 'scale a mountain' means to climb — yet another sense English just packed in.",
+    story: "Verb 'scale' + 'fit the page' fixes the resize sense. The same word in 'scale a mountain' means to climb, yet another sense English just packed in.",
   },
   {
     word: "race",
@@ -182,7 +182,7 @@ const MEANING_LENS_ROUNDS_EN: MeaningLensRound[] = [
       "a strong current of water",
     ],
     correctIdx: 2,
-    story: "'Heart began to' + 'deadline' fixes the speeding sense. The verb-noun ambiguity is everywhere in English — context picks the role in milliseconds.",
+    story: "'Heart began to' + 'deadline' fixes the speeding sense. The verb-noun ambiguity is everywhere in English, context picks the role in milliseconds.",
   },
 ];
 
@@ -305,7 +305,7 @@ const MEANING_LENS_ROUNDS_HE: MeaningLensRound[] = [
     sentence: "רוח הצעירים בארץ השתנתה דרמטית מאז.",
     options: [
       "תנועת אוויר",
-      "ההלך הרוח הקולקטיבי, אופי",
+      "הלך הרוח הקולקטיבי, אופי",
       "המוות והנשמה שעוזבת",
       "כיוון רוחב",
     ],
@@ -517,7 +517,7 @@ const MEANING_LENS_ROUNDS_RU: MeaningLensRound[] = [
       "географическое название",
     ],
     correctIdx: 1,
-    story: "«Длинная», «русая», «до пояса» — все слова о причёске. Русский язык даёт одной форме три разных значения с разной этимологией.",
+    story: "«Длинная», «русая», «до пояса», все слова о причёске. Русский язык даёт одной форме три разных значения с разной этимологией.",
   },
   {
     word: "замок",
@@ -529,7 +529,7 @@ const MEANING_LENS_ROUNDS_RU: MeaningLensRound[] = [
       "часть фортепиано",
     ],
     correctIdx: 0,
-    story: "«Старинный» и «средневековый» сразу выбирают замок-крепость. Если бы было «замок щёлкнул» — пришлось бы выбрать замок-механизм.",
+    story: "«Старинный» и «средневековый» сразу выбирают замок-крепость. Если бы было «замок щёлкнул», пришлось бы выбрать замок-механизм.",
   },
   {
     word: "брак",
@@ -541,7 +541,7 @@ const MEANING_LENS_ROUNDS_RU: MeaningLensRound[] = [
       "товар с изъяном",
     ],
     correctIdx: 0,
-    story: "«Счастливых лет» указывает на семейный союз. «Брак на заводе» был бы значением «дефект». Любопытно, что оба слова — омонимы из разных корней.",
+    story: "«Счастливых лет» указывает на семейный союз. «Брак на заводе» был бы значением «дефект». Любопытно, что оба слова, омонимы из разных корней.",
   },
   {
     word: "язык",
@@ -589,7 +589,7 @@ const MEANING_LENS_ROUNDS_RU: MeaningLensRound[] = [
       "огонь костра",
     ],
     correctIdx: 1,
-    story: "«Высший» и «Москвы» переключают значение на аристократическое общество. В Пушкинских временах «свет» означало именно элиту — без других пояснений.",
+    story: "«Высший» и «Москвы» переключают значение на аристократическое общество. В Пушкинских временах «свет» означало именно элиту, без других пояснений.",
   },
 ];
 
@@ -608,7 +608,7 @@ const MEANING_LENS_ROUNDS_KIDS_EN: MeaningLensRound[] = [
       "a hard shell of a fruit",
     ],
     correctIdx: 1,
-    story: "Look at the word 'dog' right before 'bark'. That's your cue — only the dog meaning of bark fits with a dog making a loud noise at someone.",
+    story: "Look at the word 'dog' right before 'bark'. That's your cue, only the dog meaning of bark fits with a dog making a loud noise at someone.",
   },
   {
     word: "bat",
@@ -632,7 +632,7 @@ const MEANING_LENS_ROUNDS_KIDS_EN: MeaningLensRound[] = [
       "the main part of a tree",
     ],
     correctIdx: 2,
-    story: "'Elephant' is your key. English uses trunk for four different things — a car boot, a chest, a tree, and an elephant's nose — but only one fits an elephant lifting a peanut.",
+    story: "'Elephant' is your key. English uses trunk for four different things, a car boot, a chest, a tree, and an elephant's nose, but only one fits an elephant lifting a peanut.",
   },
   {
     word: "star",
@@ -656,7 +656,7 @@ const MEANING_LENS_ROUNDS_KIDS_EN: MeaningLensRound[] = [
       "a small stream of water",
     ],
     correctIdx: 1,
-    story: "'Flowers begin to bloom' plants the clue. Metal wires don't have blooming seasons — only the time-of-year meaning of spring lands here.",
+    story: "'Flowers begin to bloom' plants the clue. Metal wires don't have blooming seasons, only the time-of-year meaning of spring lands here.",
   },
   {
     word: "match",
@@ -680,7 +680,7 @@ const MEANING_LENS_ROUNDS_KIDS_EN: MeaningLensRound[] = [
       "quiet and reserved",
     ],
     correctIdx: 0,
-    story: "'Lemonade' after playing outside — that's a temperature clue. An 'awesome' drink is possible but the sentence is really about how it felt to drink something cold on a warm day.",
+    story: "'Lemonade' after playing outside, that's a temperature clue. An 'awesome' drink is possible but the sentence is really about how it felt to drink something cold on a warm day.",
   },
   {
     word: "fair",
@@ -689,10 +689,10 @@ const MEANING_LENS_ROUNDS_KIDS_EN: MeaningLensRound[] = [
       "just and equal to everyone",
       "a big outdoor event with rides",
       "light-coloured hair or skin",
-      "average — not good and not bad",
+      "average, not good and not bad",
     ],
     correctIdx: 1,
-    story: "'Cotton candy and rides' can only happen at one kind of fair — the outdoor event kind. The other meanings of fair don't have rides.",
+    story: "'Cotton candy and rides' can only happen at one kind of fair, the outdoor event kind. The other meanings of fair don't have rides.",
   },
   {
     word: "watch",
@@ -734,18 +734,6 @@ const MEANING_LENS_ROUNDS_KIDS_HE: MeaningLensRound[] = [
     story: "המילה \"מים\" ו\"הר\" הם המפתח. מהעיניים של אנשים לא יוצאים מים זכים מההר. רק המשמעות של מעיין מים מתאימה למה שמתואר.",
   },
   {
-    word: "רגל",
-    sentence: "בחג הרגל כל המשפחה נסעה לסבתא.",
-    options: [
-      "החלק שהולכים איתו",
-      "חג יהודי מיוחד",
-      "קטע של שולחן",
-      "יחידה של צבא",
-    ],
-    correctIdx: 1,
-    story: "המילה \"חג\" לפני רגל היא הרמז. שלוש פעמים בשנה בתנ\"ך יש \"חג רגל\" — פסח, שבועות וסוכות. השם בא מהמצווה לעלות ברגל לירושלים.",
-  },
-  {
     word: "כוכב",
     sentence: "בלילה בהיר אפשר לראות אלפי כוכבים בשמיים.",
     options: [
@@ -767,7 +755,7 @@ const MEANING_LENS_ROUNDS_KIDS_HE: MeaningLensRound[] = [
       "לצאת החוצה",
     ],
     correctIdx: 0,
-    story: "המילים \"בגינה\" ו\"עלים אדומים\" ברורות. גינה של סבתא לא מגדלים ילדים או עובדים חדשים — רק פרחים אמיתיים עם עלים.",
+    story: "המילים \"בגינה\" ו\"עלים אדומים\" ברורות. גינה של סבתא לא מגדלים ילדים או עובדים חדשים, רק פרחים אמיתיים עם עלים.",
   },
   {
     word: "אור",
@@ -791,7 +779,7 @@ const MEANING_LENS_ROUNDS_KIDS_HE: MeaningLensRound[] = [
       "אמצע של פרי",
     ],
     correctIdx: 0,
-    story: "\"פעם חזק\" זה תיאור של פעימות הלב. המילה \"מבחן\" מזכירה התרגשות — וכשמתרגשים, הלב באמת פועם חזק. זו המשמעות הפיזית של לב.",
+    story: "\"פעם חזק\" זה תיאור של פעימות הלב. המילה \"מבחן\" מזכירה התרגשות, וכשמתרגשים, הלב באמת פועם חזק. זו המשמעות הפיזית של לב.",
   },
   {
     word: "יד",
@@ -804,18 +792,6 @@ const MEANING_LENS_ROUNDS_KIDS_HE: MeaningLensRound[] = [
     ],
     correctIdx: 0,
     story: "\"הרים\" ו\"סימן\" יחד רומזים על תנועה פיזית של איבר בגוף. אנדרטה לא מרימים כדי לסמן, וכוח לא מסמנים ככה.",
-  },
-  {
-    word: "בית",
-    sentence: "אחרי הבית הראשון של השיר הצטרפה כל הכיתה.",
-    options: [
-      "המקום שגרים בו",
-      "חלק אחד של שיר או פזמון",
-      "משפחה, קרובים",
-      "מבנה של פסוקים",
-    ],
-    correctIdx: 1,
-    story: "המילה \"שיר\" קובעת את המשמעות. שיר בנוי מבתים ופזמונים — אין לו כניסה או מטבח. הרמז השני הוא \"אחרי הראשון\" — בבית לא סופרים ככה.",
   },
   {
     word: "קר",

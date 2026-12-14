@@ -36,19 +36,7 @@ const IDIOM_DECODER_ROUNDS_EN: IdiomDecoderRound[] = [
       "leave without paying",
     ],
     correctIdx: 0,
-    story: "From ancient Greek voting — beans were dropped into jars to vote yes or no. A toppled jar revealed the count too early.",
-  },
-  {
-    idiom: "kick the bucket",
-    literal: "A person stands on an upturned bucket. They kick the bucket out from under their own feet.",
-    options: [
-      "to die",
-      "to give up on a plan",
-      "to start a fight",
-      "to leave a job suddenly",
-    ],
-    correctIdx: 0,
-    story: "Disputed origin — possibly from slaughterhouses (a beam called a bucket from which animals were hung). Dark, but the phrase outlived the practice.",
+    story: "From ancient Greek voting, beans were dropped into jars to vote yes or no. A toppled jar revealed the count too early.",
   },
   {
     idiom: "let the cat out of the bag",
@@ -60,7 +48,7 @@ const IDIOM_DECODER_ROUNDS_EN: IdiomDecoderRound[] = [
       "to make a quick decision",
     ],
     correctIdx: 1,
-    story: "Medieval markets: dishonest traders sold sacks claiming a piglet inside, but really a cat. Untying revealed the fraud — and the cat fled.",
+    story: "Medieval markets: dishonest traders sold sacks claiming a piglet inside, but really a cat. Untying revealed the fraud, and the cat fled.",
   },
   {
     idiom: "break the ice",
@@ -120,7 +108,7 @@ const IDIOM_DECODER_ROUNDS_EN: IdiomDecoderRound[] = [
       "an unimportant detail",
     ],
     correctIdx: 2,
-    story: "Coined in 1930s American slang. From the 19th-century 'cakewalk' dance contests — easy prizes for a kind of effort that barely counted as work.",
+    story: "Coined in 1930s American slang. From the 19th-century 'cakewalk' dance contests, easy prizes for a kind of effort that barely counted as work.",
   },
   {
     idiom: "cost an arm and a leg",
@@ -156,7 +144,7 @@ const IDIOM_DECODER_ROUNDS_EN: IdiomDecoderRound[] = [
       "someone is angry at you",
     ],
     correctIdx: 2,
-    story: "From tennis. The other side has done their part — the decision and the next move are now entirely yours. A polite way to say: well?",
+    story: "From tennis. The other side has done their part, the decision and the next move are now entirely yours. A polite way to say: well?",
   },
   {
     idiom: "under the weather",
@@ -219,7 +207,7 @@ const IDIOM_DECODER_ROUNDS_HE: IdiomDecoderRound[] = [
     options: [
       "התרגז במיוחד",
       "חשב מאוד קשה על משהו",
-      "אבד את ההכרה",
+      "איבד את ההכרה",
       "סיים תרגיל גופני",
     ],
     correctIdx: 1,
@@ -259,7 +247,7 @@ const IDIOM_DECODER_ROUNDS_HE: IdiomDecoderRound[] = [
       "סיים פרויקט קודם",
     ],
     correctIdx: 0,
-    story: "ביטוי מודרני, חידוש עברי. השתרש לאחרונה בעקבות תהליכי שינוי קריירה ויזמות בישראל של המאה ה-21.",
+    story: "ביטוי עברי מודרני: מי שמצא את הדלת שנפתחה לפניו, מצא הזדמנות או פתרון.",
   },
   {
     idiom: "נגע ללב",
@@ -308,18 +296,6 @@ const IDIOM_DECODER_ROUNDS_HE: IdiomDecoderRound[] = [
     ],
     correctIdx: 1,
     story: "מקראי. כלח פירושו זקנה. 'אבד עליו הכלח' = הזמן עבר עליו; הוא התיישן ואיבד רלוונטיות.",
-  },
-  {
-    idiom: "מקרי לחלוטין",
-    literal: "אדם הולך ברחוב, ופוגש בדיוק את האדם שעליו דיבר אתמול. שני הצדדים נדהמים מהמקריות הענקית.",
-    options: [
-      "תוצאה של תכנון",
-      "אירוע צפוי מראש",
-      "צירוף מקרים מיוחד",
-      "תוצאה של חוקים",
-    ],
-    correctIdx: 2,
-    story: "ביטוי שגרתי. בעברית 'מקרי' פירושו ללא תכנון או כוונה; ההפך מ'מתוכנן' או 'מכוון'.",
   },
   {
     idiom: "הרים את הראש",
@@ -478,7 +454,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "ремонтировать дом",
     ],
     correctIdx: 1,
-    story: "Баклуши — деревянные чурки для ложек. Их рубили подмастерья — работа простая, без квалификации. Со временем «бить баклуши» стало означать заниматься пустяком.",
+    story: "Баклуши, деревянные чурки для ложек. Их рубили подмастерья, работа простая, без квалификации. Со временем «бить баклуши» стало означать заниматься пустяком.",
   },
   {
     idiom: "тянуть кота за хвост",
@@ -490,7 +466,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "развлекать детей",
     ],
     correctIdx: 0,
-    story: "Идиома про затягивание времени. Хочешь сказать важное — говори быстрее. Тянешь кота за хвост — раздражаешь слушателей.",
+    story: "Идиома про затягивание времени. Хочешь сказать важное, говори быстрее. Тянешь кота за хвост, раздражаешь слушателей.",
   },
   {
     idiom: "делать из мухи слона",
@@ -514,11 +490,11 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "только летом",
     ],
     correctIdx: 2,
-    story: "Раки не свистят. На горе они не живут. Эта фраза — поэтический способ сказать «никогда». Появилась в 19 веке среди народных шуток.",
+    story: "Раки не свистят. На горе они не живут. Эта фраза, поэтический способ сказать «никогда». Появилась в 19 веке среди народных шуток.",
   },
   {
     idiom: "ни рыба ни мясо",
-    literal: "На тарелке лежит нечто. Это не рыба — нет чешуи. Это не мясо — нет мускулов. Что это вообще? Никто не может определить.",
+    literal: "На тарелке лежит нечто. Это не рыба, нет чешуи. Это не мясо, нет мускулов. Что это вообще? Никто не может определить.",
     options: [
       "странное блюдо",
       "невыразительная личность",
@@ -530,7 +506,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
   },
   {
     idiom: "семь пятниц на неделе",
-    literal: "В календаре — все семь дней пятницы. Понедельник — пятница, вторник — пятница, среда — пятница. Расписание невозможное.",
+    literal: "В календаре, все семь дней пятницы. Понедельник, пятница, вторник, пятница, среда, пятница. Расписание невозможное.",
     options: [
       "очень любить выходные",
       "часто менять решения",
@@ -538,7 +514,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "путать дни недели",
     ],
     correctIdx: 1,
-    story: "Идиома о ненадёжном человеке. Пятница в старину была базарным днём — днём обещаний. Сегодня одна пятница, завтра другая — обещания неустойчивы.",
+    story: "Идиома о ненадёжном человеке. Пятница в старину была базарным днём, днём обещаний. Сегодня одна пятница, завтра другая, обещания неустойчивы.",
   },
   {
     idiom: "сесть в калошу",
@@ -554,7 +530,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
   },
   {
     idiom: "зарубить на носу",
-    literal: "Человек берёт маленький деревянный кусочек — «нос» (записную дощечку). На нём топориком вырезает зарубки-метки, чтобы помнить дела.",
+    literal: "Человек берёт маленький деревянный кусочек, «нос» (записную дощечку). На нём топориком вырезает зарубки-метки, чтобы помнить дела.",
     options: [
       "получить травму лица",
       "запомнить навсегда",
@@ -562,11 +538,11 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "поссориться",
     ],
     correctIdx: 1,
-    story: "«Нос» — это не лицо, а маленькая дощечка для счёта (от глагола «носить»). Зарубки на ней не забывались. Современный смысл — запомнить накрепко.",
+    story: "«Нос», это не лицо, а маленькая дощечка для счёта (от глагола «носить»). Зарубки на ней не забывались. Современный смысл, запомнить накрепко.",
   },
   {
     idiom: "душа в пятки ушла",
-    literal: "У человека из груди вылетает маленькая прозрачная душа и стремительно мчится вниз — прямо в пятки. Человек стоит белый, неподвижный.",
+    literal: "У человека из груди вылетает маленькая прозрачная душа и стремительно мчится вниз, прямо в пятки. Человек стоит белый, неподвижный.",
     options: [
       "очень устать",
       "сильно испугаться",
@@ -574,7 +550,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "обидеться",
     ],
     correctIdx: 1,
-    story: "Образ испуга в славянской культуре: душа покидает тело, прячется в самое нижнее место — в пятки. От страха ноги становятся ватными.",
+    story: "Образ испуга в славянской культуре: душа покидает тело, прячется в самое нижнее место, в пятки. От страха ноги становятся ватными.",
   },
   {
     idiom: "хоть пруд пруди",
@@ -586,7 +562,7 @@ const IDIOM_DECODER_ROUNDS_RU: IdiomDecoderRound[] = [
       "ремонт водохранилища",
     ],
     correctIdx: 1,
-    story: "Идиома об изобилии. «Прудить» — строить плотину. Если чего-то «хоть пруд пруди», значит, можно из этого построить целый пруд. Старая крестьянская образность.",
+    story: "Идиома об изобилии. «Прудить», строить плотину. Если чего-то «хоть пруд пруди», значит, можно из этого построить целый пруд. Старая крестьянская образность.",
   },
 ];
 
@@ -609,7 +585,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
   },
   {
     idiom: "a piece of cake",
-    literal: "One small slice of chocolate cake sits on a white plate. That's the whole challenge — just eat this piece.",
+    literal: "One small slice of chocolate cake sits on a white plate. That's the whole challenge, just eat this piece.",
     options: [
       "something very easy",
       "a birthday treat",
@@ -629,7 +605,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
       "to read very fast",
     ],
     correctIdx: 0,
-    story: "'Hit' here means to attack a task with energy. When a student really goes at their studies, we say they hit the books — even though no actual hitting is happening.",
+    story: "'Hit' here means to attack a task with energy. When a student really goes at their studies, we say they hit the books, even though no actual hitting is happening.",
   },
   {
     idiom: "a bookworm",
@@ -653,7 +629,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
       "morning is prettier",
     ],
     correctIdx: 0,
-    story: "Real birds do wake up early to catch worms — the worms come out of the ground when the dew is fresh. From that we get: whoever starts first has the best chance.",
+    story: "Real birds do wake up early to catch worms, the worms come out of the ground when the dew is fresh. From that we get: whoever starts first has the best chance.",
   },
   {
     idiom: "spill the beans",
@@ -677,7 +653,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
       "a farm trick",
     ],
     correctIdx: 0,
-    story: "Pigs are heavy, round, and definitely can't fly. So if a kid says 'When will you clean your room?' and you answer 'When pigs fly' — you mean never.",
+    story: "Pigs are heavy, round, and definitely can't fly. So if a kid says 'When will you clean your room?' and you answer 'When pigs fly', you mean never.",
   },
   {
     idiom: "break the ice",
@@ -701,7 +677,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
       "an old lunchbox",
     ],
     correctIdx: 0,
-    story: "One rotten apple really does spoil the whole basket — a chemical from it makes the other apples go bad. That's where the saying about one bad person spoiling the group came from.",
+    story: "One rotten apple really does spoil the whole basket, a chemical from it makes the other apples go bad. That's where the saying about one bad person spoiling the group came from.",
   },
   {
     idiom: "on cloud nine",
@@ -718,18 +694,6 @@ const IDIOM_DECODER_ROUNDS_KIDS_EN: IdiomDecoderRound[] = [
 ];
 
 const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
-  {
-    idiom: "יורד גשם של חתולים וכלבים",
-    literal: "השמיים נפתחים וחתולים וכלבים אמיתיים נופלים למטה עם הגשם, נוחתים על הרחוב עם מיאו וגעגוע.",
-    options: [
-      "יורד גשם חזק מאוד",
-      "יש הרבה חיות מחמד",
-      "בא סופה מוזרה",
-      "ילדים משחקים בגשם",
-    ],
-    correctIdx: 0,
-    story: "ביטוי אנגלי משעשע ועתיק. מקורו המדויק לא ידוע, והסיפור על חתולים שנפלו מגגות קש הוא רק השערה לא מוכחת.",
-  },
   {
     idiom: "פרפרים בבטן",
     literal: "בתוך הבטן של ילד לפני מבחן, מאות פרפרים צבעוניים מעופפים ומתחככים בקירות הבטן.",
@@ -752,7 +716,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
       "לשפוך משהו בטעות",
     ],
     correctIdx: 0,
-    story: "מקורו של הביטוי מנהרות שגולשות מהחופים כשיש יותר מדי מים. משתמשים בו לרגשות — כשמישהו שמח מאוד או כועס מאוד, כאילו הרגש הגדול מדי בשבילו.",
+    story: "מקורו של הביטוי מנהרות שגולשות מהחופים כשיש יותר מדי מים. משתמשים בו לרגשות, כשמישהו שמח מאוד או כועס מאוד, כאילו הרגש הגדול מדי בשבילו.",
   },
   {
     idiom: "אין לו לב",
@@ -776,7 +740,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
       "הוא לא עובד קשה",
     ],
     correctIdx: 0,
-    story: "משתמשים בזה למי שמצליח לעשות משהו בעדינות — לצייר, לבשל, לטפל בילד. יד \"קלה\" זה יד שיודעת לגעת בלי לפגוע.",
+    story: "משתמשים בזה למי שמצליח לעשות משהו בעדינות, לצייר, לבשל, לטפל בילד. יד \"קלה\" זה יד שיודעת לגעת בלי לפגוע.",
   },
   {
     idiom: "יצא מהכלים",
@@ -788,7 +752,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
       "להתחיל לבשל",
     ],
     correctIdx: 0,
-    story: "המילה \"כלי\" בעברית עתיקה זה גם המקום שמכיל אותך — הגוף, השליטה העצמית. \"לצאת מהכלים\" זה כמו לצאת מגבולות עצמך מרוב כעס.",
+    story: "המילה \"כלי\" בעברית עתיקה זה גם המקום שמכיל אותך, הגוף, השליטה העצמית. \"לצאת מהכלים\" זה כמו לצאת מגבולות עצמך מרוב כעס.",
   },
   {
     idiom: "כשיצמח שיער על כף ידי",
@@ -800,7 +764,7 @@ const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
       "משהו מוזר",
     ],
     correctIdx: 0,
-    story: "שיער לא צומח על כף היד. אף פעם. לכן כשילד אומר \"כשיצמח שיער על כף ידי אנקה את החדר\" — הוא מתכוון: לעולם לא.",
+    story: "שיער לא צומח על כף היד. אף פעם. לכן כשילד אומר \"כשיצמח שיער על כף ידי אנקה את החדר\", הוא מתכוון: לעולם לא.",
   },
   {
     idiom: "לשבור את הקרח",
@@ -825,18 +789,6 @@ const IDIOM_DECODER_ROUNDS_KIDS_HE: IdiomDecoderRound[] = [
     ],
     correctIdx: 0,
     story: "פתגם שאומר: כשמגיעה הזדמנות טובה בחיים, תופסים אותה. מי שמהסס יותר מדי, היא לא תחזור אליו. חלק מהגרסה האנגלית של הפתגם הזה בת יותר מ-500 שנה.",
-  },
-  {
-    idiom: "יש לו זנב מהיר",
-    literal: "ילד עומד בכיתה עם זנב שועל אמיתי, וברגע שהמורה מסובבת את הראש, הזנב עף אחריו וכולו נעלם.",
-    options: [
-      "אין לו סבלנות, בורח מהר",
-      "הוא רץ מהר",
-      "הוא זריז",
-      "הוא חמקן",
-    ],
-    correctIdx: 0,
-    story: "ביטוי לילד או מבוגר שקשה לתפוס אותו במקום אחד — הוא רץ החוצה ברגע שהוא יכול, כמו שועל שנעלם מהר.",
   },
 ];
 

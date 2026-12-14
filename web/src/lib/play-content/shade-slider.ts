@@ -43,7 +43,7 @@ const SHADE_SLIDER_ROUNDS_EN: ShadeSliderRound[] = [
   {
     axis: "tiredness",
     ladder: ["drowsy", "tired", "exhausted", "drained", "spent"],
-    story: "Drowsy = couch nap. Spent = ran out of fuel. The ladder doubles as a self-check — where am I really at right now?",
+    story: "Drowsy = couch nap. Spent = ran out of fuel. The ladder doubles as a self-check, where am I really at right now?",
   },
   {
     axis: "size (large)",
@@ -63,12 +63,12 @@ const SHADE_SLIDER_ROUNDS_EN: ShadeSliderRound[] = [
   {
     axis: "cold",
     ladder: ["cool", "chilly", "cold", "freezing", "arctic"],
-    story: "Cool is welcome on a hot day. Arctic is the kind of cold that hurts. Five rungs because we need them — humans care a lot about cold.",
+    story: "Cool is welcome on a hot day. Arctic is the kind of cold that hurts. Five rungs because we need them, humans care a lot about cold.",
   },
   {
     axis: "beauty",
     ladder: ["cute", "pretty", "beautiful", "gorgeous", "stunning"],
-    story: "Cute is friendly. Stunning stops the room. The ladder is also a register — choose by occasion, not just intensity.",
+    story: "Cute is friendly. Stunning stops the room. The ladder is also a register, choose by occasion, not just intensity.",
   },
   {
     axis: "intelligence",
@@ -83,7 +83,7 @@ const SHADE_SLIDER_ROUNDS_EN: ShadeSliderRound[] = [
   {
     axis: "fear",
     ladder: ["nervous", "worried", "scared", "terrified", "petrified"],
-    story: "Nervous is butterflies. Petrified is locked in place. Literally — petrified means turned to stone. The ladder doubles as a body cue.",
+    story: "Nervous is butterflies. Petrified is locked in place. Literally, petrified means turned to stone. The ladder doubles as a body cue.",
   },
   {
     axis: "surprise",
@@ -108,7 +108,7 @@ const SHADE_SLIDER_ROUNDS_EN: ShadeSliderRound[] = [
   {
     axis: "dirtiness",
     ladder: ["grubby", "dirty", "grimy", "filthy", "squalid"],
-    story: "Grubby is kid-hands. Squalid is a public health concern. The middle rungs blur — say filthy or grimy and you'll spark a debate.",
+    story: "Grubby is kid-hands. Squalid is a public health concern. The middle rungs blur, say filthy or grimy and you'll spark a debate.",
   },
 ];
 
@@ -118,34 +118,9 @@ const SHADE_SLIDER_ROUNDS_EN: ShadeSliderRound[] = [
 // teaches register and intensity together.
 const SHADE_SLIDER_ROUNDS_HE: ShadeSliderRound[] = [
   {
-    axis: "שמחה",
-    ladder: ["מרוצה", "שמח", "צוהל", "מאושר", "מתפעם"],
-    story: "מרוצה זה מרוצה. מתפעם זה גופני, חיצוני, על-גדותיו. ההפרש בין רמות זה ההפרש בין סיפור חיים לאירוע אחד.",
-  },
-  {
-    axis: "כעס",
-    ladder: ["מצוברח", "רגוז", "כועס", "זועם", "משתולל"],
-    story: "מצוברח זה לרגע. משתולל זה אופציה לאשפוז. עברית עשירה במונחי כעס כי תרבות המקרא תיעדה אותם בקפידה.",
-  },
-  {
-    axis: "צער",
-    ladder: ["עצוב", "מצוברח", "מדוכא", "אומלל", "שבור"],
-    story: "עצוב זה רגש שבא והולך. שבור זה שלמות שאיבדה את התפר. עברית מכבדת את הצער בלא מעט רמות.",
-  },
-  {
-    axis: "רעב",
-    ladder: ["חצי שבע", "רעב", "רעב מאוד", "גווע", "מורעב"],
-    story: "מורעב הוא רעב כרוני, מצב גוף ולא תחושה. גווע זה תקופת רעב או רגע פיזיולוגי. עברית מבדילה ביניהם.",
-  },
-  {
     axis: "עייפות",
     ladder: ["מנומנם", "עייף", "מותש", "תשוש", "שבור"],
     story: "מנומנם זה מעט שינה חסרה. שבור זה הגוף נכנע. בכל רגע אנחנו על אחת מהמדרגות, אבל לא תמיד שמים לב.",
-  },
-  {
-    axis: "גודל (גדול)",
-    ladder: ["לא קטן", "גדול", "ענק", "עצום", "מפלצתי"],
-    story: "כל המילים כאן אומרות 'גדול מהרגיל'. מפלצתי כבר רומז שזה גדול עד כדי הפרעה. הסקלה הזו מעוצבת על-ידי המעצב.",
   },
   {
     axis: "חום",
@@ -161,11 +136,6 @@ const SHADE_SLIDER_ROUNDS_HE: ShadeSliderRound[] = [
     axis: "יופי",
     ladder: ["נחמד", "יפה", "יפהפה", "מהמם", "עוצר נשימה"],
     story: "נחמד זה מחמאה זהירה. עוצר נשימה זה תיאור פיזיולוגי שהמילה הפכה להיות שגרתית. ככל שעולים, הקומפלימנט הופך לתיאור.",
-  },
-  {
-    axis: "תבונה",
-    ladder: ["נבון", "חכם", "מבריק", "גאון", "גאון על-טבעי"],
-    story: "נבון זה בעל שיקול דעת. גאון על-טבעי זה דרישת שלום ליצירתיות אכזרית. עברית מאפשרת ניואנסים עדינים.",
   },
   {
     axis: "מהירות",
@@ -245,22 +215,22 @@ const SHADE_SLIDER_ROUNDS_RU: ShadeSliderRound[] = [
   {
     axis: "счастье",
     ladder: ["довольный", "весёлый", "радостный", "счастливый", "восторженный"],
-    story: "Довольный — спокойное удовлетворение. Восторженный — открытое восхищение. Лестница помогает писать живее: вместо абстрактного «счастливый» можно выбрать точное слово.",
+    story: "Довольный, спокойное удовлетворение. Восторженный, открытое восхищение. Лестница помогает писать живее: вместо абстрактного «счастливый» можно выбрать точное слово.",
   },
   {
     axis: "гнев",
     ladder: ["раздражённый", "сердитый", "злой", "разъярённый", "взбешённый"],
-    story: "Раздражённый забывает через час. Взбешённый рушит мебель. Русский язык исключительно богат словами гнева — это часть культурного кода.",
+    story: "Раздражённый забывает через час. Взбешённый рушит мебель. Русский язык исключительно богат словами гнева, это часть культурного кода.",
   },
   {
     axis: "грусть",
     ladder: ["огорчённый", "печальный", "грустный", "удручённый", "подавленный"],
-    story: "Огорчённый из-за случая. Подавленный — психологическое состояние, требующее времени. Лестница как карта внутренней погоды.",
+    story: "Огорчённый из-за случая. Подавленный, психологическое состояние, требующее времени. Лестница как карта внутренней погоды.",
   },
   {
     axis: "усталость",
     ladder: ["вялый", "уставший", "утомлённый", "измотанный", "обессиленный"],
-    story: "Вялый — нужно вздремнуть. Обессиленный — нужно несколько дней отдыха. Лестница работает как самопроверка: где я сейчас?",
+    story: "Вялый, нужно вздремнуть. Обессиленный, нужно несколько дней отдыха. Лестница работает как самопроверка: где я сейчас?",
   },
   {
     axis: "холод",
@@ -270,22 +240,22 @@ const SHADE_SLIDER_ROUNDS_RU: ShadeSliderRound[] = [
   {
     axis: "жара",
     ladder: ["тёплый", "жаркий", "горячий", "знойный", "испепеляющий"],
-    story: "Тёплый — комфортный. Испепеляющий — поэтическая гипербола. Лестница работает и в прямом, и в переносном смысле (горячий спор, испепеляющий взгляд).",
+    story: "Тёплый, комфортный. Испепеляющий, поэтическая гипербола. Лестница работает и в прямом, и в переносном смысле (горячий спор, испепеляющий взгляд).",
   },
   {
     axis: "размер (большой)",
     ladder: ["немалый", "большой", "огромный", "громадный", "колоссальный"],
-    story: "Немалый — больше среднего. Колоссальный — превосходящий описание. Все пять означают «больше нормы», но степень и регистр различаются.",
+    story: "Немалый, больше среднего. Колоссальный, превосходящий описание. Все пять означают «больше нормы», но степень и регистр различаются.",
   },
   {
     axis: "красота",
     ladder: ["милый", "красивый", "прекрасный", "великолепный", "ослепительный"],
-    story: "Милый — мягкий комплимент. Ослепительный — останавливает движение. Лестница комплиментов: подбирай по моменту, чтобы не выглядеть наигранно.",
+    story: "Милый, мягкий комплимент. Ослепительный, останавливает движение. Лестница комплиментов: подбирай по моменту, чтобы не выглядеть наигранно.",
   },
   {
     axis: "страх",
     ladder: ["обеспокоенный", "встревоженный", "испуганный", "перепуганный", "оцепенелый"],
-    story: "Обеспокоенный — лёгкая тревога. Оцепенелый — буквальный паралич от страха. Лестница описывает и эмоциональное, и физиологическое состояние.",
+    story: "Обеспокоенный, лёгкая тревога. Оцепенелый, буквальный паралич от страха. Лестница описывает и эмоциональное, и физиологическое состояние.",
   },
   {
     axis: "ум",

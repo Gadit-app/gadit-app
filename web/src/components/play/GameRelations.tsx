@@ -11,7 +11,7 @@ import { useState } from "react";
 import type { Band } from "@/lib/grade-bands";
 import { SESSION_SIZE } from "@/lib/play-engine";
 import { connectiveBandOf } from "@/lib/play-content/connectives";
-import { pickRelations, swapIn } from "@/lib/play-content/relations";
+import { pickRelations } from "@/lib/play-content/relations";
 import { GameChoose, type ChooseRound } from "./GameChoose";
 import type { PlayT } from "./GameQuiz";
 
@@ -45,7 +45,9 @@ function makeRounds(band: Band | null, c: Copy): ChooseRound[] {
       sentence: it.w,
       options,
       correct: options.indexOf(it.a),
-      filled: opp ? it.ex : swapIn(it.ex, it.w, it.a),
+      // The example sentence as written (QA 2026-12-14: with the synonym swapped in, gender and number
+      // often broke, "המכונית נסעה בדרך הראשי"); the note under it pairs the two words.
+      filled: it.ex,
       note: opp ? c.noteOpp(it.w, it.a) : c.noteSyn(it.w, it.a),
       prompt: opp ? c.askOpp : c.askSyn,
     };

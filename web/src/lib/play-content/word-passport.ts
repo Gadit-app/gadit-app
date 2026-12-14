@@ -214,7 +214,7 @@ const WORD_PASSPORT_ROUNDS_EN: WordPassportRound[] = [
     word: "tsunami",
     options: ["jp", "cn", "ke", "in"],
     correctIdx: 0,
-    story: "Japanese tsu (harbour) + nami (wave). The 'harbour wave' was named because sailors at sea felt nothing — the wave only towered at the shore.",
+    story: "Japanese tsu (harbour) + nami (wave). The 'harbour wave' was named because sailors at sea felt nothing, the wave only towered at the shore.",
   },
   {
     word: "karaoke",
@@ -292,7 +292,7 @@ const WORD_PASSPORT_ROUNDS_EN: WordPassportRound[] = [
     word: "guru",
     options: ["jp", "in", "ir", "ke"],
     correctIdx: 1,
-    story: "Sanskrit guru — 'heavy, weighty'. A teacher whose words carried weight. Adopted into English in the 1600s, exploded in usage in the 1960s.",
+    story: "Sanskrit guru, 'heavy, weighty'. A teacher whose words carried weight. Adopted into English in the 1600s, exploded in usage in the 1960s.",
   },
   {
     word: "kayak",
@@ -304,19 +304,19 @@ const WORD_PASSPORT_ROUNDS_EN: WordPassportRound[] = [
     word: "cookie",
     options: ["de", "nl", "fr", "no"],
     correctIdx: 1,
-    story: "From Dutch koekje (little cake). Dutch settlers brought the word — and the snack — to New Amsterdam, the colony that became New York.",
+    story: "From Dutch koekje (little cake). Dutch settlers brought the word, and the snack, to New Amsterdam, the colony that became New York.",
   },
   {
     word: "magazine",
     options: ["fr", "sa", "va", "ir"],
     correctIdx: 1,
-    story: "From Arabic makhzan (storehouse). Was a warehouse, then a military ammo store, then a 'storehouse of information' — the periodical sense.",
+    story: "From Arabic makhzan (storehouse). Was a warehouse, then a military ammo store, then a 'storehouse of information', the periodical sense.",
   },
   {
     word: "yacht",
     options: ["nl", "de", "no", "is"],
     correctIdx: 0,
-    story: "From Dutch jacht (hunt) — a 'jachtschip' was a fast hunting ship the Dutch used to chase pirates. Charles II got one and the elite copied him.",
+    story: "From Dutch jacht (hunt), a 'jachtschip' was a fast hunting ship the Dutch used to chase pirates. Charles II got one and the elite copied him.",
   },
   {
     word: "bungalow",
@@ -381,12 +381,6 @@ const WORD_PASSPORT_ROUNDS_HE: WordPassportRound[] = [
     story: "מערבית قهوة (qahwa). דרך הטורקית kahve הגיע המשקה לאיטליה ולצרפת, ומשם המילה הגיעה לשפות אירופה ולעברית.",
   },
   {
-    word: "אטליז",
-    options: ["va", "gr", "de", "it"],
-    correctIdx: 2,
-    story: "מאיטלקית atlante (אטלנט הנושא משא) דרך לאדינו. ביוון העתיקה איש האטלנט שחט בעלי חיים בכניסה למקדש.",
-  },
-  {
     word: "אידיוט",
     options: ["va", "gr", "ru", "de"],
     correctIdx: 1,
@@ -396,7 +390,7 @@ const WORD_PASSPORT_ROUNDS_HE: WordPassportRound[] = [
     word: "טלפון",
     options: ["va", "gr", "fr", "de"],
     correctIdx: 1,
-    story: "מיוונית tele (רחוק) + phone (קול). משם בינלאומי שנקבע במאה ה-19 בעקבות המצאת הטלפון.",
+    story: "מיוונית tele (רחוק) + phone (קול). שם בינלאומי שנקבע במאה ה-19 בעקבות המצאת הטלפון.",
   },
   {
     word: "אנציקלופדיה",
@@ -415,12 +409,6 @@ const WORD_PASSPORT_ROUNDS_HE: WordPassportRound[] = [
     options: ["fr", "it", "de", "ru"],
     correctIdx: 0,
     story: "מצרפתית jaquette, מן jaque, מעיל קצר של איכרים. אצולת הלבוש הצרפתית באה לעברית.",
-  },
-  {
-    word: "אבטיח",
-    options: ["sa", "va", "gr", "ir"],
-    correctIdx: 0,
-    story: "מערבית בִּטֵּ'יחַ (פרי הקיץ). הגיעה לעברית התלמודית דרך הסחר הערבי. אל״ף בתחילה היא חידוש עברי.",
   },
 ];
 
@@ -514,19 +502,19 @@ const WORD_PASSPORT_ROUNDS_RU: WordPassportRound[] = [
     word: "галстук",
     options: ["de", "fr", "it", "tr"],
     correctIdx: 0,
-    story: "От немецкого Halstuch — «шейный платок». Пришло в Россию в эпоху Петра I вместе с европейским костюмом и стало неотъемлемой частью русской одежды.",
+    story: "От немецкого Halstuch, «шейный платок». Пришло в Россию в эпоху Петра I вместе с европейским костюмом и стало неотъемлемой частью русской одежды.",
   },
   {
     word: "картофель",
     options: ["de", "es", "fr", "it"],
     correctIdx: 0,
-    story: "От немецкого Kartoffel, заимствованного из итальянского tartufolo (трюфель). Подобие формы дало картошке её имя в Германии, а оттуда — в Россию.",
+    story: "От немецкого Kartoffel, заимствованного из итальянского tartufolo (трюфель). Подобие формы дало картошке её имя в Германии, а оттуда, в Россию.",
   },
   {
     word: "бутерброд",
     options: ["nl", "de", "fr", "es"],
     correctIdx: 1,
-    story: "От немецкого Butterbrot — «хлеб с маслом». Заимствовано в 19 веке. В немецком звучит почти так же, как в русском.",
+    story: "От немецкого Butterbrot, «хлеб с маслом». Заимствовано в 19 веке. В немецком звучит почти так же, как в русском.",
   },
   {
     word: "сахар",
@@ -544,7 +532,7 @@ const WORD_PASSPORT_ROUNDS_RU: WordPassportRound[] = [
     word: "балкон",
     options: ["it", "fr", "es", "de"],
     correctIdx: 0,
-    story: "От итальянского balcone — выступ дома. Слово пришло в русский в 18 веке вместе с европейской архитектурой и итальянскими мастерами.",
+    story: "От итальянского balcone, выступ дома. Слово пришло в русский в 18 веке вместе с европейской архитектурой и итальянскими мастерами.",
   },
   {
     word: "макароны",
@@ -556,37 +544,37 @@ const WORD_PASSPORT_ROUNDS_RU: WordPassportRound[] = [
     word: "багаж",
     options: ["fr", "it", "de", "nl"],
     correctIdx: 0,
-    story: "От французского bagage — «то, что несут в мешке». Пришло в эпоху Екатерины II, когда французский был языком русского дворянства.",
+    story: "От французского bagage, «то, что несут в мешке». Пришло в эпоху Екатерины II, когда французский был языком русского дворянства.",
   },
   {
     word: "этаж",
     options: ["fr", "it", "de", "nl"],
     correctIdx: 0,
-    story: "От французского étage — «уровень здания». Заимствовано в 18 веке вместе с многоэтажной архитектурой европейского образца.",
+    story: "От французского étage, «уровень здания». Заимствовано в 18 веке вместе с многоэтажной архитектурой европейского образца.",
   },
   {
     word: "ангел",
     options: ["va", "gr", "sa", "ir"],
     correctIdx: 1,
-    story: "От греческого ἄγγελος — «вестник». Пришло в русский через церковнославянский язык с принятием христианства в 988 году.",
+    story: "От греческого ἄγγελος, «вестник». Пришло в русский через церковнославянский язык с принятием христианства в 988 году.",
   },
   {
     word: "лошадь",
     options: ["tr", "ir", "de", "gr"],
     correctIdx: 0,
-    story: "От тюркского alasha — лошадь, особенно низкорослая. Заимствовано в эпоху татаро-монгольского ига, когда контакты со степью были постоянными.",
+    story: "От тюркского alasha, лошадь, особенно низкорослая. Заимствовано в эпоху татаро-монгольского ига, когда контакты со степью были постоянными.",
   },
   {
     word: "школа",
     options: ["va", "gr", "fr", "de"],
     correctIdx: 1,
-    story: "От греческого scholé — «досуг», «свободное время для учёбы». Античные греки считали, что только свободный человек может учиться.",
+    story: "От греческого scholé, «досуг», «свободное время для учёбы». Античные греки считали, что только свободный человек может учиться.",
   },
   {
     word: "шоколад",
     options: ["es", "mx", "fr", "it"],
     correctIdx: 0,
-    story: "От испанского chocolate, заимствованного из ацтекского xocolātl — «горькая вода». В Россию пришло через Европу в 18 веке.",
+    story: "От испанского chocolate, заимствованного из ацтекского xocolātl, «горькая вода». В Россию пришло через Европу в 18 веке.",
   },
 ];
 
