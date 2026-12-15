@@ -4,11 +4,13 @@
  * notification carrying a question for dinner. Hebrew and English interfaces
  * only (the grade words exist for those two).
  *
- * WOD_OPEN: testers only until Gadi approves the wording.
+ * Gadi approved the wording on 2026-12-15 ("מאשר את הנוסח של מילת היום,
+ * תפתח את זה לבודקים"). WOD_OPEN stays false: the card and the parent
+ * notification reach tester families only, for a first week.
  */
 export const WOD_OPEN = false;
-/** The parent notification sends nothing (not even to testers) until Gadi approves its wording; the cron only lists. */
-export const WOD_PUSH_ON = false;
+/** The parent notification is on (approved 2026-12-15); while WOD_OPEN is false it goes to tester families only. */
+export const WOD_PUSH_ON = true;
 
 export const WOD_LANGS = new Set(["he", "en"]);
 
