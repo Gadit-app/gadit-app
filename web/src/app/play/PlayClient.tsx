@@ -81,7 +81,7 @@ import { GameConnectives, connectivesCopy } from "@/components/play/GameConnecti
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, RELATIONS_SPLIT_OPEN } from "@/lib/preview-games";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
 import { GameAbc, abcCopy } from "@/components/play/GameAbc";
 import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
@@ -3590,7 +3590,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "antonyms", "synonyms", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3618,7 +3618,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3631,7 +3631,7 @@ const GAME_COVERS = new Set<GameId>([
   "flashcards", "flashdefs", "quiz", "fillblank", "memory", "anagram", "speed",
   "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "truefalse", "context",
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
-  "scramble", "connect", "opposites", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
+  "scramble", "connect", "opposites", "antonyms", "synonyms", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
   "abc", "guide", "dagesh", "echo",
   "fullspell", "storyorder", "groups", "chain", "transsearch",
 ]);
@@ -4692,6 +4692,40 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
     {
+      // Opposites alone (Gadi 2026-12-15): the same bank, only the opposite pairs.
+      id: "antonyms",
+      title: relationsCopy(lang, "opp").title,
+      desc: relationsCopy(lang, "opp").desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !RELATIONS_SPLIT_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4" />
+        </svg>
+      ),
+    },
+    {
+      // Synonyms alone (Gadi 2026-12-15): the same bank, only the synonym pairs.
+      id: "synonyms",
+      title: relationsCopy(lang, "syn").title,
+      desc: relationsCopy(lang, "syn").desc,
+      enabled: true,
+      accent: "indigo",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !RELATIONS_SPLIT_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 9h14M5 15h14" />
+        </svg>
+      ),
+    },
+    {
       // Word forms (2026-12-12, the Mehadedim scan, wave 2): a Hebrew bank by grade band.
       id: "forms",
       title: formsCopy(lang).title,
@@ -5123,6 +5157,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "scramble" && <GameScramble {...props} />}
           {stage.game === "connect" && <GameConnectives band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "opposites" && <GameRelations band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "antonyms" && <GameRelations mode="opp" band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
+          {stage.game === "synonyms" && <GameRelations mode="syn" band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "forms" && <GameForms band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "fullspell" && <GameFullSpell band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "storyorder" && <GameStoryOrder band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}

@@ -40,6 +40,8 @@ const NAMES: Record<string, [string, string]> = {
   scramble: ["בונים משפט", "Build a sentence"],
   connect: ["מילות קישור", "Connecting words"],
   opposites: ["מילים מנוגדות ונרדפות", "Opposites and synonyms"],
+  antonyms: ["מילים מנוגדות", "Opposites"],
+  synonyms: ["מילים נרדפות", "Synonyms"],
   forms: ["צורות המילה", "Word forms"],
   riddles: ["מי אני?", "Who am I?"],
   sounds: ["משחקי צלילים", "Sound games"],

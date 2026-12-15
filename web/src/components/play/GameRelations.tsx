@@ -6,6 +6,9 @@
  * by the player's grade band. An opposite round ends on a sentence that
  * holds both words; a synonym round ends on the same sentence with the
  * synonym in place of the word, so the child hears that it means the same.
+ *
+ * Two more games on the same bank (Gadi 2026-12-15): opposites alone
+ * (מילים מנוגדות) and synonyms alone (מילים נרדפות), `mode` "opp" or "syn".
  */
 import { useState } from "react";
 import type { Band } from "@/lib/grade-bands";
@@ -34,10 +37,25 @@ const COPY: Record<string, Copy> = {
     noteSyn: (w, a) => `${w} and ${a}: almost the same`,
   },
 };
-export const relationsCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+export type RelationsMode = "both" | "opp" | "syn";
+/** The title and the card line of each of the three games. */
+const ONE: Record<"opp" | "syn", Record<string, { title: string; desc: string }>> = {
+  opp: {
+    he: { title: "מילים מנוגדות", desc: "מוצאים לכל מילה את ההפך שלה" },
+    en: { title: "Opposites", desc: "Find the opposite of each word" },
+  },
+  syn: {
+    he: { title: "מילים נרדפות", desc: "מוצאים מילה שאומרת כמעט אותו דבר" },
+    en: { title: "Synonyms", desc: "Find a word that means almost the same" },
+  },
+};
+export const relationsCopy = (lang: string, mode: RelationsMode = "both"): Copy => {
+  const c = COPY[lang] ?? COPY.en;
+  return mode === "both" ? c : { ...c, ...(ONE[mode][lang] ?? ONE[mode].en) };
+};
 
-function makeRounds(band: Band | null, c: Copy): ChooseRound[] {
-  return pickRelations(connectiveBandOf(band), SESSION_SIZE.opposites).map((it) => {
+function makeRounds(band: Band | null, c: Copy, mode: RelationsMode): ChooseRound[] {
+  return pickRelations(connectiveBandOf(band), SESSION_SIZE.opposites, mode === "both" ? undefined : mode).map((it) => {
     const options = [it.a, ...it.d];
     for (let i = options.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [options[i], options[j]] = [options[j], options[i]]; }
     const opp = it.kind === "opp";
@@ -54,19 +72,19 @@ function makeRounds(band: Band | null, c: Copy): ChooseRound[] {
   });
 }
 
-export function GameRelations({ band, onExit, lang, t }: { band: Band | null; onExit: () => void; lang: string; t: PlayT }) {
-  const c = relationsCopy(lang);
-  const [rounds, setRounds] = useState(() => makeRounds(band, c));
+export function GameRelations({ band, onExit, lang, t, mode = "both" }: { band: Band | null; onExit: () => void; lang: string; t: PlayT; mode?: RelationsMode }) {
+  const c = relationsCopy(lang, mode);
+  const [rounds, setRounds] = useState(() => makeRounds(band, c, mode));
   const [round, setRound] = useState(0);
   return (
     <GameChoose
       key={round}
       title={c.title}
-      prompt={c.askOpp}
+      prompt={mode === "syn" ? c.askSyn : c.askOpp}
       rounds={rounds}
       contentLang="he"
       onExit={onExit}
-      onReplay={() => { setRounds(makeRounds(band, c)); setRound((n) => n + 1); }}
+      onReplay={() => { setRounds(makeRounds(band, c, mode)); setRound((n) => n + 1); }}
       lang={lang}
       t={t}
     />

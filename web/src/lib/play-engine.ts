@@ -25,7 +25,9 @@ export type GameId =
   | "context"    // Context Detective: a short story with 2 or 3 blanks, written for the word set
   | "scramble"   // Build a sentence: an example sentence of a notebook word, its words shuffled (2026-12-12)
   | "connect"    // Connectives (מילות קישור), Hebrew bank by grade band (2026-12-12)
-  | "opposites"  // Opposites and synonyms (הפכים ונרדפות), Hebrew bank by grade band (2026-12-12)
+  | "opposites"  // Opposites and synonyms (מילים מנוגדות ונרדפות), Hebrew bank by grade band (2026-12-12)
+  | "antonyms"   // Opposites alone (מילים מנוגדות), the same bank (2026-12-15)
+  | "synonyms"   // Synonyms alone (מילים נרדפות), the same bank (2026-12-15)
   | "forms"      // Word forms (צורות המילה), Hebrew bank by grade band (2026-12-12)
   | "riddles"    // Who am I? (מי אני?): first-person riddles from the notebook's definitions (2026-12-12)
   | "sounds"     // Sound games before reading (משחקי צלילים): first sound, last sound, rhyme, syllables (2026-12-13)
@@ -113,6 +115,8 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   scramble: 4,  // words with a usable example sentence, in one language
   connect: 0,   // its own bank
   opposites: 0, // its own bank
+  antonyms: 0,  // the relations bank
+  synonyms: 0,  // the relations bank
   forms: 0,     // its own bank
   riddles: 4,   // words with a definition, in one language
   sounds: 0,    // its own bank
@@ -163,6 +167,8 @@ export const SESSION_SIZE: Record<GameId, number> = {
   scramble: 6,  // 6 sentences, one per word
   connect: 8,   // 8 sentences
   opposites: 8, // 4 opposites and 4 synonyms
+  antonyms: 8,  // 8 opposites
+  synonyms: 8,  // 8 synonyms
   forms: 8,     // 8 sentences
   riddles: 6,   // 6 riddles
   sounds: 6,    // 6 rounds of the chosen game

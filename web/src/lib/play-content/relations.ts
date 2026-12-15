@@ -28,9 +28,10 @@ export type RelationItem = {
   band: ConnectiveBand;
 };
 
-/** `count` items of the band, opposites and synonyms taking turns, no word twice. */
-export function pickRelations(band: ConnectiveBand, count: number): RelationItem[] {
-  const pool = (bank as RelationItem[]).filter((x) => x.band === band);
+/** `count` items of the band, opposites and synonyms taking turns, no word twice.
+ *  `only` keeps one kind (the opposites game and the synonyms game, 2026-12-15). */
+export function pickRelations(band: ConnectiveBand, count: number, only?: RelationKind): RelationItem[] {
+  const pool = (bank as RelationItem[]).filter((x) => x.band === band && (!only || x.kind === only));
   const shuffled = (k: RelationKind) => {
     const a = pool.filter((x) => x.kind === k);
     for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }

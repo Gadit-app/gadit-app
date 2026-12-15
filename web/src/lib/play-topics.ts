@@ -30,7 +30,7 @@ const GAME_TOPIC: Record<string, Topic> = {
   catch: "spelling", "catch-fair": "spelling", wordsearch: "spelling", crossword: "spelling",
   arrowword: "spelling", anagram: "spelling",
   // similar words
-  twin: "similar", friends: "similar", shade: "similar", opposites: "similar",
+  twin: "similar", friends: "similar", shade: "similar", opposites: "similar", antonyms: "similar", synonyms: "similar",
   // where words come from
   root: "origins", build: "origins", passport: "origins", time: "origins", artist: "origins",
 };
