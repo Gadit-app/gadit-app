@@ -4981,7 +4981,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   const playingGame = stage.kind === "playing" ? stage.game : null;
   const playingTitle = playingGame ? games.find((g) => g.id === playingGame)?.title ?? "" : "";
   useEffect(() => {
-    if (!playingGame || !isPaid || !DUEL_GAMES.has(playingGame)) { setDuelLauncher(null); return; }
+    // Not on the class screen (2026-12-15): a duel is for two players at home.
+    if (!playingGame || !isPaid || present || !DUEL_GAMES.has(playingGame)) { setDuelLauncher(null); return; }
     setDuelLauncher({
       label: duelCopy(lang).playThisVs,
       launch: () => {
@@ -4991,7 +4992,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     });
     return () => setDuelLauncher(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playingGame, isPaid, lang, gamePool, kidsMode, isKidPlayer, playingTitle]);
+  }, [playingGame, isPaid, present, lang, gamePool, kidsMode, isKidPlayer, playingTitle]);
 
   // ─── A lesson from workbook pages (Gadi 2026-10-11) ─────────────
   if (stage.kind === "menu" && (lessonPending || gamePending)) {
@@ -5244,7 +5245,10 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // games are not offered in another language at all.
             (g) => (!g.heOnly || lang === "he") && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
-          const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", "duel"] : [])].filter((x) => !(onTopic && OFF_TOPIC.has(x)));
+          // On the class screen there is no "play with someone" (Gadi 2026-12-15): it is a parent
+          // against a child at home, and it can match players online; the class plays together
+          // from "בזמן השיעור" (class quiz, class game).
+          const extraCards = ["catch", "catch-fair", ...(isPaid ? ["world", ...(present ? [] : ["duel"])] : [])].filter((x) => !(onTopic && OFF_TOPIC.has(x)));
           const topics = TOPICS.map((id) => ({
             id,
             games: shown.filter((g) => topicOf(g.id) === id).sort((a, b) => rank(a.id) - rank(b.id)),
@@ -5304,7 +5308,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
                   </a>
                   {/* "New" comes down by itself after a month (the council, 2026-11-15). */}
                   {playedToday.includes("fort") ? <span className="wb-play-done">✓</span> : FORT_IS_NEW && <span className="wb-play-step">{gc.fortNew}</span>}
-                  <a href="/journey" className="wb-fort-mine">{gc.myCards}</a>
+                  {/* "My cards" is one player's collection: not on the class screen (2026-12-15). */}
+                  {!present && <a href="/journey" className="wb-fort-mine">{gc.myCards}</a>}
                 </li>
               );
             }
