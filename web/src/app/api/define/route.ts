@@ -1,4 +1,4 @@
-import { curriculumHint, pinnedDefinition, pinnedHint, applyPinnedFirst } from "@/lib/curriculum-words";
+import { curriculumHint, pinnedDefinition, pinnedHint, applyPinnedSense } from "@/lib/curriculum-words";
 import { noteUncertainWord } from "@/lib/uncertain-words";
 import { fixEtymology, repeatsDefinition, dropRepeatedOrigin, needsOriginRepair } from "@/lib/etymology-guard";
 import { needsSelfDefineFix, fixSelfDefining } from "@/lib/self-define-guard";
@@ -2010,7 +2010,7 @@ export async function POST(req: NextRequest) {
 
     const basePrompt = contextSentence ? CONTEXT_PROMPT : SYSTEM_PROMPT;
     const systemPrompt = isPaid ? basePrompt + KIDS_ADDON : basePrompt;
-    // Gadi's own key-word definition, first and word for word (2026-12-15).
+    // Gadi's own key-word wording for that sense (2026-12-15); the order stays most common first.
     const pinned = contextSentence ? null : await pinnedDefinition(String(word), uiLangCode);
     const userContent = contextSentence
       ? `Word: ${word}\nSentence: ${contextSentence}\nUser's UI language (RESPOND ENTIRELY in this language, meaning text, example sentences, etymology fields, kidsExplanation, idiom meanings. Headword + original-script forms stay native): ${uiLangName}${await knownMeaningsHint(String(word), uiLangCode)}`
@@ -2236,8 +2236,8 @@ export async function POST(req: NextRequest) {
             if (needsSelfDefineFix(acceptedResult, word)) {
               acceptedResult = await fixSelfDefining(acceptedResult, word, uiLangName, 9000);
             }
-            // The school's own key-word definition stays first, word for word.
-            acceptedResult = applyPinnedFirst(acceptedResult, pinned);
+            // The school's own wording for its key-word sense, where the usual order puts it.
+            acceptedResult = applyPinnedSense(acceptedResult, pinned);
             // The etymology says where the word came from, never the definition
             // again. The repair is a second gpt-5.4 call of up to 20s, so the
             // user gets the answer without the repeated line right away and

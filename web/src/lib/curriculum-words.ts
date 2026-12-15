@@ -38,12 +38,13 @@ export async function curriculumHint(word: string): Promise<string> {
   }
 }
 
-/** Gadi's own key-word definition, from his teaching decks (Gadi 2026-12-15:
- *  "מה שכתוב כאן חייב להיות הדבר הראשון שמופיע"). Stored in
- *  curriculumWords/{id}.pinned. On the Hebrew interface it is the FIRST meaning
- *  of the word, word for word, and the children's text of that meaning; other
- *  meanings may follow. Not in context lookups, which pick the sense of a
- *  sentence. */
+/** Gadi's own key-word definition, from his teaching decks (2026-12-15),
+ *  stored in curriculumWords/{id}.pinned. On the Hebrew interface the sense it
+ *  describes uses exactly this wording (also as that sense's children's text).
+ *  It does NOT move the sense: the most common everyday meaning is always first
+ *  and field senses come after the general ones, labelled (RULE #4f; Gadi
+ *  2026-12-15: "תמיד אנחנו קודם כל שמים את ההגדרה הכי נפוצה שאנשים מכירים").
+ *  Context lookups are left alone. */
 export type PinnedDef = { def: string; label?: string; deck?: string };
 
 export async function pinnedDefinition(word: string, uiLangCode: string): Promise<PinnedDef | null> {
@@ -58,43 +59,49 @@ export async function pinnedDefinition(word: string, uiLangCode: string): Promis
   }
 }
 
-const pinnedText = (p: PinnedDef) => (p.label ? `(${p.label}) ${p.def}` : p.def);
-
-/** The prompt line that asks for the pinned definition first. */
+/** The prompt line: the school's wording for that sense, placed by the usual order. */
 export function pinnedHint(p: PinnedDef | null): string {
   if (!p) return "";
-  return `\nTHE FIRST MEANING IS FIXED (the school's own key-word definition): meanings[0].meaning must be exactly this text, word for word: "${pinnedText(p)}". Its kidsExplanation.explanation (when you write one) is exactly "${p.def}". Its examples use the word in this sense. Do not repeat this sense in another meaning; the word's other meanings follow as usual.`;
+  const field = p.label ? ` As a field sense it opens with "(${p.label}) " and, like every field sense, comes AFTER all the general everyday senses (RULE #4f).` : "";
+  return `\nSCHOOL KEY-WORD WORDING: for the sense this definition describes, the meaning text must be exactly this wording, word for word: "${p.def}". Its kidsExplanation.explanation (when you write one) is the same text.${field} The order of meanings stays as always: the most common everyday meaning first. This sense is first only when it is the word's most common meaning or its only one.`;
 }
 
 type PinMeaning = { meaning?: string; examples?: unknown; kidsExplanation?: { explanation?: string; intro?: string } | null };
 
-/** Makes sure the pinned definition is the first meaning, word for word, after
- *  every other check of a new answer (the self-definition rewrite must not
- *  touch it, so the entry is marked selfChecked). The model is asked for it
- *  in the prompt; this puts the exact text in place when it paraphrased or
- *  put the sense lower, and adds it first when it left it out. */
-export function applyPinnedFirst<T>(result: T, p: PinnedDef | null): T {
+const LABEL = /^\s*\([^)]*\)\s*/;
+const coreText = (s: unknown) =>
+  String(s ?? "")
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .replace(LABEL, "")
+    .replace(/[\s.!,;:]+$/u, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** Puts the exact wording on the sense the model wrote for it, where the model
+ *  placed it. A field sense that is not first keeps (or gets) its label. When
+ *  the model left the sense out, it is added after the general senses. */
+export function applyPinnedSense<T>(result: T, p: PinnedDef | null): T {
   if (!p) return result;
-  const r = result as { meanings?: PinMeaning[]; uncertain?: boolean; suggestedWord?: string | null; selfChecked?: boolean };
+  const r = result as { meanings?: PinMeaning[]; uncertain?: boolean; suggestedWord?: string | null };
   if (!r || !Array.isArray(r.meanings) || r.uncertain === true || String(r.suggestedWord ?? "").trim()) return result;
-  const core = (s: unknown) =>
-    String(s ?? "")
-      .normalize("NFD")
-      .replace(/\p{M}/gu, "")
-      .replace(/^\s*\([^)]*\)\s*/, "")
-      .replace(/[\s.!,;:]+$/u, "")
-      .replace(/\s+/g, " ")
-      .trim();
-  const want = core(p.def);
+  const want = coreText(p.def);
   const meanings = [...r.meanings];
-  let i = meanings.findIndex((m) => core(m?.meaning) === want || core(m?.kidsExplanation?.explanation) === want);
-  // The prompt asked for it first: a first meaning that starts the same way is it.
-  if (i < 0 && meanings.length && core(meanings[0]?.meaning).slice(0, 12) === want.slice(0, 12)) i = 0;
-  const base: PinMeaning = i >= 0 ? meanings.splice(i, 1)[0] : { examples: [] };
-  const first: PinMeaning = {
-    ...base,
-    meaning: pinnedText(p),
-    kidsExplanation: base.kidsExplanation ? { ...base.kidsExplanation, explanation: p.def } : base.kidsExplanation,
+  let i = meanings.findIndex((m) => coreText(m?.meaning) === want || coreText(m?.kidsExplanation?.explanation) === want);
+  if (i < 0) {
+    // Not there: add it at the start of the field senses (after the last general one).
+    let at = 0;
+    meanings.forEach((m, k) => { if (!LABEL.test(String(m?.meaning ?? ""))) at = k + 1; });
+    meanings.splice(at, 0, { meaning: p.def, examples: [] });
+    i = at;
+  }
+  const m = meanings[i];
+  const had = String(m?.meaning ?? "").match(LABEL)?.[0]?.trim();
+  const label = had ?? (i > 0 && p.label ? `(${p.label})` : "");
+  meanings[i] = {
+    ...m,
+    meaning: label ? `${label} ${p.def}` : p.def,
+    kidsExplanation: m?.kidsExplanation ? { ...m.kidsExplanation, explanation: p.def } : m?.kidsExplanation,
   };
-  return { ...(result as object), meanings: [first, ...meanings], selfChecked: true } as T;
+  return { ...(result as object), meanings, selfChecked: true } as T;
 }
