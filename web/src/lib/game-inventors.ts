@@ -13,6 +13,8 @@ export const GAME_INVENTORS: Record<string, { he: string; en: string }> = {
   wheel: { he: "נועם לב", en: "Noam Lev" },
   // The dictation trainer grew out of Ziv's weekly school dictation (2026-09-19).
   spell: { he: "זיו", en: "Ziv" },
+  // Word Jump grew out of Hodaya's idea "מריו" (2026-12-15); her mother agreed (Gadi).
+  jump: { he: "הודיה", en: "Hodaya" },
 };
 
 const BY: Record<string, (name: string) => string> = {

@@ -106,6 +106,7 @@ export const GAME_BANDS: Record<string, Band[]> = {
   connect: range("g12", "high"),
   opposites: range("g12", "high"),
   antonyms: range("g12", "high"),
+  jump: range("g12", "high"),
   synonyms: range("g12", "high"),
   forms: range("g12", "high"),
   riddles: range("g12", "mid"),
