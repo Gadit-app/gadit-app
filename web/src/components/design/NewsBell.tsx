@@ -23,6 +23,8 @@ const CSS = `
 .gd-news-btn { position: relative; display: inline-grid; place-items: center; cursor: pointer; }
 /* On a narrow phone the share button leaves the top bar (globals.css); the bell takes its place. */
 .wordbook .wb-shell-topbar:has(.wb-shell-lang-mobile-trigger.is-compact) .wb-shell-mobile-identity .wb-shell-share.gd-news-btn { display: inline-grid; }
+/* A phone holds no more buttons than before (Gadi 2026-12-15): beside the bell the grown-up's rank badge leaves the top bar (it stays on the home page and in the word collection). */
+@media (max-width: 430px) { .wordbook .wb-shell-topbar .wb-shell-mobile-identity:has(.gd-news-btn) .wb-rank-badge { display: none !important; } }
 .gd-news-dot { position: absolute; top: 4px; inset-inline-end: 4px; width: 9px; height: 9px; border-radius: 50%; background: #E11D48; box-shadow: 0 0 0 2px var(--surface, #fff); }
 .gd-news-panel { position: absolute; top: calc(100% + 8px); inset-inline-end: 0; width: min(360px, calc(100vw - 24px)); max-height: 70vh; overflow: auto; z-index: 1000; background: var(--surface, #fff); color: var(--ink, #0B1220); border: 1px solid var(--rule, #E5E7EB); border-radius: 16px; box-shadow: 0 18px 44px rgba(11,18,32,.22); padding: 10px; text-align: start; }
 @media (max-width: 600px) { .gd-news-panel { position: fixed; top: 64px; left: 12px; right: 12px; width: auto; } }
@@ -35,12 +37,28 @@ const CSS = `
 .gd-news-item.no-img { grid-template-columns: 1fr; }
 .gd-news-item img { width: 64px; height: 44px; object-fit: cover; border-radius: 8px; }
 .gd-news-t { font-weight: 700; font-size: 14.5px; line-height: 1.35; }
+.gd-news-d { font-size: 12px; font-weight: 600; opacity: .65; margin-bottom: 1px; }
 .gd-news-b { font-size: 13.5px; line-height: 1.45; opacity: .85; margin-top: 2px; }
 .gd-news-go { display: inline-block; margin-top: 6px; font-size: 13.5px; font-weight: 700; color: var(--teal-deep, #0F766E); text-decoration: none; }
 .gd-news-go:hover { text-decoration: underline; }
 .gd-news-me { display: inline-block; font-size: 11.5px; font-weight: 700; color: #fff; background: #0F766E; border-radius: 999px; padding: 1px 8px; margin-inline-end: 6px; vertical-align: 1px; }
 .gd-news-empty { margin: 8px 6px 10px; opacity: .8; font-size: 14px; }
 `;
+
+/** When an item came: today, yesterday, 3 days ago, then the date (Gadi 2026-12-15: "the date it happened"),
+ *  in the interface's language; a numeric date where the browser has no words for that language. */
+function whenLabel(ms: number, lang: string): string {
+  const day = (t: number) => { const d = new Date(t); return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime(); };
+  const days = Math.round((day(Date.now()) - day(ms)) / 86_400_000);
+  try {
+    const known = Intl.RelativeTimeFormat.supportedLocalesOf([lang]).length > 0;
+    if (!known) return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "numeric", year: "numeric" }).format(new Date(ms));
+    if (days >= 0 && days < 7) return new Intl.RelativeTimeFormat(lang, { numeric: "auto" }).format(-days, "day");
+    return new Intl.DateTimeFormat(lang, { day: "numeric", month: "long" }).format(new Date(ms));
+  } catch {
+    return new Date(ms).toLocaleDateString();
+  }
+}
 
 export function NewsBell() {
   const { user, familyRole, tester, classroom } = useAuth();
@@ -105,6 +123,7 @@ export function NewsBell() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   {p.image && <img src={p.image} alt="" loading="lazy" />}
                   <div>
+                    <div className="gd-news-d">{whenLabel(p.at, lang)}</div>
                     <div className="gd-news-t"><span className="gd-news-me">{c.forYou}</span>{p.title}</div>
                     {p.body && <div className="gd-news-b">{p.body}</div>}
                     {p.href && <Link className="gd-news-go" href={href(p.href)} onClick={() => setOpen(false)}>{c.open}</Link>}
@@ -116,6 +135,7 @@ export function NewsBell() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   {n.image && <img src={n.image} alt="" loading="lazy" />}
                   <div>
+                    <div className="gd-news-d">{whenLabel(newsTime(n), lang)}</div>
                     <div className="gd-news-t">{n.t.title}</div>
                     <div className="gd-news-b">{n.t.body}</div>
                     <Link className="gd-news-go" href={href(n.href)} onClick={() => setOpen(false)}>{c.open}</Link>
