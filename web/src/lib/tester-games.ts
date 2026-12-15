@@ -39,7 +39,7 @@ const NAMES: Record<string, [string, string]> = {
   fillblank: ["השלימו את החסר", "Fill the blank"],
   scramble: ["בונים משפט", "Build a sentence"],
   connect: ["מילות קישור", "Connecting words"],
-  opposites: ["הפכים ומילים נרדפות", "Opposites and synonyms"],
+  opposites: ["מילים מנוגדות ונרדפות", "Opposites and synonyms"],
   forms: ["צורות המילה", "Word forms"],
   riddles: ["מי אני?", "Who am I?"],
   sounds: ["משחקי צלילים", "Sound games"],
