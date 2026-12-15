@@ -11512,7 +11512,7 @@ html[data-theme="royal"] .wb-kid-area { --skin-bg: radial-gradient(65% 48% at 82
 /* Three calm light skins (Gadi 2026-12-15): a soft picture with a thin wash, dark ink on white cards. */
 html[data-theme="clouds"] .wb-kid-area { --skin-bg: linear-gradient(rgba(240,248,255,.30), rgba(255,251,244,.38)), url(/skins/clouds.webp); --surface:#FFFFFF; --ink:#1E3A5F; --ink-soft:#46607F; --ink-muted:#5F7590; --rule:#D3E4F3; --accent:#0284C7; --accent-2:#F59E0B; --accent-ink:#FFFFFF; }
 html[data-theme="garden"] .wb-kid-area { --skin-bg: linear-gradient(rgba(246,251,244,.30), rgba(250,252,246,.38)), url(/skins/garden.webp); --surface:#FFFFFF; --ink:#1F3B2C; --ink-soft:#46604F; --ink-muted:#5E7767; --rule:#D6E6D8; --accent:#15803D; --accent-2:#F97316; --accent-ink:#FFFFFF; }
-html[data-theme="crayons"] .wb-kid-area { --skin-bg: url(/skins/crayons-tl.webp), url(/skins/crayons-tr.webp), url(/skins/crayons-bl.webp), url(/skins/crayons-br.webp), linear-gradient(rgba(255,252,246,.16), rgba(255,252,246,.22)), url(/skins/crayons.webp); --surface:#FFFFFF; --ink:#3B2F2A; --ink-soft:#65564D; --ink-muted:#7A6A5E; --rule:#E8DCCD; --accent:#0F766E; --accent-2:#F97316; --accent-ink:#FFFFFF; }
+html[data-theme="crayons"] .wb-kid-area { --skin-bg: url(/skins/crayons-tl.webp), url(/skins/crayons-tr.webp), url(/skins/crayons-bl.webp), url(/skins/crayons-br.webp), linear-gradient(rgba(255,252,246,.16), rgba(255,252,246,.22)), url(/skins/crayons.webp?v=2); --surface:#FFFFFF; --ink:#3B2F2A; --ink-soft:#65564D; --ink-muted:#7A6A5E; --rule:#E8DCCD; --accent:#0F766E; --accent-2:#F97316; --accent-ink:#FFFFFF; }
 
 /* Contrast QA (Gadi 2026-10-16): homework, reader and say-it fields read
    --paper / --card / --hairline / --teal-deep (inline styles), which no skin
@@ -11681,7 +11681,7 @@ html[data-theme="rainbow"] .wb-kid-bg { --skin-bg: radial-gradient(60% 45% at 12
 html[data-theme="royal"] .wb-kid-bg { --skin-bg: radial-gradient(65% 48% at 82% 8%, rgba(251,191,36,.20), transparent 55%), radial-gradient(58% 45% at 14% 88%, rgba(168,85,247,.24), transparent 55%), linear-gradient(160deg,#12102A 0%,#221a4a 55%,#3a2668 100%); }
 html[data-theme="clouds"] .wb-kid-bg { --skin-bg: linear-gradient(rgba(240,248,255,.30), rgba(255,251,244,.38)), url(/skins/clouds.webp); }
 html[data-theme="garden"] .wb-kid-bg { --skin-bg: linear-gradient(rgba(246,251,244,.30), rgba(250,252,246,.38)), url(/skins/garden.webp); }
-html[data-theme="crayons"] .wb-kid-bg { --skin-bg: url(/skins/crayons-tl.webp), url(/skins/crayons-tr.webp), url(/skins/crayons-bl.webp), url(/skins/crayons-br.webp), linear-gradient(rgba(255,252,246,.16), rgba(255,252,246,.22)), url(/skins/crayons.webp); }
+html[data-theme="crayons"] .wb-kid-bg { --skin-bg: url(/skins/crayons-tl.webp), url(/skins/crayons-tr.webp), url(/skins/crayons-bl.webp), url(/skins/crayons-br.webp), linear-gradient(rgba(255,252,246,.16), rgba(255,252,246,.22)), url(/skins/crayons.webp?v=2); }
 /* Where the light skins' pictures sit (2026-12-15): on a wide screen a cover picture loses its top
    and bottom, and on a phone its sides. The clouds stay at the top and the flowers at the bottom;
    the crayon doodles are four corner pieces over plain paper, so every screen shows all four corners. */
