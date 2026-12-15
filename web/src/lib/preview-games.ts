@@ -24,5 +24,5 @@ export const WAVE6_OPEN = true; // Gadi approved the wording 2026-12-14 ("מאש
 /** The hidden saying of the arrowword (הפתגם הנסתר, 2026-12-14, from the nirim4kids scan): medium and hard Hebrew boards; waits for its wording sheet. */
 export const ARROW_SAYINGS_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאשר את הנוסח")
 /** Opposites alone and synonyms alone (מילים מנוגדות, מילים נרדפות; Gadi 2026-12-15): two games on the relations bank; waits for its wording. */
-export const RELATIONS_SPLIT_OPEN = false;
+export const RELATIONS_SPLIT_OPEN = true; // Gadi approved the wording 2026-12-15 ("אשר הנוסח תפתח עכשיו")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";
