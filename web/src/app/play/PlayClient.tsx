@@ -83,6 +83,7 @@ import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
 import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN } from "@/lib/preview-games";
+import { NEWS_OPEN, isNewGame } from "@/lib/whats-new";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
 import { GameAbc, abcCopy } from "@/components/play/GameAbc";
 import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
@@ -5438,6 +5439,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
               <li key={g.id}>
                 {badge}
                 {playedToday.includes(g.id) && <span className="wb-play-done" aria-hidden="true">✓</span>}
+                {/* A new game says so for three weeks (what's new, 2026-12-15). */}
+                {!badge && !playedToday.includes(g.id) && (NEWS_OPEN || tester || PREVIEW_LOCAL) && isNewGame(g.id) && <span className="wb-play-step">{gc.fortNew}</span>}
                 <button
                   type="button"
                   className={`wb-play-card wb-play-card-${g.accent} wb-play-cat-${g.category}${GAME_COVERS.has(g.id) ? " has-cover" : ""} ${g.enabled ? "" : "is-disabled"}`}

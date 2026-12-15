@@ -8,6 +8,7 @@ import { RTL_LANGS } from "./family-i18n";
 import { EMAIL_I18N, plural, fill, type WeeklyStrings } from "./i18n";
 import { sendDripEmail } from "./send";
 import { buildUnsubUrl } from "./registry";
+import { NEWS_OPEN, newsSince } from "@/lib/whats-new";
 
 /**
  * Weekly parent report (Gadi 2026-10-21): every Sunday morning (Israel
@@ -302,12 +303,28 @@ function childCard(c: ReportChild, C: Copy, rtl: boolean, linkLang: string): str
   return `<div dir="${dir}" style="text-align:${align};background:#F6FAF9;border:1px solid #E1EAE7;border-radius:12px;padding:16px 18px;margin:0 0 14px;">${parts.join("")}</div>`;
 }
 
+/** "New in Gadit this week" (what's new, 2026-12-15): up to three items of the
+ *  last 8 days that have text in the email's language; nothing otherwise. */
+const NEWS_HEAD: Record<string, string> = { he: "חדש ב-Gadit השבוע", en: "New in Gadit this week" };
+export function newsBlock(contentLang: string, linkLang: string, rtl: boolean, now: number): string {
+  const head = NEWS_HEAD[contentLang];
+  if (!NEWS_OPEN || !head) return "";
+  const items = newsSince(contentLang, 8, now).slice(0, 3);
+  if (items.length === 0) return "";
+  const dir = rtl ? "rtl" : "ltr";
+  const align = rtl ? "right" : "left";
+  const rows = items
+    .map((n) => `<div style="margin:8px 0 0;"><a href="${link(linkLang, n.href, `news-${n.id}`)}" style="color:#0F766E;font-weight:700;text-decoration:none;">${textHtml(n.t.title, rtl)}</a><div style="font-size:14px;line-height:1.55;color:#374151;">${textHtml(n.t.body, rtl)}</div></div>`)
+    .join("");
+  return `<div dir="${dir}" style="text-align:${align};border:1px solid #E1EAE7;border-radius:12px;padding:14px 18px;margin:0 0 14px;"><div style="font-size:15px;font-weight:800;color:#111827;">${textHtml(head, rtl)}</div>${rows}</div>`;
+}
+
 /** Pure renderer (cron, admin preview, sample). `lang` is the copy language
  *  (he, en, or a translated UI language; any other reads English);
  *  `linkLang` is the family's own UI language for the links. */
 export function renderWeeklyReport(
   kids: ReportChild[],
-  opts: { lang: string; linkLang?: string; firstName: string | null; unsubscribeUrl: string },
+  opts: { lang: string; linkLang?: string; firstName: string | null; unsubscribeUrl: string; now?: number },
 ): { subject: string; html: string; text: string } {
   const contentLang = weeklyCopyLang(opts.lang);
   const C = contentLang === "en" ? EN : copyFor(contentLang);
@@ -324,6 +341,7 @@ export function renderWeeklyReport(
   const bodyHtml =
     mdLiteToHtml(contentLang, intro.join("\n\n")) +
     kids.map((k) => childCard(k, C, he, linkLang)).join("") +
+    newsBlock(contentLang, linkLang, he, opts.now ?? Date.now()) +
     mdLiteToHtml(contentLang, active.length ? C.outroActive : C.outroQuiet);
   const helpBase = linkLang === "en" ? SITE : `${SITE}/${linkLang}`;
   const html = renderEmailHtmlV2({

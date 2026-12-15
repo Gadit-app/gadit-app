@@ -35,6 +35,7 @@ import { useHref } from "@/lib/href";
 import { useTheme } from "@/lib/appearance";
 import { TopRankBadge } from "./KidsGameHeader";
 import { useKidsMode } from "@/lib/use-kids-mode";
+import { NewsBell } from "@/components/design/NewsBell";
 import { WordiesChip } from "@/components/WordiesChip";
 import { resolvePartnerArea } from "@/lib/partner-nav";
 import { CLASSROOM_HUB_PATH, isClassroomUid } from "@/lib/classroom-account";
@@ -331,6 +332,8 @@ export function WbUserMenu() {
         gap: 8,
       }}
     >
+      {/* What's new (Gadi 2026-12-15): a bell with a dot while something is unseen. */}
+      <NewsBell />
       {/* Support: a small "?" to the guides on every signed-in page, for the
           grown-ups (Gadi 2026-10-25). Same round button as Share. */}
       {planReady && familyRole !== "kid" && !kidsOn && (

@@ -45,6 +45,7 @@ const UpgradeModal = nextDynamic(() => import("@/components/UpgradeModal").then(
 // copy loads only for a signed-in family, never on the anonymous homepage.
 const FamilySetupChecklist = nextDynamic(() => import("./family/FamilySetupChecklist").then((m) => m.FamilySetupChecklist), { ssr: false });
 const WhatsNewReadingCheck = nextDynamic(() => import("@/components/WhatsNewReadingCheck").then((m) => m.WhatsNewReadingCheck), { ssr: false });
+const NewsCard = nextDynamic(() => import("@/components/NewsCard").then((m) => m.NewsCard), { ssr: false });
 
 // Single source of truth: the shared LANGUAGES registry, so the homepage
 // switcher never drifts behind newly-added UI languages (it used to be a
@@ -460,6 +461,8 @@ export function HomePage() {
             </a>
           )}
 
+          {/* What's new for a child: one card, the newest unseen item (2026-12-15). */}
+          {familyRole === "kid" && <NewsCard />}
           {/* Kid's own progress, right under the search — their streak,
               weekly goal and explorer rank the moment they open the app. */}
           {familyRole === "kid" && kidDates && kidDates.length > 0 && (
