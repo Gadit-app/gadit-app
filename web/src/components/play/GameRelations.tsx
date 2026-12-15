@@ -18,7 +18,7 @@ import type { PlayT } from "./GameQuiz";
 type Copy = { title: string; desc: string; askOpp: string; askSyn: string; noteOpp: (w: string, a: string) => string; noteSyn: (w: string, a: string) => string };
 const COPY: Record<string, Copy> = {
   he: {
-    title: "הפכים ונרדפות",
+    title: "הפכים ומילים נרדפות",
     desc: "מוצאים את ההפך, ואת המילה שאומרת כמעט אותו דבר",
     askOpp: "מה ההפך של המילה?",
     askSyn: "איזו מילה אומרת כמעט אותו דבר?",

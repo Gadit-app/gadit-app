@@ -11509,6 +11509,10 @@ html[data-theme="cosmos"] .wb-kid-area { --skin-bg: radial-gradient(60% 42% at 7
 html[data-theme="lava"] .wb-kid-area { --skin-bg: radial-gradient(72% 52% at 50% 102%, rgba(239,68,68,.32), transparent 60%), radial-gradient(40% 30% at 85% 20%, rgba(249,115,22,.16), transparent 55%), linear-gradient(180deg,#1a0a0a 0%,#2b0f0f 55%,#4a1410 100%); --surface:#2A1212; --ink:#FFEDE8; --ink-soft:#E4B9AE; --ink-muted:#C08D82; --rule:#4A1F1A; --accent:#F97316; --accent-2:#EF4444; --accent-ink:#2A0A08; }
 html[data-theme="rainbow"] .wb-kid-area { --skin-bg: radial-gradient(60% 45% at 12% 8%, rgba(244,114,182,.22), transparent 55%), radial-gradient(60% 45% at 90% 14%, rgba(56,189,248,.20), transparent 55%), radial-gradient(70% 50% at 50% 108%, rgba(168,85,247,.16), transparent 60%), linear-gradient(160deg,#FFF4FB 0%,#F3F0FF 52%,#EAF7FF 100%); --surface:#FFFFFF; --ink:#2A1533; --ink-soft:#5E4864; --ink-muted:#7C6783; --rule:#F0DCEC; --accent:#EC4899; --accent-2:#38BDF8; --accent-ink:#FFFFFF; }
 html[data-theme="royal"] .wb-kid-area { --skin-bg: radial-gradient(65% 48% at 82% 8%, rgba(251,191,36,.20), transparent 55%), radial-gradient(58% 45% at 14% 88%, rgba(168,85,247,.24), transparent 55%), linear-gradient(160deg,#12102A 0%,#221a4a 55%,#3a2668 100%); --surface:#1B1740; --ink:#F6F1FF; --ink-soft:#CBBEE8; --ink-muted:#998BC0; --rule:#332A5E; --accent:#FBBF24; --accent-2:#A855F7; --accent-ink:#1A1030; }
+/* Three calm light skins (Gadi 2026-12-15): a soft picture with a thin wash, dark ink on white cards. */
+html[data-theme="clouds"] .wb-kid-area { --skin-bg: linear-gradient(rgba(240,248,255,.30), rgba(255,251,244,.38)), url(/skins/clouds.webp); --surface:#FFFFFF; --ink:#1E3A5F; --ink-soft:#46607F; --ink-muted:#5F7590; --rule:#D3E4F3; --accent:#0284C7; --accent-2:#F59E0B; --accent-ink:#FFFFFF; }
+html[data-theme="garden"] .wb-kid-area { --skin-bg: linear-gradient(rgba(246,251,244,.30), rgba(250,252,246,.38)), url(/skins/garden.webp); --surface:#FFFFFF; --ink:#1F3B2C; --ink-soft:#46604F; --ink-muted:#5E7767; --rule:#D6E6D8; --accent:#15803D; --accent-2:#F97316; --accent-ink:#FFFFFF; }
+html[data-theme="crayons"] .wb-kid-area { --skin-bg: linear-gradient(rgba(255,252,246,.22), rgba(255,252,246,.30)), url(/skins/crayons.webp); --surface:#FFFFFF; --ink:#3B2F2A; --ink-soft:#65564D; --ink-muted:#7A6A5E; --rule:#E8DCCD; --accent:#0F766E; --accent-2:#F97316; --accent-ink:#FFFFFF; }
 
 /* Contrast QA (Gadi 2026-10-16): homework, reader and say-it fields read
    --paper / --card / --hairline / --teal-deep (inline styles), which no skin
@@ -11548,7 +11552,7 @@ html[data-theme] .wb-kid-area .wb-notebook-cta:hover { background: var(--teal-de
 html[data-theme] .wb-kid-area :is(.wb-hw-tonight-k, .wb-hw-back, .wb-hw-add-small, .wb-hw-add-btn, .wb-learn-simple-link, .wb-dict-change, .wb-pick-ok),
 html[data-theme="dark"] .wordbook :is(.wb-hw-tonight-k, .wb-hw-back, .wb-hw-add-small, .wb-hw-add-btn, .wb-learn-simple-link, .wb-dict-change, .wb-pick-ok) { color: var(--teal-deep); }
 /* Light skins: the browser's grey placeholder was 2.9 on their tinted fields. */
-html:is([data-theme="candy"], [data-theme="rainbow"]) .wb-kid-area :is(input, textarea)::placeholder { color: var(--ink-muted); opacity: 1; }
+html:is([data-theme="candy"], [data-theme="rainbow"], [data-theme="clouds"], [data-theme="garden"], [data-theme="crayons"]) .wb-kid-area :is(input, textarea)::placeholder { color: var(--ink-muted); opacity: 1; }
 /* Kids Mode washes on the games page, over the dark ground for an adult in Dark. */
 html[data-theme="dark"] .wordbook.wb-play-page.is-kids-mode:not(.wb-kid-area),
 html[data-theme="dark"] .wordbook .wb-play-page.is-kids-mode:not(.wb-kid-area) {
@@ -11675,6 +11679,9 @@ html[data-theme="cosmos"] .wb-kid-bg { --skin-bg: radial-gradient(60% 42% at 76%
 html[data-theme="lava"] .wb-kid-bg { --skin-bg: radial-gradient(72% 52% at 50% 102%, rgba(239,68,68,.32), transparent 60%), radial-gradient(40% 30% at 85% 20%, rgba(249,115,22,.16), transparent 55%), linear-gradient(180deg,#1a0a0a 0%,#2b0f0f 55%,#4a1410 100%); }
 html[data-theme="rainbow"] .wb-kid-bg { --skin-bg: radial-gradient(60% 45% at 12% 8%, rgba(244,114,182,.22), transparent 55%), radial-gradient(60% 45% at 90% 14%, rgba(56,189,248,.20), transparent 55%), radial-gradient(70% 50% at 50% 108%, rgba(168,85,247,.16), transparent 60%), linear-gradient(160deg,#FFF4FB 0%,#F3F0FF 52%,#EAF7FF 100%); }
 html[data-theme="royal"] .wb-kid-bg { --skin-bg: radial-gradient(65% 48% at 82% 8%, rgba(251,191,36,.20), transparent 55%), radial-gradient(58% 45% at 14% 88%, rgba(168,85,247,.24), transparent 55%), linear-gradient(160deg,#12102A 0%,#221a4a 55%,#3a2668 100%); }
+html[data-theme="clouds"] .wb-kid-bg { --skin-bg: linear-gradient(rgba(240,248,255,.30), rgba(255,251,244,.38)), url(/skins/clouds.webp); }
+html[data-theme="garden"] .wb-kid-bg { --skin-bg: linear-gradient(rgba(246,251,244,.30), rgba(250,252,246,.38)), url(/skins/garden.webp); }
+html[data-theme="crayons"] .wb-kid-bg { --skin-bg: linear-gradient(rgba(255,252,246,.22), rgba(255,252,246,.30)), url(/skins/crayons.webp); }
 
 /* Kids gamification tiles (premium redesign, Gadi 2026-08-18). Three tiles
    in ONE row on the child's home/notebook; theme-aware surface cards with a

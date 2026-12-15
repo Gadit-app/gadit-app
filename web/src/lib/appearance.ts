@@ -24,6 +24,9 @@ export type ThemeId =
   | "space"
   | "ocean"
   | "candy"
+  | "clouds"
+  | "garden"
+  | "crayons"
   | "jungle"
   | "neon"
   | "sunset"
@@ -55,6 +58,14 @@ export const THEMES: ThemeMeta[] = [
     name: { he: "בהיר", en: "Light", ar: "فاتح", ru: "Светлая" } },
   { id: "dark", kind: "adult", emoji: "🌙", dark: true, swatch: ["#0F1622", "#1B2432", "#2DD4BF"],
     name: { he: "כהה", en: "Dark", ar: "داكن", ru: "Тёمная" } },
+  // Three calm LIGHT skins (Gadi 2026-12-15: "most skins are dark"; light, still a child's
+  // world, but not loud). Free from the start, first in the list after Light.
+  { id: "clouds", kind: "kid", emoji: "☁️", dark: false, swatch: ["#DCEEFB", "#0284C7", "#F59E0B"],
+    name: { he: "עננים", en: "Clouds", ar: "سحب", ru: "Облака" } },
+  { id: "garden", kind: "kid", emoji: "🌼", dark: false, swatch: ["#E6F2E4", "#15803D", "#F97316"],
+    name: { he: "גינה", en: "Garden", ar: "حديقة", ru: "Сад" } },
+  { id: "crayons", kind: "kid", emoji: "🖍️", dark: false, swatch: ["#F6EFE4", "#0F766E", "#F97316"],
+    name: { he: "עפרונות", en: "Crayons", ar: "أقلام تلوين", ru: "Карандаши" } },
   // The 5 original skins — always free.
   { id: "space", kind: "kid", emoji: "🚀", dark: true, swatch: ["#0B1030", "#7C3AED", "#22D3EE"],
     name: { he: "חלל", en: "Space", ar: "الفضاء", ru: "Космос" } },
@@ -107,6 +118,9 @@ const THEME_NAMES_I18N: Partial<Record<ThemeId, Record<string, string>>> = {
   lava: { ar: "الحمم", ru: "Лава", es: "Lava", pt: "Lava", fr: "Lave", de: "Lava", cs: "Láva", sk: "Láva", it: "Lava", ja: "マグマ", hi: "लावा", am: "ላቫ", uk: "Лава", tr: "Lav", pl: "Lawa", fa: "گدازه", id: "Lava", nl: "Lava", el: "Λάβα", zu: "I-Lava", xh: "I-Lava", nso: "Lava", tn: "Lava", st: "Lava", ts: "Ndzilo", ss: "I-Lava", ve: "Lava", nr: "I-Lava", vi: "Dung nham", fil: "Lava", af: "Lawa", sw: "Lava", "zh-CN": "熔岩", "zh-TW": "熔岩", ko: "용암", th: "ลาวา", bn: "লাভা", da: "Lava", hu: "Láva" },
   rainbow: { ar: "قوس قزح", ru: "Радуга", es: "Arcoíris", pt: "Arco-íris", fr: "Arc-en-ciel", de: "Regenbogen", cs: "Duha", sk: "Dúha", it: "Arcobaleno", ja: "レインボー", hi: "इंद्रधनुष", am: "ቀስተ ደመና", uk: "Веселка", tr: "Gökkuşağı", pl: "Tęcza", fa: "رنگین‌کمان", id: "Pelangi", nl: "Regenboog", el: "Ουράνιο τόξο", zu: "Uthingo", xh: "Uthingo lwenkosazana", nso: "Molalatladi", tn: "Mogokolodi", st: "Mookodi", ts: "Mihlovo", ss: "Lutsingo", ve: "Mivhala yoṱhe", nr: "Uthingo", vi: "Cầu vồng", fil: "Bahaghari", af: "Reënboog", sw: "Upinde wa Mvua", "zh-CN": "彩虹", "zh-TW": "彩虹", ko: "무지개", th: "สายรุ้ง", bn: "রংধনু", da: "Regnbue", hu: "Szivárvány" },
   royal: { ar: "ملكي", ru: "Королевская", es: "Real", pt: "Real", fr: "Royal", de: "Königlich", cs: "Královský", sk: "Kráľovský", it: "Reale", ja: "ロイヤル", hi: "शाही", am: "ንጉሣዊ", uk: "Королівська", tr: "Kraliyet", pl: "Królewski", fa: "سلطنتی", id: "Kerajaan", nl: "Koninklijk", el: "Βασιλικό", zu: "Ubukhosi", xh: "Ubukumkani", nso: "Bogoši", tn: "Bogosi", st: "Borena", ts: "Vuhosi", ss: "Bukhosi", ve: "Vhuhosi", nr: "Ubukosi", vi: "Hoàng gia", fil: "Panghari", af: "Koninklik", sw: "Kifalme", "zh-CN": "皇家", "zh-TW": "皇家", ko: "로열", th: "ราชวงศ์", bn: "রাজকীয়", da: "Kongelig", hu: "Királyi" },
+  clouds: { ar: "سحب", ru: "Облака", es: "Nubes", pt: "Nuvens", fr: "Nuages", de: "Wolken", cs: "Mraky", sk: "Oblaky", it: "Nuvole", ja: "くも", hi: "बादल", am: "ደመና", uk: "Хмари", tr: "Bulutlar", pl: "Chmury", fa: "ابرها", id: "Awan", nl: "Wolken", el: "Σύννεφα", zu: "Amafu", xh: "Amafu", nso: "Maru", tn: "Maru", st: "Maru", ts: "Mapapa", ss: "Emafu", ve: "Maru", nr: "Amafu", vi: "Mây", fil: "Ulap", af: "Wolke", sw: "Mawingu", "zh-CN": "云朵", "zh-TW": "雲朵", ko: "구름", th: "เมฆ", bn: "মেঘ", da: "Skyer", hu: "Felhők" },
+  garden: { ar: "حديقة", ru: "Сад", es: "Jardín", pt: "Jardim", fr: "Jardin", de: "Garten", cs: "Zahrada", sk: "Záhrada", it: "Giardino", ja: "にわ", hi: "बगीचा", am: "አትክልት ስፍራ", uk: "Сад", tr: "Bahçe", pl: "Ogród", fa: "باغ", id: "Taman", nl: "Tuin", el: "Κήπος", zu: "Ingadi", xh: "Igadi", nso: "Serapa", tn: "Tshingwana", st: "Serapa", ts: "Xirhapa", ss: "Ingadze", ve: "Gadeni", nr: "Isivande", vi: "Vườn", fil: "Hardin", af: "Tuin", sw: "Bustani", "zh-CN": "花园", "zh-TW": "花園", ko: "정원", th: "สวน", bn: "বাগান", da: "Have", hu: "Kert" },
+  crayons: { ar: "أقلام تلوين", ru: "Мелки", es: "Crayones", pt: "Giz de Cera", fr: "Crayons", de: "Wachsmalstifte", cs: "Pastelky", sk: "Pastelky", it: "Pastelli", ja: "クレヨン", hi: "क्रेयॉन", am: "ክሬዮኖች", uk: "Воскові Олівці", tr: "Boya Kalemleri", pl: "Kredki", fa: "مداد شمعی", id: "Krayon", nl: "Krijtjes", el: "Κραγιόνια", zu: "Amakhrayoni", xh: "Iikhrayoni", nso: "Dikhrayone", tn: "Dikhrayone", st: "Likhrayone", ts: "Tikhrayoni", ss: "Emakhrayoni", ve: "Dzikhrayoni", nr: "Amakhrayoni", vi: "Bút Sáp", fil: "Krayola", af: "Kryte", sw: "Kalamu za Rangi", "zh-CN": "蜡笔", "zh-TW": "蠟筆", ko: "크레용", th: "สีเทียน", bn: "রঙ পেন্সিল", da: "Farvekridt", hu: "Zsírkréta" },
 };
 for (const t of THEMES) { const ex = THEME_NAMES_I18N[t.id]; if (ex) Object.assign(t.name, ex); }
 
