@@ -1164,15 +1164,17 @@ export function IdiomsSection({
   const defineIdioms: Idiom[] = useMemo(() => {
     const seen = new Set<string>();
     const out: Idiom[] = [];
+    // An idiom still streaming in has its phrase before its meaning: it waits
+    // until the meaning arrives (2026-12-16, the row read "קבוצה, undefined").
     for (const m of meanings ?? []) for (const i of m.idioms ?? []) {
       const key = i.phrase?.trim();
-      if (!key || seen.has(key)) continue;
+      if (!key || !i.meaning?.trim() || seen.has(key)) continue;
       seen.add(key);
       out.push(i);
     }
     for (const i of generalIdioms ?? []) {
       const key = i.phrase?.trim();
-      if (!key || seen.has(key)) continue;
+      if (!key || !i.meaning?.trim() || seen.has(key)) continue;
       seen.add(key);
       out.push(i);
     }
