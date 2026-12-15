@@ -29,10 +29,22 @@ export type NewsItem = {
 };
 
 /** Testers only until Gadi approves the wording of the items and the bell. */
-export const NEWS_OPEN = false;
+export const NEWS_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאשר לך את הכל")
 
 /** Newest first. */
 export const NEWS: NewsItem[] = [
+  {
+    id: "2026-12-15-jump",
+    date: "2026-12-15",
+    who: "all",
+    href: "/play?game=jump",
+    image: "/play/jump.webp?v=3",
+    games: ["jump"],
+    text: {
+      he: { title: "משחק חדש: קופצים למילה", body: "רצים, קופצים ופוגעים בקובייה עם המילה הנכונה. רעיון: הודיה." },
+      en: { title: "New game: Word Jump", body: "Run, jump and hit the block with the right word. An idea by Hodaya." },
+    },
+  },
   {
     id: "2026-12-15-antonyms-synonyms",
     date: "2026-12-15",

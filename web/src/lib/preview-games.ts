@@ -26,5 +26,5 @@ export const ARROW_SAYINGS_OPEN = true; // Gadi approved the wording 2026-12-15 
 /** Opposites alone and synonyms alone (מילים מנוגדות, מילים נרדפות; Gadi 2026-12-15): two games on the relations bank; waits for its wording. */
 export const RELATIONS_SPLIT_OPEN = true; // Gadi approved the wording 2026-12-15 ("אשר הנוסח תפתח עכשיו")
 /** Word Jump (קופצים למילה, Gadi 2026-12-15, Hodaya's idea): testers first, until the wording and a first round of play are approved. */
-export const JUMP_OPEN = false;
+export const JUMP_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאשר לך את הכל")
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";
