@@ -27,4 +27,6 @@ export const ARROW_SAYINGS_OPEN = true; // Gadi approved the wording 2026-12-15 
 export const RELATIONS_SPLIT_OPEN = true; // Gadi approved the wording 2026-12-15 ("אשר הנוסח תפתח עכשיו")
 /** Word Jump (קופצים למילה, Gadi 2026-12-15, Hodaya's idea): testers first, until the wording and a first round of play are approved. */
 export const JUMP_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאשר לך את הכל")
+/** Wave 7 (from the course on teaching language skills, Gadi 2026-12-16): repeat the numbers (the duplication check), made-up words, the snatch game, hear and build the sentence; waits for its wording sheet. */
+export const WAVE7_OPEN = false;
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

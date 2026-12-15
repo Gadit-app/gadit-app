@@ -245,8 +245,10 @@ export function useSpeech() {
   }, [fetchUrl, stop]);
 
   const warm = useCallback((texts: string[]) => { for (const t of texts) void fetchUrl(t); }, [fetchUrl]);
+  /** Whether the app's voice (not the device's) has this text: false with no account, on the free plan or offline. */
+  const ready = useCallback(async (text: string) => !!(await fetchUrl(text)), [fetchUrl]);
   useEffect(() => { closed.current = false; return () => { closed.current = true; stop(); }; }, [stop]);
-  return { speak, stop, warm, speaking };
+  return { speak, stop, warm, ready, speaking };
 }
 
 export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {

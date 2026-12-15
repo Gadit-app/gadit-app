@@ -93,3 +93,51 @@ export function GameScramble({ pool, onExit, lang, t }: { pool: PlayWord[]; onEx
     />
   );
 }
+
+/**
+ * Hear and build the sentence (שומעים ובונים את המשפט, game id "hearbuild",
+ * 2026-12-16, wave 7, the course's exercise 8: a whole sentence is said and
+ * repeated exactly). The same sentences as "build a sentence", Hebrew ones
+ * only (the voice is Hebrew), each heard before its tiles appear.
+ */
+export function hearSentences(pool: PlayWord[]): { lang: string; sentences: string[] } {
+  return scrambleSentences(pool.filter((p) => wordLangOf(p) === "he"));
+}
+
+export const HEARBUILD_TITLE: Record<string, string> = { he: "שומעים ובונים את המשפט", en: "Hear and build the sentence" };
+export const HEARBUILD_DESC: Record<string, string> = {
+  he: "שומעים משפט שלם פעם אחת, בלי לראות אותו, ובונים אותו בדיוק מהמילים",
+  en: "Hear a whole sentence once, without seeing it, and build it exactly from its words",
+};
+
+export function GameHearBuild({ pool, onExit, lang, t }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
+  const { user } = useAuth();
+  const [set] = useState(() => hearSentences(pool));
+  useEffect(() => { if (!set.sentences.length) onExit(); }, [set, onExit]);
+  const checkAlt = useCallback(async (sentence: string, built: string) => {
+    if (!user) return false;
+    try {
+      const r = await fetch("/api/play/sentence-order", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ lang: "he", sentence, built }),
+      });
+      if (!r.ok) return false;
+      return (await r.json()).ok === true;
+    } catch {
+      return false;
+    }
+  }, [user]);
+  return (
+    <GameSentenceBuilder
+      sentences={set.sentences}
+      checkAlt={checkAlt}
+      title={HEARBUILD_TITLE[lang] ?? HEARBUILD_TITLE.en}
+      onExit={onExit}
+      lang={lang}
+      t={t}
+      audioLang="he"
+      listen
+    />
+  );
+}

@@ -77,18 +77,21 @@ import { GameEtymologyArtist } from "@/components/play/GameEtymologyArtist";
 import { DuelHub } from "@/components/play/duel/DuelHub";
 import { GameJump, jumpCopy } from "@/components/play/GameJump";
 import { GameSyllables, syllablesCopy } from "@/components/play/GameSyllables";
-import { GameScramble, scrambleSentences } from "@/components/play/GameScramble";
+import { GameScramble, GameHearBuild, HEARBUILD_DESC, HEARBUILD_TITLE, hearSentences, scrambleSentences } from "@/components/play/GameScramble";
 import { GameConnectives, connectivesCopy } from "@/components/play/GameConnectives";
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, WAVE7_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN } from "@/lib/preview-games";
 import { NEWS_OPEN, isNewGame } from "@/lib/whats-new";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
 import { GameAbc, abcCopy } from "@/components/play/GameAbc";
 import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
 import { GameDagesh, dageshCopy } from "@/components/play/GameDagesh";
 import { GameEcho, echoCopy } from "@/components/play/GameEcho";
+import { GameNumSpan, numSpanCopy } from "@/components/play/GameNumSpan";
+import { GameNonsense, nonsenseCopy } from "@/components/play/GameNonsense";
+import { GameSnatch, snatchCopy } from "@/components/play/GameSnatch";
 import { GameFullSpell, fullSpellCopy } from "@/components/play/GameFullSpell";
 import { GameStoryOrder, storyOrderCopy } from "@/components/play/GameStoryOrder";
 import { GameGroups, groupsCopy } from "@/components/play/GameGroups";
@@ -3592,7 +3595,7 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
-const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "antonyms", "synonyms", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
+const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "antonyms", "synonyms", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "numspan", "nonsense", "snatch", "hearbuild", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
 const TOPIC_GENERAL: [string, string] = ["כללי", "אנגלית: נושאים כלליים"];
@@ -3620,7 +3623,7 @@ function langNameIn(code: string, ui: string): string {
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : []), ...(WAVE7_OPEN ? ["numspan", "nonsense", "snatch", "hearbuild"] : [])];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -3635,6 +3638,7 @@ const GAME_COVERS = new Set<GameId>([
   "syllables", "wheel", "wordsearch", "crossword", "arrowword", "letterpairs", "vowels", "letters",
   "scramble", "connect", "opposites", "antonyms", "synonyms", "jump", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence",
   "abc", "guide", "dagesh", "echo",
+  "numspan", "nonsense", "snatch", "hearbuild",
   "fullspell", "storyorder", "groups", "chain", "transsearch",
 ]);
 
@@ -4159,6 +4163,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   const riddleCount = useMemo(() => riddleWordCount(gamePool), [gamePool]);
   // Build a sentence plays one sentence per word, in one language.
   const scrambleCount = useMemo(() => scrambleSentences(gamePool).sentences.length, [gamePool]);
+  const hearCount = useMemo(() => hearSentences(gamePool).sentences.length, [gamePool]);
   // Context Detective writes its stories in ONE language: the biggest
   // language group of the pool is what counts.
   const contextWords = useMemo(() => {
@@ -4332,6 +4337,76 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="3" width="8" height="8" rx="3" /><rect x="13" y="3" width="8" height="8" rx="3" /><rect x="3" y="13" width="8" height="8" rx="3" /><rect x="13" y="13" width="8" height="8" rx="3" fill="currentColor" />
+        </svg>
+      ),
+    },
+    {
+      // Repeat the numbers (2026-12-16, wave 7, the course's duplication check and exercise 7):
+      // three two-digit numbers heard once and typed back, in the course's four steps.
+      id: "numspan",
+      title: numSpanCopy(lang).title,
+      desc: numSpanCopy(lang).desc,
+      enabled: true,
+      accent: "amber",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE7_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 9a8 8 0 0 1 16 0" /><rect x="2.5" y="9" width="4" height="6" rx="1.5" /><rect x="17.5" y="9" width="4" height="6" rx="1.5" /><path d="M8 19h2M11 19h2M14 19h2" />
+        </svg>
+      ),
+    },
+    {
+      // Made-up words (2026-12-16, wave 7, the course's exercise 6): hear words that mean nothing, say them, find them.
+      id: "nonsense",
+      title: nonsenseCopy(lang).title,
+      desc: nonsenseCopy(lang).desc,
+      enabled: true,
+      accent: "violet",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE7_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 12c2-4 4 4 6 0s4 4 6 0 2-2 4 0" /><circle cx="12" cy="12" r="10" />
+        </svg>
+      ),
+    },
+    {
+      // The snatch game (2026-12-16, wave 7, the course's key-word game, on question words):
+      // four cards, a line describes one, snatch it before Gadit does.
+      id: "snatch",
+      title: snatchCopy(lang).title,
+      desc: snatchCopy(lang).desc,
+      enabled: true,
+      accent: "rose",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE7_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="4" width="8" height="7" rx="1.5" /><rect x="13" y="4" width="8" height="7" rx="1.5" /><rect x="3" y="13" width="8" height="7" rx="1.5" /><path d="M14 18l3-4 4 2" />
+        </svg>
+      ),
+    },
+    {
+      // Hear and build the sentence (2026-12-16, wave 7, the course's exercise 8): a notebook sentence heard once, then built.
+      id: "hearbuild",
+      title: HEARBUILD_TITLE[lang] ?? HEARBUILD_TITLE.en,
+      desc: HEARBUILD_DESC[lang] ?? HEARBUILD_DESC.en,
+      enabled: hearCount >= MIN_WORDS_FOR_GAME.hearbuild,
+      accent: "indigo",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !WAVE7_OPEN,
+      heOnly: true,
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a2 2 0 0 1-4 0" /><rect x="3" y="18" width="5" height="3" rx="1" /><rect x="10" y="18" width="5" height="3" rx="1" /><rect x="17" y="18" width="4" height="3" rx="1" />
         </svg>
       ),
     },
@@ -5130,6 +5205,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       guide: <GameGuideWords {...curatedProps} />,
       dagesh: <GameDagesh {...curatedProps} />,
       echo: <GameEcho {...curatedProps} />,
+      numspan: <GameNumSpan {...curatedProps} />,
+      nonsense: <GameNonsense {...curatedProps} />,
       ladder: <GameLadder {...curatedProps} />,
       wheel: <GameLetterWheel {...curatedProps} />,
       vowels: <GameVowelSteps {...curatedProps} />,
@@ -5173,6 +5250,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "fillblank" && <GameFillBlank {...props} />}
           {stage.game === "context" && <GameContextDetective {...props} kids={kidsMode} />}
           {stage.game === "scramble" && <GameScramble {...props} />}
+          {stage.game === "hearbuild" && <GameHearBuild {...props} />}
+          {stage.game === "snatch" && <GameSnatch {...props} />}
           {stage.game === "connect" && <GameConnectives band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "opposites" && <GameRelations band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}
           {stage.game === "antonyms" && <GameRelations mode="opp" band={isKidPlayer ? memberBand : pickedBand} onExit={exit} lang={lang} t={t} />}

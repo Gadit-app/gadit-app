@@ -119,6 +119,11 @@ export const GAME_BANDS: Record<string, Band[]> = {
   dagesh: range("g12", "g34"),
   guide: range("g34", "g56"),
   echo: range("pre1", "g56"),
+  // from the course on teaching language skills (2026-12-16)
+  numspan: range("g12", "mid"),
+  nonsense: range("g12", "g56"),
+  snatch: range("g12", "g56"),
+  hearbuild: range("g12", "g56"),
   // from the nirim4kids scan (2026-12-14)
   fullspell: range("g12", "g34"),
   storyorder: range("g12", "g56"),

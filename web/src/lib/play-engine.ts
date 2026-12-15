@@ -38,6 +38,10 @@ export type GameId =
   | "abc"        // Alphabet order (סדר האלף-בית): after, before, between, and putting letters in order (2026-12-13)
   | "guide"      // Guide words (מילים מנחות): which word comes first in a dictionary, and on which page (2026-12-13)
   | "dagesh"     // A strong or a weak letter (דגושה או רפויה?): בּ or ב, כּ or כ, פּ or פ, by ear (2026-12-13)
+  | "numspan"    // Repeat the numbers (חוזרים על המספרים): the course's duplication check and number practice (2026-12-16)
+  | "nonsense"   // Made-up words (מילים מומצאות): hear words with no meaning, say them, find what was heard (2026-12-16)
+  | "snatch"     // The snatch game (משחק החטיפות): snatch the card a line describes before Gadit does (2026-12-16)
+  | "hearbuild"  // Hear and build the sentence (שומעים ובונים את המשפט): a sentence heard once, then built (2026-12-16)
   | "echo"       // Remember the sequence (זוכרים את הרצף): repeat a growing sequence of sounds or syllables (2026-12-13)
   | "fullspell"  // From niqqud to full spelling (מניקוד לכתיב מלא): a pointed word and how it is written without niqqud (2026-12-14)
   | "storyorder" // A story in order (סיפור ברצף): a short story's sentences back in order (2026-12-14)
@@ -129,6 +133,10 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   guide: 0,     // its own bank
   dagesh: 0,    // its own bank
   echo: 0,      // its own tiles
+  numspan: 0,   // recorded numbers
+  nonsense: 0,  // its own bank
+  snatch: 0,    // the question words; the child's words when there are four
+  hearbuild: 4, // Hebrew words with a usable example sentence
   fullspell: 0, // its own bank
   storyorder: 0, // its own bank
   groups: 0,    // its own bank
@@ -182,6 +190,10 @@ export const SESSION_SIZE: Record<GameId, number> = {
   guide: 9,     // 5 which first, 3 guide-word pages, 1 putting in order
   dagesh: 8,    // 8 words, about half strong and half weak
   echo: 20,     // the longest sequence
+  numspan: 10,  // practice rounds (the check has its own length)
+  nonsense: 8,  // 8 rounds
+  snatch: 12,   // 3 boards of 4 cards
+  hearbuild: 6, // 6 sentences
   fullspell: 8, // 8 words
   storyorder: 3, // 3 stories
   groups: 2,    // 2 sorts
