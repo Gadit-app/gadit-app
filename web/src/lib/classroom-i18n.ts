@@ -121,13 +121,13 @@ const he: ClassroomCopy = {
   errTooMany: "היו יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.",
   errGeneric: "משהו השתבש. נסו שוב.",
   principalNote: "הכניסה הזו נועדה למחשבי הכיתות. הנהלת בית הספר נכנסת כרגיל, עם החשבון שלה.",
-  hubTitle: "בכיתה",
+  hubTitle: "בזמן השיעור",
   hubSub: "בחרו כיתה ונושא, ופתחו את מה שמתאים לשיעור.",
   classLabel: "הכיתה",
   pickClass: "בחרו כיתה",
   noClassChoice: "בלי כיתה מסוימת",
   noClassesTeacher: "עוד אין כיתות בבית הספר. הנהלת בית הספר מוסיפה אותן בלוח הבקרה.",
-  noClassesPrincipal: "הוסיפו כיתות בלשונית הכיתות, כדי לראות מה כל כיתה תרגלה.",
+  noClassesPrincipal: "הוסיפו כיתות בלשונית \"ניהול כיתות\", כדי לראות מה כל כיתה תרגלה.",
   topicLabel: "הנושא",
   pickSubject: "בחרו מקצוע",
   pickTopic: "בחרו נושא",
@@ -180,8 +180,9 @@ const he: ClassroomCopy = {
   actLine: (g, w, r) => `${g === 1 ? "משחק אחד" : `${g} משחקים`} · ${w === 1 ? "מילה אחת" : `${w} מילים`} · ${r === 1 ? "טקסט אחד" : `${r} טקסטים`}`,
   actLast: "פעילות אחרונה",
   actNoClass: "בלי כיתה מסוימת",
-  tab: "בכיתה",
-  menuHub: "בכיתה",
+  // "בזמן השיעור" (2026-12-15, Gadi): "בכיתה" next to "כיתות" was mixed up.
+  tab: "בזמן השיעור",
+  menuHub: "בזמן השיעור",
 };
 
 const en: ClassroomCopy = {
@@ -213,7 +214,7 @@ const en: ClassroomCopy = {
   pickClass: "Pick a class",
   noClassChoice: "No particular class",
   noClassesTeacher: "The school has no classes yet. The school office adds them in the dashboard.",
-  noClassesPrincipal: "Add classes in the Classrooms tab to see what each class practised.",
+  noClassesPrincipal: "Add classes in the Manage classes tab to see what each class practised.",
   topicLabel: "Topic",
   pickSubject: "Pick a subject",
   pickTopic: "Pick a topic",

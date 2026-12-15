@@ -84,6 +84,12 @@ const COPY: Record<string, {
   copyLinkAria: string;
   copiedBadge: string;
   deleteConfirm: string;
+  howTo: string;
+  editBtn: string;
+  deleteBtn: string;
+  teacherInRow: string;
+  errSave: string;
+  errDelete: string;
   saveBtn: string;
   cancelBtn: string;
   notReady: string;
@@ -110,7 +116,7 @@ const COPY: Record<string, {
     logoUploading: "מעלה...",
     classroomsHeading: "כיתות",
     tabOverview: "מבט על",
-    tabClassrooms: "כיתות",
+    tabClassrooms: "ניהול כיתות",
     tabStudents: "תלמידים",
     tabSettings: "הגדרות",
     settingsHeading: "הגדרות בית הספר",
@@ -122,7 +128,7 @@ const COPY: Record<string, {
     teacherNamePh: "שרה כהן",
     colorLabel: "צבע הכיתה",
     empty: "עדיין לא הוספתם כיתות. הוסיפו את הראשונה.",
-    open: "פתח",
+    open: "דף הכיתה",
     codeLabel: "קוד",
     wordsLabel: "מילים",
     editAria: "עריכת הכיתה",
@@ -130,6 +136,12 @@ const COPY: Record<string, {
     copyLinkAria: "העתקת לינק לכיתה",
     copiedBadge: "הועתק",
     deleteConfirm: "למחוק את הכיתה הזו לתמיד? כל היסטוריית החיפושים שלה תאבד.",
+    howTo: "כאן מוסיפים את הכיתות של בית הספר, כל כיתה עם המחנכת שלה.\nכדי לתקן שם של כיתה או של מחנכת, לוחצים על \"עריכה\". כדי להסיר כיתה, לוחצים על \"מחיקה\".",
+    editBtn: "עריכה",
+    deleteBtn: "מחיקה",
+    teacherInRow: "מחנכת",
+    errSave: "השמירה לא הצליחה. נסו שוב.",
+    errDelete: "מחיקת הכיתה לא הצליחה. נסו שוב.",
     saveBtn: "שמירה",
     cancelBtn: "ביטול",
     notReady: "כדי לנהל בית ספר אתם צריכים את מנוי Schools.",
@@ -156,7 +168,7 @@ const COPY: Record<string, {
     logoUploading: "Uploading…",
     classroomsHeading: "Classrooms",
     tabOverview: "Overview",
-    tabClassrooms: "Classrooms",
+    tabClassrooms: "Manage classes",
     tabStudents: "Students",
     tabSettings: "Settings",
     settingsHeading: "School settings",
@@ -168,7 +180,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Cohen",
     colorLabel: "Classroom color",
     empty: "No classrooms yet. Add your first.",
-    open: "Open",
+    open: "Class page",
     codeLabel: "Code",
     wordsLabel: "words",
     editAria: "Edit classroom",
@@ -176,6 +188,12 @@ const COPY: Record<string, {
     copyLinkAria: "Copy class link",
     copiedBadge: "Copied",
     deleteConfirm: "Delete this classroom forever? All its search history will be lost.",
+    howTo: "Add your school's classes here, each with its homeroom teacher.\nTo fix a class name or a teacher's name, press \"Edit\". To remove a class, press \"Delete\".",
+    editBtn: "Edit",
+    deleteBtn: "Delete",
+    teacherInRow: "Teacher",
+    errSave: "Saving did not work. Please try again.",
+    errDelete: "Deleting the class did not work. Please try again.",
     saveBtn: "Save",
     cancelBtn: "Cancel",
     notReady: "Schools subscription is required to manage classrooms.",
@@ -214,7 +232,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Cohen",
     colorLabel: "Umbala wekilasi",
     empty: "Awekho amakilasi okwamanje. Engeza elakho lokuqala.",
-    open: "Vula",
+    open: "Vula ikilasi",
     codeLabel: "Ikhodi",
     wordsLabel: "amagama",
     editAria: "Hlela ikilasi",
@@ -222,6 +240,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopisha isixhumanisi sezingane",
     copiedBadge: "Kukopishiwe",
     deleteConfirm: "Susa leli kilasi unomphelo? Wonke umlando walo wokusesha uzolahleka.",
+    howTo: "Engeza amakilasi esikole sakho lapha, ngalinye libe nothisha walo.\nUkulungisa igama lekilasi noma likathisha, cindezela \"Hlela\". Ukususa ikilasi, cindezela \"Susa\".",
+    editBtn: "Hlela",
+    deleteBtn: "Susa",
+    teacherInRow: "Uthisha",
+    errSave: "Ukulondoloza akusebenzanga. Sicela uzame futhi.",
+    errDelete: "Ukususa ikilasi akusebenzanga. Sicela uzame futhi.",
     saveBtn: "Londoloza",
     cancelBtn: "Khansela",
     notReady: "Kudingeka ukubhalisa kwe-Schools ukuze uphathe amakilasi.",
@@ -260,7 +284,7 @@ const COPY: Record<string, {
     teacherNamePh: "Nomsa Dlamini",
     colorLabel: "Umbala weklasi",
     empty: "Akukabikho klasi. Yongeza eyakho yokuqala.",
-    open: "Vula",
+    open: "Iphepha leklasi",
     codeLabel: "Ikhowudi",
     wordsLabel: "amagama",
     editAria: "Hlela iklasi",
@@ -268,6 +292,12 @@ const COPY: Record<string, {
     copyLinkAria: "Khuphela ilinki yeklasi",
     copiedBadge: "Ikhutshelwe",
     deleteConfirm: "Cima le klasi ngonaphakade? Yonke imbali yokukhangela iza kulahleka.",
+    howTo: "Yongeza iiklasi zesikolo sakho apha, nganye ibe notitshala wayo.\nUkulungisa igama leklasi okanye likatitshala, cofa \"Hlela\". Ukususa iklasi, cofa \"Cima\".",
+    editBtn: "Hlela",
+    deleteBtn: "Cima",
+    teacherInRow: "Utitshala",
+    errSave: "Ukugcina akuphumelelanga. Nceda uzame kwakhona.",
+    errDelete: "Ukucima iklasi akuphumelelanga. Nceda uzame kwakhona.",
     saveBtn: "Gcina",
     cancelBtn: "Rhoxisa",
     notReady: "Kufuneka umrhumo we-Schools ukuze ulawule iiklasi.",
@@ -306,7 +336,7 @@ const COPY: Record<string, {
     teacherNamePh: "Mna. Mokoena",
     colorLabel: "Mmala wa phapoši",
     empty: "Ga go eso be le diphapoši. Oketša ya gago ya mathomo.",
-    open: "Bula",
+    open: "Letlakala la phapoši",
     codeLabel: "Khoutu",
     wordsLabel: "mantšu",
     editAria: "Lokiša phapoši",
@@ -314,6 +344,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopiša linki ya phapoši",
     copiedBadge: "E kopilwe",
     deleteConfirm: "Phumola phapoši ye go ya go ile? Histori ya yona ka moka ya dinyakišišo e tla lahlega.",
+    howTo: "Oketša diphapoši tša sekolo sa gago mo, ye nngwe le ye nngwe e na le morutiši wa yona.\nGo lokiša leina la phapoši goba la morutiši, tobetsa \"Lokiša\". Go tloša phapoši, tobetsa \"Phumola\".",
+    editBtn: "Lokiša",
+    deleteBtn: "Phumola",
+    teacherInRow: "Morutiši",
+    errSave: "Go boloka ga se gwa šoma. Hle leka gape.",
+    errDelete: "Go phumola phapoši ga se gwa šoma. Hle leka gape.",
     saveBtn: "Boloka",
     cancelBtn: "Khansela",
     notReady: "Peeletšo ya Schools e a nyakega gore o laole diphapoši.",
@@ -352,7 +388,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Cohen",
     colorLabel: "Mmala wa phaposi",
     empty: "Ga go ise go nne le diphaposi. Tsenya ya gago ya ntlha.",
-    open: "Bula",
+    open: "Tsebe ya phaposi",
     codeLabel: "Khoutu",
     wordsLabel: "mafoko",
     editAria: "Baakanya phaposi",
@@ -360,6 +396,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopolola kgolagano ya phaposi",
     copiedBadge: "E kopolotswe",
     deleteConfirm: "Phimola phaposi e ka metlha? Hisitori yotlhe ya dipatlo tsa yone e tla latlhega.",
+    howTo: "Tsenya diphaposi tsa sekolo sa gago fano, nngwe le nngwe e na le morutabana wa yone.\nGo baakanya leina la phaposi kgotsa la morutabana, tobetsa \"Baakanya\". Go tlosa phaposi, tobetsa \"Phimola\".",
+    editBtn: "Baakanya",
+    deleteBtn: "Phimola",
+    teacherInRow: "Morutabana",
+    errSave: "Go boloka ga go a dira. Tsweetswee leka gape.",
+    errDelete: "Go phimola phaposi ga go a dira. Tsweetswee leka gape.",
     saveBtn: "Boloka",
     cancelBtn: "Khansela",
     notReady: "Ikwadiso ya Schools e a tlhokega go laola diphaposi.",
@@ -398,7 +440,7 @@ const COPY: Record<string, {
     teacherNamePh: "Dineo Mokoena",
     colorLabel: "Mmala wa tlelase",
     empty: "Ha ho ditlelase hajwale. Kenya ya hao ya pele.",
-    open: "Bula",
+    open: "Leqephe la tlelase",
     codeLabel: "Khoutu",
     wordsLabel: "mantswe",
     editAria: "Fetola tlelase",
@@ -406,6 +448,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopitsa lehokela la tlelase",
     copiedBadge: "E kopilwe",
     deleteConfirm: "Hlakola tlelase ena ka ho sa feleng? Nalane yohle ya dipatlo tsa yona e tla lahleha.",
+    howTo: "Kenya ditlelase tsa sekolo sa hao mona, e nngwe le e nngwe e be le titjhere ya yona.\nHo lokisa lebitso la tlelase kapa la titjhere, tobetsa \"Fetola\". Ho tlosa tlelase, tobetsa \"Hlakola\".",
+    editBtn: "Fetola",
+    deleteBtn: "Hlakola",
+    teacherInRow: "Titjhere",
+    errSave: "Ho boloka ha hoa sebetsa. Ka kopo leka hape.",
+    errDelete: "Ho hlakola tlelase ha hoa sebetsa. Ka kopo leka hape.",
     saveBtn: "Boloka",
     cancelBtn: "Kgaotsa",
     notReady: "Ngodiso ya Schools ya hlokahala ho laola ditlelase.",
@@ -444,7 +492,7 @@ const COPY: Record<string, {
     teacherNamePh: "Nyiko Baloyi",
     colorLabel: "Muhlovo wa tlilasi",
     empty: "A ku si va na titlilasi. Engetelani ya n'wina yo sungula.",
-    open: "Pfula",
+    open: "Pheji ya tlilasi",
     codeLabel: "Khodi",
     wordsLabel: "marito",
     editAria: "Lulamisa tlilasi",
@@ -452,6 +500,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopa linki ya tlilasi",
     copiedBadge: "Yi kopiwile",
     deleteConfirm: "Xana mi lava ku susa tlilasi leyi hi masiku hinkwawo? Matimu hinkwawo ya yona ya ku lava ma ta lahleka.",
+    howTo: "Engetela titlilasi ta xikolo xa wena laha, yin'wana ni yin'wana yi ri ni mudyondzisi wa yona.\nKu lulamisa vito ra tlilasi kumbe ra mudyondzisi, tirhisa \"Lulamisa\". Ku susa tlilasi, tirhisa \"Susa\".",
+    editBtn: "Lulamisa",
+    deleteBtn: "Susa",
+    teacherInRow: "Mudyondzisi",
+    errSave: "Ku hlayisa a swi tirhanga. Hi kombela u tlhela u ringeta.",
+    errDelete: "Ku susa tlilasi a swi tirhanga. Hi kombela u tlhela u ringeta.",
     saveBtn: "Hlayisa",
     cancelBtn: "Khansela",
     notReady: "Mbhaliso wa Schools wa laveka leswaku mi lawula titlilasi.",
@@ -490,7 +544,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Cohen",
     colorLabel: "Umbala welikilasi",
     empty: "Kute emakilasi okwamanje. Engeta lekucala.",
-    open: "Vula",
+    open: "Likhasa lelikilasi",
     codeLabel: "Ikhodi",
     wordsLabel: "emagama",
     editAria: "Lungisa likilasi",
@@ -498,6 +552,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopisha lilinki lelikilasi",
     copiedBadge: "Kukopishiwe",
     deleteConfirm: "Cisha lelikilasi unomphela? Wonkhe umlandvo walo wekusesha utawulahleka.",
+    howTo: "Engeta emakilasi esikolweni sakho lapha, ngalinye libe nathishela walo.\nKulungisa libito lelikilasi nome lathishela, cindzetela \"Lungisa\". Kususa likilasi, cindzetela \"Cisha\".",
+    editBtn: "Lungisa",
+    deleteBtn: "Cisha",
+    teacherInRow: "Thishela",
+    errSave: "Kugcina akukasebenti. Sicela uphindze wetame.",
+    errDelete: "Kucisha likilasi akukasebenti. Sicela uphindze wetame.",
     saveBtn: "Gcina",
     cancelBtn: "Khansela",
     notReady: "Kudzingeka kubhalisa kwe-Schools kute uphatse emakilasi.",
@@ -536,7 +596,7 @@ const COPY: Record<string, {
     teacherNamePh: "Mashudu Ramabulana",
     colorLabel: "Muvhala wa kilasi",
     empty: "A hu athu u vha na kilasi. Engedzani ya u thoma.",
-    open: "Vulani",
+    open: "Siatari ḽa kilasi",
     codeLabel: "Khoudu",
     wordsLabel: "maipfi",
     editAria: "Lugisani kilasi",
@@ -544,6 +604,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopani vhukwamani ha kilasi",
     copiedBadge: "Zwo kopiwa",
     deleteConfirm: "Phumulani kilasi iyi lini na lini? Zwoṱhe zwe zwa ṱoḓiwa khayo zwi ḓo xela.",
+    howTo: "Engedzani kilasi dza tshikolo tshaṋu hafha, iṅwe na iṅwe i na mudededzi wa yone.\nU lugisa dzina ḽa kilasi kana ḽa mudededzi, puṱedzani \"Lugisani\". U bvisa kilasi, puṱedzani \"Phumulani\".",
+    editBtn: "Lugisani",
+    deleteBtn: "Phumulani",
+    teacherInRow: "Mudededzi",
+    errSave: "U vhulunga a zwo ngo shuma. Ri humbela uri ni lingedze hafhu.",
+    errDelete: "U phumula kilasi a zwo ngo shuma. Ri humbela uri ni lingedze hafhu.",
     saveBtn: "Vhulungani",
     cancelBtn: "Khanselani",
     notReady: "Ṅwaliso wa Schools u a ṱoḓea uri ni lange kilasi.",
@@ -582,7 +648,7 @@ const COPY: Record<string, {
     teacherNamePh: "Thandi Mahlangu",
     colorLabel: "Umbala wekilasi",
     empty: "Akukabikhona amakilasi. Faka lakho lokuthoma.",
-    open: "Vula",
+    open: "Ikhasi lekilasi",
     codeLabel: "Ikhowudi",
     wordsLabel: "amezwi",
     editAria: "Lungisa ikilasi",
@@ -590,6 +656,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopa ilinki yekilasi",
     copiedBadge: "Kukopiwe",
     deleteConfirm: "Sula ikilasi leli unomphela? Woke umlando walo wokufuna uzakulahleka.",
+    howTo: "Faka amakilasi wesikolo sakho la, ngalinye libe notitjhere walo.\nUkulungisa ibizo lekilasi namkha likatitjhere, gandelela \"Lungisa\". Ukususa ikilasi, gandelela \"Sula\".",
+    editBtn: "Lungisa",
+    deleteBtn: "Sula",
+    teacherInRow: "Utitjhere",
+    errSave: "Ukubulunga akukasebenzi. Sibawa uzame godu.",
+    errDelete: "Ukusula ikilasi akukasebenzi. Sibawa uzame godu.",
     saveBtn: "Bulunga",
     cancelBtn: "Khansela",
     notReady: "Kutlhogeka ukubhalisela kwe-Schools bona ulawule amakilasi.",
@@ -628,7 +700,7 @@ const COPY: Record<string, {
     teacherNamePh: "Σάρα Κοέν",
     colorLabel: "Χρώμα τάξης",
     empty: "Δεν υπάρχουν τάξεις ακόμη. Προσθέστε την πρώτη σας.",
-    open: "Άνοιγμα",
+    open: "Σελίδα τάξης",
     codeLabel: "Κωδικός",
     wordsLabel: "λέξεις",
     editAria: "Επεξεργασία τάξης",
@@ -636,6 +708,12 @@ const COPY: Record<string, {
     copyLinkAria: "Αντιγραφή συνδέσμου για τα παιδιά",
     copiedBadge: "Αντιγράφηκε",
     deleteConfirm: "Οριστική διαγραφή αυτής της τάξης; Όλο το ιστορικό αναζητήσεων θα χαθεί.",
+    howTo: "Προσθέστε εδώ τις τάξεις του σχολείου σας, καθεμία με τον εκπαιδευτικό της.\nΓια να διορθώσετε το όνομα μιας τάξης ή το όνομα εκπαιδευτικού, πατήστε \"Επεξεργασία\". Για να αφαιρέσετε μια τάξη, πατήστε \"Διαγραφή\".",
+    editBtn: "Επεξεργασία",
+    deleteBtn: "Διαγραφή",
+    teacherInRow: "Εκπαιδευτικός",
+    errSave: "Η αποθήκευση δεν λειτούργησε. Προσπαθήστε ξανά.",
+    errDelete: "Η διαγραφή της τάξης δεν λειτούργησε. Προσπαθήστε ξανά.",
     saveBtn: "Αποθήκευση",
     cancelBtn: "Ακύρωση",
     notReady: "Απαιτείται συνδρομή Schools για τη διαχείριση τάξεων.",
@@ -674,7 +752,7 @@ const COPY: Record<string, {
     teacherNamePh: "सारा कोहेन",
     colorLabel: "कक्षा का रंग",
     empty: "अभी कोई कक्षा नहीं। पहली जोड़ें।",
-    open: "खोलें",
+    open: "कक्षा पेज",
     codeLabel: "कोड",
     wordsLabel: "शब्द",
     editAria: "कक्षा संपादित करें",
@@ -682,6 +760,12 @@ const COPY: Record<string, {
     copyLinkAria: "बच्चों का लिंक कॉपी करें",
     copiedBadge: "कॉपी हो गया",
     deleteConfirm: "इस कक्षा को हमेशा के लिए हटाएँ? सारा खोज इतिहास खो जाएगा।",
+    howTo: "यहाँ अपने स्कूल की कक्षाएँ जोड़ें, हर कक्षा के साथ उसके शिक्षक का नाम दें।\nकक्षा का नाम या शिक्षक का नाम ठीक करने के लिए \"संपादित करें\" दबाएँ। कक्षा हटाने के लिए \"हटाएँ\" दबाएँ।",
+    editBtn: "संपादित करें",
+    deleteBtn: "हटाएँ",
+    teacherInRow: "शिक्षक",
+    errSave: "सहेजना काम नहीं किया। कृपया फिर से प्रयास करें।",
+    errDelete: "कक्षा हटाना काम नहीं किया। कृपया फिर से प्रयास करें।",
     saveBtn: "सहेजें",
     cancelBtn: "रद्द करें",
     notReady: "कक्षाएँ प्रबंधित करने के लिए Schools सब्सक्रिप्शन ज़रूरी है।",
@@ -720,7 +804,7 @@ const COPY: Record<string, {
     teacherNamePh: "ሳራ ኮሄን",
     colorLabel: "የክፍሉ ቀለም",
     empty: "እስካሁን ክፍል የለም። የመጀመሪያውን ይጨምሩ።",
-    open: "ክፈት",
+    open: "የክፍል ገጽ",
     codeLabel: "ኮድ",
     wordsLabel: "ቃላት",
     editAria: "ክፍሉን አርትዕ",
@@ -728,6 +812,12 @@ const COPY: Record<string, {
     copyLinkAria: "የልጆቹን ሊንክ ቅዳ",
     copiedBadge: "ተቀድቷል",
     deleteConfirm: "ይህን ክፍል ለዘላለም መሰረዝ ይፈልጋሉ? ሙሉ የፍለጋ ታሪኩ ይጠፋል።",
+    howTo: "የትምህርት ቤትዎን ክፍሎች እዚህ ያክሉ፣ እያንዳንዱም ከመምህሩ ጋር።\nየክፍል ስም ወይም የመምህሩን ስም ለማስተካከል \"አርትዕ\" ይጫኑ። ክፍል ለማስወገድ \"ሰርዝ\" ይጫኑ።",
+    editBtn: "አርትዕ",
+    deleteBtn: "ሰርዝ",
+    teacherInRow: "መምህር",
+    errSave: "ማስቀመጥ አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+    errDelete: "ክፍሉን መሰረዝ አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
     saveBtn: "አስቀምጥ",
     cancelBtn: "ይቅር",
     notReady: "ክፍሎችን ለማስተዳደር የ Schools ምዝገባ ያስፈልጋል።",
@@ -766,7 +856,7 @@ const COPY: Record<string, {
     teacherNamePh: "سارة كوهين",
     colorLabel: "لون الصف",
     empty: "لا توجد صفوف بعد. أضف أول صف.",
-    open: "فتح",
+    open: "صفحة الصف",
     codeLabel: "الرمز",
     wordsLabel: "كلمات",
     editAria: "تعديل الصف",
@@ -774,6 +864,12 @@ const COPY: Record<string, {
     copyLinkAria: "نسخ رابط الصف",
     copiedBadge: "تم النسخ",
     deleteConfirm: "حذف هذا الصف نهائيًا؟ سيُفقد كل سجل البحث الخاص به.",
+    howTo: "أضف صفوف مدرستك هنا، مع معلم كل صف.\nلتصحيح اسم الصف أو اسم المعلم، اضغط \"تعديل\". لإزالة الصف، اضغط \"حذف\".",
+    editBtn: "تعديل",
+    deleteBtn: "حذف",
+    teacherInRow: "المعلم",
+    errSave: "تعذر الحفظ. يرجى المحاولة مرة أخرى.",
+    errDelete: "تعذر حذف الصف. يرجى المحاولة مرة أخرى.",
     saveBtn: "حفظ",
     cancelBtn: "إلغاء",
     notReady: "إدارة الصفوف تتطلب اشتراك المدارس.",
@@ -812,7 +908,7 @@ const COPY: Record<string, {
     teacherNamePh: "Анна Иванова",
     colorLabel: "Цвет класса",
     empty: "Классов пока нет. Добавьте первый.",
-    open: "Открыть",
+    open: "Страница класса",
     codeLabel: "Код",
     wordsLabel: "слов",
     editAria: "Изменить класс",
@@ -820,6 +916,12 @@ const COPY: Record<string, {
     copyLinkAria: "Скопировать ссылку на класс",
     copiedBadge: "Скопировано",
     deleteConfirm: "Удалить этот класс навсегда? Вся история поиска будет потеряна.",
+    howTo: "Добавьте здесь классы вашей школы, каждый с его учителем.\nЧтобы исправить название класса или имя учителя, нажмите \"Изменить\". Чтобы удалить класс, нажмите \"Удалить\".",
+    editBtn: "Изменить",
+    deleteBtn: "Удалить",
+    teacherInRow: "Учитель",
+    errSave: "Не удалось сохранить. Попробуйте еще раз.",
+    errDelete: "Не удалось удалить класс. Попробуйте еще раз.",
     saveBtn: "Сохранить",
     cancelBtn: "Отмена",
     notReady: "Для управления классами нужна подписка для школ.",
@@ -858,7 +960,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara García",
     colorLabel: "Color del aula",
     empty: "Aún no hay aulas. Añade la primera.",
-    open: "Abrir",
+    open: "Página del aula",
     codeLabel: "Código",
     wordsLabel: "palabras",
     editAria: "Editar aula",
@@ -866,6 +968,12 @@ const COPY: Record<string, {
     copyLinkAria: "Copiar enlace del aula",
     copiedBadge: "Copiado",
     deleteConfirm: "¿Eliminar esta aula para siempre? Se perderá todo su historial de búsquedas.",
+    howTo: "Añada aquí las aulas de su escuela, cada una con su docente.\nPara corregir el nombre de un aula o el nombre del docente, pulse \"Editar\". Para eliminar un aula, pulse \"Eliminar\".",
+    editBtn: "Editar",
+    deleteBtn: "Eliminar",
+    teacherInRow: "Docente",
+    errSave: "No se pudo guardar. Inténtelo de nuevo.",
+    errDelete: "No se pudo eliminar el aula. Inténtelo de nuevo.",
     saveBtn: "Guardar",
     cancelBtn: "Cancelar",
     notReady: "Para gestionar aulas se necesita la suscripción para escuelas.",
@@ -904,7 +1012,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Silva",
     colorLabel: "Cor da turma",
     empty: "Ainda não há turmas. Adicione a primeira.",
-    open: "Abrir",
+    open: "Página da turma",
     codeLabel: "Código",
     wordsLabel: "palavras",
     editAria: "Editar turma",
@@ -912,6 +1020,12 @@ const COPY: Record<string, {
     copyLinkAria: "Copiar link da turma",
     copiedBadge: "Copiado",
     deleteConfirm: "Excluir esta turma para sempre? Todo o histórico de pesquisas será perdido.",
+    howTo: "Adicione aqui as turmas da sua escola, cada uma com seu professor.\nPara corrigir o nome de uma turma ou o nome do professor, pressione \"Editar\". Para remover uma turma, pressione \"Excluir\".",
+    editBtn: "Editar",
+    deleteBtn: "Excluir",
+    teacherInRow: "Professor",
+    errSave: "Não foi possível salvar. Tente novamente.",
+    errDelete: "Não foi possível excluir a turma. Tente novamente.",
     saveBtn: "Salvar",
     cancelBtn: "Cancelar",
     notReady: "É preciso ter a assinatura para escolas para gerenciar turmas.",
@@ -950,7 +1064,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sarah Martin",
     colorLabel: "Couleur de la classe",
     empty: "Aucune classe pour l'instant. Ajoutez la première.",
-    open: "Ouvrir",
+    open: "Page de classe",
     codeLabel: "Code",
     wordsLabel: "mots",
     editAria: "Modifier la classe",
@@ -958,6 +1072,12 @@ const COPY: Record<string, {
     copyLinkAria: "Copier le lien de la classe",
     copiedBadge: "Copié",
     deleteConfirm: "Supprimer définitivement cette classe ? Tout son historique de recherche sera perdu.",
+    howTo: "Ajoutez ici les classes de votre école, chacune avec son enseignant.\nPour corriger le nom d'une classe ou le nom de l'enseignant, appuyez sur \"Modifier\". Pour supprimer une classe, appuyez sur \"Supprimer\".",
+    editBtn: "Modifier",
+    deleteBtn: "Supprimer",
+    teacherInRow: "Enseignant",
+    errSave: "L'enregistrement n'a pas fonctionné. Veuillez réessayer.",
+    errDelete: "La suppression de la classe n'a pas fonctionné. Veuillez réessayer.",
     saveBtn: "Enregistrer",
     cancelBtn: "Annuler",
     notReady: "Un abonnement Écoles est nécessaire pour gérer les classes.",
@@ -996,7 +1116,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Müller",
     colorLabel: "Farbe der Klasse",
     empty: "Noch keine Klassen. Legen Sie die erste an.",
-    open: "Öffnen",
+    open: "Klassenseite",
     codeLabel: "Code",
     wordsLabel: "Wörter",
     editAria: "Klasse bearbeiten",
@@ -1004,6 +1124,12 @@ const COPY: Record<string, {
     copyLinkAria: "Klassenlink kopieren",
     copiedBadge: "Kopiert",
     deleteConfirm: "Diese Klasse endgültig löschen? Der gesamte Suchverlauf geht verloren.",
+    howTo: "Fügen Sie hier die Klassen Ihrer Schule hinzu, jeweils mit der Lehrkraft.\nUm einen Klassennamen oder den Namen der Lehrkraft zu korrigieren, drücken Sie \"Bearbeiten\". Um eine Klasse zu entfernen, drücken Sie \"Löschen\".",
+    editBtn: "Bearbeiten",
+    deleteBtn: "Löschen",
+    teacherInRow: "Lehrkraft",
+    errSave: "Speichern hat nicht funktioniert. Bitte versuchen Sie es erneut.",
+    errDelete: "Das Löschen der Klasse hat nicht funktioniert. Bitte versuchen Sie es erneut.",
     saveBtn: "Speichern",
     cancelBtn: "Abbrechen",
     notReady: "Zum Verwalten von Klassen ist ein Schul-Abo nötig.",
@@ -1042,7 +1168,7 @@ const COPY: Record<string, {
     teacherNamePh: "Jana Nováková",
     colorLabel: "Barva třídy",
     empty: "Zatím žádné třídy. Přidejte první.",
-    open: "Otevřít",
+    open: "Stránka třídy",
     codeLabel: "Kód",
     wordsLabel: "slov",
     editAria: "Upravit třídu",
@@ -1050,6 +1176,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopírovat odkaz na třídu",
     copiedBadge: "Zkopírováno",
     deleteConfirm: "Smazat tuto třídu natrvalo? Celá historie vyhledávání bude ztracena.",
+    howTo: "Zde přidejte třídy vaší školy, každou s jejím učitelem.\nChcete-li opravit název třídy nebo jméno učitele, stiskněte \"Upravit\". Chcete-li třídu odstranit, stiskněte \"Smazat\".",
+    editBtn: "Upravit",
+    deleteBtn: "Smazat",
+    teacherInRow: "Učitel",
+    errSave: "Uložení se nezdařilo. Zkuste to prosím znovu.",
+    errDelete: "Smazání třídy se nezdařilo. Zkuste to prosím znovu.",
     saveBtn: "Uložit",
     cancelBtn: "Zrušit",
     notReady: "Ke správě tříd je potřeba předplatné pro školy.",
@@ -1088,7 +1220,7 @@ const COPY: Record<string, {
     teacherNamePh: "Jana Nováková",
     colorLabel: "Farba triedy",
     empty: "Zatiaľ žiadne triedy. Pridajte prvú.",
-    open: "Otvoriť",
+    open: "Stránka triedy",
     codeLabel: "Kód",
     wordsLabel: "slov",
     editAria: "Upraviť triedu",
@@ -1096,6 +1228,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopírovať odkaz na triedu",
     copiedBadge: "Skopírované",
     deleteConfirm: "Odstrániť túto triedu natrvalo? Celá história vyhľadávania sa stratí.",
+    howTo: "Sem pridajte triedy vašej školy, každú s jej učiteľom.\nAk chcete opraviť názov triedy alebo meno učiteľa, stlačte \"Upraviť\". Ak chcete triedu odstrániť, stlačte \"Odstrániť\".",
+    editBtn: "Upraviť",
+    deleteBtn: "Odstrániť",
+    teacherInRow: "Učiteľ",
+    errSave: "Uloženie sa nepodarilo. Skúste to prosím znova.",
+    errDelete: "Odstránenie triedy sa nepodarilo. Skúste to prosím znova.",
     saveBtn: "Uložiť",
     cancelBtn: "Zrušiť",
     notReady: "Na správu tried je potrebné predplatné pre školy.",
@@ -1134,7 +1272,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Rossi",
     colorLabel: "Colore della classe",
     empty: "Ancora nessuna classe. Aggiungi la prima.",
-    open: "Apri",
+    open: "Pagina classe",
     codeLabel: "Codice",
     wordsLabel: "parole",
     editAria: "Modifica classe",
@@ -1142,6 +1280,12 @@ const COPY: Record<string, {
     copyLinkAria: "Copia link della classe",
     copiedBadge: "Copiato",
     deleteConfirm: "Eliminare questa classe per sempre? Tutta la cronologia delle ricerche andrà persa.",
+    howTo: "Aggiungi qui le classi della tua scuola, ciascuna con il proprio insegnante.\nPer correggere il nome di una classe o il nome dell'insegnante, premi \"Modifica\". Per rimuovere una classe, premi \"Elimina\".",
+    editBtn: "Modifica",
+    deleteBtn: "Elimina",
+    teacherInRow: "Insegnante",
+    errSave: "Salvataggio non riuscito. Riprova.",
+    errDelete: "Eliminazione della classe non riuscita. Riprova.",
     saveBtn: "Salva",
     cancelBtn: "Annulla",
     notReady: "Per gestire le classi serve l'abbonamento per le scuole.",
@@ -1180,7 +1324,7 @@ const COPY: Record<string, {
     teacherNamePh: "佐藤 さくら",
     colorLabel: "クラスの色",
     empty: "まだクラスがありません。最初のクラスを追加しましょう。",
-    open: "開く",
+    open: "クラスページ",
     codeLabel: "コード",
     wordsLabel: "語",
     editAria: "クラスを編集",
@@ -1188,6 +1332,12 @@ const COPY: Record<string, {
     copyLinkAria: "クラスのリンクをコピー",
     copiedBadge: "コピーしました",
     deleteConfirm: "このクラスを完全に削除しますか？検索履歴はすべて失われます。",
+    howTo: "学校のクラスをここに追加します。各クラスに担任を設定できます。\nクラス名や担任の名前を直すには「編集」を押してください。クラスを削除するには「削除」を押してください。",
+    editBtn: "編集",
+    deleteBtn: "削除",
+    teacherInRow: "担任",
+    errSave: "保存できませんでした。もう一度お試しください。",
+    errDelete: "クラスを削除できませんでした。もう一度お試しください。",
     saveBtn: "保存",
     cancelBtn: "キャンセル",
     notReady: "クラスを管理するには学校向けプランが必要です。",
@@ -1226,7 +1376,7 @@ const COPY: Record<string, {
     teacherNamePh: "Олена Коваленко",
     colorLabel: "Колір класу",
     empty: "Класів поки немає. Додайте перший.",
-    open: "Відкрити",
+    open: "Сторінка класу",
     codeLabel: "Код",
     wordsLabel: "слів",
     editAria: "Редагувати клас",
@@ -1234,6 +1384,12 @@ const COPY: Record<string, {
     copyLinkAria: "Скопіювати посилання на клас",
     copiedBadge: "Скопійовано",
     deleteConfirm: "Видалити цей клас назавжди? Уся історія пошуку буде втрачена.",
+    howTo: "Додайте тут класи вашої школи, кожен з учителем.\nЩоб виправити назву класу або ім'я вчителя, натисніть \"Редагувати\". Щоб видалити клас, натисніть \"Видалити\".",
+    editBtn: "Редагувати",
+    deleteBtn: "Видалити",
+    teacherInRow: "Вчитель",
+    errSave: "Не вдалося зберегти. Спробуйте ще раз.",
+    errDelete: "Не вдалося видалити клас. Спробуйте ще раз.",
     saveBtn: "Зберегти",
     cancelBtn: "Скасувати",
     notReady: "Щоб керувати класами, потрібна підписка для шкіл.",
@@ -1272,7 +1428,7 @@ const COPY: Record<string, {
     teacherNamePh: "Ayşe Yılmaz",
     colorLabel: "Sınıf rengi",
     empty: "Henüz sınıf yok. İlkini ekleyin.",
-    open: "Aç",
+    open: "Sınıf sayfası",
     codeLabel: "Kod",
     wordsLabel: "kelime",
     editAria: "Sınıfı düzenle",
@@ -1280,6 +1436,12 @@ const COPY: Record<string, {
     copyLinkAria: "Sınıf bağlantısını kopyala",
     copiedBadge: "Kopyalandı",
     deleteConfirm: "Bu sınıf kalıcı olarak silinsin mi? Tüm arama geçmişi kaybolacak.",
+    howTo: "Okulunuzun sınıflarını buraya ekleyin, her birinde öğretmen adı olsun.\nBir sınıf adını veya öğretmen adını düzeltmek için \"Düzenle\" düğmesine basın. Bir sınıfı kaldırmak için \"Sil\" düğmesine basın.",
+    editBtn: "Düzenle",
+    deleteBtn: "Sil",
+    teacherInRow: "Öğretmen",
+    errSave: "Kaydetme işlemi başarısız oldu. Lütfen tekrar deneyin.",
+    errDelete: "Sınıf silinemedi. Lütfen tekrar deneyin.",
     saveBtn: "Kaydet",
     cancelBtn: "İptal",
     notReady: "Sınıfları yönetmek için okul aboneliği gerekir.",
@@ -1318,7 +1480,7 @@ const COPY: Record<string, {
     teacherNamePh: "Anna Kowalska",
     colorLabel: "Kolor klasy",
     empty: "Nie ma jeszcze klas. Dodaj pierwszą.",
-    open: "Otwórz",
+    open: "Strona klasy",
     codeLabel: "Kod",
     wordsLabel: "słów",
     editAria: "Edytuj klasę",
@@ -1326,6 +1488,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopiuj link do klasy",
     copiedBadge: "Skopiowano",
     deleteConfirm: "Usunąć tę klasę na zawsze? Cała historia wyszukiwań zostanie utracona.",
+    howTo: "Dodaj tutaj klasy swojej szkoły, każdą z nauczycielem.\nAby poprawić nazwę klasy lub nazwisko nauczyciela, naciśnij \"Edytuj\". Aby usunąć klasę, naciśnij \"Usuń\".",
+    editBtn: "Edytuj",
+    deleteBtn: "Usuń",
+    teacherInRow: "Nauczyciel",
+    errSave: "Nie udało się zapisać. Spróbuj ponownie.",
+    errDelete: "Nie udało się usunąć klasy. Spróbuj ponownie.",
     saveBtn: "Zapisz",
     cancelBtn: "Anuluj",
     notReady: "Do zarządzania klasami potrzebna jest subskrypcja dla szkół.",
@@ -1364,7 +1532,7 @@ const COPY: Record<string, {
     teacherNamePh: "سارا احمدی",
     colorLabel: "رنگ کلاس",
     empty: "هنوز کلاسی وجود ندارد. اولین کلاس را اضافه کنید.",
-    open: "باز کردن",
+    open: "صفحه کلاس",
     codeLabel: "کد",
     wordsLabel: "واژه",
     editAria: "ویرایش کلاس",
@@ -1372,6 +1540,12 @@ const COPY: Record<string, {
     copyLinkAria: "کپی لینک کلاس",
     copiedBadge: "کپی شد",
     deleteConfirm: "این کلاس برای همیشه حذف شود؟ تمام سابقه جست‌وجوی آن از بین می‌رود.",
+    howTo: "کلاس‌های مدرسه خود را اینجا اضافه کنید، هر کدام با نام معلم آن.\nبرای اصلاح نام کلاس یا نام معلم، «ویرایش» را بزنید. برای حذف کلاس، «حذف» را بزنید.",
+    editBtn: "ویرایش",
+    deleteBtn: "حذف",
+    teacherInRow: "معلم",
+    errSave: "ذخیره‌سازی انجام نشد. لطفاً دوباره تلاش کنید.",
+    errDelete: "حذف کلاس انجام نشد. لطفاً دوباره تلاش کنید.",
     saveBtn: "ذخیره",
     cancelBtn: "لغو",
     notReady: "برای مدیریت کلاس‌ها به اشتراک مدارس نیاز است.",
@@ -1410,7 +1584,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sari Wijaya",
     colorLabel: "Warna kelas",
     empty: "Belum ada kelas. Tambahkan yang pertama.",
-    open: "Buka",
+    open: "Halaman kelas",
     codeLabel: "Kode",
     wordsLabel: "kata",
     editAria: "Edit kelas",
@@ -1418,6 +1592,12 @@ const COPY: Record<string, {
     copyLinkAria: "Salin tautan kelas",
     copiedBadge: "Tersalin",
     deleteConfirm: "Hapus kelas ini selamanya? Semua riwayat pencariannya akan hilang.",
+    howTo: "Tambahkan kelas sekolah Anda di sini, masing-masing dengan nama guru.\nUntuk memperbaiki nama kelas atau nama guru, tekan \"Edit\". Untuk menghapus kelas, tekan \"Hapus\".",
+    editBtn: "Edit",
+    deleteBtn: "Hapus",
+    teacherInRow: "Guru",
+    errSave: "Penyimpanan tidak berhasil. Silakan coba lagi.",
+    errDelete: "Penghapusan kelas tidak berhasil. Silakan coba lagi.",
     saveBtn: "Simpan",
     cancelBtn: "Batal",
     notReady: "Langganan untuk sekolah diperlukan untuk mengelola kelas.",
@@ -1456,7 +1636,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara de Vries",
     colorLabel: "Kleur van de klas",
     empty: "Nog geen klassen. Voeg de eerste toe.",
-    open: "Openen",
+    open: "Klaspagina",
     codeLabel: "Code",
     wordsLabel: "woorden",
     editAria: "Klas bewerken",
@@ -1464,6 +1644,12 @@ const COPY: Record<string, {
     copyLinkAria: "Klaslink kopiëren",
     copiedBadge: "Gekopieerd",
     deleteConfirm: "Deze klas definitief verwijderen? De hele zoekgeschiedenis gaat verloren.",
+    howTo: "Voeg hier de klassen van uw school toe, elk met de leerkracht.\nDruk op \"Bewerken\" om een klasnaam of de naam van de leerkracht te corrigeren. Druk op \"Verwijderen\" om een klas te verwijderen.",
+    editBtn: "Bewerken",
+    deleteBtn: "Verwijderen",
+    teacherInRow: "Leerkracht",
+    errSave: "Opslaan is niet gelukt. Probeer het opnieuw.",
+    errDelete: "Het verwijderen van de klas is niet gelukt. Probeer het opnieuw.",
     saveBtn: "Opslaan",
     cancelBtn: "Annuleren",
     notReady: "Voor het beheren van klassen is een abonnement voor scholen nodig.",
@@ -1502,7 +1688,7 @@ const COPY: Record<string, {
     teacherNamePh: "Nguyễn Thu Hà",
     colorLabel: "Màu của lớp",
     empty: "Chưa có lớp nào. Hãy thêm lớp đầu tiên.",
-    open: "Mở",
+    open: "Trang lớp",
     codeLabel: "Mã",
     wordsLabel: "từ",
     editAria: "Sửa lớp",
@@ -1510,6 +1696,12 @@ const COPY: Record<string, {
     copyLinkAria: "Sao chép link lớp",
     copiedBadge: "Đã sao chép",
     deleteConfirm: "Xóa vĩnh viễn lớp này? Toàn bộ lịch sử tra cứu sẽ bị mất.",
+    howTo: "Thêm các lớp của trường bạn tại đây, mỗi lớp có giáo viên phụ trách.\nĐể sửa tên lớp hoặc tên giáo viên, nhấn \"Sửa\". Để xóa lớp, nhấn \"Xóa\".",
+    editBtn: "Sửa",
+    deleteBtn: "Xóa",
+    teacherInRow: "Giáo viên",
+    errSave: "Lưu không thành công. Vui lòng thử lại.",
+    errDelete: "Xóa lớp không thành công. Vui lòng thử lại.",
     saveBtn: "Lưu",
     cancelBtn: "Hủy",
     notReady: "Cần gói dành cho trường học để quản lý các lớp.",
@@ -1548,7 +1740,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Santos",
     colorLabel: "Kulay ng klase",
     empty: "Wala pang klase. Idagdag ang una.",
-    open: "Buksan",
+    open: "Pahina ng klase",
     codeLabel: "Code",
     wordsLabel: "salita",
     editAria: "I-edit ang klase",
@@ -1556,6 +1748,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopyahin ang link ng klase",
     copiedBadge: "Nakopya",
     deleteConfirm: "Burahin nang tuluyan ang klaseng ito? Mawawala ang lahat ng kasaysayan ng paghahanap nito.",
+    howTo: "Idagdag dito ang mga klase ng inyong paaralan, bawat isa ay may guro.\nPara ayusin ang pangalan ng klase o pangalan ng guro, pindutin ang \"I-edit\". Para alisin ang klase, pindutin ang \"Burahin\".",
+    editBtn: "I-edit",
+    deleteBtn: "Burahin",
+    teacherInRow: "Guro",
+    errSave: "Hindi nagtagumpay ang pag-save. Pakisubukan muli.",
+    errDelete: "Hindi nagtagumpay ang pagbura ng klase. Pakisubukan muli.",
     saveBtn: "I-save",
     cancelBtn: "Kanselahin",
     notReady: "Kailangan ang subscription para sa paaralan para mapamahalaan ang mga klase.",
@@ -1594,7 +1792,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara van der Merwe",
     colorLabel: "Klas se kleur",
     empty: "Nog geen klasse nie. Voeg die eerste by.",
-    open: "Maak oop",
+    open: "Klasblad",
     codeLabel: "Kode",
     wordsLabel: "woorde",
     editAria: "Wysig klas",
@@ -1602,6 +1800,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopieer klasskakel",
     copiedBadge: "Gekopieer",
     deleteConfirm: "Skrap hierdie klas vir altyd? Al sy soekgeskiedenis sal verlore gaan.",
+    howTo: "Voeg u skool se klasse hier by, elk met sy onderwyser.\nOm 'n klasnaam of 'n onderwyser se naam reg te maak, druk \"Wysig\". Om 'n klas te verwyder, druk \"Skrap\".",
+    editBtn: "Wysig",
+    deleteBtn: "Skrap",
+    teacherInRow: "Onderwyser",
+    errSave: "Stoor het nie gewerk nie. Probeer asseblief weer.",
+    errDelete: "Die skrap van die klas het nie gewerk nie. Probeer asseblief weer.",
     saveBtn: "Stoor",
     cancelBtn: "Kanselleer",
     notReady: "'n Skole-intekening is nodig om klasse te bestuur.",
@@ -1640,7 +1844,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Mwangi",
     colorLabel: "Rangi ya darasa",
     empty: "Bado hakuna madarasa. Ongeza la kwanza.",
-    open: "Fungua",
+    open: "Ukurasa wa darasa",
     codeLabel: "Msimbo",
     wordsLabel: "maneno",
     editAria: "Hariri darasa",
@@ -1648,6 +1852,12 @@ const COPY: Record<string, {
     copyLinkAria: "Nakili kiungo cha darasa",
     copiedBadge: "Imenakiliwa",
     deleteConfirm: "Ufute darasa hili kabisa? Historia yake yote ya utafutaji itapotea.",
+    howTo: "Ongeza madarasa ya shule yako hapa, kila moja likiwa na mwalimu wake.\nIli kurekebisha jina la darasa au jina la mwalimu, bonyeza \"Hariri\". Ili kuondoa darasa, bonyeza \"Futa\".",
+    editBtn: "Hariri",
+    deleteBtn: "Futa",
+    teacherInRow: "Mwalimu",
+    errSave: "Kuhifadhi hakukufaulu. Tafadhali jaribu tena.",
+    errDelete: "Kufuta darasa hakukufaulu. Tafadhali jaribu tena.",
     saveBtn: "Hifadhi",
     cancelBtn: "Ghairi",
     notReady: "Usajili wa shule unahitajika ili kusimamia madarasa.",
@@ -1686,7 +1896,7 @@ const COPY: Record<string, {
     teacherNamePh: "王老师",
     colorLabel: "班级颜色",
     empty: "还没有班级，添加第一个吧。",
-    open: "打开",
+    open: "班级页面",
     codeLabel: "代码",
     wordsLabel: "个单词",
     editAria: "编辑班级",
@@ -1694,6 +1904,12 @@ const COPY: Record<string, {
     copyLinkAria: "复制班级链接",
     copiedBadge: "已复制",
     deleteConfirm: "要永久删除这个班级吗？所有查询记录都会丢失。",
+    howTo: "在这里添加学校的班级，并为每个班级填写教师。\n要修改班级名称或教师姓名，请点击“编辑”。要删除班级，请点击“删除”。",
+    editBtn: "编辑",
+    deleteBtn: "删除",
+    teacherInRow: "教师",
+    errSave: "保存失败。请重试。",
+    errDelete: "删除班级失败。请重试。",
     saveBtn: "保存",
     cancelBtn: "取消",
     notReady: "需要学校订阅才能管理班级。",
@@ -1732,7 +1948,7 @@ const COPY: Record<string, {
     teacherNamePh: "王老師",
     colorLabel: "班級顏色",
     empty: "還沒有班級，新增第一個吧。",
-    open: "開啟",
+    open: "班級頁面",
     codeLabel: "代碼",
     wordsLabel: "個單字",
     editAria: "編輯班級",
@@ -1740,6 +1956,12 @@ const COPY: Record<string, {
     copyLinkAria: "複製班級連結",
     copiedBadge: "已複製",
     deleteConfirm: "要永久刪除這個班級嗎？所有查詢紀錄都會遺失。",
+    howTo: "在這裡新增學校的班級，並為每個班級填寫教師。\n若要修正班級名稱或教師姓名，請按「編輯」。若要刪除班級，請按「刪除」。",
+    editBtn: "編輯",
+    deleteBtn: "刪除",
+    teacherInRow: "教師",
+    errSave: "儲存失敗。請再試一次。",
+    errDelete: "刪除班級失敗。請再試一次。",
     saveBtn: "儲存",
     cancelBtn: "取消",
     notReady: "需要學校訂閱才能管理班級。",
@@ -1778,7 +2000,7 @@ const COPY: Record<string, {
     teacherNamePh: "김서연",
     colorLabel: "학급 색상",
     empty: "아직 학급이 없습니다. 첫 학급을 추가해 보세요.",
-    open: "열기",
+    open: "학급 페이지",
     codeLabel: "코드",
     wordsLabel: "단어",
     editAria: "학급 편집",
@@ -1786,6 +2008,12 @@ const COPY: Record<string, {
     copyLinkAria: "학급 링크 복사",
     copiedBadge: "복사됨",
     deleteConfirm: "이 학급을 영구 삭제할까요? 모든 검색 기록이 사라집니다.",
+    howTo: "여기에 학교 학급을 추가하고 각 학급에 담임을 지정하세요.\n학급 이름이나 담임 이름을 고치려면 \"편집\"을 누르세요. 학급을 삭제하려면 \"삭제\"를 누르세요.",
+    editBtn: "편집",
+    deleteBtn: "삭제",
+    teacherInRow: "담임",
+    errSave: "저장하지 못했습니다. 다시 시도해 주세요.",
+    errDelete: "학급을 삭제하지 못했습니다. 다시 시도해 주세요.",
     saveBtn: "저장",
     cancelBtn: "취소",
     notReady: "학급을 관리하려면 학교 구독이 필요합니다.",
@@ -1824,7 +2052,7 @@ const COPY: Record<string, {
     teacherNamePh: "สุดา ใจดี",
     colorLabel: "สีของห้องเรียน",
     empty: "ยังไม่มีห้องเรียน เพิ่มห้องแรกได้เลย",
-    open: "เปิด",
+    open: "หน้าห้องเรียน",
     codeLabel: "รหัส",
     wordsLabel: "คำ",
     editAria: "แก้ไขห้องเรียน",
@@ -1832,6 +2060,12 @@ const COPY: Record<string, {
     copyLinkAria: "คัดลอกลิงก์ห้องเรียน",
     copiedBadge: "คัดลอกแล้ว",
     deleteConfirm: "ลบห้องเรียนนี้ถาวรหรือไม่? ประวัติการค้นหาทั้งหมดจะหายไป",
+    howTo: "เพิ่มห้องเรียนของโรงเรียนที่นี่ โดยแต่ละห้องมีครูประจำชั้น\nหากต้องการแก้ชื่อห้องเรียนหรือชื่อครู ให้กด \"แก้ไข\" หากต้องการลบห้องเรียน ให้กด \"ลบ\"",
+    editBtn: "แก้ไข",
+    deleteBtn: "ลบ",
+    teacherInRow: "ครู",
+    errSave: "บันทึกไม่สำเร็จ กรุณาลองอีกครั้ง",
+    errDelete: "ลบห้องเรียนไม่สำเร็จ กรุณาลองอีกครั้ง",
     saveBtn: "บันทึก",
     cancelBtn: "ยกเลิก",
     notReady: "ต้องมีการสมัครแพ็กเกจโรงเรียนเพื่อจัดการห้องเรียน",
@@ -1870,7 +2104,7 @@ const COPY: Record<string, {
     teacherNamePh: "সারা রহমান",
     colorLabel: "ক্লাসের রং",
     empty: "এখনও কোনো ক্লাস নেই। প্রথমটি যোগ করুন।",
-    open: "খুলুন",
+    open: "ক্লাস পেজ",
     codeLabel: "কোড",
     wordsLabel: "শব্দ",
     editAria: "ক্লাস সম্পাদনা",
@@ -1878,6 +2112,12 @@ const COPY: Record<string, {
     copyLinkAria: "ক্লাসের লিংক কপি করুন",
     copiedBadge: "কপি হয়েছে",
     deleteConfirm: "এই ক্লাসটি চিরতরে মুছবেন? এর সব খোঁজের ইতিহাস হারিয়ে যাবে।",
+    howTo: "এখানে আপনার স্কুলের ক্লাসগুলো যোগ করুন, প্রতিটির সঙ্গে শিক্ষকের নাম দিন।\nক্লাসের নাম বা শিক্ষকের নাম ঠিক করতে \"সম্পাদনা\" চাপুন। ক্লাস মুছতে \"মুছুন\" চাপুন।",
+    editBtn: "সম্পাদনা",
+    deleteBtn: "মুছুন",
+    teacherInRow: "শিক্ষক",
+    errSave: "সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    errDelete: "ক্লাস মুছতে সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
     saveBtn: "সংরক্ষণ",
     cancelBtn: "বাতিল",
     notReady: "ক্লাস পরিচালনা করতে স্কুলের সাবস্ক্রিপশন লাগবে।",
@@ -1916,7 +2156,7 @@ const COPY: Record<string, {
     teacherNamePh: "Sara Jensen",
     colorLabel: "Klassens farve",
     empty: "Ingen klasser endnu. Tilføj den første.",
-    open: "Åbn",
+    open: "Klasseside",
     codeLabel: "Kode",
     wordsLabel: "ord",
     editAria: "Redigér klasse",
@@ -1924,6 +2164,12 @@ const COPY: Record<string, {
     copyLinkAria: "Kopiér klasselink",
     copiedBadge: "Kopieret",
     deleteConfirm: "Slet denne klasse for altid? Hele dens søgehistorik går tabt.",
+    howTo: "Tilføj skolens klasser her, hver med sin lærer.\nFor at rette et klassenavn eller lærerens navn skal du trykke på \"Redigér\". For at fjerne en klasse skal du trykke på \"Slet\".",
+    editBtn: "Redigér",
+    deleteBtn: "Slet",
+    teacherInRow: "Lærer",
+    errSave: "Det virkede ikke at gemme. Prøv igen.",
+    errDelete: "Det virkede ikke at slette klassen. Prøv igen.",
     saveBtn: "Gem",
     cancelBtn: "Annullér",
     notReady: "Der kræves et skoleabonnement for at administrere klasser.",
@@ -1962,7 +2208,7 @@ const COPY: Record<string, {
     teacherNamePh: "Kovács Sára",
     colorLabel: "Osztály színe",
     empty: "Még nincs osztály. Adja hozzá az elsőt.",
-    open: "Megnyitás",
+    open: "Osztály oldala",
     codeLabel: "Kód",
     wordsLabel: "szó",
     editAria: "Osztály szerkesztése",
@@ -1970,6 +2216,12 @@ const COPY: Record<string, {
     copyLinkAria: "Osztálylink másolása",
     copiedBadge: "Másolva",
     deleteConfirm: "Végleg törli ezt az osztályt? A teljes keresési előzmény elvész.",
+    howTo: "Itt adhatja hozzá iskolája osztályait, mindegyiket a tanár nevével.\nAz osztály nevének vagy a tanár nevének javításához nyomja meg a(z) \"Szerkesztés\" gombot. Az osztály törléséhez nyomja meg a(z) \"Törlés\" gombot.",
+    editBtn: "Szerkesztés",
+    deleteBtn: "Törlés",
+    teacherInRow: "Tanár",
+    errSave: "A mentés nem sikerült. Kérjük, próbálja újra.",
+    errDelete: "Az osztály törlése nem sikerült. Kérjük, próbálja újra.",
     saveBtn: "Mentés",
     cancelBtn: "Mégse",
     notReady: "Az osztályok kezeléséhez iskolai előfizetés szükséges.",
@@ -2818,6 +3070,9 @@ export function SchoolsClient() {
   // Gadi (2026-06-28) flagged that the previous name-only edit was
   // useless if he wanted to change the teacher or colour.
   const [editingId, setEditingId] = useState<string | null>(null);
+  // A failed add, save or delete says so on the screen (2026-12-15: a principal
+  // could not tell whether anything happened; it only went to the console).
+  const [classError, setClassError] = useState<string | null>(null);
   const [editingNameDraft, setEditingNameDraft] = useState("");
   const [editingTeacherDraft, setEditingTeacherDraft] = useState("");
   const [editingColorDraft, setEditingColorDraft] = useState(0);
@@ -2938,10 +3193,12 @@ export function SchoolsClient() {
       if (students.length >= 60) break;
     }
     setEditingId(null);
+    setClassError(null);
     try {
       await saveSchool({ classroom: { id: classroomId, name, teacherName, colorIndex, students } });
     } catch (err) {
       console.error("save classroom edit failed:", err);
+      setClassError(c.errSave);
     }
   }
 
@@ -2964,9 +3221,11 @@ export function SchoolsClient() {
     setEditingId(null);
   }
 
-  async function deleteClassroom(classroomId: string) {
+  async function deleteClassroom(classroomId: string, name?: string) {
     if (!user) return;
-    if (!window.confirm(c.deleteConfirm)) return;
+    // The class's name on top, so the right class is the one deleted.
+    if (!window.confirm((name ? `"${name}"\n` : "") + c.deleteConfirm)) return;
+    setClassError(null);
     try {
       const idToken = await user.getIdToken();
       const res = await fetch(`/api/schools/delete-classroom?id=${encodeURIComponent(classroomId)}`, {
@@ -2975,9 +3234,13 @@ export function SchoolsClient() {
       });
       if (!res.ok) {
         console.error("delete classroom failed:", await res.text());
+        setClassError(c.errDelete);
+        return;
       }
+      setEditingId((id) => (id === classroomId ? null : id));
     } catch (err) {
       console.error("delete classroom failed:", err);
+      setClassError(c.errDelete);
     }
   }
 
@@ -2985,6 +3248,7 @@ export function SchoolsClient() {
     if (!user || creating) return;
     if (!newClassroomName.trim()) return; // name is required now
     setCreating(true);
+    setClassError(null);
     try {
       const idToken = await user.getIdToken();
       const res = await fetch("/api/schools/create-classroom", {
@@ -3003,9 +3267,11 @@ export function SchoolsClient() {
         setShowCreateForm(false);
       } else {
         console.error("create classroom failed:", await res.text());
+        setClassError(c.errSave);
       }
     } catch (err) {
       console.error("create classroom failed:", err);
+      setClassError(c.errSave);
     } finally {
       setCreating(false);
     }
@@ -3428,8 +3694,18 @@ export function SchoolsClient() {
               margin: "0 0 14px",
             }}
           >
-            {c.classroomsHeading}
+            {c.tabClassrooms}
           </h2>
+          {/* What this tab is for and how to fix a class (2026-12-15). */}
+          <p className="wb-school-sub" style={{ margin: "-6px 0 16px", whiteSpace: "pre-line", lineHeight: 1.6 }}>{c.howTo}</p>
+          {classError && (
+            <p
+              role="alert"
+              style={{ background: "#FEF2F2", border: "1px solid #FCA5A5", color: "#991B1B", borderRadius: 10, padding: "10px 14px", margin: "0 0 14px", fontSize: 14.5 }}
+            >
+              {classError}
+            </p>
+          )}
 
           {/* The account's OWN searches — lookups the school did directly, not
               through a classroom /c/<code> link. Shown as its own line so the
@@ -3690,6 +3966,20 @@ export function SchoolsClient() {
                     >
                       {c.cancelBtn}
                     </button>
+                    {/* Delete from inside the edit form too (2026-12-15). */}
+                    <button
+                      type="button"
+                      className="wb-classroom-btn is-danger"
+                      style={{ marginInlineStart: "auto", height: 42 }}
+                      onClick={() => deleteClassroom(cls.id, cls.name)}
+                    >
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <polyline points="3 6 5 6 21 6" />
+                        <path d="M19 6l-2 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L5 6" />
+                        <path d="M10 11v6M14 11v6" />
+                      </svg>
+                      {c.deleteAria}
+                    </button>
                   </div>
                 </div>
               ) : (
@@ -3709,7 +3999,7 @@ export function SchoolsClient() {
                   }}
                 >
                   <div
-                    className="wb-classroom-row"
+                    className="wb-classroom-row wb-classroom-row-wrap"
                     style={{ marginBottom: 0, border: "none", borderRadius: 0, background: "transparent" }}
                   >
                   {/* Color dot. Lets a principal scan 30 classrooms
@@ -3728,72 +4018,56 @@ export function SchoolsClient() {
                   {!codesOff && <span className="wb-classroom-code">{cls.code}</span>}
                   <span className="wb-classroom-name">
                     {cls.name || c.classroomsHeading}
+                    {/* The teacher is on the row (2026-12-15): a wrong teacher
+                        was invisible until the edit form was opened. */}
+                    {cls.teacherName && (
+                      <span className="wb-classroom-teacher">{c.teacherInRow}: {cls.teacherName}</span>
+                    )}
                   </span>
                   <span className="wb-classroom-count">
                     {cls.searchCount ?? 0} {c.wordsLabel}
                   </span>
-                  {/* Edit pencil opens the full expanded form above
-                      (name + teacher + colour). Gadi (2026-06-28)
-                      flagged the previous name-only edit as useless
-                      if he wanted to change teacher or colour. */}
-                  <button
-                    type="button"
-                    onClick={() => openEdit(cls)}
-                    aria-label={c.editAria}
-                    title={c.editAria}
-                    style={{
-                      width: 30,
-                      height: 30,
-                      borderRadius: 999,
-                      background: "transparent",
-                      border: "1px solid var(--hairline, var(--rule))",
-                      cursor: "pointer",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: "var(--ink-soft, var(--ink-muted))",
-                    }}
-                  >
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M12 20h9" />
-                      <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
-                    </svg>
-                  </button>
-                  {/* Delete trash. window.confirm() before the destructive
-                      call. Server endpoint removes the classroom doc AND
-                      the matching classroomCodes lookup so the code can
-                      be reused by a future classroom. */}
-                  <button
-                    type="button"
-                    onClick={() => deleteClassroom(cls.id)}
-                    aria-label={c.deleteAria}
-                    title={c.deleteAria}
-                    style={{
-                      width: 30,
-                      height: 30,
-                      borderRadius: 999,
-                      background: "transparent",
-                      border: "1px solid var(--hairline, var(--rule))",
-                      cursor: "pointer",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: "#B91C1C",
-                    }}
-                  >
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <polyline points="3 6 5 6 21 6" />
-                      <path d="M19 6l-2 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L5 6" />
-                      <path d="M10 11v6M14 11v6" />
-                    </svg>
-                  </button>
-                  <Link
-                    href={href(`/classroom/${cls.id}`)}
-                    className="wb-school-cta"
-                    style={{ width: "auto", padding: "8px 14px", fontSize: 13 }}
-                  >
-                    {c.open}
-                  </Link>
+                  {/* Edit, delete and the class page as buttons with words
+                      (2026-12-15, Gadi: every teacher should see what to do;
+                      the icon-only pencil and trash were missed). On a phone
+                      they wrap to a line of their own. */}
+                  <span className="wb-classroom-actions">
+                    <button
+                      type="button"
+                      className="wb-classroom-btn"
+                      onClick={() => openEdit(cls)}
+                      aria-label={c.editAria}
+                    >
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M12 20h9" />
+                        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                      </svg>
+                      {c.editBtn}
+                    </button>
+                    {/* window.confirm() with the class's name before the call.
+                        The server removes the classroom doc AND its
+                        classroomCodes lookup, so the code can be reused. */}
+                    <button
+                      type="button"
+                      className="wb-classroom-btn is-danger"
+                      onClick={() => deleteClassroom(cls.id, cls.name)}
+                      aria-label={c.deleteAria}
+                    >
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <polyline points="3 6 5 6 21 6" />
+                        <path d="M19 6l-2 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L5 6" />
+                        <path d="M10 11v6M14 11v6" />
+                      </svg>
+                      {c.deleteBtn}
+                    </button>
+                    <Link
+                      href={href(`/classroom/${cls.id}`)}
+                      className="wb-school-cta"
+                      style={{ width: "auto", padding: "8px 14px", fontSize: 13 }}
+                    >
+                      {c.open}
+                    </Link>
+                  </span>
                   </div>
                   {/* Kids-link row — the actual URL is visible so a
                       teacher knows what they're about to copy. Click

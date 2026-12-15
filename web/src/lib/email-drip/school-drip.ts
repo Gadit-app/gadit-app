@@ -36,7 +36,7 @@ export const SCHOOL_DRIP: SchoolMail[] = [
       "ב-30 הימים הקרובים נעזור לכם להכניס את Gadit לשיעורים, צעד אחר צעד.",
       "להיום יש שני צעדים קצרים.",
       "הראשון: להיכנס ללוח הבקרה של בית הספר, ולבחור את תוכנית הלימודים ואת סוג בית הספר.",
-      "השני: בלשונית \"כיתות\", להוסיף את הכיתות שמשתתפות בפיילוט, ולכל כיתה את שם המורה שמלמדת בה.",
+      "השני: בלשונית \"ניהול כיתות\", להוסיף את הכיתות שמשתתפות בפיילוט, ולכל כיתה את שם המורה שמלמדת בה.",
       "אחרי זה כל המקצועות והיחידות של השכבות שלכם מוכנים להקרנה.") },
     en: { subject: "Welcome to your Gadit pilot", cta: "Open the dashboard", body: P(
       "Hi,",
@@ -44,7 +44,7 @@ export const SCHOOL_DRIP: SchoolMail[] = [
       "Over the next 30 days we'll help you bring Gadit into your lessons, one step at a time.",
       "Today there are two short steps.",
       "First: open the school dashboard and choose your curriculum and school type.",
-      "Second: on the \"Classes\" tab, add the classes taking part in the pilot, each with the name of its teacher.",
+      "Second: on the \"Manage classes\" tab, add the classes taking part in the pilot, each with the name of its teacher.",
       "After that, every subject and unit for your grades is ready to project.") },
     ar: { subject: "أهلًا بكم في تجربة Gadit", cta: "إلى لوحة التحكم", body: P(
       "مرحبًا،",
@@ -83,7 +83,7 @@ export const SCHOOL_DRIP: SchoolMail[] = [
       "התלמידים לא צריכים מכשירים או חשבונות.",
       "המורים עובדים עם Gadit של בית הספר במחשב שבכיתה, זה שמחובר למקרן.",
       "כל מחשב כיתה מאשרים פעם אחת בלוח הבקרה.",
-      "בלשונית \"בכיתה\" לוחצים \"אישור מחשב חדש\", ובמחשב שבכיתה פותחים את gadit.app/class-login ומקלידים את הקוד.",
+      "בלשונית \"בזמן השיעור\" לוחצים \"אישור מחשב חדש\", ובמחשב שבכיתה פותחים את gadit.app/class-login ומקלידים את הקוד.",
       "הכניסה הזו עובדת רק במחשבים שאישרתם, ולא בבית.",
       "כדאי להתחיל עם שניים או שלושה מורים שמלמדים השבוע נושא חדש.",
       "בקשו מהם להקרין את המילים בתחילת השיעור.") },

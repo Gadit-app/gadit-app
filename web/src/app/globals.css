@@ -10470,6 +10470,40 @@ html[data-theme="dark"] .wordbook .wb-dym-chip {
   color: var(--ink-soft);
   flex-shrink: 0;
 }
+/* The class row (2026-12-15): the teacher under the name, edit / delete /
+   class page as buttons with words, and on a phone the buttons on a line of
+   their own under the name. */
+.wordbook .wb-classroom-row-wrap { flex-wrap: wrap; row-gap: 12px; }
+.wordbook .wb-classroom-teacher {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.wordbook .wb-classroom-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+@media (max-width: 600px) {
+  .wordbook .wb-classroom-actions { width: 100%; padding-inline-start: 28px; flex-wrap: wrap; }
+}
+.wordbook .wb-classroom-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--hairline, var(--rule));
+  font-family: var(--wb-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-soft, var(--ink-muted));
+  cursor: pointer;
+}
+.wordbook[dir="rtl"] .wb-classroom-btn { font-family: var(--wb-he); }
+.wordbook .wb-classroom-btn:hover { border-color: rgba(14, 165, 165, 0.5); color: var(--ink); }
+.wordbook .wb-classroom-btn.is-danger { color: #B91C1C; border-color: rgba(185, 28, 28, 0.3); }
+.wordbook .wb-classroom-btn.is-danger:hover { border-color: #B91C1C; background: #FEF2F2; }
 
 /* ═══════════════════════════════════════════════════════════════
    SCHOOLS LANDING PAGE — /schools (public marketing)
