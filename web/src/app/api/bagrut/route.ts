@@ -67,6 +67,8 @@ async function ask(system: string, user: string, maxTokens: number, feature: str
 
 const noNiqqud = (s: string) => s.replace(/[֑-ׇ]/g, "");
 const flat = (s: string) => noNiqqud(s).replace(/[^\p{L}\s]/gu, " ").replace(/\s+/g, " ").trim();
+/** No long dashes in anything we write (Gadi's rule): 1933–1941 → 1933-1941, otherwise a comma. */
+const nodash = (s: string) => s.replace(/(\d)\s*[–—]\s*(\d)/g, "$1-$2").replace(/\s*[–—]\s*/g, ", ");
 const numbered = (text: string) => text.split(/\r?\n/).map((l, i) => `${i + 1}| ${l}`).join("\n");
 
 /** Quotes in the student's answer, and which of them are really in the text. */
@@ -101,7 +103,7 @@ function cleanQuestions(raw: unknown, perQuestion: number, splits: number[][]): 
       if (comps.length && sum !== points) comps = comps.map((c) => ({ ...c, points: Math.round(((c.points / sum) * points) * 2) / 2 }));
       return {
         id: "abcdef"[pi] ?? String(pi), label: parts.length > 1 ? "אבגדהו"[pi] ?? "" : "",
-        text: String(o.text ?? "").trim().replace(/^[א-ו]['׳]?[.)]\s*/, "").slice(0, 2500), points,
+        text: nodash(String(o.text ?? "").trim()).replace(/^[א-ו]['׳]?[.)]\s*/, "").slice(0, 2500), points,
         terms: (Array.isArray(o.terms) ? o.terms : []).map(String).filter((x) => termIds.has(x)).slice(0, 5),
         components: comps,
       };
@@ -212,7 +214,7 @@ export async function POST(req: NextRequest) {
           (g.text ? "It quotes the text in quotation marks with its exact words, and explains each quote. " : "It uses accurate facts and the subject's terms, gives an example, and quotes only words that appear in the question. ") +
           `Length: about ${part.points >= 8 ? "150 to 230" : "80 to 140"} words. No long dashes. Reply with JSON only: {"answer":"..."}`,
         context, 1000, "bagrut_model", 0.3);
-      const answer = String(out.answer ?? "").trim();
+      const answer = nodash(String(out.answer ?? "").trim());
       if (!answer) return NextResponse.json({ error: "failed" }, { status: 502 });
       await ref.set({ models: { [key]: answer } }, { merge: true });
       return NextResponse.json({ answer });
@@ -258,13 +260,13 @@ export async function POST(req: NextRequest) {
           name: c.name, points: c.points, level: (["missing", "partial", "full"] as const)[median[i]],
           got: Math.round(c.points * (median[i] / 2) * 2) / 2,
           evidence: String(m.evidence ?? "").trim().slice(0, 300),
-          fix: median[i] === 2 ? "" : String(m.fix ?? "").trim().slice(0, 300),
+          fix: median[i] === 2 ? "" : nodash(String(m.fix ?? "").trim()).slice(0, 300),
         };
       });
       return NextResponse.json({
         score, max: part.points,
         low: Math.round(Math.min(...totals) * 2) / 2, high: Math.round(Math.max(...totals) * 2) / 2,
-        components, hint: String(base.hint ?? "").trim().slice(0, 300), quotes,
+        components, hint: nodash(String(base.hint ?? "").trim()).slice(0, 300), quotes,
       });
     }
     return NextResponse.json({ error: "bad_request" }, { status: 400 });

@@ -144,6 +144,7 @@ export default function BagrutClient() {
   const go = (n: Nav) => {
     const u = new URL(window.location.href);
     u.search = "";
+    u.hash = "";
     for (const [k, v] of Object.entries(n)) if (v) u.searchParams.set(k, v);
     window.history.pushState(null, "", u.toString());
     setNavState(n);
@@ -301,7 +302,16 @@ function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: Bagrut
 
   useEffect(() => {
     try {
-      const t = localStorage.getItem("gadit-bagrut-text:" + tk) ?? "";
+      let t = localStorage.getItem("gadit-bagrut-text:" + tk) ?? "";
+      // A link can carry the work's text (#text=...), e.g. a teacher's or Gadi's page of poems
+      // ready for the exam: it becomes this topic's saved text, and the hash is cleared.
+      const h = window.location.hash;
+      if (h.startsWith("#text=")) {
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+        let fromLink = "";
+        try { fromLink = decodeURIComponent(h.slice(6)).trim().slice(0, 15000); } catch { /* bad link */ }
+        if (fromLink.length >= 20) { t = fromLink; localStorage.setItem("gadit-bagrut-text:" + tk, t); }
+      }
       // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved text once
       setText(t);
       setEditing(!t && chapter.textFrom === "student");
