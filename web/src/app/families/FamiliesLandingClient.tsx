@@ -54,6 +54,11 @@ const PRICE_FAMILY_MONTHLY = process.env.NEXT_PUBLIC_STRIPE_PRICE_FAMILY_MONTHLY
 type Angle = "vocab" | "relief" | "anxiety" | "safe";
 const ANGLES: Angle[] = ["vocab", "relief", "anxiety", "safe"];
 
+/** Tom's video for parents under the hero (Hebrew, 2026-12-16): off until Gadi
+ *  approves it; ?video=1 shows it before that. Bump FAM_VIDEO_V with a new file. */
+const FAM_VIDEO_OPEN = false;
+const FAM_VIDEO_V = 1;
+
 /* ────────────────────────── copy ────────────────────────── */
 
 type FeatureCopy = { kicker: string; title: string; body: string };
@@ -1706,6 +1711,29 @@ function FamiliesLanding({ withNav = false, classic = false, i18n }: { withNav?:
           {!real && <div className="fam-credline">{c.credLine}</div>}
         </section>
         <div ref={heroEndRef} aria-hidden className="fam-hero-sentinel" />
+
+        {/* Tom's video for parents (2026-12-16, v4 after the six-model review):
+            right after the hero, Hebrew only. Hidden until Gadi approves it;
+            ?video=1 shows it for a look first. Captions are burned in (most
+            parents watch muted); no autoplay. */}
+        {he && (FAM_VIDEO_OPEN || params?.get("video") === "1") && (
+          <section className="fam-band fam-band-white fam-video-band" aria-label="ראו את Gadit בפעולה">
+            <div className="fam-section fam-center">
+              <h2 className="fam-h2">ראו את Gadit בפעולה</h2>
+              <video
+                className="fam-video"
+                src={`/fam/video/parents-he.mp4?v=${FAM_VIDEO_V}`}
+                poster={`/fam/video/parents-he.jpg?v=${FAM_VIDEO_V}`}
+                controls
+                playsInline
+                preload="metadata"
+                width={1920}
+                height={1080}
+              />
+            </div>
+            <style>{`.fam-video{display:block;width:100%;max-width:960px;height:auto;margin:18px auto 0;border-radius:18px;box-shadow:0 18px 50px #0b3b3622;background:#0d1b1a}`}</style>
+          </section>
+        )}
 
         {/* 2 · Pain — the REAL academic pain (Gadi 2026-07-26). Not the
              kid asking about words (that is a good thing) but the words
