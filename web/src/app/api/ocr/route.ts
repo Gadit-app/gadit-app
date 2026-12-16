@@ -34,6 +34,12 @@ const OCR_SYSTEM =
   "modernize, or normalize spelling, and do NOT add, drop, or reorder any " +
   "letter. If a word looks unusual, still transcribe the exact letters you see " +
   "rather than guessing a more common word. " +
+  "HANDWRITING counts as text: a list written by hand, also a child's Hebrew " +
+  "cursive (כתב יד), is read letter by letter like print. Handwriting is never a " +
+  "reason for \"unreadable\"; that is only for an image too blurry, dark or small " +
+  "to make out the letters. In Hebrew cursive, keep ס apart from ם, ו apart from ן, " +
+  "and ע apart from צ by their shape. A lone number or a doodle beside a word is " +
+  "not part of the word. " +
   "NEVER GUESS: if you cannot read a word with certainty from the letters " +
   "themselves, write ⟦?⟧ in its place instead of a likely-looking word. Do not " +
   "use the meaning of the sentence to fill in a word you cannot see. " +

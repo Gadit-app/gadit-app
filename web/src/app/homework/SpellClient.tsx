@@ -936,7 +936,10 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
   const promptOf = (w: WordPair) => (nativeSide ? w.he : w.en);
   const answerOf = (w: WordPair) => (qdir === "he2en" || qdir === "en2en" ? w.en : w.he);
   // Same-language: the word in the other language, as a hint to the meaning.
-  const hintOf = (w: WordPair) => (qdir === "he2he" ? w.en : w.he);
+  // The small hint under a same-language dictation: the child's own word for an
+  // English list (en2en). A Hebrew dictation shows none: the English beside it
+  // looked like "something in English" to a mother (Chemda 2026-12-16).
+  const hintOf = (w: WordPair) => (qdir === "he2he" ? "" : w.he);
   const answerLang = qdir === "he2en" || qdir === "en2en" ? "en" : nativeLang;
   const promptLang = nativeSide ? nativeLang : "en";
   const answerRtl = RTL_SET.has(answerLang);
