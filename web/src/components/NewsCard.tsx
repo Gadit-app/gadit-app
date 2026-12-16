@@ -17,7 +17,7 @@ import { newsChrome } from "@/lib/whats-new-i18n";
 import { newsTime, useNewsSeen } from "@/lib/whats-new-client";
 
 const CSS = `
-.gd-newscard { position: relative; display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: center; margin: 4px 0 18px; padding: 12px 14px; border-radius: 18px; background: var(--surface, #fff); color: var(--ink, #0B1220); border: 1px solid var(--rule, #E5E7EB); box-shadow: 0 1px 2px rgba(16,44,38,.05), 0 12px 26px -16px rgba(16,44,38,.18); text-align: start; }
+.gd-newscard { position: relative; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: center; margin: 22px 0 0; padding: 12px 14px; border-radius: 18px; background: var(--surface, #fff); color: var(--ink, #0B1220); border: 1px solid var(--rule, #E5E7EB); box-shadow: 0 1px 2px rgba(16,44,38,.05), 0 12px 26px -16px rgba(16,44,38,.18); text-align: start; }
 .gd-newscard img { width: 112px; height: 76px; object-fit: cover; border-radius: 12px; }
 .gd-newscard-k { font-size: 12.5px; font-weight: 800; color: var(--teal-deep, #0F766E); }
 .gd-newscard-t { font-size: 16.5px; font-weight: 800; line-height: 1.3; margin-top: 2px; padding-inline-end: 28px; }

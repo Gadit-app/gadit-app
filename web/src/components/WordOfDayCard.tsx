@@ -16,7 +16,7 @@ import { TTSButton } from "@/components/design/TTSButton";
 import { WOD_LANGS, WOD_OPEN, wodCopy } from "@/lib/word-of-day-copy";
 
 const CSS = `
-.gd-wod { position: relative; margin: 4px 0 18px; padding: 14px 16px 16px; border-radius: 20px; background: var(--surface, #fff); border: 2px solid color-mix(in srgb, var(--teal-deep, #0F766E) 30%, transparent); }
+.gd-wod { position: relative; box-sizing: border-box; width: 100%; margin: 22px 0 0; padding: 14px 16px 16px; border-radius: 20px; background: var(--surface, #fff); border: 2px solid color-mix(in srgb, var(--teal-deep, #0F766E) 30%, transparent); }
 .gd-wod-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .gd-wod-k { font-size: 13px; font-weight: 800; color: var(--teal-deep, #0F766E); letter-spacing: .01em; }
 .gd-wod-w { font-size: clamp(30px, 8vw, 40px); font-weight: 900; line-height: 1.15; margin: 2px 0 10px; }
