@@ -63,6 +63,7 @@ const CSS = `
 .bg-res li{margin:2px 0;font-size:15.5px;line-height:1.55}
 .bg-model{margin-top:10px;border:1.5px dashed color-mix(in srgb,var(--teal-deep,#0F766E) 45%,transparent);border-radius:14px;padding:12px 14px;white-space:pre-line;font-size:16px;line-height:1.7}
 .bg-err{color:#B91C1C;font-size:15px;margin-top:8px}
+.bg-wide{display:flex;justify-content:center;width:100%;box-sizing:border-box;text-decoration:none}
 `;
 
 const LS = (p: string, q: string, part: string) => `gadit-bagrut-${p}-${q}-${part}`;
@@ -133,7 +134,7 @@ export default function BagrutClient() {
       <style>{CSS}</style>
       <div className="bg-wrap" dir="rtl">
         {body}
-        {!poem && <p style={{ marginTop: 18 }}><Link href={href("/read")} className="bg-ghost">{"שיר אחר? פותחים אותו ב\"כל מילה\""}</Link></p>}
+        {!poem && <p style={{ marginTop: 12 }}><Link href={href("/read")} className="bg-ghost bg-wide">{"שיר אחר? פותחים אותו ב\"כל מילה\""}</Link></p>}
       </div>
     </ToolPage>
   );
