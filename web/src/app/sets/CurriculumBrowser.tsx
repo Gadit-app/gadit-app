@@ -17,6 +17,7 @@ import {
 } from "@/lib/curriculum-catalog";
 import { BAND_COPY, BAND_TOPIC_ICON, bandSetOf, bandSetName, bandSetTitle, isBandSetId, type BandSet } from "@/lib/band-sets";
 import OurSets from "./OurSets";
+import { BAGRUT_OPEN } from "@/lib/bagrut/flag";
 
 /**
  * /sets: the national curriculum of the school (Gadi 2026-10-03/04). The
@@ -1850,6 +1851,10 @@ function SubjectView({ subject, level, setLevel, openTopic, onBack, onTopic }: {
   onBack: () => void; onTopic: (id: string) => void;
 }) {
   const { view, T, allowed } = useCat();
+  // Bagrut literature prep (Gadi 2026-12-16): a door from the literature subject, Hebrew catalog only.
+  const { tester, bagrut } = useAuth();
+  const href = useHref();
+  const bagrutDoor = subject.key === "literature" && view.id === "il-he" && (BAGRUT_OPEN || tester || bagrut);
   const levels = view.levels.map((l) => l.key).filter((l) => allowed.includes(l) && topicsOf(view, subject.key, l).length > 0);
   const lv = levels.includes(level) ? level : levels[0];
   const topics = topicsOf(view, subject.key, lv);
@@ -1888,6 +1893,13 @@ function SubjectView({ subject, level, setLevel, openTopic, onBack, onTopic }: {
           </div>
         </div>
       </div>
+
+      {bagrutDoor && (
+        <Link href={href("/bagrut")} className="cb-bagrut">
+          <span className="cb-bagrut-t">הכנה לבגרות בספרות: שירה</span>
+          <span className="cb-bagrut-s">קוראים את השיר עם ניקוד, לומדים את המילים של השאלות, ועונים כמו בבחינה, עם בדיקה.</span>
+        </Link>
+      )}
 
       {levels.length > 1 && (
         <LevelTabs level={lv} setLevel={setLevel} counts={(l) => topicsOf(view, subject.key, l).length} kind="topics" only={levels} />
@@ -2283,6 +2295,10 @@ const CSS = `
 .cb-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
 .cb-hero-cat{font-size:14px;font-weight:700;color:var(--c)}
 .cb-hero-meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-muted);font-weight:600}
+.cb-bagrut{display:block;text-decoration:none;color:inherit;background:var(--surface,#fff);border:2px solid color-mix(in srgb,var(--c,#0F766E) 45%,transparent);border-radius:18px;padding:14px 16px;margin:0 0 22px}
+.cb-bagrut:hover{border-color:var(--c,#0F766E)}
+.cb-bagrut-t{display:block;font-size:18px;font-weight:800}
+.cb-bagrut-s{display:block;font-size:14.5px;opacity:.8;margin-top:2px}
 .cb-ready{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
 .cb-ready-card{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--c);border-radius:16px;padding:14px}
 .cb-ready-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}

@@ -139,6 +139,8 @@ interface AuthContextType {
   /** A game tester (Gadi 2026-11-02: Osher and Din): sees games before
    *  everyone else and a feedback button inside them. users/{uid}.tester. */
   tester: boolean;
+  /** Sees the Bagrut literature prep before it opens (users/{uid}.bagrut, Gadi 2026-12-16). */
+  bagrut: boolean;
   /** For a paired KID: their picked illustrated avatar id + uploaded photo,
    *  read from their own member doc so their identity (the topbar avatar,
    *  etc.) shows the character they chose. null for everyone else. */
@@ -225,6 +227,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [familyRole, setFamilyRole] = useState<"kid" | "parent" | null>(null);
   const [priceId, setPriceId] = useState<string | null>(null);
   const [tester, setTester] = useState(false);
+  const [bagrut, setBagrut] = useState(false);
   const [avatarId, setAvatarId] = useState<string | null>(null);
   const [avatarPhotoUrl, setAvatarPhotoUrl] = useState<string | null>(null);
   const [memberName, setMemberName] = useState<string | null>(null);
@@ -375,6 +378,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         setFamilyRole(fr);
         setPriceId((data?.priceId as string) ?? null);
         setTester(data?.tester === true);
+        setBagrut(data?.bagrut === true);
         setPastDue(subStatus === "past_due");
         setGraceUntil(grace);
         setPlanReady(true);
@@ -723,6 +727,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       isIndividual: !familyId && !schoolId && isIndividualPriceId(priceId),
       classroom,
       tester,
+      bagrut,
       signInWithGoogle, signInWithApple, signInWithEmail, signUpWithEmail, sendPasswordReset, logout,
       showLoginModal, setShowLoginModal,
       loginReason, loginMode, promptLogin,

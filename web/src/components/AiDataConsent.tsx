@@ -23,7 +23,7 @@ import { useHref } from "@/lib/href";
 const KEY = "gadit-ai-data-consent";
 
 /** Routes that pass what the user typed, said or photographed to OpenAI or Google. */
-const GATED = /^\/api\/(define|quick-define|check-sentence|transcribe|ocr|say|tts|more-examples|niqqud|passage-words|understand-sentence|word-question|word-idioms|quiz|reading-check|learn|spell-set|generate-image|help-chat|journey|game-idea|dictation-sets|class-activity|school-sets\/words|play\/(arrow-clues|context|pairs|say-vowel))(\/|\?|$)/;
+const GATED = /^\/api\/(define|quick-define|check-sentence|transcribe|ocr|say|tts|more-examples|niqqud|passage-words|understand-sentence|word-question|word-idioms|quiz|reading-check|learn|bagrut|spell-set|generate-image|help-chat|journey|game-idea|dictation-sets|class-activity|school-sets\/words|play\/(arrow-clues|context|pairs|say-vowel))(\/|\?|$)/;
 
 type Copy = { title: string; lead: string; whatT: string; what: string; whoT: string; who: string; whyT: string; why: string; allow: string; later: string; policy: string; declined: string };
 
