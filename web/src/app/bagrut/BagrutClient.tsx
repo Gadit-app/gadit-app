@@ -9,7 +9,7 @@ import { QText } from "@/components/play/QText";
 import { WaitText } from "@/components/WaitText";
 import { ocrForm } from "@/lib/ocr-upload";
 import { BAGRUT_TERMS } from "@/lib/bagrut/terms";
-import { EXAMS, STREAMS, SUBJECTS, examById, type BagrutChapter, type BagrutExam, type BagrutTopic } from "@/lib/bagrut/catalog";
+import { EXAMS, STREAMS, SUBJECTS, examById, fmtPoints, type BagrutChapter, type BagrutExam, type BagrutTopic } from "@/lib/bagrut/catalog";
 
 /**
  * Bagrut prep (Gadi 2026-12-16): stream → subject → questionnaire → chapter →
@@ -67,7 +67,7 @@ const CSS = `
 .bg-qh{font-weight:800;margin-bottom:8px}
 .bg-part{border-top:1px solid var(--rule,#E5E7EB);padding-top:12px;margin-top:12px}
 .bg-part:first-of-type{border-top:0;padding-top:0;margin-top:0}
-.bg-ptext{font-size:17px;line-height:1.6;font-weight:600}
+.bg-ptext{font-size:17px;line-height:1.6;font-weight:600;white-space:pre-line}
 .bg-pts{font-size:14px;opacity:.7;font-weight:500}
 .bg-term{background:color-mix(in srgb,var(--teal-deep,#0F766E) 8%,var(--surface,#fff));border-radius:14px;padding:10px 14px;margin-top:10px;font-size:15.5px;line-height:1.6}
 .bg-res{margin-top:12px;border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--teal-deep,#0F766E) 7%,var(--surface,#fff))}
@@ -105,9 +105,16 @@ function readNav(): Nav {
   return n;
 }
 
-const ruleOf = (c: BagrutChapter) =>
-  `${c.answer === c.outOf ? `עונים על ${c.answer}` : `עונים על ${c.answer} מתוך ${c.outOf}`} · ${c.perQuestion} נקודות לשאלה · ${c.points} נקודות לפרק`;
-const hours = (m: number) => (m === 150 ? "שעתיים וחצי" : m === 180 ? "שלוש שעות" : m === 120 ? "שעתיים" : `${m} דקות`);
+/** The chapter's rule as the exam states it; unknown parts (0, or our estimate) are left out. */
+const ruleOf = (c: BagrutChapter) => {
+  const bits: string[] = [];
+  if (c.answer && c.outOf && c.answer !== c.outOf) bits.push(`עונים על ${c.answer} מתוך ${c.outOf}`);
+  else if (c.answer) bits.push(c.answer === 1 && c.outOf === 1 ? "שאלה אחת, חובה" : `עונים על ${c.answer}`);
+  if (!c.est) bits.push(`${fmtPoints(c.perQuestion)} נקודות לשאלה`);
+  if (c.points) bits.push(`${fmtPoints(c.points)} נקודות לפרק`);
+  return bits.join(" · ");
+};
+const hours = (m: number) => (m === 150 ? "שעתיים וחצי" : m === 180 ? "שלוש שעות" : m === 120 ? "שעתיים" : m === 90 ? "שעה וחצי" : m === 105 ? "שעה ושלושה רבעים" : `${m} דקות`);
 
 export default function BagrutClient() {
   const { user, loading, tester } = useAuth();
@@ -148,7 +155,7 @@ export default function BagrutClient() {
   const exam = nav.e ? examById(nav.e) : undefined;
   const chapter = exam?.chapters.find((c) => c.id === nav.c);
   const topic: BagrutTopic | undefined = chapter
-    ? chapter.topics.find((x) => x.id === nav.w) ?? (nav.w === "other" && nav.title ? { id: "other", title: nav.title } : undefined)
+    ? chapter.topics.find((x) => x.id === nav.w) ?? (nav.w === "other" && nav.title ? { id: "other", title: nav.title } : nav.w === "all" ? { id: "all", title: chapter.name } : undefined)
     : undefined;
 
   let body: ReactNode;
@@ -159,11 +166,11 @@ export default function BagrutClient() {
   else if (lang !== "he") body = <p className="bg-note">ההכנה לבגרות זמינה בעברית.</p>;
   else {
     const crumbs: Array<[string, Nav]> = [["הכנה לבגרות", {}]];
-    const st = stream ?? STREAMS.find((x) => x.id === exam?.stream);
+    const st = stream ?? STREAMS.find((x) => exam?.streams.includes(x.id));
     const sj = subject ?? SUBJECTS.find((x) => x.id === exam?.subject);
     if (st) crumbs.push([st.name, { s: st.id }]);
     if (st && sj) crumbs.push([sj.name, { s: st.id, sub: sj.id }]);
-    if (exam) crumbs.push([`שאלון ${exam.code}`, { s: exam.stream, sub: exam.subject, e: exam.id }]);
+    if (exam) crumbs.push([`שאלון ${exam.code}`, { s: st?.id, sub: exam.subject, e: exam.id }]);
     const head = crumbs.length > 1 ? (
       <nav className="bg-crumbs" aria-label="מיקום">
         {crumbs.map(([label, n], i) => (
@@ -176,9 +183,9 @@ export default function BagrutClient() {
     ) : null;
 
     if (exam && chapter && topic) body = <>{head}<TopicView key={exam.id + chapter.id + topic.id + topic.title} exam={exam} chapter={chapter} topic={topic} /></>;
-    else if (exam) body = <>{head}<ExamView exam={exam} onTopic={(c, w, title) => go({ s: exam.stream, sub: exam.subject, e: exam.id, c, w, title })} /></>;
+    else if (exam) body = <>{head}<ExamView exam={exam} onTopic={(c, w, title) => go({ s: nav.s ?? exam.streams[0], sub: exam.subject, e: exam.id, c, w, title })} /></>;
     else if (stream && subject) {
-      const list = EXAMS.filter((x) => x.stream === stream.id && x.subject === subject.id);
+      const list = EXAMS.filter((x) => x.streams.includes(stream.id) && x.subject === subject.id);
       body = (
         <>{head}
           <h2 className="bg-h">{subject.name}, {stream.name}</h2>
@@ -186,10 +193,10 @@ export default function BagrutClient() {
           {list.length ? (
             <div className="bg-grid">
               {list.map((x) => (
-                <button key={x.id} type="button" className="bg-card" disabled={!x.ready} onClick={() => go({ s: x.stream, sub: x.subject, e: x.id })}>
+                <button key={x.id} type="button" className="bg-card" disabled={!x.ready} onClick={() => go({ s: stream.id, sub: x.subject, e: x.id })}>
                   <div className="bg-card-t">שאלון {x.code}</div>
                   <div className="bg-card-s">{x.name}</div>
-                  <div className="bg-card-m">{x.ready ? `${x.chapters.length} פרקים · ${hours(x.minutes)}` : "בהכנה"}</div>
+                  <div className="bg-card-m">{x.ready ? x.track : "בהכנה"}</div>
                 </button>
               ))}
             </div>
@@ -202,8 +209,8 @@ export default function BagrutClient() {
           <h2 className="bg-h">{stream.name}</h2>
           <p className="bg-sub">בחרו מקצוע.</p>
           <div className="bg-grid">
-            {SUBJECTS.map((x) => {
-              const n = EXAMS.filter((e) => e.stream === stream.id && e.subject === x.id && e.ready).length;
+            {SUBJECTS.filter((x) => EXAMS.some((e) => e.streams.includes(stream.id) && e.subject === x.id)).map((x) => {
+              const n = EXAMS.filter((e) => e.streams.includes(stream.id) && e.subject === x.id && e.ready).length;
               return (
                 <button key={x.id} type="button" className="bg-card" disabled={!n} onClick={() => go({ s: stream.id, sub: x.id })}>
                   <div className="bg-card-t">{x.name}</div>
@@ -217,10 +224,10 @@ export default function BagrutClient() {
     } else {
       body = (
         <>
-          <p className="bg-note">בוחרים את השאלון שלכם, את הפרק ואת היצירה או הנושא. את היצירה מעלים מהספר שלכם, Gadit כותב עליה שאלות בסגנון של אותו פרק בבחינה, וכל תשובה נבדקת כמו בבגרות: ניקוד לכל רכיב, מה חסר, ורמז לפני תשובה לדוגמה.</p>
+          <p className="bg-note">בוחרים זרם, מקצוע ושאלון, ואז פרק ויצירה או נושא. ביצירה מהספר שלכם, מעלים אותה בצילום או בהדבקה. Gadit כותב שאלות חדשות בסגנון של אותו פרק בבחינה, וכל תשובה נבדקת כמו בבגרות: נקודות לכל רכיב, מה חסר, ורמז לפני תשובה לדוגמה.</p>
           <div className="bg-grid">
             {STREAMS.map((x) => (
-              <button key={x.id} type="button" className="bg-card" onClick={() => go({ s: x.id })}>
+              <button key={x.id} type="button" className="bg-card" onClick={() => go({ s: x.id, ...(nav.sub && EXAMS.some((e) => e.streams.includes(x.id) && e.subject === nav.sub) ? { sub: nav.sub } : {}) })}>
                 <div className="bg-card-t">{x.name}</div>
                 <div className="bg-card-s">{x.sub}</div>
               </button>
@@ -244,22 +251,28 @@ function ExamView({ exam, onTopic }: { exam: BagrutExam; onTopic: (chapter: stri
   return (
     <>
       <h2 className="bg-h">שאלון {exam.code}</h2>
-      <p className="bg-sub">{exam.name} · {hours(exam.minutes)}{exam.note ? `. ${exam.note}` : ""}</p>
+      <p className="bg-sub">{exam.name} · {exam.track}{exam.minutes ? ` · ${hours(exam.minutes)}` : ""}</p>
+      {exam.note && <p className="bg-small" style={{ margin: "-6px 0 14px" }}>{exam.note}</p>}
       {exam.chapters.map((c) => (
         <section key={c.id} className="bg-ch">
           <h3>{c.name}</h3>
           <p className="bg-rule">{ruleOf(c)}</p>
-          {c.topics.length > 0 && (
+          {(c.topics.length > 0 || c.textFrom !== "student") && (
             <div className="bg-chips">
               {c.topics.map((x) => (
                 <button key={x.id} type="button" className="bg-chip" onClick={() => onTopic(c.id, x.id)}>
                   {x.title}{x.by ? <small> · {x.by}</small> : null}
                 </button>
               ))}
+              {c.textFrom !== "student" && (
+                <button type="button" className="bg-chip" onClick={() => onTopic(c.id, "all")}>{c.topics.length ? "כל הפרק" : "שאלות על הפרק"}</button>
+              )}
             </div>
           )}
           <form className="bg-other" onSubmit={(e) => { e.preventDefault(); const v = (other[c.id] ?? "").trim(); if (v.length >= 2) onTopic(c.id, "other", v); }}>
-            <input className="bg-in" dir="rtl" value={other[c.id] ?? ""} onChange={(e) => setOther((o) => ({ ...o, [c.id]: e.target.value }))} placeholder={c.topics.length ? "יצירה אחרת? כתבו את שמה" : "כתבו את שם היצירה שלמדתם"} aria-label={`יצירה אחרת בפרק ${c.name}`} />
+            <input className="bg-in" dir="rtl" value={other[c.id] ?? ""} onChange={(e) => setOther((o) => ({ ...o, [c.id]: e.target.value }))}
+              placeholder={c.textFrom === "student" ? (c.topics.length ? "יצירה אחרת? כתבו את שמה" : "כתבו את שם היצירה שלמדתם") : "נושא אחר? כתבו אותו"}
+              aria-label={`${c.textFrom === "student" ? "יצירה אחרת" : "נושא אחר"} בפרק ${c.name}`} />
             <button type="submit" className="bg-ghost">המשך</button>
           </form>
         </section>
@@ -268,12 +281,15 @@ function ExamView({ exam, onTopic }: { exam: BagrutExam; onTopic: (chapter: stri
   );
 }
 
-const topicKeyOf = (exam: string, topic: BagrutTopic) => `${exam}:${topic.id === "other" ? "other:" + topic.title : topic.id}`;
+const topicKeyOf = (exam: string, chapter: string, topic: BagrutTopic) =>
+  `${exam}:${topic.id === "other" ? `other:${chapter}:${topic.title}` : topic.id === "all" ? `all:${chapter}` : topic.id}`;
 
 function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: BagrutChapter; topic: BagrutTopic }) {
   const { user } = useAuth();
   const href = useHref();
-  const tk = topicKeyOf(exam.id, topic);
+  const tk = topicKeyOf(exam.id, chapter.id, topic);
+  const needText = chapter.textFrom === "student";
+  const lit = exam.subject === "literature";
   const [text, setText] = useState("");
   const [draft, setDraft] = useState("");
   const [editing, setEditing] = useState(false);
@@ -288,11 +304,11 @@ function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: Bagrut
       const t = localStorage.getItem("gadit-bagrut-text:" + tk) ?? "";
       // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved text once
       setText(t);
-      setEditing(!t);
+      setEditing(!t && chapter.textFrom === "student");
       const g = JSON.parse(localStorage.getItem("gadit-bagrut-gen:" + tk) ?? "null") as { id: string; round: number; questions: Question[]; text: string } | null;
       if (g && g.text === t && Array.isArray(g.questions)) setGen({ id: g.id, round: g.round, questions: g.questions });
     } catch { /* storage blocked */ }
-  }, [tk]);
+  }, [tk, chapter.textFrom]);
 
   const stanzas = useMemo(() => text.split(/\n\s*\n/).map((s) => s.split("\n").filter((l) => l.trim())), [text]);
 
@@ -314,7 +330,7 @@ function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: Bagrut
   }
   function saveText() {
     const t = draft.trim();
-    if (t.length < 20) { setErr("הטקסט קצר מדי. הדביקו או צלמו את היצירה כולה."); return; }
+    if (t.length < 20) { setErr(needText ? "הטקסט קצר מדי. הדביקו או צלמו את היצירה כולה." : "הטקסט קצר מדי."); return; }
     setText(t); setEditing(false); setErr(""); setGen(null);
     try { localStorage.setItem("gadit-bagrut-text:" + tk, t); localStorage.removeItem("gadit-bagrut-gen:" + tk); } catch { /* storage blocked */ }
   }
@@ -341,48 +357,54 @@ function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: Bagrut
   return (
     <>
       <h2 className="bg-h">{topic.title}</h2>
-      <p className="bg-sub">{topic.by ? `${topic.by} · ` : ""}{chapter.name} · {ruleOf(chapter)}</p>
+      <p className="bg-sub">{topic.by ? `${topic.by} · ` : ""}{topic.id === "all" ? `שאלון ${exam.code}` : chapter.name}{ruleOf(chapter) ? ` · ${ruleOf(chapter)}` : ""}</p>
 
-      {editing || !text ? (
+      {editing ? (
         <div className="bg-box">
-          <b>העלו את היצירה מהספר שלכם</b>
-          <p className="bg-small" style={{ margin: "4px 0 0" }}>צלמו את העמוד, או הדביקו את הטקסט. אם יש ניקוד בספר, הוא נשמר. אפשר לצלם כמה עמודים, אחד אחרי השני.</p>
+          <b>{needText ? "העלו את היצירה מהספר שלכם" : "הוספת טקסט מהספר (לא חובה)"}</b>
+          <p className="bg-small" style={{ margin: "4px 0 0" }}>{needText ? "צלמו את העמוד, או הדביקו את הטקסט. אם יש ניקוד בספר, הוא נשמר. אפשר לצלם כמה עמודים, אחד אחרי השני." : "עם הטקסט שלמדתם, השאלות נכתבות בדיוק עליו. צלמו את העמוד או הדביקו."}</p>
           <div className="bg-acts">
             <button type="button" className="bg-go" disabled={!!busy} onClick={() => camRef.current?.click()}>{busy === "ocr" ? <WaitText text="קוראים את העמוד" live /> : "צלמו עמוד"}</button>
             <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => fileRef.current?.click()}>העלו תמונה</button>
             <input ref={camRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void readPhoto(f); }} />
             <input ref={fileRef} type="file" accept="image/*,application/pdf" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void readPhoto(f); }} />
           </div>
-          <textarea className="bg-ta" dir="rtl" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="או הדביקו כאן את היצירה. בדקו שהכול נכון לפני השמירה." aria-label="טקסט היצירה" />
+          <textarea className="bg-ta" dir="rtl" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="או הדביקו כאן את הטקסט. בדקו שהכול נכון לפני השמירה." aria-label="הטקסט" />
           <div className="bg-acts">
             <button type="button" className="bg-go" onClick={saveText}>שמירה</button>
-            {text && <button type="button" className="bg-ghost" onClick={() => { setEditing(false); setDraft(""); setErr(""); }}>ביטול</button>}
+            {(text || !needText) && <button type="button" className="bg-ghost" onClick={() => { setEditing(false); setDraft(""); setErr(""); }}>ביטול</button>}
           </div>
           {err && <p className="bg-err">{err}</p>}
         </div>
       ) : (
         <>
-          <div className="bg-box bg-poem">
-            {stanzas.map((lines, i) => (
-              <div key={i} className="bg-stanza">{lines.map((l, j) => <div key={j}><QText text={l} context={lines.join(" ")} wordLang="he" /></div>)}</div>
-            ))}
-          </div>
-          <div className="bg-acts">
-            <a className="bg-ghost" href={readLink}>{"פתיחה ב\"כל מילה\""}</a>
-            <button type="button" className="bg-ghost" onClick={() => { setDraft(text); setEditing(true); }}>החלפת הטקסט</button>
-          </div>
+          {text ? (
+            <>
+              <div className="bg-box bg-poem">
+                {stanzas.map((lines, i) => (
+                  <div key={i} className="bg-stanza">{lines.map((l, j) => <div key={j}><QText text={l} context={lines.join(" ")} wordLang="he" /></div>)}</div>
+                ))}
+              </div>
+              <div className="bg-acts">
+                <a className="bg-ghost" href={readLink}>{"פתיחה ב\"כל מילה\""}</a>
+                <button type="button" className="bg-ghost" onClick={() => { setDraft(text); setEditing(true); }}>החלפת הטקסט</button>
+              </div>
+            </>
+          ) : chapter.textFrom === "optional" ? (
+            <div className="bg-acts"><button type="button" className="bg-ghost" onClick={() => { setDraft(""); setEditing(true); }}>הוספת טקסט מהספר (לא חובה)</button></div>
+          ) : null}
 
           <h3 className="bg-h2">שאלות כמו בבגרות</h3>
           {!gen ? (
             <>
-              <p className="bg-small">Gadit כותב שאלות חדשות על היצירה, בסגנון ובניקוד של הפרק הזה בשאלון {exam.code}.</p>
+              <p className="bg-small">Gadit כותב שאלות חדשות {text ? (lit ? "על היצירה" : "על הטקסט") : "על הנושא"}, בסגנון ובחלוקת הנקודות של הפרק הזה בשאלון {exam.code}.</p>
               <button type="button" className="bg-go" disabled={!!busy} onClick={() => void loadQuestions(0)}>{busy === "q" ? <WaitText text="כותבים שאלות" live /> : "לשאלות"}</button>
             </>
           ) : (
             <>
-              {gen.questions.map((q, i) => <QuestionCard key={gen.id + q.id} gen={gen.id} n={i + 1} q={q} />)}
+              {gen.questions.map((q, i) => <QuestionCard key={gen.id + q.id} gen={gen.id} n={i + 1} q={q} withText={!!text} />)}
               {gen.round < 5 && (
-                <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => void loadQuestions(gen.round + 1)}>{busy === "q" ? <WaitText text="כותבים שאלות" live /> : "שאלות אחרות על היצירה"}</button>
+                <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => void loadQuestions(gen.round + 1)}>{busy === "q" ? <WaitText text="כותבים שאלות" live /> : text ? (lit ? "שאלות אחרות על היצירה" : "שאלות אחרות על הטקסט") : "שאלות אחרות על הנושא"}</button>
               )}
             </>
           )}
@@ -409,17 +431,17 @@ function TermChips({ ids }: { ids: string[] }) {
   );
 }
 
-function QuestionCard({ gen, n, q }: { gen: string; n: number; q: Question }) {
+function QuestionCard({ gen, n, q, withText }: { gen: string; n: number; q: Question; withText: boolean }) {
   const total = q.parts.reduce((a, p) => a + p.points, 0);
   return (
     <div className="bg-q">
-      <div className="bg-qh">שאלה {n} <span className="bg-pts">({total} נקודות)</span></div>
-      {q.parts.map((p) => <PartBox key={p.id} gen={gen} q={q} part={p} />)}
+      <div className="bg-qh">שאלה {n} <span className="bg-pts">({fmtPoints(total)} נקודות)</span></div>
+      {q.parts.map((p) => <PartBox key={p.id} gen={gen} q={q} part={p} withText={withText} />)}
     </div>
   );
 }
 
-function PartBox({ gen, q, part }: { gen: string; q: Question; part: Part }) {
+function PartBox({ gen, q, part, withText }: { gen: string; q: Question; part: Part; withText: boolean }) {
   const { user } = useAuth();
   const key = `gadit-bagrut-ans:${gen}:${q.id}:${part.id}`;
   const [answer, setAnswer] = useState("");
@@ -462,9 +484,9 @@ function PartBox({ gen, q, part }: { gen: string; q: Question; part: Part }) {
   const icon = { full: "✓", partial: "½", missing: "✗" } as const;
   return (
     <div className="bg-part">
-      <div className="bg-ptext">{part.label && <b>{part.label}. </b>}<QText text={part.text.replace(/^[א-ו]['׳]?[.)]\s*/, "")} wordLang="he" /> <span className="bg-pts">({part.points} נקודות)</span></div>
+      <div className="bg-ptext">{part.label && <b>{part.label}. </b>}<QText text={part.text.replace(/^[א-ו]['׳]?[.)]\s*/, "")} wordLang="he" /> <span className="bg-pts">({fmtPoints(part.points)} נקודות)</span></div>
       <TermChips ids={part.terms} />
-      <textarea className="bg-ta" dir="rtl" value={answer} onChange={(e) => save(e.target.value)} placeholder="כתבו כאן את התשובה. ציטוט מהיצירה שמים במירכאות, ואחריו הסבר." aria-label={`תשובה לסעיף ${part.label}`} />
+      <textarea className="bg-ta" dir="rtl" value={answer} onChange={(e) => save(e.target.value)} placeholder={withText ? "כתבו כאן את התשובה. ציטוט מהטקסט שמים במירכאות, ואחריו הסבר." : "כתבו כאן את התשובה, במשפטים מלאים."} aria-label={`תשובה לסעיף ${part.label}`} />
       <div className="bg-acts">
         <button type="button" className="bg-go" disabled={!!busy} onClick={() => void call("check")}>{busy === "check" ? <WaitText text="בודקים" live /> : checks ? "בדיקה נוספת" : "בדיקה כמו בבגרות"}</button>
         {checks >= 2 && !model && (
@@ -474,19 +496,19 @@ function PartBox({ gen, q, part }: { gen: string; q: Question; part: Part }) {
       {err && <p className="bg-err">{err}</p>}
       {res && (
         <div className="bg-res" aria-live="polite">
-          <div className="bg-score">{res.low !== res.high ? `בערך ${res.score} מתוך ${res.max} נקודות` : `${res.score} מתוך ${res.max} נקודות`}</div>
+          <div className="bg-score">{res.low !== res.high ? "בערך " : ""}{fmtPoints(res.score)} מתוך {fmtPoints(res.max)} נקודות</div>
           <div className="bg-bar"><i style={{ width: `${res.max ? (res.score / res.max) * 100 : 0}%` }} /></div>
-          {res.low !== res.high && <p className="bg-small" style={{ margin: "0 0 6px" }}>הבדיקה לא בטוחה בתשובה הזו: בין {res.low} ל-{res.high} נקודות.</p>}
+          {res.low !== res.high && <p className="bg-small" style={{ margin: "0 0 6px" }}>הבדיקה לא בטוחה בתשובה הזו: בין {fmtPoints(res.low)} ל-{fmtPoints(res.high)} נקודות.</p>}
           {res.components.map((c, i) => (
             <div key={i} className="bg-comp">
               <span className={"bg-ic " + c.level} aria-hidden>{icon[c.level]}</span>
               <b>{c.name}</b>
-              <span className="bg-pts">{c.got} מתוך {c.points}</span>
+              <span className="bg-pts">{fmtPoints(c.got)} מתוך {fmtPoints(c.points)}</span>
               {c.evidence && <div className="bg-ev">כתבתם: &quot;{c.evidence}&quot;</div>}
               {c.fix && <div className="bg-fix">{c.fix}</div>}
             </div>
           ))}
-          {res.quotes.missing.length > 0 && <p className="bg-err">{res.quotes.missing.length === 1 ? "הציטוט" : "הציטוטים"} {res.quotes.missing.map((x) => `"${x}"`).join(", ")} לא {res.quotes.missing.length === 1 ? "נמצא" : "נמצאו"} ביצירה. בדקו שהעתקתם מילה במילה.</p>}
+          {res.quotes.missing.length > 0 && <p className="bg-err">{res.quotes.missing.length === 1 ? "הציטוט" : "הציטוטים"} {res.quotes.missing.map((x) => `"${x}"`).join(", ")} לא {res.quotes.missing.length === 1 ? "נמצא" : "נמצאו"} בטקסט. בדקו שהעתקתם מילה במילה.</p>}
           {res.hint && <p className="bg-hint">רמז: {res.hint}</p>}
           {checks < 2 && res.score < res.max && <p className="bg-small">תקנו לפי מה שחסר ובדקו שוב. אחרי הבדיקה השנייה אפשר לראות תשובה לדוגמה.</p>}
         </div>

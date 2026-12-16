@@ -1846,15 +1846,23 @@ function SearchResults({ q, openSubject, openTopic }: {
 
 /* ── Subject: its levels, ready sets, and units ──────────────────────── */
 
+/** Curriculum subject → Bagrut prep subject and its name after "הכנה לבגרות ב". */
+const BAGRUT_DOOR: Record<string, [string, string]> = {
+  literature: ["literature", "ספרות"], bible: ["tanach", "תנ\"ך"], history: ["history", "היסטוריה"], civics: ["civics", "אזרחות"],
+  hebrew: ["hebrew", "עברית"], "jewish-thought": ["machshava", "מחשבת ישראל"], mishna: ["torah", "תושב\"ע"],
+  gemara: ["torah", "תושב\"ע"], "jewish-oral-law": ["torah", "תושב\"ע"],
+};
+
 function SubjectView({ subject, level, setLevel, openTopic, onBack, onTopic }: {
   subject: ViewSubject; level: string; setLevel: (l: string) => void; openTopic: string;
   onBack: () => void; onTopic: (id: string) => void;
 }) {
   const { view, T, allowed } = useCat();
-  // Bagrut literature prep (Gadi 2026-12-16): a door from the literature subject, Hebrew catalog only.
+  // Bagrut prep (Gadi 2026-12-16): a door from every Bagrut subject, Hebrew catalog only.
   const { tester, bagrut } = useAuth();
   const href = useHref();
-  const bagrutDoor = subject.key === "literature" && view.id === "il-he" && (BAGRUT_OPEN || tester || bagrut);
+  const bagrutSub = BAGRUT_DOOR[subject.key];
+  const bagrutDoor = !!bagrutSub && view.id === "il-he" && (BAGRUT_OPEN || tester || bagrut);
   const levels = view.levels.map((l) => l.key).filter((l) => allowed.includes(l) && topicsOf(view, subject.key, l).length > 0);
   const lv = levels.includes(level) ? level : levels[0];
   const topics = topicsOf(view, subject.key, lv);
@@ -1895,9 +1903,9 @@ function SubjectView({ subject, level, setLevel, openTopic, onBack, onTopic }: {
       </div>
 
       {bagrutDoor && (
-        <Link href={href("/bagrut")} className="cb-bagrut">
-          <span className="cb-bagrut-t">הכנה לבגרות בספרות: שירה</span>
-          <span className="cb-bagrut-s">קוראים את השיר עם ניקוד, לומדים את המילים של השאלות, ועונים כמו בבחינה, עם בדיקה.</span>
+        <Link href={href(`/bagrut?sub=${bagrutSub[0]}`)} className="cb-bagrut">
+          <span className="cb-bagrut-t">הכנה לבגרות ב{bagrutSub[1]}</span>
+          <span className="cb-bagrut-s">שאלות חדשות בסגנון הבחינה, ובדיקה של כל תשובה לפי רכיבים, כמו בבגרות.</span>
         </Link>
       )}
 
