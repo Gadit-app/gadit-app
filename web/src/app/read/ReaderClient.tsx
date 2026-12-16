@@ -659,6 +659,34 @@ export function ReaderClient() {
     setText(v);
   }
 
+  // A ready text in the link (/read#text=..., Gadi 2026-12-16): the teachers'
+  // Tnufa page opens its passages straight on the projector, one click, no
+  // copy and paste. The text rides in the fragment, so it never reaches the
+  // server and has no URL length limit; the fragment is cleared after reading
+  // so a refresh keeps the passage from the session instead.
+  useEffect(() => {
+    const take = () => {
+      let v = "";
+      try {
+        const h = window.location.hash;
+        if (!h.startsWith("#text=")) return;
+        v = decodeURIComponent(h.slice(6)).replace(/\r\n?/g, "\n").trim().slice(0, 20000);
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      } catch { return; }
+      if (!v) return;
+      setCheck(null);
+      setReviewed(new Set());
+      setOcrState("idle");
+      setEditing(false);
+      setOcrMeta(null);
+      setDraft("");
+      setText(v);
+    };
+    take();
+    window.addEventListener("hashchange", take);
+    return () => window.removeEventListener("hashchange", take);
+  }, []);
+
   function resetText() {
     setCheck(null);
     setText("");
