@@ -462,7 +462,7 @@ function PartBox({ gen, q, part }: { gen: string; q: Question; part: Part }) {
   const icon = { full: "✓", partial: "½", missing: "✗" } as const;
   return (
     <div className="bg-part">
-      <div className="bg-ptext">{part.label && <b>{part.label}. </b>}<QText text={part.text} wordLang="he" /> <span className="bg-pts">({part.points} נקודות)</span></div>
+      <div className="bg-ptext">{part.label && <b>{part.label}. </b>}<QText text={part.text.replace(/^[א-ו]['׳]?[.)]\s*/, "")} wordLang="he" /> <span className="bg-pts">({part.points} נקודות)</span></div>
       <TermChips ids={part.terms} />
       <textarea className="bg-ta" dir="rtl" value={answer} onChange={(e) => save(e.target.value)} placeholder="כתבו כאן את התשובה. ציטוט מהיצירה שמים במירכאות, ואחריו הסבר." aria-label={`תשובה לסעיף ${part.label}`} />
       <div className="bg-acts">

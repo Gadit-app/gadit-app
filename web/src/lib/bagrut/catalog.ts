@@ -71,7 +71,7 @@ export const EXAMS: BagrutExam[] = [
   {
     id: "lit-10281", code: "10281", stream: "haredi", subject: "literature",
     name: "ספרות עברית וכללית, החינוך החרדי", minutes: 150, ready: true,
-    note: "חמישה פרקים, 100 נקודות, שעתיים וחצי. רשימת היצירות משתנה כל שנה לפי המיקוד.",
+    note: "חמישה פרקים, 100 נקודות. רשימת היצירות משתנה כל שנה לפי המיקוד.",
     chapters: [
       {
         id: "medieval", name: "פיוט ושירת ימי הביניים", answer: 2, outOf: 4, points: 24, perQuestion: 12,

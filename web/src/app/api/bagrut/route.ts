@@ -101,7 +101,7 @@ function cleanQuestions(raw: unknown, perQuestion: number, splits: number[][]): 
       if (comps.length && sum !== points) comps = comps.map((c) => ({ ...c, points: Math.round(((c.points / sum) * points) * 2) / 2 }));
       return {
         id: "abcdef"[pi] ?? String(pi), label: parts.length > 1 ? "אבגדהו"[pi] ?? "" : "",
-        text: String(o.text ?? "").trim().slice(0, 900), points,
+        text: String(o.text ?? "").trim().replace(/^[א-ו]['׳]?[.)]\s*/, "").slice(0, 900), points,
         terms: (Array.isArray(o.terms) ? o.terms : []).map(String).filter((x) => termIds.has(x)).slice(0, 5),
         components: comps,
       };
@@ -136,7 +136,7 @@ export async function POST(req: NextRequest) {
       const text = String(b.text ?? "").trim().slice(0, 15000);
       if (!title || (chapter.textFrom === "student" && text.length < 20)) return NextResponse.json({ error: "need_text" }, { status: 400 });
       const round = Math.max(0, Math.min(5, Math.round(Number(b.round) || 0)));
-      const gen = crypto.createHash("sha256").update(["g2", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
+      const gen = crypto.createHash("sha256").update(["g3", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
       const ref = db.collection("bagrutGen").doc(gen);
       const hit = (await ref.get()).data();
       if (hit?.questions) return NextResponse.json({ gen, questions: hit.questions });
@@ -147,13 +147,21 @@ export async function POST(req: NextRequest) {
         `Never copy or closely paraphrase a real Bagrut question. Each question is worth ${chapter.perQuestion} points, split into sections by one of these splits: ${chapter.splits.map((s) => s.join("+")).join(", ")}. ` +
         `Write like the Ministry: address the students in plural with its command words (הציגו, תארו, הסבירו, הסבירו והדגימו, בססו את דבריכם על שתי/שלוש דוגמאות, הסבירו את התרומה של ... לבניית המשמעות, לדעתכם... נמקו), quote a line of the work inside a section when useful, and give each section one clear task. ` +
         `What questions in this chapter ask about: ${chapter.focus}. ` +
-        `Every section must be answerable from the work's text given below; quote it exactly when you quote it. Write 3 questions that test different things (for example: the idea or a process; an artistic device and its contribution to the meaning; the title, the opening or the ending, or the structure). ` +
+        `Every section must be answerable from the work's text given below; quote it exactly when you quote it. Write ONE question. ANGLE ` +
         `For every section list 2 to 4 components a full answer needs, with points that add up to the section's points (typical: טענה, הסבר, ציטוט או דוגמה, קישור למשמעות); "need" says, for the checker only, exactly what a full answer holds for THIS work. ` +
         `List in "terms" the ids, from this list, of the words of the section that a student may not know: ${terms}. No long dashes anywhere. ` +
         'Reply with JSON only: {"questions":[{"parts":[{"text":"...","points":8,"terms":["hasbir"],"components":[{"name":"טענה","points":2,"need":"..."}]}]}]}';
       const user = `היצירה: "${title}"${by ? ` / ${by}` : ""}\n\n${text ? numbered(text) : "(אין טקסט: שאלות ידע על הנושא)"}`;
-      const out = await ask(system, user, 3500, "bagrut_questions", 0.6);
-      const questions = cleanQuestions(out.questions, chapter.perQuestion, chapter.splits);
+      // Three questions written side by side, one angle each, so the student waits ~15 s, not ~50.
+      const ANGLES = [
+        "the content: the main idea, the speaker or a character, or a process or change along the work",
+        "an artistic means (repetition, image, metaphor, symbol, contrast, personification, allusion, rhyme...) and its contribution to the meaning",
+        "the title, the opening or the ending, the structure, or a comparison between two parts of the work",
+      ];
+      const angles = ANGLES.map((_, i) => ANGLES[(i + round) % ANGLES.length]);
+      const outs = await Promise.allSettled(angles.map((a) => ask(system.replace("ANGLE", `It tests ${a}.`), user, 1600, "bagrut_questions", 0.6)));
+      const raw = outs.flatMap((o) => (o.status === "fulfilled" && Array.isArray(o.value?.questions) ? o.value.questions.slice(0, 1) : []));
+      const questions = cleanQuestions(raw, chapter.perQuestion, chapter.splits);
       if (!questions.length) return NextResponse.json({ error: "failed" }, { status: 502 });
       await ref.set({ exam: exam.id, chapter: chapter.id, title, by, text, questions, at: Date.now(), uid: v.uid });
       return NextResponse.json({ gen, questions });
