@@ -34,12 +34,6 @@ const OCR_SYSTEM =
   "modernize, or normalize spelling, and do NOT add, drop, or reorder any " +
   "letter. If a word looks unusual, still transcribe the exact letters you see " +
   "rather than guessing a more common word. " +
-  "HANDWRITING counts as text: a list written by hand, also a child's Hebrew " +
-  "cursive (כתב יד), is read letter by letter like print. Handwriting is never a " +
-  "reason for \"unreadable\"; that is only for an image too blurry, dark or small " +
-  "to make out the letters. In Hebrew cursive, keep ס apart from ם, ו apart from ן, " +
-  "and ע apart from צ by their shape. A lone number or a doodle beside a word is " +
-  "not part of the word. " +
   "NEVER GUESS: if you cannot read a word with certainty from the letters " +
   "themselves, write ⟦?⟧ in its place instead of a likely-looking word. Do not " +
   "use the meaning of the sentence to fill in a word you cannot see. " +
@@ -98,7 +92,7 @@ function parseOcrReply(raw: string): { text: string; legible: Legible } {
  * same photo in 4 rotations, small, and the model picks the upright one
  * (4 out of 4 in testing, about 400 tokens). Any failure keeps the photo as it is.
  */
-async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string } | null> {
+async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string; deg: number } | null> {
   try {
     const sharp = (await import("sharp")).default;
     const base = await sharp(buf).rotate().jpeg({ quality: 90 }).toBuffer();
@@ -116,12 +110,12 @@ async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string } 
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
       body: JSON.stringify({ model: TEXT_MODEL, temperature: 0, response_format: { type: "json_object" }, messages: [{ role: "user", content }] }),
     });
-    if (!res.ok) return { buf: base, type: "image/jpeg" };
+    if (!res.ok) return { buf: base, type: "image/jpeg", deg: 0 };
     const data = await res.json();
     { const u = usageFrom(data); void logAiUsage({ feature: "ocr_orient", model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut }); }
     const letter = String(JSON.parse(data.choices?.[0]?.message?.content ?? "{}").upright ?? "A").trim().toUpperCase();
     const deg = ROT["ABCD".indexOf(letter)] ?? 0;
-    return { buf: deg ? await sharp(base).rotate(deg).jpeg({ quality: 90 }).toBuffer() : base, type: "image/jpeg" };
+    return { buf: deg ? await sharp(base).rotate(deg).jpeg({ quality: 90 }).toBuffer() : base, type: "image/jpeg", deg };
   } catch (e) {
     console.warn("[ocr] upright step skipped:", e);
     return null;
@@ -155,9 +149,10 @@ export async function POST(req: NextRequest) {
     const isPdf = file.type === "application/pdf";
     let buf: Buffer = Buffer.from(await file.arrayBuffer());
     let imgType = file.type && file.type.startsWith("image/") ? file.type : "image/jpeg";
+    let rot = 0;
     if (!isPdf) {
       const up = await uprightImage(buf);
-      if (up) { buf = up.buf; imgType = up.type; }
+      if (up) { buf = up.buf; imgType = up.type; rot = up.deg; }
     }
     const b64 = buf.toString("base64");
 
@@ -236,7 +231,7 @@ export async function POST(req: NextRequest) {
     if (legible === "unreadable" || !words || unsure >= words) text = "";
     if (!text) legible = "unreadable";
     else if (unsure > 0 && legible === "good") legible = "poor";
-    return NextResponse.json({ text, legible, unsure: text ? unsure : 0 });
+    return NextResponse.json({ text, legible, unsure: text ? unsure : 0, rot });
   } catch (e) {
     console.error("[ocr] error:", e);
     return NextResponse.json({ error: "internal_error" }, { status: 500 });
