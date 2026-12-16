@@ -136,7 +136,7 @@ export async function POST(req: NextRequest) {
       const text = String(b.text ?? "").trim().slice(0, 15000);
       if (!title || (chapter.textFrom === "student" && text.length < 20)) return NextResponse.json({ error: "need_text" }, { status: 400 });
       const round = Math.max(0, Math.min(5, Math.round(Number(b.round) || 0)));
-      const gen = crypto.createHash("sha256").update(["g3", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
+      const gen = crypto.createHash("sha256").update(["g4", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
       const ref = db.collection("bagrutGen").doc(gen);
       const hit = (await ref.get()).data();
       if (hit?.questions) return NextResponse.json({ gen, questions: hit.questions });
@@ -152,14 +152,16 @@ export async function POST(req: NextRequest) {
         `List in "terms" the ids, from this list, of the words of the section that a student may not know: ${terms}. No long dashes anywhere. ` +
         'Reply with JSON only: {"questions":[{"parts":[{"text":"...","points":8,"terms":["hasbir"],"components":[{"name":"טענה","points":2,"need":"..."}]}]}]}';
       const user = `היצירה: "${title}"${by ? ` / ${by}` : ""}\n\n${text ? numbered(text) : "(אין טקסט: שאלות ידע על הנושא)"}`;
-      // Three questions written side by side, one angle each, so the student waits ~15 s, not ~50.
+      // Three questions written side by side, one angle each, so the student waits about half as long.
       const ANGLES = [
-        "the content: the main idea, the speaker or a character, or a process or change along the work",
-        "an artistic means (repetition, image, metaphor, symbol, contrast, personification, allusion, rhyme...) and its contribution to the meaning",
-        "the title, the opening or the ending, the structure, or a comparison between two parts of the work",
+        "ONLY the content: the main idea, the speaker or a character, or a process or change along the work. Do not ask about the title, the opening, the ending, or any artistic means by name",
+        "ONLY artistic means: one or two means (repetition, image, metaphor, symbol, contrast, personification, allusion, rhyme...) and their contribution to the meaning. Do not ask about the title, the opening or the ending",
+        "ONLY the frame: the title, the opening, the ending, or the structure of the work. Do not ask about images, metaphors or repetition",
       ];
-      const angles = ANGLES.map((_, i) => ANGLES[(i + round) % ANGLES.length]);
-      const outs = await Promise.allSettled(angles.map((a) => ask(system.replace("ANGLE", `It tests ${a}.`), user, 1600, "bagrut_questions", 0.6)));
+      const outs = await Promise.allSettled(ANGLES.map((a, i) => {
+        const split = chapter.splits[(i + round) % chapter.splits.length];
+        return ask(system.replace("ANGLE", `It tests ${a}. Split it exactly as ${split.join("+")} points.`), user, 1600, "bagrut_questions", 0.6);
+      }));
       const raw = outs.flatMap((o) => (o.status === "fulfilled" && Array.isArray(o.value?.questions) ? o.value.questions.slice(0, 1) : []));
       const questions = cleanQuestions(raw, chapter.perQuestion, chapter.splits);
       if (!questions.length) return NextResponse.json({ error: "failed" }, { status: 502 });
