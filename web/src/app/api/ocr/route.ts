@@ -92,17 +92,20 @@ function parseOcrReply(raw: string): { text: string; legible: Legible } {
  * same photo in 4 rotations, small, and the model picks the upright one
  * (4 out of 4 in testing, about 400 tokens). Any failure keeps the photo as it is.
  */
-async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string; deg: number } | null> {
+async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string; deg: number; base: Buffer } | null> {
   try {
     const sharp = (await import("sharp")).default;
     const base = await sharp(buf).rotate().jpeg({ quality: 90 }).toBuffer();
     const ROT = [0, 90, 180, 270];
-    const variants = await Promise.all(ROT.map((d) => sharp(base).rotate(d).resize(512, 512, { fit: "inside" }).jpeg({ quality: 70 }).toBuffer()));
+    // Bigger and sharper than before, and A wins unless the model is sure:
+    // a child's Hebrew cursive (many upright strokes) was turned on its side
+    // at 512 px, and then read as invented words or English (Chemda 2026-12-16).
+    const variants = await Promise.all(ROT.map((d) => sharp(base).rotate(d).resize(768, 768, { fit: "inside" }).jpeg({ quality: 75 }).toBuffer()));
     const content = [
-      { type: "text", text: 'These are the same photo in 4 rotations, labelled A, B, C, D in order. In which one is the text upright and readable (letters standing the right way, lines horizontal)? Reply with JSON only: {"upright": "A"}.' },
+      { type: "text", text: 'These are the same photo in 4 rotations, labelled A, B, C, D in order. A is the photo as it was taken. In which one are the LINES of writing horizontal and the letters standing upright? Judge by the direction of the lines (a list of words is a column of horizontal words) and by the letter shapes; handwriting, also Hebrew cursive, has many upright strokes, so do not judge by strokes alone. If A is upright, or you are not certain, answer A. Reply with JSON only: {"upright": "A", "certain": true}.' },
       ...variants.flatMap((b, i) => [
         { type: "text", text: "ABCD"[i] },
-        { type: "image_url", image_url: { url: `data:image/jpeg;base64,${b.toString("base64")}`, detail: "low" } },
+        { type: "image_url", image_url: { url: `data:image/jpeg;base64,${b.toString("base64")}`, detail: "high" } },
       ]),
     ];
     const res = await fetch("https://api.openai.com/v1/chat/completions", {
@@ -110,12 +113,13 @@ async function uprightImage(buf: Buffer): Promise<{ buf: Buffer; type: string; d
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
       body: JSON.stringify({ model: TEXT_MODEL, temperature: 0, response_format: { type: "json_object" }, messages: [{ role: "user", content }] }),
     });
-    if (!res.ok) return { buf: base, type: "image/jpeg", deg: 0 };
+    if (!res.ok) return { buf: base, type: "image/jpeg", deg: 0, base };
     const data = await res.json();
     { const u = usageFrom(data); void logAiUsage({ feature: "ocr_orient", model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut }); }
-    const letter = String(JSON.parse(data.choices?.[0]?.message?.content ?? "{}").upright ?? "A").trim().toUpperCase();
-    const deg = ROT["ABCD".indexOf(letter)] ?? 0;
-    return { buf: deg ? await sharp(base).rotate(deg).jpeg({ quality: 90 }).toBuffer() : base, type: "image/jpeg", deg };
+    const ans = JSON.parse(data.choices?.[0]?.message?.content ?? "{}") as { upright?: unknown; certain?: unknown };
+    const letter = String(ans.upright ?? "A").trim().toUpperCase();
+    const deg = ans.certain === true ? ROT["ABCD".indexOf(letter)] ?? 0 : 0;
+    return { buf: deg ? await sharp(base).rotate(deg).jpeg({ quality: 90 }).toBuffer() : base, type: "image/jpeg", deg, base };
   } catch (e) {
     console.warn("[ocr] upright step skipped:", e);
     return null;
@@ -150,88 +154,101 @@ export async function POST(req: NextRequest) {
     let buf: Buffer = Buffer.from(await file.arrayBuffer());
     let imgType = file.type && file.type.startsWith("image/") ? file.type : "image/jpeg";
     let rot = 0;
+    let asTaken: Buffer | null = null;
     if (!isPdf) {
       const up = await uprightImage(buf);
-      if (up) { buf = up.buf; imgType = up.type; rot = up.deg; }
+      if (up) { buf = up.buf; imgType = up.type; rot = up.deg; asTaken = up.base; }
     }
-    const b64 = buf.toString("base64");
+    const read = async (buf: Buffer, imgType: string): Promise<{ text: string; legible: Legible; unsure: number } | null> => {
+      const b64 = buf.toString("base64");
 
-    // Images -> image_url part; PDFs -> file part (OpenAI reads the PDF itself).
-    const userContent = isPdf
-      ? [
-          { type: "text", text: "Transcribe all the text in this document." },
-          {
-            type: "file",
-            file: {
-              filename: (file instanceof File && file.name) || "document.pdf",
-              file_data: `data:application/pdf;base64,${b64}`,
+      // Images -> image_url part; PDFs -> file part (OpenAI reads the PDF itself).
+      const userContent = isPdf
+        ? [
+            { type: "text", text: "Transcribe all the text in this document." },
+            {
+              type: "file",
+              file: {
+                filename: (file instanceof File && file.name) || "document.pdf",
+                file_data: `data:application/pdf;base64,${b64}`,
+              },
             },
-          },
-        ]
-      : [
-          { type: "text", text: "Transcribe the text in this image." },
-          {
-            type: "image_url",
-            // detail:"high" forces full-resolution analysis instead of the
-            // default down-tiled pass — materially better on small Hebrew print
-            // where a thin yod/vav is easily lost or hallucinated (Gadi 2026-09-19).
-            image_url: {
-              url: `data:${imgType};base64,${b64}`,
-              detail: "high",
+          ]
+        : [
+            { type: "text", text: "Transcribe the text in this image." },
+            {
+              type: "image_url",
+              // detail:"high" forces full-resolution analysis instead of the
+              // default down-tiled pass — materially better on small Hebrew print
+              // where a thin yod/vav is easily lost or hallucinated (Gadi 2026-09-19).
+              image_url: {
+                url: `data:${imgType};base64,${b64}`,
+                detail: "high",
+              },
             },
-          },
-        ];
+          ];
 
-    const res = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
-      },
-      body: JSON.stringify({
-        model: TEXT_MODEL,
-        temperature: 0,
-        // One call returns the text AND how legible the photo was.
-        response_format: { type: "json_object" },
-        messages: [
-          { role: "system", content: wordList ? OCR_SYSTEM + WORDS_NOTE : OCR_SYSTEM },
-          { role: "user", content: userContent },
-        ],
-      }),
-    });
+      const res = await fetch("https://api.openai.com/v1/chat/completions", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
+        },
+        body: JSON.stringify({
+          model: TEXT_MODEL,
+          temperature: 0,
+          // One call returns the text AND how legible the photo was.
+          response_format: { type: "json_object" },
+          messages: [
+            { role: "system", content: wordList ? OCR_SYSTEM + WORDS_NOTE : OCR_SYSTEM },
+            { role: "user", content: userContent },
+          ],
+        }),
+      });
 
-    if (!res.ok) {
-      const detail = await res.text().catch(() => "");
-      console.error("[ocr] OpenAI error:", res.status, detail.slice(0, 300));
-      return NextResponse.json({ error: "ocr_failed" }, { status: 502 });
+      if (!res.ok) {
+        const detail = await res.text().catch(() => "");
+        console.error("[ocr] OpenAI error:", res.status, detail.slice(0, 300));
+        return null;
+      }
+
+      const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
+      { const u = usageFrom(data); void logAiUsage({ feature: "ocr", model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut, plan: userInfo.plan }); }
+      const parsed = parseOcrReply(data.choices?.[0]?.message?.content ?? "");
+      let text = parsed.text.trim();
+      let legible: Legible = parsed.legible;
+      // A blank/black frame makes the model reply with a refusal ("I'm sorry, I
+      // can't transcribe…") instead of empty. Treat that as no text so the client
+      // shows a real error rather than loading the apology as the passage.
+      const low = text.toLowerCase();
+      if (
+        text.length < 300 &&
+        (low.startsWith("i'm sorry") || low.startsWith("i am sorry") || low.startsWith("sorry") ||
+          low.includes("can't transcribe") || low.includes("cannot transcribe") ||
+          low.includes("unable to transcribe") || low.includes("no readable text"))
+      ) {
+        text = "";
+      }
+      // Words the model could not read are marked, never guessed. Count them;
+      // a text that is mostly marks (or has no letters left) is unreadable, and
+      // then no text goes back at all, so no caller builds words from it.
+      const unsure = text.split(UNSURE).length - 1;
+      const words = (text.replaceAll(UNSURE, " ").match(/\p{L}[\p{L}\p{M}'’-]*/gu) ?? []).length;
+      if (legible === "unreadable" || !words || unsure >= words) text = "";
+      if (!text) legible = "unreadable";
+      else if (unsure > 0 && legible === "good") legible = "poor";
+      return { text, legible, unsure: text ? unsure : 0 };
+    };
+    let out = await read(buf, imgType);
+    // A turned photo that reads badly is read again as it was taken (the turn may be the mistake).
+    if (rot && asTaken && (!out || out.legible !== "good")) {
+      const again = await read(asTaken, "image/jpeg");
+      const rank = (r: typeof out) => (!r ? -1 : r.legible === "good" ? 2 : r.legible === "poor" ? 1 : 0);
+      if (rank(again) > rank(out)) { out = again; rot = 0; }
     }
-
-    const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
-    { const u = usageFrom(data); void logAiUsage({ feature: "ocr", model: TEXT_MODEL, tokensIn: u.tokensIn, tokensOut: u.tokensOut, plan: userInfo.plan }); }
-    const parsed = parseOcrReply(data.choices?.[0]?.message?.content ?? "");
-    let text = parsed.text.trim();
-    let legible: Legible = parsed.legible;
-    // A blank/black frame makes the model reply with a refusal ("I'm sorry, I
-    // can't transcribe…") instead of empty. Treat that as no text so the client
-    // shows a real error rather than loading the apology as the passage.
-    const low = text.toLowerCase();
-    if (
-      text.length < 300 &&
-      (low.startsWith("i'm sorry") || low.startsWith("i am sorry") || low.startsWith("sorry") ||
-        low.includes("can't transcribe") || low.includes("cannot transcribe") ||
-        low.includes("unable to transcribe") || low.includes("no readable text"))
-    ) {
-      text = "";
-    }
-    // Words the model could not read are marked, never guessed. Count them;
-    // a text that is mostly marks (or has no letters left) is unreadable, and
-    // then no text goes back at all, so no caller builds words from it.
-    const unsure = text.split(UNSURE).length - 1;
-    const words = (text.replaceAll(UNSURE, " ").match(/\p{L}[\p{L}\p{M}'’-]*/gu) ?? []).length;
-    if (legible === "unreadable" || !words || unsure >= words) text = "";
-    if (!text) legible = "unreadable";
-    else if (unsure > 0 && legible === "good") legible = "poor";
-    return NextResponse.json({ text, legible, unsure: text ? unsure : 0, rot });
+    if (!out) return NextResponse.json({ error: "ocr_failed" }, { status: 502 });
+    const { text, legible, unsure } = out;
+    return NextResponse.json({ text, legible, unsure, rot });
   } catch (e) {
     console.error("[ocr] error:", e);
     return NextResponse.json({ error: "internal_error" }, { status: 500 });
