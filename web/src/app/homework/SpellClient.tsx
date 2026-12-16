@@ -40,7 +40,7 @@ import { useAuth } from "@/lib/auth-context";
 import { TTSButton } from "@/components/design/TTSButton";
 import { KidsCelebration } from "@/components/design/KidsCelebration";
 import { langNameIn } from "@/lib/i18n";
-import { DICTATION_SETS, getCatTitle, type DictationSet, type WordPair } from "@/lib/dictation-sets";
+import { DICTATION_SETS, getCatTitle, listSource, type DictationSet, type WordPair } from "@/lib/dictation-sets";
 import { nativeSet } from "@/lib/dictation-sets-native";
 import { SPELL_T_EXTRA, CELEBRATIONS_EXTRA } from "@/lib/spell-i18n";
 import { CURSIVE_FAMILY, PRINT_FAMILY, drawCursiveStart, drawLetterStart, isLatinWord, loadTraceFont, traceStyleCopy } from "@/lib/trace-letters";
@@ -623,7 +623,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
   function openTask(tk: SavedTask) {
     setDrill("spell");
     if (tk.kind === "list" && tk.words && tk.words.length >= 2) {
-      begin({ id: `hw-${tk.at}`, icon: "📝", titleEn: tk.title || ic.kList, titleHe: tk.title || ic.kList, words: tk.words });
+      begin({ id: `hw-${tk.at}`, icon: "📝", titleEn: tk.title || ic.kList, titleHe: tk.title || ic.kList, words: tk.words, src: tk.src });
     } else if (tk.kind === "text" && tk.text) {
       try { sessionStorage.setItem("gadit-reader-text", tk.text); } catch { /* the reader opens empty */ }
       router.push(href("/read?from=homework"));
@@ -743,7 +743,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
       // saved lists of up to 40 words, "name (1/7)", and the first one starts.
       const parts = splitList(data.words, 40);
       const partName = (i: number) => (parts.length > 1 ? `${name} (${i + 1}/${parts.length})` : name);
-      begin({ id: "custom", icon: "📝", titleEn: partName(0), titleHe: partName(0), words: parts[0] });
+      begin({ id: "custom", icon: "📝", titleEn: partName(0), titleHe: partName(0), words: parts[0], src: listSource(lt) });
       void (async () => { for (let i = 0; i < parts.length; i++) await saveNewList(parts[i], partName(i), "📝"); })();
       setListText("");
       setListName("");
@@ -1035,6 +1035,23 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
     if (drillRef.current !== "spell") {
       if (pickLang) { start(s); return; }
       setSetupWrite(nativeLang === "he" ? "en" : "native");
+      setSetupFor(s);
+      try { window.scrollTo({ top: 0 }); } catch { /* fine */ }
+      return;
+    }
+    // A list given in the child's own letters is a dictation in that language:
+    // it opens on native-to-native, shown so the parent sees it, even when the
+    // device remembers another direction (Chemda 2026-12-16).
+    if (s.src === "native" && qdir !== "he2he") {
+      setSetupWrite("native");
+      setSetupHear("same");
+      setSetupFor(s);
+      try { window.scrollTo({ top: 0 }); } catch { /* fine */ }
+      return;
+    }
+    if (s.src === "en" && qdir === "he2he") {
+      setSetupWrite("en");
+      setSetupHear("other");
       setSetupFor(s);
       try { window.scrollTo({ top: 0 }); } catch { /* fine */ }
       return;

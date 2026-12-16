@@ -33,6 +33,24 @@ const LANG_NAME: Record<string, string> = {
 
 type Pair = { en: string; he: string };
 
+/** The items of a word LIST written in the child's own letters (a Hebrew
+ *  dictation list, photographed or pasted): one word or short phrase per
+ *  line, numbers and bullets dropped. Null for a page of running text or a
+ *  list in Latin letters. Chemda 2026-12-16: the pairing step rewrote her
+ *  son's photographed list (מחשב became מחשבים, new words appeared). */
+function nativeListItems(list: string): string[] | null {
+  if (/[A-Za-z]/.test(list)) return null;
+  const items = list.split(/\r?\n/)
+    .map((l) => l.replace(/^\s*[\d٠-٩]+\s*[.)\-:]?\s*/, "").replace(/^[\s•·*\-]+/, "").replace(/[\s.,;:!?"'()]+$/, "").trim())
+    .filter((l) => l && /\p{L}/u.test(l));
+  if (items.length < 2) return null;
+  const short = items.filter((l) => l.split(/\s+/).length <= 4).length;
+  return short / items.length >= 0.7 ? items : null;
+}
+/** Hebrew spelled loosely: no niqqud, no yod/vav, plain final letters, so a pointed short spelling meets its full spelling. */
+const loose = (s: string) => s.replace(/[\u0591-\u05C7]/g, "").replace(/[^\p{L}]/gu, "").replace(/[וי]/g, "")
+  .replace(/ך/g, "כ").replace(/ם/g, "מ").replace(/ן/g, "נ").replace(/ף/g, "פ").replace(/ץ/g, "צ");
+
 function hashKey(lang: string, topic: string): string {
   return crypto.createHash("sha256").update("ss1:" + lang + ":" + topic.toLowerCase()).digest("hex").slice(0, 40);
 }
@@ -107,7 +125,7 @@ Return STRICT JSON: {"safe": true, "title": "My list", "words": [{"en":"...","he
 - Each input line is either a single word (in English OR ${nativeLangName}) or a "word - translation" pair (separated by -, =, tab, or a dash). For each line, output one item with BOTH "en" (the English word) and "he" (the ${nativeLangName} word) filled: translate the missing side; if a pair is given, keep it.
 - IMPORTANT: the "he" field must hold the ${nativeLangName} word (NOT necessarily Hebrew — the field is named "he" for legacy reasons), written in ${nativeLangName} letters: never copy the English word into it (zebra → the ${nativeLangName} word for zebra).
 - Keep the user's own words; only add the translation. English lowercase (proper nouns keep their capital). Skip empty lines, numbers-only lines, and duplicates. Keep EVERY word of the list (up to ${CHUNK_WORDS + 10}), never shorten it.
-${fromPhoto ? `- This text was PHOTOGRAPHED from a school workbook page (read by OCR), so it may hold instructions, exercise numbers, sentences and page furniture. Pick only the vocabulary words the page is teaching: a word list, a word bank, highlighted or new words. If there is no clear list, take the key words of the passage. Fix obvious OCR misspellings. Ignore instructions such as "read", "circle", "fill in". The heading or title of the list (for example "מילים של חנוכה", "Spelling words", "Week 5") is NOT a word of the list: never output it or a part of it (a word that appears both in the heading and as its own line of the list stays, once). Hebrew words may arrive with niqqud in short spelling (חֲנֻכִּיָּה, סֻפְגָּנִיָּה): read each one by its niqqud, and write the "he" field WITHOUT niqqud, in the usual full spelling (חנוכייה, סופגנייה).
+${fromPhoto ? `- This text was PHOTOGRAPHED from a school workbook page (read by OCR), so it may hold instructions, exercise numbers, sentences and page furniture. If the text is already a list (one word or short phrase per line, maybe numbered), keep EVERY word of it exactly as written: the same word, the same form (never singular for plural or the reverse), never a synonym, never a new word. Only when the page is running text, pick the vocabulary words the page is teaching (a word bank, highlighted or new words), or the key words of the passage. Fix a misspelling only when the OCR plainly broke a word. Ignore instructions such as "read", "circle", "fill in". The heading or title of the list (for example "מילים של חנוכה", "Spelling words", "Week 5") is NOT a word of the list: never output it or a part of it (a word that appears both in the heading and as its own line of the list stays, once). Hebrew words may arrive with niqqud in short spelling (חֲנֻכִּיָּה, סֻפְגָּנִיָּה): read each one by its niqqud, and write the "he" field WITHOUT niqqud, in the usual full spelling (חנוכייה, סופגנייה).
 ` : ""}- CHILD SAFETY: skip any single word not appropriate for a young child. If the WHOLE list is inappropriate (violence, adult, drugs, hate, etc.), return {"safe": false, "title": "", "words": []}.
 Output ONLY the JSON object.`,
         },
@@ -130,6 +148,46 @@ Output ONLY the JSON object.`,
       }).filter((w) => w.en && w.he).slice(0, CHUNK_WORDS + 10)
     : [];
   if (words.length < 2) return { safe: false, title: "", words: [] };
+  // A list in the child's own letters keeps exactly its own words, in its own
+  // order (Chemda 2026-12-16): a word the model changed or invented is dropped,
+  // a word it lost comes back as written, and only its English is asked for.
+  const items = nativeListItems(list);
+  if (items) {
+    const pool = [...words];
+    const kept: Pair[] = [];
+    items.forEach((it, idx) => {
+      const i = pool.findIndex((w) => loose(w.he) === loose(it));
+      if (i >= 0) { kept.push(pool[i]); pool.splice(i, 1); return; }
+      // The list's heading ("מילים לחנוכה") is not a word of the list.
+      if (idx === 0 && it.split(/\s+/).length >= 2) return;
+      kept.push({ he: it.replace(/[\u0591-\u05C7]/g, "").slice(0, 40), en: "" });
+    });
+    const lost = kept.filter((w) => !w.en);
+    if (lost.length) {
+      try {
+        const r3 = await fetch("https://api.openai.com/v1/chat/completions", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
+          body: JSON.stringify({
+            model: TEXT_MODEL_FAST,
+            temperature: 0,
+            response_format: { type: "json_object" },
+            messages: [
+              { role: "system", content: `Translate each ${nativeLangName} word or phrase into English, the common word a child knows, lowercase. Reply as JSON {"t": {"<word as given>": "<english>"}}.` },
+              { role: "user", content: lost.map((w) => w.he).join("\n") },
+            ],
+          }),
+        });
+        const j3 = await r3.json();
+        const u3 = usageFrom(j3);
+        void logAiUsage({ feature: "spell_set_list", model: TEXT_MODEL_FAST, tokensIn: u3.tokensIn, tokensOut: u3.tokensOut });
+        const map3 = (JSON.parse(j3.choices?.[0]?.message?.content ?? "{}").t ?? {}) as Record<string, string>;
+        for (const w of lost) { const v = map3[w.he]; if (typeof v === "string" && v.trim()) w.en = v.trim().slice(0, 40); }
+      } catch { /* the word stays, with itself as its hint */ }
+      for (const w of lost) if (!w.en) w.en = w.he;
+    }
+    if (kept.length >= 2) words.splice(0, words.length, ...kept);
+  }
   // A word the model left untranslated (e.g. "zebra" → "zebra" for Hebrew):
   // ask once more for just those words (Gadi 2026-10-11).
   if (nativeLangName !== "English") {

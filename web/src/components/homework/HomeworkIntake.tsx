@@ -11,6 +11,7 @@
  * /api/spell-set, workbook pages become a lesson through /api/learn, and the
  * task itself is stored by /api/homework-task.
  */
+import { listSource } from "@/lib/dictation-sets";
 import { WaitText } from "@/components/WaitText";
 import { GaditIcon } from "@/components/design/GaditIcon";
 import { useEffect, useRef, useState } from "react";
@@ -46,7 +47,7 @@ function nextSunday(): Date {
   return d;
 }
 
-export type SavedTask = { kind: Kind; title: string; testDate: string | null; words?: Array<{ en: string; he: string }>; text?: string; at: number };
+export type SavedTask = { kind: Kind; title: string; testDate: string | null; words?: Array<{ en: string; he: string }>; text?: string; src?: "native" | "en" | "mixed"; at: number };
 
 export function HomeworkIntake({ lang, dir, nativeLang, learnLang, initialFiles, onSaved, onCancel }: {
   lang: string;
@@ -137,7 +138,7 @@ export function HomeworkIntake({ lang, dir, nativeLang, learnLang, initialFiles,
         if (!r.ok || !j.safe || !Array.isArray(j.words) || j.words.length < 2) throw new Error("list");
         // No title: the pairing service names every list "My list" in English;
         // the card says "a word list" in the child's language instead.
-        body = { kind, title: "", words: j.words, testDate: date };
+        body = { kind, title: "", words: j.words, testDate: date, src: listSource(t) };
       } else if (kind === "pages") {
         if (!learnLang) throw new Error("lang");
         const r = await fetch("/api/learn", { method: "POST", headers, body: JSON.stringify({ action: "unit", lang: learnLang, text: t, testDate: date, ui: lang }) });

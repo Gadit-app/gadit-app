@@ -22,7 +22,20 @@ export type DictationSet = {
   titleEn: string;
   titleHe: string;
   words: WordPair[];
+  /** The language the list was given in (a photo or pasted list): "native"
+   *  = only the child's own letters (a Hebrew dictation), "en" = only Latin
+   *  letters. A native list starts as native-to-native dictation, whatever
+   *  direction the device remembers (Chemda, 2026-12-16: her Hebrew list was
+   *  dictated in English because the phone remembered English practice). */
+  src?: "native" | "en" | "mixed";
 };
+
+/** Which letters a list was written in (see DictationSet.src). */
+export function listSource(text: string): "native" | "en" | "mixed" {
+  const latin = /[A-Za-z]/.test(text);
+  const other = /[\u0590-\u05FF\u0600-\u06FF\u0400-\u04FF]/.test(text);
+  return other && !latin ? "native" : latin && !other ? "en" : "mixed";
+}
 
 export const DICTATION_SETS: DictationSet[] = [
   {

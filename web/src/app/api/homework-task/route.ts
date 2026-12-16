@@ -20,6 +20,8 @@ export const dynamic = "force-dynamic";
 type Pair = { en: string; he: string };
 type HomeworkTask = {
   kind: "list" | "text" | "pages";
+  /** The letters the list was given in (lib/dictation-sets listSource). */
+  src?: "native" | "en" | "mixed";
   title: string;
   testDate: string | null;
   words?: Pair[];
@@ -55,6 +57,7 @@ export async function POST(req: NextRequest) {
   const title = typeof b.title === "string" ? b.title.trim().slice(0, 60) : "";
   const testDate = typeof b.testDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(b.testDate) ? b.testDate : null;
   const task: HomeworkTask = { kind, title, testDate, at: Date.now() };
+  if (b.src === "native" || b.src === "en" || b.src === "mixed") task.src = b.src;
   if (kind === "list") {
     const words = Array.isArray(b.words)
       ? (b.words as Array<{ en?: unknown; he?: unknown }>)
