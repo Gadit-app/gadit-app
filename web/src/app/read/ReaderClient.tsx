@@ -10,6 +10,7 @@ import { useAuth } from "@/lib/auth-context";
 import { useLang } from "@/lib/lang-context";
 import { useHref } from "@/lib/href";
 import { ReaderText } from "@/components/design/ReaderText";
+import { MyTexts, rememberText } from "@/components/design/MyTexts";
 import { PassageKeyWords } from "@/components/design/PassageKeyWords";
 import { ReadingCheck } from "@/components/design/ReadingCheck";
 import { GuideButton } from "@/components/GuideButton";
@@ -687,6 +688,20 @@ export function ReaderClient() {
     return () => window.removeEventListener("hashchange", take);
   }, []);
 
+  // Every text opened here is kept on the account ("My texts", Gadi 2026-12-16).
+  useEffect(() => {
+    if (text && user && plan !== "basic") void rememberText(user, text);
+  }, [text, user, plan]);
+  function openSavedText(t: string) {
+    setCheck(null);
+    setReviewed(new Set());
+    setOcrState("idle");
+    setEditing(false);
+    setOcrMeta(null);
+    setDraft("");
+    setText(t);
+  }
+
   function resetText() {
     setCheck(null);
     setText("");
@@ -1078,6 +1093,7 @@ export function ReaderClient() {
             {ocrState === "unreadable" && (
               <p role="alert" style={{ marginTop: 12, color: "#B91C1C", fontSize: 14.5, lineHeight: 1.55, whiteSpace: "pre-line" }}>{oc("unreadable")}</p>
             )}
+            {user && <MyTexts user={user} lang={lang} onOpen={openSavedText} />}
           </div>
         ) : check ? (
           // The reading check, in place of the text.
