@@ -65,6 +65,14 @@ const WORDS_NOTE =
   "letters right: a kaf with a dagesh (כּ) is a kaf, not a pe (פ); a gimel with " +
   "a dagesh (גּ) is a gimel, never dropped. One word or phrase per line, as on the page.";
 
+/** A poem or a literary page photographed from the student's own book (the
+ *  Bagrut prep sends kind=poem, Gadi 2026-12-16): lines as printed, niqqud kept. */
+const POEM_NOTE =
+  " THIS IMAGE IS A POEM OR A PAGE OF LITERATURE from a school book, and for it the Hebrew rule above is " +
+  "replaced: keep every line break exactly as printed (one printed line per line, a blank line between stanzas), " +
+  "and when a word is printed WITH niqqud, copy the niqqud exactly as printed. Leave out page numbers, line " +
+  "numbers in the margin, headers and footers.";
+
 /** The mark the model writes in place of a word it cannot read (Gadi
  *  2026-10-26: a blurry photo made it invent 12 plausible words instead). */
 const UNSURE = "⟦?⟧";
@@ -139,6 +147,7 @@ export async function POST(req: NextRequest) {
     const form = await req.formData();
     const file = form.get("image");
     const wordList = form.get("kind") === "words";
+    const poem = form.get("kind") === "poem";
     if (!(file instanceof Blob)) {
       return NextResponse.json({ error: "no_image" }, { status: 400 });
     }
@@ -200,7 +209,7 @@ export async function POST(req: NextRequest) {
           // One call returns the text AND how legible the photo was.
           response_format: { type: "json_object" },
           messages: [
-            { role: "system", content: wordList ? OCR_SYSTEM + WORDS_NOTE : OCR_SYSTEM },
+            { role: "system", content: wordList ? OCR_SYSTEM + WORDS_NOTE : poem ? OCR_SYSTEM + POEM_NOTE : OCR_SYSTEM },
             { role: "user", content: userContent },
           ],
         }),

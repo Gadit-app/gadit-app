@@ -1,87 +1,126 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ReactNode } from "react";
-import Link from "next/link";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { useLang } from "@/lib/lang-context";
 import { useHref } from "@/lib/href";
 import { ToolPage } from "@/components/design/ToolPage";
 import { QText } from "@/components/play/QText";
 import { WaitText } from "@/components/WaitText";
-import { BAGRUT_EXAM_NOTE, BAGRUT_POEMS, BAGRUT_TERMS, type BagrutPart, type BagrutPoem, type BagrutQuestion } from "@/lib/bagrut/content";
+import { ocrForm } from "@/lib/ocr-upload";
+import { BAGRUT_TERMS } from "@/lib/bagrut/terms";
+import { EXAMS, STREAMS, SUBJECTS, examById, type BagrutChapter, type BagrutExam, type BagrutTopic } from "@/lib/bagrut/catalog";
 
 /**
- * Bagrut prep, literature (Gadi 2026-12-16): pick a poem, read it with its
- * niqqud (every word opens), learn the words the Ministry's questions use,
- * then answer Bagrut questions and have them checked like a Bagrut checker.
+ * Bagrut prep (Gadi 2026-12-16): stream → subject → questionnaire → chapter →
+ * work. The student brings the work's text from her own book (photo or paste),
+ * Gadit writes its own questions in that chapter's exact style, and every
+ * answer is checked component by component, with a hint before a model answer.
  * Hebrew only. Testers and users/{uid}.bagrut until BAGRUT_OPEN.
  */
 
-type Check = { score: number; max: number; good: string[]; missing: string[]; tip: string };
+type Comp = { name: string; points: number; need?: string };
+type Part = { id: string; label: string; text: string; points: number; terms: string[]; components: Comp[] };
+type Question = { id: string; parts: Part[] };
+type Checked = {
+  score: number; max: number; low: number; high: number; hint: string;
+  components: Array<{ name: string; points: number; level: "full" | "partial" | "missing"; got: number; evidence: string; fix: string }>;
+  quotes: { found: string[]; missing: string[] };
+};
+type Nav = { s?: string; sub?: string; e?: string; c?: string; w?: string; title?: string };
 
 const CSS = `
-.bg-wrap{font-family:Rubik,Heebo,Arial,sans-serif;color:var(--ink,#0B1220)}
-.bg-note{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:16px;padding:12px 16px;margin:0 0 18px;font-size:15.5px;line-height:1.6}
-.bg-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.bg-card{display:block;text-align:start;background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:14px 16px;cursor:pointer;font:inherit;color:inherit;box-shadow:0 1px 2px rgba(16,44,38,.05)}
+.bg{font-family:Rubik,Heebo,Arial,sans-serif;color:var(--ink,#0B1220)}
+.bg-note{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:16px;padding:12px 16px;margin:0 0 16px;font-size:15.5px;line-height:1.6}
+.bg-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14.5px}
+.bg-crumbs button{background:none;border:0;color:var(--teal-deep,#0F766E);font:inherit;font-weight:700;cursor:pointer;padding:4px 0}
+.bg-crumbs .sep{opacity:.5}
+.bg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.bg-card{display:block;width:100%;box-sizing:border-box;text-align:start;background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:14px 16px;cursor:pointer;font:inherit;color:inherit;box-shadow:0 1px 2px rgba(16,44,38,.05)}
 .bg-card:hover{border-color:var(--teal-deep,#0F766E)}
-.bg-card:focus-visible{outline:3px solid var(--teal-deep,#0F766E);outline-offset:2px}
-.bg-card-t{font-size:21px;font-weight:800;line-height:1.2}
-.bg-card-p{font-size:14.5px;opacity:.75;margin-top:2px}
+.bg-card:focus-visible,.bg-chip:focus-visible,.bg-go:focus-visible,.bg-ghost:focus-visible{outline:3px solid var(--teal-deep,#0F766E);outline-offset:2px}
+.bg-card[disabled]{opacity:.55;cursor:default}
+.bg-card-t{font-size:20px;font-weight:800;line-height:1.25}
+.bg-card-s{font-size:14.5px;opacity:.75;margin-top:3px}
 .bg-card-m{font-size:13.5px;margin-top:8px;color:var(--teal-deep,#0F766E);font-weight:700}
-.bg-back{background:none;border:0;color:var(--teal-deep,#0F766E);font:inherit;font-weight:700;cursor:pointer;padding:6px 0;margin-bottom:6px}
-.bg-h{font-size:clamp(26px,5vw,34px);font-weight:800;line-height:1.15;margin:0}
-.bg-by{opacity:.75;margin:2px 0 12px}
-.bg-acts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.bg-go{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--teal-deep,#0F766E);color:#fff;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit;font-size:15.5px}
-.bg-go[disabled]{opacity:.55;cursor:default}
-.bg-ghost{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--surface,#fff);color:inherit;font-weight:700;border:1.5px solid var(--rule,#E5E7EB);cursor:pointer;font:inherit;font-size:15.5px}
-.bg-poem{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:16px 20px;font-size:21px;line-height:1.95}
-.bg-stanza{margin:0 0 16px}
-.bg-stanza:last-child{margin-bottom:0}
-.bg-h2{font-size:22px;font-weight:800;margin:26px 0 10px}
+.bg-h{font-size:clamp(24px,5vw,32px);font-weight:800;line-height:1.15;margin:0 0 4px}
+.bg-sub{opacity:.75;margin:0 0 14px}
+.bg-ch{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:14px 16px;margin-bottom:12px}
+.bg-ch h3{margin:0;font-size:19px;font-weight:800}
+.bg-rule{font-size:14px;opacity:.75;margin:2px 0 10px}
 .bg-chips{display:flex;flex-wrap:wrap;gap:8px}
-.bg-chip{min-height:38px;padding:6px 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--teal-deep,#0F766E) 35%,transparent);background:var(--surface,#fff);color:inherit;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.bg-chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--teal-deep,#0F766E) 35%,transparent);background:var(--surface,#fff);color:inherit;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 .bg-chip.on{background:var(--teal-deep,#0F766E);color:#fff;border-color:var(--teal-deep,#0F766E)}
-.bg-term{background:color-mix(in srgb,var(--teal-deep,#0F766E) 8%,var(--surface,#fff));border-radius:14px;padding:10px 14px;margin-top:10px;font-size:15.5px;line-height:1.6}
-.bg-term b{font-weight:800}
+.bg-chip small{opacity:.7;font-weight:500}
+.bg-other{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.bg-in{flex:1 1 200px;min-height:44px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--rule,#D1D5DB);font:inherit;font-size:16px;background:var(--surface,#fff);color:inherit}
+.bg-acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.bg-go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--teal-deep,#0F766E);color:#fff;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit;font-size:15.5px}
+.bg-go[disabled]{opacity:.55;cursor:default}
+.bg-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--surface,#fff);color:inherit;font-weight:700;border:1.5px solid var(--rule,#E5E7EB);cursor:pointer;font:inherit;font-size:15.5px;text-decoration:none}
+.bg-box{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:14px 16px;margin-bottom:14px}
+.bg-ta{width:100%;box-sizing:border-box;min-height:140px;margin-top:8px;padding:12px;border-radius:12px;border:1.5px solid var(--rule,#D1D5DB);font:inherit;font-size:16px;line-height:1.7;background:var(--surface,#fff);color:inherit;resize:vertical}
+.bg-poem{font-size:20px;line-height:1.95}
+.bg-stanza{margin:0 0 14px}
+.bg-h2{font-size:21px;font-weight:800;margin:22px 0 10px}
 .bg-q{background:var(--surface,#fff);border:1px solid var(--rule,#E5E7EB);border-radius:18px;padding:14px 16px;margin-bottom:14px}
-.bg-src{display:inline-block;font-size:13px;font-weight:800;border-radius:8px;padding:2px 9px;background:#FBF0D9;color:#7A4A0E;margin-bottom:8px}
-.bg-src.ours{background:color-mix(in srgb,var(--teal-deep,#0F766E) 12%,transparent);color:var(--teal-deep,#0F766E)}
+.bg-qh{font-weight:800;margin-bottom:8px}
 .bg-part{border-top:1px solid var(--rule,#E5E7EB);padding-top:12px;margin-top:12px}
 .bg-part:first-of-type{border-top:0;padding-top:0;margin-top:0}
 .bg-ptext{font-size:17px;line-height:1.6;font-weight:600}
 .bg-pts{font-size:14px;opacity:.7;font-weight:500}
-.bg-ta{width:100%;box-sizing:border-box;min-height:130px;margin-top:10px;padding:12px;border-radius:12px;border:1.5px solid var(--rule,#D1D5DB);font:inherit;font-size:16px;line-height:1.6;background:var(--surface,#fff);color:inherit;resize:vertical}
-.bg-ta:focus{outline:3px solid color-mix(in srgb,var(--teal-deep,#0F766E) 40%,transparent);outline-offset:1px}
+.bg-term{background:color-mix(in srgb,var(--teal-deep,#0F766E) 8%,var(--surface,#fff));border-radius:14px;padding:10px 14px;margin-top:10px;font-size:15.5px;line-height:1.6}
 .bg-res{margin-top:12px;border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--teal-deep,#0F766E) 7%,var(--surface,#fff))}
 .bg-score{font-size:20px;font-weight:800}
 .bg-bar{height:10px;border-radius:99px;background:var(--rule,#E5E7EB);overflow:hidden;margin:6px 0 10px}
 .bg-bar i{display:block;height:100%;background:var(--teal-deep,#0F766E);border-radius:99px}
-.bg-res h4{margin:8px 0 2px;font-size:15px}
-.bg-res ul{margin:0;padding-inline-start:20px}
-.bg-res li{margin:2px 0;font-size:15.5px;line-height:1.55}
+.bg-comp{display:grid;grid-template-columns:28px 1fr auto;gap:4px 8px;align-items:start;padding:6px 0;border-top:1px dashed var(--rule,#E5E7EB)}
+.bg-comp:first-of-type{border-top:0}
+.bg-ic{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+.bg-ic.full{background:#15803D}.bg-ic.partial{background:#B45309}.bg-ic.missing{background:#B91C1C}
+.bg-comp b{font-weight:700}
+.bg-ev{grid-column:2 / 4;font-size:14px;opacity:.8}
+.bg-fix{grid-column:2 / 4;font-size:15px}
+.bg-hint{margin-top:10px;font-weight:700}
 .bg-model{margin-top:10px;border:1.5px dashed color-mix(in srgb,var(--teal-deep,#0F766E) 45%,transparent);border-radius:14px;padding:12px 14px;white-space:pre-line;font-size:16px;line-height:1.7}
 .bg-err{color:#B91C1C;font-size:15px;margin-top:8px}
-.bg-wide{display:flex;justify-content:center;width:100%;box-sizing:border-box;text-decoration:none}
+.bg-small{font-size:14px;opacity:.75}
 `;
 
-const LS = (p: string, q: string, part: string) => `gadit-bagrut-${p}-${q}-${part}`;
+const OLD_POEMS: Record<string, string> = {
+  "karachem-av": "כרחם אב", "tfilat-hameshorer": "תפילת המשורר", "mamlechet-dimyon": "ממלכת דמיון", "yetzer-halev": "יצר הלב",
+  "baal-teshuva": "בעל תשובה", adama: "אדמה", erga: "ערגה", tzror: "צרור",
+};
+
+function readNav(): Nav {
+  const q = new URLSearchParams(window.location.search);
+  const old = q.get("p");
+  if (old && OLD_POEMS[old]) {
+    const ch = examById("lit-10281")?.chapters.find((c) => c.id === "modern");
+    const topic = ch?.topics.find((x) => x.title === OLD_POEMS[old]);
+    if (topic) return { s: "haredi", sub: "literature", e: "lit-10281", c: "modern", w: topic.id };
+  }
+  const n: Nav = {};
+  for (const k of ["s", "sub", "e", "c", "w", "title"] as const) { const v = q.get(k); if (v) n[k] = v; }
+  return n;
+}
+
+const ruleOf = (c: BagrutChapter) =>
+  `${c.answer === c.outOf ? `עונים על ${c.answer}` : `עונים על ${c.answer} מתוך ${c.outOf}`} · ${c.perQuestion} נקודות לשאלה · ${c.points} נקודות לפרק`;
+const hours = (m: number) => (m === 150 ? "שעתיים וחצי" : m === 180 ? "שלוש שעות" : m === 120 ? "שעתיים" : `${m} דקות`);
 
 export default function BagrutClient() {
   const { user, loading, tester } = useAuth();
   const { lang } = useLang();
-  const href = useHref();
   const [allowed, setAllowed] = useState<boolean | null>(null);
-  const [poemId, setPoemId] = useState<string>("");
+  const [nav, setNavState] = useState<Nav>({});
 
   useEffect(() => {
-    const read = () => setPoemId(new URLSearchParams(window.location.search).get("p") ?? "");
+    const read = () => setNavState(readNav());
     read();
     window.addEventListener("popstate", read);
     return () => window.removeEventListener("popstate", read);
   }, []);
-
   useEffect(() => {
     if (!user || tester) return;
     let alive = true;
@@ -95,175 +134,361 @@ export default function BagrutClient() {
     return () => { alive = false; };
   }, [user, tester]);
 
-  const open = (id: string) => {
+  const go = (n: Nav) => {
     const u = new URL(window.location.href);
-    if (id) u.searchParams.set("p", id); else u.searchParams.delete("p");
+    u.search = "";
+    for (const [k, v] of Object.entries(n)) if (v) u.searchParams.set(k, v);
     window.history.pushState(null, "", u.toString());
-    setPoemId(id);
+    setNavState(n);
     window.scrollTo({ top: 0 });
   };
 
-  const poem = BAGRUT_POEMS.find((p) => p.id === poemId);
+  const stream = STREAMS.find((x) => x.id === nav.s);
+  const subject = SUBJECTS.find((x) => x.id === nav.sub);
+  const exam = nav.e ? examById(nav.e) : undefined;
+  const chapter = exam?.chapters.find((c) => c.id === nav.c);
+  const topic: BagrutTopic | undefined = chapter
+    ? chapter.topics.find((x) => x.id === nav.w) ?? (nav.w === "other" && nav.title ? { id: "other", title: nav.title } : undefined)
+    : undefined;
 
   let body: ReactNode;
+  const ok = tester || allowed;
   if (loading || (user && !tester && allowed === null)) body = <p><WaitText text="טוענים" live /></p>;
   else if (!user) body = <p className="bg-note">כדי להתכונן לבגרות צריך להיכנס ל-Gadit.</p>;
-  else if (!allowed && !tester) body = <p className="bg-note">האזור הזה עוד בהכנה, ונפתח בקרוב.</p>;
-  else if (lang !== "he") body = <p className="bg-note">ההכנה לבגרות בספרות זמינה בעברית.</p>;
-  else if (poem) body = <PoemView poem={poem} onBack={() => open("")} readHref={href("/read")} />;
-  else body = (
-    <>
-      <p className="bg-note">{BAGRUT_EXAM_NOTE} בחרו שיר: קוראים אותו עם ניקוד, לומדים את המילים של השאלות, ועונים על שאלות כמו בבגרות. כל תשובה נבדקת כמו בבחינה, עם ניקוד ומה חסר.</p>
-      <div className="bg-list">
-        {BAGRUT_POEMS.map((p) => {
-          const real = p.questions.filter((q) => q.source).length;
-          return (
-            <button key={p.id} type="button" className="bg-card" onClick={() => open(p.id)}>
-              <div className="bg-card-t">{p.title}</div>
-              <div className="bg-card-p">{p.poet}</div>
-              <div className="bg-card-m">{p.questions.length} שאלות{real ? `, ${real} מתוך בחינות בגרות` : ""}</div>
-            </button>
-          );
-        })}
-      </div>
-    </>
-  );
+  else if (!ok) body = <p className="bg-note">האזור הזה עוד בהכנה, ונפתח בקרוב.</p>;
+  else if (lang !== "he") body = <p className="bg-note">ההכנה לבגרות זמינה בעברית.</p>;
+  else {
+    const crumbs: Array<[string, Nav]> = [["הכנה לבגרות", {}]];
+    const st = stream ?? STREAMS.find((x) => x.id === exam?.stream);
+    const sj = subject ?? SUBJECTS.find((x) => x.id === exam?.subject);
+    if (st) crumbs.push([st.name, { s: st.id }]);
+    if (st && sj) crumbs.push([sj.name, { s: st.id, sub: sj.id }]);
+    if (exam) crumbs.push([`שאלון ${exam.code}`, { s: exam.stream, sub: exam.subject, e: exam.id }]);
+    const head = crumbs.length > 1 ? (
+      <nav className="bg-crumbs" aria-label="מיקום">
+        {crumbs.map(([label, n], i) => (
+          <span key={i} style={{ display: "contents" }}>
+            {i > 0 && <span className="sep" aria-hidden>‹</span>}
+            <button type="button" onClick={() => go(n)}>{label}</button>
+          </span>
+        ))}
+      </nav>
+    ) : null;
 
-  return (
-    <ToolPage active="spell" width={820} title="הכנה לבגרות בספרות" sub="שירה חדשה, שאלון 10281">
-      <style>{CSS}</style>
-      <div className="bg-wrap" dir="rtl">
-        {body}
-        {!poem && <p style={{ marginTop: 12 }}><Link href={href("/read")} className="bg-ghost bg-wide">{"שיר אחר? פותחים אותו ב\"כל מילה\""}</Link></p>}
-      </div>
-    </ToolPage>
-  );
-}
-
-function PoemView({ poem, onBack, readHref }: { poem: BagrutPoem; onBack: () => void; readHref: string }) {
-  const stanzas = useMemo(() => poem.text.split(/\n\s*\n/).map((s) => s.split("\n").filter((l) => l.trim())), [poem.text]);
-  const termIds = useMemo(() => [...new Set(poem.questions.flatMap((q) => q.parts.flatMap((p) => p.terms)))], [poem]);
-  const [term, setTerm] = useState<string>("");
-  const readLink = `${readHref}#text=${encodeURIComponent(`${poem.title} / ${poem.poet}\n\n${poem.text}`)}`;
-  return (
-    <>
-      <button type="button" className="bg-back" onClick={onBack}>→ כל השירים</button>
-      <h2 className="bg-h">{poem.title}</h2>
-      <p className="bg-by">{poem.poet}</p>
-      <div className="bg-acts">
-        <a className="bg-go" href={readLink}>{"פתיחה ב\"כל מילה\""}</a>
-        <a className="bg-ghost" href="#bg-questions">לשאלות</a>
-      </div>
-      <div className="bg-poem">
-        {stanzas.map((lines, si) => (
-          <div key={si} className="bg-stanza">
-            {lines.map((l, li) => <div key={li}><QText text={l} context={lines.join(" ")} wordLang="he" /></div>)}
+    if (exam && chapter && topic) body = <>{head}<TopicView key={exam.id + chapter.id + topic.id + topic.title} exam={exam} chapter={chapter} topic={topic} /></>;
+    else if (exam) body = <>{head}<ExamView exam={exam} onTopic={(c, w, title) => go({ s: exam.stream, sub: exam.subject, e: exam.id, c, w, title })} /></>;
+    else if (stream && subject) {
+      const list = EXAMS.filter((x) => x.stream === stream.id && x.subject === subject.id);
+      body = (
+        <>{head}
+          <h2 className="bg-h">{subject.name}, {stream.name}</h2>
+          <p className="bg-sub">בחרו את השאלון שאתם ניגשים אליו.</p>
+          {list.length ? (
+            <div className="bg-grid">
+              {list.map((x) => (
+                <button key={x.id} type="button" className="bg-card" disabled={!x.ready} onClick={() => go({ s: x.stream, sub: x.subject, e: x.id })}>
+                  <div className="bg-card-t">שאלון {x.code}</div>
+                  <div className="bg-card-s">{x.name}</div>
+                  <div className="bg-card-m">{x.ready ? `${x.chapters.length} פרקים · ${hours(x.minutes)}` : "בהכנה"}</div>
+                </button>
+              ))}
+            </div>
+          ) : <p className="bg-note">השאלונים של המקצוע הזה נכנסים בקרוב.</p>}
+        </>
+      );
+    } else if (stream) {
+      body = (
+        <>{head}
+          <h2 className="bg-h">{stream.name}</h2>
+          <p className="bg-sub">בחרו מקצוע.</p>
+          <div className="bg-grid">
+            {SUBJECTS.map((x) => {
+              const n = EXAMS.filter((e) => e.stream === stream.id && e.subject === x.id && e.ready).length;
+              return (
+                <button key={x.id} type="button" className="bg-card" disabled={!n} onClick={() => go({ s: stream.id, sub: x.id })}>
+                  <div className="bg-card-t">{x.name}</div>
+                  <div className="bg-card-m">{n ? (n === 1 ? "שאלון אחד" : `${n} שאלונים`) : "בהכנה"}</div>
+                </button>
+              );
+            })}
           </div>
-        ))}
-      </div>
-
-      <h3 className="bg-h2">המילים של השאלות</h3>
-      <div className="bg-chips">
-        {termIds.map((id) => (
-          <button key={id} type="button" className={"bg-chip" + (term === id ? " on" : "")} onClick={() => setTerm(term === id ? "" : id)}>
-            {BAGRUT_TERMS[id]?.name ?? id}
-          </button>
-        ))}
-      </div>
-      {term && BAGRUT_TERMS[term] && <TermBox id={term} />}
-
-      <h3 className="bg-h2" id="bg-questions">שאלות כמו בבגרות</h3>
-      {poem.questions.map((q) => <QuestionCard key={q.id} poem={poem} q={q} />)}
-    </>
-  );
-}
-
-function TermBox({ id }: { id: string }) {
-  const t = BAGRUT_TERMS[id];
-  return (
-    <div className="bg-term">
-      <b>{t.name}:</b> {t.simple}
-      {t.example && <div style={{ marginTop: 4, opacity: 0.85 }}>לדוגמה: {t.example}</div>}
-    </div>
-  );
-}
-
-function QuestionCard({ poem, q }: { poem: BagrutPoem; q: BagrutQuestion }) {
-  return (
-    <div className="bg-q">
-      <span className={"bg-src" + (q.source ? "" : " ours")}>{q.source ? `מתוך ${q.source}` : "בסגנון הבגרות"}</span>
-      {q.parts.map((p) => <PartBox key={p.id} poem={poem} q={q} part={p} />)}
-    </div>
-  );
-}
-
-function PartBox({ poem, q, part }: { poem: BagrutPoem; q: BagrutQuestion; part: BagrutPart }) {
-  const { user } = useAuth();
-  const key = LS(poem.id, q.id, part.id);
-  const [answer, setAnswer] = useState("");
-  const [term, setTerm] = useState("");
-  const [busy, setBusy] = useState<"" | "check" | "model">("");
-  const [res, setRes] = useState<Check | null>(null);
-  const [model, setModel] = useState("");
-  const [err, setErr] = useState("");
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved draft once
-    try { setAnswer(localStorage.getItem(key) ?? ""); } catch { /* storage blocked */ }
-  }, [key]);
-  const save = (v: string) => { setAnswer(v); try { localStorage.setItem(key, v); } catch { /* storage blocked */ } };
-
-  async function call(mode: "check" | "model") {
-    if (!user || busy) return;
-    if (mode === "check" && answer.trim().length < 15) { setErr("כתבו תשובה של כמה משפטים, ואז בודקים."); return; }
-    setBusy(mode); setErr("");
-    try {
-      const r = await fetch("/api/bagrut", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
-        body: JSON.stringify({ poem: poem.id, q: q.id, part: part.id, mode, ...(mode === "check" ? { answer } : {}) }),
-      });
-      const d = await r.json();
-      if (!r.ok) { setErr(r.status === 429 ? "הגעתם למספר הבדיקות להיום. נמשיך מחר." : "משהו השתבש. נסו שוב בעוד רגע."); return; }
-      if (mode === "check") setRes(d as Check); else setModel(String(d.answer ?? ""));
-    } catch {
-      setErr("משהו השתבש. נסו שוב בעוד רגע.");
-    } finally {
-      setBusy("");
+        </>
+      );
+    } else {
+      body = (
+        <>
+          <p className="bg-note">בוחרים את השאלון שלכם, את הפרק ואת היצירה או הנושא. את היצירה מעלים מהספר שלכם, Gadit כותב עליה שאלות בסגנון של אותו פרק בבחינה, וכל תשובה נבדקת כמו בבגרות: ניקוד לכל רכיב, מה חסר, ורמז לפני תשובה לדוגמה.</p>
+          <div className="bg-grid">
+            {STREAMS.map((x) => (
+              <button key={x.id} type="button" className="bg-card" onClick={() => go({ s: x.id })}>
+                <div className="bg-card-t">{x.name}</div>
+                <div className="bg-card-s">{x.sub}</div>
+              </button>
+            ))}
+          </div>
+        </>
+      );
     }
   }
 
   return (
-    <div className="bg-part">
-      <div className="bg-ptext">
-        {part.label && <b>{part.label}. </b>}<QText text={part.text} wordLang="he" /> <span className="bg-pts">({part.points} נקודות)</span>
-      </div>
+    <ToolPage active="spell" width={820} title="הכנה לבגרות" sub="שאלות כמו בבחינה, על החומר שלכם">
+      <style>{CSS}</style>
+      <div className="bg" dir="rtl">{body}</div>
+    </ToolPage>
+  );
+}
+
+function ExamView({ exam, onTopic }: { exam: BagrutExam; onTopic: (chapter: string, w: string, title?: string) => void }) {
+  const [other, setOther] = useState<Record<string, string>>({});
+  return (
+    <>
+      <h2 className="bg-h">שאלון {exam.code}</h2>
+      <p className="bg-sub">{exam.name} · {hours(exam.minutes)}{exam.note ? `. ${exam.note}` : ""}</p>
+      {exam.chapters.map((c) => (
+        <section key={c.id} className="bg-ch">
+          <h3>{c.name}</h3>
+          <p className="bg-rule">{ruleOf(c)}</p>
+          {c.topics.length > 0 && (
+            <div className="bg-chips">
+              {c.topics.map((x) => (
+                <button key={x.id} type="button" className="bg-chip" onClick={() => onTopic(c.id, x.id)}>
+                  {x.title}{x.by ? <small> · {x.by}</small> : null}
+                </button>
+              ))}
+            </div>
+          )}
+          <form className="bg-other" onSubmit={(e) => { e.preventDefault(); const v = (other[c.id] ?? "").trim(); if (v.length >= 2) onTopic(c.id, "other", v); }}>
+            <input className="bg-in" dir="rtl" value={other[c.id] ?? ""} onChange={(e) => setOther((o) => ({ ...o, [c.id]: e.target.value }))} placeholder={c.topics.length ? "יצירה אחרת? כתבו את שמה" : "כתבו את שם היצירה שלמדתם"} aria-label={`יצירה אחרת בפרק ${c.name}`} />
+            <button type="submit" className="bg-ghost">המשך</button>
+          </form>
+        </section>
+      ))}
+    </>
+  );
+}
+
+const topicKeyOf = (exam: string, topic: BagrutTopic) => `${exam}:${topic.id === "other" ? "other:" + topic.title : topic.id}`;
+
+function TopicView({ exam, chapter, topic }: { exam: BagrutExam; chapter: BagrutChapter; topic: BagrutTopic }) {
+  const { user } = useAuth();
+  const href = useHref();
+  const tk = topicKeyOf(exam.id, topic);
+  const [text, setText] = useState("");
+  const [draft, setDraft] = useState("");
+  const [editing, setEditing] = useState(false);
+  const [busy, setBusy] = useState<"" | "ocr" | "q">("");
+  const [err, setErr] = useState("");
+  const [gen, setGen] = useState<{ id: string; round: number; questions: Question[] } | null>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const camRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    try {
+      const t = localStorage.getItem("gadit-bagrut-text:" + tk) ?? "";
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved text once
+      setText(t);
+      setEditing(!t);
+      const g = JSON.parse(localStorage.getItem("gadit-bagrut-gen:" + tk) ?? "null") as { id: string; round: number; questions: Question[]; text: string } | null;
+      if (g && g.text === t && Array.isArray(g.questions)) setGen({ id: g.id, round: g.round, questions: g.questions });
+    } catch { /* storage blocked */ }
+  }, [tk]);
+
+  const stanzas = useMemo(() => text.split(/\n\s*\n/).map((s) => s.split("\n").filter((l) => l.trim())), [text]);
+
+  async function readPhoto(f: File) {
+    if (!user) return;
+    setBusy("ocr"); setErr("");
+    try {
+      const fd = await ocrForm(f);
+      fd.append("kind", "poem");
+      const r = await fetch("/api/ocr", { method: "POST", headers: { Authorization: `Bearer ${await user.getIdToken()}` }, body: fd });
+      const j = (await r.json().catch(() => ({}))) as { text?: string };
+      const t = (j.text ?? "").trim();
+      if (!r.ok || t.length < 10) { setErr("לא הצלחנו לקרוא את התמונה. צלמו קרוב יותר, ישר מעל הדף ובאור טוב, או הדביקו את הטקסט."); return; }
+      setDraft((d) => (d.trim() ? d.trim() + "\n\n" : "") + t);
+      setEditing(true);
+    } catch {
+      setErr("משהו השתבש. נסו שוב.");
+    } finally { setBusy(""); }
+  }
+  function saveText() {
+    const t = draft.trim();
+    if (t.length < 20) { setErr("הטקסט קצר מדי. הדביקו או צלמו את היצירה כולה."); return; }
+    setText(t); setEditing(false); setErr(""); setGen(null);
+    try { localStorage.setItem("gadit-bagrut-text:" + tk, t); localStorage.removeItem("gadit-bagrut-gen:" + tk); } catch { /* storage blocked */ }
+  }
+  async function loadQuestions(round: number) {
+    if (!user || busy) return;
+    setBusy("q"); setErr("");
+    try {
+      const r = await fetch("/api/bagrut", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ action: "questions", exam: exam.id, chapter: chapter.id, topic: topic.id, title: topic.title, by: topic.by ?? "", text, round }),
+      });
+      const d = (await r.json().catch(() => ({}))) as { gen?: string; questions?: Question[] };
+      if (!r.ok || !d.gen || !d.questions?.length) { setErr(r.status === 429 ? "הגעתם למספר השאלות להיום. נמשיך מחר." : "לא הצלחנו לכתוב שאלות הפעם. נסו שוב."); return; }
+      const g = { id: d.gen, round, questions: d.questions };
+      setGen(g);
+      try { localStorage.setItem("gadit-bagrut-gen:" + tk, JSON.stringify({ ...g, text })); } catch { /* storage blocked */ }
+    } catch {
+      setErr("משהו השתבש. נסו שוב.");
+    } finally { setBusy(""); }
+  }
+
+  const readLink = `${href("/read")}#text=${encodeURIComponent(`${topic.title}${topic.by ? " / " + topic.by : ""}\n\n${text}`)}`;
+  return (
+    <>
+      <h2 className="bg-h">{topic.title}</h2>
+      <p className="bg-sub">{topic.by ? `${topic.by} · ` : ""}{chapter.name} · {ruleOf(chapter)}</p>
+
+      {editing || !text ? (
+        <div className="bg-box">
+          <b>העלו את היצירה מהספר שלכם</b>
+          <p className="bg-small" style={{ margin: "4px 0 0" }}>צלמו את העמוד, או הדביקו את הטקסט. אם יש ניקוד בספר, הוא נשמר. אפשר לצלם כמה עמודים, אחד אחרי השני.</p>
+          <div className="bg-acts">
+            <button type="button" className="bg-go" disabled={!!busy} onClick={() => camRef.current?.click()}>{busy === "ocr" ? <WaitText text="קוראים את העמוד" live /> : "צלמו עמוד"}</button>
+            <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => fileRef.current?.click()}>העלו תמונה</button>
+            <input ref={camRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void readPhoto(f); }} />
+            <input ref={fileRef} type="file" accept="image/*,application/pdf" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void readPhoto(f); }} />
+          </div>
+          <textarea className="bg-ta" dir="rtl" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="או הדביקו כאן את היצירה. בדקו שהכול נכון לפני השמירה." aria-label="טקסט היצירה" />
+          <div className="bg-acts">
+            <button type="button" className="bg-go" onClick={saveText}>שמירה</button>
+            {text && <button type="button" className="bg-ghost" onClick={() => { setEditing(false); setDraft(""); setErr(""); }}>ביטול</button>}
+          </div>
+          {err && <p className="bg-err">{err}</p>}
+        </div>
+      ) : (
+        <>
+          <div className="bg-box bg-poem">
+            {stanzas.map((lines, i) => (
+              <div key={i} className="bg-stanza">{lines.map((l, j) => <div key={j}><QText text={l} context={lines.join(" ")} wordLang="he" /></div>)}</div>
+            ))}
+          </div>
+          <div className="bg-acts">
+            <a className="bg-ghost" href={readLink}>{"פתיחה ב\"כל מילה\""}</a>
+            <button type="button" className="bg-ghost" onClick={() => { setDraft(text); setEditing(true); }}>החלפת הטקסט</button>
+          </div>
+
+          <h3 className="bg-h2">שאלות כמו בבגרות</h3>
+          {!gen ? (
+            <>
+              <p className="bg-small">Gadit כותב שאלות חדשות על היצירה, בסגנון ובניקוד של הפרק הזה בשאלון {exam.code}.</p>
+              <button type="button" className="bg-go" disabled={!!busy} onClick={() => void loadQuestions(0)}>{busy === "q" ? <WaitText text="כותבים שאלות" live /> : "לשאלות"}</button>
+            </>
+          ) : (
+            <>
+              {gen.questions.map((q, i) => <QuestionCard key={gen.id + q.id} gen={gen.id} n={i + 1} q={q} />)}
+              {gen.round < 5 && (
+                <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => void loadQuestions(gen.round + 1)}>{busy === "q" ? <WaitText text="כותבים שאלות" live /> : "שאלות אחרות על היצירה"}</button>
+              )}
+            </>
+          )}
+          {err && <p className="bg-err">{err}</p>}
+        </>
+      )}
+    </>
+  );
+}
+
+function TermChips({ ids }: { ids: string[] }) {
+  const [on, setOn] = useState("");
+  if (!ids.length) return null;
+  const t = on ? BAGRUT_TERMS[on] : null;
+  return (
+    <>
       <div className="bg-chips" style={{ marginTop: 8 }}>
-        {part.terms.map((id) => (
-          <button key={id} type="button" className={"bg-chip" + (term === id ? " on" : "")} onClick={() => setTerm(term === id ? "" : id)}>
-            {BAGRUT_TERMS[id]?.name ?? id}
-          </button>
+        {ids.map((id) => BAGRUT_TERMS[id] && (
+          <button key={id} type="button" className={"bg-chip" + (on === id ? " on" : "")} onClick={() => setOn(on === id ? "" : id)}>{BAGRUT_TERMS[id].name}</button>
         ))}
       </div>
-      {term && BAGRUT_TERMS[term] && <TermBox id={term} />}
-      <textarea className="bg-ta" dir="rtl" value={answer} onChange={(e) => save(e.target.value)} placeholder="כתבו כאן את התשובה. ציטוט מהשיר שמים במירכאות, ואחריו הסבר." aria-label={`תשובה לסעיף ${part.label || ""}`} />
-      <div className="bg-acts" style={{ marginTop: 10, marginBottom: 0 }}>
-        <button type="button" className="bg-go" disabled={!!busy} onClick={() => void call("check")}>
-          {busy === "check" ? <WaitText text="בודקים" live /> : "בדיקה כמו בבגרות"}
-        </button>
-        {res && !model && (
-          <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => void call("model")}>
-            {busy === "model" ? <WaitText text="כותבים" live /> : "תשובה לדוגמה"}
-          </button>
+      {t && <div className="bg-term"><b>{t.name}:</b> {t.simple}{t.example && <div style={{ marginTop: 4, opacity: 0.85 }}>לדוגמה: {t.example}</div>}</div>}
+    </>
+  );
+}
+
+function QuestionCard({ gen, n, q }: { gen: string; n: number; q: Question }) {
+  const total = q.parts.reduce((a, p) => a + p.points, 0);
+  return (
+    <div className="bg-q">
+      <div className="bg-qh">שאלה {n} <span className="bg-pts">({total} נקודות)</span></div>
+      {q.parts.map((p) => <PartBox key={p.id} gen={gen} q={q} part={p} />)}
+    </div>
+  );
+}
+
+function PartBox({ gen, q, part }: { gen: string; q: Question; part: Part }) {
+  const { user } = useAuth();
+  const key = `gadit-bagrut-ans:${gen}:${q.id}:${part.id}`;
+  const [answer, setAnswer] = useState("");
+  const [checks, setChecks] = useState(0);
+  const [busy, setBusy] = useState<"" | "check" | "model">("");
+  const [res, setRes] = useState<Checked | null>(null);
+  const [model, setModel] = useState("");
+  const [err, setErr] = useState("");
+  useEffect(() => {
+    try {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved draft once
+      setAnswer(localStorage.getItem(key) ?? "");
+      setChecks(Number(localStorage.getItem(key + ":n")) || 0);
+    } catch { /* storage blocked */ }
+  }, [key]);
+  const save = (v: string) => { setAnswer(v); try { localStorage.setItem(key, v); } catch { /* storage blocked */ } };
+
+  async function call(action: "check" | "model") {
+    if (!user || busy) return;
+    if (action === "check" && answer.trim().length < 15) { setErr("כתבו תשובה של כמה משפטים, ואז בודקים."); return; }
+    setBusy(action); setErr("");
+    try {
+      const r = await fetch("/api/bagrut", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
+        body: JSON.stringify({ action, gen, q: q.id, part: part.id, ...(action === "check" ? { answer } : {}) }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) { setErr(r.status === 429 ? "הגעתם למספר הבדיקות להיום. נמשיך מחר." : "משהו השתבש. נסו שוב בעוד רגע."); return; }
+      if (action === "check") {
+        setRes(d as Checked);
+        const n = checks + 1; setChecks(n);
+        try { localStorage.setItem(key + ":n", String(n)); } catch { /* storage blocked */ }
+      } else setModel(String((d as { answer?: string }).answer ?? ""));
+    } catch {
+      setErr("משהו השתבש. נסו שוב בעוד רגע.");
+    } finally { setBusy(""); }
+  }
+
+  const icon = { full: "✓", partial: "½", missing: "✗" } as const;
+  return (
+    <div className="bg-part">
+      <div className="bg-ptext">{part.label && <b>{part.label}. </b>}<QText text={part.text} wordLang="he" /> <span className="bg-pts">({part.points} נקודות)</span></div>
+      <TermChips ids={part.terms} />
+      <textarea className="bg-ta" dir="rtl" value={answer} onChange={(e) => save(e.target.value)} placeholder="כתבו כאן את התשובה. ציטוט מהיצירה שמים במירכאות, ואחריו הסבר." aria-label={`תשובה לסעיף ${part.label}`} />
+      <div className="bg-acts">
+        <button type="button" className="bg-go" disabled={!!busy} onClick={() => void call("check")}>{busy === "check" ? <WaitText text="בודקים" live /> : checks ? "בדיקה נוספת" : "בדיקה כמו בבגרות"}</button>
+        {checks >= 2 && !model && (
+          <button type="button" className="bg-ghost" disabled={!!busy} onClick={() => void call("model")}>{busy === "model" ? <WaitText text="כותבים" live /> : "תשובה לדוגמה"}</button>
         )}
       </div>
       {err && <p className="bg-err">{err}</p>}
       {res && (
         <div className="bg-res" aria-live="polite">
-          <div className="bg-score">{res.score} מתוך {res.max} נקודות</div>
+          <div className="bg-score">{res.low !== res.high ? `בערך ${res.score} מתוך ${res.max} נקודות` : `${res.score} מתוך ${res.max} נקודות`}</div>
           <div className="bg-bar"><i style={{ width: `${res.max ? (res.score / res.max) * 100 : 0}%` }} /></div>
-          {res.good.length > 0 && (<><h4>מה טוב</h4><ul>{res.good.map((g, i) => <li key={i}>{g}</li>)}</ul></>)}
-          {res.missing.length > 0 && (<><h4>מה חסר לניקוד מלא</h4><ul>{res.missing.map((g, i) => <li key={i}>{g}</li>)}</ul></>)}
-          {res.tip && <p style={{ margin: "8px 0 0", fontWeight: 700 }}>{res.tip}</p>}
+          {res.low !== res.high && <p className="bg-small" style={{ margin: "0 0 6px" }}>הבדיקה לא בטוחה בתשובה הזו: בין {res.low} ל-{res.high} נקודות.</p>}
+          {res.components.map((c, i) => (
+            <div key={i} className="bg-comp">
+              <span className={"bg-ic " + c.level} aria-hidden>{icon[c.level]}</span>
+              <b>{c.name}</b>
+              <span className="bg-pts">{c.got} מתוך {c.points}</span>
+              {c.evidence && <div className="bg-ev">כתבתם: &quot;{c.evidence}&quot;</div>}
+              {c.fix && <div className="bg-fix">{c.fix}</div>}
+            </div>
+          ))}
+          {res.quotes.missing.length > 0 && <p className="bg-err">{res.quotes.missing.length === 1 ? "הציטוט" : "הציטוטים"} {res.quotes.missing.map((x) => `"${x}"`).join(", ")} לא {res.quotes.missing.length === 1 ? "נמצא" : "נמצאו"} ביצירה. בדקו שהעתקתם מילה במילה.</p>}
+          {res.hint && <p className="bg-hint">רמז: {res.hint}</p>}
+          {checks < 2 && res.score < res.max && <p className="bg-small">תקנו לפי מה שחסר ובדקו שוב. אחרי הבדיקה השנייה אפשר לראות תשובה לדוגמה.</p>}
         </div>
       )}
       {model && <div className="bg-model"><b>תשובה לדוגמה</b>{"\n"}{model}</div>}
