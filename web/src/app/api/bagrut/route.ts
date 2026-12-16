@@ -136,7 +136,7 @@ export async function POST(req: NextRequest) {
       const text = String(b.text ?? "").trim().slice(0, 15000);
       if (!title || (chapter.textFrom === "student" && text.length < 20)) return NextResponse.json({ error: "need_text" }, { status: 400 });
       const round = Math.max(0, Math.min(5, Math.round(Number(b.round) || 0)));
-      const gen = crypto.createHash("sha256").update(["g5", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
+      const gen = crypto.createHash("sha256").update(["g6", exam.id, chapter.id, title, flat(text), round].join("|")).digest("hex").slice(0, 32);
       const ref = db.collection("bagrutGen").doc(gen);
       const hit = (await ref.get()).data();
       if (hit?.questions) return NextResponse.json({ gen, questions: hit.questions });
@@ -170,9 +170,18 @@ export async function POST(req: NextRequest) {
         "a different part of the topic: a process, a cause and its result, or a detailed example",
         "a broader or harder aspect: a comparison, a tension between two ideas or positions, or applying the topic to a new case",
       ];
+      // Outside literature the three would drift to the same case: each one gets its own share of
+      // the chapter's topics (when the student took the whole chapter) or of the chapter's focus list,
+      // and in civics its own setting.
+      const pool = lit ? [] : (String(b.topic) === "all" && chapter.topics.length >= 2
+        ? chapter.topics.map((x) => x.title)
+        : chapter.focus.replace(/^[^:]*:/, "").split(/[,;.]/).map((x) => x.trim()).filter((x) => x.length > 2));
+      const SETTINGS = ["a school, a youth movement or a sports club", "a national body: the Knesset, the government, a court or a ministry", "a local authority, a workplace, a hospital or the media"];
       const outs = await Promise.allSettled(ANGLES.map((a, i) => {
         const split = chapter.splits[(i + round) % chapter.splits.length];
-        return ask(system.replace("ANGLE", `It tests ${a}. Split it exactly as ${split.map(num).join("+")} points.`), user, text || chapter.textFrom === "student" ? 1600 : 2400, "bagrut_questions", 0.6);
+        const share = pool.filter((_, k) => k % 3 === (i + round) % 3);
+        const extra = (share.length ? ` Build it around: ${share.join(", ")}.` : "") + (exam.subject === "civics" ? ` Any case or event happens in ${SETTINGS[(i + round) % 3]}.` : "");
+        return ask(system.replace("ANGLE", `It tests ${a}.${extra} Split it exactly as ${split.map(num).join("+")} points.`), user, text || chapter.textFrom === "student" ? 1600 : 2400, "bagrut_questions", 0.6);
       }));
       const raw = outs.flatMap((o) => (o.status === "fulfilled" && Array.isArray(o.value?.questions) ? o.value.questions.slice(0, 1) : []));
       const questions = cleanQuestions(raw, chapter.perQuestion, chapter.splits);
