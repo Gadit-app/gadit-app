@@ -159,7 +159,7 @@ export async function POST(req: NextRequest) {
       const up = await uprightImage(buf);
       if (up) { buf = up.buf; imgType = up.type; rot = up.deg; asTaken = up.base; }
     }
-    const read = async (buf: Buffer, imgType: string): Promise<{ text: string; legible: Legible; unsure: number } | null> => {
+    const read = async (buf: Buffer, imgType: string, temperature = 0): Promise<{ text: string; legible: Legible; unsure: number } | null> => {
       const b64 = buf.toString("base64");
 
       // Images -> image_url part; PDFs -> file part (OpenAI reads the PDF itself).
@@ -196,7 +196,7 @@ export async function POST(req: NextRequest) {
         },
         body: JSON.stringify({
           model: TEXT_MODEL,
-          temperature: 0,
+          temperature,
           // One call returns the text AND how legible the photo was.
           response_format: { type: "json_object" },
           messages: [
@@ -245,6 +245,21 @@ export async function POST(req: NextRequest) {
       const again = await read(asTaken, "image/jpeg");
       const rank = (r: typeof out) => (!r ? -1 : r.legible === "good" ? 2 : r.legible === "poor" ? 1 : 0);
       if (rank(again) > rank(out)) { out = again; rot = 0; }
+    }
+    // An invented reading (Chemda 2026-12-16: a child's cursive list came back
+    // as nine made-up words, "good"): a short text is read once more with some
+    // freedom; a real reading comes back the same, an invented one does not, and
+    // then nothing is returned instead of words that are not on the page.
+    if (out?.text && !isPdf) {
+      const toks = (t: string) => new Set((t.replace(/[\u0591-\u05C7]/g, "").match(/\p{L}+/gu) ?? []).map((w) => w.toLowerCase()));
+      const a = toks(out.text);
+      if (a.size && a.size <= 80) {
+        const again = await read(buf, imgType, 0.9);
+        const b = again ? toks(again.text) : new Set<string>();
+        let shared = 0;
+        for (const w of a) if (b.has(w)) shared++;
+        if (shared / Math.max(a.size, b.size, 1) < 0.5) out = { text: "", legible: "unreadable", unsure: 0 };
+      }
     }
     if (!out) return NextResponse.json({ error: "ocr_failed" }, { status: 502 });
     const { text, legible, unsure } = out;
