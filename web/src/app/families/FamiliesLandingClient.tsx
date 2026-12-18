@@ -9,6 +9,7 @@ import { INDIVIDUAL_DISPLAY, INDIVIDUAL_MONTHLY } from "@/lib/individual-prices"
 import { planCopy } from "@/lib/plan-copy";
 import { REAL_COPY, REAL_CSS, PhoneShot, PhoneNotes, DeviceShot, LaptopShot, LaptopVideo, TabletShot, DESK_SHOT_LANGS, Lines, type RealTool } from "./RealScreens";
 import { SubjectsScreenMock, SubjectsLines, subjectsBandCopy } from "./SubjectsShowcase";
+import { READER_TOOLS_OPEN, ReaderToolsShowcase } from "./ReaderToolsShowcase";
 import { subjectsBandLangFor } from "@/lib/subjects-langs";
 import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -1946,6 +1947,15 @@ function FamiliesLanding({ withNav = false, classic = false, i18n }: { withNav?:
         {/* Reading on its own, after the games (Gadi 2026-10-19): two "photograph"
             sections in a row read as the same thing. */}
         {real && real.tools.filter((t) => t.afterGames).map((f, i) => toolSection(f, i + 1))}
+
+        {/* The whole text (Gadi 2026-12-18): right after reading on its own, the
+            Reader's three buttons on their real screens. Hebrew only, hidden
+            until Gadi approves it; ?tools=1 shows it for a look first. */}
+        {he && real && (READER_TOOLS_OPEN || params?.get("tools") === "1") && (
+          <section className="fam-band fam-band-cream" aria-label="כל הטקסט, ברור מהשורה הראשונה">
+            <ReaderToolsShowcase page="families" />
+          </section>
+        )}
 
         {/* 5 · The parent dashboard (Gadi 2026-07-18): the moat. A mockup
              of the real /family progress view so a parent sees they are

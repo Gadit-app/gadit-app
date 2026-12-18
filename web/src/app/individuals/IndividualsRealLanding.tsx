@@ -16,6 +16,8 @@ import type { IndCopy } from "./i18n/types";
 import HE from "./i18n/he";
 import { SubjectsScreenMock, SubjectsLines, subjectsBandCopy } from "../families/SubjectsShowcase";
 import { subjectsBandLangFor } from "@/lib/subjects-langs";
+import { Suspense } from "react";
+import { ReaderToolsGate, ReaderToolsShowcase } from "../families/ReaderToolsShowcase";
 
 /**
  * The Hebrew Individuals landing (Gadi 2026-10-06), built like the Families
@@ -179,6 +181,19 @@ export function IndividualsRealLanding({ copy = HE, lang = "he" }: { copy?: IndC
             </div>
           </div>
         </section>
+
+        {/* The whole text (Gadi 2026-12-18): right after the photo of a page, the
+            Reader's three buttons on their real screens. Hebrew only, hidden
+            until Gadi approves it; ?tools=1 shows it for a look first. */}
+        {lang === "he" && (
+          <Suspense fallback={null}>
+            <ReaderToolsGate>
+              <section className="ind-band ind-white" aria-label="כל הטקסט, ברור מהשורה הראשונה">
+                <ReaderToolsShowcase page="individuals" />
+              </section>
+            </ReaderToolsGate>
+          </Suspense>
+        )}
 
         {/* Subjects (Gadi 2026-10-26): after the photo of a page, the other
             school tool; only where the feature exists (he, en, de, ar). Its own
