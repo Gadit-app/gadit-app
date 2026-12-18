@@ -30,6 +30,30 @@ let pendingReason = "";
 let storedAtStart: "yes" | "no" | "no-db" | "unknown" = "unknown";
 let prev: { uid: string; providers: string; exp: number } | null = null;
 let firstEvent = true;
+// Persistent storage (2026-12-18, Gat and Ziv on Samsung Internet): the black box showed their
+// stored session gone with the whole IndexedDB ("no-db") while localStorage stayed, which is
+// the browser evicting site storage when the phone runs low on space. Storage marked
+// persistent is not evicted that way, so once someone is signed in we ask for it. Chromium
+// and Safari decide silently (no prompt); Firefox would show a prompt, so it is skipped.
+// "keep" rides on the session mark, so a later lost-at-load note says whether it was granted.
+let keep = "";
+let keepAsked = false;
+function askToKeepStorage() {
+  if (keepAsked) return;
+  keepAsked = true;
+  try {
+    const st = typeof navigator !== "undefined" ? navigator.storage : undefined;
+    if (!st || typeof st.persist !== "function" || /firefox|fxios/i.test(navigator.userAgent)) { keep = "na"; return; }
+    st.persisted()
+      .then((already) => (already ? "yes" : st.persist().then((g) => (g ? "granted" : "denied"))))
+      .then((v) => {
+        keep = v;
+        const m = readMark();
+        if (m?.uid) safe(() => localStorage.setItem(MARK, JSON.stringify({ ...m, keep })), undefined);
+      })
+      .catch(() => { keep = "error"; });
+  } catch { keep = "error"; }
+}
 
 function safe<T>(f: () => T, fallback: T): T {
   try { return f(); } catch { return fallback; }
@@ -65,10 +89,10 @@ export function noteSignOutReason(reason: string) {
   if (reason === "user") safe(() => localStorage.setItem(BY_USER, String(Date.now())), undefined);
 }
 
-function readMark(): { uid?: string; at?: number } | null {
+function readMark(): { uid?: string; at?: number; keep?: string } | null {
   return safe(() => {
     const raw = localStorage.getItem(MARK);
-    return raw ? (JSON.parse(raw) as { uid?: string; at?: number }) : null;
+    return raw ? (JSON.parse(raw) as { uid?: string; at?: number; keep?: string }) : null;
   }, null);
 }
 
@@ -190,7 +214,8 @@ export function blackboxOnAuth(u: User | null) {
       const mine = { uid: u.uid, providers: u.providerData.map((p) => p.providerId).join("+") || "custom", exp: 0 };
       prev = mine;
       u.getIdTokenResult().then((r) => { mine.exp = Date.parse(r.expirationTime) || 0; }, () => {});
-      safe(() => localStorage.setItem(MARK, JSON.stringify({ uid: u.uid, at: Date.now() })), undefined);
+      safe(() => localStorage.setItem(MARK, JSON.stringify({ uid: u.uid, at: Date.now(), ...(keep ? { keep } : {}) })), undefined);
+      askToKeepStorage();
       return;
     }
     const byUser = pressedRecently();
@@ -198,6 +223,7 @@ export function blackboxOnAuth(u: User | null) {
       if (!byUser) {
         send("lost", prev.uid, {
           providers: prev.providers,
+          keep,
           tokenLeftMin: prev.exp ? Math.round((prev.exp - Date.now()) / 60_000) : null,
         });
       }
@@ -206,7 +232,7 @@ export function blackboxOnAuth(u: User | null) {
     } else if (first) {
       const m = readMark();
       if (m?.uid && !byUser) {
-        send("lost-at-load", String(m.uid), { lastSeenMinAgo: m.at ? Math.round((Date.now() - Number(m.at)) / 60_000) : null });
+        send("lost-at-load", String(m.uid), { lastSeenMinAgo: m.at ? Math.round((Date.now() - Number(m.at)) / 60_000) : null, keep: typeof m.keep === "string" ? m.keep : "" });
       }
       safe(() => localStorage.removeItem(MARK), undefined);
     }

@@ -45,6 +45,7 @@ export async function POST(req: NextRequest) {
       signOutAgoMs: num(b.signOutAgoMs),
       fails,
       storedAtStart: cut(b.storedAtStart, 10),
+      keep: cut(b.keep, 10),
       host: cut(b.host, 40),
       path: cut(b.path, 160),
       inFrame: b.inFrame === true,
