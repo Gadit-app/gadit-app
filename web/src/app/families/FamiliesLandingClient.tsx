@@ -58,7 +58,7 @@ const ANGLES: Angle[] = ["vocab", "relief", "anxiety", "safe"];
 /** Tom's video for parents under the hero (Hebrew, 2026-12-16): off until Gadi
  *  approves it; ?video=1 shows it before that. Bump FAM_VIDEO_V with a new file. */
 const FAM_VIDEO_OPEN = false;
-const FAM_VIDEO_V = 2;
+const FAM_VIDEO_V = 3;
 
 /* ────────────────────────── copy ────────────────────────── */
 
