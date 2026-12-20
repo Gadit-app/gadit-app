@@ -4,6 +4,7 @@ import type { Firestore, DocumentData } from "firebase-admin/firestore";
 import { subHasCard } from "@/lib/admin-revenue";
 import { isInternalEmail } from "@/lib/internal-accounts";
 import { isShabbatIL } from "@/lib/shabbat";
+import { isDisposableEmail } from "@/lib/email/disposable";
 import { renderRecoveryMail, recoveryKeyFor, recoveryPlanOf, type RecoveryKey, type RecoveryPlan, type RecoveryStep } from "@/lib/email-drip/checkout-recovery-content";
 import { getEffectiveContent, hasLang } from "@/lib/email-drip/email-templates-store";
 import type { EmailContent } from "@/lib/email-drip/render";
@@ -181,7 +182,9 @@ export function classify(
     else if (d.plan === "clear" || d.plan === "deep") exclusion = "paid_plan";
     else if (internal) exclusion = "internal";
     else if (!email) exclusion = "no_email";
-    else if (d.emailSuppressed === true) exclusion = "suppressed";
+    // By the address too, not only the user doc's flag: the trial in Stripe
+    // outlives a deleted account, and its metadata still holds the address.
+    else if (d.emailSuppressed === true || isDisposableEmail(email)) exclusion = "suppressed";
     else if (d.dripUnsubscribed === true) exclusion = "unsubscribed";
 
     const ledger = ledgers.get(s.id) ?? null;

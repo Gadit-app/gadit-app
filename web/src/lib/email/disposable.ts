@@ -16,6 +16,8 @@
  * deliverability from the throwaway-domain class.
  */
 
+import { isReservedEmail } from "@/lib/signup-guard";
+
 // Lower-cased bare domains. Kept deliberately tight — only unambiguous
 // disposable providers, so we never suppress a real user's mail.
 const DISPOSABLE_DOMAINS = new Set<string>([
@@ -64,9 +66,11 @@ const DISPOSABLE_DOMAINS = new Set<string>([
   "wegwerfmail.de",
 ]);
 
-/** Does this email use a known disposable / throwaway domain? */
+/** Does this email use a known disposable / throwaway domain, or a reserved
+ *  one (example.com, .test) where no mailbox can exist? */
 export function isDisposableEmail(email: string | null | undefined): boolean {
   if (!email) return false;
+  if (isReservedEmail(email)) return true;
   const at = email.lastIndexOf("@");
   if (at < 0) return false;
   const domain = email.slice(at + 1).trim().toLowerCase();

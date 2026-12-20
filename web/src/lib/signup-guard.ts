@@ -20,10 +20,28 @@ const BLOCKED_DOMAINS = new Set<string>([
   "moakt.com", "spam4.me", "byom.de", "discard.email", "mailcatch.com",
 ]);
 
-/** True if the email's domain is a blocked throwaway / relay provider. */
+// Reserved for documentation and testing (RFC 2606 / 6761): nobody can own a
+// mailbox there, so a signup with one is always a script (Gadi 2026-12-20:
+// gateway.walk.gadit20261220@example.com went from landing page to checkout
+// in 22 seconds).
+const RESERVED_DOMAINS = ["example.com", "example.net", "example.org"];
+const RESERVED_TLDS = ["example", "test", "invalid", "localhost"];
+
+/** True if the address is on a domain where no mailbox can exist. */
+export function isReservedEmail(email: string | null | undefined): boolean {
+  if (!email) return false;
+  const at = email.lastIndexOf("@");
+  if (at < 0) return false;
+  const domain = email.slice(at + 1).trim().toLowerCase().replace(/\.$/, "");
+  if (RESERVED_DOMAINS.some((d) => domain === d || domain.endsWith("." + d))) return true;
+  return RESERVED_TLDS.some((t) => domain === t || domain.endsWith("." + t));
+}
+
+/** True if the email's domain is a blocked throwaway / relay provider, or a
+ *  reserved one that cannot receive mail. */
 export function isBlockedSignupEmail(email: string): boolean {
   const at = email.lastIndexOf("@");
   if (at < 0) return false;
   const domain = email.slice(at + 1).trim().toLowerCase();
-  return BLOCKED_DOMAINS.has(domain);
+  return BLOCKED_DOMAINS.has(domain) || isReservedEmail(email);
 }
