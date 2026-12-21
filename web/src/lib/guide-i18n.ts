@@ -113,7 +113,7 @@ const G: Dict = {
   "ui.kidsMode": { en: "Kids", he: "ילדים" },
 
   // ── frame labels: home and word page (HomeClient, WordClient, result.tsx) ──
-  "ui.tagline": { en: "Understand words to the end", he: "להבין כל מילה עד הסוף" },
+  "ui.tagline": { en: "Understand every word, all the way", he: "להבין כל מילה עד הסוף" },
   "ui.searchPlaceholder": { en: "Type a word", he: "הקלידו מילה" },
   "ui.sentencePh": { en: "(Optional) Type the sentence where the word appears to get one precise definition", he: "(אופציונלי) הקלידו את המשפט שבו מופיעה המילה כדי לקבל הגדרה אחת מדויקת" },
   "ui.definitions": { en: "Definitions", he: "הגדרות" },

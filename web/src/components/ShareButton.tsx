@@ -155,7 +155,7 @@ export const APP_SHARE_COPY: Record<
     copiedLabel: "הקישור הועתק",
   },
   en: {
-    title: "Gadit, Understand words to the end",
+    title: "Gadit, understand every word, all the way",
     text: "A new tool that helps you really understand every word. All the definitions, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try:",
     shareLabel: "Share Gadit",
     copiedLabel: "Link copied",

@@ -58,7 +58,7 @@ const META: Record<Lang, { title: string; description: string; locale: string }>
     locale: "he_IL",
   },
   en: {
-    title: "Gadit, Understand words to the end",
+    title: "Gadit, understand every word, all the way",
     description:
       "A new tool that helps you really understand every word. All the definitions, examples, idioms, and where the word comes from. Free to start, very low-cost upgrade. Worth a try.",
     locale: "en_US",
