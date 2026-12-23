@@ -290,5 +290,12 @@
 
 <footer><b>Gadit</b> · gadit.app · Every student understands the lesson.</footer>
 
+<script>
+/* Partner attribution, as in the families deck: ?ref=CODE sets the referral cookie. */
+(function(){try{var u=new URL(location.href),ref=u.searchParams.get("ref");
+  if(ref&&!sessionStorage.getItem("gd_ref_sent")){sessionStorage.setItem("gd_ref_sent","1");
+    fetch("/api/partner/click",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:ref})}).catch(function(){});}
+}catch(e){}})();
+</script>
 </body>
 </html>

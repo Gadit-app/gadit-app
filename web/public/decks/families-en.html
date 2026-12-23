@@ -400,7 +400,7 @@
       <div class="safeitem"><div class="ic">👨‍👩‍👧</div><div><h3>Full parent control</h3><p>The parent manages the profiles and sees everything. You can also invite a teacher or coach, with access you open and close.</p></div></div>
       <div class="safeitem"><div class="ic">🛡️</div><div><h3>Your child's data</h3><p>We keep only the name, the age and the words they looked up. We don't sell or share information about children, and you can delete everything at any time.</p></div></div>
       <div class="safeitem"><div class="ic">🌍</div><div><h3>Explanations in more than 40 languages</h3><p>A word in any language gets a simple explanation in your child's own language. And the explanation can also come in the language you speak at home.</p></div></div>
-      <div class="safeitem"><div class="ic">📱</div><div><h3>On every device</h3><p>On phone, tablet and computer, in any browser. On Android there's also an app on Google Play.</p></div></div>
+      <div class="safeitem"><div class="ic">📱</div><div><h3>On every device</h3><p>On phone, tablet and computer, in any browser. There's also an app on Google Play and on the App Store.</p></div></div>
     </div>
   </div>
 </section>
@@ -479,8 +479,8 @@
         </ul>
       </div>
       <div class="price">
-        <div class="p">$5.99 <small>a month</small></div>
-        <div class="yr">or <b>$59 a year</b>, and save $12.88</div>
+        <div class="p"><span id="pm">$5.99</span> <small>a month</small></div>
+        <div class="yr">or <b><span id="py">$59</span> a year</b>, and save <span id="ps">$12.88</span></div>
         <div style="font-size:15px;color:#fff;font-weight:600">Less than one private lesson a month, for all the children at home</div>
         <ul>
           <li>14-day free trial</li>
@@ -509,5 +509,22 @@
 
 <footer><b>Gadit</b> · gadit.app · Understand every word, all the way through</footer>
 
+<script>
+/* Local price (same source as the pricing page and checkout) and partner
+   attribution: a deck opened as /decks/families-en.html?ref=CODE records the
+   click and sets the 60-day referral cookie, like gadit.app/?ref=CODE. */
+(function(){
+  try{fetch("/api/pricing").then(function(r){return r.json()}).then(function(p){
+    if(!p||!p.familyMonthly)return;
+    document.getElementById("pm").textContent=p.familyMonthly;
+    document.getElementById("py").textContent=p.familyYearly;
+    document.getElementById("ps").textContent=p.familySave;
+  }).catch(function(){});}catch(e){}
+  try{var u=new URL(location.href),ref=u.searchParams.get("ref");
+    if(ref&&!sessionStorage.getItem("gd_ref_sent")){sessionStorage.setItem("gd_ref_sent","1");
+      fetch("/api/partner/click",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:ref})}).catch(function(){});}
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
