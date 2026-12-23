@@ -179,6 +179,10 @@ export const COUNTRY_CURRENCY: Record<string, string> = {
   GB: "gbp",
   IL: "ils",
   ZA: "zar",
+  // Gadi 2026-12-23 (opening Eswatini with a local partner): the Common Monetary
+  // Area currencies are pegged 1:1 to the rand and the rand is legal tender
+  // there, so Eswatini, Lesotho and Namibia pay the South African rand prices.
+  SZ: "zar", LS: "zar", NA: "zar",
   BR: "brl", IN: "inr", PH: "php", MX: "mxn", ID: "idr", TR: "try",
   CA: "cad", AU: "aud", JP: "jpy", CH: "chf", LI: "chf", PL: "pln", SE: "sek",
   AE: "aed", SA: "sar", RO: "ron", UA: "uah",
