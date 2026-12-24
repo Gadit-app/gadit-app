@@ -1,0 +1,413 @@
+{
+ "g12": [
+  {
+   "t": "Muḓini Wasu",
+   "e": "🏠",
+   "s": [
+    "Mpho o vuwa muḓini matsheloni.",
+    "A kuvhanganya malugana awe.",
+    "Nga murahu a thusa mme.",
+    "Madekwana vhaḽa vhothe nga mbilu mbilu."
+   ]
+  },
+  {
+   "t": "Tshikolo Tsha Namusi",
+   "e": "🎒",
+   "s": [
+    "Rendani o swika tshikoloni nga matsheloni.",
+    "Mudededzi a ṅwala ipfi saboni.",
+    "Vhana vhaḽa vha lingedza u ṅwala.",
+    "Magumoni Rendani a vhea bugu."
+   ]
+  },
+  {
+   "t": "Khonani Dza Vhavhili",
+   "e": "🧒",
+   "s": [
+    "Lufuno na Sindi vha tamba tshitumba.",
+    "Zwenezwo vha wana bola ya kale.",
+    "Vha tambisa mbilu dzo takalaho.",
+    "Musi ḓuvha ḽi kovhela vha humela."
+   ]
+  },
+  {
+   "t": "Mbwa Ya Ndaa",
+   "e": "🐶",
+   "s": [
+    "Ndaa u dzula na mbwa yawe.",
+    "Matsheloni a i nea maḓi.",
+    "Nga murahu mbwa ya tamba.",
+    "Madekwana i eḓela tsini hawe."
+   ]
+  },
+  {
+   "t": "Kholomo Dza Vho",
+   "e": "🐄",
+   "s": [
+    "Vho Gugu vha na kholomo mbili.",
+    "Matsheloni Tshilidzi a dzi bvisa.",
+    "Dzaḽa hatsi tsini na tshiṱanga.",
+    "Nga madekwana dzi humela hayani."
+   ]
+  },
+  {
+   "t": "Tshedza Tsha Mvula",
+   "e": "🌧️",
+   "s": [
+    "Ndivhuwo o ima nnḓa ha muṱi.",
+    "Mapapa a fhufha musi muya wa foka.",
+    "Nga murahu marotha a mvula a wa.",
+    "Ndivhuwo a dzhena ngomu nga u tavhanya."
+   ]
+  },
+  {
+   "t": "Ngadeni Ha Makhulu",
+   "e": "🥬",
+   "s": [
+    "Vho makhulu vha rima ngadeni.",
+    "Naledzani a shela maḓi kha miroho.",
+    "Nga murahu ṱhodzi dza aluwa zwavhuḓi.",
+    "Magumoni vha kuvhanganya mutshovho."
+   ]
+  },
+  {
+   "t": "Vhuswa Ha Mme",
+   "e": "🍲",
+   "s": [
+    "Mme Vhoṱhe vha lugisa vhuswa.",
+    "A dzhenisa mapfura na muno.",
+    "Zwenezwo vhuswa ha thoma u vhila.",
+    "Vhana vhaḽa nga dakalo."
+   ]
+  },
+  {
+   "t": "Mutambo Wa Bola",
+   "e": "⚽",
+   "s": [
+    "Pfariso o ya tsimuni ya bola.",
+    "Murangaphanḓa a lidza mulinga.",
+    "Vhana vha gidima vha tevhela bola.",
+    "Magumoni Pfariso a wana golo."
+   ]
+  },
+  {
+   "t": "Murahu Ha Nḓu",
+   "e": "🎲",
+   "s": [
+    "Takalani na Aluwani vha dzula hayani.",
+    "Zwenezwo vha sika mutambo wa mabwe.",
+    "Muthihi a posa ibwe ḽituku.",
+    "Vha sea musi mutambo wa fhela."
+   ]
+  },
+  {
+   "t": "Lwanzheni Luhulu",
+   "e": "🌊",
+   "s": [
+    "Anele o ya lwanzheni na muṱa.",
+    "A vhona maḓi mahulu a tshi tshimbila.",
+    "Zwenezwo a kuvhanganya khumba dza lwanzhe.",
+    "Magumoni vha dzhenela hayani vho takala."
+   ]
+  },
+  {
+   "t": "Ḓuvha Ḽa Vhuriha",
+   "e": "☀️",
+   "s": [
+    "Namusi hu fhisa tshikundu tsha hashu.",
+    "Vhana vha ambara zwiambaro zwituku.",
+    "Nga masiari vha dzula murunzini.",
+    "Madekwana muya wa rothola wa foka."
+   ]
+  },
+  {
+   "t": "Ḓuvha Ḽa Mabebo",
+   "e": "🎂",
+   "s": [
+    "Ṋemutandani o vuwa nga nyavha.",
+    "Mme a mu fha khekhe ṱhukhu.",
+    "Khonani dza imba mbilu mbilu.",
+    "Madekwana vhothe vhaḽa nga dakalo."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "U Thusa Hayani",
+   "e": "🧹",
+   "s": [
+    "Lerato o sala na mme hayani nga Mugivhela.",
+    "Matsheloni a thoma nga u kukumula lufhera.",
+    "Nga murahu a thusa u ṱanzwa zwiliwa.",
+    "Musi mushumo wo no fhela, mme vha mu renda.",
+    "Madekwana Lerato a dzula o takala mbilu."
+   ]
+  },
+  {
+   "t": "Nḓila Ya Tshithuzi",
+   "e": "🪁",
+   "s": [
+    "Azwiwi na khotsi vha dzula murunzini wa muri.",
+    "Khotsi vha mu sumbedza u vhumba tshithuzi tsha mabammbiri.",
+    "U thoma vha konyolosa mabammbiri uri a vhe na mutshila.",
+    "Nga murahu vha vhofha luhura uri tshifhufhule zwavhuḓi.",
+    "Musi muya wo foka, tshithuzi tsha gonya nṱha."
+   ]
+  },
+  {
+   "t": "Nduni Ya Bugu",
+   "e": "📚",
+   "s": [
+    "Rendani o ya nduni ya bugu na khaladzi.",
+    "Nga ngomu ho vha hu na bugu nnzhi dzo dzudzanyiwaho.",
+    "Mugudisi wa henefho a mu thusa u nanga nthihi.",
+    "A dzula fhethu ho fhumulaho a vhala nga mbilu.",
+    "A tshi ṱuwa, a humbula u vhuya hafhu."
+   ]
+  },
+  {
+   "t": "Maragani A Miroho",
+   "e": "🛒",
+   "s": [
+    "Vho makhulu vha ya maragani na Tshifhiwa nga matsheloni.",
+    "Vha wana mavhengele a re na miroho miswa.",
+    "Tshifhiwa a nanga ṱomathisi na anyanisi nga vhuronwane.",
+    "Nga murahu vho makhulu vha badela vha tshi sea.",
+    "Vha tshi humela hayani, mbilu dzavho dzo takala."
+   ]
+  },
+  {
+   "t": "Mvula Ha Muṱa",
+   "e": "🌧️",
+   "s": [
+    "Muṱa wa Vhutshilo wo dzula ngomu ḓuvha ḽa mvula.",
+    "Makhulu vha thoma u anetshela vhana tshiṱori tsha kale.",
+    "Vhana vha thetshelesa musi marotha a tshi rwa ṱhanga.",
+    "Nga murahu mme vha bika tsha u futhumadza.",
+    "Madekwana a fhela muṱa wo ḓala dakalo."
+   ]
+  },
+  {
+   "t": "Pusi Ya Mulalo",
+   "e": "🐱",
+   "s": [
+    "Mulalo u dzula na pusi tshena muḓini wavho.",
+    "Matsheloni u i vhidza phanḓa ha uḽa.",
+    "Pusi i ḓa ya mu nwenwela milenzheni mbilu mbilu.",
+    "Nga murahu Mulalo a i ṋea tshinwiwa tsha maḓi.",
+    "Madekwana i eḓela kha gunubu ḽa u futhuma."
+   ]
+  },
+  {
+   "t": "Khuhu Dza Muṱa",
+   "e": "🐔",
+   "s": [
+    "Vho Ṱhonifho vha na khuhu nnzhi murahu ha nḓu.",
+    "Matsheloni Musiwa a dzi vulela khothoni.",
+    "Dziḽa mavele a gwevhiwaho dza nwa maḓi.",
+    "Nga murahu Musiwa a kuvhanganya makumba mavhili.",
+    "Mme vha mu renda nga u shuma hawe."
+   ]
+  },
+  {
+   "t": "Mulamboni Wa Misi",
+   "e": "🏞️",
+   "s": [
+    "Azwihangwisi o tshimbila na khotsi tsini na mulambo.",
+    "Vha vhona maḓi a tshi elela nga mbilu mbilu.",
+    "Khotsi vha mu sumbedza nṋoni dzo fhaṱaho zwiṱaha.",
+    "Nga murahu vha dzula vha thetshelesa phosho ya maḓi.",
+    "Vha tshi humela, Azwihangwisi a humbula nga mvelo."
+   ]
+  },
+  {
+   "t": "Ngade I Penya",
+   "e": "🌱",
+   "s": [
+    "Nkhensani na mme vha dzhena ngadeni nga matsheloni.",
+    "Vha wana hatsi dzo mela vhukati ha miroho.",
+    "Nga murahu vha thoma u bvisa hatsi nga vhuronwane.",
+    "Mme vha dovha vha shela maḓi kha dzimela.",
+    "Masiari ngade yo sala yo kuna ya takadza."
+   ]
+  },
+  {
+   "t": "Mathuthu O Bikiwa",
+   "e": "🍠",
+   "s": [
+    "Gugulethu o dzula na makhulu tshitanga tsha mulilo.",
+    "Makhulu vha hamba mathuthu vha a vhea embeni.",
+    "Nga murahu munukhelelo wavhuḓi wa ḓala muḓini.",
+    "Vha litsha uri a rothole nyana phanḓa ha uḽa.",
+    "Musi vhaḽa, Gugulethu a ri mbilu mbilu mbilu."
+   ]
+  },
+  {
+   "t": "Thambo Ya Mutambo",
+   "e": "🪢",
+   "s": [
+    "Rendiwani na khonani dzawe vha tamba nga thambo.",
+    "Muthihi a i mona, vhaṅwe vha fhira vhukati.",
+    "Nga murahu Rendiwani a lingedza u fhira nga mbilu.",
+    "A kona, vhana vhoṱhe vha mu vhanda zwanḓa.",
+    "Mutambo wa fhela musi vhoṱhe vho neta zwituku."
+   ]
+  },
+  {
+   "t": "Lwendo Lwa Govha",
+   "e": "⛰️",
+   "s": [
+    "Tshiamo o ya na muṱa u gonya govhani.",
+    "Ndilani vha vhona mitshelo na matombo a penyeledzaho.",
+    "Musi vha swika nṱha, muya wo vha u rothola.",
+    "Nga murahu vhaḽa zwiliwa vha sedza mavu mahulu.",
+    "Tshiamo a humela hayani o hwala mihumbulo minzhi."
+   ]
+  },
+  {
+   "t": "Uḽela Nnḓa Phaakani",
+   "e": "🧺",
+   "s": [
+    "Mufunwa na khaladzi vha ya phaakani nga Swondaha.",
+    "Vho hwala basikiti ḽa vhurotho na mitshelo.",
+    "Vha dzula fhasi ha muri muhulu wa murunzi.",
+    "Nga murahu vhaḽa vha dovha vha tamba bola.",
+    "Masiari wa fhela vhoṱhe vho ḓala mbilu."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Lwendo Lwa Mvula",
+   "e": "🌦️",
+   "s": [
+    "Vhuthu o ima tshikoloni a sedza makole matsheloni.",
+    "Mudededzi a ṱalutshedza uri ḓuvha ḽi fhisa maḓi a gonye.",
+    "Nṱha maḓi a rothola a vhumba makole ane a kule.",
+    "Musi makole o ḓala, marotha a wa sa mvula.",
+    "Vhuthu a pfesesa uri mvula i bva kha u mona ha maḓi."
+   ]
+  },
+  {
+   "t": "Mbita Ya Vumba",
+   "e": "🏺",
+   "s": [
+    "Nyambeni o ya ha makhulu murahu ha nḓu nga Mugivhela.",
+    "Makhulu vha mu sumbedza vumba ḽi ṱanganaho na maḓi zwavhuḓi.",
+    "Vha thoma nga u ḽi pwasha, vha vhumba mbita ya girivhe.",
+    "Nga murahu mbita ya omiswa, ya dovha ya fhiswa uri i khwaṱhe.",
+    "Nyambeni a pfa o humbulela uri zwithu zwi bvelela nga vhulonḓi."
+   ]
+  },
+  {
+   "t": "Mvele Dza Vhuswa",
+   "e": "🌽",
+   "s": [
+    "Vho makhulu na Fhulufhelo vha lugisela mvele dza vhuswa.",
+    "Vha thoma nga u ṱanzwa mvele uri dzi bve mabu.",
+    "Nga murahu dzi geyiwa dza vha furawa i re fholowa.",
+    "Mme vha vhilisa maḓi, vha kona u swikisa vhuswa vhu nambaho.",
+    "Fhulufhelo a pfesesa uri zwiliwa zwinzhi zwi bva kha mavhele."
+   ]
+  },
+  {
+   "t": "Mapephe A Dovhaho",
+   "e": "♻️",
+   "s": [
+    "Kiḽasirumuni ya Vho Sinthumule yo kuvhanganya mapephe o shumiswaho.",
+    "Mudededzi a ṱalutshedza uri mapephe a nga dovha a shuma.",
+    "Vhana vha a kherukha, vha a dzhenisa maḓini, ha vha phuswanye.",
+    "Nga murahu mushonga wa mapephe wa omiswa wa vhumba maphepha maswa.",
+    "Vhoṱhe vha takala musi maswa aya a tshi ṅwalisea hafhu."
+   ]
+  },
+  {
+   "t": "Tshithuzi Tsha Muya",
+   "e": "🪁",
+   "s": [
+    "Aluwani na Sindi vha ya tshivhambeni na tshithuzi tshavho.",
+    "Vha ima fhethu ho vuleaho hune muya wa foka zwavhuḓi.",
+    "Musi vha tshi gidima, muya wa hwala tshithuzi wa tshi takula.",
+    "Khotsi vha ṱalusa uri muya u sudzulusa zwithu zwi leluwaho.",
+    "Aluwani a vhona saensisi i tshi shuma kha mutambo wavho."
+   ]
+  },
+  {
+   "t": "U Hahulela Mbwa",
+   "e": "🐕",
+   "s": [
+    "Anele u dzula na mbwa khulwane muḓini wa hawe.",
+    "Ḓuvha ḽiṅwe na ḽiṅwe u i ṋea zwiliwa na maḓi.",
+    "Nga murahu u i tshimbidza uri milenzhe yayo i shumise.",
+    "U dovha a kunakisa hune ya eḓela hone nga vhulonḓi.",
+    "Nga yeneyo nḓila, mbwa i dzula yo takala mbilu mbilu."
+   ]
+  },
+  {
+   "t": "Mukaka U Shanduka",
+   "e": "🥛",
+   "s": [
+    "Vho Makhadzi vha gama kholomo matsheloni tsini na tshiṱanga.",
+    "Vha sefa mukaka u tshi bva kha khali dza hayani.",
+    "Makhulu vha u vhea fhethu ho tsireledzeaho uri u dzule.",
+    "Nga murahu ha tshifhinga, mukaka wa nona wa vha maasi.",
+    "Vhana vha guda uri zwiṅwe zwiliwa zwi shanduka nga tshifhinga."
+   ]
+  },
+  {
+   "t": "Murivhani Ha Mvelo",
+   "e": "🍂",
+   "s": [
+    "Tshifhiwa o tshimbila murivhani na mudededzi wa saensisi.",
+    "Vha vhona maṱari o waho a tshi thoma u bola.",
+    "Mudededzi a ṱalusa uri zwithu izwo zwi fhedza zwi vha manyoro.",
+    "Manyoro ayo a thusa mavu uri a aluse zwimela zwavhuḓi.",
+    "Tshifhiwa a humela a tshi ṱahulela u ṱhogomela mvelo."
+   ]
+  },
+  {
+   "t": "Maḓi A Lwanzhe",
+   "e": "🌊",
+   "s": [
+    "Lindelani o swika lwanzheni luhulu na muṱa wawe nga matsheloni.",
+    "A vhona maḓi a tshi ḓa tsini, a dovha a humela.",
+    "Khotsi vha ṱalusa uri ṅwedzi u kokodza maḓi a lwanzhe.",
+    "Nga zwenezwo, maḓi a tshi gonya kana a tsa nga tshifhinga.",
+    "Lindelani a kuvhanganya khumba a tshi khoḓa zwimangadzo zwa mvelo."
+   ]
+  },
+  {
+   "t": "Nṋoni Phaakani",
+   "e": "🐦",
+   "s": [
+    "Rina o ya phaakani khulwane na makhulu nga matsheloni.",
+    "Vho hwala bugu ṱhukhu ya u ṅwala mavhala a nṋoni.",
+    "Makhulu vha mu sumbedza mbilu mbilu u thetshelesa mikosi yayo.",
+    "Nga murahu Rina a ṅwala uri iṅwe yo vha i khulwane.",
+    "A humela hayani a tshi funa u guda nga nṋoni nnzhi."
+   ]
+  },
+  {
+   "t": "Muṋo Wa Maḓi",
+   "e": "🧂",
+   "s": [
+    "Takalani o ita ndingo ya saensisi kha tafula ḽa khishini.",
+    "A ṱanganya maḓi na muṋo kha khaphu u swika wa nyenga.",
+    "A i vhea tsini na fasitere hune ḓuvha ḽa penya.",
+    "Nga maḓuvha a tevhelaho, maḓi a nyamalala ha sala muṋo.",
+    "Takalani a guda uri u fhufha ha maḓi hu sia khiristala."
+   ]
+  },
+  {
+   "t": "Mabebo A Fulufhelo",
+   "e": "🎉",
+   "s": [
+    "Fulufhelo o vha na mabebo awe muḓini wa makhulu.",
+    "Matsheloni vhoṱhe vha lugisa tafula nga mitshelo na magwinya.",
+    "Nga murahu khaladzi dzawe dza mu fha khadi dza zwanḓa.",
+    "Vha imba mbilu mbilu, Fulufhelo a livhuwa muṱa nga dakalo.",
+    "Madekwana a fhela hu tshi sala nyemulo na muhumbulo wavhuḓi."
+   ]
+  }
+ ]
+}

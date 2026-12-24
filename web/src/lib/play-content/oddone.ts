@@ -23,14 +23,26 @@ export const GROUP_LABEL: Record<string, string> = {
 // a traffic light, a ticket and a trip not vehicles, a pocket not clothes, light and dark not colours, a flat not a thing in the home).
 const NOT_A_PICTURE_OF_THE_GROUP = new Set(["משפחה", "הורים", "עבודה", "מקצוע", "בגדים", "ירקות", "פירות", "חיה", "צבע", "גוף", "טבע", "רהיטים", "תחבורה", "מזג אוויר",
   "חבר", "ילד", "ילדה", "כנף", "רמזור", "כרטיס", "טיול", "כיס", "בהיר", "כהה", "דירה"]);
+// The same pictures in the other languages' banks (they share the English picture key).
+const NOT_A_PICTURE_EN = new Set(["family", "boy", "girl", "friend", "parents", "color", "light", "dark", "body", "vegetables", "fruit", "clothes", "pocket", "apartment", "animal", "wing", "traffic light", "ticket", "trip", "work"]);
 const CLOSE: Array<[string, string]> = [["nature", "weather"], ["family", "jobs"], ["food", "nature"], ["body", "family"]];
 const close = (a: string, b: string) => a === b || CLOSE.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
+
+/** The groups by name in English, for a language whose names are missing. */
+export const GROUP_LABEL_EN: Record<string, string> = {
+  animals: "Animals", food: "Food", clothes: "Clothes", transport: "Vehicles", body: "Parts of the body",
+  family: "Family members", colors: "Colours", jobs: "Jobs", home: "Things at home", weather: "Weather and seasons", nature: "Nature",
+};
+/** The topics that can be a group. */
+export const ODD_GROUPS = Object.keys(GROUP_LABEL);
 
 export type OddRound = { pictures: SoundWord[]; odd: string; group: string; labels: string[] };
 const shuffle = <T,>(a: T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 
-export function oddRounds(count: number): OddRound[] {
-  const words = soundBankWords().filter((w) => GROUP_LABEL[w.topic] && !NOT_A_PICTURE_OF_THE_GROUP.has(w.w));
+/** Rounds in `lang` (Hebrew by default, on the sound bank registered for it); `labels` names the groups in that language. */
+export function oddRounds(count: number, lang: string = "he", labels?: Record<string, string>): OddRound[] {
+  const names = lang === "he" ? GROUP_LABEL : { ...GROUP_LABEL_EN, ...(labels ?? {}) };
+  const words = soundBankWords(lang).filter((w) => names[w.topic] && (lang === "he" ? !NOT_A_PICTURE_OF_THE_GROUP.has(w.w) : !NOT_A_PICTURE_EN.has(w.en)));
   const byTopic = new Map<string, SoundWord[]>();
   for (const w of words) byTopic.set(w.topic, [...(byTopic.get(w.topic) ?? []), w]);
   const topics = [...byTopic.keys()].filter((t) => (byTopic.get(t) ?? []).length >= 4);
@@ -43,8 +55,11 @@ export function oddRounds(count: number): OddRound[] {
     const odd = oddTopic ? shuffle((byTopic.get(oddTopic) ?? []).filter((w) => !used.has(w.w)))[0] : undefined;
     if (three.length < 3 || !odd) continue;
     [...three, odd].forEach((w) => used.add(w.w));
-    const wrong = shuffle(topics.filter((u) => !close(t, u) && u !== oddTopic)).slice(0, 2).map((u) => GROUP_LABEL[u]);
-    out.push({ pictures: shuffle([...three, odd]), odd: odd.w, group: GROUP_LABEL[t], labels: shuffle([GROUP_LABEL[t], ...wrong]) });
+    const wrong = shuffle(topics.filter((u) => !close(t, u) && u !== oddTopic)).slice(0, 2).map((u) => names[u]);
+    out.push({ pictures: shuffle([...three, odd]), odd: odd.w, group: names[t], labels: shuffle([names[t], ...wrong]) });
   }
   return out;
 }
+
+/** Whether `lang`'s registered bank has enough groups for a session. */
+export const hasOddRounds = (lang: string): boolean => oddRounds(6, lang).length >= 4;

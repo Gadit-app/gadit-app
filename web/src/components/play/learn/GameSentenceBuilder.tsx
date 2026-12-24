@@ -23,7 +23,7 @@
  * sentence shows for three seconds and hides again.
  */
 import { useMemo, useState } from "react";
-import { useSpeech } from "../GameSyllables";
+import { deviceHasVoice, useSpeech } from "../GameSyllables";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { dirForLang, shuffle } from "@/lib/play-engine";
@@ -32,36 +32,34 @@ import { GameResult } from "../GameResult";
 import { TTSButton } from "@/components/design/TTSButton";
 import { lessonCopy } from "./lesson-i18n";
 import { QText } from "@/components/play/QText";
+import { sentenceKey, sentenceTiles, SENTENCE_END } from "@/lib/sentence-tiles";
+import SENTENCE_LANGS from "../sentence-games-langs.json";
 
-type Round = { sentence: string; end: string; tiles: Array<{ id: number; w: string }> };
+type Round = { sentence: string; end: string; joiner: string; tiles: Array<{ id: number; w: string }> };
 
-const HB_COPY: Record<string, { prompt: string; listen: string; again: string; build: string; peek: string }> = {
+type HearCopy = { prompt: string; listen: string; again: string; build: string; peek: string };
+const HB_COPY: Record<string, HearCopy> = {
+  // The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24).
+  ...(SENTENCE_LANGS as Record<string, HearCopy>),
   he: { prompt: "שומעים את המשפט, ואז בונים אותו בדיוק", listen: "להקשיב למשפט", again: "עוד פעם", build: "לבנות את המשפט", peek: "קראו את המשפט: הוא ייעלם עוד רגע" },
   en: { prompt: "Hear the sentence, then build it exactly", listen: "Listen to the sentence", again: "Once more", build: "Build the sentence", peek: "Read the sentence: it disappears in a moment" },
 };
 const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
-/** A Hebrew voice on the device itself. */
-const deviceHebrew = () => {
-  try { return typeof window !== "undefined" && !!window.speechSynthesis?.getVoices().some((v) => v.lang.toLowerCase().startsWith("he")); } catch { return false; }
-};
-
-/** One spacing for comparing a built sentence with the written ones. */
-const norm = (s: string) => s.trim().split(/\s+/).join(" ");
-
-function makeRounds(sentences: string[]): Round[] {
+function makeRounds(sentences: string[], lang: string): Round[] {
   // One sentence per round: a workbook line with two sentences is split,
-  // and very short or very long ones are left out.
+  // and very short or very long ones are left out. Japanese, Chinese and Thai
+  // are cut into words by the browser (lib/sentence-tiles.ts).
   const single = [...new Set(sentences.flatMap((x) => x.split(/(?<=[.!?])\s+/)))]
     .map((x) => x.trim())
-    .filter((x) => { const n = x.split(/\s+/).length; return n >= 3 && n <= 8; });
+    .filter((x) => { const n = sentenceTiles(x, lang).tiles.length; return n >= 3 && n <= 8; });
   return shuffle(single.length >= 4 ? single : sentences).slice(0, 8).map((sentence) => {
     // The closing punctuation leaves the last tile and is shown on its own.
-    const end = sentence.match(/[.!?…]+$/)?.[0] ?? "";
-    const words = sentence.slice(0, sentence.length - end.length).split(/\s+/).filter(Boolean);
+    const end = sentence.trim().match(SENTENCE_END)?.[0] ?? "";
+    const { tiles: words, joiner } = sentenceTiles(sentence, lang);
     const tiles = words.map((w, id) => ({ id, w }));
     let mixed = shuffle(tiles);
     for (let k = 0; k < 5 && mixed.every((t, i) => t.id === i); k++) mixed = shuffle(tiles);
-    return { sentence, end, tiles: mixed };
+    return { sentence, end, joiner, tiles: mixed };
   });
 }
 
@@ -84,11 +82,13 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
   const c = lessonCopy(lang);
   const { nq } = useNiqqud();
   const [seed, setSeed] = useState(0);
-  const rounds = useMemo(() => makeRounds(sentences), [sentences, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rounds = useMemo(() => makeRounds(sentences, audioLang), [sentences, seed, audioLang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [idx, setIdx] = useState(0);
   const [placed, setPlaced] = useState<number[]>([]);
   const [verdict, setVerdict] = useState<"right" | "wrong" | "checking" | null>(null);
-  const accepted = useMemo(() => new Set((alt ?? []).map(norm)), [alt]);
+  /** One spacing for comparing a built sentence with the written ones (no spaces at all in Japanese, Chinese, Thai). */
+  const norm = (s: string) => sentenceKey(s, audioLang);
+  const accepted = useMemo(() => new Set((alt ?? []).map((s) => sentenceKey(s, audioLang))), [alt, audioLang]);
   // What the child built, when it was right in another order than the workbook's.
   const [builtRight, setBuiltRight] = useState<string | null>(null);
   // Hebrew is built right to left (Gadi's son, 2026-10-17: the sentence came out reversed).
@@ -96,7 +96,7 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
   const [score, setScore] = useState(0);
   const [missed, setMissed] = useState<string[]>([]);
   const hb = HB_COPY[lang] ?? HB_COPY.en;
-  const { speak, stop: stopSpeech, ready } = useSpeech();
+  const { speak, stop: stopSpeech, ready } = useSpeech(audioLang);
   const [heard, setHeard] = useState(!listen);
   const [plays, setPlays] = useState(0);
   const [hearing, setHearing] = useState(false);
@@ -122,7 +122,7 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
     sfx.letter(placed.length);
     setPlaced(next);
     if (next.length === r.tiles.length) {
-      const built = next.map((i) => byId.get(i)).join(" ") + r.end;
+      const built = next.map((i) => byId.get(i)).join(r.joiner) + r.end;
       const settle = (ok: boolean) => {
         setVerdict(ok ? "right" : "wrong");
         setBuiltRight(ok ? built : null);
@@ -130,7 +130,7 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
         if (ok) setScore((s) => s + 1);
         else setMissed((m) => [...m, r.sentence]);
       };
-      const ok = built === norm(r.sentence) || accepted.has(built);
+      const ok = norm(built) === norm(r.sentence) || accepted.has(norm(built));
       if (ok || !checkAlt) { settle(ok); return; }
       setVerdict("checking");
       checkAlt(r.sentence, built).then(settle, () => settle(false));
@@ -145,7 +145,7 @@ export function GameSentenceBuilder({ sentences, alt, checkAlt, title, onExit, l
     if (hearing || plays >= 2) return;
     setHearing(true);
     setPlays((n) => n + 1);
-    if ((await ready(r.sentence)) || deviceHebrew()) await speak(r.sentence);
+    if ((await ready(r.sentence)) || deviceHasVoice(audioLang)) await speak(r.sentence);
     else { setPeek(true); await sleep(3000); setPeek(false); }
     setHearing(false);
   };

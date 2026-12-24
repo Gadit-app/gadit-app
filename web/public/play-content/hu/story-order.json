@@ -1,0 +1,498 @@
+{
+ "g12": [
+  {
+   "t": "Reggel otthon",
+   "e": "🏠",
+   "s": [
+    "Lili otthon a konyhában ébredt.",
+    "Aztán papucsot vett, és kezet mosott.",
+    "Utána anyával kakaót és kiflit evett.",
+    "Végül vidáman indult az iskolába."
+   ]
+  },
+  {
+   "t": "Az első óra",
+   "e": "📚",
+   "s": [
+    "Marci az osztályban leült a padba.",
+    "Először elővette a kék füzetét.",
+    "Aztán szépen leírta a mai dátumot.",
+    "Végül jelentkezett egy jó válasszal."
+   ]
+  },
+  {
+   "t": "Titkos bújócska",
+   "e": "🤝",
+   "s": [
+    "Zsófi a téren találkozott Borival.",
+    "Aztán megbeszélték a bújócska szabályát.",
+    "Utána Bori gyorsan elszaladt rejtekhelyet keresni.",
+    "Végül Zsófi nevetve megtalálta őt."
+   ]
+  },
+  {
+   "t": "Cirmi vacsorája",
+   "e": "🐱",
+   "s": [
+    "Ádám a nappaliban ült Cirmivel.",
+    "Aztán tálkába öntött neki eledelt.",
+    "Utána Cirmi dorombolva mindent megett.",
+    "Végül összegömbölyödve elaludt a szőnyegen."
+   ]
+  },
+  {
+   "t": "A kiscsibék",
+   "e": "🐥",
+   "s": [
+    "Emma a tanyán nézte a csibéket.",
+    "Aztán szórt nekik egy marék magot.",
+    "Utána a csibék csipogva odafutottak.",
+    "Végül Emma friss vizet tett ki."
+   ]
+  },
+  {
+   "t": "Levél az úton",
+   "e": "🍁",
+   "s": [
+    "Peti az erdőszélen sétált nagyapával.",
+    "Aztán meglátott egy piros juharlevelet.",
+    "Utána óvatosan betette a zsebébe.",
+    "Végül otthon lerajzolta a levelet."
+   ]
+  },
+  {
+   "t": "Locsolás délután",
+   "e": "🌱",
+   "s": [
+    "Nóra a kertben állt nagymamával.",
+    "Aztán megtöltötték vízzel a locsolókannát.",
+    "Utána megöntözték a szomjas paradicsomot.",
+    "Végül apró cseppek csillogtak a leveleken."
+   ]
+  },
+  {
+   "t": "Palacsinta délben",
+   "e": "🥞",
+   "s": [
+    "Bence a konyhában segített apának.",
+    "Aztán tálba tették a lisztet.",
+    "Utána együtt kavarták a tésztát.",
+    "Végül lekvárral ették a palacsintát."
+   ]
+  },
+  {
+   "t": "Gól az udvaron",
+   "e": "⚽",
+   "s": [
+    "Misi az udvaron focizott Samuval.",
+    "Aztán Samu passzolt neki pontosan.",
+    "Utána Misi erősen kapura rúgott.",
+    "Végül mindketten örültek a gólnak."
+   ]
+  },
+  {
+   "t": "Társas délután",
+   "e": "🎲",
+   "s": [
+    "Janka a szobában játszott bátyjával.",
+    "Aztán kirakták a színes bábukat.",
+    "Utána sorban dobtak a kockával.",
+    "Végül Janka ért célba elsőnek."
+   ]
+  },
+  {
+   "t": "Vonattal vidékre",
+   "e": "🚆",
+   "s": [
+    "Dani a pályaudvaron várta a vonatot.",
+    "Aztán felszállt anyával egy ablak mellé.",
+    "Utána nézték a suhanó fákat.",
+    "Végül megérkeztek a nagyi falujába."
+   ]
+  },
+  {
+   "t": "A tengerparton",
+   "e": "🐚",
+   "s": [
+    "Réka a tengerparton sétált apával.",
+    "Aztán kagylót keresett a nedves homokban.",
+    "Utána talált egy csíkos, fényes darabot.",
+    "Végül zsebre tette a szép kincset."
+   ]
+  },
+  {
+   "t": "Pad a parkban",
+   "e": "🕊️",
+   "s": [
+    "Levi a parkban sétált nagypapával.",
+    "Aztán leültek egy árnyas padra.",
+    "Utána morzsát szórtak a galamboknak.",
+    "Végül lassan továbbindultak a sétányon."
+   ]
+  },
+  {
+   "t": "Első hó",
+   "e": "❄️",
+   "s": [
+    "Hanna az ablaknál állt reggel.",
+    "Aztán meglátta a hulló pelyheket.",
+    "Utána felvette a vastag csizmáját.",
+    "Végül kiment hóembert építeni apával."
+   ]
+  },
+  {
+   "t": "Szivárvány pohárban",
+   "e": "🧪",
+   "s": [
+    "Feri az osztályban állt tanító nénivel.",
+    "Aztán vízbe cseppentettek egy kis festéket.",
+    "Utána a színek lassan szétúsztak.",
+    "Végül mindenki csodálta a poharat."
+   ]
+  },
+  {
+   "t": "Szülinapi meglepetés",
+   "e": "🎂",
+   "s": [
+    "Panna otthon ült a nappaliban.",
+    "Aztán csöngetett három jó barátja.",
+    "Utána együtt énekeltek neki hangosan.",
+    "Végül Panna elfújta a gyertyákat."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Rend a szobában",
+   "e": "🧺",
+   "s": [
+    "Kata szombaton a szobájában állt egy nagy kosárral.",
+    "Először összeszedte a földön heverő építőkockákat.",
+    "Aztán a könyveket méret szerint a polcra tette.",
+    "Utána letörölte az asztalt, mert poros lett.",
+    "Végül anya megdicsérte, és kellemes lett a rend."
+   ]
+  },
+  {
+   "t": "Új könyv nyomában",
+   "e": "📖",
+   "s": [
+    "Máté a könyvtárban keresgélt az alsó polcok között.",
+    "Először megkérdezte a könyvtárost a mesés kalandokról.",
+    "Aztán kapott egy vastag könyvet sok rajzzal.",
+    "Utána leült, és elolvasta az első fejezetet.",
+    "Végül kölcsönözte a könyvet a hétvégére."
+   ]
+  },
+  {
+   "t": "Piaci bevásárlás",
+   "e": "🧺",
+   "s": [
+    "Eszter a piacon sétált nagymamával két fonott kosárral.",
+    "Először megálltak a zöldségesnél friss répát választani.",
+    "Aztán kóstoltak édes almát a gyümölcsös asztalánál.",
+    "Utána vettek túrót, mert palacsinta készült otthon.",
+    "Végül elégedetten indultak haza a megtelt kosarakkal."
+   ]
+  },
+  {
+   "t": "Papírsárkány készül",
+   "e": "🪁",
+   "s": [
+    "Balázs a nappaliban ült színes papírokkal és zsinórral.",
+    "Először kivágott egy nagy rombuszt erős kartonból.",
+    "Aztán keresztbe ragasztott rá két vékony pálcát.",
+    "Utána hosszú farkat kötött szalagokból a sárkányra.",
+    "Végül kipróbálta a réten, és szépen emelkedett."
+   ]
+  },
+  {
+   "t": "Bab csírázik",
+   "e": "🌿",
+   "s": [
+    "Anna az osztályteremben ült egy átlátszó befőttesüveggel.",
+    "Először nedves vattát tett az üveg falához.",
+    "Aztán közé nyomott három száraz babot.",
+    "Utána napos párkányra tette, hogy csírázzanak.",
+    "Végül minden reggel örömmel figyelte a kis gyökereket."
+   ]
+  },
+  {
+   "t": "Eper a kertben",
+   "e": "🍓",
+   "s": [
+    "Gergő a kertben guggolt a magas ágyás mellett.",
+    "Először félrehajtotta a leveleket, hogy jobban lásson.",
+    "Aztán megpillantott három piros, érett epret.",
+    "Utána óvatosan leszedte őket a vékony szárakról.",
+    "Végül megmosta az epret, és elvitte anyának."
+   ]
+  },
+  {
+   "t": "Kakaós csiga",
+   "e": "🍫",
+   "s": [
+    "Dóra a konyhában állt lisztes köténnyel a pulton.",
+    "Először kinyújtotta a tésztát nagy, vékony téglalappá.",
+    "Aztán megszórta cukros kakaóval az egész lapot.",
+    "Utána feltekerte, és csigákat vágott belőle.",
+    "Végül a sütőből édes illat áradt szét."
+   ]
+  },
+  {
+   "t": "Buszos kirándulás",
+   "e": "🚌",
+   "s": [
+    "Petra a buszmegállóban várakozott az osztályával korán reggel.",
+    "Először mindenki felszállt, és helyet keresett magának.",
+    "Aztán a tanító néni elmondta az aznapi programot.",
+    "Utána elindultak a hegyhez, és dalokat énekeltek.",
+    "Végül megérkeztek, és előkerültek a hátizsákok."
+   ]
+  },
+  {
+   "t": "Gesztenyegyűjtés",
+   "e": "🌰",
+   "s": [
+    "Vera a városi parkban sétált a testvérével ősszel.",
+    "Először észrevettek egy gesztenyefát a sétány mellett.",
+    "Aztán lehajoltak a fényes barna szemekért.",
+    "Utána tele lett a zsebük kerek kincsekkel.",
+    "Végül otthon figurákat készítettek fogpiszkálóval belőlük."
+   ]
+  },
+  {
+   "t": "Tavaszi pocsolyák",
+   "e": "🌦️",
+   "s": [
+    "Noémi az utcán sétált gumicsizmában iskola után.",
+    "Először megérezte a friss eső illatát a levegőben.",
+    "Aztán meglátott egy hosszú pocsolyát a járda szélén.",
+    "Utána nagyot ugrott, és szanaszét fröccsent a víz.",
+    "Végül nevetve ment tovább a napsütésben."
+   ]
+  },
+  {
+   "t": "Kagylók emléke",
+   "e": "🐚",
+   "s": [
+    "Bori a tengerparton sétált mezítláb a családjával.",
+    "Először a hullámok szélénél keresett különös formákat.",
+    "Aztán talált egy spirálos kagylót nedves homokban.",
+    "Utána megtisztította, hogy jobban lássa a mintáit.",
+    "Végül óvatosan eltette emléknek a vászonzsákjába."
+   ]
+  },
+  {
+   "t": "Sakk a klubban",
+   "e": "♟️",
+   "s": [
+    "Levente a napköziben ült a sakktábla mellett.",
+    "Először felrakta a figurákat Ákos elé.",
+    "Aztán mindketten átgondolták az első lépést.",
+    "Utána Levente előretolta a király előtti gyalogot.",
+    "Végül Ákos mosolyogva válaszolt egy okos húzással."
+   ]
+  },
+  {
+   "t": "Birka a réten",
+   "e": "🐑",
+   "s": [
+    "Juli a domboldalon állt a juhok közelében.",
+    "Először hallgatta a kolompolást a szélben.",
+    "Aztán megsimogatott egy puha, göndör bárányt.",
+    "Utána segített friss szénát vinni az etetőhöz.",
+    "Végül a bárány békésen majszolta a finom falatot."
+   ]
+  },
+  {
+   "t": "Fuvolaóra előtt",
+   "e": "🎶",
+   "s": [
+    "Sára a zeneiskolában ült a tanterem ajtaja mellett.",
+    "Először elővette a tokból az ezüst fuvolát.",
+    "Aztán csendben befújt, hogy ellenőrizze a hangot.",
+    "Utána megérkezett a tanár, és kinyitotta a kottát.",
+    "Végül együtt szépen eljátszották a gyakorlódarabot."
+   ]
+  },
+  {
+   "t": "Szélforgó próbája",
+   "e": "🌬️",
+   "s": [
+    "Olivér az udvaron állt a frissen készült szélforgóval.",
+    "Először magasra tartotta, hogy jobban érje a szél.",
+    "Aztán megmozdultak a színes papírlapátok egymás után.",
+    "Utána egyre gyorsabban forogtak a középső tű körül.",
+    "Végül Olivér megértette, hogyan dolgozik a levegő."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Patakparti jegyzet",
+   "e": "🏞️",
+   "s": [
+    "Réka a Bükkben kirándult apukájával egy keskeny patak mellett.",
+    "Először észrevette, hogy a víz a kövek körül felgyorsul.",
+    "Aztán egy botot tett bele, hogy megfigyelje a sodrást.",
+    "Utána a bot hamarabb ért lejjebb, mint a parton sétálók.",
+    "Végül a füzetébe rajzolta, merre vitte a víz."
+   ]
+  },
+  {
+   "t": "Papír és lufi",
+   "e": "🎈",
+   "s": [
+    "Misi a tanteremben állt egy felfújt lufival az asztalnál.",
+    "Először a pulóveréhez dörzsölte, ezért töltés került rá.",
+    "Aztán apró papírdarabok fölé tartotta mozdulatlan kézzel.",
+    "Utána a darabkák felugrottak, mert a lufi vonzotta őket.",
+    "Végül Misi megértette, hogyan működik a statikus elektromosság."
+   ]
+  },
+  {
+   "t": "Út a kenyérig",
+   "e": "🍞",
+   "s": [
+    "Luca a pékségben figyelte a pék munkáját hajnalban.",
+    "Először lisztet, vizet, élesztőt és sót mért a dagasztóba.",
+    "Aztán a tészta pihent, mert az élesztő gázbuborékokat termelt.",
+    "Utána megformázta a cipókat, és forró sütőbe tette.",
+    "Végül ropogós héjú kenyerek illata töltötte be a boltot."
+   ]
+  },
+  {
+   "t": "Régi térképek között",
+   "e": "🗺️",
+   "s": [
+    "Bence a könyvtár olvasótermében ült egy atlaszokkal teli asztalnál.",
+    "Először kikereste a Dunát az ország domborzati térképén.",
+    "Aztán észrevette, hogy a folyó északról dél felé halad.",
+    "Utána összehasonlította a városneveket a mai közlekedési térképpel.",
+    "Végül alapos jegyzetet készített a földrajzverseny délutáni fordulójára."
+   ]
+  },
+  {
+   "t": "Széljelző felhők",
+   "e": "☁️",
+   "s": [
+    "András a dombtetőn állt a távcsövével egy hűvös délutánon.",
+    "Először lassan úszó gomolyfelhőket figyelt a nyugati égbolton.",
+    "Aztán látta, hogy a szél ugyanabba az irányba tereli őket.",
+    "Utána felírta, hogy a felhők mozgása jelzi a légáramlást.",
+    "Végül hazaérve összevetette a jegyzetét az esti előrejelzéssel."
+   ]
+  },
+  {
+   "t": "Sós víz próbája",
+   "e": "🌊",
+   "s": [
+    "Nóri a tengerparti apartman konyhájában állt két pohár vízzel.",
+    "Először az egyik pohárba több kanál sót kevert.",
+    "Aztán óvatosan egy tojást tett mindkét pohár vízbe.",
+    "Utána a sós vízben lebegni kezdett, a másikban lesüllyedt.",
+    "Végül megértette, hogy a sűrűbb víz nagyobb felhajtóerőt ad."
+   ]
+  },
+  {
+   "t": "Madárles a tónál",
+   "e": "🦆",
+   "s": [
+    "Ákos a városi tónál ült távcsővel egy csendes padon.",
+    "Először egy tőkés récét vett észre a nádnál.",
+    "Aztán megfigyelte, hogy lapos csőre a vízben szűröget.",
+    "Utána lerajzolta a zöld fejű gácsér színeit a füzetébe.",
+    "Végül csendben továbbült, mert újabb madarat szeretett volna látni."
+   ]
+  },
+  {
+   "t": "Agyag a korongon",
+   "e": "🏺",
+   "s": [
+    "Fanni a kézműves műhelyben állt a vizes korong mellett.",
+    "Először középre nyomott egy puha agyaggombócot mindkét tenyerével.",
+    "Aztán a forgás közben lassan felhúzta az edény falát.",
+    "Utána elsimította a peremét, hogy ne maradjon hullámos.",
+    "Végül a polcra tette száradni a kész tálkát."
+   ]
+  },
+  {
+   "t": "Napóra az udvarban",
+   "e": "☀️",
+   "s": [
+    "Levi az iskolaudvaron állt egy bot és kréta mellett.",
+    "Először egyenes botot szúrt a földbe az árnyék miatt.",
+    "Aztán bekarikázta a csúcsát, amikor a napfény ráesett.",
+    "Utána óránként új jelet rajzolt ugyanazon a helyen.",
+    "Végül látta, hogy az árnyék hossza és iránya változik."
+   ]
+  },
+  {
+   "t": "Kerti születésnap",
+   "e": "🎉",
+   "s": [
+    "Emese a nagyszülők kertjében várta a vendégeket szombat délután.",
+    "Először megérkeztek az osztálytársai színes csomagokkal és lufikkal.",
+    "Aztán közösen sokáig játszottak fogócskát a diófa árnyékában.",
+    "Utána Emese felvágta a málnás tortát, mert mindenki megéhezett.",
+    "Végül este még sokáig beszélgettek a fényfüzér alatt."
+   ]
+  },
+  {
+   "t": "Mosás rendje",
+   "e": "🧼",
+   "s": [
+    "Palkó a fürdőszobában állt egy teli szennyeskosár mellett.",
+    "Először különválogatta a fehér, sötét és színes ruhákat.",
+    "Aztán anyával elolvasták a címkéket, nehogy valami összemenjen.",
+    "Utána a gépbe tették a megfelelő adagot és programot.",
+    "Végül Palkó kiteregette a tiszta ruhákat a napos erkélyen."
+   ]
+  },
+  {
+   "t": "Méhbarát virágágyás",
+   "e": "🐝",
+   "s": [
+    "Júlia a társasház udvarán kertészkedett egy hosszú balkonládánál.",
+    "Először levendulát és körömvirágot ültetett, mert ezeket kedvelik a méhek.",
+    "Aztán alaposan meglocsolta a földet, hogy a gyökerek elérjék a vizet.",
+    "Utána megfigyelte, hogyan száll egyik virágról a másikra egy poszméh.",
+    "Végül feljegyezte, hogy a beporzók sok növény termését segítik."
+   ]
+  },
+  {
+   "t": "Papír új élete",
+   "e": "📄",
+   "s": [
+    "Bori az iskolai műhelyben állt egy daráló és lavór mellett.",
+    "Először vízbe áztatott régi újságpapírt tépett apró darabokra.",
+    "Aztán péppé keverték, mert a rostok így összekapaszkodnak.",
+    "Utána keretre emelt szitával kihalászta a vékony réteget.",
+    "Végül préselés után sima, új papírlapot szárított az ablakban."
+   ]
+  },
+  {
+   "t": "Gyapjúból fonal",
+   "e": "🧶",
+   "s": [
+    "Soma a falusi portán nézte a nénit a rokkánál.",
+    "Először megfogta a tiszta gyapjút, amelyet korábban kifésültek.",
+    "Aztán a néni sodorni kezdte, ezért a szálak összetartottak.",
+    "Utána felcsévélte a kész fonalat egy üres orsóra.",
+    "Végül Soma megértette, miből lesz a kötősapka puha anyaga."
+   ]
+  },
+  {
+   "t": "Esti csillagkép",
+   "e": "⭐",
+   "s": [
+    "Hédi a kert végében állt nagypapájával a tiszta ég alatt.",
+    "Először megkeresték a Göncölszekeret az északi horizont felett.",
+    "Aztán nagypapa megmutatta, hogyan mutat a rúdja a Sarkcsillagra.",
+    "Utána Hédi felismerte, hogy ez a csillag majdnem helyben látszik.",
+    "Végül berajzolta a füzetébe az esti ég egyszerű térképét."
+   ]
+  }
+ ]
+}

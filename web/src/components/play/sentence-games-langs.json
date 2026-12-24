@@ -1,0 +1,392 @@
+{
+ "af": {
+  "title": "Luister en bou die sin",
+  "desc": "Luister een keer na 'n hele sin, sonder om dit te sien, en bou dit presies met die woorde",
+  "prompt": "Luister na die sin en bou dit presies",
+  "listen": "Luister na die sin",
+  "again": "Nog 'n keer",
+  "build": "Bou die sin",
+  "peek": "Lees die sin, dit verdwyn nou-nou",
+  "scrambleDesc": "Die woorde is deurmekaar, sit die sin weer in volgorde"
+ },
+ "am": {
+  "title": "አዳምጥና ዓረፍተ ነገር ሥራ",
+  "desc": "ሙሉ ዓረፍተ ነገሩን ሳታየው አንድ ጊዜ አዳምጥ, ከዚያም በትክክል ሥራው",
+  "prompt": "ዓረፍተ ነገሩን አዳምጥ, ከዚያም በትክክል ሥራው",
+  "listen": "ዓረፍተ ነገሩን አዳምጥ",
+  "again": "እንደገና",
+  "build": "ዓረፍተ ነገሩን ሥራ",
+  "peek": "ዓረፍተ ነገሩን አንብብ, በቅርቡ ይጠፋል",
+  "scrambleDesc": "ቃላቱ ተቀላቅለዋል, ዓረፍተ ነገሩን በቅደም ተከተል መልስ"
+ },
+ "ar": {
+  "title": "اسمعوا الجملة وابنوها",
+  "desc": "اسمعوا جملة كاملة مرة واحدة من دون أن تروها، ثم ابنوها كما هي من كلماتها",
+  "prompt": "اسمعوا الجملة، ثم ابنوها كما هي",
+  "listen": "استمعوا إلى الجملة",
+  "again": "مرة أخرى",
+  "build": "ابنوا الجملة",
+  "peek": "اقرؤوا الجملة، ستختفي بعد لحظة",
+  "scrambleDesc": "اختلطت الكلمات، أعيدوا الجملة إلى ترتيبها"
+ },
+ "bn": {
+  "title": "শুনে বাক্য সাজাও",
+  "desc": "পুরো বাক্য একবার শোনো, না দেখে, তারপর ঠিক ওই শব্দগুলো দিয়ে সাজাও",
+  "prompt": "বাক্যটা শোনো, তারপর হুবহু সাজাও",
+  "listen": "বাক্য শোনো",
+  "again": "আর একবার",
+  "build": "বাক্য সাজাও",
+  "peek": "বাক্যটা পড়ে নাও, একটু পরেই মিলিয়ে যাবে",
+  "scrambleDesc": "শব্দগুলো গুলিয়ে গেছে, বাক্যটা আবার ঠিক করে সাজাও"
+ },
+ "cs": {
+  "title": "Poslechni a slož větu",
+  "desc": "Poslechni si celou větu jen jednou a pak ji slož přesně z jejích slov",
+  "prompt": "Poslechni si větu a pak ji slož přesně",
+  "listen": "Poslechnout větu",
+  "again": "Ještě jednou",
+  "build": "Složit větu",
+  "peek": "Přečti si větu, za chvilku zmizí",
+  "scrambleDesc": "Slova se pomíchala, vrať větu do správného pořadí"
+ },
+ "da": {
+  "title": "Hør og byg sætningen",
+  "desc": "Hør en hel sætning én gang, uden at se den, og byg den helt rigtigt med ordene",
+  "prompt": "Hør sætningen, og byg den helt rigtigt",
+  "listen": "Hør sætningen",
+  "again": "En gang til",
+  "build": "Byg sætningen",
+  "peek": "Læs sætningen: Den forsvinder om lidt",
+  "scrambleDesc": "Ordene blev blandet. Sæt sætningen i rigtig rækkefølge"
+ },
+ "de": {
+  "title": "Satz hören und bauen",
+  "desc": "Hör einen ganzen Satz einmal, ohne ihn zu sehen, und bau ihn genau aus seinen Wörtern",
+  "prompt": "Hör den Satz und bau ihn genau nach",
+  "listen": "Satz anhören",
+  "again": "Noch einmal",
+  "build": "Satz bauen",
+  "peek": "Lies den Satz, er verschwindet gleich wieder",
+  "scrambleDesc": "Die Wörter sind durcheinander, bring den Satz wieder in die richtige Reihenfolge"
+ },
+ "el": {
+  "title": "Άκου και φτιάξε την πρόταση",
+  "desc": "Ακούστε μια ολόκληρη πρόταση μία φορά, χωρίς να τη δείτε, και φτιάξτε την ακριβώς με τις λέξεις της",
+  "prompt": "Ακούστε την πρόταση και μετά φτιάξτε την ίδια",
+  "listen": "Ακούστε την πρόταση",
+  "again": "Άλλη μία φορά",
+  "build": "Φτιάξτε την πρόταση",
+  "peek": "Διαβάστε την πρόταση, θα χαθεί σε λίγο",
+  "scrambleDesc": "Οι λέξεις μπερδεύτηκαν, βάλτε την πρόταση ξανά στη σειρά"
+ },
+ "es": {
+  "title": "Escucha y forma la frase",
+  "desc": "Escucha una frase entera una vez, sin verla, y fórmala igual con sus palabras",
+  "prompt": "Escucha la frase y luego fórmala igual",
+  "listen": "Escuchar la frase",
+  "again": "Otra vez",
+  "build": "Formar la frase",
+  "peek": "Lee la frase: desaparece enseguida",
+  "scrambleDesc": "Las palabras se mezclaron: pon la frase en orden"
+ },
+ "fa": {
+  "title": "جمله را بشنوید و بسازید",
+  "desc": "یک جمله کامل را بدون دیدنش بشنوید و بعد دقیقاً با کلمه‌هایش بسازید",
+  "prompt": "جمله را بشنوید، بعد دقیقاً بسازید",
+  "listen": "جمله را بشنوید",
+  "again": "یک بار دیگر",
+  "build": "جمله را بسازید",
+  "peek": "جمله را بخوانید، زود ناپدید می‌شود",
+  "scrambleDesc": "کلمه‌ها قاطی شده‌اند، جمله را دوباره به ترتیب بچینید"
+ },
+ "fil": {
+  "title": "Pakinggan at buuin ang pangungusap",
+  "desc": "Pakinggan nang isang beses ang buong pangungusap, nang hindi ito nakikita, tapos buuin ito nang eksakto",
+  "prompt": "Pakinggan ang pangungusap, tapos buuin ito nang eksakto",
+  "listen": "Pakinggan ang pangungusap",
+  "again": "Ulit",
+  "build": "Buuin ang pangungusap",
+  "peek": "Basahin ang pangungusap: mawawala ito agad",
+  "scrambleDesc": "Nagkagulo ang mga salita, ayusin ulit ang pangungusap"
+ },
+ "fr": {
+  "title": "Écoute et construis la phrase",
+  "desc": "Écoute une phrase entière une seule fois, sans la voir, puis reconstruis-la mot pour mot",
+  "prompt": "Écoute la phrase, puis reconstruis-la exactement",
+  "listen": "Écouter la phrase",
+  "again": "Encore une fois",
+  "build": "Construire la phrase",
+  "peek": "Lis la phrase, elle va bientôt disparaître",
+  "scrambleDesc": "Les mots sont mélangés, remets la phrase dans l'ordre"
+ },
+ "hi": {
+  "title": "सुनें और वाक्य बनाएँ",
+  "desc": "पूरा वाक्य एक बार सुनें, उसे देखे बिना, फिर उन्हीं शब्दों से उसे बिल्कुल वैसा बनाएँ",
+  "prompt": "वाक्य सुनें, फिर उसे बिल्कुल वैसा बनाएँ",
+  "listen": "वाक्य सुनें",
+  "again": "एक बार और",
+  "build": "वाक्य बनाएँ",
+  "peek": "वाक्य पढ़ें, यह अभी गायब हो जाएगा",
+  "scrambleDesc": "शब्द उलट-पुलट हो गए हैं, वाक्य फिर से सही क्रम में लगाएँ"
+ },
+ "hu": {
+  "title": "Hallgasd meg, és rakd ki",
+  "desc": "Hallgasd meg egyszer az egész mondatot, anélkül hogy látnád, aztán rakd ki pontosan a szavaiból",
+  "prompt": "Hallgasd meg a mondatot, aztán rakd ki pontosan",
+  "listen": "Hallgasd meg a mondatot",
+  "again": "Még egyszer",
+  "build": "Rakd ki a mondatot",
+  "peek": "Olvasd el a mondatot, mindjárt eltűnik",
+  "scrambleDesc": "Összekeveredtek a szavak, rakd vissza sorrendbe a mondatot"
+ },
+ "id": {
+  "title": "Dengar dan susun kalimat",
+  "desc": "Dengar satu kalimat utuh tanpa melihatnya, lalu susun lagi persis dari kata-katanya",
+  "prompt": "Dengar kalimatnya, lalu susun persis sama",
+  "listen": "Dengar kalimat",
+  "again": "Sekali lagi",
+  "build": "Susun kalimat",
+  "peek": "Baca kalimatnya: sebentar lagi hilang",
+  "scrambleDesc": "Kata-katanya acak. Susun lagi jadi kalimat"
+ },
+ "it": {
+  "title": "Ascolta e ricostruisci la frase",
+  "desc": "Ascolta una frase intera una volta, senza vederla, e ricostruiscila uguale con le sue parole",
+  "prompt": "Ascolta la frase, poi ricostruiscila uguale",
+  "listen": "Ascolta la frase",
+  "again": "Ancora",
+  "build": "Ricostruisci la frase",
+  "peek": "Leggi la frase, sparisce tra un attimo",
+  "scrambleDesc": "Le parole si sono mescolate, rimetti la frase in ordine"
+ },
+ "ja": {
+  "title": "きいて文をつくろう",
+  "desc": "文を1回きいて、ことばをならべてそのとおりにつくろう",
+  "prompt": "文をきいて、そのとおりにつくろう",
+  "listen": "文をきく",
+  "again": "もういちど",
+  "build": "文をつくる",
+  "peek": "文を読んでね。すぐ消えるよ",
+  "scrambleDesc": "ばらばらのことばをならべて、文をもどそう"
+ },
+ "ko": {
+  "title": "듣고 문장 만들기",
+  "desc": "문장을 한 번 듣고, 보지 않고, 들은 그대로 만들어요",
+  "prompt": "문장을 듣고 그대로 만들어요",
+  "listen": "문장 듣기",
+  "again": "한 번 더",
+  "build": "문장 만들기",
+  "peek": "문장을 읽어 봐요, 곧 사라져요",
+  "scrambleDesc": "단어가 섞였어요. 문장을 다시 순서대로 놓아 봐요"
+ },
+ "nl": {
+  "title": "Luister en maak de zin",
+  "desc": "Luister één keer naar een zin, zonder te kijken, en maak hem precies na met de woorden",
+  "prompt": "Luister naar de zin en maak hem daarna precies na",
+  "listen": "Luister naar de zin",
+  "again": "Nog een keer",
+  "build": "Maak de zin",
+  "peek": "Lees de zin, hij verdwijnt zo weer",
+  "scrambleDesc": "De woorden staan door elkaar, zet de zin weer in de goede volgorde"
+ },
+ "nr": {
+  "title": "Yizwa bese wakhe umutjho",
+  "desc": "Yizwa umutjho woke kanye, ungawuboni, bese uwakha kanye njengombana unjalo ngamezwi wawo",
+  "prompt": "Yizwa umutjho, bese uwakha kanye njengombana unjalo",
+  "listen": "Yizwa umutjho",
+  "again": "Kanye godu",
+  "build": "Yakha umutjho",
+  "peek": "Funda umutjho, uzonyamalala msinyana",
+  "scrambleDesc": "Amezwi ahlangahlangene, buyisela umutjho ngendlela efaneleko"
+ },
+ "nso": {
+  "title": "Theeletša gomme o age lefoko",
+  "desc": "Theeletša lefoko ka moka gatee, o sa le bone, gomme o le age ka wona mantšu a lona",
+  "prompt": "Theeletša lefoko, ke moka o le age ka mo le lego ka gona",
+  "listen": "Theeletša lefoko",
+  "again": "Gatee gape",
+  "build": "Aga lefoko",
+  "peek": "Bala lefoko, le tlo timelela ka nakwananyana",
+  "scrambleDesc": "Mantšu a hlakane, bušetša lefoko ka tatelano ya lona"
+ },
+ "pl": {
+  "title": "Posłuchajcie i ułóżcie zdanie",
+  "desc": "Posłuchajcie całego zdania tylko raz, bez podglądu, i ułóżcie je dokładnie z tych słów",
+  "prompt": "Posłuchajcie zdania, potem ułóżcie je dokładnie",
+  "listen": "Posłuchajcie zdania",
+  "again": "Jeszcze raz",
+  "build": "Ułóżcie zdanie",
+  "peek": "Przeczytajcie zdanie, zaraz zniknie",
+  "scrambleDesc": "Słowa się pomieszały, ułóżcie zdanie po kolei"
+ },
+ "pt": {
+  "title": "Ouça e monte a frase",
+  "desc": "Ouça uma frase inteira uma vez, sem ver, e monte igualzinha com as palavras",
+  "prompt": "Ouça a frase e depois monte igualzinha",
+  "listen": "Ouvir a frase",
+  "again": "Mais uma vez",
+  "build": "Montar a frase",
+  "peek": "Leia a frase: ela vai sumir já já",
+  "scrambleDesc": "As palavras se misturaram: coloque a frase na ordem certa"
+ },
+ "ru": {
+  "title": "Послушайте и соберите предложение",
+  "desc": "Послушайте предложение один раз и соберите его слово в слово",
+  "prompt": "Послушайте предложение, потом соберите его точно так же",
+  "listen": "Слушать предложение",
+  "again": "Ещё раз",
+  "build": "Собрать предложение",
+  "peek": "Прочитайте предложение, оно скоро исчезнет",
+  "scrambleDesc": "Слова перепутались, расставьте предложение по порядку"
+ },
+ "sk": {
+  "title": "Počuj a poskladaj vetu",
+  "desc": "Raz si vypočuj celú vetu, bez pozerania, a poskladaj ju presne z jej slov",
+  "prompt": "Vypočuj vetu a potom ju poskladaj presne",
+  "listen": "Vypočuť vetu",
+  "again": "Ešte raz",
+  "build": "Poskladať vetu",
+  "peek": "Prečítaj si vetu, o chvíľu zmizne",
+  "scrambleDesc": "Slová sa pomiešali, daj vetu znova do poradia"
+ },
+ "ss": {
+  "title": "Lalela, wakhe umusho",
+  "desc": "Lalela umusho wonkhe kanye, ungewuboni, bese uwakha ngalawo magama nje",
+  "prompt": "Lalela umusho, bese uwakha ngendlela lefanako",
+  "listen": "Lalela umusho",
+  "again": "Kanye futsi",
+  "build": "Yakha umusho",
+  "peek": "Fundza umusho, utawunyamalala masinyane",
+  "scrambleDesc": "Emagama adidanile, buyisela umusho ngendlela yawo"
+ },
+ "st": {
+  "title": "Mamela, o hahe polelo",
+  "desc": "Mamela polelo e felletseng hang feela, o sa e bone, ebe o e haha hantle ka mantswe a yona",
+  "prompt": "Mamela polelo, ebe o e haha hantle",
+  "listen": "Mamela polelo",
+  "again": "Hape",
+  "build": "Haha polelo",
+  "peek": "Bala polelo: e tla nyamela kapele",
+  "scrambleDesc": "Mantswe a ferekanne, a behe hape ka tatellano"
+ },
+ "sw": {
+  "title": "Sikiliza na unda sentensi",
+  "desc": "Sikiliza sentensi nzima mara moja bila kuiona, kisha iunde kama ilivyo",
+  "prompt": "Sikiliza sentensi, kisha iunde kama ilivyo",
+  "listen": "Sikiliza sentensi",
+  "again": "Tena",
+  "build": "Unda sentensi",
+  "peek": "Soma sentensi, itatoweka baada ya muda mfupi",
+  "scrambleDesc": "Maneno yamechanganyika, rudisha sentensi kwa mpangilio"
+ },
+ "th": {
+  "title": "ฟังแล้วเรียงประโยค",
+  "desc": "ฟังประโยคเต็มครั้งเดียวโดยไม่เห็น แล้วเรียงคำให้เหมือนเดิม",
+  "prompt": "ฟังประโยค แล้วเรียงให้เหมือนเดิม",
+  "listen": "ฟังประโยค",
+  "again": "ฟังอีกครั้ง",
+  "build": "เรียงประโยค",
+  "peek": "อ่านประโยคนี้นะ เดี๋ยวจะหายไป",
+  "scrambleDesc": "คำสลับกันอยู่ ช่วยเรียงประโยคให้ถูก"
+ },
+ "tn": {
+  "title": "Utlwa mme o age polelo",
+  "desc": "Utlwa polelo yotlhe gangwe fela, o sa e bone, mme o e age fela ka mafoko a yone",
+  "prompt": "Utlwa polelo, o bo o e aga fela jaaka e ntse",
+  "listen": "Utlwa polelo",
+  "again": "Gangwe gape",
+  "build": "Aga polelo",
+  "peek": "Bala polelo: e tla nyelela ka bonako",
+  "scrambleDesc": "Mafoko a tlhakanetse, a busetse mo tatelanong"
+ },
+ "tr": {
+  "title": "Dinle ve cümleyi kur",
+  "desc": "Bir cümleyi görmeden bir kez dinle, sonra kelimeleriyle aynısını kur",
+  "prompt": "Cümleyi dinle, sonra aynısını kur",
+  "listen": "Cümleyi dinle",
+  "again": "Bir daha",
+  "build": "Cümleyi kur",
+  "peek": "Cümleyi oku, birazdan kaybolacak",
+  "scrambleDesc": "Kelimeler karıştı, cümleyi doğru sıraya koy"
+ },
+ "ts": {
+  "title": "Yingisa u aka xivulwa",
+  "desc": "Yingisa xivulwa hinkwaxo kan'we, u nga xi voni, kutani u xi aka hi marito ya xona hi ku fana",
+  "prompt": "Yingisa xivulwa, kutani u xi aka hi ku fana",
+  "listen": "Yingisa xivulwa",
+  "again": "Nakambe",
+  "build": "Aka xivulwa",
+  "peek": "Hlaya xivulwa: xi ta nyamalala hi xinkarhana",
+  "scrambleDesc": "Marito ma hlanganile, tlherisela xivulwa hi ndlela leyinene"
+ },
+ "uk": {
+  "title": "Послухайте і складіть речення",
+  "desc": "Послухайте ціле речення один раз і складіть його точно з тих самих слів",
+  "prompt": "Послухайте речення, а тоді складіть його точно",
+  "listen": "Послухати речення",
+  "again": "Ще раз",
+  "build": "Скласти речення",
+  "peek": "Прочитайте речення, воно скоро зникне",
+  "scrambleDesc": "Слова переплуталися, складіть речення в правильному порядку"
+ },
+ "ve": {
+  "title": "Pfelani ni age fhungo",
+  "desc": "Pfelani fhungo ḽoṱhe luthihi fhedzi ni songo ḽi vhona, ni ḓo ḽi fhaṱa kokotolo nga maipfi aḽo",
+  "prompt": "Pfelani fhungo, ni kone u ḽi fhaṱa kokotolo",
+  "listen": "Pfelani fhungo",
+  "again": "Hafhu",
+  "build": "Agani fhungo",
+  "peek": "Vhalani fhungo, ḽi ḓo ṱavhanya u nyamalala",
+  "scrambleDesc": "Maipfi o ṱanganelana, vhuyedzedzani fhungo nga nḓila yone"
+ },
+ "vi": {
+  "title": "Nghe rồi xếp câu",
+  "desc": "Nghe cả câu một lần, không nhìn chữ, rồi xếp lại đúng từng từ",
+  "prompt": "Nghe câu rồi xếp lại cho đúng",
+  "listen": "Nghe câu",
+  "again": "Nghe lại",
+  "build": "Xếp câu",
+  "peek": "Đọc câu này, lát nữa sẽ ẩn đi",
+  "scrambleDesc": "Các từ bị xáo trộn, hãy xếp lại thành câu đúng"
+ },
+ "xh": {
+  "title": "Mamela uze wakhe isivakalisi",
+  "desc": "Mamela isivakalisi kube kanye, ungasiboni, uze usakhe kanye ngamagama aso",
+  "prompt": "Mamela isivakalisi, uze usakhe kanye",
+  "listen": "Mamela isivakalisi",
+  "again": "Phinda",
+  "build": "Yakha isivakalisi",
+  "peek": "Funda isivakalisi, siza kunyamalala kamsinya",
+  "scrambleDesc": "Amagama axubekile, buyisela isivakalisi ngokolandelelwano"
+ },
+ "zh-CN": {
+  "title": "听一听，拼句子",
+  "desc": "先听完整的一句话，不看文字，再把它一个字不差地拼出来",
+  "prompt": "先听句子，再一个字不差地拼出来",
+  "listen": "听句子",
+  "again": "再听一次",
+  "build": "拼句子",
+  "peek": "看看句子，它马上就会消失",
+  "scrambleDesc": "单词顺序打乱了，把句子排好"
+ },
+ "zh-TW": {
+  "title": "聽一聽，排句子",
+  "desc": "先聽完整一句話，不先看文字，再把單字照原樣排出來",
+  "prompt": "先聽句子，再照原樣排出來",
+  "listen": "聽句子",
+  "again": "再聽一次",
+  "build": "排句子",
+  "peek": "看一下句子，等一下就會消失",
+  "scrambleDesc": "單字被打亂了，把句子排回正確順序"
+ },
+ "zu": {
+  "title": "Lalela, wakhe umusho",
+  "desc": "Lalela umusho wonke kanye, ungawuboni, bese uwakha wona lowo ngamazwi awo",
+  "prompt": "Lalela umusho, bese uwakha wona lowo",
+  "listen": "Lalela umusho",
+  "again": "Phinda",
+  "build": "Yakha umusho",
+  "peek": "Funda umusho, uzonyamalala maduzane",
+  "scrambleDesc": "Amagama adidekile, buyisela umusho ngendlela efanele"
+ }
+}

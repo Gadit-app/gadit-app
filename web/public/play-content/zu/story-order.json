@@ -1,0 +1,520 @@
+{
+ "g12": [
+  {
+   "t": "Ekilasini Namuhla",
+   "e": "🏫",
+   "s": [
+    "UNomsa usesikoleni ekilasini namuhla.",
+    "Uthisha ubhala igama ebhodini.",
+    "Bese uNomsa ulikopisha kahle.",
+    "Ekupheleni ufunda umugqa wakhe."
+   ]
+  },
+  {
+   "t": "Abangani Ababili",
+   "e": "🧒",
+   "s": [
+    "ULindiwe usebaleni noThabo ntambama.",
+    "Baqala ngokubingelelana ngenjabulo enkulu.",
+    "Bese bedlala ibhola ndawonye.",
+    "Ekugcineni bahlale phansi baxoxe."
+   ]
+  },
+  {
+   "t": "Izinkukhu Zasepulazini",
+   "e": "🐔",
+   "s": [
+    "UAnele usepulazini noBaba ekuseni.",
+    "Baqala ngokuvulela izinkukhu isibaya.",
+    "Bese bethela ummbila phansi.",
+    "Ekugcineni izinkukhu ziqoqa ukudla."
+   ]
+  },
+  {
+   "t": "Usuku Emfuleni",
+   "e": "🌿",
+   "s": [
+    "UZama usemfuleni noMama namuhla.",
+    "Babona izinyoni ziphuza amanzi.",
+    "Bese bebuka amafu amhlophe.",
+    "Ekugcineni babuyela ekhaya behleka."
+   ]
+  },
+  {
+   "t": "Imbewu Encane",
+   "e": "🌱",
+   "s": [
+    "UThandi usesivandeni noMalume ekuseni.",
+    "Ufaka imbewu emhlabathini kuqala.",
+    "Bese ethela amanzi kancane.",
+    "Ekugcineni balinda amahlumela aphume."
+   ]
+  },
+  {
+   "t": "Isobho Sasekhaya",
+   "e": "🥣",
+   "s": [
+    "UNokwazi usekhishini noMama kusihlwa.",
+    "Bageza izaqathe kuqala etafuleni.",
+    "Bese bazisika zibe zincane.",
+    "Ekugcineni isobho sinuka kamnandi."
+   ]
+  },
+  {
+   "t": "Umdlalo Webhola",
+   "e": "⚽",
+   "s": [
+    "USibusiso usebaleni lebhola namuhla.",
+    "Uqala ngokugqoka izicathulo zakhe.",
+    "Bese egijima alandele ibhola.",
+    "Ekugcineni iqembu lakhe liyajabula."
+   ]
+  },
+  {
+   "t": "Umbhoshongo Wamabhulokhi",
+   "e": "🧱",
+   "s": [
+    "UAyanda usegumbini noZinzi ntambama.",
+    "Baqala ngokukhetha amabhulokhi anemibala.",
+    "Bese bakha umbhoshongo omude.",
+    "Ekugcineni bahleka uma uwe."
+   ]
+  },
+  {
+   "t": "Uhambo Ngebhasi",
+   "e": "🚌",
+   "s": [
+    "UMusa usebhasi noMausi namuhla.",
+    "Kuqala babuka izindlu ngamafasitela.",
+    "Bese behla esitobhini esikhulu.",
+    "Ekugcineni bafika emakethe bejabule."
+   ]
+  },
+  {
+   "t": "Usuku Solwandle",
+   "e": "🏖️",
+   "s": [
+    "USne usesihlabathini noBaba ekuseni.",
+    "Uqoqa amagobolondo eduze kwamanzi.",
+    "Bese bakha inqaba yesihlabathi.",
+    "Ekugcineni amagagasi asondela kancane."
+   ]
+  },
+  {
+   "t": "Ukudlala Epaki",
+   "e": "🛝",
+   "s": [
+    "ULebo usepaki noMfowabo namhlanje.",
+    "Uqala ngokukhwela esilayidini eside.",
+    "Bese egibela ujingi phezulu.",
+    "Ekugcineni badla amawolintshi ebhentshini."
+   ]
+  },
+  {
+   "t": "Imvula Iyeza",
+   "e": "🌧️",
+   "s": [
+    "UThemba useverandeni noGogo namuhla.",
+    "Umoya opholile ushaya kuqala.",
+    "Bese amafu amnyama ayahlangana.",
+    "Ekugcineni imvula encane iyana."
+   ]
+  },
+  {
+   "t": "Ushukela Emanzini",
+   "e": "🔬",
+   "s": [
+    "UNandi usekhishini noBaba ntambama.",
+    "Bafaka amanzi engilazini kuqala.",
+    "Bese bathela ushukela phakathi.",
+    "Ekugcineni ushukela uyancibilika emanzini."
+   ]
+  },
+  {
+   "t": "Usuku Lokuzalwa",
+   "e": "🎂",
+   "s": [
+    "UKhaya usekhaya noMngani namuhla.",
+    "Kuqala uvula ibhokisi lesipho.",
+    "Bese becula bonke bemamatheka.",
+    "Ekugcineni badla ikhekhe elimnandi."
+   ]
+  },
+  {
+   "t": "Usizo LukaBusisiwe",
+   "e": "🧽",
+   "s": [
+    "UBusisiwe usekhishini noMama ekuseni.",
+    "Uqala ngokugeza izinkomishi ezincane.",
+    "Bese ezomisa ngethawula elomile.",
+    "Ekugcineni uzibeka eshalofini kahle."
+   ]
+  },
+  {
+   "t": "Imbali Yephepha",
+   "e": "🌸",
+   "s": [
+    "USamke usegumbini noDadewabo ntambama.",
+    "Baqala ngokusika iphepha elibomvu.",
+    "Bese baligoqa lenze imbali.",
+    "Ekugcineni balinamathisela odongeni lwabo."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Igumbi Elihlanzekile",
+   "e": "🏠",
+   "s": [
+    "ULuyanda usekhaya noGogo ekuseni ngaphambi kwesikole.",
+    "Kuqala ugoqa izingubo zakhe azibeke esitulweni.",
+    "Bese esula itafula ngoba lifafazwe imvuthu.",
+    "Ngemva kwalokho uGogo umcela avale iwindi.",
+    "Ekugcineni baphuza itiye elishisayo behleli ndawonye."
+   ]
+  },
+  {
+   "t": "Umsebenzi Wokufunda",
+   "e": "📚",
+   "s": [
+    "UNomfundo usesikoleni ekilasini nomngani wakhe uZinhle.",
+    "Kuqala uthisha unika abafundi umsebenzi omfushane wokufunda.",
+    "Bese uNomfundo ufunda isigaba sakhe ngezwi elicacile.",
+    "Ngemva kwalokho ubhala impendulo yakhe encwadini.",
+    "Ekupheleni uthisha umncoma ngoba ubhale kahle."
+   ]
+  },
+  {
+   "t": "Ntambama Epaki",
+   "e": "🌳",
+   "s": [
+    "UAphiwe usepaki noSiphesihle ntambama emva kwesikole.",
+    "Kuqala babelana ngamawolintshi ahlutshiwe ebhentshini elide.",
+    "Bese bedlala umacashelana phakathi kwezihlahla ezincane.",
+    "Ngemva kwalokho bahlalela utshani baxoxe ngezifundo.",
+    "Ekugcineni babuyela emakhaya sebemomotheka kakhulu bonke."
+   ]
+  },
+  {
+   "t": "UBhova Uyajabula",
+   "e": "🐕",
+   "s": [
+    "USandile usegcekeni nenja yakhe encane uBhova.",
+    "Kuqala uyigcwalisa ukudla esitsheni sayo esiluhlaza.",
+    "Bese uyibiza ngegama ukuze ize ngokushesha.",
+    "Ngemva kwalokho bayahamba bayozungeza umuzi kancane.",
+    "Ekugcineni uBhova ulala emnyango enelisekile namuhla."
+   ]
+  },
+  {
+   "t": "Izimbuzi ZikaBaba",
+   "e": "🐐",
+   "s": [
+    "UThobeka usepulazini noBaba eduze kwesibaya sezimbuzi.",
+    "Kuqala bavula isango izimbuzi ziphume ziye otshanini.",
+    "Bese uThobeka ugcwalisa ibhakede ngamanzi ahlanzekile.",
+    "Ngemva kwalokho izimbuzi ziphuza bese zidla amahlamvu.",
+    "Ekugcineni uBaba uvala isango abazisebenzile namhlanje."
+   ]
+  },
+  {
+   "t": "Ukuvakasha Ehlathini",
+   "e": "🦋",
+   "s": [
+    "UNokuthula usehlathini noMalume ekuseni ngosuku olupholile.",
+    "Kuqala bezwa izinyoni zicula phezulu emagatsheni.",
+    "Bese bebona uvemvane luhlala embalini ephuzi.",
+    "Ngemva kwalokho baqoqa amaqabunga awile ukuze bawafunde.",
+    "Ekugcineni babuyela endleleni bebambe izithombe ezingqondweni."
+   ]
+  },
+  {
+   "t": "Isivande Siyathela",
+   "e": "🍅",
+   "s": [
+    "UAmahle usesivandeni noMama emva kwemvula yasekuseni.",
+    "Kuqala baxegisa umhlabathi nxazonke kwezitshalo zotamatisi.",
+    "Bese besusa ukhula olude olufihle iziqu.",
+    "Ngemva kwalokho bathela amanzi athambile ngezinkomishi ezindala.",
+    "Ekugcineni uMama uthi isivande sizokhula kahle manje."
+   ]
+  },
+  {
+   "t": "Ukuzilolonga Kwebhola",
+   "e": "⚽",
+   "s": [
+    "USifiso usebaleni lebhola nomqeqeshi wakhe ngoMgqibelo ekuseni.",
+    "Kuqala benza ukuzivocavoca ngokugijima bezungeza insimu kabili.",
+    "Bese umqeqeshi ubanika izindlela zokudlulisa ibhola ngamafuphi.",
+    "Ngemva kwalokho uSifiso ushaya igoli phakathi kwezinti.",
+    "Ekugcineni iqembu lihlala phansi liphuze amanzi."
+   ]
+  },
+  {
+   "t": "Amaqhuzu Etafuleni",
+   "e": "🧩",
+   "s": [
+    "UZola usegumbini noMinenhle bedlala ngamaqhuzu anemibala.",
+    "Kuqala bakhetha izingcezu ezinkulu bazibeke eceleni.",
+    "Bese behlanganisa ezonqenqemeni ukwenza uhlaka kuqala.",
+    "Ngemva kwalokho baqhubeka befuna izithombe ezifanayo phakathi.",
+    "Ekugcineni umfanekiso wendlulamithi uyavela, bobabili bajabule."
+   ]
+  },
+  {
+   "t": "Isitimela SiyaGogo",
+   "e": "🚆",
+   "s": [
+    "UMihlali usesitimeleni noMama beya kugogo eThekwini.",
+    "Kuqala bahlala eduze kwefasitela babuke imigwaqo idlula.",
+    "Bese uMama umkhombisa izintaba ezikude ngokumamatheka.",
+    "Ngemva kwalokho badla amaqebelengwane abepakishwe ekhaya.",
+    "Ekugcineni behla esiteshini, uGogo esebalindile khona."
+   ]
+  },
+  {
+   "t": "Ogwini Lwasehlobo",
+   "e": "🌊",
+   "s": [
+    "ULesedi usolwandle noBaba ngosuku olushisayo lwehlobo.",
+    "Kuqala bacwilisa izinyawo emanzini abandayo amagagasi efika.",
+    "Bese uLesedi uqoqa amagobolondo acwebezelayo ogwini olumanzi.",
+    "Ngemva kwalokho bakha inqaba yesihlabathi enomnyango omncane.",
+    "Ekugcineni ilanga lishona, babuye begcwele izindaba ezinhle."
+   ]
+  },
+  {
+   "t": "Usuku Epaki",
+   "e": "🛝",
+   "s": [
+    "UHlengiwe usepaki noMfowabo omncane ngeSonto ntambama.",
+    "Kuqala umphusha kujingi kancane aze ahleke kakhulu.",
+    "Bese bobabili begibela isilayidi esibomvu esicwebezelayo.",
+    "Ngemva kwalokho baphumula emthunzini bedla ubhanana ababewuphethe.",
+    "Ekugcineni bahamba bevalelisa kwezinye izingane ezidlalayo."
+   ]
+  },
+  {
+   "t": "Ukuqala Kobusika",
+   "e": "🧥",
+   "s": [
+    "UNjabulo useverandeni noGogo ngesikhathi kuqala ubusika ekhaya.",
+    "Kuqala babona inkungu encane phezu kwengadi ekuseni.",
+    "Bese uGogo umgqokisa ijezi ngoba umoya upholile.",
+    "Ngemva kwalokho bahlala elangeni befudumeza izandla zabo.",
+    "Ekugcineni UNjabulo uthi uyabuthanda ubusika obuthule."
+   ]
+  },
+  {
+   "t": "Uvivinyo Loshukela",
+   "e": "🧪",
+   "s": [
+    "UNolwazi usekhishini noBaba benza uvivinyo lwamanzi noshukela.",
+    "Kuqala bafaka isipuni sikashukela engilazini yamanzi afudumele.",
+    "Bese uNolwazi uxova ngenduku aze anyamalale amasuntswana.",
+    "Ngemva kwalokho uBaba uchaza ukuthi ushukela uyancibilika.",
+    "Ekugcineni babhala abakubonile ephepheni ukuze bakukhumbule."
+   ]
+  },
+  {
+   "t": "Ikhekhe Lokuzalwa",
+   "e": "🎉",
+   "s": [
+    "UPhila usekhaya nabangani ngosuku lwakhe lokuzalwa namhlanje.",
+    "Kuqala ubeka izinkomishi ezinemibala etafuleni elikhulu.",
+    "Bese abangani becula beqhwakela ngezandla ngenjabulo enkulu.",
+    "Ngemva kwalokho uvula isipho ngasinye abheke amagama.",
+    "Ekugcineni bonke badla ikhekhe bese bedansa kancane."
+   ]
+  },
+  {
+   "t": "Emtatsheni Wezincwadi",
+   "e": "📖",
+   "s": [
+    "USiyanda usemtatsheni wezincwadi nothisha ngemva kwesifundo sokufunda.",
+    "Kuqala uhamba kancane phakathi kwamashalofu ebuka izihloko.",
+    "Bese ekhetha incwadi yezilwane enezithombe eziningi ngaphakathi.",
+    "Ngemva kwalokho uhlala etafuleni afunde isigaba sokuqala.",
+    "Ekugcineni uyibuyisa kahle, athathe nenye azoyifunda ekhaya."
+   ]
+  },
+  {
+   "t": "Ukuya Emakethe",
+   "e": "🧺",
+   "s": [
+    "UAsanda usemakethe noMama ngoMgqibelo ekuseni kakhulu.",
+    "Kuqala badlula etafuleni lezithelo ezinuka kamnandi kakhulu.",
+    "Bese uMama ekhetha utamatisi obomvu nesipinashi esisha.",
+    "Ngemva kwalokho uAsanda uphatha isikhwama esilula ngokuqapha.",
+    "Ekugcineni babuyela ekhaya bezoxova isidlo sakusihlwa."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Igumbi Lezivakashi",
+   "e": "🪟",
+   "s": [
+    "ULindokuhle usekhaya noGogo ekuseni, belungisa igumbi lezivakashi ndawonye.",
+    "Kuqala bavula amafasitela ukuze kungene umoya omusha nelanga.",
+    "Bese uLindokuhle agoqa izingubo zombhede azibeke kahle ekhabetheni.",
+    "Ngemva kwalokho uGogo usula isibuko, igumbi liqale ukucwebezela.",
+    "Ekugcineni bobabili bahlala phansi bencoma umsebenzi wabo ohlanzekile."
+   ]
+  },
+  {
+   "t": "Elabhorethri Yesayensi",
+   "e": "🔬",
+   "s": [
+    "UNokwanda usesikoleni elabhorethri yesayensi nothisha wakhe ntambama namuhla.",
+    "Kuqala uthisha ukhombisa izingilazi zokulinganisa namathisipuni okuhlola kubo.",
+    "Bese uNokwanda efaka usawoti emanzini abone uncibilika kancane.",
+    "Ngemva kwalokho baxoxa ngokuthi izinhlayiyana ziyasabalala emanzini zonke.",
+    "Ekugcineni ubhala umphumela encwadini, eqonda kangcono isifundo sanamuhla."
+   ]
+  },
+  {
+   "t": "Abangani Namabhayisikili",
+   "e": "🚲",
+   "s": [
+    "UThobani usepaki noBonga ngeSonto, bephethe amabhayisikili abo amancane.",
+    "Kuqala bahamba emzileni oyisicaba behlola amabhuleki namathayi kahle.",
+    "Bese begijima kancane, belandelana ukuze kungabikho ophuthuma kakhulu.",
+    "Ngemva kwalokho bema emthunzini baphuze amanzi baxoxe ngezinhlelo zesonto.",
+    "Ekugcineni babuyela emakhaya bezizwa bejabule futhi beqinile namuhla."
+   ]
+  },
+  {
+   "t": "Ekuseni Epulazini",
+   "e": "🐄",
+   "s": [
+    "USanelisiwe usepulazini noMalume, eduze kwesibaya sezinkomo ekuseni kakhulu.",
+    "Kuqala bafaka utshani obomile emkhombeni ukuze izinkomo zidle.",
+    "Bese uMalume emkhombisa indlela ubisi oluqhamuka ngayo emabeleni.",
+    "Ngemva kwalokho bachaza ukuthi ubisi bugcinwa bubanda ukuze buhlale busha.",
+    "Ekugcineni uSanelisiwe ubhala amanothi ngoba ufuna ukukhumbula konke."
+   ]
+  },
+  {
+   "t": "Umfula Nezinyosi",
+   "e": "🐝",
+   "s": [
+    "UNaledi usehlathini noMama ekuseni, bephesheya komfula omncane ocwebile.",
+    "Kuqala bezwa ukugquma komoya phakathi kwezihlahla ezinde zomdabu.",
+    "Bese uNaledi ebona uvemvane lume embalini ngoba ludonsa umpe.",
+    "Ngemva kwalokho uMama uchaza ukuthi umpe usiza izinyosi zenze uju.",
+    "Ekugcineni babuyela endleleni bethwele izinkumbulo ezithule nezimnandi ekhanda."
+   ]
+  },
+  {
+   "t": "Isivande Sesikole",
+   "e": "🥬",
+   "s": [
+    "UZinhle usesivandeni sesikole nothisha, phakathi kwemibhede yemifino emincane.",
+    "Kuqala baxuba umquba nomhlabathi ukuze izitshalo zithole umsoco.",
+    "Bese betshala isipinashi emigqeni elinganayo, beshiya izikhala zokukhula.",
+    "Ngemva kwalokho bathela amanzi kancane ukuze imbewu ingagelezi.",
+    "Ekugcineni uZinhle uyamamatheka ebona umsebenzi wokubekezela uqala kahle."
+   ]
+  },
+  {
+   "t": "Ukuzilolonga Kokusubatha",
+   "e": "🏃",
+   "s": [
+    "UMusa usebaleni lezokusubatha nomqeqeshi, ngesikhathi sokuzilolonga sasekuseni namhlanje.",
+    "Kuqala benza ukwelula imisipha ukuze umzimba ulungele ukugijima kahle.",
+    "Bese uMusa egijima imijikelezo emithathu, ephefumula ngendlela ehlelekile.",
+    "Ngemva kwalokho umqeqeshi umfundisa ukugcina ijubane lingehli ekugcineni.",
+    "Ekugcineni uyaphola ngokuhamba kancane, ezwa amandla ekhulile emilenzeni."
+   ]
+  },
+  {
+   "t": "Amaqhuzu Omkhulu",
+   "e": "🧩",
+   "s": [
+    "UQiniso usegumbini noNobuhle, behlanganisa umdlalo wamaqhuzu omkhulu etafuleni.",
+    "Kuqala bahlukanisa izingcezu ngombala nangesimo ukuze kube lula.",
+    "Bese bafuna izingcezu zomngcele ngoba zakha uhlaka lokuqala.",
+    "Ngemva kwalokho bagcwalisa phakathi, umfanekiso wepulazi uqale ukubonakala.",
+    "Ekugcineni bayawuqeda, bese bewuphakamisa babonise uMama ngokuziqhenya kakhulu."
+   ]
+  },
+  {
+   "t": "Uhambo Ngesitimela",
+   "e": "🚆",
+   "s": [
+    "UNondumiso usesiteshini noBaba, belinde isitimela esiya eMgungundlovu namhlanje.",
+    "Kuqala bethenga amathikithi, bese befunda isikhathi esibhalwe ebhodini.",
+    "Bese bangena esitimeleni bathole izihlalo eduze kwefasitela elikhulu.",
+    "Ngemva kwalokho babuka amasimu nemifula kudlula ngokushesha ngaphandle.",
+    "Ekugcineni bafika bedinwe kancane, kodwa benothiswe uhambo olusha."
+   ]
+  },
+  {
+   "t": "Usawoti Wolwandle",
+   "e": "🌊",
+   "s": [
+    "UOwethu usolwandle noMausi, ekuseni lapho amagagasi ekhanya elangeni.",
+    "Kuqala babona amanzi eshintsha abe luhlaza okwesibhakabhaka ekujuleni.",
+    "Bese uMausi uchaza ukuthi usawoti wenza amanzi olwandle abe nosawoti.",
+    "Ngemva kwalokho baqoqa udoti omncane ukuze ugu luhlale luhlanzekile.",
+    "Ekugcineni bahlala esihlabathini bethule, belalela umsindo opholile wamagagasi."
+   ]
+  },
+  {
+   "t": "Ipaki Likamasipala",
+   "e": "🦚",
+   "s": [
+    "UAphiwe usepaki likamasipala noDadewabo, phakathi kwezihlahla namabhentshi amaningi.",
+    "Kuqala bahamba emzileni wamatshe bebuka amaphigogo echwensa eduze.",
+    "Bese behlala edamini elincane, babale amadada adlula kancane.",
+    "Ngemva kwalokho badla amasitrobheri besula izandla ngamaphepha amanzi.",
+    "Ekugcineni bethatha izithombe, bese babuyela ekhaya benomoya omnandi."
+   ]
+  },
+  {
+   "t": "Ukuqala Kwentwasahlobo",
+   "e": "🌼",
+   "s": [
+    "USamukelisiwe useverandeni noGogo, ngosuku lokuqala lwentwasahlobo ekhaya namuhla.",
+    "Kuqala babona amahlumela amasha ephuma emagatsheni abebonakala omile.",
+    "Bese imimoya efudumele iqeda ukubanda obekuhlala lapha ekuseni.",
+    "Ngemva kwalokho uGogo uthi izinyoni zivame ukwakha izidleke ngalesi sikhathi.",
+    "Ekugcineni USamukelisiwe ubhala inkondlo emfushane ngenjabulo yentwasahlobo namuhla."
+   ]
+  },
+  {
+   "t": "Ukuhlunga Amanzi",
+   "e": "🧪",
+   "s": [
+    "UKwezi usekilasini lesayensi noNkosikazi Dlamini, belungiselela uvivinyo lokuhlunga amanzi.",
+    "Kuqala bafaka amatshe amancane, isihlabathi, nekotini ebhodleleni elisikiwe.",
+    "Bese bethela amanzi anodaka phezulu ukuze adlule kulezo zingqimba.",
+    "Ngemva kwalokho aphuma ecacile kakhulu, ngoba udaka lunamathele endleleni.",
+    "Ekugcineni uKwezi uyaqonda ukuthi ukuhlunga kususa izingcezu ezinkulu kuphela."
+   ]
+  },
+  {
+   "t": "Usuku LukaThando",
+   "e": "🎈",
+   "s": [
+    "UThando usekhaya nabazala bakhe, belungisa usuku lwakhe lokuzalwa ntambama.",
+    "Kuqala bafutha amabhaluni bawabophe ezintanjeni ezinemibala egqamile ezahlukene.",
+    "Bese uThando ebeka amakhekhe amancane eduze kwejusi nezithelo.",
+    "Ngemva kwalokho izivakashi zifika, igumbi ligcwale izingoma nokuhleka.",
+    "Ekugcineni uvula izipho ngokubonga, wonke umuntu emshayela izandla."
+   ]
+  },
+  {
+   "t": "Usuku Emakethe",
+   "e": "🧺",
+   "s": [
+    "USibusiwe usemakethe noMama, phakathi kwamatafula emifino nezithelo eziningi.",
+    "Kuqala bayabuza amanani, bese beqhathanisa ubukhulu botamatisi obubomvu.",
+    "Bese uMama ekhetha ubhatata omile ngoba ugcina isikhathi eside.",
+    "Ngemva kwalokho uSibusiwe ubala imali, efunda ukwenza izibalo ekhanda.",
+    "Ekugcineni babuyela ekhaya, bezopheka isidlo esinempilo somndeni wonke."
+   ]
+  }
+ ]
+}

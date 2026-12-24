@@ -17,13 +17,19 @@ import { WaitText } from "@/components/WaitText";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
 import { QText } from "./QText";
+import RIDDLES_LANGS from "./riddles-langs.json";
 
 type Copy = { title: string; desc: string; ask: string; more: string; loading: string; none: string };
 const COPY: Record<string, Copy> = {
   he: { title: "מי אני?", desc: "המילים שלכם מספרות על עצמן, ומנחשים מי מדבר", ask: "מי אני?", more: "עוד רמז", loading: "כותבים חידות", none: "לא הצלחנו לכתוב חידות הפעם. נסו שוב עוד מעט." },
   en: { title: "Who am I?", desc: "Your words talk about themselves, and you guess who is speaking", ask: "Who am I?", more: "Another clue", loading: "Writing riddles", none: "We could not write riddles this time. Try again soon." },
 };
-export const riddlesCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24). */
+const ROWS = RIDDLES_LANGS as Record<string, Copy>;
+export const riddlesCopy = (lang: string): Copy => COPY[lang] ?? ROWS[lang] ?? COPY.en;
+
+/** Every interface language (2026-12-24): /api/play/my-sentence and /api/play/riddles know them all. */
+const GAME_LANGS = new Set(["he", "en", "ar", "ru", "es", "pt", "fr", "de", "cs", "sk", "it", "ja", "hi", "am", "uk", "tr", "pl", "fa", "id", "nl", "el", "zu", "vi", "fil", "af", "sw", "zh-CN", "zh-TW", "ko", "th", "bn", "da", "hu", "xh", "nso", "tn", "st", "ts", "ss", "ve", "nr"]);
 
 type Round = { word: string; meaning: string; clues: string[]; options: string[] };
 
@@ -33,7 +39,7 @@ function pickWords(pool: PlayWord[]): { lang: string; words: PlayWord[] } {
   for (const p of pool) {
     if (!p.word.trim() || !p.meaning.trim() || /\s/.test(p.word.trim())) continue;
     const l = wordLangOf(p);
-    if (l !== "he" && l !== "en") continue;
+    if (!GAME_LANGS.has(l)) continue;
     const g = groups.get(l) ?? [];
     if (!g.some((x) => x.word === p.word)) g.push(p);
     groups.set(l, g);

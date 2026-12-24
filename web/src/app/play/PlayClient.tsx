@@ -121,6 +121,10 @@ import { DUEL_GAMES, duelQuestionsFor } from "@/lib/duel-games";
 import type { DuelQuestion } from "@/lib/duel";
 import { TF_COPY } from "@/components/play/GameTrueFalse";
 import { ensurePlayContent, ensurePlayWords } from "@/lib/play-content/remote";
+import { ensureSounds, hasSounds, hasOddOne, hasGuide } from "@/lib/play-content/sounds-remote";
+import { ensureGroups, hasGroups } from "@/lib/play-content/groups-remote";
+import { ensureStoryOrder, hasStoryOrder } from "@/lib/play-content/story-order-remote";
+import { hasRelations, hasConnectives, ensureRelations, ensureConnectives } from "@/lib/play-content/relations-remote";
 import { gridGameHidden } from "@/lib/puzzles/word-search";
 import { LessonPath, type Lesson } from "@/components/play/learn/LessonPath";
 
@@ -3632,6 +3636,46 @@ const TOPIC_SRC: Record<string, [string, string, string, string, string, string,
 const SCRAMBLE_DESC: Record<string, string> = {
   he: "המילים במשפט התבלבלו: מסדרים אותן בחזרה",
   en: "The words got mixed up: put the sentence back in order",
+  // The other interface languages (scripts/sound-games-copy.mjs, 2026-12-24).
+  af: "Die woorde is deurmekaar, sit die sin weer in volgorde",
+  am: "ቃላቱ ተቀላቅለዋል, ዓረፍተ ነገሩን በቅደም ተከተል መልስ",
+  ar: "اختلطت الكلمات، أعيدوا الجملة إلى ترتيبها",
+  bn: "শব্দগুলো গুলিয়ে গেছে, বাক্যটা আবার ঠিক করে সাজাও",
+  cs: "Slova se pomíchala, vrať větu do správného pořadí",
+  da: "Ordene blev blandet. Sæt sætningen i rigtig rækkefølge",
+  de: "Die Wörter sind durcheinander, bring den Satz wieder in die richtige Reihenfolge",
+  el: "Οι λέξεις μπερδεύτηκαν, βάλτε την πρόταση ξανά στη σειρά",
+  es: "Las palabras se mezclaron: pon la frase en orden",
+  fa: "کلمه‌ها قاطی شده‌اند، جمله را دوباره به ترتیب بچینید",
+  fil: "Nagkagulo ang mga salita, ayusin ulit ang pangungusap",
+  fr: "Les mots sont mélangés, remets la phrase dans l'ordre",
+  hi: "शब्द उलट-पुलट हो गए हैं, वाक्य फिर से सही क्रम में लगाएँ",
+  hu: "Összekeveredtek a szavak, rakd vissza sorrendbe a mondatot",
+  id: "Kata-katanya acak. Susun lagi jadi kalimat",
+  it: "Le parole si sono mescolate, rimetti la frase in ordine",
+  ja: "ばらばらのことばをならべて、文をもどそう",
+  ko: "단어가 섞였어요. 문장을 다시 순서대로 놓아 봐요",
+  nl: "De woorden staan door elkaar, zet de zin weer in de goede volgorde",
+  nr: "Amezwi ahlangahlangene, buyisela umutjho ngendlela efaneleko",
+  nso: "Mantšu a hlakane, bušetša lefoko ka tatelano ya lona",
+  pl: "Słowa się pomieszały, ułóżcie zdanie po kolei",
+  pt: "As palavras se misturaram: coloque a frase na ordem certa",
+  ru: "Слова перепутались, расставьте предложение по порядку",
+  sk: "Slová sa pomiešali, daj vetu znova do poradia",
+  ss: "Emagama adidanile, buyisela umusho ngendlela yawo",
+  st: "Mantswe a ferekanne, a behe hape ka tatellano",
+  sw: "Maneno yamechanganyika, rudisha sentensi kwa mpangilio",
+  th: "คำสลับกันอยู่ ช่วยเรียงประโยคให้ถูก",
+  tn: "Mafoko a tlhakanetse, a busetse mo tatelanong",
+  tr: "Kelimeler karıştı, cümleyi doğru sıraya koy",
+  ts: "Marito ma hlanganile, tlherisela xivulwa hi ndlela leyinene",
+  uk: "Слова переплуталися, складіть речення в правильному порядку",
+  ve: "Maipfi o ṱanganelana, vhuyedzedzani fhungo nga nḓila yone",
+  vi: "Các từ bị xáo trộn, hãy xếp lại thành câu đúng",
+  xh: "Amagama axubekile, buyisela isivakalisi ngokolandelelwano",
+  "zh-CN": "单词顺序打乱了，把句子排好",
+  "zh-TW": "單字被打亂了，把句子排回正確順序",
+  zu: "Amagama adidekile, buyisela umusho ngendlela efanele",
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
@@ -3656,9 +3700,10 @@ const WORDS_IN: Record<string, [string, string]> = {
   hu: ["Szavak nyelve:", "Minden nyelv"],
 };
 const wordsInLabel = (ui: string) => (WORDS_IN[ui] ?? WORDS_IN.en)[0];
-function langNameIn(code: string, ui: string): string {
-  try { return new Intl.DisplayNames([ui], { type: "language" }).of(code) ?? code; } catch { return code; }
-}
+// The shared names (lib/i18n): a browser with no data for the interface
+// language (Zulu, Swati...) answered in its own language, so a Zulu screen
+// on a Hebrew computer listed "זולו" (QA 2026-12-24).
+const langNameIn = (code: string, ui: string): string => uiLangName(code, ui);
 
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
@@ -4062,6 +4107,26 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   useEffect(() => {
     let alive = true;
     void ensurePlayWords(lang).then(() => { if (alive) setWordsReady(true); });
+    // The opposites and connecting-words banks load ahead, so the first round opens at once.
+    if (lang !== "he") { void ensureRelations(lang); void ensureConnectives(lang); }
+    return () => { alive = false; };
+  }, [lang]);
+  // The bank of the sound games, "Odd one out" and "Guide words" in every
+  // language beyond Hebrew loads as a file too (2026-12-24). null while it loads,
+  // so a direct link waits instead of bouncing to the menu.
+  const [soundsReady, setSoundsReady] = useState<boolean | null>(lang === "he" ? true : null);
+  useEffect(() => {
+    let alive = true;
+    setSoundsReady(lang === "he" ? true : null);
+    void ensureSounds(lang).then((ok) => { if (alive) setSoundsReady(ok); });
+    return () => { alive = false; };
+  }, [lang]);
+  // "Sort into groups" and "Story order" load their bank the same way.
+  const [sortStoryReady, setSortStoryReady] = useState(lang === "he");
+  useEffect(() => {
+    let alive = true;
+    setSortStoryReady(lang === "he");
+    void Promise.all([ensureGroups(lang), ensureStoryOrder(lang)]).then(() => { if (alive) setSortStoryReady(true); });
     return () => { alive = false; };
   }, [lang]);
   const effectivePool = useMemo(() => {
@@ -4173,16 +4238,18 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   useEffect(() => { if (!loading && !user) { setLessonPending(false); setGamePending(false); } }, [loading, user]);
   // Never hold the page for long: if the words did not come, the menu shows.
   useEffect(() => { if (!gamePending) return; const tm = setTimeout(() => setGamePending(false), 12000); return () => clearTimeout(tm); }, [gamePending]);
-  // A game's own link: open it once the words have loaded.
+  // A game's own link: open it once the words have loaded (the notebook and,
+  // beyond Hebrew and English, the starter words of the language: a game that
+  // picks its rounds once found none and went back to the menu, QA 2026-12-24).
   const linkStartedRef = useRef(false);
   useEffect(() => {
-    if (!linkGame || linkStartedRef.current || pool === null) return;
+    if (!linkGame || linkStartedRef.current || pool === null || !wordsReady) return;
     linkStartedRef.current = true;
     setGamePending(false);
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (linkGame === "duel") setStage({ kind: "duel" });
     else setStage({ kind: "playing", game: linkGame as GameId });
-  }, [linkGame, pool]);
+  }, [linkGame, pool, wordsReady]);
   // The address bar always shows the game on screen, so its link can be copied
   // and sent; back on the menu it is the plain games page again.
   useEffect(() => {
@@ -4294,7 +4361,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE3_OPEN,
-      heOnly: true,
+      heOnly: !(soundsReady && hasSounds(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 10v4h4l5 4V6L8 10H4z" />
@@ -4330,7 +4397,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE3_OPEN,
-      heOnly: true,
+      heOnly: !(soundsReady && hasOddOne(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="7" cy="7" r="3" /><circle cx="17" cy="7" r="3" /><circle cx="7" cy="17" r="3" /><rect x="14" y="14" width="6" height="6" rx="1" />
@@ -4453,7 +4520,6 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE7_OPEN,
-      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a2 2 0 0 1-4 0" /><rect x="3" y="18" width="5" height="3" rx="1" /><rect x="10" y="18" width="5" height="3" rx="1" /><rect x="17" y="18" width="4" height="3" rx="1" />
@@ -4471,7 +4537,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE4_OPEN,
-      heOnly: true,
+      heOnly: !(soundsReady && hasGuide(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z" /><path d="M12 6v13" /><path d="M6 8h3M15 8h3" />
@@ -4564,7 +4630,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE6_OPEN,
-      heOnly: true,
+      heOnly: !(sortStoryReady && hasStoryOrder(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="4" width="4" height="4" rx="1" /><rect x="3" y="10" width="4" height="4" rx="1" /><rect x="3" y="16" width="4" height="4" rx="1" />
@@ -4583,7 +4649,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE6_OPEN,
-      heOnly: true,
+      heOnly: !(sortStoryReady && hasGroups(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M3 13h7l-1 7H4l-1-7zM14 13h7l-1 7h-5l-1-7z" /><rect x="9" y="3" width="6" height="5" rx="1.5" /><path d="M12 8v3" />
@@ -4770,7 +4836,6 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE1_OPEN,
-      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="5" width="7" height="5" rx="1.5" />
@@ -4791,7 +4856,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE1_OPEN,
-      heOnly: true,
+      heOnly: !hasConnectives(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="2.5" y="8" width="7" height="8" rx="2" />
@@ -4811,7 +4876,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE2_OPEN,
-      heOnly: true,
+      heOnly: !hasRelations(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 8h13l-3-3M20 16H7l3 3" />
@@ -4844,7 +4909,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !RELATIONS_SPLIT_OPEN,
-      heOnly: true,
+      heOnly: !hasRelations(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4" />
@@ -4861,7 +4926,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !RELATIONS_SPLIT_OPEN,
-      heOnly: true,
+      heOnly: !hasRelations(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M5 9h14M5 15h14" />
@@ -4898,7 +4963,6 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE3_OPEN,
-      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 20h4L19 9l-4-4L4 16v4z" /><path d="M13 7l4 4" />
@@ -4917,7 +4981,6 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE2_OPEN,
-      heOnly: true,
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="9" />
@@ -5139,13 +5202,18 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
   ];
+  // A game whose bank of this language is still loading waits for it.
+  const SOUND_BANK_GAMES = new Set<string>(["sounds", "oddone", "guide"]);
+  const BANK_LOADING = (id: string) =>
+    (SOUND_BANK_GAMES.has(id) && soundsReady === null) || ((id === "groups" || id === "storyorder") && !sortStoryReady);
   // A game hidden from this player (waiting for approval, or Hebrew only) never opens,
   // whatever link or path asked for it (2026-12-13 night review).
   useEffect(() => {
     if (stage.kind !== "playing") return;
     const g = games.find((x) => x.id === stage.game);
+    if (g && BANK_LOADING(g.id)) return;
     if (g && ((g.preview && !(tester || PREVIEW_LOCAL)) || (g.heOnly && lang !== "he") || gridGameHidden(g.id, lang))) setStage({ kind: "menu" });
-  }, [stage, tester, lang]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [stage, tester, lang, soundsReady, sortStoryReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
 
   // Word Duel questions for one game, and "play this against someone" on
@@ -5427,7 +5495,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!g.heOnly || lang === "he") && !gridGameHidden(g.id, lang) && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
+            (g) => (!g.heOnly || lang === "he") && !gridGameHidden(g.id, lang) && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he" && g.id !== "sounds") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
           // On the class screen there is no "play with someone" (Gadi 2026-12-15): it is a parent
           // against a child at home, and it can match players online; the class plays together
@@ -5462,9 +5530,15 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           const goalsOn = goalsOnFor(lang);
           const gc = goalCopy(lang);
           const hasCard = (id: string) => (id === "fort" ? goalsOn : extraCards.includes(id) || shown.some((g) => g.id === id));
-          const goals = goalsOn
-            ? GOALS.map((g) => ({ ...g, path: g.path.filter(hasCard), more: g.more.filter(hasCard) })).filter((g) => g.path.length > 0)
-            : [];
+          const goalsAll = goalsOn ? GOALS.map((g) => ({ ...g, path: g.path.filter(hasCard), more: g.more.filter(hasCard) })) : [];
+          // Outside Hebrew the letters goal has no path (its letter games are
+          // Hebrew), so its sound games and "Odd one out" open the reading goal's list (2026-12-24).
+          const lettersGoal = goalsAll.find((g) => g.id === "letters");
+          const readingGoal = goalsAll.find((g) => g.id === "reading");
+          if (lettersGoal && readingGoal && lettersGoal.path.length === 0 && lettersGoal.more.length > 0) {
+            readingGoal.more = [...lettersGoal.more.filter((id) => !readingGoal.more.includes(id) && !readingGoal.path.includes(id)), ...readingGoal.more];
+          }
+          const goals = goalsAll.filter((g) => g.path.length > 0);
           // A child with a school grade lands on the goal that fits it; a
           // goal picked in this visit wins.
           const gradeGoal = isKidPlayer && band ? (band === "pre1" || band === "g12" ? "letters" : band === "g34" ? "reading" : "vocab") : "all";

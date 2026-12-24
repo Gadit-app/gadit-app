@@ -1,0 +1,433 @@
+{
+ "g12": [
+  {
+   "t": "Hoseng Lapeng",
+   "e": "🏠",
+   "s": [
+    "Mpho o tsohile ka tlung.",
+    "Pele, a alola bethe ya hae.",
+    "Yaba o hlatsoa sefahleho le matsoho.",
+    "Qetellong, mme a mo fa motoho."
+   ]
+  },
+  {
+   "t": "Sekolong Hoseng",
+   "e": "📚",
+   "s": [
+    "Lerato o fihlile sekolong hoseng.",
+    "Pele, a lumedisa titjhere ka thabo.",
+    "Yaba bana ba bala pale.",
+    "Qetellong, ba ngola mosebetsi wa bona."
+   ]
+  },
+  {
+   "t": "Papadi ya Bolo",
+   "e": "🤝",
+   "s": [
+    "Thabo o bapala le metswalle jareteng.",
+    "Pele, ba lahlela bolo hodimo.",
+    "Yaba Neo a e tshwara.",
+    "Qetellong, bohle ba tsheha hamonate."
+   ]
+  },
+  {
+   "t": "Dikgoho Sakeng",
+   "e": "🐔",
+   "s": [
+    "Ntate Sello o ya sakeng.",
+    "Pele, o bulela dikgoho heke.",
+    "Yaba a di qhalela poone.",
+    "Qetellong, dikgoho tsa kokota fatshe."
+   ]
+  },
+  {
+   "t": "Leralleng Hoseng",
+   "e": "🌼",
+   "s": [
+    "Boikanyo o tsamaya leralleng le ntatae.",
+    "Pele, ba bona dipalesa tse nyane.",
+    "Yaba serurubele sa dula hodima tsona.",
+    "Qetellong, ba kgutla ba thabile."
+   ]
+  },
+  {
+   "t": "Peo Serapeng",
+   "e": "🌱",
+   "s": [
+    "Mamello o sebetsa serapeng sa lapeng.",
+    "Pele, o epela peo mobung.",
+    "Yaba o nosetsa ka nkgo.",
+    "Hamorao, mahlomela a manyane a hlaha."
+   ]
+  },
+  {
+   "t": "Diphaphatha le Nkgono",
+   "e": "🍞",
+   "s": [
+    "Koketso o le ka kichineng le nkgono.",
+    "Pele, ba kopanya phofo le metsi.",
+    "Yaba nkgono a besa diphaphatha.",
+    "Qetellong, ba di ja mofuthu."
+   ]
+  },
+  {
+   "t": "Lebaleng la Bolo",
+   "e": "⚽",
+   "s": [
+    "Katleho o lebaleng la bolo.",
+    "Pele, o rwala dieta tsa papadi.",
+    "Yaba motswalle a mo pasa.",
+    "Qetellong, o raha bolo hekeng."
+   ]
+  },
+  {
+   "t": "Thapo le Pina",
+   "e": "🎶",
+   "s": [
+    "Bana ba bokane tlasa sefate.",
+    "Pele, ba qala ho bina.",
+    "Yaba ba tlolela thapo ka tatellano.",
+    "Qetellong, bohle ba opa matsoho."
+   ]
+  },
+  {
+   "t": "Leeto la Beseng",
+   "e": "🚌",
+   "s": [
+    "Naledi o tsamaea le mme beseng.",
+    "Pele, ba feta maralla a matala.",
+    "Yaba ba bona noka e phatsima.",
+    "Qetellong, ba fihla ha rakgadi."
+   ]
+  },
+  {
+   "t": "Letsatsi Lebopong",
+   "e": "🌊",
+   "s": [
+    "Tumelo o fihlile lewatleng le lelapa.",
+    "Pele, o utlwa maqhubu a bina.",
+    "Yaba a haha qhobosheane ya lehlabathe.",
+    "Qetellong, a bokella dikgaketla tse ntle."
+   ]
+  },
+  {
+   "t": "Serapeng sa Boikhathollo",
+   "e": "🛝",
+   "s": [
+    "Relebohile o etela serapa sa boikhathollo.",
+    "Pele, o palama selesela ka thabo.",
+    "Yaba a thella kotopong e telele.",
+    "Qetellong, o ja apole moriting."
+   ]
+  },
+  {
+   "t": "Pula ya Mariha",
+   "e": "🌧️",
+   "s": [
+    "Mariha, Teboho o ema kantle.",
+    "Pele, moya o foka hamonate.",
+    "Yaba maru a tlisa pula.",
+    "Qetellong, a apara jesi e mofuthu."
+   ]
+  },
+  {
+   "t": "Letsatsi la Tswalo",
+   "e": "🎂",
+   "s": [
+    "Kajeno, Keitumetse o lapeng le metswalle.",
+    "Pele, mme a beha kuku tafoleng.",
+    "Yaba bohle ba bina hammoho.",
+    "Qetellong, Keitumetse a aba dikuku."
+   ]
+  },
+  {
+   "t": "Ho Thusa Lapeng",
+   "e": "🧹",
+   "s": [
+    "Nthati o thusa lapeng mantsiboya.",
+    "Pele, o fiela phaposi hantle.",
+    "Yaba a hlwekisa ditafole tse nyane.",
+    "Qetellong, mme a mo leboha."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Hoseng ho Hlwekile",
+   "e": "🪟",
+   "s": [
+    "Tumi o ne a le lapeng le ausi wa hae.",
+    "Pele, ba bula difensetere hore kganya e kene.",
+    "Ka mora moo, Tumi a alola bethe ka hloko.",
+    "Yaba ausi wa hae a mena diaparo tse ommeng.",
+    "Qetellong, mme a thabela phaposi e hlwekileng."
+   ]
+  },
+  {
+   "t": "Thuto ya Hoseng",
+   "e": "🏫",
+   "s": [
+    "Mosa o fihlile sekolong pele ho lla terompeta.",
+    "Pele, a lumedisa titjhere le bana ba bang.",
+    "Ka mora moo, bohle ba bina pina ya hoseng.",
+    "Yaba titjhere a ngola mantswe a matjha botong.",
+    "Qetellong, Mosa a qeta mosebetsi wa hae hantle."
+   ]
+  },
+  {
+   "t": "Ntja ya Rethabile",
+   "e": "🐶",
+   "s": [
+    "Rethabile o dula lapeng le ntja ya hae.",
+    "Hoseng, o e tlatsa metsi ka sekotlolo se setjha.",
+    "Ka mora moo, a e rwesa thapo ya ho tsamaya.",
+    "Yaba ba tsamaya tseleng e kgutsitseng pela ntlo.",
+    "Qetellong, ntja ya hae ya robala monyako."
+   ]
+  },
+  {
+   "t": "Serapa sa Sekolo",
+   "e": "🍅",
+   "s": [
+    "Mohau o ne a sebetsa serapeng sa sekolo.",
+    "Pele, a hula mofoka pela dimela tsa tamati.",
+    "Ka mora moo, a phahamisa mobu ka kharafu.",
+    "Yaba a nosetsa ka metsi a bokaneng tankeng.",
+    "Qetellong, makgasi a ne a shebahala a le matala."
+   ]
+  },
+  {
+   "t": "Jeme ya Diapole",
+   "e": "🍎",
+   "s": [
+    "Nkgono Masechaba o ne a le kichineng kajeno.",
+    "Pele, a hlatswa diapole ka sekotlolo se seholo.",
+    "Ka mora moo, a di kgaola dikotoana tse nyane.",
+    "Yaba a di belisa le tsoekere ka pitseng.",
+    "Qetellong, ra ja jeme e monate bohobeng."
+   ]
+  },
+  {
+   "t": "Mabelo a Pule",
+   "e": "🏃",
+   "s": [
+    "Pule o ne a le lebaleng la mabelo.",
+    "Pele, a otlolla maoto le matsoho hantle.",
+    "Ka mora moo, tichere ya papadi ya letsa mololi.",
+    "Yaba Pule a matha ka matla tseleng.",
+    "Qetellong, a fihla qetellong a ntse a bososela."
+   ]
+  },
+  {
+   "t": "Mabokose a Tjhoko",
+   "e": "🎲",
+   "s": [
+    "Bana ba ne ba bokane lebaleng la motse.",
+    "Pele, ba taka mabokose fatshe ka tjhoko.",
+    "Ka mora moo, Lerato a lahlela lejwana lebokoseng.",
+    "Yaba a tlola ka leoto le le leng.",
+    "Qetellong, bana bohle ba mo opa matsoho."
+   ]
+  },
+  {
+   "t": "Leeto la Toropo",
+   "e": "🚕",
+   "s": [
+    "Letsatsi le leng, Sibusiso o ile toropong le mme.",
+    "Pele, ba palama tekesi pela setopong sa motse.",
+    "Ka mora moo, ba feta mabenkele a mangata.",
+    "Yaba mme a reka buka le pene.",
+    "Qetellong, ba kgutlela hae ba thabile haholo."
+   ]
+  },
+  {
+   "t": "Lehlabula le Pula",
+   "e": "⛅",
+   "s": [
+    "Lehlabula, Dimakatso o ne a le jareteng lapeng.",
+    "Pele, letsatsi le tjhesa marulelo le mabota.",
+    "Ka mora moo, maru a manyane a kopana.",
+    "Yaba pula e na ka marothodi a bonolo.",
+    "Qetellong, Dimakatso a fofonela mobu o monate."
+   ]
+  },
+  {
+   "t": "Teko ya Letswai",
+   "e": "🧪",
+   "s": [
+    "Teboho o ne a le phaposing ya mahlale sekolong.",
+    "Pele, tichere ya beha metsi dikhalaseng tse pedi.",
+    "Ka mora moo, a kenya letswai khalaseng e nngwe.",
+    "Yaba lehe le phaphamala metsing a letswai.",
+    "Qetellong, Teboho a utlwa hore metsi a boima."
+   ]
+  },
+  {
+   "t": "Thuso ya Moqebelo",
+   "e": "🧽",
+   "s": [
+    "Lethabo o ne a thusa lapeng ka Moqebelo.",
+    "Pele, a hlatswa dikopi le dipoleiti sinkeng.",
+    "Ka mora moo, a hlakola tafole ka lesela.",
+    "Yaba a beha ditholwana ka sekotlolong se seholo.",
+    "Qetellong, mme a re ntlo e shebahala hantle."
+   ]
+  },
+  {
+   "t": "Nonyana ya Pampiri",
+   "e": "🕊️",
+   "s": [
+    "Kea o ne a le tafoleng le moena.",
+    "Pele, ba bokella pampiri, sekere le sekgomaretsi.",
+    "Ka mora moo, ba mena pampiri ka mahlakore.",
+    "Yaba ba khomaretsa mapheo a manyane hodimo.",
+    "Qetellong, ba qeta nonyana ya pampiri e ntle."
+   ]
+  },
+  {
+   "t": "Buka ya Kadimo",
+   "e": "📖",
+   "s": [
+    "Nthabiseng o ne a le laeboraring ya sekolo.",
+    "Pele, a sheba dibuka tse behilweng ka ditlhaku.",
+    "Ka mora moo, a kgetha pale ya diphoofolo.",
+    "Yaba mohiruoa a ngola lebitso bukeng ya kadimo.",
+    "Qetellong, Nthabiseng a bala ka khutso tlasa fensetere."
+   ]
+  },
+  {
+   "t": "Mmaraka wa Hoseng",
+   "e": "🥕",
+   "s": [
+    "Mmampho o ile mmarakeng le nkgono hoseng.",
+    "Pele, ba feta tafole ya tamati e kgubedu.",
+    "Ka mora moo, ba nkga bohobe bo sa tswang.",
+    "Yaba nkgono a reka poone le moroho.",
+    "Qetellong, ba kgutla ba nkile mekotla e bobebe."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Dijo tsa Mantsiboya",
+   "e": "🍲",
+   "s": [
+    "Bokang o ne a le lapeng le lelapa la hae mantsiboya.",
+    "Pele, a hotetsa lebone hobane maru a ne a fifatsa kganya.",
+    "Ka mora moo, mme a beha dijana tafoleng ya dijo.",
+    "Yaba bohle ba qoqa ka letsatsi la bona ha ba ja.",
+    "Qetellong, Bokang a hlatswa dikopi pele a ya robala."
+   ]
+  },
+  {
+   "t": "Leralla la Hoseng",
+   "e": "⛰️",
+   "s": [
+    "Pulane o ne a hloa leralla le motsoala wa hae hoseng.",
+    "Pele, ba bona phoka e phatsima hodima jwang bo bolelele.",
+    "Ka mora moo, letsatsi la qala ho futhumatsa majwe butle.",
+    "Yaba maru a tshweu a tsamaya butle ka moya.",
+    "Qetellong, ba dula tlhoro ba sheba motse o le tlase."
+   ]
+  },
+  {
+   "t": "Bohobe bo Tsohang",
+   "e": "🍞",
+   "s": [
+    "Nkgono Puseletso o ne a baka bohobe ka kichineng hoseng.",
+    "Pele, a tshela tomoso metsing a foofo hore e tsohe.",
+    "Ka mora moo, a kopanya phofo, letswai le metsi sekotlolong.",
+    "Yaba hlama e phahama hobane tomoso e hlahisa moya.",
+    "Qetellong, bohobe ba tswa ontong bo nkga monate ka tlung."
+   ]
+  },
+  {
+   "t": "Leeto la Terene",
+   "e": "🚆",
+   "s": [
+    "Khanya o ne a le tereneng le malome ba etela toropo.",
+    "Pele, a sheba masimo a feta ka fensetere e kgolo.",
+    "Ka mora moo, mohoebi a feta a rekisa dinkgwa le lero.",
+    "Yaba terene e fokotsa lebelo ha e atamela seteishene.",
+    "Qetellong, Khanya a theoha a kgahlilwe ke mehaho e metelele."
+   ]
+  },
+  {
+   "t": "Lebopo la Leqhubu",
+   "e": "🌊",
+   "s": [
+    "Rorisang o ne a le lebopong la lewatle le ntatae.",
+    "Pele, ba utlwa maqhubu a roba butle hodima lehlabathe.",
+    "Ka mora moo, ntatae a mo bontsha tlhapi e tlohang metsing.",
+    "Yaba ba bokella dikgaketla, e leng matlo a diphoofolonyana.",
+    "Qetellong, Rorisang a taka letsatsi bukeng ya hae ya maeto."
+   ]
+  },
+  {
+   "t": "Serame sa Mariha",
+   "e": "❄️",
+   "s": [
+    "Mariha, Kamohelo o ne a le motseng wa habo hoseng.",
+    "Pele, serame sa siea phoka e tshweu jwang bo ommeng.",
+    "Ka mora moo, letsatsi la phahama empa moya wa sala o bata.",
+    "Yaba Kamohelo a apara jase e teteaneng le sekareleta.",
+    "Qetellong, a dula letsatsing a futhumatsa matsoho ka khutso."
+   ]
+  },
+  {
+   "t": "Mouoane le Marothodi",
+   "e": "🧪",
+   "s": [
+    "Palesa o ne a le phaposing ya mahlale le sehlopha.",
+    "Pele, ba tlatsa sekotlolo ka metsi a futhumetseng hanyane.",
+    "Ka mora moo, ba beha sekwahelo se batang hodimo.",
+    "Yaba marothodi a hlaha hobane mouoane o pholile hape.",
+    "Qetellong, mosuwe a re hoo ke ho teteana ha metsi."
+   ]
+  },
+  {
+   "t": "Thuso Jareteng",
+   "e": "🧺",
+   "s": [
+    "Mmatsetsa o ne a thusa mme ka jareteng mantsiboya ana.",
+    "Pele, a bokella diaparo tse ommeng thapong ka hloko.",
+    "Ka mora moo, a mena masela a maholo le dithaole.",
+    "Yaba a hlakola lerole tafoleng hobane baeti ba tshwanetse ho fihla.",
+    "Qetellong, mme a mo babatsa ka matsapa a hae."
+   ]
+  },
+  {
+   "t": "Koloi ya Lehong",
+   "e": "🛠️",
+   "s": [
+    "Thapelo o ne a le tafoleng a haha koloi ya lehong.",
+    "Pele, a metha mapolanka a manyane ka rula.",
+    "Ka mora moo, a kopanya dikarolo ka sekgomaretsi se matla.",
+    "Yaba a kenya mabili hore koloi e kgone ho potoloha.",
+    "Qetellong, a e taka mebala mme a e sututsa."
+   ]
+  },
+  {
+   "t": "Laeborari ya Toropo",
+   "e": "📚",
+   "s": [
+    "Masego o ne a le laeboraring ya toropo thapameng ena.",
+    "Pele, a sebedisa lenane ho batla dibuka tsa diphoofolo.",
+    "Ka mora moo, a fumana nngwe e hlalosang ditsela tsa phalliso.",
+    "Yaba a dula sekhutlong se kgutsitseng a bala ditshwantsho.",
+    "Qetellong, a alima buka hore a e qete hae."
+   ]
+  },
+  {
+   "t": "Mmaraka o Mebala",
+   "e": "🥬",
+   "s": [
+    "Bontle o ne a le mmarakeng le nkgono hoseng haholo.",
+    "Pele, ba shebella barekisi ba hlophisa ditholwana ka mebala.",
+    "Ka mora moo, ba bapisa ditheko tsa dinawa le raese.",
+    "Yaba nkgono a kgetha meroho e sa tswa khuoa.",
+    "Qetellong, ba kgutla ba nkile mekotla e tletseng dijo."
+   ]
+  }
+ ]
+}

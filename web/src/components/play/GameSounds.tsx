@@ -10,15 +10,23 @@
  * same as "קוראים בהברות"). Nothing turns red: a wrong picture says its own
  * word and the child tries again; after a second miss the answer glows.
  * The words and their sounds come from lib/play-content/sounds.ts.
+ *
+ * Every other interface language since 2026-12-24: the language's own bank
+ * (lib/play-content/sounds-remote.ts), the same pictures, its own voice
+ * (/api/tts in that language), and only the parts the language can play
+ * (Japanese and Korean have no rhymes, Chinese no last sound).
  */
 import { useEffect, useMemo, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { sfx } from "@/lib/game-sfx";
 import { syllabify } from "@/lib/hebrew-syllables";
-import { soundRounds, type SoundMode, type SoundRound } from "@/lib/play-content/sounds";
+import { dirForLang } from "@/lib/play-engine";
+import { soundModes, soundRounds, type SoundMode, type SoundRound, type SoundWord } from "@/lib/play-content/sounds";
+import { ensureSounds, hasSounds } from "@/lib/play-content/sounds-remote";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
+import SOUNDS_LANGS from "./sounds-langs.json";
 
 const ROUNDS = 6;
 type Copy = {
@@ -67,13 +75,42 @@ const COPY: Record<string, Copy> = {
     hear: "Hear again",
   },
 };
-export const soundsCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24); {w}, {a}, {b}, {n} are filled in. */
+type CopyRow = Record<"title" | "desc" | "pick" | "modeFirst" | "modeLast" | "modeRhyme" | "modeCount" | "askFirst" | "askLast" | "askRhyme" | "askCount" | "rightFirst" | "rightLast" | "rightRhyme" | "hear", string> & { sylls: Record<string, string> };
+const ROWS = SOUNDS_LANGS as Record<string, CopyRow>;
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{([a-z]+)\}/g, (m, k: string) => v[k] ?? m);
+const built: Record<string, Copy> = {};
+export const soundsCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  let plural: Intl.PluralRules | null = null;
+  try { plural = new Intl.PluralRules(lang); } catch { /* "other" below */ }
+  return (built[lang] ??= {
+    title: r.title, desc: r.desc, pick: r.pick, hear: r.hear,
+    modes: { first: r.modeFirst, last: r.modeLast, rhyme: r.modeRhyme, count: r.modeCount },
+    ask: { first: (w) => fill(r.askFirst, { w }), last: (w) => fill(r.askLast, { w }), rhyme: (w) => fill(r.askRhyme, { w }), count: (w) => fill(r.askCount, { w }) },
+    right: { first: (a, b) => fill(r.rightFirst, { a, b }), last: (a, b) => fill(r.rightLast, { a, b }), rhyme: (a, b) => fill(r.rightRhyme, { a, b }) },
+    sylls: (n) => fill(r.sylls[plural?.select(n) ?? "other"] ?? r.sylls.other, { n: String(n) }),
+  });
+};
 
 const MODE_ICON: Record<SoundMode, string> = { first: "🔈", last: "🔚", rhyme: "🎵", count: "👏" };
+/** The syllables of a word as said (Hebrew: split from its niqqud). */
+const syllablesOf = (w: SoundWord, lang: string): string[] => (lang === "he" || !w.sy?.length ? syllabify(w.nq) : w.sy);
 
 export function GameSounds({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = soundsCopy(lang);
   const [mode, setMode] = useState<SoundMode | null>(null);
+  // The bank of a language beyond Hebrew loads as a file (the card waits for it; this covers a direct link).
+  const [ready, setReady] = useState(() => hasSounds(lang));
+  useEffect(() => {
+    if (ready) return;
+    let alive = true;
+    void ensureSounds(lang).then((ok) => { if (!alive) return; if (ok) setReady(true); else onExit(); });
+    return () => { alive = false; };
+  }, [lang, ready, onExit]);
+  if (!ready) return <div className="wb-play-stage"><PlayHeader title={c.title} progress="" onExit={onExit} t={t} /></div>;
   if (!mode) {
     return (
       <div className="wb-play-stage">
@@ -82,7 +119,7 @@ export function GameSounds({ onExit, lang, t }: { onExit: () => void; lang: stri
         <div className="wb-play-question">
           <div className="wb-play-question-eyebrow">{c.pick}</div>
           <div className="sg-modes">
-            {(["first", "last", "rhyme", "count"] as SoundMode[]).map((m) => (
+            {soundModes(lang).map((m) => (
               <button key={m} type="button" className="sg-mode" onClick={() => { sfx.tap(); setMode(m); }}>
                 <span aria-hidden="true">{MODE_ICON[m]}</span>
                 <b>{c.modes[m]}</b>
@@ -98,9 +135,10 @@ export function GameSounds({ onExit, lang, t }: { onExit: () => void; lang: stri
 
 function SoundRounds({ mode, c, onExit, onPickAgain, lang, t }: { mode: SoundMode; c: Copy; onExit: () => void; onPickAgain: () => void; lang: string; t: PlayT }) {
   const { user } = useAuth();
-  const speech = useSpeech();
+  const speech = useSpeech(lang);
+  const dir = dirForLang(lang);
   const [seed, setSeed] = useState(0);
-  const rounds = useMemo(() => soundRounds(mode, ROUNDS), [mode, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rounds = useMemo(() => soundRounds(mode, ROUNDS, lang), [mode, seed, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [pics, setPics] = useState<Record<string, string>>({});
   const [idx, setIdx] = useState(0);
   const [tries, setTries] = useState<Array<string | number>>([]);
@@ -164,7 +202,7 @@ function SoundRounds({ mode, c, onExit, onPickAgain, lang, t }: { mode: SoundMod
       sfx.correct();
       if (tries.length === 0) setScore((s) => s + 1);
       setSolved(true);
-      if (round.mode === "count") void say(syllabify(round.target.nq).join(" · "));
+      if (round.mode === "count") void say(syllablesOf(round.target, lang).join(" · "));
       else if (word) void say(word);
       return;
     }
@@ -177,18 +215,18 @@ function SoundRounds({ mode, c, onExit, onPickAgain, lang, t }: { mode: SoundMod
   const next = () => { speech.stop(); setIdx((n) => n + 1); setTries([]); setSolved(false); };
   const rightLine = solved && round.mode !== "count"
     ? c.right[round.mode](round.target.w, round.options.find((o) => o.w === round.answer)?.w ?? "")
-    : solved && round.mode === "count" ? `${syllabify(round.target.nq).join(" · ")}: ${c.sylls(round.answer)}` : "";
+    : solved && round.mode === "count" ? `${syllablesOf(round.target, lang).join(" · ")}: ${c.sylls(round.answer)}` : "";
 
   return (
     <div className="wb-play-stage">
       <style>{SG_CSS}</style>
       <PlayHeader title={c.modes[mode]} progress={`${idx + 1}/${rounds.length}`} score={score} onExit={() => { speech.stop(); onPickAgain(); }} t={t} />
       <div className="wb-play-question">
-        <div className="wb-play-question-eyebrow" dir="rtl">{c.ask[round.mode](round.target.w)}</div>
+        <div className="wb-play-question-eyebrow" dir={dir}>{c.ask[round.mode](round.target.w)}</div>
         <button type="button" className="sg-target" onClick={() => void say(c.ask[round.mode](round.target.nq))} aria-label={c.hear}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           {pic(round.target.en) ? <img src={pic(round.target.en)} alt="" width={160} height={160} /> : <span className="sg-noimg">{round.target.nq}</span>}
-          <b lang="he">{round.target.nq}</b>
+          <b lang={lang}>{round.target.nq}</b>
           <span className="sg-speaker" aria-hidden="true">🔊</span>
         </button>
       </div>
@@ -212,7 +250,7 @@ function SoundRounds({ mode, c, onExit, onPickAgain, lang, t }: { mode: SoundMod
               <button key={o.w} type="button" className={cls} onClick={() => choose(o.w, o.nq)}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 {pic(o.en) ? <img src={pic(o.en)} alt="" width={120} height={120} /> : <span className="sg-noimg">{o.nq}</span>}
-                <b lang="he">{o.nq}</b>
+                <b lang={lang}>{o.nq}</b>
               </button>
             );
           })}
@@ -220,7 +258,7 @@ function SoundRounds({ mode, c, onExit, onPickAgain, lang, t }: { mode: SoundMod
       )}
       {solved && (
         <>
-          <div className="wb-play-explain" dir="rtl" lang="he">{rightLine}</div>
+          <div className="wb-play-explain" dir={dir} lang={lang}>{rightLine}</div>
           <button type="button" className="wb-play-next" onClick={next}>{idx + 1 >= rounds.length ? t.playFinish : t.playNext}</button>
         </>
       )}

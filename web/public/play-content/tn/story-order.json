@@ -1,0 +1,412 @@
+{
+ "g12": [
+  {
+   "t": "Neo Mo Lapeng",
+   "e": "🏠",
+   "s": [
+    "Neo o ne a le mo lapeng.",
+    "Mosong mme a mo kopa metsi.",
+    "Neo a tsaya nkgo a tlatsa.",
+    "Kwa bofelong ba apeela mmogo bogobe."
+   ]
+  },
+  {
+   "t": "Tiro Kwa Sekolong",
+   "e": "🏫",
+   "s": [
+    "Kabelo o ne a le kwa sekolong.",
+    "Mosuwe a naya bana tiro ya go kwala.",
+    "Kabelo a fetsa pele a bo a bala.",
+    "Kwa bofelong mosuwe a mo akgola."
+   ]
+  },
+  {
+   "t": "Tsala Mo Jarateng",
+   "e": "👫",
+   "s": [
+    "Masego o ne a le kwa jarateng.",
+    "Tsala ya gagwe Lesego a goroga.",
+    "Ba tshameka kgati le bolo.",
+    "Kwa bofelong ba tsamaya ba opela."
+   ]
+  },
+  {
+   "t": "Katse Ya Lebo",
+   "e": "🐱",
+   "s": [
+    "Lebo o ne a le mo lolapaneng.",
+    "Katse ya gagwe ya lla ka bonolo.",
+    "Lebo a e naya dijo mo sejaneng.",
+    "Kwa bofelong katse ya robala gaufi."
+   ]
+  },
+  {
+   "t": "Koko Tsa Pako",
+   "e": "🐔",
+   "s": [
+    "Rraago Pako o ne a le lesakeng.",
+    "Koko tsa kokota fa di batla dijo.",
+    "Pako a gasanya mabele fa fatshe.",
+    "Kwa bofelong koko tsa ja tsotlhe."
+   ]
+  },
+  {
+   "t": "Fa Nokeng",
+   "e": "🌿",
+   "s": [
+    "Bontle o ne a le fa nokeng.",
+    "A bona maribana a tlola mo metsing.",
+    "Morago ga moo a didimala a leba.",
+    "Kwa bofelong a boela gae a itumetse."
+   ]
+  },
+  {
+   "t": "Peo Ya Morogo",
+   "e": "🌱",
+   "s": [
+    "Tshepo o ne a le mo tshingwaneng.",
+    "A lema peo ya morogo mo mmung.",
+    "Morago ga moo a nosa ka setshelwana.",
+    "Kwa bofelong a boela mo ntlong a nyenya."
+   ]
+  },
+  {
+   "t": "Dikuku Tsa Mma",
+   "e": "🧁",
+   "s": [
+    "Mma Naledi o ne a le fa peisong.",
+    "A tlhakanya bupi le metsi sentle.",
+    "Morago ga moo a besa dikuku.",
+    "Kwa bofelong bana ba ja ka boitumelo."
+   ]
+  },
+  {
+   "t": "Peiso Ya Mpho",
+   "e": "🏃",
+   "s": [
+    "Mpho o ne a le kwa lebaleng.",
+    "Morutabana a ba ruta go taboga sentle.",
+    "Mpho a taboga ka bonako go feta.",
+    "Kwa bofelong a hema a itumetse."
+   ]
+  },
+  {
+   "t": "Morabaraba O Monate",
+   "e": "🎲",
+   "s": [
+    "Oratile o ne a le kwa setlapaneng.",
+    "Bana ba dira motshameko wa morabaraba.",
+    "Oratile a akanya pele a tsamaisa lejwe.",
+    "Kwa bofelong bana ba opa diatla."
+   ]
+  },
+  {
+   "t": "Loeto Ka Bese",
+   "e": "🚌",
+   "s": [
+    "Onkabetse o ne a le fa boemelong.",
+    "Bese ya goroga e letsa lonaka.",
+    "Morago ga moo ba tsena tsotlhe.",
+    "Kwa bofelong ba fitlha kwa motseng."
+   ]
+  },
+  {
+   "t": "Pula E Tla",
+   "e": "🌧️",
+   "s": [
+    "Palesa o ne a le kwa ntle.",
+    "Maru a mantsho a phutha lefatshe.",
+    "Morago ga moo pula ya simolola.",
+    "Kwa bofelong Palesa a tsena mo ntlong."
+   ]
+  },
+  {
+   "t": "Metsi A Fetoga",
+   "e": "🧪",
+   "s": [
+    "Musa o ne a le mo phaposiborutelong.",
+    "A tsenya mmala mo metsing a phepa.",
+    "Morago ga moo metsi a fetoga.",
+    "Kwa bofelong bana ba bona pharologanyo."
+   ]
+  },
+  {
+   "t": "Letsatsi La Matsalo",
+   "e": "🎂",
+   "s": [
+    "Karabo o ne a le kwa gae.",
+    "Gompieno e ne e le letsatsi la matsalo.",
+    "Bana ba opela ba mo naya mpho.",
+    "Kwa bofelong ba ja kuku mmogo."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Go Thusa Mma",
+   "e": "🧺",
+   "s": [
+    "Lerato o ne a le kwa gae le mmaagwe.",
+    "Mosong mmaagwe a mo kopa go phutha diaparo.",
+    "Lerato a di phutha sentle a di baya mo khaboteng.",
+    "Morago ga moo a phimola tafole le ditulo tsotlhe.",
+    "Kwa bofelong mmaagwe a mo leboga ka pososelo."
+   ]
+  },
+  {
+   "t": "Kgang Ya Setswana",
+   "e": "📚",
+   "s": [
+    "Rorisang o ne a le mo phaposiborutelong ya Setswana.",
+    "Morutabana a kwala kgang e khutshwane mo botong.",
+    "Pele bana ba e bala ka mantswe a a kwa godimo.",
+    "Morago ga moo Rorisang a araba dipotso tsotlhe sentle.",
+    "Kwa bofelong morutabana a mo naya naledi ya pampiri."
+   ]
+  },
+  {
+   "t": "Buka Ya Diphologolo",
+   "e": "📖",
+   "s": [
+    "Tshegofatso o ne a le mo ntlong ya dibuka.",
+    "A batla buka ya diphologolo mo rakeng e telele.",
+    "Fa a e bona a nna fatshe a simolola go bala.",
+    "Morago ga moo a tshwaya tse a di ratileng mo pampiring.",
+    "Kwa bofelong a busetsa buka sentle mo rakeng."
+   ]
+  },
+  {
+   "t": "Ntšanyana E Phepa",
+   "e": "🐶",
+   "s": [
+    "Seneo o ne a le kwa ntle le ntšanyana ya gagwe.",
+    "Ntšanyana e ne e tshameka mo seretseng sa maabane.",
+    "Ka jalo Seneo a tlatsa beisini ka metsi a bothitho.",
+    "Morago ga moo a e tlhapisa ka sesepa se bonolo.",
+    "Kwa bofelong ntšanyana ya oma e nkga monate."
+   ]
+  },
+  {
+   "t": "Kwa Polaseng",
+   "e": "🐐",
+   "s": [
+    "Thato o ne a le kwa polaseng ya malomeagwe.",
+    "Dipodi di ne di eme pela kgoro di lela.",
+    "Malome a mo ruta go di naya bojang.",
+    "Fa di sena go ja tsa nwa metsi a phepa.",
+    "Kwa bofelong Thato a tswala kgoro pele ba tsamaya."
+   ]
+  },
+  {
+   "t": "Tshingwana Ya Sekolo",
+   "e": "🍅",
+   "s": [
+    "Keitumetse o ne a le mo tshingwaneng ya sekolo.",
+    "Bana ba lemile tamati eiee le morogo mo meleng.",
+    "Letsatsi le ne le le bogale jalo mmu wa oma.",
+    "Morago ga moo Keitumetse a nosa tsotlhe ka porotlo.",
+    "Kwa bofelong matlhare a simolola go leba a itekanetse."
+   ]
+  },
+  {
+   "t": "Diketo Tsa Tebogo",
+   "e": "🪨",
+   "s": [
+    "Tebogo o ne a le fa mmileng wa motse.",
+    "Bana ba ne ba tshameka diketo ka mekgosi.",
+    "Pele Tebogo a latlhela letlapa mo lebokosong la ntlha.",
+    "Morago ga moo a tlola ka leoto le le lengwe.",
+    "Kwa bofelong a fitlha kwa bokhutlong a sa fose."
+   ]
+  },
+  {
+   "t": "Leeto La Bese",
+   "e": "🚌",
+   "s": [
+    "Boipelo o ne a le fa boemelong jwa dibese.",
+    "Ena le kokoagwe ba ne ba etela Gaborone.",
+    "Fa bese e goroga ba tsena ba nna fa morago.",
+    "Morago ga moo ba leba masimo le metse ka difensetere.",
+    "Kwa bofelong ba fologa ba amogelwa ke malomaagwe."
+   ]
+  },
+  {
+   "t": "Qhobosheane Ya Motlhaba",
+   "e": "🏖️",
+   "s": [
+    "Mphoentle o ne a le fa lewatleng le rraagwe.",
+    "Pula ya maabane e ne e tlogetse lotshitshi le le borethe.",
+    "Pele ba tsamaya gaufi le metsi ba rola dinao.",
+    "Morago ga moo Mphoentle a kokoanya dikgapetla tsa mebala.",
+    "Kwa bofelong ba aga qhobosheane ya motlhaba mmogo."
+   ]
+  },
+  {
+   "t": "Pikiniki Mo Serapeng",
+   "e": "🌳",
+   "s": [
+    "Amo o ne a le kwa serapeng sa boikhutso.",
+    "Mmaagwe a ala kobo gaufi le setlhare se segolo.",
+    "Pele Amo a tabogela selaete le dipalama.",
+    "Morago ga moo ba nna mo kobong ba ja maungo.",
+    "Kwa bofelong ba phutha tsotlhe ba boela gae."
+   ]
+  },
+  {
+   "t": "Letsatsi La Mariga",
+   "e": "🧥",
+   "s": [
+    "Tumelo o ne a le mo jareteng ka mariga.",
+    "Moya o o tsididi o ne o foka ka bonolo.",
+    "Ka jalo a rwala jesi le katiba ya gagwe.",
+    "Morago ga moo a iphuthumatsa mo letsatsing a dutse mo patlelong.",
+    "Kwa bofelong a tsena mo ntlong go nwa tee."
+   ]
+  },
+  {
+   "t": "Matsalo A Refilwe",
+   "e": "🎉",
+   "s": [
+    "Refilwe o ne a le kwa gae le ditsala.",
+    "Letsatsi leo e ne e le la matsalo a gagwe.",
+    "Mmaagwe a tlisa kuku e nang le dikerese.",
+    "Morago ga moo tsotlhe tsa opela tsa mo naya dimpho.",
+    "Kwa bofelong ba ja ba tshega ba tsaya ditshwantsho."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Patlisiso Ya Dinonyane",
+   "e": "📚",
+   "s": [
+    "Puleng o ne a le mo ntlong ya dibuka ya motse.",
+    "O ne a batla tshedimosetso ka dinonyane tsa naga.",
+    "Pele a bala diteng mme a tlhopha buka e e maleba.",
+    "Morago ga moo a kwala dintlha tsa botlhokwa mo bukaneng ya gagwe.",
+    "Kwa bofelong a busetsa dibuka tsotlhe a tletse dikakanyo tse disha."
+   ]
+  },
+  {
+   "t": "Madi Kwa Mmarakeng",
+   "e": "💰",
+   "s": [
+    "Goitseone o ne a le kwa mmarakeng le rraagwe ka Matlhatso.",
+    "Ba ne ba rulaganyeditse go reka merogo mae le maungo.",
+    "Pele rraagwe a mo neela lenane le madi a tekanyetso.",
+    "Morago ga moo Goitseone a bapisa ditlhwatlhwa pele a tlhopha tsotlhe.",
+    "Kwa bofelong ba boela gae ba bolokile madi a mannye."
+   ]
+  },
+  {
+   "t": "Diaparo Tsa Sekolo",
+   "e": "🫧",
+   "s": [
+    "Katlego o ne a le kwa gae le ausiagwe motshegare.",
+    "Diaparo tsa sekolo di ne di tshwanetse go tlhatswiwa pele.",
+    "Pele ba aroganya tse tshweu le tse mebala gore di se ka tsa faraana.",
+    "Morago ga moo ba di hlatlhela ka sesepa ba bo ba di tlhapolola.",
+    "Kwa bofelong Katlego a anega diaparo mo mogaleng gore di ome."
+   ]
+  },
+  {
+   "t": "Dinotshi Le Dipalesa",
+   "e": "🐝",
+   "s": [
+    "Bontsi o ne a le mo tshingwaneng ya sekolo ka meso.",
+    "Fa a le koo a lemoga dinotshi di etela dipalesa tsotlhe.",
+    "Pele dinotshi di phutha monate le mmudula mo dipaleseng.",
+    "Morago ga moo mmudula oo o thusa dipalesa go dira peo.",
+    "Kwa bofelong Bontsi a tlhaloganya gore dinotshi di botlhokwa mo dimeleng."
+   ]
+  },
+  {
+   "t": "Moriti Wa Letsatsi",
+   "e": "☀️",
+   "s": [
+    "Mmapula o ne a le mo lebaleng la sekolo motshegare.",
+    "Morutabana o ne a ba ruta ka meriti ya dilo.",
+    "Pele Mmapula a ema fa letsatsing mme a leba moriti.",
+    "Morago ga moo a lemoga gore moriti o khutshwana fa letsatsi le le kwa godimo.",
+    "Kwa bofelong a kwala seo mo bukeng ya dipatlisiso."
+   ]
+  },
+  {
+   "t": "Teko Ya Dinawa",
+   "e": "🌱",
+   "s": [
+    "Bafenyi o ne a le mo phaposiborutelong ya saense ka Mantaga.",
+    "Setlhopha sa gagwe se ne se dira teko ya peo.",
+    "Pele ba tsenya dinawa mo boeaeng jo bo metsi.",
+    "Morago ga matsatsi a se kae peo ya ruruga ya bo ya mela.",
+    "Kwa bofelong Bafenyi a tlhalosa gore metsi a thusa peo go simolola kgolo."
+   ]
+  },
+  {
+   "t": "Borotho Jwa Lelapa",
+   "e": "🍞",
+   "s": [
+    "Molefe o ne a le fa peisong le mmaagwe ka Sontaga.",
+    "Ba ne ba batla go baka borotho jwa lelapa.",
+    "Pele mmaagwe a tlhakanya bupi metsi letswai le sebediswa sa go bedisa.",
+    "Morago ga moo tlhama e a ruruga ka gonne sebediswa seo se dira dipudula.",
+    "Kwa bofelong borotho jwa butswa jwa nkga monate mme botlhe ba bo ja."
+   ]
+  },
+  {
+   "t": "Go Leba Dinonyane",
+   "e": "🦜",
+   "s": [
+    "Kelebogile o ne a le kwa serapeng sa boikhutso ka moso.",
+    "O ne a tshotse dibinokolo gore a lebe dinonyane.",
+    "Pele a bona maphutshe a manyenyane a fofa fa tlase.",
+    "Morago ga moo a utlwa kokoana e bitsa mo setlhareng se se kwa kgakala.",
+    "Kwa bofelong a tshwantsha mmala wa diphuka mo bukeng ya gagwe."
+   ]
+  },
+  {
+   "t": "Peiso Ya Marapo",
+   "e": "🏃",
+   "s": [
+    "Tumisang o ne a le kwa lebaleng la metshameko ka Labotlhano.",
+    "Sekolo sa gagwe se ne se tshwere peiso ya marapo.",
+    "Pele a amogela thobane a simolola go taboga ka natla.",
+    "Morago ga moo a e neela molekane wa gagwe a sa eme.",
+    "Kwa bofelong setlhopha sa bone sa fenya ka tirisanommogo."
+   ]
+  },
+  {
+   "t": "Mmotlolo Wa Motse",
+   "e": "🏘️",
+   "s": [
+    "Onthatile o ne a le mo phaposiborutelong le setlhopha sa gagwe.",
+    "Ba ne ba abetswe go aga mmotlolo wa motse o monnye.",
+    "Pele ba rulaganya ditsela matlo le serapa mo pampiring.",
+    "Morago ga moo ba segela khateboto mme ba kgomaretsa dikarolo tsotlhe.",
+    "Kwa bofelong morutabana a ba akgolela tirisano le boitlhamedi."
+   ]
+  },
+  {
+   "t": "Maši A Polase",
+   "e": "🥛",
+   "s": [
+    "Mpho o ne a le kwa polaseng ya dikgomo tsa maši.",
+    "Mosadi wa polase a mo bontsha gore dikgomo di fepiwa pele.",
+    "Fa di sena go ja tsotlhe di nole metsi a lekaneng.",
+    "Morago ga moo ba gama maši ka phepafalo gore a nne monate.",
+    "Kwa bofelong Mpho a ithuta gore phepo e ama bontsi jwa maši."
+   ]
+  },
+  {
+   "t": "Matsalo A Nkoko",
+   "e": "🎂",
+   "s": [
+    "Palesa o ne a le kwa gae le baagi ba losika.",
+    "Go ne go ketekwa letsatsi la matsalo la nkokoagwe.",
+    "Pele bana ba kgabisa lolwapa ka dipalesa tsa pampiri.",
+    "Morago ga moo nkoko a fitlha mme tsotlhe tsa mo opelela pina.",
+    "Kwa bofelong ba ja dijo tsa setswana mme ba leboga letsatsi leo."
+   ]
+  }
+ ]
+}

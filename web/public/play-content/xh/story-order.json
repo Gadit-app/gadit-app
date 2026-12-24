@@ -1,0 +1,465 @@
+{
+ "g12": [
+  {
+   "t": "Umsebenzi Wasekuseni",
+   "e": "🏠",
+   "s": [
+    "ULwazi usekhaya noMama ekuseni.",
+    "Kuqala walungisa ibhedi yakhe kakuhle.",
+    "Emva koko watshayelela igumbi elincinci.",
+    "Ekugqibeleni uMama wamanga uLwazi ngovuyo."
+   ]
+  },
+  {
+   "t": "Incwadi KaNomsa",
+   "e": "📚",
+   "s": [
+    "UNomsa usesikolweni notitshala wakhe namhlanje.",
+    "Kuqala wavula incwadi yokufunda etafileni.",
+    "Emva koko wafunda ibali ngezwi elithambileyo.",
+    "Ekugqibeleni utitshala wancoma umsebenzi wakhe."
+   ]
+  },
+  {
+   "t": "Abahlobo Egcekeni",
+   "e": "🧒",
+   "s": [
+    "USipho usegcekeni noAyanda emini.",
+    "Kuqala badlala umdlalo wokutsiba intambo.",
+    "Emva koko bahleka besabelana ngamanzi.",
+    "Ekugqibeleni babuyela ekhaya bonwabile."
+   ]
+  },
+  {
+   "t": "Ikati KaAphiwe",
+   "e": "🐱",
+   "s": [
+    "UAphiwe useverandeni nekati yakhe kusasa.",
+    "Kuqala wafaka ubisi esityeni esincinci.",
+    "Emva koko ikati yaluma kancinci yatya.",
+    "Ekugqibeleni uAphiwe wayiphulula emqolo."
+   ]
+  },
+  {
+   "t": "Iinkukhu ZikaTatomkhulu",
+   "e": "🐔",
+   "s": [
+    "USibusiso usesibayeni noTatomkhulu kusasa.",
+    "Kuqala bavulela iinkukhu isango kancinci.",
+    "Emva koko baphosa umbona kuzo phantsi.",
+    "Ekugqibeleni iinkukhu zaqwayiza zisitya kamnandi."
+   ]
+  },
+  {
+   "t": "Phantsi Komthi",
+   "e": "🌳",
+   "s": [
+    "UZinzi usemthunzini womthi ebaleni namhlanje.",
+    "Kuqala wabona amagqabi eshukuma phezulu.",
+    "Emva koko weva iintaka zicula kufuphi.",
+    "Ekugqibeleni wahlala cwaka emamele indalo."
+   ]
+  },
+  {
+   "t": "Imbewu Yeembotyi",
+   "e": "🌱",
+   "s": [
+    "UThandi usegadini noMakhulu kusasa.",
+    "Kuqala bemba umngxuma omncinci emhlabeni.",
+    "Emva koko bafaka imbewu yeembotyi.",
+    "Ekugqibeleni bayinkcenkceshela ngamanzi acocekileyo."
+   ]
+  },
+  {
+   "t": "Isidudu Sangokuhlwa",
+   "e": "🍲",
+   "s": [
+    "UNolitha usekhitshini noMama ngokuhlwa.",
+    "Kuqala bahlanza imbiza enkulu kakuhle.",
+    "Emva koko bafaka umgubo wengqolowa namanzi.",
+    "Ekugqibeleni isidudu satyiwa ngumzi wonke."
+   ]
+  },
+  {
+   "t": "Umdlalo Webhola",
+   "e": "⚽",
+   "s": [
+    "UKhanya usebaleni lebhola emva kwemini.",
+    "Kuqala wabopha iintambo zezihlangu zakhe.",
+    "Emva koko wabaleka walandela ibhola.",
+    "Ekugqibeleni iqela lakhe latsho livuya."
+   ]
+  },
+  {
+   "t": "Funa Uze Ufumanise",
+   "e": "🙈",
+   "s": [
+    "UAnathi usegcekeni nabantakwabo emalanga.",
+    "Kuqala babala amehlo evaliwe kunye.",
+    "Emva koko omnye wazimela emva komthi.",
+    "Ekugqibeleni uAnathi wamfumana baze bahleka."
+   ]
+  },
+  {
+   "t": "Uhambo Lweteksi",
+   "e": "🚕",
+   "s": [
+    "UBulelwa usesitishini noTata kusasa.",
+    "Kuqala balinda iteksi phantsi komthi.",
+    "Emva koko bakhwela baya eMonti.",
+    "Ekugqibeleni bafika bathenga isonka esitsha."
+   ]
+  },
+  {
+   "t": "Inqaba Yesanti",
+   "e": "🏖️",
+   "s": [
+    "ULonwabo uselwandle noMalume namhlanje.",
+    "Kuqala wakha inqaba ngesanti emanzi.",
+    "Emva koko amaza ayifikelela kancinci.",
+    "Ekugqibeleni wakha enye emkhulu ngakumbi."
+   ]
+  },
+  {
+   "t": "Usuku Epakini",
+   "e": "🛝",
+   "s": [
+    "UEsona usepakini nodade wakhe emini.",
+    "Kuqala banyuka izitepsi zesilayidi kancinci.",
+    "Emva koko behla ngovuyo behleka.",
+    "Ekugqibeleni bahlala ebhentshini besela amanzi."
+   ]
+  },
+  {
+   "t": "Imvula Efestileni",
+   "e": "🌧️",
+   "s": [
+    "UTumi usekhaya ngemini yemvula namhlanje.",
+    "Kuqala wabona amafu amnyama phezulu.",
+    "Emva koko wanxiba ijezi yakhe eshushu.",
+    "Ekugqibeleni wajonga amathontsi efestileni cwaka."
+   ]
+  },
+  {
+   "t": "Usuku Lokuzalwa",
+   "e": "🎂",
+   "s": [
+    "UOngezwa usekhaya nosapho namhlanje.",
+    "Kuqala wabasa amakhandlela kwikeyiki.",
+    "Emva koko wonke umntu wamculela ingoma.",
+    "Ekugqibeleni wasika iqhekeza wanika wonke umntu."
+   ]
+  },
+  {
+   "t": "Uncedo Lwasekhaya",
+   "e": "🧺",
+   "s": [
+    "UMinenhle usekhaya noBhuti wakhe.",
+    "Kuqala baqokelela iimpahla ezomileyo entanjeni.",
+    "Emva koko bazisonga kakuhle etafileni.",
+    "Ekugqibeleni uGogo wabulela ngoncedo lwabo."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Kwithala Leencwadi",
+   "e": "📖",
+   "s": [
+    "UNobuhle usethaleni leencwadi lesikolo ngorhatya namhlanje.",
+    "Kuqala wakhetha incwadi enemifanekiso yezilwanyana zasendle.",
+    "Emva koko wahlala cwaka kufuphi nefestile wafunda.",
+    "Emva kwethutyana wabhala amagama amatsha kwiphepha lakhe.",
+    "Ekugqibeleni wabuyisa incwadi encumile waya ekhaya."
+   ]
+  },
+  {
+   "t": "Emarikeni NoMama",
+   "e": "🛒",
+   "s": [
+    "USiyabonga usemarikeni noMama kusasa ngoMgqibelo namhlanje.",
+    "Kuqala babona iitafile ezigcwele iitumato ezibomvu.",
+    "Emva koko bakhetha iitapile, itswele, nomngqusho omhle.",
+    "Ngenxa yoko uMama wahlawula, yena wabamba ibhaskithi.",
+    "Ekugqibeleni babuyela ekhaya bezakupheka isidlo sasemini."
+   ]
+  },
+  {
+   "t": "Iswekile Emanzini",
+   "e": "🧪",
+   "s": [
+    "UAyabulela useklasini yenzululwazi notitshala wakhe namhlanje.",
+    "Kuqala bafaka amanzi eglasinini ecacileyo etafileni.",
+    "Emva koko bafaka iswekile baza bayixovula ngecephe.",
+    "Ngenxa yoko iswekile yanyibilika yaza yanyamalala emehlweni.",
+    "Ekugqibeleni utitshala wachaza ukuba ixubene namanzi kakuhle."
+   ]
+  },
+  {
+   "t": "Umfanekiso Eludongeni",
+   "e": "✂️",
+   "s": [
+    "ULitha useverandeni noTata wakhe emva kwemini.",
+    "Kuqala baqokelela amaphepha amadala, uncamathelisi, nezikere.",
+    "Emva koko basika imilo yeenkwenkwezi neenyoni.",
+    "Emva kwalo msebenzi babencamathisela eludongeni lwegumbi.",
+    "Ekugqibeleni igumbi laba lihle, uLitha wavuya kakhulu."
+   ]
+  },
+  {
+   "t": "Iqela Eklasini",
+   "e": "📝",
+   "s": [
+    "UViwe usesikolweni neqela lakhe emini namhlanje.",
+    "Kuqala bafunda umbuzo obhaliweyo ebhodini elimnyama.",
+    "Emva koko baxoxa ngeempendulo besebenzisa amazwi athambileyo.",
+    "Ngenxa yokusebenzisana, bakhawuleza bafumana impendulo echanileyo.",
+    "Ekugqibeleni utitshala waxhoma inkwenkwezi kwiphepha labo."
+   ]
+  },
+  {
+   "t": "Isonka SikaMakhulu",
+   "e": "🍞",
+   "s": [
+    "UNandipha usekhitshini noMakhulu kusasa ngeCawe namhlanje.",
+    "Kuqala balinganisa umgubo, amaqanda, nobisi esityeni.",
+    "Emva koko baxova intlama de yathamba kamnandi.",
+    "Emva kwethutyana uMakhulu wayifaka eziko elishushu.",
+    "Ekugqibeleni kwavela ivumba elimnandi, batya isonka."
+   ]
+  },
+  {
+   "t": "Inja Edlalayo",
+   "e": "🐶",
+   "s": [
+    "UBoipelo usegcekeni nenja yakhe emva kwesikolo.",
+    "Kuqala wayiphosa ibhola encinci phambi kwesango.",
+    "Emva koko inja yabaleka yayibuyisa ngomsila oshukumayo.",
+    "Ngenxa yokubaleka, yaphefumla ngokukhawuleza yalamba kancinci.",
+    "Ekugqibeleni uBoipelo wayinika amanzi nokutya okuncinci."
+   ]
+  },
+  {
+   "t": "Iinkomo Emkhombeni",
+   "e": "🐄",
+   "s": [
+    "UYanga usefama noMalume wakhe kusasa namhlanje.",
+    "Kuqala bavula isango leenkomo elikufuphi neshedi.",
+    "Emva koko bazikhokelela zaya kusela emkhombeni.",
+    "Ngenxa yamanzi acocekileyo, iinkomo zamisa zanelisekile.",
+    "Ekugqibeleni uMalume wabonisa uYanga indlela yokuzibala."
+   ]
+  },
+  {
+   "t": "Ibhola Yomnatha",
+   "e": "🏐",
+   "s": [
+    "UAnele usebaleni lebhola yomnatha emini namhlanje.",
+    "Kuqala benza ukufudumala ngokutsiba nokolula iingalo.",
+    "Emva koko umqeqeshi wabahlula baba ngamaqela amabini.",
+    "Ngenxa yomyalelo ocacileyo, wonke umntu wadlala kakuhle.",
+    "Ekugqibeleni bema kunye bevuyisana ngemizamo yabo."
+   ]
+  },
+  {
+   "t": "Uhambo Lwebhasi",
+   "e": "🚌",
+   "s": [
+    "UMihlali usebhasi noDadobawo esiya eQonce namhlanje.",
+    "Kuqala wajonga iifestile ezinkulu nezihlalo ezicocekileyo.",
+    "Emva koko ibhasi yadlula amadlelo, iinduli, nemilambo.",
+    "Ngenxa yolu hambo, wafunda amagama eendawo ezintsha.",
+    "Ekugqibeleni bafika, uMakhulu wabamkela ngemincili enkulu."
+   ]
+  },
+  {
+   "t": "Ipaki NgeCawe",
+   "e": "🌳",
+   "s": [
+    "ULuvo usepakini nodadewabo emva kwemini ngeCawe.",
+    "Kuqala batsiba kwiijingi besenza imilenze iphakame.",
+    "Emva koko bahamba kwindlela ejikeleza ichibi elincinci.",
+    "Ngenxa yelanga, bayokuhlala emthunzini womthi omkhulu.",
+    "Ekugqibeleni batya amaqebengwana babukela amadada edada."
+   ]
+  },
+  {
+   "t": "Amaza Acocekisayo",
+   "e": "🌊",
+   "s": [
+    "UPhumla uselwandle noomzala bakhe kusasa eBhayi.",
+    "Kuqala baqokelela oonokrwece abahlukeneyo ecaleni kwamanzi.",
+    "Emva koko babhala amagama abo kwisanti emanzi.",
+    "Ngenxa yamanzi anyukayo, amaza acima loo mibhalo.",
+    "Ekugqibeleni baphinda babhala kude namaza ahlekisayo."
+   ]
+  },
+  {
+   "t": "Ukucoca Kusasa",
+   "e": "🪟",
+   "s": [
+    "UZuko usekhaya noTata wakhe kusasa kakhulu.",
+    "Kuqala bavula iifestile kungene umoya omtsha.",
+    "Emva koko basula itafile balungisa nezitulo.",
+    "Ngenxa yomsebenzi okhawulezayo, igumbi lakhanya lahlambuluka.",
+    "Ekugqibeleni bahlala phantsi batya isidudu kunye."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Ibhabhathane Nomungu",
+   "e": "🦋",
+   "s": [
+    "ULulamile usegadini wesikolo notitshala wakhe ngentsasa yasentwasahlobo namhlanje.",
+    "Kuqala babona ibhabhathane limisa emthini weentyatyambo ezityheli kancinci.",
+    "Emva koko utitshala wachaza ukuba umungu unamathela emilenzeni yalo.",
+    "Xa lisuka liye kwenye intyatyambo, umungu unceda izityalo zivelise imbewu.",
+    "Ekugqibeleni uLulamile wabhala amanqaku, eqonda umsebenzi wezinambuzane egadini."
+   ]
+  },
+  {
+   "t": "Amanzi Elangeni",
+   "e": "☀️",
+   "s": [
+    "UThabisa usekhitshini ekhaya noMama wakhe emva kwesikolo namhlanje.",
+    "Kuqala bagcwalisa izitya ezimbini ngamanzi alinganayo etafileni kakuhle.",
+    "Emva koko esinye basibeka elangeni, esinye sashiywa emthunzini opholileyo.",
+    "Ngemva kweeyure, eselangeni sasisele sinciphile kuba amanzi ayanyuka abe ngumphunga.",
+    "Ekugqibeleni uThabisa waqonda ukuba ubushushu bukhawulezisa ukunyuka kwamanzi abe ngumphunga."
+   ]
+  },
+  {
+   "t": "Isonka Elikhulayo",
+   "e": "🍞",
+   "s": [
+    "USiyamthanda ukwigumbi lokubhaka lakwaMakhulu kusasa ngoMgqibelo namhlanje ekhaya.",
+    "Kuqala balinganisa umgubo, igwele, iswekile, ityuwa, namanzi kwisitya esikhulu.",
+    "Emva koko baxova intlama de yagudiswa, yaza yagqunywa ukuze ikhule.",
+    "Xa igwele lisebenza, lenza umoya omncinci owenza isonka sikhuphuke.",
+    "Ekugqibeleni bayibhaka eziko, kwavela isonka esithambileyo nevumba elimnandi."
+   ]
+  },
+  {
+   "t": "Uphando Ethaleni",
+   "e": "📚",
+   "s": [
+    "UNolwazi usethaleni leencwadi ledolophu nodadewabo kusasa ngoMgqibelo namhlanje.",
+    "Kuqala wafuna incwadi echaza indlela amadama aqokelela ngayo amanzi.",
+    "Emva koko wafunda imizobo, iintloko, namabali amafutshane ngaphakathi.",
+    "Ngenxa yaloo nkcazelo, wakwazi ukwenza isishwankathelo esicacileyo kwincwadana yakhe.",
+    "Ekugqibeleni waboleka incwadi ukuze aqhubeke nokufunda ekhaya ngokuzolileyo."
+   ]
+  },
+  {
+   "t": "Uhambo Lokutya",
+   "e": "🥬",
+   "s": [
+    "UBuyiswa usemarikeni yasekuhlaleni noTata wakhe ekuseni namhlanje ngoMgqibelo.",
+    "Kuqala babuza umfama ukuba iikherothi zikhule ixesha elingakanani.",
+    "Emva koko wafumana ukuba umhlaba ofumileyo nelanga kunceda izityalo.",
+    "Ngenxa yaloo ncoko, wakhetha imifuno emitsha enamagqabi aqinileyo.",
+    "Ekugqibeleni wabuyela ekhaya eqonda uhambo lokutya oluvela emasimini."
+   ]
+  },
+  {
+   "t": "Iphepha Elitsha",
+   "e": "♻️",
+   "s": [
+    "UOwam useklabhu yobugcisa yesikolo emva kwemini yangoLwesine namhlanje.",
+    "Kuqala baqhekeza amaphepha amadala bawafaka emanzini ukuze athambe.",
+    "Emva koko bawaxova aba ludaka, baza balusasaza kwisisefo esithe tyaba.",
+    "Xa amanzi ehla, kushiyeka umaleko omncinci othi wome ube liphepha.",
+    "Ekugqibeleni uOwam wabona indlela ukuphinda kusetyenziswe izinto kunceda indalo."
+   ]
+  },
+  {
+   "t": "Ukubuya Kwamaza",
+   "e": "🌊",
+   "s": [
+    "ULiyema uselwandle noMalume wakhe kusasa eXhorha namhlanje ngeholide.",
+    "Kuqala baqaphela ukuba amanzi asemva, eshiya amatye ebonakala kakuhle.",
+    "Emva koko uMalume wachaza ukuba ngamanye amaxesha amaza anyuka kakhulu.",
+    "Oku kwenzeka ngenxa yomtsalane wenyanga nowelanga emanzini olwandle.",
+    "Ekugqibeleni uLiyema wabhala ixesha lokubuya kwamaza kwidayari yakhe."
+   ]
+  },
+  {
+   "t": "Izithunzi Zasemini",
+   "e": "🌞",
+   "s": [
+    "UMatasa usepakini notata wakhe emva kwemini ehlotyeni namhlanje.",
+    "Kuqala babona izithunzi zemithi zinde kancinci ecaleni kwendlela.",
+    "Emva koko, njengoko ilanga lisihla, izithunzi zaya zanda ngakumbi.",
+    "UTata wachaza ukuba ukukhanya kwelanga kuyatshintsha indlela izithunzi ezibekwa ngayo.",
+    "Ekugqibeleni uMatasa wazoba umthi nezithunzi zawo kwincwadi yakhe."
+   ]
+  },
+  {
+   "t": "Uvavanyo Lomazibuthe",
+   "e": "🧲",
+   "s": [
+    "UPhumlani usegumbini lenzululwazi lesikolo neqela lakhe kusasa namhlanje.",
+    "Kuqala babeka isipikili, iphepha, nepeni etafileni yovavanyo encinci.",
+    "Emva koko bazama umazibuthe, baza babona isipikili sitsalwa kuphela.",
+    "Utitshala wachaza ukuba intsimbi ethile itsalwa ngumazibuthe, kodwa iphepha alitsalwa.",
+    "Ekugqibeleni iqela lakhe labhala iziphumo, laqonda umahluko wezinto."
+   ]
+  },
+  {
+   "t": "Amatye Agudileyo",
+   "e": "⛰️",
+   "s": [
+    "UNandile usezintabeni noomzala bakhe kusasa ngeholide yasebusika namhlanje.",
+    "Kuqala balandela umsinga omncinci usihla phakathi kwamatye agudileyo.",
+    "Emva koko baqaphela ukuba amanzi acaca kuba ahamba rhoqo.",
+    "Amanzi ahambayo athwala intlenga encinci, aze amatye agudiswe kancinci kancinci.",
+    "Ekugqibeleni uNandile waqokelela ilitye eligudileyo njengesikhumbuzo sohambo lwakhe."
+   ]
+  },
+  {
+   "t": "Ikhaya Lomgubhiso",
+   "e": "🎉",
+   "s": [
+    "UAkhona usekhaya nosapho lwakhe ngorhatya lomhla wakhe wokuzalwa.",
+    "Kuqala udade wakhe walungisa itafile ngeendebe, iipleyiti, nejusi.",
+    "Emva koko uAkhona wavuthuza amakhandlela emva kokucula kwabo bonke.",
+    "Ngenxa yoko ikeyiki yasikwa, kwabelwana ngeziqwenga ezilinganayo kumntu wonke.",
+    "Ekugqibeleni wagcina amakhadi akhe kwibhokisi encinci ekhumbulekayo kakhulu."
+   ]
+  },
+  {
+   "t": "Ikati Ecocekileyo",
+   "e": "🐈",
+   "s": [
+    "UNomfundo useverandeni nekati yakhe emva kwemvula yasemini namhlanje.",
+    "Kuqala wabeka itawuli ukuze ayomise iinyawo zayo ezimanzi.",
+    "Emva koko wayibrasha ngobunono, kwaphuma iinwele ezimbalwa ezikhululekileyo.",
+    "Ukubrasha rhoqo kunceda ulusu luphefumle, noboya buhlale bucocekile.",
+    "Ekugqibeleni ikati yalala isongene, uNomfundo wafunda ecaleni kwayo."
+   ]
+  },
+  {
+   "t": "Ibhulorho Yephepha",
+   "e": "🧱",
+   "s": [
+    "ULindelwa useklasini yobugcisa nootshomi bakhe emini namhlanje esikolweni.",
+    "Kuqala bafumana imicu yekhadibhodi, intambo, neglu yokwakha ibhulorho.",
+    "Emva koko basonga amacwecwe ukuze abe ziintsika ezomeleleyo.",
+    "Xa iintsika ziqinile, ibhulorho yephepha iyakwazi ukuthwala ubunzima obungakumbi.",
+    "Ekugqibeleni bavavanya imodeli ngeencwadi ezimbalwa, yema ingawi kakuhle."
+   ]
+  },
+  {
+   "t": "Umjikelo Wamanzi",
+   "e": "🌧️",
+   "s": [
+    "UYolisa umi ebaleni lesikolo emva kwemvula yakusasa namhlanje.",
+    "Kuqala wabona amachibi amancinci ekhanya phantsi kwelanga elitsha.",
+    "Emva koko utitshala wathi amanye amanzi aza kunyuka abe ngumphunga.",
+    "Xa umphunga uphola phezulu, uba ngamafu aze abuye njengemvula.",
+    "Ekugqibeleni uYolisa wazoba umjikelo wamanzi kwincwadi yakhe yokufunda."
+   ]
+  }
+ ]
+}

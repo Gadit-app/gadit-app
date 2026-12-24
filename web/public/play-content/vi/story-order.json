@@ -1,0 +1,468 @@
+{
+ "g12": [
+  {
+   "t": "Nhà sạch thơm",
+   "e": "🏠",
+   "s": [
+    "Lan ở nhà với mẹ.",
+    "Trước hết, em quét sân nhỏ.",
+    "Sau đó, mẹ lau bàn gỗ.",
+    "Cuối cùng, nhà sạch và thơm."
+   ]
+  },
+  {
+   "t": "Giờ học vui",
+   "e": "📚",
+   "s": [
+    "Minh ở lớp với cô.",
+    "Đầu giờ, em xếp sách ngay.",
+    "Tiếp theo, cả lớp đọc to.",
+    "Cuối buổi, Minh cất bút."
+   ]
+  },
+  {
+   "t": "Chơi cùng bạn",
+   "e": "🧒",
+   "s": [
+    "Na ở sân với Hà.",
+    "Trước tiên, hai bạn chào nhau.",
+    "Rồi cả hai nhảy dây.",
+    "Cuối chiều, hai bạn cười vui."
+   ]
+  },
+  {
+   "t": "Mèo ngoan",
+   "e": "🐱",
+   "s": [
+    "Bé Bi ở nhà với mèo.",
+    "Sáng sớm, mèo kêu bên cửa.",
+    "Bi liền rót nước vào bát.",
+    "Sau đó, mèo nằm ngủ ngoan."
+   ]
+  },
+  {
+   "t": "Ngày mưa nhỏ",
+   "e": "🌧️",
+   "s": [
+    "An ở hiên nhà ngày mưa.",
+    "Lúc đầu, em nghe mưa rơi.",
+    "Sau đó, nước đầy vũng nhỏ.",
+    "Cuối cùng, trời sáng hơn."
+   ]
+  },
+  {
+   "t": "Bánh chuối thơm",
+   "e": "🍌",
+   "s": [
+    "Bình ở bếp với bà.",
+    "Đầu tiên, bà nghiền chuối chín.",
+    "Rồi Bình trộn bột thật đều.",
+    "Cuối cùng, bánh thơm ngọt lắm."
+   ]
+  },
+  {
+   "t": "Chạy một vòng",
+   "e": "🏃",
+   "s": [
+    "Khôi ở sân trường buổi chiều.",
+    "Trước tiên, em buộc dây giày.",
+    "Sau đó, Khôi chạy một vòng.",
+    "Cuối cùng, em thở đều hơn."
+   ]
+  },
+  {
+   "t": "Về quê chơi",
+   "e": "🌾",
+   "s": [
+    "Nam ở quê cùng ông bà.",
+    "Sáng sớm, em ra bờ ao.",
+    "Sau đó, Nam xem cá quẫy.",
+    "Chiều về, em nhớ quê nhiều."
+   ]
+  },
+  {
+   "t": "Vỏ ốc nhỏ",
+   "e": "🐚",
+   "s": [
+    "Vy ở biển cùng bố mẹ.",
+    "Đầu tiên, em nghe sóng reo.",
+    "Sau đó, Vy nhặt vỏ ốc.",
+    "Cuối ngày, em cất túi nhỏ."
+   ]
+  },
+  {
+   "t": "Chiều công viên",
+   "e": "🛝",
+   "s": [
+    "Hùng ở công viên gần nhà.",
+    "Trước hết, em ngồi xích đu.",
+    "Rồi Hùng trượt cầu tuột.",
+    "Cuối cùng, em uống nước mát."
+   ]
+  },
+  {
+   "t": "Lá vàng mùa thu",
+   "e": "🍂",
+   "s": [
+    "Thảo ở sân ngày thu.",
+    "Lúc đầu, gió đưa lá vàng.",
+    "Sau đó, Thảo gom lá khô.",
+    "Cuối cùng, sân trông rất gọn."
+   ]
+  },
+  {
+   "t": "Thuyền giấy nổi",
+   "e": "⛵",
+   "s": [
+    "Phúc ở lớp cùng cô.",
+    "Đầu tiên, cô thả thuyền giấy.",
+    "Sau đó, thuyền nổi trên chậu.",
+    "Cuối cùng, Phúc vỗ tay reo."
+   ]
+  },
+  {
+   "t": "Sinh nhật vui",
+   "e": "🎂",
+   "s": [
+    "Yến ở nhà trong sinh nhật.",
+    "Đầu tiên, mẹ bày bánh kem.",
+    "Sau đó, bạn bè hát vang.",
+    "Cuối cùng, Yến cười rạng rỡ."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Giúp mẹ dọn nhà",
+   "e": "🧹",
+   "s": [
+    "Sáng nay, Hòa ở nhà cùng bố mẹ.",
+    "Trước tiên, em gấp chăn ngay ngắn trên giường.",
+    "Sau đó, Hòa quét phòng khách thật sạch.",
+    "Vì nhà gọn hơn, mẹ mỉm cười khen em.",
+    "Cuối buổi, cả nhà cùng uống nước cam."
+   ]
+  },
+  {
+   "t": "Con diều đỏ",
+   "e": "🪁",
+   "s": [
+    "Chiều hè, Tuấn ở sân sau với anh.",
+    "Đầu tiên, hai anh em buộc khung tre mảnh.",
+    "Tiếp theo, Tuấn dán giấy đỏ thật phẳng.",
+    "Khi gió lên, chiếc diều bay cao dần.",
+    "Cuối cùng, Tuấn chạy cười quanh sân."
+   ]
+  },
+  {
+   "t": "Buổi ở thư viện",
+   "e": "📖",
+   "s": [
+    "Buổi sáng, Lan ở thư viện trường.",
+    "Trước hết, em trả cuốn truyện đã mượn.",
+    "Sau đó, Lan tìm sách về các loài chim.",
+    "Vì thích tranh đẹp, em ngồi đọc rất lâu.",
+    "Lúc về, Lan nhớ ngày hẹn trả sách."
+   ]
+  },
+  {
+   "t": "Đi chợ sớm",
+   "e": "🧺",
+   "s": [
+    "Sớm nay, Dũng ở chợ cùng bà.",
+    "Đầu tiên, bà chọn mớ rau còn tươi.",
+    "Tiếp theo, Dũng giúp giữ giỏ và túi.",
+    "Sau khi trả tiền, bà mua thêm đậu phụ.",
+    "Về nhà, Dũng kể chợ sáng rất vui."
+   ]
+  },
+  {
+   "t": "Bể cá vàng",
+   "e": "🐠",
+   "s": [
+    "Chiều nay, My ở nhà bên bể cá.",
+    "Trước tiên, em rắc ít thức ăn nổi.",
+    "Sau đó, đàn cá vàng bơi lại thật nhanh.",
+    "Vì nước hơi đục, bố thay nước mới.",
+    "Cuối cùng, My ngắm bong bóng lấp lánh."
+   ]
+  },
+  {
+   "t": "Đồng cỏ trưa",
+   "e": "🐃",
+   "s": [
+    "Buổi trưa, Lợi ở đồng cỏ với bác.",
+    "Đầu tiên, bác cắt cỏ bỏ vào giỏ.",
+    "Tiếp theo, Lợi mang giỏ đến máng ăn.",
+    "Khi trâu ăn no, bác dắt ra ao.",
+    "Cuối buổi, Lợi học thêm việc nhà nông."
+   ]
+  },
+  {
+   "t": "Bướm bên hồ",
+   "e": "🦋",
+   "s": [
+    "Sáng sớm, Quỳnh ở bãi cỏ ven hồ.",
+    "Trước tiên, em thấy giọt sương còn đọng.",
+    "Sau đó, vài con bướm vàng bay tới.",
+    "Vì nắng lên, cánh bướm sáng hơn hẳn.",
+    "Lúc về, Quỳnh vẽ lại cảnh buổi sáng."
+   ]
+  },
+  {
+   "t": "Dây đậu leo",
+   "e": "🌱",
+   "s": [
+    "Chiều mát, Sơn ở vườn sau trường.",
+    "Đầu tiên, em cắm cọc cho dây đậu.",
+    "Tiếp theo, Sơn buộc dây mềm thật nhẹ.",
+    "Nhờ có cọc, cây đậu leo thẳng hơn.",
+    "Cuối cùng, Sơn tưới thêm một gáo nước."
+   ]
+  },
+  {
+   "t": "Nồi canh ngọt",
+   "e": "🥣",
+   "s": [
+    "Trưa nay, Trâm ở bếp cùng dì.",
+    "Đầu tiên, dì rửa rau và thái bí.",
+    "Sau đó, Trâm nhặt hành rồi bỏ vào rổ.",
+    "Khi nồi sôi, dì nêm canh vừa miệng.",
+    "Cuối bữa, cả nhà khen món canh ngọt."
+   ]
+  },
+  {
+   "t": "Buổi học bơi",
+   "e": "🏊",
+   "s": [
+    "Sáng chủ nhật, Khang ở hồ bơi thiếu nhi.",
+    "Trước tiên, em khởi động tay chân thật kỹ.",
+    "Sau đó, huấn luyện viên cho cả nhóm xuống nước.",
+    "Vì giữ nhịp đều, Khang bơi hết một làn.",
+    "Cuối buổi, em lau khô tóc cẩn thận."
+   ]
+  },
+  {
+   "t": "Bàn cá ngựa",
+   "e": "🎯",
+   "s": [
+    "Chiều mưa, Nhi ở nhà với anh họ.",
+    "Đầu tiên, hai anh em bày bàn cá ngựa.",
+    "Tiếp theo, Nhi tung xúc xắc rất hồi hộp.",
+    "Sau vài lượt, quân xanh về chuồng trước.",
+    "Cuối cùng, hai anh em cất trò gọn gàng."
+   ]
+  },
+  {
+   "t": "Thăm bảo tàng",
+   "e": "🏛️",
+   "s": [
+    "Thứ bảy, Hân ở bảo tàng thành phố.",
+    "Trước hết, em xem mô hình trống đồng lớn.",
+    "Sau đó, cô hướng dẫn kể chuyện ngày xưa.",
+    "Vì chăm chú nghe, Hân ghi được nhiều điều.",
+    "Ra về, em muốn quay lại lần nữa."
+   ]
+  },
+  {
+   "t": "Bình minh biển",
+   "e": "🌅",
+   "s": [
+    "Rạng sáng, Phương ở bãi biển miền Trung.",
+    "Đầu tiên, em thấy thuyền câu trở vào bờ.",
+    "Sau đó, mặt trời nhô lên khỏi sóng.",
+    "Vì ánh nắng đỏ, mặt biển lấp lánh hẳn.",
+    "Cuối cùng, Phương chụp một bức ảnh đẹp."
+   ]
+  },
+  {
+   "t": "Trồng cây mới",
+   "e": "🌳",
+   "s": [
+    "Sáng nay, Đức ở công viên với lớp.",
+    "Trước tiên, cô phát cây non và xẻng nhỏ.",
+    "Tiếp theo, Đức đào hố rồi đặt cây xuống.",
+    "Sau khi lấp đất, cả lớp tưới nước.",
+    "Cuối buổi, hàng cây mới đứng rất thẳng."
+   ]
+  },
+  {
+   "t": "Gió đầu xuân",
+   "e": "🌼",
+   "s": [
+    "Đầu xuân, Liên ở ngõ nhỏ cùng bà.",
+    "Trước hết, hai bà cháu quét lá trước cửa.",
+    "Sau đó, bà treo chậu cúc vàng lên.",
+    "Vì gió nhẹ, hoa rung rinh rất đẹp.",
+    "Cuối cùng, Liên hít mùi xuân thơm mát."
+   ]
+  },
+  {
+   "t": "Mầm đậu nhỏ",
+   "e": "🫘",
+   "s": [
+    "Chiều nay, Vũ ở lớp khoa học nhỏ.",
+    "Đầu tiên, em đặt hạt đậu lên bông ẩm.",
+    "Mỗi ngày sau đó, Vũ nhỏ thêm ít nước.",
+    "Vài hôm sau, vỏ hạt nứt và mầm nhú.",
+    "Cuối tuần, Vũ mang chậu mầm về nhà."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Mây và mưa",
+   "e": "☁️",
+   "s": [
+    "Sáng sớm, Thư đứng trên sân thượng nhìn mây trắng trôi.",
+    "Trước hết, cô bé nhớ nước biển bốc hơi nhờ nắng ấm.",
+    "Sau đó, hơi nước gặp lạnh và tụ lại thành mây.",
+    "Khi mây nặng hơn, chúng rơi xuống đất thành mưa.",
+    "Cuối cùng, Thư hiểu vì sao lu nước nhà luôn đầy lại."
+   ]
+  },
+  {
+   "t": "Bóng đổi hướng",
+   "e": "☀️",
+   "s": [
+    "Buổi chiều, Nam ở sân trường cùng nhóm bạn tò mò.",
+    "Đầu tiên, các bạn cắm một que thẳng xuống nền gạch.",
+    "Một lúc sau, Nam thấy bóng que dịch ngắn dần.",
+    "Vì Mặt Trời đổi vị trí biểu kiến, bóng cũng đổi hướng.",
+    "Cuối buổi, cả nhóm ghi kết quả vào sổ quan sát."
+   ]
+  },
+  {
+   "t": "Giấy từ giấy cũ",
+   "e": "📄",
+   "s": [
+    "Chiều nay, Bảo ở câu lạc bộ thủ công của trường.",
+    "Đầu tiên, em xé giấy cũ rồi ngâm vào chậu.",
+    "Sau đó, Bảo khuấy mạnh để giấy mềm thành bột.",
+    "Tiếp theo, em dàn lớp bột mỏng trên khung lưới.",
+    "Khi khô hẳn, tờ giấy mới hiện ra màu nhạt."
+   ]
+  },
+  {
+   "t": "Xe điện nhỏ",
+   "e": "🔋",
+   "s": [
+    "Sáng thứ sáu, Khánh ở phòng học khoa học của trường.",
+    "Đầu tiên, nhóm em lắp pin vào chiếc xe nhỏ.",
+    "Sau đó, Khánh nối công tắc với hai dây dẫn.",
+    "Khi mạch kín, dòng điện làm mô tơ quay nhanh.",
+    "Cuối giờ, chiếc xe chạy thẳng khiến cả nhóm reo."
+   ]
+  },
+  {
+   "t": "Sạch bờ kênh",
+   "e": "♻️",
+   "s": [
+    "Sáng chủ nhật, Uyên ở bờ kênh cùng các bạn.",
+    "Trước tiên, mọi người nhặt lá khô và chai nhựa.",
+    "Sau đó, Uyên phân rác giấy riêng vào bao xanh.",
+    "Nhờ làm cẩn thận, lối đi ven nước sáng sủa hẳn.",
+    "Cuối buổi, các bạn treo biển nhắc giữ vệ sinh."
+   ]
+  },
+  {
+   "t": "Ốc sên sau mưa",
+   "e": "🐌",
+   "s": [
+    "Sau mưa, Tùng ở góc vườn quan sát một chú ốc sên.",
+    "Đầu tiên, em thấy chiếc vỏ xoắn tròn bóng nước.",
+    "Tiếp theo, ốc thò râu ra và bò rất chậm.",
+    "Vì cơ thể mềm, ốc tiết chất nhầy để trượt.",
+    "Cuối cùng, Tùng vẽ lại ốc sên vào sổ tay."
+   ]
+  },
+  {
+   "t": "Vườn ong nhãn",
+   "e": "🐝",
+   "s": [
+    "Sáng sớm, Hạnh ở vườn nhãn cùng chú nuôi ong.",
+    "Trước hết, chú mở nắp thùng và chỉ cầu ong.",
+    "Sau đó, Hạnh thấy ong thợ mang phấn hoa về tổ.",
+    "Nhờ mật hoa, ong làm mật để nuôi đàn non.",
+    "Cuối buổi, Hạnh nếm một giọt mật thơm dịu."
+   ]
+  },
+  {
+   "t": "Hố ủ lá",
+   "e": "🍃",
+   "s": [
+    "Chiều muộn, Phát ở vườn rau cùng ông nội.",
+    "Đầu tiên, hai ông cháu gom lá rụng và vỏ rau.",
+    "Sau đó, ông trộn thêm đất ẩm vào hố ủ.",
+    "Vài tuần nữa, đống lá mục sẽ thành phân ủ.",
+    "Cuối cùng, Phát hiểu vì sao rau cần đất giàu mùn."
+   ]
+  },
+  {
+   "t": "Trao gậy tiếp sức",
+   "e": "🏃‍♀️",
+   "s": [
+    "Sáng hội khỏe, Diệp ở sân vận động của trường.",
+    "Trước tiên, đội em xếp hàng và nhận gậy chạy.",
+    "Khi còi vang, Diệp lao đi với nhịp thở đều.",
+    "Sau đoạn chạy, em trao gậy thật chắc cho bạn.",
+    "Cuối cuộc thi, cả đội ôm nhau vì phối hợp tốt."
+   ]
+  },
+  {
+   "t": "Tấm bản đồ nhỏ",
+   "e": "🗺️",
+   "s": [
+    "Chiều thứ bảy, Việt ở sân chung cư với nhóm bạn.",
+    "Đầu tiên, Lan đưa tấm bản đồ có dấu mũi tên.",
+    "Sau đó, Việt lần theo chậu hoa và băng ghế.",
+    "Khi mở chiếc hộp nhỏ, cả nhóm thấy kẹo me.",
+    "Cuối cùng, các bạn chia đều rồi cất lại đạo cụ."
+   ]
+  },
+  {
+   "t": "Hang đá vôi",
+   "e": "🪨",
+   "s": [
+    "Trong chuyến đi, Mai ở hang đá vôi cùng lớp.",
+    "Đầu tiên, cô giáo nhắc mọi người nói khẽ hơn.",
+    "Sau đó, Mai nhìn trần hang lấp lánh nhũ đá.",
+    "Nhũ đá hình thành rất chậm từ nước chứa khoáng chất.",
+    "Ra ngoài, Mai ghi chú điều mới học vào sổ."
+   ]
+  },
+  {
+   "t": "Rạn san hô",
+   "e": "🤿",
+   "s": [
+    "Sáng hè, Nghi ở bãi biển đảo cùng mẹ.",
+    "Trước hết, em đeo kính lặn và xuống nước nông.",
+    "Sau đó, Nghi thấy rạn san hô nhiều màu dưới nắng.",
+    "San hô là động vật nhỏ sống thành tập đoàn.",
+    "Cuối buổi, em chỉ ngắm nhìn và không chạm vào."
+   ]
+  },
+  {
+   "t": "Tìm sách hành tinh",
+   "e": "🪐",
+   "s": [
+    "Chiều nay, An ở thư viện quận để tìm sách khoa học.",
+    "Đầu tiên, em chọn mục nói về các hành tinh.",
+    "Sau đó, An biết Sao Thủy gần Mặt Trời nhất.",
+    "Em tiếp tục ghi rằng Sao Mộc có rất nhiều vệ tinh.",
+    "Cuối giờ, An mượn sách để đọc thêm ở nhà."
+   ]
+  },
+  {
+   "t": "Cân xoài chợ sớm",
+   "e": "🥭",
+   "s": [
+    "Sáng tinh mơ, Oanh ở chợ đầu ngõ cùng mẹ.",
+    "Trước hết, mẹ chọn xoài chín thơm và quả đều.",
+    "Sau đó, cô bán hàng đặt xoài lên cân đĩa.",
+    "Khi hai bên cân ngang nhau, khối lượng đã đủ.",
+    "Cuối cùng, Oanh xách túi giúp mẹ về nhà."
+   ]
+  }
+ ]
+}

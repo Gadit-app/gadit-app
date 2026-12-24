@@ -17,12 +17,21 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
 import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
 import { takeDaily } from "@/lib/play-limits";
+import { isNoSpaceLang } from "@/lib/sentence-tiles";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export const maxDuration = 30;
 
-const LANG_NAME: Record<string, string> = { he: "Hebrew", en: "English" };
+/** Every interface language (2026-12-24): the word, the sentence and the hint may be in any of them. */
+const LANG_NAME: Record<string, string> = {
+  he: "Hebrew", en: "English", ar: "Arabic", ru: "Russian", es: "Spanish", pt: "Portuguese", fr: "French", de: "German",
+  cs: "Czech", sk: "Slovak", it: "Italian", ja: "Japanese", hi: "Hindi", am: "Amharic", uk: "Ukrainian", tr: "Turkish",
+  pl: "Polish", fa: "Persian", id: "Indonesian", nl: "Dutch", el: "Greek", zu: "isiZulu", vi: "Vietnamese", fil: "Filipino",
+  af: "Afrikaans", sw: "Swahili", "zh-CN": "Simplified Chinese", "zh-TW": "Traditional Chinese (Taiwan)", ko: "Korean",
+  th: "Thai", bn: "Bengali", da: "Danish", hu: "Hungarian", xh: "isiXhosa", nso: "Sepedi (Northern Sotho)", tn: "Setswana",
+  st: "Sesotho", ts: "Xitsonga", ss: "siSwati", ve: "Tshivenda", nr: "isiNdebele",
+};
 const DAILY_CAP = 40;
 const VERDICTS = new Set(["good", "other", "unclear"]);
 
@@ -45,7 +54,9 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: "bad_body" }, { status: 400 });
   }
-  if (!LANG_NAME[lang] || !word || !meaning || sentence.split(" ").length < 2) return NextResponse.json({ error: "bad_body" }, { status: 400 });
+  // A sentence of two words at least (Japanese, Chinese, Thai write no spaces: four letters at least).
+  const tooShort = isNoSpaceLang(lang) ? [...sentence.replace(/\s+/g, "")].length < 4 : sentence.split(" ").length < 2;
+  if (!LANG_NAME[lang] || !word || !meaning || tooShort) return NextResponse.json({ error: "bad_body" }, { status: 400 });
 
   const db = getAdminDb();
   const key = createHash("sha1").update([lang, ui, word, meaning, sentence].join("\u0001")).digest("hex");

@@ -16,6 +16,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb, verifyUserAndGetPlan } from "@/lib/firebase-admin";
 import { logAiUsage, usageFrom, TEXT_MODEL_FAST } from "@/lib/ai-cost";
 import { takeDaily } from "@/lib/play-limits";
+import { isNoSpaceLang, SENTENCE_END } from "@/lib/sentence-tiles";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -26,10 +27,17 @@ const LANG_NAME: Record<string, string> = {
   de: "German", it: "Italian", nl: "Dutch", pl: "Polish", uk: "Ukrainian", tr: "Turkish", cs: "Czech",
   sk: "Slovak", el: "Greek", hu: "Hungarian", da: "Danish", af: "Afrikaans", id: "Indonesian",
   vi: "Vietnamese", fil: "Filipino", sw: "Swahili", zu: "Zulu", xh: "Xhosa", fa: "Persian", hi: "Hindi",
+  // Every other interface language (2026-12-24, the sentence games in every language).
+  ja: "Japanese", am: "Amharic", "zh-CN": "Simplified Chinese", "zh-TW": "Traditional Chinese (Taiwan)", ko: "Korean", th: "Thai",
+  bn: "Bengali", nso: "Sepedi (Northern Sotho)", tn: "Setswana", st: "Sesotho", ts: "Xitsonga", ss: "siSwati", ve: "Tshivenda", nr: "isiNdebele",
 };
 
-/** The words of a sentence without its closing punctuation, in order. */
-const words = (s: string) => s.trim().replace(/[.!?…]+$/, "").split(/\s+/).filter(Boolean);
+/** The words of a sentence without its closing punctuation, in order. Japanese, Chinese and Thai
+ *  join their tiles with no space: there the sentence counts as its letters. */
+const words = (s: string, lang: string) => {
+  const body = s.trim().replace(SENTENCE_END, "");
+  return isNoSpaceLang(lang) ? [...body.replace(/\s+/g, "")] : body.split(/\s+/).filter(Boolean);
+};
 const sameWords = (a: string[], b: string[]) => a.length === b.length && [...a].sort().join("\u0001") === [...b].sort().join("\u0001");
 
 export async function POST(req: NextRequest) {
@@ -47,14 +55,16 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: "bad_body" }, { status: 400 });
   }
-  const a = words(sentence), w = words(built);
-  if (!LANG_NAME[lang] || sentence.length > 220 || a.length < 3 || a.length > 14 || !sameWords(a, w)) {
+  const a = words(sentence, lang), w = words(built, lang);
+  const max = isNoSpaceLang(lang) ? 80 : 14;
+  if (!LANG_NAME[lang] || sentence.length > 220 || a.length < 3 || a.length > max || !sameWords(a, w)) {
     return NextResponse.json({ error: "bad_body" }, { status: 400 });
   }
-  if (a.join(" ") === w.join(" ")) return NextResponse.json({ ok: true });
+  const sep = isNoSpaceLang(lang) ? "" : " ";
+  if (a.join(sep) === w.join(sep)) return NextResponse.json({ ok: true });
 
   const db = getAdminDb();
-  const key = createHash("sha1").update(`${lang}\u0001${a.join(" ")}\u0001${w.join(" ")}`).digest("hex");
+  const key = createHash("sha1").update(`${lang}\u0001${a.join(sep)}\u0001${w.join(sep)}`).digest("hex");
   const ref = db.collection("sentenceOrder").doc(key);
   try {
     const hit = await ref.get();
@@ -87,7 +97,7 @@ export async function POST(req: NextRequest) {
       const u = usageFrom(json);
       void logAiUsage({ feature: "play_scramble", model: TEXT_MODEL_FAST, tokensIn: u.tokensIn, tokensOut: u.tokensOut, plan: user.plan });
       try { ok = JSON.parse(json.choices?.[0]?.message?.content ?? "{}").ok === true; } catch { ok = false; }
-      try { await ref.set({ lang, sentence: a.join(" "), built: w.join(" "), ok, at: new Date().toISOString() }); } catch { /* ignore */ }
+      try { await ref.set({ lang, sentence: a.join(sep), built: w.join(sep), ok, at: new Date().toISOString() }); } catch { /* ignore */ }
     }
   } catch (e) {
     console.error("[play/sentence-order]", e);

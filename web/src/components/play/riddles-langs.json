@@ -1,0 +1,314 @@
+{
+ "af": {
+  "title": "Wie is ek?",
+  "desc": "Jou woorde praat oor hulleself, en jy raai wie praat",
+  "ask": "Wie is ek?",
+  "more": "Nog 'n leidraad",
+  "loading": "Besig om raaisels te maak",
+  "none": "Ons kon nie dié keer raaisels maak nie. Probeer later weer."
+ },
+ "am": {
+  "title": "እኔ ማን ነኝ?",
+  "desc": "ቃላትህ ስለራሳቸው ይናገራሉ, ማን እንደሆኑም ትገምታለህ",
+  "ask": "እኔ ማን ነኝ?",
+  "more": "ሌላ ፍንጭ",
+  "loading": "እንቆቅልሹን በመዘጋጀት ላይ",
+  "none": "ይህን ጊዜ እንቆቅልሽ ማዘጋጀት አልቻልንም። ትንሽ ቆይተህ እንደገና ሞክር።"
+ },
+ "ar": {
+  "title": "من أنا؟",
+  "desc": "كلماتكم تتكلم عن نفسها، وأنتم تخمّنون من يتكلم",
+  "ask": "من أنا؟",
+  "more": "دليل آخر",
+  "loading": "جارٍ إعداد الألغاز",
+  "none": "لم نتمكن من إعداد ألغاز هذه المرة. حاولوا مرة أخرى بعد قليل."
+ },
+ "bn": {
+  "title": "আমি কে?",
+  "desc": "তোমার শব্দগুলো নিজেকে নিয়ে ধাঁধা বলে, তুমি বুঝে নাও কে বলছে",
+  "ask": "আমি কে?",
+  "more": "আরেকটা সূত্র",
+  "loading": "ধাঁধা বানানো হচ্ছে",
+  "none": "এবার ধাঁধা বানানো গেল না। একটু পর আবার চেষ্টা করো।"
+ },
+ "cs": {
+  "title": "Kdo jsem?",
+  "desc": "Tvoje slova mluví sama o sobě a ty hádáš, kdo mluví",
+  "ask": "Kdo jsem?",
+  "more": "Další nápověda",
+  "loading": "Připravuji hádanky",
+  "none": "Teď se hádanky nepodařilo připravit. Zkus to za chvilku znovu."
+ },
+ "da": {
+  "title": "Hvem er jeg?",
+  "desc": "Dine ord fortæller om sig selv, og du gætter, hvem der taler",
+  "ask": "Hvem er jeg?",
+  "more": "Et spor mere",
+  "loading": "Laver gåder",
+  "none": "Vi kunne ikke lave gåder denne gang. Prøv igen om lidt."
+ },
+ "de": {
+  "title": "Wer bin ich?",
+  "desc": "Deine Wörter erzählen von sich selbst, und du errätst, wer spricht",
+  "ask": "Wer bin ich?",
+  "more": "Noch ein Hinweis",
+  "loading": "Rätsel werden vorbereitet",
+  "none": "Diesmal konnten wir keine Rätsel schreiben. Versuch es bald noch mal."
+ },
+ "el": {
+  "title": "Τι είμαι;",
+  "desc": "Οι λέξεις σας μιλούν για τον εαυτό τους κι εσείς μαντεύετε ποια μιλάει",
+  "ask": "Τι είμαι;",
+  "more": "Άλλο στοιχείο",
+  "loading": "Ετοιμάζονται αινίγματα",
+  "none": "Δεν μπορέσαμε να φτιάξουμε αινίγματα αυτή τη φορά. Δοκιμάστε ξανά σε λίγο."
+ },
+ "es": {
+  "title": "¿Quién soy?",
+  "desc": "Tus palabras hablan de sí mismas y tú adivinas quién habla",
+  "ask": "¿Quién soy?",
+  "more": "Otra pista",
+  "loading": "Preparando adivinanzas",
+  "none": "No hemos podido preparar adivinanzas esta vez. Prueba otra vez dentro de un rato."
+ },
+ "fa": {
+  "title": "من کی هستم؟",
+  "desc": "کلمه‌های شما درباره خودشان معما می‌گویند و شما حدس می‌زنید کدام کلمه حرف می‌زند",
+  "ask": "من کی هستم؟",
+  "more": "یک سرنخ دیگر",
+  "loading": "در حال نوشتن معماها",
+  "none": "این بار نتوانستیم معما بسازیم. کمی بعد دوباره تلاش کنید."
+ },
+ "fil": {
+  "title": "Sino ako?",
+  "desc": "Nagsasabi ng bugtong ang mga salita mo, at huhulaan mo kung sino ang nagsasalita",
+  "ask": "Sino ako?",
+  "more": "Isa pang clue",
+  "loading": "Gumagawa ng bugtong",
+  "none": "Hindi kami makagawa ng bugtong sa ngayon. Subukan ulit mamaya."
+ },
+ "fr": {
+  "title": "Qui suis-je ?",
+  "desc": "Tes mots parlent d'eux-mêmes, et tu dois deviner qui parle",
+  "ask": "Qui suis-je ?",
+  "more": "Un autre indice",
+  "loading": "Préparation des devinettes",
+  "none": "Impossible de préparer des devinettes cette fois. Réessaie bientôt."
+ },
+ "hi": {
+  "title": "मैं कौन हूँ?",
+  "desc": "आपके शब्द अपने बारे में बताते हैं, और आप पहचानें कि कौन बोल रहा है",
+  "ask": "मैं कौन हूँ?",
+  "more": "एक और सुराग",
+  "loading": "पहेलियाँ बन रही हैं",
+  "none": "इस बार पहेलियाँ नहीं बन पाईं। थोड़ी देर में फिर कोशिश करें।"
+ },
+ "hu": {
+  "title": "Ki vagyok?",
+  "desc": "A szavaid rejtvényekben mesélnek magukról, te pedig kitalálod, ki beszél",
+  "ask": "Ki vagyok?",
+  "more": "Újabb támpont",
+  "loading": "A rejtvények készülnek",
+  "none": "Most nem sikerült rejtvényt írni. Próbáld újra kicsit később."
+ },
+ "id": {
+  "title": "Siapa aku?",
+  "desc": "Kata-katamu memberi teka-teki tentang dirinya, lalu kamu tebak siapa yang bicara",
+  "ask": "Siapa aku?",
+  "more": "Petunjuk lagi",
+  "loading": "Sedang membuat teka-teki",
+  "none": "Belum bisa membuat teka-teki kali ini. Coba lagi sebentar lagi."
+ },
+ "it": {
+  "title": "Chi sono?",
+  "desc": "Le tue parole parlano di sé, e tu indovini chi sta parlando",
+  "ask": "Chi sono?",
+  "more": "Un altro indizio",
+  "loading": "Sto scrivendo gli indovinelli",
+  "none": "Questa volta non siamo riusciti a scrivere gli indovinelli. Riprova tra poco."
+ },
+ "ja": {
+  "title": "だれでしょう？",
+  "desc": "ことばがじぶんのことを話すよ。だれかあてよう",
+  "ask": "だれでしょう？",
+  "more": "もうひとつヒント",
+  "loading": "なぞなぞを作っています",
+  "none": "今回はなぞなぞを作れませんでした。少したってからもういちど。"
+ },
+ "ko": {
+  "title": "나는 누구일까요?",
+  "desc": "단어가 스스로 힌트를 말해요. 누가 말하는지 맞혀 봐요",
+  "ask": "누구일까요?",
+  "more": "힌트 하나 더",
+  "loading": "수수께끼 만드는 중",
+  "none": "이번에는 수수께끼를 만들 수 없어요. 잠시 뒤에 다시 해 보세요."
+ },
+ "nl": {
+  "title": "Wie ben ik?",
+  "desc": "Je woorden vertellen over zichzelf, en je raadt wie het is",
+  "ask": "Wie ben ik?",
+  "more": "Nog een aanwijzing",
+  "loading": "Raadsels maken",
+  "none": "We konden nu geen raadsels maken. Probeer het straks nog eens."
+ },
+ "nr": {
+  "title": "Ngingubani?",
+  "desc": "Amezwi wakho azikhulumela, bese utjho bona ngubani okhulumako",
+  "ask": "Ngingubani?",
+  "more": "Omunye umkhondo",
+  "loading": "Kusatlolwa iimpicaphicwano",
+  "none": "Asikghonanga ukutlola iimpicaphicwano kilokhu. Linga godu msinyana."
+ },
+ "nso": {
+  "title": "Ke nna mang?",
+  "desc": "Mantšu a gago a ipolela ka malepa, gomme o akanya gore ke mang",
+  "ask": "Ke nna mang?",
+  "more": "Leswao le lengwe",
+  "loading": "Re ngwala malepa",
+  "none": "Ga se ra kgona go ngwala malepa lekga le. Leka gape kgauswinyane."
+ },
+ "pl": {
+  "title": "Kim jestem?",
+  "desc": "Słowa opowiadają o sobie, a zgadujecie, kto mówi",
+  "ask": "Kim jestem?",
+  "more": "Jeszcze jedna podpowiedź",
+  "loading": "Układanie zagadek",
+  "none": "Nie udało się tym razem ułożyć zagadek. Spróbujcie za chwilę."
+ },
+ "pt": {
+  "title": "Quem sou eu?",
+  "desc": "As suas palavras falam de si mesmas, e você adivinha quem está falando",
+  "ask": "Quem sou eu?",
+  "more": "Mais uma pista",
+  "loading": "Escrevendo adivinhas",
+  "none": "Não foi possível escrever adivinhas desta vez. Tente de novo daqui a pouco."
+ },
+ "ru": {
+  "title": "Кто я?",
+  "desc": "Ваши слова рассказывают о себе, а вы угадываете, кто это",
+  "ask": "Кто я?",
+  "more": "Ещё подсказка",
+  "loading": "Придумываем загадки",
+  "none": "Сейчас не получилось придумать загадки. Попробуйте чуть позже."
+ },
+ "sk": {
+  "title": "Kto som?",
+  "desc": "Tvoje slová hovoria samy o sebe a ty hádaš, kto to je",
+  "ask": "Kto som?",
+  "more": "Ďalšia nápoveda",
+  "loading": "Pripravujem hádanky",
+  "none": "Tentoraz sa nepodarilo pripraviť hádanky. Skús to znova o chvíľu."
+ },
+ "ss": {
+  "title": "Ngingubani?",
+  "desc": "Emagama akho ayatichaza, wena ucagela kutsi ngubani lokhulumako",
+  "ask": "Ngingubani?",
+  "more": "Lusito lolunye",
+  "loading": "Kubhalwa tiphicaphicwano",
+  "none": "Asikakhoni kubhala tiphicaphicwano nyalo. Phindze wetame masinyane."
+ },
+ "st": {
+  "title": "Ke lentswe lefe?",
+  "desc": "Mantswe a hao a itlhalosa, wena o hakanya hore ke lentswe lefe",
+  "ask": "Ke lentswe lefe?",
+  "more": "Lesedi le leng",
+  "loading": "Ho lokiswa diphiri",
+  "none": "Re sitilwe ho lokisa diphiri lekgetlong lena. Leka hape haufinyane."
+ },
+ "sw": {
+  "title": "Mimi ni nani?",
+  "desc": "Maneno yako yanajieleza yenyewe, nawe unakisia nani anasema",
+  "ask": "Mimi ni nani?",
+  "more": "Dokezo lingine",
+  "loading": "Vitendawili vinaandaliwa",
+  "none": "Hatujaweza kuandaa vitendawili safari hii. Jaribu tena baada ya muda."
+ },
+ "th": {
+  "title": "ฉันคือใคร?",
+  "desc": "คำของคุณจะเล่าเรื่องตัวเอง แล้วคุณทายว่าเป็นคำไหน",
+  "ask": "ฉันคือใคร?",
+  "more": "คำใบ้อีกข้อ",
+  "loading": "กำลังเตรียมคำใบ้",
+  "none": "ครั้งนี้ยังแต่งคำใบ้ไม่ได้ ลองใหม่อีกทีนะ"
+ },
+ "tn": {
+  "title": "Nna ke mang?",
+  "desc": "Mafoko a gago a a ipolela, mme o fopholetsa gore ke lefoko lefe",
+  "ask": "Nna ke mang?",
+  "more": "Supo se sengwe",
+  "loading": "Go kwalwa malepa",
+  "none": "Ga re a kgona go kwala malepa lekgetlho leno. Leka gape moragonyana."
+ },
+ "tr": {
+  "title": "Ben kimim?",
+  "desc": "Kelimeler kendini anlatır, sen de kimin konuştuğunu bulursun",
+  "ask": "Ben kimim?",
+  "more": "Bir ipucu daha",
+  "loading": "Bilmeceler yazılıyor",
+  "none": "Bu kez bilmece yazamadık. Biraz sonra yeniden dene."
+ },
+ "ts": {
+  "title": "Ndzi mani?",
+  "desc": "Marito ma tivulavulela, kutani u bvumba leswaku ku vulavula mani",
+  "ask": "Ndzi mani?",
+  "more": "Xitsundzuxo xin'wana",
+  "loading": "Ha lunghisa switekatekisani",
+  "none": "A hi kotanga ku endla switekatekisani sweswi. Ringeta nakambe endzhakunyana."
+ },
+ "uk": {
+  "title": "Хто я?",
+  "desc": "Ваші слова розповідають про себе, а ви вгадуєте, хто це",
+  "ask": "Хто я?",
+  "more": "Ще підказка",
+  "loading": "Складаємо загадки",
+  "none": "Цього разу не вдалося скласти загадки. Спробуйте трохи пізніше."
+ },
+ "ve": {
+  "title": "Ndi nnyi?",
+  "desc": "Maipfi a amba nga hao, inwi ni humbulela ane a khou amba",
+  "ask": "Ndi nnyi?",
+  "more": "Tshiga tshiṅwe",
+  "loading": "Ri khou lugisa zwiga",
+  "none": "A ro ngo kona u lugisa zwiga nga tshifhinga itshi. Lingedzani hafhu nga murahu."
+ },
+ "vi": {
+  "title": "Mình là ai?",
+  "desc": "Các từ của bạn tự kể về mình, bạn đoán xem ai đang nói",
+  "ask": "Mình là ai?",
+  "more": "Thêm gợi ý",
+  "loading": "Đang viết câu đố",
+  "none": "Lần này chưa viết được câu đố. Bạn thử lại sau nhé."
+ },
+ "xh": {
+  "title": "Ndingubani?",
+  "desc": "Amagama akho azichaza ngokwawo, uze uqikelele ukuba ngubani othethayo",
+  "ask": "Ndingubani?",
+  "more": "Olunye icebiso",
+  "loading": "Kubhalwa amaqhina",
+  "none": "Asikwazanga ukubhala amaqhina ngoku. Zama kwakhona kungekudala."
+ },
+ "zh-CN": {
+  "title": "我是谁？",
+  "desc": "你的单词会介绍自己，你来猜猜它是谁",
+  "ask": "我是谁？",
+  "more": "再来一条提示",
+  "loading": "正在写谜语",
+  "none": "这次没能写出谜语，过一会儿再试试。"
+ },
+ "zh-TW": {
+  "title": "我是誰？",
+  "desc": "你的單字會自己介紹自己，你來猜是誰",
+  "ask": "我是誰？",
+  "more": "再一個提示",
+  "loading": "正在寫謎題",
+  "none": "這次沒辦法出謎題，請稍後再試。"
+ },
+ "zu": {
+  "title": "Ngingubani?",
+  "desc": "Amagama akho azichaza ngemfumbe, bese uqagela ukuthi ubani okhuluma",
+  "ask": "Ngingubani?",
+  "more": "Omunye umkhondo",
+  "loading": "Kusabhalwa izimfumbe",
+  "none": "Asikwazanga ukubhala izimfumbe manje. Zama futhi maduze."
+ }
+}

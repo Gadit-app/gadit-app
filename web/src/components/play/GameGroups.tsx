@@ -14,8 +14,10 @@ import { useAuth } from "@/lib/auth-context";
 import type { Band } from "@/lib/grade-bands";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
-import { makeRound, perGroup, setsFor, type GroupRound } from "@/lib/play-content/groups";
-import { useSpeech } from "./GameSyllables";
+import { hasGroupsBank, makeRound, perGroup, setsFor, type GroupRound } from "@/lib/play-content/groups";
+import { ensureGroups } from "@/lib/play-content/groups-remote";
+import { useLangSpeech } from "./use-lang-speech";
+import GROUPS_LANGS from "./groups-langs.json";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
@@ -42,19 +44,55 @@ const COPY: Record<string, Copy> = {
     bank: "The words",
   },
 };
-export const groupsCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sort-story-build.mjs copy, 2026-12-24): {g} is the group's name. A missing text stays English. */
+type CopyRow = Partial<Record<"title" | "desc" | "ask" | "hear" | "wrong" | "printAsk" | "bank", string>>;
+const ROWS = GROUPS_LANGS as Record<string, CopyRow>;
+const built: Record<string, Copy> = {};
+export const groupsCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  const en = COPY.en;
+  return (built[lang] ??= {
+    title: r.title || en.title, desc: r.desc || en.desc, ask: r.ask || en.ask, hear: r.hear || en.hear,
+    wrong: r.wrong ? (g) => r.wrong!.replace("{g}", () => g) : en.wrong,
+    printAsk: r.printAsk || en.printAsk, bank: r.bank || en.bank,
+  });
+};
 
-function makeSession(band: Band | null): GroupRound[] {
-  return setsFor(band).slice(0, SORTS).map((s) => makeRound(s, perGroup(band, s.cats.length)));
+/** The words' writing direction. */
+const dirOf = (lang: string): "rtl" | "ltr" => (lang === "he" || lang === "ar" || lang === "fa" ? "rtl" : "ltr");
+
+function makeSession(band: Band | null, lang: string): GroupRound[] {
+  return setsFor(band, lang).slice(0, SORTS).map((s) => makeRound(s, perGroup(band, s.cats.length)));
 }
 
-export function GameGroups({ band, onExit, lang, t }: { band: Band | null; onExit: () => void; lang: string; t: PlayT }) {
+type Props = { band: Band | null; onExit: () => void; lang: string; t: PlayT };
+
+/** The game, once the bank of the interface language is loaded (a link straight into the game included). */
+export function GameGroups(props: Props) {
+  const { lang } = props;
+  const [ready, setReady] = useState(() => hasGroupsBank(lang));
+  useEffect(() => {
+    if (hasGroupsBank(lang)) return;
+    let alive = true;
+    void ensureGroups(lang).then(() => { if (alive) setReady(true); });
+    return () => { alive = false; };
+  }, [lang]);
+  if (!ready && !hasGroupsBank(lang)) return <div className="wb-play-stage" aria-busy="true" />;
+  return <GroupsBoard key={lang} {...props} />;
+}
+
+function GroupsBoard({ band, onExit, lang, t }: Props) {
   const c = groupsCopy(lang);
+  // The words' language: the interface language once its bank is loaded (groups-remote.ts), else Hebrew.
+  const cl = hasGroupsBank(lang) ? lang : "he";
+  const dir = dirOf(cl);
   const { user } = useAuth();
   const { nq } = useNiqqud();
-  const speech = useSpeech();
+  const speech = useLangSpeech(cl);
   const [seed, setSeed] = useState(0);
-  const session = useMemo(() => makeSession(band), [seed, band]); // eslint-disable-line react-hooks/exhaustive-deps
+  const session = useMemo(() => makeSession(band, cl), [seed, band, cl]); // eslint-disable-line react-hooks/exhaustive-deps
   const [sortIdx, setSortIdx] = useState(0);
   const [wordIdx, setWordIdx] = useState(0);
   // The words already in each basket (of this sort), and the basket a wrong tap lit up.
@@ -142,7 +180,7 @@ export function GameGroups({ band, onExit, lang, t }: { band: Band | null; onExi
               <img className="gr-pic" src={pic} alt="" width={110} height={110} />
             )}
             <div className="gr-word-row">
-              <span className="gr-word" dir="rtl" lang="he">{nq(word.w)}</span>
+              <span className="gr-word" dir={dir} lang={cl}>{nq(word.w)}</span>
               <button type="button" className="gr-hear" onClick={() => void speech.speak(word.w)} aria-label={c.hear}>🔊</button>
             </div>
             {shown && <div className="gr-why">{c.wrong(round.set.cats[shown.right][0])}</div>}
@@ -150,7 +188,7 @@ export function GameGroups({ band, onExit, lang, t }: { band: Band | null; onExi
         )}
         {done && <div className="gr-done" aria-live="polite">✔</div>}
       </div>
-      <div className={`gr-baskets is-${round.set.cats.length}`} dir="rtl" lang="he">
+      <div className={`gr-baskets is-${round.set.cats.length}`} dir={dir} lang={cl}>
         {round.set.cats.map(([name, emoji], g) => {
           const cls = `gr-basket${shown?.right === g ? " is-right" : ""}${shown?.tried === g ? " is-tried" : ""}`;
           return (
@@ -171,9 +209,9 @@ export function GameGroups({ band, onExit, lang, t }: { band: Band | null; onExi
             title={c.title}
             game="groups"
             lang={lang}
-            dir="rtl"
-            puzzle={<GrPrint session={session} ask={c.printAsk} bank={c.bank} answers={false} />}
-            answers={<GrPrint session={session} ask={c.printAsk} bank={c.bank} answers />}
+            dir={dir}
+            puzzle={<GrPrint session={session} ask={c.printAsk} bank={c.bank} answers={false} lang={cl} />}
+            answers={<GrPrint session={session} ask={c.printAsk} bank={c.bank} answers lang={cl} />}
           />
         </div>
       )}
@@ -182,7 +220,7 @@ export function GameGroups({ band, onExit, lang, t }: { band: Band | null; onExi
 }
 
 /** The session's sorts on paper: the words, then a column for each group with lines (filled on the answers page). */
-function GrPrint({ session, ask, bank, answers }: { session: GroupRound[]; ask: string; bank: string; answers: boolean }) {
+function GrPrint({ session, ask, bank, answers, lang }: { session: GroupRound[]; ask: string; bank: string; answers: boolean; lang: string }) {
   return (
     <>
       <p className="gp-sub">{ask}</p>
@@ -190,7 +228,7 @@ function GrPrint({ session, ask, bank, answers }: { session: GroupRound[]; ask: 
         const cols = r.set.cats.map((_, g) => r.words.filter((w) => w.g === g).map((w) => w.w));
         const rows = Math.max(...cols.map((x) => x.length));
         return (
-          <section key={r.set.k} className="gp-sort" dir="rtl" lang="he">
+          <section key={r.set.k} className="gp-sort" dir={dirOf(lang)} lang={lang}>
             {!answers && <div className="gp-bank"><b>{bank}:</b> {r.words.map((w) => w.w).join(" · ")}</div>}
             <table>
               <thead><tr>{r.set.cats.map(([name, emoji]) => <th key={name}>{emoji} {name}</th>)}</tr></thead>

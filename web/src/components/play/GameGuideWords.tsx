@@ -12,10 +12,13 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
-import { guideRounds, type GuideRound, type GuideWord, type PageOutcome } from "@/lib/play-content/guide-words";
+import { dirForLang } from "@/lib/play-engine";
+import { guideRounds, wordLetters, type GuideRound, type GuideWord, type PageOutcome } from "@/lib/play-content/guide-words";
+import { ensureSounds, hasGuide } from "@/lib/play-content/sounds-remote";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
+import GUIDE_LANGS from "./guide-langs.json";
 
 type Copy = {
   title: string;
@@ -79,25 +82,64 @@ const COPY: Record<string, Copy> = {
     sortDone: (ws) => `This is the dictionary order: ${ws.join(", ")}`,
   },
 };
-export const guideCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24): {a}, {b}, {x}, {y}, {lead}, {list} are filled in. */
+type CopyRow = Record<"title" | "desc" | "askFirst" | "sayFirst" | "lead1" | "lead2" | "lead3" | "why" | "askWhere" | "pageName" | "firstOnPage" | "lastOnPage" | "before" | "here" | "after" | "whyHere" | "whyBefore" | "whyAfter" | "askSort" | "sortHint" | "sortDone", string>;
+const ROWS = GUIDE_LANGS as Record<string, CopyRow>;
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{([a-z]+)\}/g, (m, k: string) => v[k] ?? m);
+const built: Record<string, Copy> = {};
+export const guideCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  const comma = lang === "ar" || lang === "fa" ? "، " : lang === "am" ? "፣ " : ", ";
+  return (built[lang] ??= {
+    title: r.title, desc: r.desc, askFirst: r.askFirst, pageName: r.pageName, firstOnPage: r.firstOnPage, lastOnPage: r.lastOnPage, askSort: r.askSort, sortHint: r.sortHint,
+    sayFirst: (a, b) => fill(r.sayFirst, { a, b }),
+    lead: [r.lead1, r.lead2, r.lead3],
+    why: (lead, x, y, a, b) => fill(r.why, { lead, x, y, a, b }),
+    askWhere: (x) => fill(r.askWhere, { x }),
+    outcome: { before: r.before, here: r.here, after: r.after },
+    whyHere: (x, a, b) => fill(r.whyHere, { x, a, b }),
+    whyBefore: (x, a) => fill(r.whyBefore, { x, a }),
+    whyAfter: (x, b) => fill(r.whyAfter, { x, b }),
+    sortDone: (ws) => fill(r.sortDone, { list: ws.join(comma) }),
+  });
+};
 
 const OUTCOMES: PageOutcome[] = ["before", "here", "after"];
 /** What the voice says as a round opens: the words inside it with niqqud. */
 const spokenAsk = (r: GuideRound, c: Copy) => (r.kind === "first" ? c.sayFirst(r.options[0].nq, r.options[1].nq) : r.kind === "page" ? c.askWhere(r.target.nq) : c.askSort);
 const shownAsk = (r: GuideRound, c: Copy) => (r.kind === "first" ? c.askFirst : r.kind === "page" ? c.askWhere(r.target.w) : c.askSort);
 
+/** Letters joined into one shape (Arabic, Persian): a mark inside the word would break the joins, so the word stays whole. */
+const JOINED = new Set(["ar", "fa"]);
 /** A word with the letter that decided marked. */
-function Marked({ w, at }: { w: string; at: number }) {
-  return <>{w.slice(0, at)}<span className="gw-key">{w[at]}</span>{w.slice(at + 1)}</>;
+function Marked({ w, at, lang }: { w: string; at: number; lang: string }) {
+  if (JOINED.has(lang)) return <>{w}</>;
+  const g = wordLetters(w, lang);
+  return <>{g.slice(0, at).join("")}<span className="gw-key">{g[at]}</span>{g.slice(at + 1).join("")}</>;
 }
 
+/** The bank of a language beyond Hebrew loads as a file first (the card waits for it; this covers a direct link). */
 export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
+  const [ready, setReady] = useState(() => hasGuide(lang));
+  useEffect(() => {
+    if (ready) return;
+    let alive = true;
+    void ensureSounds(lang).then((ok) => { if (!alive) return; if (ok && hasGuide(lang)) setReady(true); else onExit(); });
+    return () => { alive = false; };
+  }, [lang, ready, onExit]);
+  if (!ready) return <div className="wb-play-stage"><PlayHeader title={guideCopy(lang).title} progress="" onExit={onExit} t={t} /></div>;
+  return <GuideSession onExit={onExit} lang={lang} t={t} />;
+}
+
+function GuideSession({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = guideCopy(lang);
-  const dir = lang === "he" ? "rtl" : "ltr";
-  const speech = useSpeech();
+  const dir = dirForLang(lang);
+  const speech = useSpeech(lang);
   const say = speech.speak;
   const [seed, setSeed] = useState(0);
-  const rounds = useMemo(() => guideRounds(), [seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rounds = useMemo(() => guideRounds(Math.random, lang), [seed, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [idx, setIdx] = useState(0);
   const [tries, setTries] = useState<string[]>([]);
   const [solved, setSolved] = useState(false);
@@ -174,20 +216,20 @@ export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: 
         <button type="button" className="gw-ask" dir={dir} onClick={() => void say(spokenAsk(r, c))}>🔊 {shownAsk(r, c)}</button>
         {r.kind === "page" && (
           <div>
-            <button type="button" className="gw-target" lang="he" dir="rtl" onClick={() => void say(r.target.nq)}>{r.target.w}</button>
+            <button type="button" className="gw-target" lang={lang} dir={dir} onClick={() => void say(r.target.nq)}>{r.target.w}</button>
           </div>
         )}
         {r.kind === "sort" && <div className="gw-sub" dir={dir}>{c.sortHint}</div>}
       </div>
 
       {r.kind === "first" && (
-        <div className="gw-two" dir="rtl">
+        <div className="gw-two" dir={dir}>
           {r.options.map((o) => {
             const cls = `gw-word${solved && o.w === r.answer ? " is-right" : ""}${tries.includes(o.w) ? " is-tried" : ""}`;
             const early = r.options.find((x) => x.w === r.answer) ?? r.options[0];
             return (
-              <button key={o.w} type="button" className={cls} lang="he" onClick={() => (solved ? void say(o.nq) : choose(o.w, o.nq, r.answer, early.nq))}>
-                {solved ? <Marked w={o.w} at={r.at} /> : o.w}
+              <button key={o.w} type="button" className={cls} lang={lang} onClick={() => (solved ? void say(o.nq) : choose(o.w, o.nq, r.answer, early.nq))}>
+                {solved ? <Marked w={o.w} at={r.at} lang={lang} /> : o.w}
               </button>
             );
           })}
@@ -196,7 +238,7 @@ export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: 
 
       {r.kind === "page" && (
         <>
-          <div className="gw-page" dir="rtl" lang="he" role="group" aria-label={c.pageName}>
+          <div className="gw-page" dir={dir} lang={lang} role="group" aria-label={c.pageName}>
             <div className="gw-page-head">
               <button type="button" className="gw-guide" onClick={() => void say(r.first.nq)}>
                 <b>{r.first.w}</b>
@@ -213,8 +255,8 @@ export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: 
               <i /><i />
             </div>
           </div>
-          {/* The page before stands on the right, as in a Hebrew book. */}
-          <div className="gw-three" dir="rtl">
+          {/* The page before stands where a book of this language turns back: on the right in Hebrew, on the left in English. */}
+          <div className="gw-three" dir={dir}>
             {OUTCOMES.map((o) => (
               <button
                 key={o}
@@ -232,22 +274,22 @@ export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: 
 
       {r.kind === "sort" && (
         <>
-          <div className="gw-slots" dir="rtl">
+          <div className="gw-slots" dir={dir}>
             {r.order.map((_, i) => (
               <div key={i} className={`gw-slot${placed[i] ? " is-filled" : ""}`}>
                 <span className="gw-num">{i + 1}</span>
-                {placed[i] && <b lang="he">{placed[i]}</b>}
+                {placed[i] && <b lang={lang}>{placed[i]}</b>}
               </div>
             ))}
           </div>
-          <div className="gw-pool" dir="rtl">
+          <div className="gw-pool" dir={dir}>
             {r.words.map((wd) => {
               const isPlaced = placed.includes(wd.w);
               const shaking = shake?.w === wd.w;
               const cls = `gw-chip${isPlaced ? " is-placed" : ""}${hint === wd.w ? " is-hint" : ""}${shaking ? " is-shake" : ""}`;
               return (
                 // A new key on each miss starts the wobble again.
-                <button key={`${wd.w}-${shaking ? shake.n : 0}`} type="button" className={cls} lang="he" disabled={isPlaced} aria-hidden={isPlaced || undefined} onClick={() => tapSort(wd)}>
+                <button key={`${wd.w}-${shaking ? shake.n : 0}`} type="button" className={cls} lang={lang} disabled={isPlaced} aria-hidden={isPlaced || undefined} onClick={() => tapSort(wd)}>
                   {wd.w}
                 </button>
               );
@@ -258,7 +300,7 @@ export function GameGuideWords({ onExit, lang, t }: { onExit: () => void; lang: 
 
       {solved && (
         <>
-          <div className="wb-play-explain" dir={dir} lang={lang === "he" ? "he" : undefined}>{explain}</div>
+          <div className="wb-play-explain" dir={dir} lang={lang}>{explain}</div>
           <button type="button" className="wb-play-next" onClick={next}>{idx + 1 >= rounds.length ? t.playFinish : t.playNext}</button>
         </>
       )}

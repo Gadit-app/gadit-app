@@ -159,11 +159,32 @@ function sayAs(text: string): string {
   return text;
 }
 
+/** The device voice's locale for each interface language (Web Speech). */
+const DEVICE_LOCALE: Record<string, string> = {
+  he: "he-IL", en: "en-US", ar: "ar-SA", ru: "ru-RU", es: "es-ES", pt: "pt-BR", fr: "fr-FR", de: "de-DE", cs: "cs-CZ",
+  sk: "sk-SK", it: "it-IT", ja: "ja-JP", hi: "hi-IN", am: "am-ET", uk: "uk-UA", tr: "tr-TR", pl: "pl-PL", fa: "fa-IR",
+  id: "id-ID", nl: "nl-NL", el: "el-GR", zu: "zu-ZA", vi: "vi-VN", fil: "fil-PH", af: "af-ZA", sw: "sw-KE",
+  "zh-CN": "zh-CN", "zh-TW": "zh-TW", ko: "ko-KR", th: "th-TH", bn: "bn-BD", da: "da-DK", hu: "hu-HU", xh: "xh-ZA",
+  nso: "nso-ZA", tn: "tn-ZA", st: "st-ZA", ts: "ts-ZA", ss: "ss-ZA", ve: "ve-ZA", nr: "nr-ZA",
+};
+/** The Web Speech locale of a language code ("ru" is "ru-RU"). */
+export const deviceLocale = (lang: string): string => DEVICE_LOCALE[lang] ?? DEVICE_LOCALE[lang.split("-")[0]] ?? lang;
+/** A voice for `lang` on the device itself. */
+export const deviceHasVoice = (lang: string): boolean => {
+  try {
+    const want = deviceLocale(lang).toLowerCase().split("-")[0];
+    return typeof window !== "undefined" && !!window.speechSynthesis?.getVoices().some((v) => v.lang.toLowerCase().replace("_", "-").startsWith(want));
+  } catch { return false; }
+};
+
 /**
- * Hebrew speech for short strings: the app's voice when the account has it,
- * else the device's. Each string is fetched once per visit.
+ * Speech for short strings: the app's voice when the account has it, else
+ * the device's. Each string is fetched once per visit. Hebrew by default;
+ * `lang` (2026-12-24, the sound games in every interface language) speaks
+ * another language through the same /api/tts voice, with no Hebrew fixes.
  */
-export function useSpeech() {
+export function useSpeech(lang: string = "he") {
+  const he = lang === "he";
   const { user } = useAuth();
   const cache = useRef(new Map<string, Promise<string | null>>());
   const current = useRef<HTMLAudioElement | null>(null);
@@ -178,7 +199,7 @@ export function useSpeech() {
         const res = await fetch("/api/tts", {
           method: "POST",
           headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
-          body: JSON.stringify({ text: sayAs(text), lang: "he" }),
+          body: JSON.stringify({ text: he ? sayAs(text) : text, lang }),
         });
         if (!res.ok) return null;
         return URL.createObjectURL(await res.blob());
@@ -189,7 +210,7 @@ export function useSpeech() {
     // visit: the next tap asks again.
     void p.then((u) => { if (!u && cache.current.get(text) === p) cache.current.delete(text); });
     return p;
-  }, [user]);
+  }, [user, he, lang]);
 
   // The sound playing now: `cut` ends its wait at once (pause() never fires "ended",
   // so a cut sound used to hold the stones for the full 6 seconds).
@@ -233,8 +254,8 @@ export function useSpeech() {
         return;
       }
       try {
-        const u = new SpeechSynthesisUtterance(forDeviceVoice(sayAs(text)));
-        u.lang = "he-IL"; u.rate = 0.8;
+        const u = new SpeechSynthesisUtterance(he ? forDeviceVoice(sayAs(text)) : text);
+        u.lang = deviceLocale(lang); u.rate = 0.8;
         u.onend = done; u.onerror = done;
         window.speechSynthesis.cancel();
         window.speechSynthesis.speak(u);
@@ -242,7 +263,7 @@ export function useSpeech() {
     });
     if (!closed.current) setSpeaking((s) => (s === text ? null : s));
     return whole;
-  }, [fetchUrl, stop]);
+  }, [fetchUrl, stop, he, lang]);
 
   const warm = useCallback((texts: string[]) => { for (const t of texts) void fetchUrl(t); }, [fetchUrl]);
   /** Whether the app's voice (not the device's) has this text: false with no account, on the free plan or offline. */
@@ -254,7 +275,7 @@ export function useSpeech() {
 export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = syllablesCopy(lang);
   const { user } = useAuth();
-  const items = useMemo(bankItems, []);
+  const items = useMemo(() => bankItems(), []);
   const [level, setLevel] = useState(() => readLevel(user?.uid));
   const [seed, setSeed] = useState(0);
   const session = useMemo(() => pickSession(items, level), [items, level, seed]); // eslint-disable-line react-hooks/exhaustive-deps

@@ -1,0 +1,487 @@
+{
+ "g12": [
+  {
+   "t": "Le bol bleu",
+   "e": "🥣",
+   "s": [
+    "Ce matin, Lila est dans la cuisine.",
+    "D'abord, elle cherche le bol bleu.",
+    "Puis, elle verse du lait chaud.",
+    "Enfin, elle mange son petit déjeuner."
+   ]
+  },
+  {
+   "t": "Le beau dessin",
+   "e": "🎨",
+   "s": [
+    "À l'école, Malo ouvre son cahier.",
+    "D'abord, la maîtresse lit une consigne.",
+    "Ensuite, Malo trace trois grands cercles.",
+    "Enfin, il colorie son joli dessin."
+   ]
+  },
+  {
+   "t": "Cache cache au parc",
+   "e": "🌳",
+   "s": [
+    "Au parc, Inès rejoint Sami.",
+    "D'abord, ils choisissent une cachette.",
+    "Puis, Sami compte derrière le banc.",
+    "Enfin, Inès rit en sortant."
+   ]
+  },
+  {
+   "t": "Nougat le chat",
+   "e": "🐱",
+   "s": [
+    "Chez lui, Yanis cherche Nougat.",
+    "D'abord, le chat dort sous la chaise.",
+    "Alors, Yanis remplit sa petite gamelle.",
+    "Enfin, Nougat vient manger doucement."
+   ]
+  },
+  {
+   "t": "L'œuf de Zoé",
+   "e": "🐔",
+   "s": [
+    "À la ferme, Zoé regarde les poules.",
+    "D'abord, elles picorent près du tracteur.",
+    "Puis, Zoé apporte du grain jaune.",
+    "Enfin, une poule pond un œuf."
+   ]
+  },
+  {
+   "t": "Trésor de forêt",
+   "e": "🍃",
+   "s": [
+    "En forêt, Hugo marche avec Papi.",
+    "D'abord, ils écoutent un petit oiseau chanter.",
+    "Ensuite, une feuille tombe sur son bonnet.",
+    "Enfin, Hugo rentre avec un trésor."
+   ]
+  },
+  {
+   "t": "L'arrosoir de Lina",
+   "e": "🌿",
+   "s": [
+    "Dans le jardin, Lina tient l'arrosoir.",
+    "D'abord, elle arrose les salades.",
+    "Puis, la terre devient toute sombre.",
+    "Enfin, Lina sent la menthe fraîche."
+   ]
+  },
+  {
+   "t": "Les crêpes de Mamie",
+   "e": "🥞",
+   "s": [
+    "Chez Mamie, Adam prépare des crêpes.",
+    "D'abord, il casse deux œufs.",
+    "Ensuite, il mélange lait et farine.",
+    "Enfin, toute la maison sent bon."
+   ]
+  },
+  {
+   "t": "Course au stade",
+   "e": "🏃",
+   "s": [
+    "Au stade, Nora lace ses baskets.",
+    "D'abord, elle court jusqu'au plot rouge.",
+    "Puis, son équipe passe le relais.",
+    "Enfin, Nora boit de l'eau."
+   ]
+  },
+  {
+   "t": "Le puzzle jaune",
+   "e": "🧩",
+   "s": [
+    "Dans le salon, Jules sort un puzzle.",
+    "D'abord, il trouve les coins jaunes.",
+    "Ensuite, sa sœur ajoute le bateau.",
+    "Enfin, l'image complète apparaît."
+   ]
+  },
+  {
+   "t": "Voyage au musée",
+   "e": "🚌",
+   "s": [
+    "Dans le car, Chloé regarde la route.",
+    "D'abord, la classe chante doucement.",
+    "Puis, le musée ouvre ses grandes portes.",
+    "Enfin, Chloé voit un vieux moulin."
+   ]
+  },
+  {
+   "t": "Le seau de Théo",
+   "e": "🐚",
+   "s": [
+    "À la plage, Théo porte un seau.",
+    "D'abord, il ramasse trois coquillages blancs.",
+    "Puis, une vague mouille ses pieds.",
+    "Enfin, Théo construit un petit château."
+   ]
+  },
+  {
+   "t": "La grande balançoire",
+   "e": "🤸",
+   "s": [
+    "Au parc, Emma monte sur la balançoire.",
+    "D'abord, Papa la pousse doucement.",
+    "Ensuite, Emma touche presque le ciel.",
+    "Enfin, elle descend en riant."
+   ]
+  },
+  {
+   "t": "Bonhomme de neige",
+   "e": "⛄",
+   "s": [
+    "En hiver, Sacha est dans la cour.",
+    "D'abord, la neige couvre le toboggan.",
+    "Puis, Sacha roule une grosse boule.",
+    "Enfin, son bonhomme a un nez."
+   ]
+  },
+  {
+   "t": "Le glaçon au soleil",
+   "e": "🧊",
+   "s": [
+    "Dans la classe, Léa pose un glaçon.",
+    "D'abord, elle le met au soleil.",
+    "Puis, l'eau coule dans l'assiette.",
+    "Enfin, Léa comprend que ça fond."
+   ]
+  },
+  {
+   "t": "Anniversaire chez Manon",
+   "e": "🎂",
+   "s": [
+    "Chez elle, Manon prépare son anniversaire.",
+    "D'abord, elle gonfle des ballons roses.",
+    "Puis, ses amis arrivent avec des cartes.",
+    "Enfin, tout le monde souffle et chante."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Le linge rangé",
+   "e": "🧺",
+   "s": [
+    "À la maison, Salomé vide le panier de linge.",
+    "D'abord, elle trie les chaussettes et les tee shirts.",
+    "Ensuite, elle plie les serviettes avec soin.",
+    "Puis, son frère range tout dans l'armoire.",
+    "Enfin, leur chambre paraît nette et calme."
+   ]
+  },
+  {
+   "t": "Les abeilles de Mehdi",
+   "e": "🐝",
+   "s": [
+    "En classe, Mehdi présente son exposé sur les abeilles.",
+    "D'abord, il montre une grande affiche jaune.",
+    "Ensuite, la maîtresse allume le vidéoprojecteur blanc.",
+    "Alors, Mehdi explique la récolte du pollen.",
+    "Enfin, la classe applaudit et pose deux questions."
+   ]
+  },
+  {
+   "t": "La balle orange",
+   "e": "🏐",
+   "s": [
+    "Au square, Aya retrouve Louis près du toboggan.",
+    "D'abord, ils choisissent une balle orange très légère.",
+    "Puis, Louis lance haut pour commencer la partie.",
+    "Ensuite, Aya rattrape la balle sans la laisser tomber.",
+    "Enfin, ils rentrent ensemble, fiers de leurs échanges."
+   ]
+  },
+  {
+   "t": "Moka derrière le canapé",
+   "e": "🐇",
+   "s": [
+    "Dans l'appartement, Camille cherche son lapin Moka.",
+    "D'abord, elle entend gratter derrière le canapé.",
+    "Alors, Camille soulève doucement le plaid bleu.",
+    "Ensuite, Moka sort et renifle une carotte.",
+    "Enfin, Camille ferme bien l'enclos pour la nuit."
+   ]
+  },
+  {
+   "t": "Près des vaches",
+   "e": "🐄",
+   "s": [
+    "À la ferme, Baptiste accompagne sa tante près des vaches.",
+    "D'abord, ils ouvrent la barrière du pré humide.",
+    "Ensuite, les vaches avancent lentement vers l'abreuvoir.",
+    "Puis, Baptiste remplit le râtelier avec du foin.",
+    "Enfin, il caresse le museau d'une génisse curieuse."
+   ]
+  },
+  {
+   "t": "Carnet au ruisseau",
+   "e": "🌿",
+   "s": [
+    "Au bord du ruisseau, Nina observe les libellules bleues.",
+    "D'abord, le soleil chauffe les galets lisses.",
+    "Puis, une libellule se pose sur un roseau.",
+    "Ensuite, Nina dessine ses ailes dans son carnet.",
+    "Enfin, elle referme son sac avant de repartir."
+   ]
+  },
+  {
+   "t": "Les graines de Tom",
+   "e": "🌱",
+   "s": [
+    "Dans le jardin, Tom prépare une ligne de semis.",
+    "D'abord, il creuse un sillon avec la serfouette.",
+    "Ensuite, il dépose des graines de radis.",
+    "Puis, il recouvre la terre d'une fine couche.",
+    "Enfin, Tom arrose doucement pour ne rien déplacer."
+   ]
+  },
+  {
+   "t": "Gâteau au yaourt",
+   "e": "🍰",
+   "s": [
+    "Dans la cuisine, Sofia prépare un gâteau au yaourt.",
+    "D'abord, elle verse le yaourt dans un grand saladier.",
+    "Ensuite, elle ajoute la farine, les œufs et le sucre.",
+    "Puis, son père enfourne la pâte bien lisse.",
+    "Enfin, une bonne odeur remplit toute la maison."
+   ]
+  },
+  {
+   "t": "Bulles à la piscine",
+   "e": "🏊",
+   "s": [
+    "À la piscine, Rayan attend le signal du maître nageur.",
+    "D'abord, il saute et allonge ses bras devant lui.",
+    "Ensuite, il souffle des bulles sous l'eau claire.",
+    "Puis, ses jambes battent vite jusqu'au bord.",
+    "Enfin, Rayan touche le mur et sourit largement."
+   ]
+  },
+  {
+   "t": "La chasse au trésor",
+   "e": "🗺️",
+   "s": [
+    "Dans la cour, Éva organise une chasse au trésor.",
+    "D'abord, elle cache un indice sous le banc.",
+    "Ensuite, Paul trouve la première devinette pliée.",
+    "Puis, les enfants suivent les flèches jusqu'au marronnier.",
+    "Enfin, ils découvrent une boîte pleine d'autocollants."
+   ]
+  },
+  {
+   "t": "Le train de Lucie",
+   "e": "🚆",
+   "s": [
+    "Dans le train, Lucie colle son nez à la vitre.",
+    "D'abord, les maisons défilent puis la campagne apparaît.",
+    "Ensuite, le contrôleur poinçonne les billets des voyageurs.",
+    "Puis, Lucie descend devant un vieux château.",
+    "Enfin, elle rejoint sa cousine sur le quai."
+   ]
+  },
+  {
+   "t": "Observer la marée",
+   "e": "🌊",
+   "s": [
+    "Sur la plage, Malo observe la marée avec Papi.",
+    "D'abord, l'eau monte et recouvre les rochers.",
+    "Ensuite, Papi montre les algues qui flottent.",
+    "Puis, ils reculent leur serviette pour rester au sec.",
+    "Enfin, Malo dessine la vague la plus haute."
+   ]
+  },
+  {
+   "t": "Patins au parc",
+   "e": "🛼",
+   "s": [
+    "Au parc, Lina essaie ses nouveaux patins à roulettes.",
+    "D'abord, elle tient la rampe près de l'allée.",
+    "Ensuite, son oncle lui montre comment plier les genoux.",
+    "Puis, Lina avance toute seule sur les dalles.",
+    "Enfin, elle réussit un grand tour du bassin."
+   ]
+  },
+  {
+   "t": "Vent d'automne",
+   "e": "🍂",
+   "s": [
+    "En automne, Maëlle marche vers l'école sous le vent.",
+    "D'abord, les feuilles sèches tournent autour de ses bottes.",
+    "Ensuite, un nuage gris cache le soleil.",
+    "Puis, Maëlle ouvre vite son parapluie rouge.",
+    "Enfin, elle arrive en classe toute décoiffée."
+   ]
+  },
+  {
+   "t": "L'ombre grandit",
+   "e": "🔦",
+   "s": [
+    "Dans le laboratoire de l'école, Noam teste une lampe.",
+    "D'abord, il place un objet devant la lumière.",
+    "Ensuite, une ombre nette apparaît sur le carton.",
+    "Puis, Noam rapproche la lampe, et l'ombre grandit.",
+    "Enfin, il note son observation dans son cahier."
+   ]
+  },
+  {
+   "t": "Le coin jeunesse",
+   "e": "📚",
+   "s": [
+    "À la bibliothèque, Clara rend un roman d'aventures.",
+    "D'abord, la bibliothécaire scanne le code du livre.",
+    "Ensuite, Clara explore les étagères du coin jeunesse.",
+    "Puis, elle choisit une histoire sur les volcans.",
+    "Enfin, Clara s'assoit pour lire quelques pages."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "L'entrée bien rangée",
+   "e": "👟",
+   "s": [
+    "À la maison, Yasmine réorganise l'entrée avec son grand frère.",
+    "D'abord, ils vident le meuble pour retrouver gants, bonnets et écharpes.",
+    "Ensuite, Yasmine classe les chaussures par taille sur le tapis.",
+    "Puis, son frère fixe des étiquettes pour ranger plus vite.",
+    "Enfin, l'entrée devient claire, et chacun retrouve facilement ses affaires."
+   ]
+  },
+  {
+   "t": "Maquette du ciel",
+   "e": "🪐",
+   "s": [
+    "En classe, Samuel présente une maquette du système solaire.",
+    "D'abord, il place le Soleil au centre du panneau noir.",
+    "Ensuite, il accroche les planètes selon leur distance approximative.",
+    "Puis, il explique que la Terre tourne autour du Soleil.",
+    "Enfin, la classe repère Mars grâce à sa couleur rouge."
+   ]
+  },
+  {
+   "t": "Un cerf volant",
+   "e": "🪁",
+   "s": [
+    "Au centre de loisirs, Inès retrouve Nabil pour fabriquer un cerf volant.",
+    "D'abord, ils croisent deux baguettes légères avec une ficelle solide.",
+    "Ensuite, Inès colle le papier coloré sur l'armature.",
+    "Puis, Nabil ajoute une longue queue pour stabiliser le vol.",
+    "Enfin, leur cerf volant monte régulièrement quand le vent se lève."
+   ]
+  },
+  {
+   "t": "Carnet d'aquarium",
+   "e": "🐠",
+   "s": [
+    "Dans sa chambre, Chloé observe son aquarium posé près de la fenêtre.",
+    "D'abord, elle nourrit les guppys avec de très petites paillettes.",
+    "Ensuite, elle retire une feuille morte pour garder l'eau propre.",
+    "Puis, les poissons explorent les plantes, car ils se sentent tranquilles.",
+    "Enfin, Chloé note leur comportement dans un petit carnet bleu."
+   ]
+  },
+  {
+   "t": "Dans la chèvrerie",
+   "e": "🐐",
+   "s": [
+    "À la ferme, Émile aide sa tante dans la chèvrerie.",
+    "D'abord, ils distribuent du foin sec aux chèvres impatientes.",
+    "Ensuite, Émile remplit l'abreuvoir, car l'eau fraîche compte beaucoup.",
+    "Puis, sa tante collecte le lait pour préparer des faisselles.",
+    "Enfin, Émile goûte un fromage doux avec du pain croustillant."
+   ]
+  },
+  {
+   "t": "Sous les troncs",
+   "e": "🌲",
+   "s": [
+    "En forêt, Zoé suit un sentier humide avec sa classe.",
+    "D'abord, le guide montre des mousses épaisses sur les troncs ombragés.",
+    "Ensuite, il explique qu'elles aiment souvent l'air frais et humide.",
+    "Puis, Zoé repère un geai qui transporte un gland.",
+    "Enfin, elle dessine la scène avant de rejoindre le groupe."
+   ]
+  },
+  {
+   "t": "Le compost mûr",
+   "e": "🪴",
+   "s": [
+    "Dans le jardin partagé, Malik entretient les carrés avec sa voisine.",
+    "D'abord, ils étalent du compost mûr au pied des courgettes.",
+    "Ensuite, la voisine rappelle que ce compost nourrit la terre.",
+    "Puis, Malik bine légèrement pour laisser passer l'eau d'arrosage.",
+    "Enfin, de nouveaux boutons jaunes apparaîtront bientôt sur les tiges."
+   ]
+  },
+  {
+   "t": "Comment naît le pain",
+   "e": "🍞",
+   "s": [
+    "Dans la boulangerie de son oncle, Lina découvre comment naît le pain.",
+    "D'abord, ils mélangent farine, eau, levure et une pincée de sel.",
+    "Ensuite, la pâte repose, car la levure produit du gaz.",
+    "Puis, l'oncle façonne des boules avant de les enfourner.",
+    "Enfin, la croûte dore, et l'odeur chaude envahit la boutique."
+   ]
+  },
+  {
+   "t": "Match au gymnase",
+   "e": "🤾",
+   "s": [
+    "Au gymnase, Maël participe à un match de handball scolaire.",
+    "D'abord, l'arbitre siffle, et les équipes se placent rapidement.",
+    "Ensuite, Maël dribble puis passe le ballon à Zoé.",
+    "Puis, Zoé tire en appui, parce que l'espace s'ouvre.",
+    "Enfin, leur défense reste soudée, et l'équipe termine satisfaite."
+   ]
+  },
+  {
+   "t": "Tournoi d'échecs",
+   "e": "♟️",
+   "s": [
+    "À la médiathèque, Arthur s'inscrit au tournoi d'échecs du mercredi.",
+    "D'abord, il avance un pion pour contrôler le centre.",
+    "Ensuite, son adversaire développe un cavalier vers les cases claires.",
+    "Puis, Arthur protège sa tour en roquant du côté droit.",
+    "Enfin, la partie se conclut par une nulle bien réfléchie."
+   ]
+  },
+  {
+   "t": "Le givre du matin",
+   "e": "❄️",
+   "s": [
+    "En hiver, Léo observe le givre sur les vitres du salon.",
+    "D'abord, il dessine un soleil dans la buée du matin.",
+    "Ensuite, sa mère explique que l'air froid condense la vapeur.",
+    "Puis, le chauffage réchauffe la pièce, et les motifs s'effacent.",
+    "Enfin, Léo note cette transformation dans son carnet météo."
+   ]
+  },
+  {
+   "t": "Filtre de Jade",
+   "e": "🧪",
+   "s": [
+    "Au laboratoire, Jade construit un filtre avec sable, gravier et coton.",
+    "D'abord, elle verse de l'eau boueuse dans la bouteille retournée.",
+    "Ensuite, l'eau traverse les couches, qui retiennent beaucoup d'impuretés.",
+    "Puis, Jade compare la transparence avant et après la filtration.",
+    "Enfin, elle rappelle que cette eau doit encore être désinfectée."
+   ]
+  },
+  {
+   "t": "Papier recyclé",
+   "e": "♻️",
+   "s": [
+    "À l'atelier, Noé fabrique du papier recyclé avec sa grand-mère.",
+    "D'abord, ils déchirent de vieux journaux puis les font tremper.",
+    "Ensuite, Noé mixe la pâte humide pour obtenir des fibres.",
+    "Puis, ils l'étalent sur un tamis avant le séchage.",
+    "Enfin, une feuille épaisse apparaît, parfaite pour une carte."
+   ]
+  }
+ ]
+}

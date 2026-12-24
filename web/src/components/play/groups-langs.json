@@ -1,0 +1,353 @@
+{
+ "af": {
+  "title": "Sorteer in groepe",
+  "desc": "Sit elke woord in sy eie groep",
+  "ask": "In watter groep hoort die woord?",
+  "hear": "Luister na die woord",
+  "wrong": "Die woord hoort by die groep: {g}",
+  "printAsk": "Skryf elke woord in die kolom van sy groep",
+  "bank": "Die woorde"
+ },
+ "am": {
+  "title": "በቡድን መለየት",
+  "desc": "እያንዳንዱን ቃል በቡድኑ ውስጥ አስቀምጥ",
+  "ask": "ቃሉ የትኛው ቡድን ውስጥ ይገባል?",
+  "hear": "ቃሉን ስማ",
+  "wrong": "ቃሉ የሚገባው ቡድን: {g}",
+  "printAsk": "እያንዳንዱን ቃል በቡድኑ ዓምድ ውስጥ ጻፍ",
+  "bank": "ቃላት"
+ },
+ "ar": {
+  "title": "فرز إلى مجموعات",
+  "desc": "ضع كل كلمة في مجموعتها",
+  "ask": "إلى أي مجموعة تنتمي الكلمة؟",
+  "hear": "استمع إلى الكلمة",
+  "wrong": "الكلمة تنتمي إلى المجموعة: {g}",
+  "printAsk": "اكتب كل كلمة في عمود مجموعتها",
+  "bank": "الكلمات"
+ },
+ "bn": {
+  "title": "দলে ভাগ করো",
+  "desc": "প্রতিটি শব্দ তার দলে রাখো",
+  "ask": "শব্দটি কোন দলে যাবে?",
+  "hear": "শব্দটি শোনো",
+  "wrong": "শব্দটি এই দলে থাকবে: {g}",
+  "printAsk": "প্রতিটি শব্দ তার দলের কলামে লেখো",
+  "bank": "শব্দগুলো"
+ },
+ "cs": {
+  "title": "Třídění do skupin",
+  "desc": "Dej každé slovo do jeho skupiny",
+  "ask": "Do které skupiny patří slovo?",
+  "hear": "Poslechni si slovo",
+  "wrong": "Slovo patří do skupiny: {g}",
+  "printAsk": "Napiš každé slovo do sloupce jeho skupiny",
+  "bank": "Slova"
+ },
+ "da": {
+  "title": "Ord i grupper",
+  "desc": "Læg hvert ord i den rigtige gruppe",
+  "ask": "Hvilken gruppe hører ordet til?",
+  "hear": "Hør ordet",
+  "wrong": "Ordet hører til i gruppen: {g}",
+  "printAsk": "Skriv hvert ord i sin gruppes kolonne",
+  "bank": "Ordene"
+ },
+ "de": {
+  "title": "Wörter in Gruppen",
+  "desc": "Ordne jedes Wort seiner Gruppe zu",
+  "ask": "Zu welcher Gruppe gehört das Wort?",
+  "hear": "Hör dir das Wort an",
+  "wrong": "Das Wort gehört zur Gruppe: {g}",
+  "printAsk": "Schreibe jedes Wort in die Spalte seiner Gruppe",
+  "bank": "Die Wörter"
+ },
+ "el": {
+  "title": "Λέξεις σε ομάδες",
+  "desc": "Βάλε κάθε λέξη στην ομάδα της",
+  "ask": "Σε ποια ομάδα ανήκει η λέξη;",
+  "hear": "Άκου τη λέξη",
+  "wrong": "Η λέξη ανήκει στην ομάδα: {g}",
+  "printAsk": "Γράψε κάθε λέξη στη στήλη της ομάδας της",
+  "bank": "Οι λέξεις"
+ },
+ "es": {
+  "title": "Palabras en grupos",
+  "desc": "Pon cada palabra en su grupo",
+  "ask": "¿A qué grupo pertenece la palabra?",
+  "hear": "Escucha la palabra",
+  "wrong": "La palabra pertenece al grupo: {g}",
+  "printAsk": "Escribe cada palabra en la columna de su grupo",
+  "bank": "Las palabras"
+ },
+ "fa": {
+  "title": "دسته‌بندی",
+  "desc": "هر کلمه را در گروه خودش بگذار",
+  "ask": "این کلمه مال کدام گروه است؟",
+  "hear": "کلمه را بشنو",
+  "wrong": "این کلمه در این گروه است: {g}",
+  "printAsk": "هر کلمه را در ستون گروه خودش بنویس",
+  "bank": "کلمه‌ها"
+ },
+ "fil": {
+  "title": "Ayusin sa mga grupo",
+  "desc": "Ilagay ang bawat salita sa tamang grupo nito",
+  "ask": "Saang grupo nabibilang ang salita?",
+  "hear": "Pakinggan ang salita",
+  "wrong": "Ang salita ay nabibilang sa: {g}",
+  "printAsk": "Isulat ang bawat salita sa kolum ng grupo nito",
+  "bank": "Mga salita"
+ },
+ "fr": {
+  "title": "Range en groupes",
+  "desc": "Mets chaque mot dans son groupe",
+  "ask": "À quel groupe appartient ce mot ?",
+  "hear": "Écoute le mot",
+  "wrong": "Ce mot va dans : {g}",
+  "printAsk": "Écris chaque mot dans la colonne de son groupe",
+  "bank": "Les mots"
+ },
+ "hi": {
+  "title": "समूहों में रखो",
+  "desc": "हर शब्द को उसके समूह में रखो",
+  "ask": "यह शब्द किस समूह में है?",
+  "hear": "शब्द सुनो",
+  "wrong": "यह शब्द इस समूह का है: {g}",
+  "printAsk": "हर शब्द को उसके समूह के कॉलम में लिखो",
+  "bank": "शब्द"
+ },
+ "hu": {
+  "title": "Rakd csoportokba",
+  "desc": "Tedd minden szót a saját csoportjába",
+  "ask": "Melyik csoportba tartozik a szó?",
+  "hear": "Hallgasd meg a szót",
+  "wrong": "A szó ebbe a csoportba tartozik: {g}",
+  "printAsk": "Írd be minden szót a csoportja oszlopába",
+  "bank": "Szavak"
+ },
+ "id": {
+  "title": "Kelompokkan Kata",
+  "desc": "Masukkan setiap kata ke kelompoknya",
+  "ask": "Kata ini termasuk kelompok mana?",
+  "hear": "Dengarkan katanya",
+  "wrong": "Kata ini termasuk kelompok: {g}",
+  "printAsk": "Tulis setiap kata di kolom kelompoknya",
+  "bank": "Kata kata"
+ },
+ "it": {
+  "title": "Parole in gruppi",
+  "desc": "Metti ogni parola nel suo gruppo",
+  "ask": "A quale gruppo appartiene la parola?",
+  "hear": "Ascolta la parola",
+  "wrong": "La parola appartiene al gruppo: {g}",
+  "printAsk": "Scrivi ogni parola nella colonna del suo gruppo",
+  "bank": "Le parole"
+ },
+ "ja": {
+  "title": "なかまわけ",
+  "desc": "ことばをそれぞれのなかまにいれよう",
+  "ask": "このことばはどのなかまかな？",
+  "hear": "ことばをきく",
+  "wrong": "このことばは {g} のなかまです",
+  "printAsk": "ことばをそれぞれのなかまのらんにかこう",
+  "bank": "ことば"
+ },
+ "ko": {
+  "title": "모둠으로 나누기",
+  "desc": "낱말을 알맞은 모둠에 넣어 보세요",
+  "ask": "이 낱말은 어느 모둠에 들어갈까요?",
+  "hear": "낱말 듣기",
+  "wrong": "이 낱말은 {g} 모둠이에요",
+  "printAsk": "각 낱말을 알맞은 모둠 칸에 써 보세요",
+  "bank": "낱말"
+ },
+ "nl": {
+  "title": "Woorden in groepjes",
+  "desc": "Zet elk woord in het goede groepje",
+  "ask": "Bij welk groepje hoort het woord?",
+  "hear": "Luister naar het woord",
+  "wrong": "Dit woord hoort bij: {g}",
+  "printAsk": "Schrijf elk woord in de kolom van het goede groepje",
+  "bank": "De woorden"
+ },
+ "nr": {
+  "title": "Hlukanisa ngamaqhema",
+  "desc": "Faka igama ngalinye eqhemeni lalo",
+  "ask": "Igama lingeleliphi iqhema?",
+  "hear": "Lalela igama",
+  "wrong": "Igama lingeleqhema: {g}",
+  "printAsk": "Tlola igama ngalinye ekholomini yeqhema lalo",
+  "bank": "Amagama"
+ },
+ "nso": {
+  "title": "Arola ka dihlopha",
+  "desc": "Bea lentšu le lengwe le le lengwe sehlopheng sa lona",
+  "ask": "Lentšu le ya sehlopheng sefe?",
+  "hear": "Theetša lentšu",
+  "wrong": "Lentšu le ya sehlopheng sa: {g}",
+  "printAsk": "Ngwala lentšu le lengwe le le lengwe kholomong ya sehlopha sa lona",
+  "bank": "Mantšu"
+ },
+ "pl": {
+  "title": "Podziel na grupy",
+  "desc": "Przyporządkuj każde słowo do grupy",
+  "ask": "Do której grupy pasuje to słowo?",
+  "hear": "Posłuchaj słowa",
+  "wrong": "To słowo należy do grupy: {g}",
+  "printAsk": "Wpisz każde słowo do kolumny jego grupy",
+  "bank": "Słowa"
+ },
+ "pt": {
+  "title": "Separar em grupos",
+  "desc": "Coloca cada palavra no seu grupo",
+  "ask": "A que grupo pertence a palavra?",
+  "hear": "Ouvir a palavra",
+  "wrong": "A palavra pertence ao grupo: {g}",
+  "printAsk": "Escreve cada palavra na coluna do seu grupo",
+  "bank": "As palavras"
+ },
+ "ru": {
+  "title": "Разложи по группам",
+  "desc": "Помести каждое слово в свою группу",
+  "ask": "К какой группе относится слово?",
+  "hear": "Послушай слово",
+  "wrong": "Слово относится к группе: {g}",
+  "printAsk": "Запиши каждое слово в столбец своей группы",
+  "bank": "Слова"
+ },
+ "sk": {
+  "title": "Roztrieď do skupín",
+  "desc": "Daj každé slovo do jeho skupiny",
+  "ask": "Do ktorej skupiny patrí slovo?",
+  "hear": "Vypočuj si slovo",
+  "wrong": "Slovo patrí do skupiny: {g}",
+  "printAsk": "Napíš každé slovo do stĺpca jeho skupiny",
+  "bank": "Slová"
+ },
+ "ss": {
+  "title": "Hlela ngemacembu",
+  "desc": "Faka ligama ngalinye ecenjini lalo",
+  "ask": "Ligama lingelaliphi licembu?",
+  "hear": "Lalela ligama",
+  "wrong": "Ligama lingelelicembu: {g}",
+  "printAsk": "Bhala ligama ngalinye ekholomini yelicembu lalo",
+  "bank": "Emagama"
+ },
+ "st": {
+  "title": "Hlopha ka lihlopha",
+  "desc": "Kenya lentswe ka leng sehlopheng sa lona",
+  "ask": "Lentswe le ya sehlopheng sefe?",
+  "hear": "Mamela lentswe",
+  "wrong": "Lentswe ke la sehlopha sena: {g}",
+  "printAsk": "Ngola lentswe ka leng kholomong ya sehlopha sa lona",
+  "bank": "Mantswe"
+ },
+ "sw": {
+  "title": "Panga kwa makundi",
+  "desc": "Weka kila neno kwenye kundi lake",
+  "ask": "Neno ni la kundi gani?",
+  "hear": "Sikiliza neno",
+  "wrong": "Neno ni la kundi: {g}",
+  "printAsk": "Andika kila neno kwenye safu ya kundi lake",
+  "bank": "Maneno"
+ },
+ "th": {
+  "title": "จัดเข้ากลุ่ม",
+  "desc": "ใส่คำแต่ละคำในกลุ่มของมัน",
+  "ask": "คำนี้อยู่กลุ่มไหน",
+  "hear": "ฟังคำ",
+  "wrong": "คำนี้อยู่ในกลุ่ม: {g}",
+  "printAsk": "เขียนคำแต่ละคำลงในคอลัมน์ของกลุ่มของมัน",
+  "bank": "คำต่าง ๆ"
+ },
+ "tn": {
+  "title": "Tlhopha ka ditlhopha",
+  "desc": "Tsenya lefoko lengwe le lengwe mo setlhopheng sa lone",
+  "ask": "Lefoko le ya mo setlhopheng sefe?",
+  "hear": "Reetsa lefoko",
+  "wrong": "Lefoko le mo setlhopheng: {g}",
+  "printAsk": "Kwala lefoko lengwe le lengwe mo kholomong ya setlhopha sa lone",
+  "bank": "Mafoko"
+ },
+ "tr": {
+  "title": "Gruplara ayır",
+  "desc": "Her kelimeyi kendi grubuna koy",
+  "ask": "Bu kelime hangi gruba ait?",
+  "hear": "Kelimeyi dinle",
+  "wrong": "Bu kelime şu gruba ait: {g}",
+  "printAsk": "Her kelimeyi kendi grubunun sütununa yaz",
+  "bank": "Kelimeler"
+ },
+ "ts": {
+  "title": "Hlela hi mintlawa",
+  "desc": "Veka rito rin'wana ni rin'wana eka ntlawa wa rona",
+  "ask": "Rito leri i ra ntlawa wihi?",
+  "hear": "Yingisa rito",
+  "wrong": "Rito leri i ra ntlawa lowu: {g}",
+  "printAsk": "Tsala rito rin'wana ni rin'wana eka kholomu ya ntlawa wa rona",
+  "bank": "Marito"
+ },
+ "uk": {
+  "title": "Розклади на групи",
+  "desc": "Поклади кожне слово у свою групу",
+  "ask": "До якої групи належить слово?",
+  "hear": "Послухай слово",
+  "wrong": "Це слово належить до групи: {g}",
+  "printAsk": "Запиши кожне слово у стовпчик своєї групи",
+  "bank": "Слова"
+ },
+ "ve": {
+  "title": "Dzudzanya nga zwigwada",
+  "desc": "Vhea ipfi linwe na linwe kha tshigwada tshalo",
+  "ask": "Ipfi ili li wela kha tshigwada tshifhio?",
+  "hear": "Thetshelesa ipfi",
+  "wrong": "Ipfi ili li wela kha tshigwada: {g}",
+  "printAsk": "Nwala ipfi linwe na linwe kha kholomu ya tshigwada tshalo",
+  "bank": "Maipfi"
+ },
+ "vi": {
+  "title": "Xếp theo nhóm",
+  "desc": "Đặt mỗi từ vào đúng nhóm",
+  "ask": "Từ này thuộc nhóm nào?",
+  "hear": "Nghe từ",
+  "wrong": "Từ này thuộc nhóm: {g}",
+  "printAsk": "Viết mỗi từ vào cột của nhóm đó",
+  "bank": "Các từ"
+ },
+ "xh": {
+  "title": "Hlela ngokwamaqela",
+  "desc": "Beka igama ngalinye kwiqela lalo",
+  "ask": "Igama likweliphi iqela?",
+  "hear": "Phulaphula igama",
+  "wrong": "Igama likweli qela: {g}",
+  "printAsk": "Bhala igama ngalinye kwikholam yeqela lalo",
+  "bank": "Amagama"
+ },
+ "zh-CN": {
+  "title": "分分类",
+  "desc": "把每个词语放进它的小组",
+  "ask": "这个词语属于哪一组？",
+  "hear": "听词语",
+  "wrong": "这个词语属于：{g}",
+  "printAsk": "把每个词语写在它那一组的一栏里",
+  "bank": "词语"
+ },
+ "zh-TW": {
+  "title": "詞語分組",
+  "desc": "把每個詞語放進它的小組",
+  "ask": "這個詞語屬於哪一組？",
+  "hear": "聽詞語",
+  "wrong": "這個詞語屬於：{g}",
+  "printAsk": "把每個詞語寫在它那一組的欄位裡",
+  "bank": "詞語"
+ },
+ "zu": {
+  "title": "Hlela ngamaqembu",
+  "desc": "Faka igama ngalinye eqenjini lalo",
+  "ask": "Igama likweliphi iqembu?",
+  "hear": "Lalela igama",
+  "wrong": "Igama likuleli qembu: {g}",
+  "printAsk": "Bhala igama ngalinye kukholamu yeqembu lalo",
+  "bank": "Amagama"
+ }
+}

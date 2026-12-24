@@ -1,0 +1,389 @@
+{
+ "g12": [
+  {
+   "t": "La manta nueva",
+   "e": "🛋️",
+   "s": [
+    "Lola está en casa con mamá.",
+    "Primero buscan una manta suave.",
+    "Luego la ponen sobre el sofá.",
+    "Al final, leen un cuento juntas."
+   ]
+  },
+  {
+   "t": "Pelota en la plaza",
+   "e": "⚽",
+   "s": [
+    "Ana está en la plaza con Leo.",
+    "Primero llevan una pelota roja.",
+    "Después juegan pases junto al banco.",
+    "Al final, vuelven riendo a casa."
+   ]
+  },
+  {
+   "t": "Coco come",
+   "e": "🐶",
+   "s": [
+    "Marta está en casa con Coco.",
+    "Primero llena su cuenco limpio.",
+    "Luego Coco come muy despacio.",
+    "Al final, Marta lo peina."
+   ]
+  },
+  {
+   "t": "Huevos del corral",
+   "e": "🐔",
+   "s": [
+    "Pablo está en la granja del abuelo.",
+    "Primero abre la puerta del corral.",
+    "Después salen tres gallinas blancas.",
+    "Al final, Pablo recoge los huevos."
+   ]
+  },
+  {
+   "t": "Paseo por el monte",
+   "e": "🍃",
+   "s": [
+    "Inés está en el monte con papá.",
+    "Primero oyen un arroyo claro.",
+    "Luego ven hojas bailar arriba.",
+    "Al final, guardan una piedra lisa."
+   ]
+  },
+  {
+   "t": "Flor en el jardín",
+   "e": "🌼",
+   "s": [
+    "Sara está en el jardín de casa.",
+    "Primero riega las plantas pequeñas.",
+    "Después quita hojas secas del suelo.",
+    "Al final, sale una flor nueva."
+   ]
+  },
+  {
+   "t": "Magdalenas ricas",
+   "e": "🧁",
+   "s": [
+    "Nora está en la cocina con tía.",
+    "Primero mezclan leche, harina y huevo.",
+    "Luego ponen la masa en moldes.",
+    "Al final, huelen magdalenas calientes."
+   ]
+  },
+  {
+   "t": "Vueltas en la pista",
+   "e": "🏃",
+   "s": [
+    "Bruno está en la pista del barrio.",
+    "Primero ata fuerte sus cordones.",
+    "Después corre dos vueltas completas.",
+    "Al final, bebe agua contento."
+   ]
+  },
+  {
+   "t": "El gran rompecabezas",
+   "e": "🧩",
+   "s": [
+    "Elena está en su cuarto sola.",
+    "Primero saca piezas del rompecabezas.",
+    "Luego busca las esquinas azules.",
+    "Al final, aparece un castillo."
+   ]
+  },
+  {
+   "t": "Viaje en tren",
+   "e": "🚆",
+   "s": [
+    "Tomás está en la estación con mamá.",
+    "Primero miran un mapa grande.",
+    "Después suben al tren amarillo.",
+    "Al final, llegan al pueblo."
+   ]
+  },
+  {
+   "t": "Castillo de arena",
+   "e": "🏖️",
+   "s": [
+    "Julia está en la playa con su abuelo.",
+    "Primero hacen un hoyo profundo.",
+    "Luego llenan el cubo de arena.",
+    "Al final, nace un castillo."
+   ]
+  },
+  {
+   "t": "Alto en el columpio",
+   "e": "🌳",
+   "s": [
+    "Óscar está en el parque cercano.",
+    "Primero se sube al columpio.",
+    "Después mueve las piernas fuerte.",
+    "Al final, toca casi una hoja."
+   ]
+  },
+  {
+   "t": "Viento de otoño",
+   "e": "🍂",
+   "s": [
+    "Clara está en el patio otoñal.",
+    "Primero siente viento en la cara.",
+    "Luego caen hojas sobre sus botas.",
+    "Al final, guarda su bufanda roja."
+   ]
+  },
+  {
+   "t": "El vaso salado",
+   "e": "🧪",
+   "s": [
+    "Iván está en clase con Lucía.",
+    "Primero llenan un vaso transparente.",
+    "Después echan sal y remueven.",
+    "Al final, el agua cambia."
+   ]
+  },
+  {
+   "t": "Cumple de Sofía",
+   "e": "🎂",
+   "s": [
+    "Sofía está en casa por su cumple.",
+    "Primero pone platos sobre la mesa.",
+    "Luego llegan amigos con dibujos.",
+    "Al final, sopla velas sonriente."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Antes del recreo",
+   "e": "🏫",
+   "s": [
+    "Hugo está en la escuela durante la mañana.",
+    "Primero copia la fecha en su cuaderno verde.",
+    "Después la maestra explica un problema de sumas.",
+    "Luego Hugo levanta la mano y responde.",
+    "Al final, guarda sus lápices antes del recreo."
+   ]
+  },
+  {
+   "t": "Rayuela en la plaza",
+   "e": "🤸",
+   "s": [
+    "Valeria está en la plaza con dos amigas.",
+    "Primero deciden jugar a la rayuela juntas.",
+    "Después dibujan los cuadros con una tiza blanca.",
+    "Luego saltan por turnos sin pisar las líneas.",
+    "Al final, se despiden y prometen volver mañana."
+   ]
+  },
+  {
+   "t": "La pelota de Luna",
+   "e": "🐕",
+   "s": [
+    "Mateo está en el patio con Luna.",
+    "Primero llena de agua su bebedero azul.",
+    "Después le lanza una pelota de tela.",
+    "Luego Luna corre, vuelve y mueve la cola.",
+    "Al final, Mateo la cepilla bajo la sombra."
+   ]
+  },
+  {
+   "t": "Sonidos del bosque",
+   "e": "🌲",
+   "s": [
+    "Iker está en el bosque con su abuela.",
+    "Primero observan un tronco cubierto de musgo.",
+    "Después escuchan pájaros escondidos entre las ramas.",
+    "Luego encuentran una bellota junto al sendero.",
+    "Al final, vuelven hablando bajito sobre el otoño."
+   ]
+  },
+  {
+   "t": "Semillas de tomate",
+   "e": "🍅",
+   "s": [
+    "Paula está en el huerto del colegio.",
+    "Primero afloja la tierra con una pala pequeña.",
+    "Después siembra semillas de tomate en una fila.",
+    "Luego riega despacio para no moverlas.",
+    "Al final, pone un cartel con la fecha."
+   ]
+  },
+  {
+   "t": "Postre de fresas",
+   "e": "🍓",
+   "s": [
+    "Alicia está en la cocina con su abuelo.",
+    "Primero lavan fresas y las secan bien.",
+    "Después mezclan yogur con miel en un cuenco.",
+    "Luego reparten la crema sobre las fresas.",
+    "Al final, guardan el postre en la nevera."
+   ]
+  },
+  {
+   "t": "Entreno en equipo",
+   "e": "🥅",
+   "s": [
+    "Samuel está en la cancha con su equipo.",
+    "Primero el entrenador reparte petos de colores.",
+    "Después practican pases cortos cerca de la línea.",
+    "Luego juegan un partido breve por parejas.",
+    "Al final, chocan las manos y descansan."
+   ]
+  },
+  {
+   "t": "Conchas en la orilla",
+   "e": "🐚",
+   "s": [
+    "Adrián está en la orilla con su madre.",
+    "Primero recoge conchas redondas cerca del agua.",
+    "Después observa cómo llega una ola espumosa.",
+    "Luego salta atrás para no mojarse.",
+    "Al final, guarda tres conchas en su bolsa."
+   ]
+  },
+  {
+   "t": "Partida tranquila",
+   "e": "♟️",
+   "s": [
+    "Marcos está en el parque después de comer.",
+    "Primero se acerca a la mesa de ajedrez.",
+    "Después mueve un peón siguiendo el tablero.",
+    "Luego su vecina responde con un caballo.",
+    "Al final, ambos guardan las piezas en calma."
+   ]
+  },
+  {
+   "t": "Día de lluvia",
+   "e": "☔",
+   "s": [
+    "Elisa está en la calle durante un día lluvioso.",
+    "Primero abre su paraguas azul antes de salir.",
+    "Después pisa charcos pequeños junto a la acera.",
+    "Luego entra en la tienda para secarse.",
+    "Al final, vuelve a casa oliendo a lluvia."
+   ]
+  },
+  {
+   "t": "Ayuda con la ropa",
+   "e": "👕",
+   "s": [
+    "Rocío está en casa con su padre.",
+    "Primero separan calcetines blancos y calcetines oscuros.",
+    "Después doblan las camisetas sobre la cama.",
+    "Luego guardan cada prenda en su cajón.",
+    "Al final, la habitación queda mucho más ordenada."
+   ]
+  },
+  {
+   "t": "Tarde de biblioteca",
+   "e": "📚",
+   "s": [
+    "Gabriel está en la biblioteca del barrio.",
+    "Primero devuelve un libro de dinosaurios prestado.",
+    "Después busca cuentos en la estantería azul.",
+    "Luego se sienta junto a la ventana silenciosa.",
+    "Al final, elige uno y lo lleva contento."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Compra en el mercado",
+   "e": "🛍️",
+   "s": [
+    "Miriam está en el mercado del barrio con su abuela Carmen.",
+    "Primero comparan tomates brillantes y escuchan los precios del tendero.",
+    "Después eligen naranjas pesadas, porque suelen tener más jugo.",
+    "Luego guardan la compra en bolsas de tela bien dobladas.",
+    "Al final, vuelven a casa pensando en una merienda fresca."
+   ]
+  },
+  {
+   "t": "La fuerza magnética",
+   "e": "🧲",
+   "s": [
+    "Sergio está en el aula de ciencias con la profesora Elena.",
+    "Primero observa dos imanes pequeños sobre la mesa de madera.",
+    "Después acerca un clip, y el metal salta hacia ellos.",
+    "Luego prueba con papel, que no es atraído por los imanes.",
+    "Al final, anota que algunos metales sienten la fuerza magnética."
+   ]
+  },
+  {
+   "t": "Gotas de invierno",
+   "e": "❄️",
+   "s": [
+    "Eva está en el balcón una mañana fría de invierno.",
+    "Primero descubre gotas en la barandilla después de la noche.",
+    "Después su padre explica que el vapor del aire se condensa.",
+    "Luego el sol aparece y las gotas desaparecen lentamente.",
+    "Al final, Eva escribe en su diario lo aprendido hoy."
+   ]
+  },
+  {
+   "t": "Dentro de la panadería",
+   "e": "🍞",
+   "s": [
+    "Gael está en la panadería del barrio durante una visita escolar.",
+    "Primero ve cómo mezclan harina, agua, levadura y sal.",
+    "Después la masa descansa, porque la levadura produce burbujas de gas.",
+    "Luego el pan entra al horno y la corteza se dora.",
+    "Al final, Gael huele hogazas tibias y sonríe maravillado."
+   ]
+  },
+  {
+   "t": "Ritmo en la pista",
+   "e": "🏃‍♂️",
+   "s": [
+    "Raúl está en la pista de atletismo con su club.",
+    "Primero realiza estiramientos para preparar músculos y articulaciones.",
+    "Después practica la salida rápida al oír un silbato.",
+    "Luego corre la recta manteniendo un ritmo constante.",
+    "Al final, baja pulsaciones caminando y bebe agua despacio."
+   ]
+  },
+  {
+   "t": "Camino de Segovia",
+   "e": "🚉",
+   "s": [
+    "Teresa está en una estación antigua camino de Segovia.",
+    "Primero consulta el panel para encontrar el andén correcto.",
+    "Después sube al tren y acomoda su mochila bajo el asiento.",
+    "Luego mira los campos pasar mientras el revisor revisa billetes.",
+    "Al final, baja en su destino y respira aire de sierra."
+   ]
+  },
+  {
+   "t": "Consejos para Mimo",
+   "e": "🐱",
+   "s": [
+    "Celia está en la clínica veterinaria con su gato Mimo.",
+    "Primero pesa a Mimo en una balanza pequeña y tranquila.",
+    "Después la veterinaria escucha su pecho mientras él ronronea.",
+    "Luego Celia aprende que el agua fresca siempre debe estar limpia.",
+    "Al final, vuelve a casa con consejos para cuidarlo mejor."
+   ]
+  },
+  {
+   "t": "Del suero al queso",
+   "e": "🧀",
+   "s": [
+    "Martín está en la granja escuela viendo trabajar a la quesera.",
+    "Primero observa la leche tibia dentro de un recipiente ancho.",
+    "Después añaden cuajo, y la leche empieza a separarse.",
+    "Luego escurren la cuajada en moldes para darle forma.",
+    "Al final, Martín entiende que muchos quesos nacen de ese proceso."
+   ]
+  },
+  {
+   "t": "Fiesta de Lara",
+   "e": "🎉",
+   "s": [
+    "Lara está en el salón de casa por su cumpleaños.",
+    "Primero coloca tarjetas con nombres sobre cada plato de colores.",
+    "Después llegan sus amigos y dejan dibujos junto a la mesa.",
+    "Luego reparten bizcocho de naranja mientras suena música alegre.",
+    "Al final, Lara agradece la fiesta y guarda cada recuerdo."
+   ]
+  }
+ ]
+}

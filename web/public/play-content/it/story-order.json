@@ -1,0 +1,467 @@
+{
+ "g12": [
+  {
+   "t": "Merenda in cucina",
+   "e": "🍓",
+   "s": [
+    "Luca è in cucina con mamma.",
+    "Prima lava le fragole nel colino.",
+    "Poi mette lo yogurt nelle ciotole.",
+    "Infine tutti fanno merenda felici."
+   ]
+  },
+  {
+   "t": "Il quaderno nuovo",
+   "e": "✏️",
+   "s": [
+    "Anna è in classe con la maestra.",
+    "Prima apre l'astuccio e il quaderno.",
+    "Poi scrive tre righe molto dritte.",
+    "Infine legge tutto ad alta voce."
+   ]
+  },
+  {
+   "t": "Micio e il gomitolo",
+   "e": "🐱",
+   "s": [
+    "Giulia è in salotto con Micio.",
+    "Prima riempie la ciotola di crocchette.",
+    "Poi lancia un gomitolo sul tappeto.",
+    "Infine Micio dorme sopra il cuscino."
+   ]
+  },
+  {
+   "t": "Uova nel cestino",
+   "e": "🐔",
+   "s": [
+    "Paolo è nella fattoria dello zio.",
+    "Prima apre piano il recinto.",
+    "Poi dà mais alle galline affamate.",
+    "Infine raccoglie due uova nel cestino."
+   ]
+  },
+  {
+   "t": "Seme nell'orto",
+   "e": "🌱",
+   "s": [
+    "Elena è nell'orto con il nonno.",
+    "Prima fanno una buca nella terra.",
+    "Poi mettono un piccolo seme dentro.",
+    "Infine annaffiano e aspettano pazienti."
+   ]
+  },
+  {
+   "t": "Biscotti al forno",
+   "e": "🍪",
+   "s": [
+    "Tommaso è in cucina con zia.",
+    "Prima rompe le uova nella ciotola.",
+    "Poi mescola farina, latte e zucchero.",
+    "Infine i biscotti profumano nel forno."
+   ]
+  },
+  {
+   "t": "Corsa al campo",
+   "e": "👟",
+   "s": [
+    "Sofia è al campo con papà.",
+    "Prima allaccia bene le scarpe nuove.",
+    "Poi corre veloce fino alla linea.",
+    "Infine beve acqua e sorride."
+   ]
+  },
+  {
+   "t": "Caccia in camera",
+   "e": "🔦",
+   "s": [
+    "Riccardo è in camera con Nina.",
+    "Prima nascondono tre macchinine sotto il letto.",
+    "Poi cercano insieme con una torcia.",
+    "Infine trovano tutto dentro la scatola."
+   ]
+  },
+  {
+   "t": "Viaggio in treno",
+   "e": "🚆",
+   "s": [
+    "Bea è alla stazione con mamma.",
+    "Prima controllano il binario sul tabellone.",
+    "Poi salgono sul treno blu.",
+    "Infine guardano campi verdi dal finestrino."
+   ]
+  },
+  {
+   "t": "Castello di sabbia",
+   "e": "🏖️",
+   "s": [
+    "Samuele è in spiaggia con nonna.",
+    "Prima stende l'asciugamano vicino all'ombrellone.",
+    "Poi riempie il secchiello di sabbia.",
+    "Infine costruisce un castello con due conchiglie."
+   ]
+  },
+  {
+   "t": "Pioggia d'autunno",
+   "e": "🍂",
+   "s": [
+    "Marta è sul balcone in autunno.",
+    "Prima vede nuvole grigie sopra i tetti.",
+    "Poi indossa il kway giallo leggero.",
+    "Infine ascolta la pioggia sul vetro."
+   ]
+  },
+  {
+   "t": "La festa di Diego",
+   "e": "🎂",
+   "s": [
+    "Diego è in sala con amici.",
+    "Prima spegne le candeline sulla torta.",
+    "Poi apre un pacco con carta azzurra.",
+    "Infine ringrazia tutti con un inchino."
+   ]
+  },
+  {
+   "t": "Panni nel cassetto",
+   "e": "🧺",
+   "s": [
+    "Chiara è in bagno con papà.",
+    "Prima raccoglie gli asciugamani dal cesto.",
+    "Poi piega tutto sopra lo sgabello.",
+    "Infine mette i panni nel cassetto."
+   ]
+  },
+  {
+   "t": "Libro di dinosauri",
+   "e": "📚",
+   "s": [
+    "Filippo è in biblioteca con zia.",
+    "Prima sceglie un libro di dinosauri.",
+    "Poi si siede vicino alla finestra.",
+    "Infine prende in prestito anche fiabe."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Partita sul divano",
+   "e": "🎲",
+   "s": [
+    "Nicolò è in salotto con la sorella Emma.",
+    "Prima sistemano i cuscini sul divano grande.",
+    "Poi aprono la scatola dei giochi da tavolo.",
+    "Dopo scelgono le pedine e leggono le regole.",
+    "Infine giocano una partita e riordinano tutto."
+   ]
+  },
+  {
+   "t": "Cielo di tempera",
+   "e": "🎨",
+   "s": [
+    "Viola è a scuola nel laboratorio di arte.",
+    "Prima indossa il grembiule e prepara il foglio.",
+    "Poi mescola il blu con un poco di bianco.",
+    "Dopo dipinge un cielo chiaro sopra le case.",
+    "Infine appende il disegno vicino alla finestra."
+   ]
+  },
+  {
+   "t": "Picnic sotto il platano",
+   "e": "🧺",
+   "s": [
+    "Giada è al parco con gli amici vicini.",
+    "Prima stendono una coperta sotto il grande platano.",
+    "Poi dividono panini, mele e una bottiglia d'acqua.",
+    "Dopo giocano a carte seduti sull'erba fresca.",
+    "Infine raccolgono le briciole e salutano il parco."
+   ]
+  },
+  {
+   "t": "Mattina in stalla",
+   "e": "🐴",
+   "s": [
+    "Elisa è nella stalla con la nonna Carla.",
+    "Prima porta il fieno accanto alla mangiatoia.",
+    "Poi pettina il pony con una spazzola morbida.",
+    "Dopo controlla che il secchio sia pieno.",
+    "Infine chiude il cancelletto e saluta tranquilla."
+   ]
+  },
+  {
+   "t": "Foglia nel quaderno",
+   "e": "🍃",
+   "s": [
+    "Matteo è nel bosco con la classe quinta.",
+    "Prima ascolta il vento tra i castagni alti.",
+    "Poi raccoglie una foglia caduta dal sentiero.",
+    "Dopo osserva le venature con la lente.",
+    "Infine incolla la foglia sul quaderno verde."
+   ]
+  },
+  {
+   "t": "Pomodori nell'orto",
+   "e": "🍅",
+   "s": [
+    "Rebecca è nell'orto dietro casa con il nonno.",
+    "Prima toglie le erbacce tra le piantine basse.",
+    "Poi riempie l'annaffiatoio vicino al rubinetto esterno.",
+    "Dopo bagna i pomodori senza toccare le foglie.",
+    "Infine vede brillare una coccinella sul bastone."
+   ]
+  },
+  {
+   "t": "Biscotti alla zia",
+   "e": "🍪",
+   "s": [
+    "Leonardo è in cucina con il papà pasticcere.",
+    "Prima pesa la farina nella ciotola grande.",
+    "Poi aggiunge burro morbido e scorza d'arancia.",
+    "Dopo impasta finché il composto diventa liscio.",
+    "Infine taglia i biscotti con una stellina."
+   ]
+  },
+  {
+   "t": "Tre vasche blu",
+   "e": "🏊",
+   "s": [
+    "Arianna è in piscina con il corso pomeridiano.",
+    "Prima infila la cuffia e sistema gli occhialini.",
+    "Poi entra piano nell'acqua dalla scaletta blu.",
+    "Dopo prova tre vasche con bracciate regolari.",
+    "Infine si asciuga e beve una spremuta."
+   ]
+  },
+  {
+   "t": "Il castello alto",
+   "e": "🧱",
+   "s": [
+    "Tommaso è in camera con il cugino Dario.",
+    "Prima svuotano i mattoncini sul tappeto azzurro.",
+    "Poi cercano i pezzi lunghi per le mura.",
+    "Dopo montano una torre con la bandierina.",
+    "Infine inventano un nome per il castello."
+   ]
+  },
+  {
+   "t": "Spesa al mercato",
+   "e": "🥕",
+   "s": [
+    "Cecilia è al mercato con il nonno Renato.",
+    "Prima osserva i banchi pieni di frutta lucida.",
+    "Poi sceglie pomodori rossi e basilico profumato.",
+    "Dopo porge le monete alla signora sorridente.",
+    "Infine porta la sporta fino a casa."
+   ]
+  },
+  {
+   "t": "Cerchi sulla sabbia",
+   "e": "🌊",
+   "s": [
+    "Federica è al mare con la cugina Marta.",
+    "Prima cercano sassi lisci vicino alla riva.",
+    "Poi riempiono un secchiello con acqua salata.",
+    "Dopo disegnano cerchi bagnati sulla sabbia chiara.",
+    "Infine lasciano asciugare i piedi al sole."
+   ]
+  },
+  {
+   "t": "Fiato d'inverno",
+   "e": "🧣",
+   "s": [
+    "Giorgio è sul vialetto durante una mattina d'inverno.",
+    "Prima vede il fiato uscire come nuvole bianche.",
+    "Poi indossa guanti spessi e la sciarpa verde.",
+    "Dopo cammina piano per non scivolare.",
+    "Infine entra a scuola con le mani calde."
+   ]
+  },
+  {
+   "t": "L'uovo che galleggia",
+   "e": "🥚",
+   "s": [
+    "Sara è in classe nel piccolo laboratorio scientifico.",
+    "Prima versa acqua in due bicchieri trasparenti.",
+    "Poi aggiunge sale soltanto nel primo bicchiere.",
+    "Dopo lascia cadere un uovo in ciascuno.",
+    "Infine nota che l'uovo salato galleggia meglio."
+   ]
+  },
+  {
+   "t": "Prestiti nello zaino",
+   "e": "📖",
+   "s": [
+    "Luna è in biblioteca con la compagna Elisa.",
+    "Prima restituisce un libro sulle stelle lontane.",
+    "Poi chiede alla bibliotecaria una storia misteriosa.",
+    "Dopo si siedono vicino allo scaffale dei fumetti.",
+    "Infine escono con due prestiti nello zaino."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Zuppa della sera",
+   "e": "🥣",
+   "s": [
+    "Miriam è in cucina con il nonno durante il tardo pomeriggio.",
+    "Per prima cosa lava le lenticchie e prepara il brodo vegetale.",
+    "Poi affetta carote e sedano, perché cuociano in modo uniforme.",
+    "Dopo versa tutto nella pentola e mescola con calma.",
+    "Infine la zuppa sobbolle, profuma la casa e scalda tutti."
+   ]
+  },
+  {
+   "t": "Cellule di cipolla",
+   "e": "🔬",
+   "s": [
+    "Youssef è nell'aula di scienze con la professoressa Serena.",
+    "Per cominciare osserva al microscopio una sottilissima buccia di cipolla.",
+    "Poi distingue tante cellule allineate, come minuscole finestre ordinate.",
+    "Dopo disegna ciò che vede e annota il nucleo più scuro.",
+    "Infine capisce che gli esseri viventi sono fatti di cellule."
+   ]
+  },
+  {
+   "t": "Teatrino di ombre",
+   "e": "💡",
+   "s": [
+    "Bianca è nel garage con l'amica Nora e una scatola.",
+    "Per iniziare ritagliano cartone robusto per costruire un teatrino delle ombre.",
+    "Poi fissano un foglio bianco davanti, così la luce passa.",
+    "Dopo ritagliano sagome nere di gatti, alberi e nuvole.",
+    "Infine accendono una lampada dietro e inventano una storia buffa."
+   ]
+  },
+  {
+   "t": "Dal latte al formaggio",
+   "e": "🧀",
+   "s": [
+    "Giulio è nella fattoria didattica con la classe e gli stivali.",
+    "Per prima cosa osserva la mungitura e ascolta il secchio riempirsi.",
+    "Poi la guida spiega che il latte va tenuto ben freddo.",
+    "Dopo visitano il piccolo caseificio, dove il latte diventa formaggio.",
+    "Infine Giulio assaggia una scaglia fresca e la descrive delicata."
+   ]
+  },
+  {
+   "t": "Quaderno del torrente",
+   "e": "🏞️",
+   "s": [
+    "Elena è lungo il torrente con il quaderno da esploratrice.",
+    "Per iniziare ascolta l'acqua rapida e nota i sassi levigati.",
+    "Poi scopre una libellula azzurra posata su un giunco.",
+    "Dopo scrive che le ali trasparenti brillano come vetro sottile.",
+    "Infine torna a casa con pagine piene di osservazioni precise."
+   ]
+  },
+  {
+   "t": "Il bidone del compost",
+   "e": "♻️",
+   "s": [
+    "Teresa è nell'orto scolastico con il bidone del compost.",
+    "Per prima cosa svuota bucce e foglie secche nello scomparto marrone.",
+    "Poi aggiunge un poco di terra, che porta piccoli decompositori.",
+    "Dopo gira il mucchio con una forca, per far entrare aria.",
+    "Infine capisce che il compost nutre il suolo dell'orto."
+   ]
+  },
+  {
+   "t": "Pane che cresce",
+   "e": "🍞",
+   "s": [
+    "Matilde è in cucina con la zia per fare il pane.",
+    "Per iniziare scioglie il lievito nell'acqua tiepida con un cucchiaino.",
+    "Poi unisce farina e sale, formando un impasto elastico.",
+    "Dopo lascia riposare la ciotola, perché il lievito produca gas.",
+    "Infine il pane cresce, cuoce dorato e profuma tutta la scala."
+   ]
+  },
+  {
+   "t": "Salita in bici",
+   "e": "🚴",
+   "s": [
+    "Samir è sulla pista ciclabile con la cugina Leila.",
+    "Per prima cosa controlla i freni e alza la sella.",
+    "Poi pedala accanto ai platani, mantenendo un ritmo regolare.",
+    "Dopo affronta una salita breve usando marce più leggere.",
+    "Infine arriva al ponte, beve acqua e ammira il fiume."
+   ]
+  },
+  {
+   "t": "Mosse in biblioteca",
+   "e": "♟️",
+   "s": [
+    "Lidia è in biblioteca con Omar nella sala dei giochi logici.",
+    "Per iniziare scelgono una scacchiera pieghevole dal cassetto silenzioso.",
+    "Poi dispongono i pezzi, ricordando che la regina sta sul colore.",
+    "Dopo provano aperture semplici e osservano le mosse dell'avversario.",
+    "Infine registrano la partita sul quaderno e promettono una rivincita."
+   ]
+  },
+  {
+   "t": "Verso il museo",
+   "e": "🚉",
+   "s": [
+    "Alma è sul treno con la mamma diretta al museo.",
+    "Per prima cosa guarda i campi scorrere oltre il finestrino lucido.",
+    "Poi legge la mappa della città e cerca la fermata giusta.",
+    "Dopo scende in stazione, segue i cartelli e attraversa la piazza.",
+    "Infine entra nel museo, pronta a vedere i fossili antichi."
+   ]
+  },
+  {
+   "t": "Taccuino sul mare",
+   "e": "🌊",
+   "s": [
+    "Diego è sulla scogliera con lo zaino e il taccuino.",
+    "Per iniziare osserva le onde, spinte dal vento verso le rocce.",
+    "Poi nota il sale bianco rimasto dopo gli spruzzi asciutti.",
+    "Dopo disegna un gabbiano che plana senza quasi battere le ali.",
+    "Infine chiude il taccuino e porta a casa l'odore del mare."
+   ]
+  },
+  {
+   "t": "Colori d'autunno",
+   "e": "🍁",
+   "s": [
+    "Noemi è nel parco cittadino durante un pomeriggio di autunno.",
+    "Per prima cosa raccoglie foglie gialle, rosse e ancora verdi.",
+    "Poi il custode spiega che in autunno diminuisce la clorofilla.",
+    "Dopo Noemi confronta le nervature e le dispone per grandezza.",
+    "Infine incolla le foglie sull'album con etichette ordinate."
+   ]
+  },
+  {
+   "t": "Acqua e calore",
+   "e": "☀️",
+   "s": [
+    "Federico è sul balcone con tre piattini e un pennarello.",
+    "Per cominciare versa la stessa acqua in ogni piattino segnato.",
+    "Poi lascia un piattino al sole, uno all'ombra, uno dentro.",
+    "Dopo aspetta alcune ore e confronta i livelli rimasti.",
+    "Infine conclude che il calore accelera l'evaporazione dell'acqua."
+   ]
+  },
+  {
+   "t": "Compleanno con indizi",
+   "e": "🎁",
+   "s": [
+    "Chiara è in cortile con i compagni per il compleanno.",
+    "Per prima cosa distribuisce indizi scritti per una caccia gentile.",
+    "Poi ogni squadra segue frecce colorate tra vasi e panchine.",
+    "Dopo trovano il pacco finale nascosto dietro il gelsomino.",
+    "Infine Chiara apre i quaderni nuovi e offre succo a tutti."
+   ]
+  },
+  {
+   "t": "Fili sul telaio",
+   "e": "🧶",
+   "s": [
+    "Rosa è al mercato artigiano con la mamma davanti al telaio.",
+    "Per iniziare tocca gomitoli di lana, morbidi ma già ben filati.",
+    "Poi l'artigiana tende i fili dell'ordito in linee parallele.",
+    "Dopo fa passare la trama avanti e indietro con la navetta.",
+    "Infine nasce una striscia di stoffa compatta, pronta per essere cucita."
+   ]
+  }
+ ]
+}

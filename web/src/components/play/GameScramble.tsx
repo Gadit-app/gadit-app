@@ -15,18 +15,21 @@
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { shuffle, usableFillBlankExamples, wordLangOf, SESSION_SIZE, type PlayWord } from "@/lib/play-engine";
+import { isNoSpaceLang, sentenceTiles, SENTENCE_END } from "@/lib/sentence-tiles";
 import { GameSentenceBuilder } from "./learn/GameSentenceBuilder";
 import type { PlayT } from "./GameQuiz";
+import SENTENCE_LANGS from "./sentence-games-langs.json";
 
-const ORDER_LANGS = new Set(["he", "en", "ar", "ru", "es", "pt", "fr", "de", "it", "nl", "pl", "uk", "tr", "cs", "sk", "el", "hu", "da", "af", "id", "vi", "fil", "sw", "zu", "xh", "fa", "hi"]);
-
-/** Tokens of a sentence without its closing punctuation. */
-const tokens = (s: string) => s.trim().replace(/[.!?…]+$/, "").split(/\s+/).filter(Boolean);
+/** Every interface language (2026-12-24): the order check (/api/play/sentence-order) knows them all. */
+const ORDER_LANGS = new Set(["he", "en", "ar", "ru", "es", "pt", "fr", "de", "it", "nl", "pl", "uk", "tr", "cs", "sk", "el", "hu", "da", "af", "id", "vi", "fil", "sw", "zu", "xh", "fa", "hi",
+  "ja", "am", "zh-CN", "zh-TW", "ko", "th", "bn", "nso", "tn", "st", "ts", "ss", "ve", "nr"]);
 
 /** One sentence, three to eight words: short enough to hold in mind, long enough to have an order. */
-const fits = (s: string) => {
-  const n = tokens(s).length;
-  return n >= 3 && n <= 8 && !/[.!?…]\s+\S/.test(s.trim());
+const fits = (s: string, lang: string) => {
+  const n = sentenceTiles(s, lang).tiles.length;
+  const body = s.trim().replace(SENTENCE_END, "");
+  // Two sentences in one example are left out (no space after the full stop in Japanese and Chinese).
+  return n >= 3 && n <= 8 && !(isNoSpaceLang(lang) ? /[。！？.!?]/u : /[.!?…؟।።]\s+\S/u).test(body);
 };
 
 /**
@@ -36,9 +39,9 @@ const fits = (s: string) => {
 export function scrambleSentences(pool: PlayWord[]): { lang: string; sentences: string[] } {
   const groups = new Map<string, Array<{ word: string; options: string[] }>>();
   for (const p of pool) {
-    const options = usableFillBlankExamples(p).filter(fits);
-    if (!options.length) continue;
     const code = wordLangOf(p);
+    const options = usableFillBlankExamples(p).filter((s) => fits(s, code));
+    if (!options.length) continue;
     // Only the languages the order check knows (/api/play/sentence-order).
     if (!ORDER_LANGS.has(code)) continue;
     const g = groups.get(code) ?? [];
@@ -97,15 +100,20 @@ export function GameScramble({ pool, onExit, lang, t }: { pool: PlayWord[]; onEx
 /**
  * Hear and build the sentence (שומעים ובונים את המשפט, game id "hearbuild",
  * 2026-12-16, wave 7, the course's exercise 8: a whole sentence is said and
- * repeated exactly). The same sentences as "build a sentence", Hebrew ones
- * only (the voice is Hebrew), each heard before its tiles appear.
+ * repeated exactly). The same sentences as "build a sentence", each heard
+ * before its tiles appear. Hebrew at first; every language since 2026-12-24
+ * (the app's voice reads each one in its own language).
  */
 export function hearSentences(pool: PlayWord[]): { lang: string; sentences: string[] } {
-  return scrambleSentences(pool.filter((p) => wordLangOf(p) === "he"));
+  return scrambleSentences(pool);
 }
 
-export const HEARBUILD_TITLE: Record<string, string> = { he: "שומעים ובונים את המשפט", en: "Hear and build the sentence" };
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24). */
+const SG_ROWS = SENTENCE_LANGS as Record<string, { title: string; desc: string }>;
+const fromRows = (k: "title" | "desc") => Object.fromEntries(Object.entries(SG_ROWS).map(([l, r]) => [l, r[k]]));
+export const HEARBUILD_TITLE: Record<string, string> = { ...fromRows("title"), he: "שומעים ובונים את המשפט", en: "Hear and build the sentence" };
 export const HEARBUILD_DESC: Record<string, string> = {
+  ...fromRows("desc"),
   he: "שומעים משפט שלם פעם אחת, בלי לראות אותו, ובונים אותו בדיוק מהמילים",
   en: "Hear a whole sentence once, without seeing it, and build it exactly from its words",
 };
@@ -120,14 +128,14 @@ export function GameHearBuild({ pool, onExit, lang, t }: { pool: PlayWord[]; onE
       const r = await fetch("/api/play/sentence-order", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
-        body: JSON.stringify({ lang: "he", sentence, built }),
+        body: JSON.stringify({ lang: set.lang, sentence, built }),
       });
       if (!r.ok) return false;
       return (await r.json()).ok === true;
     } catch {
       return false;
     }
-  }, [user]);
+  }, [user, set.lang]);
   return (
     <GameSentenceBuilder
       sentences={set.sentences}
@@ -136,7 +144,7 @@ export function GameHearBuild({ pool, onExit, lang, t }: { pool: PlayWord[]; onE
       onExit={onExit}
       lang={lang}
       t={t}
-      audioLang="he"
+      audioLang={set.lang || lang}
       listen
     />
   );

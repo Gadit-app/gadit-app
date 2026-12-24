@@ -16,6 +16,8 @@ import { WaitText } from "@/components/WaitText";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
 import { QText } from "./QText";
+import { isNoSpaceLang } from "@/lib/sentence-tiles";
+import MYSENTENCE_LANGS from "./mysentence-langs.json";
 
 const ROUNDS = 4;
 type Copy = {
@@ -38,16 +40,28 @@ const COPY: Record<string, Copy> = {
     limit: "That is all the checks for today. More tomorrow", failed: "We could not check right now. Try again soon.",
   },
 };
-export const mySentenceCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24): {w} is the word. */
+type CopyRow = Omit<Copy, "needWord"> & { needWord: string };
+const ROWS = MYSENTENCE_LANGS as Record<string, CopyRow>;
+const built: Record<string, Copy> = {};
+export const mySentenceCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= { ...r, needWord: (w) => r.needWord.replace("{w}", () => w) });
+};
 
-/** Words with a definition, in the biggest language group of Hebrew and English. */
+/** Every interface language (2026-12-24): /api/play/my-sentence and /api/play/riddles know them all. */
+const GAME_LANGS = new Set(["he", "en", "ar", "ru", "es", "pt", "fr", "de", "cs", "sk", "it", "ja", "hi", "am", "uk", "tr", "pl", "fa", "id", "nl", "el", "zu", "vi", "fil", "af", "sw", "zh-CN", "zh-TW", "ko", "th", "bn", "da", "hu", "xh", "nso", "tn", "st", "ts", "ss", "ve", "nr"]);
+
+/** Words with a definition, in the biggest language group. */
 function pickWords(pool: PlayWord[]): { lang: string; words: PlayWord[] } {
   const groups = new Map<string, PlayWord[]>();
   for (const p of pool) {
     const w = p.word.trim();
     if (!w || !p.meaning.trim() || /\s/.test(w)) continue;
     const l = wordLangOf(p);
-    if (l !== "he" && l !== "en") continue;
+    if (!GAME_LANGS.has(l)) continue;
     const g = groups.get(l) ?? [];
     if (!g.some((x) => x.word === w)) g.push(p);
     groups.set(l, g);
@@ -58,11 +72,14 @@ function pickWords(pool: PlayWord[]): { lang: string; words: PlayWord[] } {
 }
 export const mySentenceWordCount = (pool: PlayWord[]) => pickWords(pool).words.length;
 
-/** Does the sentence hold the word (Hebrew: also with prefix letters, הכלב / וכלב)? */
-function holds(sentence: string, word: string, he: boolean): boolean {
+/** Does the sentence hold the word (Hebrew: also with prefix letters, הכלב / וכלב; Japanese, Chinese, Thai: anywhere, no spaces)? */
+function holds(sentence: string, word: string, he: boolean, lang = ""): boolean {
+  if (isNoSpaceLang(lang)) return sentence.replace(/\s+/g, "").includes(word.replace(/\s+/g, ""));
   const toks = sentence.toLowerCase().split(/[^\p{L}\p{M}']+/u).filter(Boolean).map((t) => t.replace(/[֑-ׇ]/g, ""));
   const w = word.toLowerCase().replace(/[֑-ׇ]/g, "");
-  return toks.some((t) => t === w || (he ? t.endsWith(w) && /^[והבלמשכ]{1,3}$/.test(t.slice(0, t.length - w.length)) : t.startsWith(w)));
+  // Beyond Hebrew the word may carry an ending or a prefix (кошку, الكلب): its stem anywhere in a word is enough here, the check itself is the server's.
+  const stem = [...w].slice(0, [...w].length >= 5 ? -2 : [...w].length >= 4 ? -1 : undefined).join("");
+  return toks.some((t) => t === w || (he ? t.endsWith(w) && /^[והבלמשכ]{1,3}$/.test(t.slice(0, t.length - w.length)) : t.includes(stem)));
 }
 
 export function GameMySentence({ pool, onExit, lang, t }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT }) {
@@ -94,7 +111,7 @@ export function GameMySentence({ pool, onExit, lang, t }: { pool: PlayWord[]; on
   const check = async () => {
     if (busy || !user) return;
     const s = text.trim();
-    if (!holds(s, w.word, set.lang === "he")) { setNote(c.needWord(w.word)); sfx.tap(); return; }
+    if (!holds(s, w.word, set.lang === "he", set.lang)) { setNote(c.needWord(w.word)); sfx.tap(); return; }
     setNote(""); setBusy(true);
     try {
       const r = await fetch("/api/play/my-sentence", {
@@ -143,7 +160,7 @@ export function GameMySentence({ pool, onExit, lang, t }: { pool: PlayWord[]; on
         <button type="button" className="wb-play-next" onClick={next}>{idx + 1 >= set.words.length ? t.playFinish : t.playNext}</button>
       ) : (
         <div className="ms-row">
-          <button type="button" className="wb-play-next" onClick={() => void check()} disabled={busy || text.trim().length < 3}>{c.check}</button>
+          <button type="button" className="wb-play-next" onClick={() => void check()} disabled={busy || text.trim().length < (isNoSpaceLang(set.lang) ? 4 : 3)}>{c.check}</button>
           {res && <button type="button" className="ms-skip" onClick={next}>{t.playNext}</button>}
         </div>
       )}

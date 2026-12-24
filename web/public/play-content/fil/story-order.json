@@ -1,0 +1,468 @@
+{
+ "g12": [
+  {
+   "t": "Sa Bahay Nila",
+   "e": "🏠",
+   "s": [
+    "Si Mila ay nasa sala.",
+    "Una, inayos niya ang mga unan.",
+    "Pagkatapos, winalis niya ang sahig.",
+    "Sa huli, malinis na ang bahay."
+   ]
+  },
+  {
+   "t": "Sa Silid Aralan",
+   "e": "✏️",
+   "s": [
+    "Si Ben ay nasa silid-aralan.",
+    "Una, inilabas niya ang lapis.",
+    "Pagkatapos, sinulat niya ang pangalan.",
+    "Sa dulo, ngumiti ang guro."
+   ]
+  },
+  {
+   "t": "Pusa ni Nena",
+   "e": "🐱",
+   "s": [
+    "Si Nena ay nasa kusina.",
+    "Una, tinawag niya ang pusang si Ming.",
+    "Pagkatapos, binigyan niya ito ng isda.",
+    "Sa dulo, humiga si Ming."
+   ]
+  },
+  {
+   "t": "Mga Manok",
+   "e": "🐔",
+   "s": [
+    "Si Kiko ay nasa bukid.",
+    "Una, pinakawalan niya ang mga manok.",
+    "Pagkatapos, dinampot niya ang mga itlog.",
+    "Sa huli, tuwang umuwi si Kiko."
+   ]
+  },
+  {
+   "t": "Pagkatapos ng Ulan",
+   "e": "🌈",
+   "s": [
+    "Si Mara ay nasa tapat-bahay.",
+    "Una, bumuhos ang mahinang ulan.",
+    "Pagkatapos, tumingin siya sa bahaghari.",
+    "Sa huli, kumaway siya sa araw."
+   ]
+  },
+  {
+   "t": "Buto sa Hardin",
+   "e": "🌱",
+   "s": [
+    "Si Olan ay nasa hardin.",
+    "Una, naghukay siya ng maliit na butas.",
+    "Pagkatapos, itinanim niya ang buto.",
+    "Sa huli, diniligan niya ito."
+   ]
+  },
+  {
+   "t": "Lugaw ni Tina",
+   "e": "🍲",
+   "s": [
+    "Si Tina ay nasa kusina.",
+    "Una, hinugasan niya ang bigas.",
+    "Pagkatapos, nilagay niya ito sa kaldero.",
+    "Sa dulo, mabango na ang lugaw."
+   ]
+  },
+  {
+   "t": "Takbo sa Plasa",
+   "e": "🏃",
+   "s": [
+    "Si Pio ay nasa plasa.",
+    "Una, iniunat niya ang mga braso.",
+    "Pagkatapos, tumakbo siya nang mabilis.",
+    "Sa huli, huminga siya nang malalim."
+   ]
+  },
+  {
+   "t": "Sa Dalampasigan",
+   "e": "🏖️",
+   "s": [
+    "Si Una ay nasa dalampasigan.",
+    "Una, pumulot siya ng kabibe.",
+    "Pagkatapos, gumawa siya ng munting bunton.",
+    "Sa dulo, kumaway ang alon."
+   ]
+  },
+  {
+   "t": "Ibon sa Liwasan",
+   "e": "🕊️",
+   "s": [
+    "Si Jaya ay nasa liwasan.",
+    "Una, umupo siya sa damuhan.",
+    "Pagkatapos, nagpakain siya ng tinapay.",
+    "Sa huli, lumipad palayo ang mga ibon."
+   ]
+  },
+  {
+   "t": "Mainit na Araw",
+   "e": "☀️",
+   "s": [
+    "Si Tere ay nasa bakuran.",
+    "Una, mainit ang araw noon.",
+    "Pagkatapos, binuksan niya ang payong.",
+    "Sa dulo, naglaro siya sa lilim."
+   ]
+  },
+  {
+   "t": "Tulong sa Labahan",
+   "e": "🧺",
+   "s": [
+    "Si Miko ay nasa labahan.",
+    "Una, pinaghiwalay niya ang mga damit.",
+    "Pagkatapos, inilagay niya ang puti sa batya.",
+    "Sa huli, natuwa si Lola."
+   ]
+  },
+  {
+   "t": "Bili sa Palengke",
+   "e": "🛍️",
+   "s": [
+    "Si Lani ay nasa palengke.",
+    "Una, pumili siya ng pulang kamatis.",
+    "Pagkatapos, kinuha niya ang sariwang pechay.",
+    "Sa dulo, umuwi siyang may supot."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Handa ni Lira",
+   "e": "🎂",
+   "s": [
+    "Si Lira ay nasa bahay para sa kaarawan niya.",
+    "Una, isinabit ni Tatay ang makukulay na lobo.",
+    "Pagkatapos, inayos ni Nanay ang pansit at puto.",
+    "Maya-maya, dumating ang mga kaklase niyang may dalang awit.",
+    "Sa huli, nagpasalamat si Lira bago sabay-sabay kumain."
+   ]
+  },
+  {
+   "t": "Tahimik na Basa",
+   "e": "📚",
+   "s": [
+    "Si Omar ay nasa silid-aklatan ng paaralan kaninang umaga.",
+    "Una, tahimik siyang pumili ng aklat tungkol sa hayop.",
+    "Pagkatapos, umupo siya malapit sa bintana at nagbasa.",
+    "Maya-maya, isinulat niya ang bagong salita sa kuwaderno.",
+    "Sa wakas, ibinalik niya ang aklat sa tamang istante."
+   ]
+  },
+  {
+   "t": "Kard para Lola",
+   "e": "💌",
+   "s": [
+    "Si Bea ay nasa mesa sa sala ngayong hapon.",
+    "Una, kinuha niya ang papel, pandikit, at krayola.",
+    "Pagkatapos, ginupit niya ang hugis ng makulay na paruparo.",
+    "Pagkaraan, idinikit niya ito sa harap ng kard.",
+    "Sa dulo, ibinigay niya ang ginawa kay Lola."
+   ]
+  },
+  {
+   "t": "Keyk sa Hapon",
+   "e": "🧁",
+   "s": [
+    "Si Yumi ay nasa kusina kasama ang kanyang tiyahin.",
+    "Una, sinukat nila ang harina, asukal, at itlog.",
+    "Pagkatapos, hinalo nila ang sangkap sa malaking mangkok.",
+    "Pagkaraan, ibinuhos nila ito sa maliit na hulmahan.",
+    "Sa dulo, mabango na ang bagong lutong keyk."
+   ]
+  },
+  {
+   "t": "Linis sa Hardin",
+   "e": "🪴",
+   "s": [
+    "Si Pina ay nasa hardin sa likod ng bahay.",
+    "Una, binunot niya ang mga damong tumubo roon.",
+    "Pagkatapos, nilagyan niya ng pataba ang mga paso.",
+    "Maya-maya, diniligan niya ang talbos at kamatis.",
+    "Sa huli, kumislap ang mga dahon sa araw."
+   ]
+  },
+  {
+   "t": "Ikot sa Plasa",
+   "e": "🏃‍♀️",
+   "s": [
+    "Sina Juno at Tepa ay nasa plasa matapos klase.",
+    "Una, nag-unat sila ng binti at balikat.",
+    "Pagkatapos, umikot sila nang tatlong beses sa plasa.",
+    "Pagkaraan, uminom sila ng tubig at nagpahinga.",
+    "Sa wakas, mas magaan na ang pakiramdam nila."
+   ]
+  },
+  {
+   "t": "Lakbay sa Pulo",
+   "e": "⛵",
+   "s": [
+    "Sina Eli at Kuya ay nasa pantalan bago bumiyahe.",
+    "Una, sumakay sila sa bangkang maliit papunta sa kabilang pulo.",
+    "Pagkatapos, pinanood nila ang mga ibong lumilipad sa dagat.",
+    "Maya-maya, nakita nila ang puting parola sa dalampasigan.",
+    "Sa huli, masaya silang bumaba at naglakad sa pamilihan."
+   ]
+  },
+  {
+   "t": "Kanal sa Buhangin",
+   "e": "🌊",
+   "s": [
+    "Si Tala ay nasa tabing-dagat kasama ang mga pinsan.",
+    "Una, naghukay sila ng buhangin para sa kanal.",
+    "Pagkatapos, pinadaloy nila roon ang dumating na alon.",
+    "Pagkaraan, pinalutang nila ang maliit na bangkang dahon.",
+    "Sa dulo, hinabol nila ang tumatakbong bula."
+   ]
+  },
+  {
+   "t": "Suman sa Liwasan",
+   "e": "🌳",
+   "s": [
+    "Si Deni ay nasa liwasan kasama ang kanyang lola.",
+    "Una, naglakad sila sa landas na may puno.",
+    "Pagkatapos, umupo sila sa bangko malapit sa lawa.",
+    "Maya-maya, binigyan ni Lola si Deni ng suman.",
+    "Sa huli, pinanood nila ang mga itik lumangoy."
+   ]
+  },
+  {
+   "t": "Simula ng Ulan",
+   "e": "🌧️",
+   "s": [
+    "Si Nilo ay nasa bukid sa simula ng tag-ulan.",
+    "Una, napansin niya ang maitim na ulap sa taas.",
+    "Pagkatapos, bumagsak ang ambon sa tuyong lupa.",
+    "Maya-maya, sumingaw ang mabangong amoy ng putik.",
+    "Sa wakas, natuwa si Nilo sa malamig na hangin."
+   ]
+  },
+  {
+   "t": "Tulong sa Kusina",
+   "e": "🥬",
+   "s": [
+    "Si Rosa ay nasa kusina habang naghahanda si Nanay.",
+    "Una, hinugasan niya ang mga gulay sa palanggana.",
+    "Pagkatapos, hiniwa niya ang sitaw nang maikli.",
+    "Pagkaraan, inilagay niya ang mga hiwa sa bandeha.",
+    "Sa dulo, pinuri siya ni Nanay sa sipag."
+   ]
+  },
+  {
+   "t": "Linis ng Silid",
+   "e": "🧹",
+   "s": [
+    "Sina Hani at Berto ay nasa paaralan para magwalis.",
+    "Una, pinulot nila ang maliliit na papel sa sahig.",
+    "Pagkatapos, inayos nila ang mga upuan nang tuwid.",
+    "Pagkaraan, binuksan nila ang bintana para sa hangin.",
+    "Sa dulo, luminis ang silid at gumaan ang pakiramdam."
+   ]
+  },
+  {
+   "t": "Lakád ni Bibo",
+   "e": "🐶",
+   "s": [
+    "Si Gela ay nasa bakuran kasama ang asong si Bibo.",
+    "Una, sinuklay niya ang balahibo nitong maputi.",
+    "Pagkatapos, pinasuot niya ito ng bagong tali.",
+    "Maya-maya, naglakad sila paikot sa puno ng mangga.",
+    "Sa huli, umupo si Bibo sa tabi niya."
+   ]
+  },
+  {
+   "t": "Kambing sa Lilim",
+   "e": "🐐",
+   "s": [
+    "Si Poldo ay nasa kubo malapit sa palayan.",
+    "Una, nagdala siya ng tuyong dayami para sa kambing.",
+    "Pagkatapos, pinainom niya ito ng malinis na tubig.",
+    "Pagkaraan, hinaplos niya ang likod nitong mabalahibo.",
+    "Sa wakas, masiglang ngumata ang kambing sa lilim."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Paruparo sa Hardin",
+   "e": "🦋",
+   "s": [
+    "Si Alon ay nasa hardin ng paaralan isang maaliwalas na umaga.",
+    "Una, napansin niya ang higad na kumakain ng dahon ng kalamansi.",
+    "Pagkaraan ng mga araw, nakita niyang naging krisalida iyon sa sanga.",
+    "Pagkatapos, bumukas ang krisalida at lumabas ang paruparong makulay.",
+    "Sa huli, naunawaan niyang nagbabago ang kulisap habang lumalaki."
+   ]
+  },
+  {
+   "t": "Anino at Araw",
+   "e": "☀️",
+   "s": [
+    "Si Jessa ay nasa bakuran habang mataas ang araw sa langit.",
+    "Una, itinayo niya ang patpat sa gitna ng bilog na lupa.",
+    "Pagkaraan, minarkahan niya ang dulo ng anino gamit ang tisa.",
+    "Maya-maya, lumipat ang guhit dahil gumagalaw ang daigdig kaugnay ng araw.",
+    "Sa wakas, nakita niyang nag-iiba ang haba ng anino sa oras."
+   ]
+  },
+  {
+   "t": "Tinapay sa Panaderya",
+   "e": "🍞",
+   "s": [
+    "Si Mara ay nasa panaderya ng tiyuhin niya bago magbukang-liwayway.",
+    "Una, hinalo nila ang harina, tubig, lebadura, at kaunting asin.",
+    "Pagkatapos, minasa nila ito hanggang maging makunat at makinis.",
+    "Pagkaraan, pinalobo muna ang masa dahil kumikilos ang lebadura.",
+    "Sa huli, lumabas ang tinapay na mabango at malutong ang balat."
+   ]
+  },
+  {
+   "t": "Kabibe sa Taib",
+   "e": "🐚",
+   "s": [
+    "Sina Bituin at Kian ay nasa dalampasigan ng Baler isang hapon.",
+    "Una, nagtipon sila ng kabibeng iniwan ng humuhupang alon.",
+    "Pagkatapos, pinagmasdan nila ang bakas ng alimango sa basang buhangin.",
+    "Maya-maya, umakyat ang tubig dahil papalit na ang taib.",
+    "Sa huli, inilagay nila ang mga kabibe sa supot na tela."
+   ]
+  },
+  {
+   "t": "Ulat sa Bulkan",
+   "e": "🌋",
+   "s": [
+    "Si Niko ay nasa silid-aklatan upang gumawa ng ulat sa bulkan.",
+    "Una, pumili siya ng sangguniang may larawan at payak na paliwanag.",
+    "Pagkatapos, isinulat niya na ang magma ay tunaw na bato.",
+    "Pagkaraan, iginuhit niya ang bibig, tagiliran, at paanan ng bulkan.",
+    "Sa dulo, naayos niya ang ulat bago ipasa kinabukasan."
+   ]
+  },
+  {
+   "t": "Tala ng Ibon",
+   "e": "🕊️",
+   "s": [
+    "Si Laya ay nasa liwasang malapit sa ilog kasama ang lolo.",
+    "Una, dinala nila ang kuwaderno upang itala ang mga ibon.",
+    "Pagkatapos, napansin nila ang maya, kalapati, at isang tagak.",
+    "Maya-maya, sumulat si Laya ng kulay, tuka, at galaw.",
+    "Sa huli, mas malinaw na niyang nakilala ang bawat ibon."
+   ]
+  },
+  {
+   "t": "Mainit na Bilo",
+   "e": "🥥",
+   "s": [
+    "Si Pilar ay nasa kusina habang gumagawa ng ginataang bilo-bilo.",
+    "Una, pinakuluan niya ang sago at maliliit na bilog ng galapong.",
+    "Pagkatapos, idinagdag niya ang kamote at hinog na saging.",
+    "Pagkaraan, ibinuhos niya ang gata na nagbibigay ng lapot.",
+    "Sa dulo, buong pamilya ay nagsalo sa mainit na panghimagas."
+   ]
+  },
+  {
+   "t": "Banig sa Bayan",
+   "e": "🪷",
+   "s": [
+    "Si Doro ay nasa pamilihang bayan kasama ang kanyang inay.",
+    "Una, huminto sila sa puwesto ng mga habing banig.",
+    "Pagkatapos, ipinaliwanag ng tindera na hinahabi iyon mula sa pandan.",
+    "Pagkaraan, hinipo ni Doro ang salit-salitang hibla at disenyo.",
+    "Sa huli, bumili sila ng maliit na banig para sa silid."
+   ]
+  },
+  {
+   "t": "Lakbay ng Tubig",
+   "e": "☁️",
+   "s": [
+    "Si Amel ay nasa bintana ng silid habang nagmamasid sa ulap.",
+    "Una, napansin niyang makapal ang mga ulap na nagtipon sa itaas.",
+    "Pagkatapos, bumuhos ang ulan dahil naging mabigat ang mga patak.",
+    "Pagkaraan, sumingaw muli ang tubig mula sa mga maiinit na bubong.",
+    "Sa wakas, naisip niyang paikot-ikot lamang ang paglalakbay ng tubig."
+   ]
+  },
+  {
+   "t": "Pang-akit sa Klase",
+   "e": "🧲",
+   "s": [
+    "Sina Rina at Sol ay nasa silid-agham para sa pagsubok.",
+    "Una, inilapit nila ang pang-akit sa papel, tansan, at pako.",
+    "Pagkatapos, napansin nilang dumikit lamang ang tansan at pako.",
+    "Maya-maya, ipinaliwanag ng guro na bakal ang naaakit ng pang-akit.",
+    "Sa huli, inayos nila ang talaan bago linisin ang mesa."
+   ]
+  },
+  {
+   "t": "Gawaing Papel",
+   "e": "📄",
+   "s": [
+    "Si Teo ay nasa gawaan ng papel sa pagbisita ng klase.",
+    "Una, ipinakita ng tagapagpaliwanag ang lumang papel na ibinabad.",
+    "Pagkatapos, dinurog iyon hanggang maging malambot na himulmol.",
+    "Pagkaraan, ikinalat ang himulmol sa lambat at pinatuyo.",
+    "Sa dulo, nabuo ang panibagong papel mula sa lumang gamit."
+   ]
+  },
+  {
+   "t": "Kompost sa Bakuran",
+   "e": "🍂",
+   "s": [
+    "Si Kora ay nasa bakuran kasama si Tatay sa bandang hapon.",
+    "Una, pinagtabi nila ang tuyong dahon at balat ng gulay.",
+    "Pagkatapos, inilagay nila ang mga ito sa hukay-kompost.",
+    "Pagkaraan, sinabi ni Tatay na magiging pataba ito balang araw.",
+    "Sa huli, natuwa si Kora dahil mas kaunti ang basura."
+   ]
+  },
+  {
+   "t": "Ensayo sa Palaruan",
+   "e": "🏀",
+   "s": [
+    "Si Basti ay nasa palaruan ng barangay para sa ensayo.",
+    "Una, maingat niyang iniunat ang binti, balikat, at baywang.",
+    "Pagkatapos, nagsanay siya ng paghagis at mabilis na pagsalo.",
+    "Maya-maya, napansin niyang mas tiyak ang galaw dahil sa ensayo.",
+    "Sa wakas, umuwi siyang pagod ngunit kampante para sa palaro."
+   ]
+  },
+  {
+   "t": "Akwaryum sa Sala",
+   "e": "🐠",
+   "s": [
+    "Si Yana ay nasa sala katabi ng akwaryum ng kapatid niya.",
+    "Una, pinatay niya muna ang ilaw bago magpakain ng isda.",
+    "Pagkatapos, marahang ibinudbod niya ang kaunting tuyong pagkain.",
+    "Pagkaraan, inalis niya ang sobrang dumi gamit ang lambat.",
+    "Sa huli, luminaw ang tubig at masiglang umikot ang mga isda."
+   ]
+  },
+  {
+   "t": "Kahon ng Lapis",
+   "e": "🎨",
+   "s": [
+    "Sina Faye at Miro ay nasa silid-sining matapos ang klase.",
+    "Una, nagtipon sila ng pahayagan, pandikit, at lumang karton.",
+    "Pagkatapos, pinilipit nila ang papel upang gawing matibay na hawakan.",
+    "Pagkaraan, tinakpan nila ang karton at nilagyan ng makukulay na hugis.",
+    "Sa dulo, nabuo ang palamuting kahon para sa mga lapis."
+   ]
+  },
+  {
+   "t": "Mula Palay Hanggang Kanin",
+   "e": "🌾",
+   "s": [
+    "Si Luntian ay nasa palayan kasama ang kanyang tiyo isang umaga.",
+    "Una, ipinaliwanag ng tiyo na ang palay ay munang itinatanim.",
+    "Pagkatapos, lumalaki ito sa putikan na may sapat na tubig.",
+    "Pagkaraan, ginagapas ang hinog na uhay bago gawing bigas.",
+    "Sa huli, mas naunawaan niya kung saan nanggagaling ang kanin."
+   ]
+  }
+ ]
+}

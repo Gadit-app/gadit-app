@@ -10,13 +10,15 @@
  * The stories come from lib/play-content/story-order.ts; on paper, the
  * sentences mixed with a box for each number.
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Band } from "@/lib/grade-bands";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { SESSION_SIZE } from "@/lib/play-engine";
-import { mixedOrder, pickStories, type Story } from "@/lib/play-content/story-order";
-import { useSpeech } from "./GameSyllables";
+import { hasStoryBank, mixedOrder, pickStories, type Story } from "@/lib/play-content/story-order";
+import { ensureStoryOrder } from "@/lib/play-content/story-order-remote";
+import { useLangSpeech } from "./use-lang-speech";
+import STORY_LANGS from "./story-order-langs.json";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
@@ -48,12 +50,46 @@ const COPY: Record<string, Copy> = {
     dir: "ltr",
   },
 };
-export const storyOrderCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The writing direction of a language. */
+const dirOf = (lang: string): "rtl" | "ltr" => (lang === "he" || lang === "ar" || lang === "fa" ? "rtl" : "ltr");
+/** The other 39 interface languages (scripts/sort-story-build.mjs copy, 2026-12-24). A missing text stays English. */
+type CopyKey = "title" | "desc" | "ask" | "check" | "again" | "retry" | "done" | "hear" | "printAsk";
+const ROWS = STORY_LANGS as Record<string, Partial<Record<CopyKey, string>>>;
+const built: Record<string, Copy> = {};
+export const storyOrderCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  const en = COPY.en;
+  const pick = (k: CopyKey) => r[k] || en[k];
+  return (built[lang] ??= {
+    title: pick("title"), desc: pick("desc"), ask: pick("ask"), check: pick("check"), again: pick("again"),
+    retry: pick("retry"), done: pick("done"), hear: pick("hear"), printAsk: pick("printAsk"), dir: dirOf(lang),
+  });
+};
 
-export function GameStoryOrder({ band, onExit, lang, t }: { band: Band | null; onExit: () => void; lang: string; t: PlayT }) {
+type Props = { band: Band | null; onExit: () => void; lang: string; t: PlayT };
+
+/** The game, once the stories of the interface language are loaded (a link straight into the game included). */
+export function GameStoryOrder(props: Props) {
+  const { lang } = props;
+  const [ready, setReady] = useState(() => hasStoryBank(lang));
+  useEffect(() => {
+    if (hasStoryBank(lang)) return;
+    let alive = true;
+    void ensureStoryOrder(lang).then(() => { if (alive) setReady(true); });
+    return () => { alive = false; };
+  }, [lang]);
+  if (!ready && !hasStoryBank(lang)) return <div className="wb-play-stage" aria-busy="true" />;
+  return <StoryGame key={lang} {...props} />;
+}
+
+function StoryGame({ band, onExit, lang, t }: Props) {
   const c = storyOrderCopy(lang);
+  // The stories' language: the interface language once its stories are loaded (story-order-remote.ts), else Hebrew.
+  const cl = hasStoryBank(lang) ? lang : "he";
   const [seed, setSeed] = useState(0);
-  const stories = useMemo(() => pickStories(band, SESSION_SIZE.storyorder), [seed, band]); // eslint-disable-line react-hooks/exhaustive-deps
+  const stories = useMemo(() => pickStories(band, SESSION_SIZE.storyorder, cl), [seed, band, cl]); // eslint-disable-line react-hooks/exhaustive-deps
   const mixes = useMemo(() => stories.map((s) => mixedOrder(s.s.length)), [stories]);
   const [idx, setIdx] = useState(0);
   const [score, setScore] = useState(0);
@@ -79,6 +115,7 @@ export function GameStoryOrder({ band, onExit, lang, t }: { band: Band | null; o
         story={stories[idx]}
         mix={mixes[idx]}
         c={c}
+        cl={cl}
         onSolved={(first) => { if (first) setScore((s) => s + 1); }}
         onNext={() => setIdx((n) => n + 1)}
         last={idx + 1 >= stories.length}
@@ -91,9 +128,9 @@ export function GameStoryOrder({ band, onExit, lang, t }: { band: Band | null; o
             title={c.title}
             game="storyorder"
             lang={lang}
-            dir="rtl"
-            puzzle={<SoPrint stories={stories} mixes={mixes} ask={c.printAsk} answers={false} />}
-            answers={<SoPrint stories={stories} mixes={mixes} ask={c.printAsk} answers />}
+            dir={dirOf(cl)}
+            puzzle={<SoPrint stories={stories} mixes={mixes} ask={c.printAsk} answers={false} lang={cl} />}
+            answers={<SoPrint stories={stories} mixes={mixes} ask={c.printAsk} answers lang={cl} />}
           />
         </div>
       )}
@@ -101,11 +138,12 @@ export function GameStoryOrder({ band, onExit, lang, t }: { band: Band | null; o
   );
 }
 
-function StoryBoard({ story, mix, c, onSolved, onNext, last, t }: {
-  story: Story; mix: number[]; c: Copy; onSolved: (first: boolean) => void; onNext: () => void; last: boolean; t: PlayT;
+function StoryBoard({ story, mix, c, cl, onSolved, onNext, last, t }: {
+  story: Story; mix: number[]; c: Copy; cl: string; onSolved: (first: boolean) => void; onNext: () => void; last: boolean; t: PlayT;
 }) {
   const { nq } = useNiqqud();
-  const speech = useSpeech();
+  const speech = useLangSpeech(cl);
+  const dir = dirOf(cl);
   // The sentences tapped so far, in the order tapped (indexes into story.s); the ones locked in place after a check.
   const [placed, setPlaced] = useState<number[]>([]);
   const [locked, setLocked] = useState<Set<number>>(new Set());
@@ -143,9 +181,9 @@ function StoryBoard({ story, mix, c, onSolved, onNext, last, t }: {
   return (
     <>
       <div className="wb-play-question so-card">
-        <div className="so-title"><span aria-hidden="true">{story.e}</span> {nq(story.t)}</div>
+        <div className="so-title" dir={dir} lang={cl}><span aria-hidden="true">{story.e}</span> {nq(story.t)}</div>
         <div className="wb-play-question-eyebrow">{solved ? c.done : checks > 0 && placed.length < n ? (locked.size ? c.again : c.retry) : c.ask}</div>
-        <ol className="so-slots" dir="rtl" lang="he">
+        <ol className="so-slots" dir={dir} lang={cl}>
           {Array.from({ length: n }, (_, pos) => {
             const i = placed[pos];
             const has = i !== undefined;
@@ -161,7 +199,7 @@ function StoryBoard({ story, mix, c, onSolved, onNext, last, t }: {
         </ol>
       </div>
       {!solved && left.length > 0 && (
-        <div className="so-pool" dir="rtl" lang="he">
+        <div className="so-pool" dir={dir} lang={cl}>
           {left.map((i) => (
             <div key={i} className={`so-card-row${wrongFlash.has(i) ? " is-back" : ""}`}>
               <button type="button" className="so-pick" onClick={() => place(i)}>{nq(story.s[i])}</button>
@@ -181,12 +219,12 @@ function StoryBoard({ story, mix, c, onSolved, onNext, last, t }: {
 }
 
 /** The session's stories on paper: the sentences mixed, a box before each for its number; the answers page has them in order. */
-function SoPrint({ stories, mixes, ask, answers }: { stories: Story[]; mixes: number[][]; ask: string; answers: boolean }) {
+function SoPrint({ stories, mixes, ask, answers, lang }: { stories: Story[]; mixes: number[][]; ask: string; answers: boolean; lang: string }) {
   return (
     <>
       <p className="gp-sub">{ask}</p>
       {stories.map((st, k) => (
-        <section key={st.t} className="gp-story" dir="rtl" lang="he">
+        <section key={st.t} className="gp-story" dir={dirOf(lang)} lang={lang}>
           <h2>{st.t}</h2>
           <ul>
             {(answers ? st.s.map((_, i) => i) : mixes[k]).map((i) => (

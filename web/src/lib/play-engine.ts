@@ -425,14 +425,22 @@ export type QuizQuestion = {
  * eliminate wrong answers on script alone). Gadi 2026-06-29 on his
  * mixed-language notebook: word "דרך" showed one option in English.
  */
-type Script = "hebrew" | "arabic" | "cyrillic" | "devanagari" | "cjk" | "latin" | "unknown";
+type Script = "hebrew" | "arabic" | "cyrillic" | "devanagari" | "cjk" | "latin" | "greek" | "hangul" | "thai" | "bengali" | "ethiopic" | "unknown";
 
 function scriptOfChar(c: number): Script | null {
   if (c >= 0x0590 && c <= 0x05FF) return "hebrew";
   if ((c >= 0x0600 && c <= 0x06FF) || (c >= 0xFB50 && c <= 0xFDFF) || (c >= 0xFE70 && c <= 0xFEFF)) return "arabic";
-  if (c >= 0x0400 && c <= 0x04FF) return "cyrillic";
+  if (c >= 0x0400 && c <= 0x052F) return "cyrillic";
   if (c >= 0x0900 && c <= 0x097F) return "devanagari";
-  if ((c >= 0x3040 && c <= 0x309F) || (c >= 0x30A0 && c <= 0x30FF) || (c >= 0x4E00 && c <= 0x9FFF)) return "cjk";
+  if ((c >= 0x3040 && c <= 0x309F) || (c >= 0x30A0 && c <= 0x30FF) || (c >= 0x3400 && c <= 0x4DBF) || (c >= 0x4E00 && c <= 0x9FFF) || (c >= 0xF900 && c <= 0xFAFF)) return "cjk";
+  // The scripts of the other interface languages (2026-12-24: Greek and
+  // Japanese sentences were all dropped, so Build a sentence and Fill the
+  // blank had no round in Greek, Korean, Thai, Bengali or Amharic).
+  if ((c >= 0x0370 && c <= 0x03FF) || (c >= 0x1F00 && c <= 0x1FFF)) return "greek";
+  if ((c >= 0xAC00 && c <= 0xD7AF) || (c >= 0x1100 && c <= 0x11FF) || (c >= 0x3130 && c <= 0x318F)) return "hangul";
+  if (c >= 0x0E00 && c <= 0x0E7F) return "thai";
+  if (c >= 0x0980 && c <= 0x09FF) return "bengali";
+  if (c >= 0x1200 && c <= 0x139F) return "ethiopic";
   // Latin: basic Latin letters + Latin Supplement + Extended A/B
   // (covers phonetic marks, IPA symbols, historical Latin-derived
   // scripts). 0x0250–0x02AF was missing in v1 and let words with
@@ -471,10 +479,10 @@ const LANG_FIELD_CODE: Record<string, string> = {
   greek: "el", yiddish: "yi", zulu: "zu", tswana: "tn", afrikaans: "af", swahili: "sw", indonesian: "id",
   vietnamese: "vi", filipino: "fil", danish: "da", hungarian: "hu", xhosa: "xh", isixhosa: "xh", sepedi: "nso", "northern sotho": "nso", setswana: "tn", sesotho: "st", "southern sotho": "st", tsonga: "ts", xitsonga: "ts", swati: "ss", siswati: "ss", venda: "ve", tshivenda: "ve", ndebele: "nr", isindebele: "nr", amharic: "am", thai: "th", bengali: "bn",
 };
-const SCRIPT_DEFAULT: Partial<Record<Script, string>> = { hebrew: "he", arabic: "ar", cyrillic: "ru", devanagari: "hi", cjk: "ja", latin: "en" };
+const SCRIPT_DEFAULT: Partial<Record<Script, string>> = { hebrew: "he", arabic: "ar", cyrillic: "ru", devanagari: "hi", cjk: "ja", latin: "en", greek: "el", hangul: "ko", thai: "th", bengali: "bn", ethiopic: "am" };
 const SCRIPT_OF_CODE: Record<string, Script> = {
-  he: "hebrew", yi: "hebrew", ar: "arabic", fa: "arabic", ru: "cyrillic", uk: "cyrillic", hi: "devanagari", ja: "cjk", zh: "cjk", ko: "cjk",
-  "zh-CN": "cjk", "zh-TW": "cjk",
+  he: "hebrew", yi: "hebrew", ar: "arabic", fa: "arabic", ru: "cyrillic", uk: "cyrillic", hi: "devanagari", ja: "cjk", zh: "cjk", ko: "hangul",
+  "zh-CN": "cjk", "zh-TW": "cjk", el: "greek", th: "thai", bn: "bengali", am: "ethiopic",
 };
 export function wordLangOf(p: PlayWord): string {
   const field = (p.language || "").trim();
@@ -632,7 +640,12 @@ function wordRegex(word: string, forms?: string[]): RegExp {
   const lead = pre.length ? `(${pre.map(esc).join("|")})?` : "()";
   // Unicode-aware word-boundaries don't exist universally; we wrap in
   // optional non-letter chars instead. \p{L} covers Hebrew, Arabic, Cyrillic.
-  return new RegExp(`(?<![\\p{L}\\p{N}])${lead}${esc(word)}(?![\\p{L}\\p{N}])`, "iu");
+  // Japanese, Chinese and Thai write no spaces, so a word sits between other
+  // letters; a Korean word takes its particle right after it (고양이가).
+  const sc = scriptOf(word);
+  const before = sc === "cjk" || sc === "thai" ? "" : "(?<![\\p{L}\\p{N}])";
+  const after = sc === "cjk" || sc === "thai" || sc === "hangul" ? "" : "(?![\\p{L}\\p{N}])";
+  return new RegExp(`${before}${lead}${esc(word)}${after}`, "iu");
 }
 
 /**
@@ -787,7 +800,7 @@ export function buildAnagramRounds(
   // Fallback relaxes the length rule but never the single-token rule.
   const targets = sample(usable.length >= count ? usable : singleToken, count);
   return targets.map((target): AnagramRound => {
-    let letters = splitLetters(target.word);
+    const letters = splitLetters(target.word);
     // Shuffle until different from the original (so easy 3-letter words
     // aren't accidentally solved by the scramble itself).
     let attempts = 0;

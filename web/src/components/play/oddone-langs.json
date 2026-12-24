@@ -1,0 +1,782 @@
+{
+ "af": {
+  "title": "Pas nie in nie",
+  "desc": "Vier prente, en een pas nie in nie. Vind dit, noem dan die groep",
+  "ask": "Watter een pas nie in nie?",
+  "askGroup": "Wat noem ons die ander drie?",
+  "right": "Die ander is {group}. {odd} is nie in die groep nie",
+  "groups": {
+   "animals": "Diere",
+   "food": "Kos",
+   "clothes": "Klere",
+   "transport": "Voertuie",
+   "body": "Lyfdele",
+   "family": "Familielede",
+   "colors": "Kleure",
+   "jobs": "Beroepe",
+   "home": "Dinge in die huis",
+   "weather": "Weer en seisoene",
+   "nature": "Natuur"
+  }
+ },
+ "am": {
+  "title": "የተለየውን ፈልግ",
+  "desc": "አራት ስዕሎች አሉ, አንዱ ከሌሎቹ ጋር አይስማማም። ፈልግ, ከዚያም ቡድኑን ሰይም",
+  "ask": "የትኛው ከሌሎቹ ጋር አይስማማም?",
+  "askGroup": "ሌሎቹን ሶስቱን ምን እንላቸዋለን?",
+  "right": "ሌሎቹ: {group}። {odd} በዚህ ቡድን ውስጥ አይገባም",
+  "groups": {
+   "animals": "እንስሳት",
+   "food": "ምግቦች",
+   "clothes": "ልብሶች",
+   "transport": "መጓጓዣዎች",
+   "body": "የሰውነት ክፍሎች",
+   "family": "የቤተሰብ አባላት",
+   "colors": "ቀለሞች",
+   "jobs": "ሙያዎች",
+   "home": "የቤት ዕቃዎች",
+   "weather": "የአየር ሁኔታና ወቅቶች",
+   "nature": "ተፈጥሮ"
+  }
+ },
+ "ar": {
+  "title": "ما المختلف؟",
+  "desc": "أربع صور، وواحدة لا تنتمي. اعثروا عليها، ثم سمّوا المجموعة",
+  "ask": "أي صورة لا تنتمي؟",
+  "askGroup": "ماذا نسمي الصور الثلاث الأخرى؟",
+  "right": "الباقي: {group}. {odd} ليس من هذه المجموعة",
+  "groups": {
+   "animals": "حيوانات",
+   "food": "طعام",
+   "clothes": "ملابس",
+   "transport": "وسائل النقل",
+   "body": "أجزاء الجسم",
+   "family": "أفراد العائلة",
+   "colors": "ألوان",
+   "jobs": "مهن",
+   "home": "أشياء في البيت",
+   "weather": "الطقس والفصول",
+   "nature": "الطبيعة"
+  }
+ },
+ "bn": {
+  "title": "বেমানানটা খুঁজো",
+  "desc": "চারটি ছবি, একটি আলাদা। সেটি খুঁজে বের করো, তারপর বাকি তিনটির দল বলো",
+  "ask": "কোনটা বেমানান?",
+  "askGroup": "বাকি তিনটাকে কী বলি?",
+  "right": "বাকি তিনটি: {group}. {odd}, এই দলে নেই",
+  "groups": {
+   "animals": "প্রাণী",
+   "food": "খাবার",
+   "clothes": "জামাকাপড়",
+   "transport": "যানবাহন",
+   "body": "শরীরের অঙ্গ",
+   "family": "পরিবারের লোক",
+   "colors": "রং",
+   "jobs": "পেশা",
+   "home": "বাড়ির জিনিস",
+   "weather": "আবহাওয়া আর ঋতু",
+   "nature": "প্রকৃতি"
+  }
+ },
+ "cs": {
+  "title": "Co sem nepatří?",
+  "desc": "Čtyři obrázky, jeden sem nepatří. Najdi ho a pak pojmenuj skupinu",
+  "ask": "Který sem nepatří?",
+  "askGroup": "Jak se jmenují ty ostatní?",
+  "right": "Ostatní jsou {group}. {odd} do skupiny nepatří",
+  "groups": {
+   "animals": "zvířata",
+   "food": "jídlo",
+   "clothes": "oblečení",
+   "transport": "vozidla",
+   "body": "části těla",
+   "family": "členové rodiny",
+   "colors": "barvy",
+   "jobs": "povolání",
+   "home": "věci doma",
+   "weather": "počasí a roční období",
+   "nature": "příroda"
+  }
+ },
+ "da": {
+  "title": "Find den, der ikke passer ind",
+  "desc": "Fire billeder, og ét passer ikke ind. Find det, og sig så gruppen",
+  "ask": "Hvilket passer ikke ind?",
+  "askGroup": "Hvad kalder vi de tre andre?",
+  "right": "Gruppen hedder {group}. {odd} passer ikke ind",
+  "groups": {
+   "animals": "dyr",
+   "food": "mad",
+   "clothes": "tøj",
+   "transport": "køretøjer",
+   "body": "kropsdele",
+   "family": "familiemedlemmer",
+   "colors": "farver",
+   "jobs": "job",
+   "home": "ting derhjemme",
+   "weather": "vejr og årstider",
+   "nature": "natur"
+  }
+ },
+ "de": {
+  "title": "Was passt nicht?",
+  "desc": "Vier Bilder, eins passt nicht dazu. Finde es und nenne dann die Gruppe",
+  "ask": "Welches passt nicht dazu?",
+  "askGroup": "Wie heißen die anderen drei?",
+  "right": "Die anderen sind: {group}. {odd} gehört nicht dazu",
+  "groups": {
+   "animals": "Tiere",
+   "food": "Essen",
+   "clothes": "Kleidung",
+   "transport": "Fahrzeuge",
+   "body": "Körperteile",
+   "family": "Familie",
+   "colors": "Farben",
+   "jobs": "Berufe",
+   "home": "Dinge zu Hause",
+   "weather": "Wetter und Jahreszeiten",
+   "nature": "Natur"
+  }
+ },
+ "el": {
+  "title": "Ποιο δεν ταιριάζει;",
+  "desc": "Τέσσερις εικόνες και μία δεν ταιριάζει. Βρείτε την και πείτε την ομάδα",
+  "ask": "Ποιο δεν ταιριάζει;",
+  "askGroup": "Πώς λέμε τις άλλες τρεις;",
+  "right": "Οι άλλες είναι: {group}. {odd} δεν είναι σε αυτή την ομάδα",
+  "groups": {
+   "animals": "Ζώα",
+   "food": "Φαγητά",
+   "clothes": "Ρούχα",
+   "transport": "Οχήματα",
+   "body": "Μέρη του σώματος",
+   "family": "Μέλη της οικογένειας",
+   "colors": "Χρώματα",
+   "jobs": "Επαγγέλματα",
+   "home": "Πράγματα του σπιτιού",
+   "weather": "Καιρός και εποχές",
+   "nature": "Φύση"
+  }
+ },
+ "es": {
+  "title": "El intruso",
+  "desc": "Cuatro dibujos y uno no encaja. Encuéntralo y luego di el grupo",
+  "ask": "¿Cuál no va con los demás?",
+  "askGroup": "¿Cómo se llaman los otros tres?",
+  "right": "Los demás son {group}. {odd} no va en ese grupo",
+  "groups": {
+   "animals": "Animales",
+   "food": "Comida",
+   "clothes": "Ropa",
+   "transport": "Vehículos",
+   "body": "Partes del cuerpo",
+   "family": "Familia",
+   "colors": "Colores",
+   "jobs": "Trabajos",
+   "home": "Cosas de casa",
+   "weather": "Tiempo y estaciones",
+   "nature": "Naturaleza"
+  }
+ },
+ "fa": {
+  "title": "یکی فرق دارد",
+  "desc": "چهار تصویر می‌بینید، یکی به بقیه نمی‌خورد. پیدایش کنید، بعد اسم گروه را بگویید",
+  "ask": "کدام‌یک فرق دارد؟",
+  "askGroup": "سه‌تای دیگر را چه می‌گوییم؟",
+  "right": "بقیه: {group}. {odd} در این گروه نیست",
+  "groups": {
+   "animals": "حیوان‌ها",
+   "food": "خوراکی‌ها",
+   "clothes": "لباس‌ها",
+   "transport": "وسیله‌های نقلیه",
+   "body": "بخش‌های بدن",
+   "family": "اعضای خانواده",
+   "colors": "رنگ‌ها",
+   "jobs": "شغل‌ها",
+   "home": "چیزهای خانه",
+   "weather": "هوا و فصل‌ها",
+   "nature": "طبیعت"
+  }
+ },
+ "fil": {
+  "title": "Alin ang naiiba?",
+  "desc": "Apat na larawan, may isang hindi kasali. Hanapin ito, tapos sabihin ang grupo",
+  "ask": "Alin ang hindi kasali?",
+  "askGroup": "Ano ang tawag sa ibang tatlo?",
+  "right": "Ang iba ay: {group}. {odd} ay wala sa grupong ito",
+  "groups": {
+   "animals": "mga hayop",
+   "food": "pagkain",
+   "clothes": "mga damit",
+   "transport": "mga sasakyan",
+   "body": "mga bahagi ng katawan",
+   "family": "mga miyembro ng pamilya",
+   "colors": "mga kulay",
+   "jobs": "mga trabaho",
+   "home": "mga gamit sa bahay",
+   "weather": "panahon",
+   "nature": "kalikasan"
+  }
+ },
+ "fr": {
+  "title": "L'intrus",
+  "desc": "Parmi 4 images, une ne va pas avec les autres. Trouve-la, puis nomme le groupe",
+  "ask": "Quel est l'intrus ?",
+  "askGroup": "Comment s'appelle le groupe des trois autres ?",
+  "right": "Le groupe, c'est : {group}. {odd} n'en fait pas partie",
+  "groups": {
+   "animals": "animaux",
+   "food": "nourriture",
+   "clothes": "vêtements",
+   "transport": "véhicules",
+   "body": "parties du corps",
+   "family": "famille",
+   "colors": "couleurs",
+   "jobs": "métiers",
+   "home": "choses de la maison",
+   "weather": "temps et saisons",
+   "nature": "nature"
+  }
+ },
+ "hi": {
+  "title": "अलग कौन?",
+  "desc": "चार चित्र हैं, एक अलग है। उसे ढूँढ़ें, फिर बाकी का समूह बताइए",
+  "ask": "इनमें अलग कौन है?",
+  "askGroup": "बाकी तीनों किस समूह के हैं?",
+  "right": "बाकी: {group}. {odd} इस समूह में नहीं है",
+  "groups": {
+   "animals": "जानवर",
+   "food": "खाने की चीज़ें",
+   "clothes": "कपड़े",
+   "transport": "गाड़ियाँ",
+   "body": "शरीर के अंग",
+   "family": "परिवार के लोग",
+   "colors": "रंग",
+   "jobs": "काम करने वाले लोग",
+   "home": "घर की चीज़ें",
+   "weather": "मौसम और ऋतुएँ",
+   "nature": "प्रकृति"
+  }
+ },
+ "hu": {
+  "title": "Kakukktojás",
+  "desc": "Négy kép közül egy nem illik a többiekhez. Találd meg, aztán mondd meg, mi köti össze a másik hármat",
+  "ask": "Melyik nem illik a többihez?",
+  "askGroup": "Hogy hívjuk a másik hármat?",
+  "right": "A többi: {group}. {odd} nem ebbe a csoportba tartozik",
+  "groups": {
+   "animals": "Állatok",
+   "food": "Ételek",
+   "clothes": "Ruhák",
+   "transport": "Járművek",
+   "body": "Testrészek",
+   "family": "Családtagok",
+   "colors": "Színek",
+   "jobs": "Foglalkozások",
+   "home": "Otthoni dolgok",
+   "weather": "Időjárás és évszakok",
+   "nature": "Természet"
+  }
+ },
+ "id": {
+  "title": "Yang beda",
+  "desc": "Ada empat gambar. Satu tidak masuk. Cari, lalu sebutkan kelompok tiga lainnya",
+  "ask": "Mana yang tidak masuk?",
+  "askGroup": "Tiga yang lain termasuk kelompok apa?",
+  "right": "Sisanya: {group}. {odd} tidak termasuk kelompok ini",
+  "groups": {
+   "animals": "Hewan",
+   "food": "Makanan",
+   "clothes": "Pakaian",
+   "transport": "Kendaraan",
+   "body": "Bagian tubuh",
+   "family": "Anggota keluarga",
+   "colors": "Warna",
+   "jobs": "Pekerjaan",
+   "home": "Benda di rumah",
+   "weather": "Cuaca dan musim",
+   "nature": "Alam"
+  }
+ },
+ "it": {
+  "title": "Trova l'intruso",
+  "desc": "Quattro immagini, una non c'entra. Trovala, poi dai un nome al gruppo",
+  "ask": "Quale non c'entra?",
+  "askGroup": "Come si chiamano le altre tre?",
+  "right": "Le altre sono: {group}. {odd} non fa parte del gruppo",
+  "groups": {
+   "animals": "animali",
+   "food": "cibo",
+   "clothes": "vestiti",
+   "transport": "mezzi di trasporto",
+   "body": "parti del corpo",
+   "family": "persone della famiglia",
+   "colors": "colori",
+   "jobs": "mestieri",
+   "home": "cose di casa",
+   "weather": "tempo e stagioni",
+   "nature": "natura"
+  }
+ },
+ "ja": {
+  "title": "なかまはずれ",
+  "desc": "4つのえからなかまはずれをさがして、のこりのなかまもこたえよう",
+  "ask": "どれがなかまはずれ？",
+  "askGroup": "のこりの3つはなんのなかま？",
+  "right": "のこりは{group}だよ。{odd}はそのなかまじゃないよ",
+  "groups": {
+   "animals": "動物",
+   "food": "食べもの",
+   "clothes": "服",
+   "transport": "のりもの",
+   "body": "体の部分",
+   "family": "家族",
+   "colors": "色",
+   "jobs": "仕事",
+   "home": "家にあるもの",
+   "weather": "天気と季節",
+   "nature": "自然"
+  }
+ },
+ "ko": {
+  "title": "다른 것 찾기",
+  "desc": "그림 네 개 중 하나만 달라요. 찾고, 나머지 셋의 이름도 말해 봐요",
+  "ask": "어느 것이 다를까요?",
+  "askGroup": "나머지 셋은 무엇일까요?",
+  "right": "나머지 셋은 {group}. {odd}, 여기에 안 들어가요",
+  "groups": {
+   "animals": "동물",
+   "food": "음식",
+   "clothes": "옷",
+   "transport": "탈것",
+   "body": "몸의 부분",
+   "family": "가족",
+   "colors": "색깔",
+   "jobs": "직업",
+   "home": "집안 물건",
+   "weather": "날씨와 계절",
+   "nature": "자연"
+  }
+ },
+ "nl": {
+  "title": "Welke hoort er niet bij?",
+  "desc": "Vier plaatjes, eentje hoort er niet bij. Zoek hem en noem de groep",
+  "ask": "Welke hoort er niet bij?",
+  "askGroup": "Hoe noem je de andere drie?",
+  "right": "De rest is: {group}. {odd} hoort niet bij de groep",
+  "groups": {
+   "animals": "dieren",
+   "food": "eten",
+   "clothes": "kleren",
+   "transport": "voertuigen",
+   "body": "lichaamsdelen",
+   "family": "familieleden",
+   "colors": "kleuren",
+   "jobs": "beroepen",
+   "home": "dingen in huis",
+   "weather": "weer en seizoenen",
+   "nature": "natuur"
+  }
+ },
+ "nr": {
+  "title": "Okungangeni",
+  "desc": "Iinthombe ezine, yinye ayingeni. Yifumane, bese utjho ibizo lebuthelelo",
+  "ask": "Ngiyiphi engangeni?",
+  "askGroup": "Abanye abathathu sibabiza sithini?",
+  "right": "Abanye: {group}. {odd} ayikho ebuthelelwenobu",
+  "groups": {
+   "animals": "Iinlwana",
+   "food": "Ukudla",
+   "clothes": "Iingubo",
+   "transport": "Iinthuthi",
+   "body": "Iingcenye zomzimba",
+   "family": "Amalunga womndeni",
+   "colors": "Imibala",
+   "jobs": "Imisebenzi",
+   "home": "Izinto zekhaya",
+   "weather": "Izulu neenkhathi zomnyaka",
+   "nature": "Indalo"
+  }
+ },
+ "nso": {
+  "title": "Se se sa swanego",
+  "desc": "Go na le diswantšho tše nne, se sengwe ga se swane. Se nyake, ke moka o bolele sehlopha",
+  "ask": "Ke sefe seo se sa swanego le tše dingwe?",
+  "askGroup": "Tše dingwe tše tharo re di bitša eng?",
+  "right": "Tše dingwe ke {group}. {odd} ga se ya sehlopha seo",
+  "groups": {
+   "animals": "Diphologolo",
+   "food": "Dijo",
+   "clothes": "Diaparo",
+   "transport": "Dinamelwa",
+   "body": "Dikarolo tša mmele",
+   "family": "Ba lapa",
+   "colors": "Mebala",
+   "jobs": "Mešomo",
+   "home": "Dilo tša ka gae",
+   "weather": "Leratadima le dihla",
+   "nature": "Tlhago"
+  }
+ },
+ "pl": {
+  "title": "Co tu nie pasuje?",
+  "desc": "Są cztery obrazki, ale jeden nie pasuje. Znajdźcie go i nazwijcie grupę",
+  "ask": "Który obrazek nie pasuje?",
+  "askGroup": "Jak nazywają się pozostałe trzy?",
+  "right": "Pozostałe to: {group}. {odd} nie pasuje do tej grupy",
+  "groups": {
+   "animals": "zwierzęta",
+   "food": "jedzenie",
+   "clothes": "ubrania",
+   "transport": "pojazdy",
+   "body": "części ciała",
+   "family": "członkowie rodziny",
+   "colors": "kolory",
+   "jobs": "zawody",
+   "home": "rzeczy w domu",
+   "weather": "pogoda i pory roku",
+   "nature": "przyroda"
+  }
+ },
+ "pt": {
+  "title": "Qual é o intruso?",
+  "desc": "Quatro imagens, e uma não combina. Encontre e depois diga o grupo",
+  "ask": "Qual não combina?",
+  "askGroup": "Como chamamos as outras três?",
+  "right": "Grupo: {group}. {odd} não faz parte",
+  "groups": {
+   "animals": "Animais",
+   "food": "Comidas",
+   "clothes": "Roupas",
+   "transport": "Veículos",
+   "body": "Partes do corpo",
+   "family": "Pessoas da família",
+   "colors": "Cores",
+   "jobs": "Profissões",
+   "home": "Coisas de casa",
+   "weather": "Tempo e estações",
+   "nature": "Natureza"
+  }
+ },
+ "ru": {
+  "title": "Найдите лишнее",
+  "desc": "Четыре картинки, одна лишняя. Найдите её и назовите группу остальных",
+  "ask": "Какая картинка лишняя?",
+  "askGroup": "Как назвать остальные три?",
+  "right": "Остальные, это {group}. А {odd} сюда не подходит",
+  "groups": {
+   "animals": "Животные",
+   "food": "Еда",
+   "clothes": "Одежда",
+   "transport": "Транспорт",
+   "body": "Части тела",
+   "family": "Члены семьи",
+   "colors": "Цвета",
+   "jobs": "Профессии",
+   "home": "Вещи дома",
+   "weather": "Погода и времена года",
+   "nature": "Природа"
+  }
+ },
+ "sk": {
+  "title": "Čo sem nepatrí?",
+  "desc": "Štyri obrázky, jeden sem nepatrí. Nájdi ho a potom povedz skupinu",
+  "ask": "Čo sem nepatrí?",
+  "askGroup": "Ako voláme tie ostatné tri?",
+  "right": "Ostatné sú: {group}. {odd} do tejto skupiny nepatrí",
+  "groups": {
+   "animals": "zvieratá",
+   "food": "jedlo",
+   "clothes": "oblečenie",
+   "transport": "dopravné prostriedky",
+   "body": "časti tela",
+   "family": "členovia rodiny",
+   "colors": "farby",
+   "jobs": "povolania",
+   "home": "veci doma",
+   "weather": "počasie a ročné obdobia",
+   "nature": "príroda"
+  }
+ },
+ "ss": {
+  "title": "Yiphi leyehlukile?",
+  "desc": "Titfombe letine, sinye asihambisani. Sitfole, bese usho licembu lalabanye",
+  "ask": "Nguyiphi lengahambisani?",
+  "askGroup": "Labanye labatsatfu sibabita ngekutsini?",
+  "right": "Labanye ngu {group}. {odd} wehlukile",
+  "groups": {
+   "animals": "Tilwane",
+   "food": "Kudla",
+   "clothes": "Timphahla",
+   "transport": "Titfutsi",
+   "body": "Tincenye temtimba",
+   "family": "Emalunga emndeni",
+   "colors": "Imibala",
+   "jobs": "Imisebenti",
+   "home": "Tintfo tasendlini",
+   "weather": "Simo selitulu netikhatsi temnyaka",
+   "nature": "Imvelo"
+  }
+ },
+ "st": {
+  "title": "Se sa tshwaneng",
+  "desc": "Ho na le ditshwantsho tse nne, se seng ha se tshwanela moo. Se fumane, ebe o bolela sehlopha",
+  "ask": "Ke sefe se sa tshwaneng?",
+  "askGroup": "Tse ding tse tharo re di bitsa eng?",
+  "right": "Tse ding ke {group}. Setshwantsho sa {odd} ha se sehlopheng sena",
+  "groups": {
+   "animals": "Diphologolo",
+   "food": "Dijo",
+   "clothes": "Diaparo",
+   "transport": "Dipalangwang",
+   "body": "Dikarolo tsa mmele",
+   "family": "Batho ba lelapa",
+   "colors": "Mebala",
+   "jobs": "Mesebetsi",
+   "home": "Dintho tsa lapeng",
+   "weather": "Boemo ba lehodimo le dinako tsa selemo",
+   "nature": "Tlhaho"
+  }
+ },
+ "sw": {
+  "title": "Kipi si cha kundi?",
+  "desc": "Picha nne, moja si ya kundi. Itafute, kisha taja kundi",
+  "ask": "Kipi si cha kundi?",
+  "askGroup": "Hivi vitatu vingine ni kundi gani?",
+  "right": "Vilivyobaki ni {group}. {odd} si kwenye kundi hili",
+  "groups": {
+   "animals": "Wanyama",
+   "food": "Vyakula",
+   "clothes": "Nguo",
+   "transport": "Vyombo vya usafiri",
+   "body": "Sehemu za mwili",
+   "family": "Wanafamilia",
+   "colors": "Rangi",
+   "jobs": "Kazi",
+   "home": "Vitu vya nyumbani",
+   "weather": "Hali ya hewa na misimu",
+   "nature": "Asili"
+  }
+ },
+ "th": {
+  "title": "ภาพที่ไม่เข้าพวก",
+  "desc": "มี 4 รูป รูปหนึ่งไม่เข้าพวก หาให้เจอ แล้วบอกว่าที่เหลือเป็นกลุ่มอะไร",
+  "ask": "รูปไหนไม่เข้าพวก?",
+  "askGroup": "อีก 3 รูปเรียกว่าอะไร?",
+  "right": "ที่เหลือเป็น {group}, {odd} ไม่อยู่ในกลุ่มนี้",
+  "groups": {
+   "animals": "สัตว์",
+   "food": "อาหาร",
+   "clothes": "เสื้อผ้า",
+   "transport": "ยานพาหนะ",
+   "body": "ส่วนต่างๆ ของร่างกาย",
+   "family": "คนในครอบครัว",
+   "colors": "สี",
+   "jobs": "อาชีพ",
+   "home": "ของใช้ในบ้าน",
+   "weather": "อากาศและฤดูกาล",
+   "nature": "ธรรมชาติ"
+  }
+ },
+ "tn": {
+  "title": "E e sa tshwaneng",
+  "desc": "Go na le ditshwantsho di le nne, mme sengwe ga se tsene mo setlhopheng. Se batle, o bo o bolele setlhopha",
+  "ask": "Ke sefe se se sa tshwaneng?",
+  "askGroup": "Tse dingwe tse tharo re di bitsa eng?",
+  "right": "Tse dingwe ke: {group}. {odd} ga e mo setlhopheng",
+  "groups": {
+   "animals": "Diphologolo",
+   "food": "Dijo",
+   "clothes": "Diaparo",
+   "transport": "Dipalangwa",
+   "body": "Dikarolo tsa mmele",
+   "family": "Ba lelapa",
+   "colors": "Mebala",
+   "jobs": "Ditiro",
+   "home": "Dilo tsa mo gae",
+   "weather": "Loapi le dipaka",
+   "nature": "Tlholego"
+  }
+ },
+ "tr": {
+  "title": "Farklı olanı bul",
+  "desc": "Dört resimden biri gruba uymaz. Onu bul, sonra grubun adını söyle",
+  "ask": "Hangisi gruba uymaz?",
+  "askGroup": "Diğer üçüne ne deriz?",
+  "right": "Diğerleri: {group}. {odd} bu grupta değil",
+  "groups": {
+   "animals": "Hayvanlar",
+   "food": "Yiyecekler",
+   "clothes": "Kıyafetler",
+   "transport": "Araçlar",
+   "body": "Vücut bölümleri",
+   "family": "Aile üyeleri",
+   "colors": "Renkler",
+   "jobs": "Meslekler",
+   "home": "Evdeki şeyler",
+   "weather": "Hava durumu ve mevsimler",
+   "nature": "Doğa"
+  }
+ },
+ "ts": {
+  "title": "Lexi hambaneke",
+  "desc": "Ku ni swifaniso swa mune, xin'we a xi fani ni swin'wana. Xi kume, kutani u vula ntlawa wa swin'wana",
+  "ask": "Hi xihi lexi nga riki xa ntlawa?",
+  "askGroup": "Swin'wana swinharhu hi swi vitana yini?",
+  "right": "Leswi seleke i: {group}. Lexi hambaneke i {odd}",
+  "groups": {
+   "animals": "Swiharhi",
+   "food": "Swakudya",
+   "clothes": "Swiambalo",
+   "transport": "Swifambo",
+   "body": "Swirho swa miri",
+   "family": "Swirho swa ndyangu",
+   "colors": "Mihlovo",
+   "jobs": "Mintirho",
+   "home": "Swilo swa le kaya",
+   "weather": "Maxelo ni tinguva",
+   "nature": "Ntumbuluko"
+  }
+ },
+ "uk": {
+  "title": "Що зайве?",
+  "desc": "Чотири картинки, одна зайва. Знайдіть її, а потім назвіть групу",
+  "ask": "Що тут зайве?",
+  "askGroup": "Як назвати інші три?",
+  "right": "Інші три, це {group}. {odd} не з цієї групи",
+  "groups": {
+   "animals": "Тварини",
+   "food": "Їжа",
+   "clothes": "Одяг",
+   "transport": "Транспорт",
+   "body": "Частини тіла",
+   "family": "Члени родини",
+   "colors": "Кольори",
+   "jobs": "Професії",
+   "home": "Речі вдома",
+   "weather": "Погода і пори року",
+   "nature": "Природа"
+  }
+ },
+ "ve": {
+  "title": "Tsho fhambanaho",
+  "desc": "Hu na zwifanyiso zwina, tshithihi a tshi weli kha zwiṅwe. Tshi waneni, ni kone u amba tshigwada",
+  "ask": "Ndi tshifhio tshi sa weliho?",
+  "askGroup": "Ri vhidza mini zwiṅwe zwiraru?",
+  "right": "Zwiṅwe ndi: {group}. {odd} a si kha tshigwada itsho",
+  "groups": {
+   "animals": "Zwifuka",
+   "food": "Zwiḽiwa",
+   "clothes": "Zwiambaro",
+   "transport": "Zwithu zwa u tshimbila",
+   "body": "Zwipiḓa zwa muvhili",
+   "family": "Miraḓo ya muṱa",
+   "colors": "Mivhala",
+   "jobs": "Mishumo",
+   "home": "Zwithu zwa hayani",
+   "weather": "Mutsho na zwifhinga zwa ṅwaha",
+   "nature": "Mupo"
+  }
+ },
+ "vi": {
+  "title": "Tìm hình khác nhóm",
+  "desc": "Có 4 hình, 1 hình không cùng nhóm. Tìm ra, rồi gọi tên nhóm",
+  "ask": "Hình nào không cùng nhóm?",
+  "askGroup": "Ba hình kia gọi là gì?",
+  "right": "Các hình còn lại là: {group}. {odd} không thuộc nhóm này",
+  "groups": {
+   "animals": "Con vật",
+   "food": "Đồ ăn",
+   "clothes": "Quần áo",
+   "transport": "Phương tiện",
+   "body": "Bộ phận cơ thể",
+   "family": "Người trong gia đình",
+   "colors": "Màu sắc",
+   "jobs": "Nghề nghiệp",
+   "home": "Đồ dùng trong nhà",
+   "weather": "Thời tiết và mùa",
+   "nature": "Thiên nhiên"
+  }
+ },
+ "xh": {
+  "title": "Ongangeniyo",
+  "desc": "Imifanekiso emine, omnye akangeni. Mfumane, uze uxele iqela",
+  "ask": "Nguwuphi ongangeni?",
+  "askGroup": "Abanye abathathu babizwa ntoni?",
+  "right": "Abanye: {group}. {odd} ayikho kweli qela",
+  "groups": {
+   "animals": "Izilwanyana",
+   "food": "Ukutya",
+   "clothes": "Iimpahla",
+   "transport": "Izithuthi",
+   "body": "Amalungu omzimba",
+   "family": "Amalungu osapho",
+   "colors": "Imibala",
+   "jobs": "Imisebenzi",
+   "home": "Izinto zasekhaya",
+   "weather": "Imozulu namaxesha onyaka",
+   "nature": "Indalo"
+  }
+ },
+ "zh-CN": {
+  "title": "找不同类",
+  "desc": "四张图片里有一张不属于这一组。找出来，再说说另外三张是哪一类",
+  "ask": "哪一个不属于这一组？",
+  "askGroup": "另外三个可以叫做什么？",
+  "right": "其他三个是 {group}。{odd} 不属于这一组",
+  "groups": {
+   "animals": "动物",
+   "food": "食物",
+   "clothes": "衣服",
+   "transport": "交通工具",
+   "body": "身体部位",
+   "family": "家庭成员",
+   "colors": "颜色",
+   "jobs": "职业",
+   "home": "家里的东西",
+   "weather": "天气和季节",
+   "nature": "大自然"
+  }
+ },
+ "zh-TW": {
+  "title": "找出不一樣",
+  "desc": "四張圖片裡，有一張不屬於這一組。找出來，再說說另外三張是哪一類",
+  "ask": "哪一個不屬於這一組？",
+  "askGroup": "另外三個可以叫做什麼？",
+  "right": "其他的是：{group}。{odd} 不屬於這一組",
+  "groups": {
+   "animals": "動物",
+   "food": "食物",
+   "clothes": "衣服",
+   "transport": "交通工具",
+   "body": "身體部位",
+   "family": "家人",
+   "colors": "顏色",
+   "jobs": "職業",
+   "home": "家裡的東西",
+   "weather": "天氣和季節",
+   "nature": "大自然"
+  }
+ },
+ "zu": {
+  "title": "Thola ohlukile",
+  "desc": "Kunezithombe ezine, esisodwa asingeni. Sithole, bese usho iqembu",
+  "ask": "Yisiphi esingangeni?",
+  "askGroup": "Amanye amathathu abizwa ngani?",
+  "right": "Amanye: {group}. {odd} akangeni kuleli qembu",
+  "groups": {
+   "animals": "Izilwane",
+   "food": "Ukudla",
+   "clothes": "Izingubo",
+   "transport": "Izithuthi",
+   "body": "Izingxenye zomzimba",
+   "family": "Amalungu omndeni",
+   "colors": "Imibala",
+   "jobs": "Imisebenzi",
+   "home": "Izinto zasekhaya",
+   "weather": "Isimo sezulu nezinkathi",
+   "nature": "Imvelo"
+  }
+ }
+}

@@ -11,10 +11,13 @@
 import { useEffect, useMemo, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { sfx } from "@/lib/game-sfx";
+import { dirForLang } from "@/lib/play-engine";
 import { oddRounds } from "@/lib/play-content/oddone";
+import { ensureSounds, hasOddOne } from "@/lib/play-content/sounds-remote";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
+import ODDONE_LANGS from "./oddone-langs.json";
 
 const ROUNDS = 6;
 type Copy = { title: string; desc: string; ask: string; askGroup: string; right: (odd: string, group: string) => string };
@@ -34,15 +37,38 @@ const COPY: Record<string, Copy> = {
     right: (odd, group) => `The rest: ${group}. ${odd} is not in the group`,
   },
 };
-export const oddOneCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/sound-games-copy.mjs, 2026-12-24): {odd} and {group} are filled in; `groups` names the groups. */
+type CopyRow = Record<"title" | "desc" | "ask" | "askGroup" | "right", string> & { groups: Record<string, string> };
+const ROWS = ODDONE_LANGS as Record<string, CopyRow>;
+const built: Record<string, Copy & { groups?: Record<string, string> }> = {};
+export const oddOneCopy = (lang: string): Copy & { groups?: Record<string, string> } => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= { ...r, right: (odd, group) => r.right.replace(/\{(odd|group)\}/g, (_m, k: string) => (k === "odd" ? odd : group)) });
+};
 
+/** The bank of a language beyond Hebrew loads as a file first (the card waits for it; this covers a direct link). */
 export function GameOddOne({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
+  const [ready, setReady] = useState(() => hasOddOne(lang));
+  useEffect(() => {
+    if (ready) return;
+    let alive = true;
+    void ensureSounds(lang).then((ok) => { if (!alive) return; if (ok && hasOddOne(lang)) setReady(true); else onExit(); });
+    return () => { alive = false; };
+  }, [lang, ready, onExit]);
+  if (!ready) return <div className="wb-play-stage"><PlayHeader title={oddOneCopy(lang).title} progress="" onExit={onExit} t={t} /></div>;
+  return <OddRounds onExit={onExit} lang={lang} t={t} />;
+}
+
+function OddRounds({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = oddOneCopy(lang);
+  const dir = dirForLang(lang);
   const { user } = useAuth();
-  const speech = useSpeech();
+  const speech = useSpeech(lang);
   const say = speech.speak;
   const [seed, setSeed] = useState(0);
-  const rounds = useMemo(() => oddRounds(ROUNDS), [seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rounds = useMemo(() => oddRounds(ROUNDS, lang, c.groups), [seed, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [pics, setPics] = useState<Record<string, string>>({});
   const [idx, setIdx] = useState(0);
   const [step, setStep] = useState<1 | 2>(1);
@@ -124,13 +150,13 @@ export function GameOddOne({ onExit, lang, t }: { onExit: () => void; lang: stri
             <button key={p.w} type="button" className={cls} onClick={() => (step === 1 ? choose(p.w, p.nq) : void say(p.nq))}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {pic(p.en) ? <img src={pic(p.en)} alt="" width={140} height={140} /> : <span className="od-noimg">{p.nq}</span>}
-              <b lang="he">{p.nq}</b>
+              <b lang={lang}>{p.nq}</b>
             </button>
           );
         })}
       </div>
       {step === 2 && (
-        <div className="od-labels">
+        <div className="od-labels" dir={dir} lang={lang}>
           {r.labels.map((l) => (
             <button key={l} type="button" className={`od-label${solved && l === r.group ? " is-right" : ""}${tries.includes(l) ? " is-tried" : ""}`} onClick={() => choose(l, l)}>{l}</button>
           ))}
@@ -138,7 +164,7 @@ export function GameOddOne({ onExit, lang, t }: { onExit: () => void; lang: stri
       )}
       {solved && (
         <>
-          <div className="wb-play-explain" dir="rtl" lang="he">{c.right(r.odd, r.group)}</div>
+          <div className="wb-play-explain" dir={dir} lang={lang}>{c.right(r.odd, r.group)}</div>
           <button type="button" className="wb-play-next" onClick={next}>{idx + 1 >= rounds.length ? t.playFinish : t.playNext}</button>
         </>
       )}

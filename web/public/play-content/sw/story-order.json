@@ -1,0 +1,390 @@
+{
+ "g12": [
+  {
+   "t": "Viazi vya Asha",
+   "e": "🥔",
+   "s": [
+    "Asha alikuwa jikoni nyumbani.",
+    "Mama alimpa bakuli la viazi.",
+    "Kwanza Asha aliviosha na kuvikata.",
+    "Mwisho walipika chakula na kula."
+   ]
+  },
+  {
+   "t": "Herufi za Juma",
+   "e": "✏️",
+   "s": [
+    "Juma alikuwa darasani shuleni asubuhi.",
+    "Kwanza mwalimu aliandika herufi ubaoni.",
+    "Halafu Juma akaiga herufi kwenye daftari.",
+    "Mwisho alimwonyesha mwalimu kazi yake."
+   ]
+  },
+  {
+   "t": "Mchezo wa Kuruka",
+   "e": "👫",
+   "s": [
+    "Neema alikuwa uwanjani na Amina.",
+    "Kwanza walichora mchezo wa kuruka.",
+    "Baadaye Neema akaruka ndani ya mistari.",
+    "Mwisho Amina akapiga makofi kwa furaha."
+   ]
+  },
+  {
+   "t": "Paka wa Musa",
+   "e": "🐱",
+   "s": [
+    "Musa alikuwa sebuleni na paka.",
+    "Kwanza alimwekea paka maziwa kidogo.",
+    "Halafu paka akasugua miguu ya Musa.",
+    "Mwisho Musa akacheza naye kwenye mkeka."
+   ]
+  },
+  {
+   "t": "Kuku wa Bibi",
+   "e": "🐔",
+   "s": [
+    "Bibi alikuwa kwenye zizi la kuku.",
+    "Kwanza aliwapa maji kwenye bakuli.",
+    "Halafu aliwatupia punje za mahindi.",
+    "Mwisho kuku wakadonoa na kutulia."
+   ]
+  },
+  {
+   "t": "Upinde wa Mvua",
+   "e": "🌈",
+   "s": [
+    "Sara alikuwa mlangoni baada ya mvua.",
+    "Kwanza aliona jua likitokeza mawinguni.",
+    "Halafu upinde wa mvua ukaonekana mbali.",
+    "Mwisho Sara akawaita wote waone."
+   ]
+  },
+  {
+   "t": "Bustani ya Hassan",
+   "e": "🌿",
+   "s": [
+    "Hassan alikuwa bustanini nyuma ya nyumba.",
+    "Kwanza alifungua bomba la maji.",
+    "Baadaye alimwagilia mchicha na nyanya.",
+    "Mwisho majani yakang'aa kwa unyevunyevu."
+   ]
+  },
+  {
+   "t": "Maandazi ya Shangazi",
+   "e": "🥟",
+   "s": [
+    "Zawadi alikuwa jikoni na shangazi.",
+    "Kwanza walichanganya unga na maji.",
+    "Halafu shangazi akakaanga maandazi sufuriani.",
+    "Mwisho harufu tamu ikajaa ndani."
+   ]
+  },
+  {
+   "t": "Mbio za Baraka",
+   "e": "🏃",
+   "s": [
+    "Baraka alikuwa uwanjani wa shule.",
+    "Kwanza alifunga kamba za viatu.",
+    "Halafu mbio za mita fupi zikaanza.",
+    "Mwisho Baraka akamaliza mbio akitabasamu."
+   ]
+  },
+  {
+   "t": "Safari ya Basi",
+   "e": "🚌",
+   "s": [
+    "Rehema alikuwa stendi na baba.",
+    "Kwanza walipanda basi la kijiji.",
+    "Baadaye waliona mashamba dirishani njiani.",
+    "Mwisho walifika kwa shangazi salama."
+   ]
+  },
+  {
+   "t": "Magamba ya Ufukweni",
+   "e": "🐚",
+   "s": [
+    "Kassim alikuwa ufukweni na dada.",
+    "Kwanza walikusanya magamba madogo yenye rangi.",
+    "Halafu mawimbi yakaja na kurudi.",
+    "Mwisho Kassim akajenga mnara wa mchanga."
+   ]
+  },
+  {
+   "t": "Mvua ya Hamisi",
+   "e": "🌧️",
+   "s": [
+    "Hamisi alikuwa dirishani wakati wa upepo.",
+    "Kwanza mawingu meusi yakakusanyika angani.",
+    "Halafu mvua nyepesi ikaanza kunyesha.",
+    "Mwisho Hamisi akafurahia harufu ya udongo."
+   ]
+  },
+  {
+   "t": "Keki ya Amina",
+   "e": "🎂",
+   "s": [
+    "Amina alikuwa sebuleni siku ya kuzaliwa.",
+    "Kwanza mama aliweka keki mezani.",
+    "Halafu wageni wakaimba kwa furaha.",
+    "Mwisho Amina akashukuru na kugawa vipande."
+   ]
+  },
+  {
+   "t": "Kitabu cha Farida",
+   "e": "📚",
+   "s": [
+    "Farida alikuwa maktabani baada ya shule.",
+    "Kwanza alichagua kitabu cha wanyama.",
+    "Halafu alisoma kimya kwenye kiti.",
+    "Mwisho alikirudisha kabla ya kwenda."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Nguo za Mariam",
+   "e": "🧺",
+   "s": [
+    "Mariam alikuwa nyumbani kwenye ua wa nyuma.",
+    "Kwanza alikusanya nguo chafu ndani ya kikapu.",
+    "Halafu alimsaidia mama kuziosha kwa sabuni.",
+    "Baada ya hapo walizianika kwenye kamba ndefu.",
+    "Mwisho Mariam alifurahia nguo safi zikikauka."
+   ]
+  },
+  {
+   "t": "Mbegu Darasani",
+   "e": "🌱",
+   "s": [
+    "Omari alikuwa darasani wakati wa somo la sayansi.",
+    "Kwanza mwalimu alileta mbegu na vikombe vidogo.",
+    "Halafu Omari akaweka udongo ndani ya kikombe.",
+    "Baadaye alipanda mbegu na kuimwagilia maji.",
+    "Mwisho aliandika tarehe ili afuatilie ukuaji."
+   ]
+  },
+  {
+   "t": "Papa wa Karatasi",
+   "e": "🪁",
+   "s": [
+    "Tunu alikuwa uwanjani pamoja na rafiki yake Badi.",
+    "Kwanza walichagua vijiti vyepesi na karatasi.",
+    "Halafu walifunga uzi ili kutengeneza umbo.",
+    "Baada ya hapo upepo ukainua papa wao.",
+    "Mwisho wote wawili walikimbia wakicheka kwa furaha."
+   ]
+  },
+  {
+   "t": "Mpira wa Toto",
+   "e": "🐶",
+   "s": [
+    "Kito alikuwa sebuleni pamoja na mbwa wake Toto.",
+    "Kwanza alimfungulia ukanda wake wa shingoni.",
+    "Halafu Toto akakimbia hadi mlango wa nje.",
+    "Baada ya hapo Kito akamtupia mpira mdogo.",
+    "Mwisho waliketi pamoja na kupumzika kivulini."
+   ]
+  },
+  {
+   "t": "Maziwa ya Asubuhi",
+   "e": "🐄",
+   "s": [
+    "Saidi alikuwa zizini mwa ng'ombe pamoja na babu.",
+    "Kwanza walimletea ng'ombe majani mabichi ya kula.",
+    "Halafu babu akaweka ndoo safi pembeni.",
+    "Baada ya hapo alimkamua taratibu ndani ya ndoo.",
+    "Mwisho Saidi akapeleka maziwa jikoni kwa bibi."
+   ]
+  },
+  {
+   "t": "Kipepeo wa Njano",
+   "e": "🦋",
+   "s": [
+    "Pendo alikuwa mtoni karibu na miti mirefu.",
+    "Kwanza alisikia ndege wakiimba juu ya matawi.",
+    "Halafu kipepeo wa njano akatua kwenye ua.",
+    "Baada ya hapo Pendo akauchora kwenye daftari.",
+    "Mwisho aliondoka na wazo la picha nzuri."
+   ]
+  },
+  {
+   "t": "Wali wa Nazi",
+   "e": "🍚",
+   "s": [
+    "Nuru alikuwa jikoni pamoja na shangazi yake mapema.",
+    "Kwanza waliosha mchele kwenye bakuli kubwa.",
+    "Halafu wakaweka tui na chumvi kidogo.",
+    "Baada ya hapo sufuria ikafunikwa juu ya moto.",
+    "Mwisho waliila wali wa nazi pamoja."
+   ]
+  },
+  {
+   "t": "Mazoezi ya Mpira",
+   "e": "🏐",
+   "s": [
+    "Amani alikuwa uwanjani wakati wa mazoezi ya mpira.",
+    "Kwanza kocha aliwaonyesha namna ya kupiga pasi.",
+    "Halafu Amani akakimbia hadi sehemu ya alama.",
+    "Baada ya hapo alipokea mpira na kurusha juu.",
+    "Mwisho timu yake ilimpongeza kwa juhudi nzuri."
+   ]
+  },
+  {
+   "t": "Safari ya Kivuko",
+   "e": "⛴️",
+   "s": [
+    "Halima alikuwa bandarini pamoja na mjomba wake asubuhi.",
+    "Kwanza waliinunua tiketi za safari ya kivuko.",
+    "Halafu walipanda kivukoni na kuketi karibu dirishani.",
+    "Baada ya hapo Halima akaona maji yakimeremeta.",
+    "Mwisho walifika upande wa pili wakitabasamu."
+   ]
+  },
+  {
+   "t": "Asubuhi ya Baridi",
+   "e": "🧥",
+   "s": [
+    "Zena alikuwa verandani wakati wa asubuhi ya baridi.",
+    "Kwanza alivaa sweta na kufunga viatu vizuri.",
+    "Halafu akatoka kuona umande juu ya majani.",
+    "Baada ya hapo jua likaanza kupasha hewa polepole.",
+    "Mwisho Zena akatoa sweta na kucheza."
+   ]
+  },
+  {
+   "t": "Povu la Siki",
+   "e": "🧪",
+   "s": [
+    "Bilal alikuwa darasani kwenye meza ya majaribio.",
+    "Kwanza aliweka siki ndani ya chupa ndogo.",
+    "Halafu mwalimu akaongeza unga wa kuokea.",
+    "Baada ya hapo povu likapanda kutoka mdomoni.",
+    "Mwisho Bilal akaandika alichoona kwenye daftari."
+   ]
+  },
+  {
+   "t": "Sherehe ya Nadia",
+   "e": "🎉",
+   "s": [
+    "Nadia alikuwa nyumbani siku ya sherehe yake.",
+    "Kwanza alipuliza puto na kuzifunga ukutani.",
+    "Halafu marafiki wakafika na kuketi sebuleni.",
+    "Baada ya hapo wote wakaimba na kupiga makofi.",
+    "Mwisho Nadia akagawa juisi na keki."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Mkate wa Bibi",
+   "e": "🍞",
+   "s": [
+    "Bashir alikuwa jikoni kwa bibi siku ya mapumziko.",
+    "Kwanza walichanganya unga, maji vuguvugu, chachu, na sukari kidogo.",
+    "Halafu bibi akaeleza kuwa chachu hutoa gesi inayoufanya unga kuvimba.",
+    "Baada ya hapo waliweka donge karibu na joto ili lipande.",
+    "Mwisho mkate ulitoka tanuruni ukiwa laini na wenye harufu tamu."
+   ]
+  },
+  {
+   "t": "Mboji ya Bustani",
+   "e": "🌱",
+   "s": [
+    "Neema alikuwa bustanini mwao nyuma ya nyumba asubuhi mapema.",
+    "Kwanza alikusanya maganda ya matunda na majani makavu pembeni.",
+    "Halafu baba akaeleza kuwa vitu hivyo hutengeneza mboji baada ya kuoza.",
+    "Baada ya hapo waliviweka shimoni lenye udongo na unyevu wa kutosha.",
+    "Mwisho Neema alisubiri mboji itumike kukuza mchicha wenye afya."
+   ]
+  },
+  {
+   "t": "Nyayo Ufukweni",
+   "e": "🐚",
+   "s": [
+    "Khalid alikuwa ufukweni wa Bahari ya Hindi pamoja na shangazi.",
+    "Kwanza walitembea kwenye mchanga wakiacha nyayo zilizonyooka nyuma yao.",
+    "Halafu Khalid akaona mawimbi yakisogea na kufuta nyayo taratibu.",
+    "Baada ya hapo shangazi akaeleza kuwa upepo na mawimbi hubadilisha pwani kila siku.",
+    "Mwisho walikusanya magamba mazuri na kurudi kabla ya jua kuzama."
+   ]
+  },
+  {
+   "t": "Nyuki wa Alizeti",
+   "e": "🐝",
+   "s": [
+    "Musa alikuwa shambani kwa mjomba karibu na mistari ya alizeti.",
+    "Kwanza aliona nyuki wakitua juu ya maua yaliyofunguka.",
+    "Halafu mjomba akaeleza kuwa nyuki hubeba chavua kutoka ua moja hadi jingine.",
+    "Baada ya hapo Musa akafahamu kwa nini maua mengi huzaa mbegu.",
+    "Mwisho aliandika somo hilo kwenye daftari lake la shamba."
+   ]
+  },
+  {
+   "t": "Chungu cha Zuhura",
+   "e": "🏺",
+   "s": [
+    "Zuhura alikuwa chini ya mti pamoja na nyanya fundi.",
+    "Kwanza walilowanisha udongo wa mfinyanzi mpaka ukawa laini kabisa.",
+    "Halafu nyanya akaonyesha jinsi mikono huunda ukuta wa chungu.",
+    "Baada ya hapo walikikausha kivulini kabla ya kuchomwa kwenye tanuri.",
+    "Mwisho Zuhura alipata chungu kidogo cha kuhifadhia mbegu zake."
+   ]
+  },
+  {
+   "t": "Mvua na Mawingu",
+   "e": "☁️",
+   "s": [
+    "Jabari alikuwa kilimani pamoja na dada yake baada ya mvua.",
+    "Kwanza waliona mawingu yakitawanyika na jua kuanza kung'aa tena.",
+    "Halafu dada akaeleza kuwa maji huvukiza, kisha mvuke huwa mawingu.",
+    "Baada ya hapo Jabari akaunganisha maelezo hayo na mvua waliyoiona.",
+    "Mwisho walishuka nyumbani wakitazama mabwawa yakimeta kwenye jua."
+   ]
+  },
+  {
+   "t": "Sherehe ya Dada",
+   "e": "🎂",
+   "s": [
+    "Ayaan alikuwa sebuleni kwao siku ya kuzaliwa ya dada.",
+    "Kwanza alitundika mapambo ya karatasi kwenye ukuta mrefu.",
+    "Halafu yeye na mama wakapanga vikombe, sahani, na juisi mezani.",
+    "Baada ya hapo wageni wakafika, wakaimba, na kumpa zawadi.",
+    "Mwisho dada akakata keki na kuwashukuru wote kwa tabasamu."
+   ]
+  },
+  {
+   "t": "Mazoezi ya Vijiti",
+   "e": "🏃‍♂️",
+   "s": [
+    "Kelvin alikuwa uwanjani wa shule kwa mazoezi ya kupokezana vijiti.",
+    "Kwanza kocha aliwakumbusha washiriki kukimbia katika mstari wao tu.",
+    "Halafu Kelvin akajifunza kupokea kijiti bila kusimama kabisa.",
+    "Baada ya hapo timu yao ikafanya majaribio mara kadhaa mpaka ikaelewana.",
+    "Mwisho walimaliza mazoezi wakiwa na kasi na kujiamini zaidi."
+   ]
+  },
+  {
+   "t": "Mkeka wa Shangazi",
+   "e": "🧶",
+   "s": [
+    "Farhan alikuwa barazani pamoja na shangazi anayefuma mikeka.",
+    "Kwanza waliloweka majani ya ukindu ili yawe laini.",
+    "Halafu shangazi akaanza kuyapishanisha kwa mpangilio wa mistari imara.",
+    "Baada ya hapo Farhan akasaidia kukaza kingo zisilegee.",
+    "Mwisho walipata mkeka mdogo wa kukalia wenye rangi nzuri."
+   ]
+  },
+  {
+   "t": "Karatasi Mpya",
+   "e": "📄",
+   "s": [
+    "Hidaya alikuwa darasani kwa warsha ya kutumia tena karatasi.",
+    "Kwanza walirarua makaratasi ya zamani na kuyaweka ndani ya maji.",
+    "Halafu mwalimu akaeleza kuwa nyuzi zikilainika, hutengeneza tope la karatasi.",
+    "Baada ya hapo Hidaya alichuja tope hilo juu ya chujio tambarare.",
+    "Mwisho walikausha karatasi mpya na kuandika majina yao juu yake."
+   ]
+  }
+ ]
+}

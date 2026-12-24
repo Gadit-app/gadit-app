@@ -1,0 +1,1679 @@
+{
+ "af": {
+  "relations": {
+   "title": "Teenoorgesteldes en sinonieme",
+   "desc": "Vind die teenoorgestelde, en die woord wat amper dieselfde beteken",
+   "askOpp": "Wat is die teenoorgestelde van die woord?",
+   "askSyn": "Watter woord beteken amper dieselfde?",
+   "noteOpp": "Die teenoorgestelde van {w}: {a}",
+   "noteSyn": "{w} en {a}: amper dieselfde",
+   "oppTitle": "Teenoorgesteldes",
+   "oppDesc": "Vind die teenoorgestelde van elke woord",
+   "synTitle": "Sinonieme",
+   "synDesc": "Vind 'n woord wat amper dieselfde beteken",
+   "loading": "Ons maak die woorde gereed"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "voeg nog iets by",
+    "ניגוד": "verbind twee teenoorgestelde dinge",
+    "ויתור": "iets het gebeur, al kon iets dit keer",
+    "סיבה": "sê hoekom",
+    "תוצאה": "sê wat daarom gebeur het",
+    "תכלית": "sê waarvoor",
+    "תנאי": "sê wat eers moet gebeur",
+    "זמן": "sê wanneer",
+    "ברירה": "kies een van twee"
+   },
+   "names": {
+    "הוספה": "byvoeging",
+    "ניגוד": "teenstelling",
+    "ויתור": "toegewing",
+    "סיבה": "oorsaak",
+    "תוצאה": "gevolg",
+    "תכלית": "doel",
+    "תנאי": "voorwaarde",
+    "זמן": "tyd",
+    "ברירה": "keuse"
+   },
+   "title": "Voegwoorde",
+   "desc": "Kies die woord wat die sin verbind",
+   "prompt": "Watter woord verbind die sin?",
+   "loading": "Ons maak die sinne gereed"
+  }
+ },
+ "am": {
+  "relations": {
+   "title": "ተቃራኒ እና ተቀራራቢ ቃላት",
+   "desc": "ተቃራኒውን እና ተቀራራቢ ትርጉም ያለውን ቃል ፈልግ",
+   "askOpp": "የቃሉ ተቃራኒ ምንድን ነው?",
+   "askSyn": "የትኛው ቃል ተቀራራቢ ትርጉም አለው?",
+   "noteOpp": "የ{w} ተቃራኒ: {a}",
+   "noteSyn": "{w} እና {a}: ተቀራራቢ ትርጉም አላቸው",
+   "oppTitle": "ተቃራኒ ቃላት",
+   "oppDesc": "የእያንዳንዱን ቃል ተቃራኒ ፈልግ",
+   "synTitle": "ተቀራራቢ ቃላት",
+   "synDesc": "ተቀራራቢ ትርጉም ያለውን ቃል ፈልግ",
+   "loading": "ቃላቱን እያዘጋጀን ነው"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "አንድ ተጨማሪ ነገር ይጨምራል",
+    "ניגוד": "ሁለት ተቃራኒ ነገሮችን ያገናኛል",
+    "ויתור": "ሌላ ነገር ቢኖርም የሆነውን ይናገራል",
+    "סיבה": "ለምን እንደሆነ ይናገራል",
+    "תוצאה": "በዚህ ምክንያት የሆነውን ይናገራል",
+    "תכלית": "ለምን እንደሚደረግ ይናገራል",
+    "תנאי": "በፊት ምን መሆን እንዳለበት ይናገራል",
+    "זמן": "መቼ እንደሆነ ይናገራል",
+    "ברירה": "ከሁለት አንዱን መምረጥ ያሳያል"
+   },
+   "names": {
+    "הוספה": "መደመር",
+    "ניגוד": "ተቃርኖ",
+    "ויתור": "ቢሆንም",
+    "סיבה": "ምክንያት",
+    "תוצאה": "ውጤት",
+    "תכלית": "ዓላማ",
+    "תנאי": "ሁኔታ",
+    "זמן": "ጊዜ",
+    "ברירה": "ምርጫ"
+   },
+   "title": "አገናኝ ቃላት",
+   "desc": "ዓረፍተ ነገሩን የሚያገናኝ ቃል ምረጥ",
+   "prompt": "ዓረፍተ ነገሩን የሚያገናኝ ቃል የትኛው ነው?",
+   "loading": "ዓረፍተ ነገሮቹን እያዘጋጀን ነው"
+  }
+ },
+ "ar": {
+  "relations": {
+   "title": "الأضداد والمرادفات",
+   "desc": "ابحث عن الضد، وعن كلمة معناها قريب جدا",
+   "askOpp": "ما ضد هذه الكلمة؟",
+   "askSyn": "أي كلمة معناها قريب جدا من هذه الكلمة؟",
+   "noteOpp": "ضد {w}: {a}",
+   "noteSyn": "{w} و{a}: متقاربان في المعنى",
+   "oppTitle": "الأضداد",
+   "oppDesc": "ابحث عن ضد كل كلمة",
+   "synTitle": "المرادفات",
+   "synDesc": "ابحث عن كلمة معناها قريب جدا",
+   "loading": "نجهز الكلمات"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "تضيف شيئا آخر",
+    "ניגוד": "تربط بين شيئين متضادين",
+    "ויתור": "حدث شيء رغم أن شيئا قد يمنعه",
+    "סיבה": "توضح السبب",
+    "תוצאה": "تقول ماذا حدث بسبب ذلك",
+    "תכלית": "توضح الغرض",
+    "תנאי": "تقول ما الذي يجب أن يحدث أولا",
+    "זמן": "تقول متى",
+    "ברירה": "للاختيار بين شيئين"
+   },
+   "names": {
+    "הוספה": "الإضافة",
+    "ניגוד": "التضاد",
+    "ויתור": "الاستدراك",
+    "סיבה": "السبب",
+    "תוצאה": "النتيجة",
+    "תכלית": "الغاية",
+    "תנאי": "الشرط",
+    "זמן": "الزمن",
+    "ברירה": "التخيير"
+   },
+   "title": "كلمات الربط",
+   "desc": "اختر الكلمة التي تربط أجزاء الجملة",
+   "prompt": "أي كلمة تربط أجزاء الجملة؟",
+   "loading": "نجهز الجمل"
+  }
+ },
+ "bn": {
+  "relations": {
+   "title": "বিপরীত আর সমার্থক শব্দ",
+   "desc": "বিপরীত শব্দ আর কাছাকাছি মানের শব্দ খুঁজে বের করো",
+   "askOpp": "শব্দটার বিপরীত কী?",
+   "askSyn": "কোন শব্দের মানে প্রায় একই?",
+   "noteOpp": "{w} এর বিপরীত: {a}",
+   "noteSyn": "{w} আর {a}: মানে প্রায় একই",
+   "oppTitle": "বিপরীত শব্দ",
+   "oppDesc": "প্রতিটি শব্দের বিপরীত খুঁজে বের করো",
+   "synTitle": "সমার্থক শব্দ",
+   "synDesc": "প্রায় একই মানের একটি শব্দ খুঁজে বের করো",
+   "loading": "শব্দগুলো তৈরি করা হচ্ছে"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "আরও একটি কথা যোগ করে",
+    "ניגוד": "দুটি উল্টো কথা জোড়া দেয়",
+    "ויתור": "থামাতে পারত, তবু ঘটেছে",
+    "סיבה": "কেন, তা বলে",
+    "תוצאה": "এর ফলে কী হলো, তা বলে",
+    "תכלית": "কিসের জন্য, তা বলে",
+    "תנאי": "আগে কী হওয়া দরকার, তা বলে",
+    "זמן": "কখন, তা বলে",
+    "ברירה": "দুটির মধ্যে একটি বেছে নেয়"
+   },
+   "names": {
+    "הוספה": "সংযোজন",
+    "ניגוד": "বৈপরীত্য",
+    "ויתור": "সত্ত্বেও",
+    "סיבה": "কারণ",
+    "תוצאה": "ফল",
+    "תכלית": "উদ্দেশ্য",
+    "תנאי": "শর্ত",
+    "זמן": "সময়",
+    "ברירה": "বিকল্প"
+   },
+   "title": "সংযোগের শব্দ",
+   "desc": "বাক্য জোড়া দেয় যে শব্দ, সেটা বেছে নাও",
+   "prompt": "কোন শব্দটি বাক্যটাকে জোড়া দেয়?",
+   "loading": "বাক্যগুলো তৈরি করা হচ্ছে"
+  }
+ },
+ "cs": {
+  "relations": {
+   "title": "Protiklady a synonyma",
+   "desc": "Najdi protiklad a slovo, které znamená skoro totéž",
+   "askOpp": "Co je protiklad toho slova?",
+   "askSyn": "Které slovo znamená skoro totéž?",
+   "noteOpp": "Protiklad slova {w}: {a}",
+   "noteSyn": "{w} a {a}: skoro stejný význam",
+   "oppTitle": "Protiklady",
+   "oppDesc": "Najdi protiklad ke každému slovu",
+   "synTitle": "Synonyma",
+   "synDesc": "Najdi slovo, které znamená skoro totéž",
+   "loading": "Chystáme slova"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "přidává ještě něco",
+    "ניגוד": "spojuje dvě opačné věci",
+    "ויתור": "něco se stalo, i když tomu něco mohlo zabránit",
+    "סיבה": "říká proč",
+    "תוצאה": "říká, co se kvůli tomu stalo",
+    "תכלית": "říká, k čemu to je",
+    "תנאי": "říká, co se musí stát nejdřív",
+    "זמן": "říká kdy",
+    "ברירה": "vybírá jednu ze dvou možností"
+   },
+   "names": {
+    "הוספה": "slučovací",
+    "ניגוד": "odporovací",
+    "ויתור": "přípustkové",
+    "סיבה": "příčinné",
+    "תוצאה": "důsledkové",
+    "תכלית": "účelové",
+    "תנאי": "podmínkové",
+    "זמן": "časové",
+    "ברירה": "vylučovací"
+   },
+   "title": "Spojovací slova",
+   "desc": "Vyber slovo, které spojí části věty",
+   "prompt": "Které slovo spojí části věty?",
+   "loading": "Chystáme věty"
+  }
+ },
+ "da": {
+  "relations": {
+   "title": "Modsætninger og synonymer",
+   "desc": "Find modsætningen og ordet, der betyder næsten det samme",
+   "askOpp": "Hvad er det modsatte af ordet?",
+   "askSyn": "Hvilket ord betyder næsten det samme?",
+   "noteOpp": "Det modsatte af {w}: {a}",
+   "noteSyn": "{w} og {a}: næsten det samme",
+   "oppTitle": "Modsætninger",
+   "oppDesc": "Find det modsatte af hvert ord",
+   "synTitle": "Synonymer",
+   "synDesc": "Find et ord, der betyder næsten det samme",
+   "loading": "Gør ordene klar"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "lægger én ting mere til",
+    "ניגוד": "binder to modsatte ting sammen",
+    "ויתור": "noget skete alligevel",
+    "סיבה": "siger hvorfor",
+    "תוצאה": "siger hvad der skete på grund af det",
+    "תכלית": "siger hvad det er til for",
+    "תנאי": "siger hvad der skal ske først",
+    "זמן": "siger hvornår",
+    "ברירה": "vælger én af to"
+   },
+   "names": {
+    "הוספה": "tilføjelse",
+    "ניגוד": "modsætning",
+    "ויתור": "indrømmelse",
+    "סיבה": "årsag",
+    "תוצאה": "følge",
+    "תכלית": "formål",
+    "תנאי": "betingelse",
+    "זמן": "tid",
+    "ברירה": "valg"
+   },
+   "title": "Bindeord",
+   "desc": "Vælg ordet, der binder sætningen sammen",
+   "prompt": "Hvilket ord binder sætningen sammen?",
+   "loading": "Gør sætningerne klar"
+  }
+ },
+ "de": {
+  "relations": {
+   "title": "Gegenteile und Synonyme",
+   "desc": "Finde das Gegenteil und ein Wort, das fast das Gleiche bedeutet",
+   "askOpp": "Was ist das Gegenteil von diesem Wort?",
+   "askSyn": "Welches Wort bedeutet fast das Gleiche?",
+   "noteOpp": "Das Gegenteil von {w}: {a}",
+   "noteSyn": "{w} und {a}: fast das Gleiche",
+   "oppTitle": "Gegenteile",
+   "oppDesc": "Finde zu jedem Wort das Gegenteil",
+   "synTitle": "Synonyme",
+   "synDesc": "Finde ein Wort, das fast das Gleiche bedeutet",
+   "loading": "Wörter werden vorbereitet"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "fügt noch etwas dazu",
+    "ניגוד": "verbindet Gegensätze",
+    "ויתור": "etwas passiert trotzdem",
+    "סיבה": "sagt warum",
+    "תוצאה": "sagt, was dadurch passiert",
+    "תכלית": "sagt wofür",
+    "תנאי": "sagt, was zuerst sein muss",
+    "זמן": "sagt wann",
+    "ברירה": "wählt eins von zwei"
+   },
+   "names": {
+    "הוספה": "additiv",
+    "ניגוד": "adversativ",
+    "ויתור": "konzessiv",
+    "סיבה": "kausal",
+    "תוצאה": "konsekutiv",
+    "תכלית": "final",
+    "תנאי": "konditional",
+    "זמן": "temporal",
+    "ברירה": "alternativ"
+   },
+   "title": "Verbindungswörter",
+   "desc": "Wähle das Verbindungswort, das in den Satz passt",
+   "prompt": "Welches Verbindungswort passt in den Satz?",
+   "loading": "Sätze werden vorbereitet"
+  }
+ },
+ "el": {
+  "relations": {
+   "title": "Αντίθετα και συνώνυμα",
+   "desc": "Βρες το αντίθετο και τη λέξη που σημαίνει σχεδόν το ίδιο",
+   "askOpp": "Ποιο είναι το αντίθετο της λέξης;",
+   "askSyn": "Ποια λέξη σημαίνει σχεδόν το ίδιο;",
+   "noteOpp": "Το αντίθετο της λέξης {w}: {a}",
+   "noteSyn": "{w} και {a}: σχεδόν ίδια σημασία",
+   "oppTitle": "Αντίθετα",
+   "oppDesc": "Βρες το αντίθετο κάθε λέξης",
+   "synTitle": "Συνώνυμα",
+   "synDesc": "Βρες μια λέξη που σημαίνει σχεδόν το ίδιο",
+   "loading": "Ετοιμάζουμε τις λέξεις"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "προσθέτει κάτι ακόμα",
+    "ניגוד": "ενώνει δύο αντίθετα πράγματα",
+    "ויתור": "κάτι έγινε, αν και κάτι μπορούσε να το σταματήσει",
+    "סיבה": "λέει γιατί",
+    "תוצאה": "λέει τι έγινε γι' αυτό",
+    "תכלית": "λέει για ποιο σκοπό",
+    "תנאי": "λέει τι πρέπει να γίνει πρώτα",
+    "זמן": "λέει πότε",
+    "ברירה": "διαλέγει ένα από τα δύο"
+   },
+   "names": {
+    "הוספה": "συμπλεκτική",
+    "ניגוד": "αντιθετική",
+    "ויתור": "παραχωρητική",
+    "סיבה": "αιτιολογική",
+    "תוצאה": "αποτελεσματική",
+    "תכלית": "τελική",
+    "תנאי": "υποθετική",
+    "זמן": "χρονική",
+    "ברירה": "διαζευκτική"
+   },
+   "title": "Συνδετικές λέξεις",
+   "desc": "Διάλεξε τη συνδετική λέξη που ταιριάζει στην πρόταση",
+   "prompt": "Ποια συνδετική λέξη ταιριάζει στην πρόταση;",
+   "loading": "Ετοιμάζουμε τις προτάσεις"
+  }
+ },
+ "es": {
+  "relations": {
+   "title": "Antónimos y sinónimos",
+   "desc": "Encuentra la palabra contraria y la que significa casi lo mismo",
+   "askOpp": "¿Cuál es la palabra contraria?",
+   "askSyn": "¿Qué palabra significa casi lo mismo?",
+   "noteOpp": "Lo contrario de {w}: {a}",
+   "noteSyn": "{w} y {a}: significan casi lo mismo",
+   "oppTitle": "Antónimos",
+   "oppDesc": "Encuentra la contraria de cada palabra",
+   "synTitle": "Sinónimos",
+   "synDesc": "Encuentra una palabra que significa casi lo mismo",
+   "loading": "Preparando las palabras"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "añade una cosa más",
+    "ניגוד": "une dos cosas opuestas",
+    "ויתור": "algo pasó, aunque otra cosa podía impedirlo",
+    "סיבה": "dice por qué",
+    "תוצאה": "dice qué pasó por eso",
+    "תכלית": "dice para qué",
+    "תנאי": "dice qué tiene que pasar antes",
+    "זמן": "dice cuándo",
+    "ברירה": "elige una de dos"
+   },
+   "names": {
+    "הוספה": "adición",
+    "ניגוד": "contraste",
+    "ויתור": "concesión",
+    "סיבה": "causa",
+    "תוצאה": "consecuencia",
+    "תכלית": "finalidad",
+    "תנאי": "condición",
+    "זמן": "tiempo",
+    "ברירה": "elección"
+   },
+   "title": "Palabras que unen",
+   "desc": "Elige la palabra que une la oración",
+   "prompt": "¿Qué palabra une la oración?",
+   "loading": "Preparando las oraciones"
+  }
+ },
+ "fa": {
+  "relations": {
+   "title": "متضادها و هم‌معنی‌ها",
+   "desc": "متضاد و کلمه‌ای را پیدا کن که تقریبا همان معنی را می‌دهد",
+   "askOpp": "متضاد این کلمه چیست؟",
+   "askSyn": "کدام کلمه تقریبا همین معنی را می‌دهد؟",
+   "noteOpp": "متضاد {w}: {a}",
+   "noteSyn": "{w} و {a}: تقریبا هم‌معنی هستند",
+   "oppTitle": "متضادها",
+   "oppDesc": "متضاد هر کلمه را پیدا کن",
+   "synTitle": "هم‌معنی‌ها",
+   "synDesc": "کلمه‌ای را پیدا کن که تقریبا همان معنی را می‌دهد",
+   "loading": "کلمه‌ها را آماده می‌کنیم"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "یک چیز دیگر هم اضافه می‌کند",
+    "ניגוד": "دو چیز مخالف را به هم وصل می‌کند",
+    "ויתור": "می‌گوید با این که مانعی بود، باز هم اتفاق افتاد",
+    "סיבה": "می‌گوید چرا",
+    "תוצאה": "می‌گوید به خاطر آن چه اتفاقی افتاد",
+    "תכלית": "می‌گوید برای چه",
+    "תנאי": "می‌گوید اول چه باید اتفاق بیفتد",
+    "זמן": "می‌گوید چه وقت",
+    "ברירה": "یکی از دو تا را انتخاب می‌کند"
+   },
+   "names": {
+    "הוספה": "افزایشی",
+    "ניגוד": "تقابلی",
+    "ויתור": "امتیازی",
+    "סיבה": "علت",
+    "תוצאה": "نتیجه",
+    "תכלית": "هدف",
+    "תנאי": "شرط",
+    "זמן": "زمان",
+    "ברירה": "انتخاب"
+   },
+   "title": "کلمه‌های ربط",
+   "desc": "کلمه‌ای را انتخاب کن که جمله را به هم وصل می‌کند",
+   "prompt": "کدام کلمه جمله را به هم وصل می‌کند؟",
+   "loading": "جمله‌ها را آماده می‌کنیم"
+  }
+ },
+ "fil": {
+  "relations": {
+   "title": "Magkabaligtad at magkasingkahulugan",
+   "desc": "Hanapin ang kabaligtaran at ang salitang halos magkapareho ang kahulugan",
+   "askOpp": "Ano ang kabaligtaran ng salita?",
+   "askSyn": "Aling salita ang halos kapareho ng kahulugan?",
+   "noteOpp": "Kabaligtaran ng {w}: {a}",
+   "noteSyn": "{w} at {a}: halos magkapareho ang kahulugan",
+   "oppTitle": "Mga kabaligtaran",
+   "oppDesc": "Hanapin ang kabaligtaran ng bawat salita",
+   "synTitle": "Magkasingkahulugan",
+   "synDesc": "Hanapin ang salitang halos kapareho ng kahulugan",
+   "loading": "Inihahanda ang mga salita"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "nagdaragdag ng isa pa",
+    "ניגוד": "pinag-uugnay ang dalawang magkasalungat",
+    "ויתור": "may nangyari kahit puwede sana itong mapigilan",
+    "סיבה": "sinasabi kung bakit",
+    "תוצאה": "sinasabi kung ano ang nangyari dahil dito",
+    "תכלית": "sinasabi kung para saan",
+    "תנאי": "sinasabi kung ano ang dapat maunang mangyari",
+    "זמן": "sinasabi kung kailan",
+    "ברירה": "pagpili ng isa sa dalawa"
+   },
+   "names": {
+    "הוספה": "pananagdag",
+    "ניגוד": "panalungat",
+    "ויתור": "paninsay",
+    "סיבה": "pananhi",
+    "תוצאה": "bunga",
+    "תכלית": "layunin",
+    "תנאי": "panubali",
+    "זמן": "pamanahon",
+    "ברירה": "pamukod"
+   },
+   "title": "Mga salitang nag-uugnay",
+   "desc": "Piliin ang salitang nag-uugnay sa pangungusap",
+   "prompt": "Aling salita ang nag-uugnay sa pangungusap?",
+   "loading": "Inihahanda ang mga pangungusap"
+  }
+ },
+ "fr": {
+  "relations": {
+   "title": "Contraires et synonymes",
+   "desc": "Trouve le contraire et le mot qui veut presque dire la même chose",
+   "askOpp": "Quel est le contraire de ce mot ?",
+   "askSyn": "Quel mot veut presque dire la même chose ?",
+   "noteOpp": "Le contraire de {w} : {a}",
+   "noteSyn": "{w} et {a} : presque la même chose",
+   "oppTitle": "Les contraires",
+   "oppDesc": "Trouve le contraire de chaque mot",
+   "synTitle": "Les synonymes",
+   "synDesc": "Trouve un mot qui veut presque dire la même chose",
+   "loading": "On prépare les mots"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "ajoute encore une chose",
+    "ניגוד": "relie deux idées opposées",
+    "ויתור": "dit que ça arrive quand même",
+    "סיבה": "dit pourquoi",
+    "תוצאה": "dit ce qui arrive à cause de cela",
+    "תכלית": "dit pour quoi faire",
+    "תנאי": "dit ce qui doit arriver d'abord",
+    "זמן": "dit quand",
+    "ברירה": "fait choisir entre deux"
+   },
+   "names": {
+    "הוספה": "addition",
+    "ניגוד": "opposition",
+    "ויתור": "concession",
+    "סיבה": "cause",
+    "תוצאה": "conséquence",
+    "תכלית": "but",
+    "תנאי": "condition",
+    "זמן": "temps",
+    "ברירה": "choix"
+   },
+   "title": "Mots de liaison",
+   "desc": "Choisis le mot qui relie bien la phrase",
+   "prompt": "Quel mot relie bien la phrase ?",
+   "loading": "On prépare les phrases"
+  }
+ },
+ "hi": {
+  "relations": {
+   "title": "विलोम और समानार्थी",
+   "desc": "विलोम और मिलता-जुलता अर्थ वाला शब्द ढूँढ़ो",
+   "askOpp": "इस शब्द का उलटा क्या है?",
+   "askSyn": "कौन सा शब्द लगभग वही मतलब बताता है?",
+   "noteOpp": "{w} का विलोम: {a}",
+   "noteSyn": "{w} और {a}: लगभग एक ही मतलब",
+   "oppTitle": "विलोम शब्द",
+   "oppDesc": "हर शब्द का विलोम ढूँढ़ो",
+   "synTitle": "समानार्थी शब्द",
+   "synDesc": "लगभग वही अर्थ वाला शब्द ढूँढ़ो",
+   "loading": "शब्द तैयार किए जा रहे हैं"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "एक और बात जोड़ता है",
+    "ניגוד": "दो उलटी बातें जोड़ता है",
+    "ויתור": "रोक सकता था, फिर भी हुआ",
+    "סיבה": "क्यों बताता है",
+    "תוצאה": "उससे क्या हुआ, यह बताता है",
+    "תכלית": "किस लिए, यह बताता है",
+    "תנאי": "पहले क्या होना चाहिए, यह बताता है",
+    "זמן": "कब, यह बताता है",
+    "ברירה": "दो में से एक चुनता है"
+   },
+   "names": {
+    "הוספה": "योग",
+    "ניגוד": "विरोध",
+    "ויתור": "स्वीकार",
+    "סיבה": "कारण",
+    "תוצאה": "परिणाम",
+    "תכלית": "उद्देश्य",
+    "תנאי": "शर्त",
+    "זמן": "समय",
+    "ברירה": "विकल्प"
+   },
+   "title": "जोड़ने वाले शब्द",
+   "desc": "वाक्य को जोड़ने वाला शब्द चुनो",
+   "prompt": "कौन सा शब्द वाक्य को जोड़ता है?",
+   "loading": "वाक्य तैयार किए जा रहे हैं"
+  }
+ },
+ "hu": {
+  "relations": {
+   "title": "Ellentétek és rokon értelmű szavak",
+   "desc": "Találd meg az ellentétét és a majdnem ugyanazt jelentő szót",
+   "askOpp": "Mi a szó ellentéte?",
+   "askSyn": "Melyik szó jelent majdnem ugyanazt?",
+   "noteOpp": "{w} ellentéte: {a}",
+   "noteSyn": "{w} és {a}: majdnem ugyanazt jelentik",
+   "oppTitle": "Ellentétek",
+   "oppDesc": "Találd meg minden szó ellentétét",
+   "synTitle": "Rokon értelmű szavak",
+   "synDesc": "Találj egy majdnem ugyanazt jelentő szót",
+   "loading": "Előkészítjük a szavakat"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "még egy dolgot tesz hozzá",
+    "ניגוד": "két ellentétes dolgot köt össze",
+    "ויתור": "valami megtörtént, pedig valami megállíthatta volna",
+    "סיבה": "megmondja, miért",
+    "תוצאה": "megmondja, mi történt emiatt",
+    "תכלית": "megmondja, mi a cél",
+    "תנאי": "megmondja, minek kell előbb megtörténnie",
+    "זמן": "megmondja, mikor",
+    "ברירה": "kettő közül választ"
+   },
+   "names": {
+    "הוספה": "kapcsolatos",
+    "ניגוד": "ellentétes",
+    "ויתור": "megengedő",
+    "סיבה": "ok",
+    "תוצאה": "következmény",
+    "תכלית": "cél",
+    "תנאי": "feltétel",
+    "זמן": "idő",
+    "ברירה": "választó"
+   },
+   "title": "Kötőszavak",
+   "desc": "Válaszd ki a mondatba illő kötőszót",
+   "prompt": "Melyik kötőszó illik a mondatba?",
+   "loading": "Előkészítjük a mondatokat"
+  }
+ },
+ "id": {
+  "relations": {
+   "title": "Lawan kata dan sinonim",
+   "desc": "Cari lawan kata dan kata yang artinya hampir sama",
+   "askOpp": "Apa lawan kata ini?",
+   "askSyn": "Kata mana yang artinya hampir sama?",
+   "noteOpp": "Lawan kata {w}: {a}",
+   "noteSyn": "{w} dan {a}: artinya hampir sama",
+   "oppTitle": "Lawan kata",
+   "oppDesc": "Cari lawan kata untuk setiap kata",
+   "synTitle": "Sinonim",
+   "synDesc": "Cari kata yang artinya hampir sama",
+   "loading": "Sedang menyiapkan kata-katanya"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "menambahkan satu hal lagi",
+    "ניגוד": "menghubungkan dua hal yang berlawanan",
+    "ויתור": "sesuatu tetap terjadi walau ada yang bisa menghentikannya",
+    "סיבה": "menjelaskan sebabnya",
+    "תוצאה": "menjelaskan akibatnya",
+    "תכלית": "menjelaskan untuk apa",
+    "תנאי": "menjelaskan apa yang harus terjadi dulu",
+    "זמן": "menjelaskan kapan",
+    "ברירה": "memilih salah satu dari dua"
+   },
+   "names": {
+    "הוספה": "penambahan",
+    "ניגוד": "pertentangan",
+    "ויתור": "konsesif",
+    "סיבה": "sebab",
+    "תוצאה": "akibat",
+    "תכלית": "tujuan",
+    "תנאי": "syarat",
+    "זמן": "waktu",
+    "ברירה": "pilihan"
+   },
+   "title": "Kata penghubung",
+   "desc": "Pilih kata yang pas untuk menghubungkan kalimat",
+   "prompt": "Kata mana yang menghubungkan kalimat ini?",
+   "loading": "Sedang menyiapkan kalimat-kalimat"
+  }
+ },
+ "it": {
+  "relations": {
+   "title": "Contrari e sinonimi",
+   "desc": "Trova il contrario e la parola che vuol dire quasi la stessa cosa",
+   "askOpp": "Qual è il contrario della parola?",
+   "askSyn": "Quale parola vuol dire quasi la stessa cosa?",
+   "noteOpp": "Il contrario di {w}: {a}",
+   "noteSyn": "{w} e {a}: quasi la stessa cosa",
+   "oppTitle": "Contrari",
+   "oppDesc": "Trova il contrario di ogni parola",
+   "synTitle": "Sinonimi",
+   "synDesc": "Trova una parola che vuol dire quasi la stessa cosa",
+   "loading": "Prepariamo le parole"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "aggiunge un'altra cosa",
+    "ניגוד": "unisce due cose opposte",
+    "ויתור": "una cosa succede anche se qualcosa poteva fermarla",
+    "סיבה": "dice perché",
+    "תוצאה": "dice che cosa succede per questo",
+    "תכלית": "dice a che cosa serve",
+    "תנאי": "dice che cosa deve succedere prima",
+    "זמן": "dice quando",
+    "ברירה": "fa scegliere tra due cose"
+   },
+   "names": {
+    "הוספה": "aggiunta",
+    "ניגוד": "contrasto",
+    "ויתור": "concessione",
+    "סיבה": "causa",
+    "תוצאה": "conseguenza",
+    "תכלית": "scopo",
+    "תנאי": "condizione",
+    "זמן": "tempo",
+    "ברירה": "alternativa"
+   },
+   "title": "Parole che collegano",
+   "desc": "Scegli la parola che collega la frase",
+   "prompt": "Quale parola collega la frase?",
+   "loading": "Prepariamo le frasi"
+  }
+ },
+ "ja": {
+  "relations": {
+   "title": "反対ことばとにたことば",
+   "desc": "反対のことばと、にた意味のことばを見つけよう",
+   "askOpp": "このことばの反対はどれ？",
+   "askSyn": "このことばとにた意味なのはどれ？",
+   "noteOpp": "{w} の反対は {a}",
+   "noteSyn": "{w} と {a} は にた意味",
+   "oppTitle": "反対ことば",
+   "oppDesc": "それぞれのことばの反対を見つけよう",
+   "synTitle": "にたことば",
+   "synDesc": "にた意味のことばを見つけよう",
+   "loading": "ことばをじゅんび中"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "もうひとつつけ足す",
+    "ניגוד": "反対のことをつなぐ",
+    "ויתור": "じゃまがあってもおきたことをいう",
+    "סיבה": "わけをいう",
+    "תוצאה": "そのためどうなったかをいう",
+    "תכלית": "何のためかをいう",
+    "תנאי": "先に何がひつようかをいう",
+    "זמן": "いつかをいう",
+    "ברירה": "二つのうち一つをえらぶ"
+   },
+   "names": {
+    "הוספה": "添加",
+    "ניגוד": "対比",
+    "ויתור": "逆接",
+    "סיבה": "理由",
+    "תוצאה": "結果",
+    "תכלית": "目的",
+    "תנאי": "条件",
+    "זמן": "時",
+    "ברירה": "選択"
+   },
+   "title": "つなぎことば",
+   "desc": "文をつなぐことばをえらぼう",
+   "prompt": "文をつなぐことばはどれ？",
+   "loading": "文をじゅんび中"
+  }
+ },
+ "ko": {
+  "relations": {
+   "title": "반대말과 비슷한말",
+   "desc": "반대말과 뜻이 거의 같은 말을 찾아요",
+   "askOpp": "이 말의 반대말은 무엇일까요?",
+   "askSyn": "뜻이 거의 같은 말은 무엇일까요?",
+   "noteOpp": "{w}의 반대말: {a}",
+   "noteSyn": "{w}와 {a}: 뜻이 거의 같아요",
+   "oppTitle": "반대말",
+   "oppDesc": "각 말의 반대말을 찾아요",
+   "synTitle": "비슷한말",
+   "synDesc": "뜻이 거의 같은 말을 찾아요",
+   "loading": "말을 준비하고 있어요"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "한 가지를 더 보태요",
+    "ניגוד": "반대되는 두 가지를 이어요",
+    "ויתור": "막을 수 있었지만 일어났다고 말해요",
+    "סיבה": "이유를 말해요",
+    "תוצאה": "그래서 어떻게 됐는지 말해요",
+    "תכלית": "무엇을 위한지 말해요",
+    "תנאי": "먼저 있어야 할 일을 말해요",
+    "זמן": "언제를 말해요",
+    "ברירה": "둘 중 하나를 골라요"
+   },
+   "names": {
+    "הוספה": "첨가",
+    "ניגוד": "대조",
+    "ויתור": "양보",
+    "סיבה": "이유",
+    "תוצאה": "결과",
+    "תכלית": "목적",
+    "תנאי": "조건",
+    "זמן": "시간",
+    "ברירה": "선택"
+   },
+   "title": "이어 주는 말",
+   "desc": "문장을 이어 주는 말을 골라요",
+   "prompt": "문장을 이어 주는 말은 무엇일까요?",
+   "loading": "문장을 준비하고 있어요"
+  }
+ },
+ "nl": {
+  "relations": {
+   "title": "Tegenstellingen en synoniemen",
+   "desc": "Zoek het tegenovergestelde en een woord dat bijna hetzelfde betekent",
+   "askOpp": "Wat is het tegenovergestelde van dit woord?",
+   "askSyn": "Welk woord betekent bijna hetzelfde?",
+   "noteOpp": "Het tegenovergestelde van {w}: {a}",
+   "noteSyn": "{w} en {a}: bijna hetzelfde",
+   "oppTitle": "Tegenstellingen",
+   "oppDesc": "Zoek van elk woord het tegenovergestelde",
+   "synTitle": "Synoniemen",
+   "synDesc": "Zoek een woord dat bijna hetzelfde betekent",
+   "loading": "Woorden worden klaargezet"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "voegt iets toe",
+    "ניגוד": "laat een tegenstelling zien",
+    "ויתור": "laat zien dat iets toch gebeurt",
+    "סיבה": "zegt waarom",
+    "תוצאה": "zegt wat er daardoor gebeurt",
+    "תכלית": "zegt waarvoor",
+    "תנאי": "zegt wat eerst moet gebeuren",
+    "זמן": "zegt wanneer",
+    "ברירה": "kiest één van twee"
+   },
+   "names": {
+    "הוספה": "opsomming",
+    "ניגוד": "tegenstelling",
+    "ויתור": "toegeving",
+    "סיבה": "oorzaak",
+    "תוצאה": "gevolg",
+    "תכלית": "doel",
+    "תנאי": "voorwaarde",
+    "זמן": "tijd",
+    "ברירה": "keuze"
+   },
+   "title": "Verbindingswoorden",
+   "desc": "Kies het woord dat de zin verbindt",
+   "prompt": "Welk verbindingswoord past in de zin?",
+   "loading": "Zinnen worden klaargezet"
+  }
+ },
+ "nr": {
+  "relations": {
+   "title": "Amagama aphambene namagama afana ngomqondo",
+   "desc": "Thola eliphambene, nelitjho into ecishe ifane",
+   "askOpp": "Yiliphi igama eliphambene naleli gama?",
+   "askSyn": "Ngiliphi igama elitjho into ecishe ifane?",
+   "noteOpp": "Okuphambene no {w}: {a}",
+   "noteSyn": "{w} no {a}: kutjho into ecishe ifane",
+   "oppTitle": "Amagama aphambene",
+   "oppDesc": "Thola igama eliphambene nelinye nelinye",
+   "synTitle": "Amagama afana ngomqondo",
+   "synDesc": "Thola igama elitjho into ecishe ifane",
+   "loading": "Silungisa amagama"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "yengeza okhunye godu",
+    "ניגוד": "ihlanganisa izinto ezimbili eziphambene",
+    "ויתור": "okuthile kwenzekile nanyana bekukhona obekungakuvimba",
+    "סיבה": "itjho bona kubayini",
+    "תוצאה": "itjho okwenzekile ngebanga lalokho",
+    "תכלית": "itjho bona yenzelwani",
+    "תנאי": "itjho okumele kwenzeke qangi",
+    "זמן": "itjho bona nini",
+    "ברירה": "ikhetha kokubili"
+   },
+   "names": {
+    "הוספה": "isengezo",
+    "ניגוד": "ukuphikisana",
+    "ויתור": "ukuvuma",
+    "סיבה": "imbangela",
+    "תוצאה": "umphumela",
+    "תכלית": "injongo",
+    "תנאי": "umbandela",
+    "זמן": "isikhathi",
+    "ברירה": "ukukhetha"
+   },
+   "title": "Amagama wokuhlanganisa",
+   "desc": "Khetha igama elihlanganisa umutjho",
+   "prompt": "Ngiliphi igama elihlanganisa umutjho?",
+   "loading": "Silungisa imitjho"
+  }
+ },
+ "nso": {
+  "relations": {
+   "title": "Malatodi le mantšu a go swana ka tlhalošo",
+   "desc": "Hwetša lentšu la go fapana le leo le nyakago go swana ka tlhalošo",
+   "askOpp": "Ke lentšu lefe la go fapana?",
+   "askSyn": "Ke lentšu lefe leo le nyakago go swana ka tlhalošo?",
+   "noteOpp": "Lentšu la go fapana le {w}: {a}",
+   "noteSyn": "{w} le {a}: di nyaka go swana ka tlhalošo",
+   "oppTitle": "Malatodi",
+   "oppDesc": "Hwetša lentšu la go fapana la lentšu le lengwe le le lengwe",
+   "synTitle": "Mantšu a go swana ka tlhalošo",
+   "synDesc": "Hwetša lentšu leo le nyakago go swana ka tlhalošo",
+   "loading": "Mantšu a a lokišwa"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "oketša selo se sengwe",
+    "ניגוד": "kgokaganya dilo tše pedi tša go fapana",
+    "ויתור": "selo se diregile, le ge sengwe se be se ka se thibela",
+    "סיבה": "bolela lebaka",
+    "תוצאה": "bolela se se diregilego ka baka la seo",
+    "תכלית": "bolela gore ke ya eng",
+    "תנאי": "bolela seo se swanetšego go direga pele",
+    "זמן": "bolela gore ke neng",
+    "ברירה": "kgetha se tee go tše pedi"
+   },
+   "names": {
+    "הוספה": "koketšo",
+    "ניגוד": "kganetšo",
+    "ויתור": "tumelelo",
+    "סיבה": "sesosa",
+    "תוצאה": "mafelelo",
+    "תכלית": "morero",
+    "תנאי": "maemo",
+    "זמן": "nako",
+    "ברירה": "kgetho"
+   },
+   "title": "Mantšu a go kgokaganya",
+   "desc": "Kgetha lentšu leo le kgokaganyago polelo",
+   "prompt": "Ke lentšu lefe leo le kgokaganyago polelo?",
+   "loading": "Dipolelo di a lokišwa"
+  }
+ },
+ "pl": {
+  "relations": {
+   "title": "Przeciwieństwa i synonimy",
+   "desc": "Znajdź przeciwieństwo i słowo, które znaczy prawie to samo",
+   "askOpp": "Jakie jest przeciwieństwo tego słowa?",
+   "askSyn": "Które słowo znaczy prawie to samo?",
+   "noteOpp": "Przeciwieństwo słowa {w}: {a}",
+   "noteSyn": "{w} i {a}: znaczą prawie to samo",
+   "oppTitle": "Przeciwieństwa",
+   "oppDesc": "Znajdź przeciwieństwo każdego słowa",
+   "synTitle": "Synonimy",
+   "synDesc": "Znajdź słowo, które znaczy prawie to samo",
+   "loading": "Przygotowujemy słowa"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "dodaje jeszcze jedną rzecz",
+    "ניגוד": "łączy dwie przeciwne rzeczy",
+    "ויתור": "coś się stało, choć coś mogło temu przeszkodzić",
+    "סיבה": "mówi dlaczego",
+    "תוצאה": "mówi, co się przez to stało",
+    "תכלית": "mówi po co",
+    "תנאי": "mówi, co musi się stać najpierw",
+    "זמן": "mówi kiedy",
+    "ברירה": "pozwala wybrać jedną z dwóch rzeczy"
+   },
+   "names": {
+    "הוספה": "łączne",
+    "ניגוד": "przeciwstawne",
+    "ויתור": "przyzwalające",
+    "סיבה": "przyczynowe",
+    "תוצאה": "skutkowe",
+    "תכלית": "celowe",
+    "תנאי": "warunkowe",
+    "זמן": "czasowe",
+    "ברירה": "rozłączne"
+   },
+   "title": "Słowa łączące",
+   "desc": "Wybierz słowo, które łączy części zdania",
+   "prompt": "Które słowo łączy części zdania?",
+   "loading": "Przygotowujemy zdania"
+  }
+ },
+ "pt": {
+  "relations": {
+   "title": "Antónimos e sinónimos",
+   "desc": "Encontra o contrário e a palavra que quer dizer quase o mesmo",
+   "askOpp": "Qual é o contrário da palavra?",
+   "askSyn": "Que palavra quer dizer quase o mesmo?",
+   "noteOpp": "O contrário de {w}: {a}",
+   "noteSyn": "{w} e {a}: quase a mesma coisa",
+   "oppTitle": "Antónimos",
+   "oppDesc": "Encontra o contrário de cada palavra",
+   "synTitle": "Sinónimos",
+   "synDesc": "Encontra uma palavra que quer dizer quase o mesmo",
+   "loading": "A preparar as palavras"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "junta mais uma coisa",
+    "ניגוד": "liga duas coisas opostas",
+    "ויתור": "algo aconteceu, mesmo havendo algo contra",
+    "סיבה": "diz porquê",
+    "תוצאה": "diz o que aconteceu por causa disso",
+    "תכלית": "diz para quê",
+    "תנאי": "diz o que tem de acontecer primeiro",
+    "זמן": "diz quando",
+    "ברירה": "escolhe uma de duas"
+   },
+   "names": {
+    "הוספה": "adição",
+    "ניגוד": "oposição",
+    "ויתור": "concessão",
+    "סיבה": "causa",
+    "תוצאה": "consequência",
+    "תכלית": "finalidade",
+    "תנאי": "condição",
+    "זמן": "tempo",
+    "ברירה": "alternativa"
+   },
+   "title": "Palavras de ligação",
+   "desc": "Escolhe a palavra que liga a frase",
+   "prompt": "Que palavra liga a frase?",
+   "loading": "A preparar as frases"
+  }
+ },
+ "ru": {
+  "relations": {
+   "title": "Антонимы и синонимы",
+   "desc": "Найди противоположное слово и слово с похожим значением",
+   "askOpp": "Какое слово противоположно по смыслу?",
+   "askSyn": "Какое слово означает почти то же самое?",
+   "noteOpp": "Противоположное слово к {w}: {a}",
+   "noteSyn": "{w} и {a} значат почти одно и то же",
+   "oppTitle": "Антонимы",
+   "oppDesc": "Найди слово с противоположным значением",
+   "synTitle": "Синонимы",
+   "synDesc": "Найди слово с похожим значением",
+   "loading": "Готовим слова"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "добавляет ещё одно",
+    "ניגוד": "соединяет две противоположные мысли",
+    "ויתור": "что-то случилось, хотя что-то могло помешать",
+    "סיבה": "объясняет почему",
+    "תוצאה": "говорит, что из этого вышло",
+    "תכלית": "объясняет зачем",
+    "תנאי": "говорит, что сначала должно случиться",
+    "זמן": "говорит, когда",
+    "ברירה": "помогает выбрать одно из двух"
+   },
+   "names": {
+    "הוספה": "добавление",
+    "ניגוד": "противопоставление",
+    "ויתור": "уступка",
+    "סיבה": "причина",
+    "תוצאה": "следствие",
+    "תכלית": "цель",
+    "תנאי": "условие",
+    "זמן": "время",
+    "ברירה": "выбор"
+   },
+   "title": "Связывающие слова",
+   "desc": "Выбери слово, которое соединяет части предложения",
+   "prompt": "Какое слово соединяет части предложения?",
+   "loading": "Готовим предложения"
+  }
+ },
+ "sk": {
+  "relations": {
+   "title": "Protiklady a synonymá",
+   "desc": "Nájdi protiklad a slovo s podobným významom",
+   "askOpp": "Aký je protiklad tohto slova?",
+   "askSyn": "Ktoré slovo znamená skoro to isté?",
+   "noteOpp": "Opak slova {w}: {a}",
+   "noteSyn": "{w} a {a}: skoro to isté",
+   "oppTitle": "Protiklady",
+   "oppDesc": "Nájdi protiklad ku každému slovu",
+   "synTitle": "Synonymá",
+   "synDesc": "Nájdi slovo, ktoré znamená skoro to isté",
+   "loading": "Pripravujeme slová"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "pridáva ešte jednu vec",
+    "ניגוד": "spája dve opačné veci",
+    "ויתור": "niečo sa stalo, hoci tomu niečo mohlo zabrániť",
+    "סיבה": "hovorí prečo",
+    "תוצאה": "hovorí, čo sa preto stalo",
+    "תכלית": "hovorí načo",
+    "תנאי": "hovorí, čo sa musí stať najprv",
+    "זמן": "hovorí kedy",
+    "ברירה": "vyberá jednu z dvoch možností"
+   },
+   "names": {
+    "הוספה": "slučovací",
+    "ניגוד": "odporovací",
+    "ויתור": "prípustkový",
+    "סיבה": "príčinný",
+    "תוצאה": "dôsledkový",
+    "תכלית": "účelový",
+    "תנאי": "podmienkový",
+    "זמן": "časový",
+    "ברירה": "vylučovací"
+   },
+   "title": "Spojky",
+   "desc": "Vyber spojku, ktorá sa hodí do vety",
+   "prompt": "Ktorá spojka sa hodí do vety?",
+   "loading": "Pripravujeme vety"
+  }
+ },
+ "ss": {
+  "relations": {
+   "title": "Lokuphambene nemagama lacishe afane",
+   "desc": "Tfola lokuphambene, neligama lelicishe lifane ngencazelo",
+   "askOpp": "Nguliphi ligama leliphambene naleli?",
+   "askSyn": "Nguliphi ligama lelicishe lifane nalo?",
+   "noteOpp": "Lokuphambene na {w}: {a}",
+   "noteSyn": "{w} na {a}: acishe afane ngencazelo",
+   "oppTitle": "Lokuphambene",
+   "oppDesc": "Tfola lokuphambene neligama ngalinye",
+   "synTitle": "Emagama lacishe afane",
+   "synDesc": "Tfola ligama lelicishe lifane ngencazelo",
+   "loading": "Silungisa emagama"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "yengeta lokunye",
+    "ניגוד": "hlanganisa tintfo letimbili letiphikisanako",
+    "ויתור": "kukhona lokwentekile, nobe bekukhona lokungakuvimba",
+    "סיבה": "usho sizatfu",
+    "תוצאה": "usho lokwentekile ngenca yako",
+    "תכלית": "usho kutsi kwentelwani",
+    "תנאי": "usho lokumele kwenteke kucala",
+    "זמן": "usho kutsi nini",
+    "ברירה": "kukhetsa kunye kulokubili"
+   },
+   "names": {
+    "הוספה": "sengeto",
+    "ניגוד": "kuphikisana",
+    "ויתור": "kuvuma",
+    "סיבה": "sizatfu",
+    "תוצאה": "umphumela",
+    "תכלית": "injongo",
+    "תנאי": "umbandzela",
+    "זמן": "sikhatsi",
+    "ברירה": "inkhetfo"
+   },
+   "title": "Emagama ekuhlanganisa",
+   "desc": "Khetsa ligama lelihlanganisa umusho",
+   "prompt": "Nguliphi ligama lelihlanganisa umusho?",
+   "loading": "Silungisa imisho"
+  }
+ },
+ "st": {
+  "relations": {
+   "title": "Mantswe a hanyetsanang le a batlang a tshwana",
+   "desc": "Fumana le hanyetsanang, le le batlang le bolela ntho e tshwanang",
+   "askOpp": "Ke lentswe lefe le hanyetsanang le lentswe lee?",
+   "askSyn": "Ke lentswe lefe le batlang le bolela ntho e tshwanang?",
+   "noteOpp": "Lentswe le hanyetsanang le {w}: {a}",
+   "noteSyn": "{w} le {a}: a batla a bolela ntho e tshwanang",
+   "oppTitle": "Mantswe a hanyetsanang",
+   "oppDesc": "Fumana lentswe le hanyetsanang le lentswe ka leng",
+   "synTitle": "Mantswe a batlang a tshwana",
+   "synDesc": "Fumana lentswe le batlang le bolela ntho e tshwanang",
+   "loading": "Re lokisa mantswe"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "e eketsa ntho e nngwe",
+    "ניגוד": "e hokanya dintho tse hanyetsanang",
+    "ויתור": "e bontsha hore ntho e etsahetse leha ho ne ho ka e thibela",
+    "סיבה": "e bolela lebaka",
+    "תוצאה": "e bolela se etsahetseng ka baka leo",
+    "תכלית": "e bolela hore ke ya eng",
+    "תנאי": "e bolela se lokelang ho etsahala pele",
+    "זמן": "e bolela hore na neng",
+    "ברירה": "e kgetha e nngwe ho tse pedi"
+   },
+   "names": {
+    "הוספה": "tlatsetso",
+    "ניגוד": "kganyetsano",
+    "ויתור": "tumello",
+    "סיבה": "sesosa",
+    "תוצאה": "sephetho",
+    "תכלית": "morero",
+    "תנאי": "maemo",
+    "זמן": "nako",
+    "ברירה": "kgetho"
+   },
+   "title": "Mantswe a hokahanyang",
+   "desc": "Kgetha lentswe le hokahanyang polelo",
+   "prompt": "Ke lentswe lefe le hokahanyang polelo?",
+   "loading": "Re lokisa dipolelo"
+  }
+ },
+ "sw": {
+  "relations": {
+   "title": "Vinyume na visawe",
+   "desc": "Tafuta kinyume na neno lenye maana karibu sawa",
+   "askOpp": "Kinyume cha neno hili ni nini?",
+   "askSyn": "Ni neno gani lenye maana karibu sawa?",
+   "noteOpp": "Kinyume cha {w}: {a}",
+   "noteSyn": "{w} na {a}: maana karibu sawa",
+   "oppTitle": "Vinyume",
+   "oppDesc": "Tafuta kinyume cha kila neno",
+   "synTitle": "Visawe",
+   "synDesc": "Tafuta neno lenye maana karibu sawa",
+   "loading": "Tunaandaa maneno"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "huongeza jambo moja zaidi",
+    "ניגוד": "huunganisha mambo mawili yanayopingana",
+    "ויתור": "jambo limetokea, ingawa kitu kingeweza kulizuia",
+    "סיבה": "husema kwa nini",
+    "תוצאה": "husema kilichotokea kwa sababu hiyo",
+    "תכלית": "husema ni kwa ajili ya nini",
+    "תנאי": "husema nini lazima kitokee kwanza",
+    "זמן": "husema lini",
+    "ברירה": "huchagua kimoja kati ya viwili"
+   },
+   "names": {
+    "הוספה": "nyongeza",
+    "ניגוד": "upinzani",
+    "ויתור": "ukubali",
+    "סיבה": "sababu",
+    "תוצאה": "matokeo",
+    "תכלית": "kusudi",
+    "תנאי": "sharti",
+    "זמן": "wakati",
+    "ברירה": "uchaguzi"
+   },
+   "title": "Maneno ya kuunganisha",
+   "desc": "Chagua neno linalounganisha sentensi",
+   "prompt": "Ni neno gani linalounganisha sentensi?",
+   "loading": "Tunaandaa sentensi"
+  }
+ },
+ "th": {
+  "relations": {
+   "title": "คำตรงข้ามและคำความหมายใกล้กัน",
+   "desc": "หาคำตรงข้าม และคำที่มีความหมายใกล้กัน",
+   "askOpp": "คำนี้มีคำตรงข้ามว่าอะไร",
+   "askSyn": "คำไหนมีความหมายเกือบเหมือนกัน",
+   "noteOpp": "คำตรงข้ามของ {w} คือ {a}",
+   "noteSyn": "{w} กับ {a} มีความหมายใกล้กัน",
+   "oppTitle": "คำตรงข้าม",
+   "oppDesc": "หาคำตรงข้ามของแต่ละคำ",
+   "synTitle": "คำความหมายใกล้กัน",
+   "synDesc": "หาคำที่มีความหมายใกล้กัน",
+   "loading": "กำลังเตรียมคำ"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "เพิ่มอีกอย่างหนึ่ง",
+    "ניגוד": "เชื่อมสองอย่างที่ตรงกันข้าม",
+    "ויתור": "เรื่องหนึ่งเกิดขึ้น แม้จะมีอะไรมาขัด",
+    "סיבה": "บอกเหตุผล",
+    "תוצאה": "บอกผลที่เกิดขึ้น",
+    "תכלית": "บอกว่าทำไปเพื่ออะไร",
+    "תנאי": "บอกสิ่งที่ต้องเกิดก่อน",
+    "זמן": "บอกว่าเมื่อไร",
+    "ברירה": "ให้เลือกอย่างใดอย่างหนึ่ง"
+   },
+   "names": {
+    "הוספה": "เพิ่มความ",
+    "ניגוד": "ขัดแย้ง",
+    "ויתור": "คล้อยตาม",
+    "סיבה": "เหตุ",
+    "תוצאה": "ผล",
+    "תכלית": "จุดประสงค์",
+    "תנאי": "เงื่อนไข",
+    "זמן": "เวลา",
+    "ברירה": "เลือก"
+   },
+   "title": "คำเชื่อม",
+   "desc": "เลือกคำที่ใช้เชื่อมประโยค",
+   "prompt": "คำไหนใช้เชื่อมประโยคนี้",
+   "loading": "กำลังเตรียมประโยค"
+  }
+ },
+ "tn": {
+  "relations": {
+   "title": "Mafoko a a ganetsanang le a a tshwanang ka bokao",
+   "desc": "Batla lefoko le le ganetsanang le le le batlang le tshwana ka bokao",
+   "askOpp": "Lefoko le le ganetsanang le leno ke lefe?",
+   "askSyn": "Ke lefoko lefe le le batlang le tshwana ka bokao?",
+   "noteOpp": "Lefoko le le ganetsanang le {w}: {a}",
+   "noteSyn": "{w} le {a}: a batla a tshwana ka bokao",
+   "oppTitle": "Mafoko a a ganetsanang",
+   "oppDesc": "Batla lefoko le le ganetsanang le lefoko lengwe le lengwe",
+   "synTitle": "Mafoko a a tshwanang ka bokao",
+   "synDesc": "Batla lefoko le le batlang le tshwana ka bokao",
+   "loading": "Re baakanya mafoko"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "oketsa sengwe gape",
+    "ניגוד": "golaganya dilo tse pedi tse di farologaneng",
+    "ויתור": "sengwe se diragetse, le fa sengwe se ne se ka se thibela",
+    "סיבה": "bua gore goreng",
+    "תוצאה": "bua se se diragetseng ka ntlha ya gone",
+    "תכלית": "bua gore ke ka ntlha efe",
+    "תנאי": "bua se se tshwanetseng go diragala pele",
+    "זמן": "bua gore leng",
+    "ברירה": "tlhopha sengwe mo go tse pedi"
+   },
+   "names": {
+    "הוספה": "koketso",
+    "ניגוד": "pharologano",
+    "ויתור": "tetlo",
+    "סיבה": "sesosa",
+    "תוצאה": "ditlamorago",
+    "תכלית": "boikaelelo",
+    "תנאי": "maemo",
+    "זמן": "nako",
+    "ברירה": "tlhopho"
+   },
+   "title": "Mafoko a a golaganyang",
+   "desc": "Tlhopha lefoko le le golaganyang polelo",
+   "prompt": "Ke lefoko lefe le le golaganyang polelo?",
+   "loading": "Re baakanya dipolelo"
+  }
+ },
+ "tr": {
+  "relations": {
+   "title": "Zıt anlamlılar ve eş anlamlılar",
+   "desc": "Zıt anlamlıyı ve neredeyse aynı anlama gelen kelimeyi bul",
+   "askOpp": "Bu kelimenin zıttı nedir?",
+   "askSyn": "Hangi kelime neredeyse aynı anlama gelir?",
+   "noteOpp": "{w} kelimesinin zıttı: {a}",
+   "noteSyn": "{w} ve {a}: anlamları çok yakın",
+   "oppTitle": "Zıt anlamlılar",
+   "oppDesc": "Her kelimenin zıttını bul",
+   "synTitle": "Eş anlamlılar",
+   "synDesc": "Neredeyse aynı anlama gelen bir kelime bul",
+   "loading": "Kelimeler hazırlanıyor"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "bir şey daha ekler",
+    "ניגוד": "zıt iki şeyi bağlar",
+    "ויתור": "bir şey onu durdurabilirdi ama yine de oldu",
+    "סיבה": "nedenini söyler",
+    "תוצאה": "bunun sonucunda ne olduğunu söyler",
+    "תכלית": "ne için olduğunu söyler",
+    "תנאי": "önce ne olması gerektiğini söyler",
+    "זמן": "ne zaman olduğunu söyler",
+    "ברירה": "iki şeyden birini seçtirir"
+   },
+   "names": {
+    "הוספה": "ekleme",
+    "ניגוד": "karşıtlık",
+    "ויתור": "ödünleme",
+    "סיבה": "neden",
+    "תוצאה": "sonuç",
+    "תכלית": "amaç",
+    "תנאי": "koşul",
+    "זמן": "zaman",
+    "ברירה": "seçme"
+   },
+   "title": "Bağlaçlar",
+   "desc": "Cümleyi bağlayan kelimeyi seç",
+   "prompt": "Cümleyi hangi kelime bağlıyor?",
+   "loading": "Cümleler hazırlanıyor"
+  }
+ },
+ "ts": {
+  "relations": {
+   "title": "Marito lama hambaneke ni lama fanaka",
+   "desc": "Kuma rito leri hambaneke, ni leri vulaka ku fana",
+   "askOpp": "Hi rihi rito leri hambaneke?",
+   "askSyn": "Hi rihi rito leri vulaka ku fana?",
+   "noteOpp": "Rito leri hambaneke na {w}: {a}",
+   "noteSyn": "{w} na {a}: swi vula ku fana",
+   "oppTitle": "Marito lama hambaneke",
+   "oppDesc": "Kuma rito leri hambaneke eka rito rin'wana ni rin'wana",
+   "synTitle": "Marito lama fanaka",
+   "synDesc": "Kuma rito leri vulaka ku fana",
+   "loading": "Ha lunghiselela marito"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "engetela xin'wana xin'we",
+    "ניגוד": "hlanganisa swilo swimbirhi leswi hambaneke",
+    "ויתור": "xilo xi endleke hambileswi a ku ri ni lexi a xi nga xi sivela",
+    "סיבה": "vulaka leswaku ha yini",
+    "תוצאה": "vulaka leswi endleke hikwalaho ka swona",
+    "תכלית": "vulaka leswaku i swa yini",
+    "תנאי": "vulaka leswi faneleke ku rhanga hi ku endleka",
+    "זמן": "vulaka nkarhi",
+    "ברירה": "ku hlawula xin'we eka swimbirhi"
+   },
+   "names": {
+    "הוספה": "engetelo",
+    "ניגוד": "phambano",
+    "ויתור": "mpfumelelo",
+    "סיבה": "xivangelo",
+    "תוצאה": "vuyelo",
+    "תכלית": "xikongomelo",
+    "תנאי": "xipimelo",
+    "זמן": "nkarhi",
+    "ברירה": "nhlawulo"
+   },
+   "title": "Marito yo hlanganisa",
+   "desc": "Hlawula rito leri hlanganisaka xivulwa",
+   "prompt": "Hi rihi rito leri hlanganisaka xivulwa?",
+   "loading": "Ha lunghiselela swivulwa"
+  }
+ },
+ "uk": {
+  "relations": {
+   "title": "Антоніми й синоніми",
+   "desc": "Знайди протилежне слово і слово з майже таким самим значенням",
+   "askOpp": "Яке слово протилежне?",
+   "askSyn": "Яке слово означає майже те саме?",
+   "noteOpp": "Протилежне до слова {w}: {a}",
+   "noteSyn": "{w} і {a} означають майже те саме",
+   "oppTitle": "Антоніми",
+   "oppDesc": "Знайди протилежне до кожного слова",
+   "synTitle": "Синоніми",
+   "synDesc": "Знайди слово з майже таким самим значенням",
+   "loading": "Готуємо слова"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "додає ще щось",
+    "ניגוד": "з'єднує дві протилежні речі",
+    "ויתור": "щось сталося, хоча щось могло завадити",
+    "סיבה": "каже чому",
+    "תוצאה": "каже, що сталося через це",
+    "תכלית": "каже для чого",
+    "תנאי": "каже, що має статися спочатку",
+    "זמן": "каже коли",
+    "ברירה": "вибір одного з двох"
+   },
+   "names": {
+    "הוספה": "єднання",
+    "ניגוד": "протиставлення",
+    "ויתור": "допуст",
+    "סיבה": "причина",
+    "תוצאה": "наслідок",
+    "תכלית": "мета",
+    "תנאי": "умова",
+    "זמן": "час",
+    "ברירה": "розділовість"
+   },
+   "title": "Слова-зв'язки",
+   "desc": "Обери слово, яке з'єднує частини речення",
+   "prompt": "Яке слово з'єднує частини речення?",
+   "loading": "Готуємо речення"
+  }
+ },
+ "ve": {
+  "relations": {
+   "title": "Zwo fhambanaho na maipfi a fanaho",
+   "desc": "Wana ḽo fhambanaho, na ipfi ḽi ambaho zwi ṱoḓaho u fana",
+   "askOpp": "Ndi ḽifhio ipfi ḽi fhambanaho na ḽeneḽi?",
+   "askSyn": "Ndi ḽifhio ipfi ḽi ambaho zwi ṱoḓaho u fana?",
+   "noteOpp": "Zwo fhambanaho na {w}: {a}",
+   "noteSyn": "{w} na {a}: zwi ṱoḓou fana",
+   "oppTitle": "Zwo fhambanaho",
+   "oppDesc": "Wana ḽo fhambanaho na ipfi ḽiṅwe na ḽiṅwe",
+   "synTitle": "Maipfi a fanaho",
+   "synDesc": "Wana ipfi ḽi ambaho zwi ṱoḓaho u fana",
+   "loading": "Ri khou lugisa maipfi"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "ḽi engedza tshithu tshinwe",
+    "ניגוד": "ḽi ṱuma zwithu zwivhili zwo fhambanaho",
+    "ויתור": "zwo itea naho ho vha na tshingavhaho tshi tshi zwi thivhela",
+    "סיבה": "ḽi amba uri ndi ngani",
+    "תוצאה": "ḽi amba zwe zwa itea nga nṱhani yazwo",
+    "תכלית": "ḽi amba uri ndi zwa mini",
+    "תנאי": "ḽi amba zwi fanelaho u thoma u itea",
+    "זמן": "ḽi amba uri lini",
+    "ברירה": "u nanga tshithu tshithihi kha zwivhili"
+   },
+   "names": {
+    "הוספה": "engedzo",
+    "ניגוד": "phambano",
+    "ויתור": "thendelo",
+    "סיבה": "tshiitisi",
+    "תוצאה": "mvelelo",
+    "תכלית": "ndivho",
+    "תנאי": "nyimele",
+    "זמן": "tshifhinga",
+    "ברירה": "khetho"
+   },
+   "title": "Maipfi a ṱumanyaho",
+   "desc": "Nanga ipfi ḽi ṱumanyaho fhungo",
+   "prompt": "Ndi ḽifhio ipfi ḽi ṱumanyaho fhungo?",
+   "loading": "Ri khou lugisa mafhungo"
+  }
+ },
+ "vi": {
+  "relations": {
+   "title": "Từ trái nghĩa và gần nghĩa",
+   "desc": "Tìm từ trái nghĩa và từ gần nghĩa",
+   "askOpp": "Từ này trái nghĩa với từ nào?",
+   "askSyn": "Từ nào gần nghĩa với từ này?",
+   "noteOpp": "Từ trái nghĩa của {w}: {a}",
+   "noteSyn": "{w} và {a}: gần nghĩa",
+   "oppTitle": "Từ trái nghĩa",
+   "oppDesc": "Tìm từ trái nghĩa của mỗi từ",
+   "synTitle": "Từ gần nghĩa",
+   "synDesc": "Tìm một từ gần nghĩa",
+   "loading": "Đang chuẩn bị các từ"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "thêm một ý nữa",
+    "ניגוד": "nối hai ý trái ngược",
+    "ויתור": "việc vẫn xảy ra dù có điều có thể ngăn lại",
+    "סיבה": "nói vì sao",
+    "תוצאה": "nói điều xảy ra vì thế",
+    "תכלית": "nói để làm gì",
+    "תנאי": "nói điều cần xảy ra trước",
+    "זמן": "nói khi nào",
+    "ברירה": "chọn một trong hai"
+   },
+   "names": {
+    "הוספה": "bổ sung",
+    "ניגוד": "tương phản",
+    "ויתור": "nhượng bộ",
+    "סיבה": "nguyên nhân",
+    "תוצאה": "kết quả",
+    "תכלית": "mục đích",
+    "תנאי": "điều kiện",
+    "זמן": "thời gian",
+    "ברירה": "lựa chọn"
+   },
+   "title": "Từ nối",
+   "desc": "Chọn từ nối đúng cho câu",
+   "prompt": "Từ nào nối đúng câu này?",
+   "loading": "Đang chuẩn bị các câu"
+  }
+ },
+ "xh": {
+  "relations": {
+   "title": "Izichasi nezithethantonye",
+   "desc": "Fumana isichasi, uze ufumane nelithetha phantse into enye",
+   "askOpp": "Leliphi isichasi seli gama?",
+   "askSyn": "Leliphi igama elithetha phantse into enye?",
+   "noteOpp": "Isichasi sika {w}: {a}",
+   "noteSyn": "{w} no {a}: phantse ziyafana ngentsingiselo",
+   "oppTitle": "Izichasi",
+   "oppDesc": "Fumana isichasi segama ngalinye",
+   "synTitle": "Izithethantonye",
+   "synDesc": "Fumana igama elithetha phantse into enye",
+   "loading": "Silungisa amagama"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "yongeza enye into",
+    "ניגוד": "idibanisa izinto ezichaseneyo",
+    "ויתור": "into yenzekile, nangona bekukho into enokuyimisa",
+    "סיבה": "ichaza isizathu",
+    "תוצאה": "ichaza isiphumo",
+    "תכלית": "ichaza ukuba yenzelwe ntoni",
+    "תנאי": "ichaza omawenzeke kuqala",
+    "זמן": "ichaza ukuba nini",
+    "ברירה": "ibonisa ukukhetha phakathi kwezimbini"
+   },
+   "names": {
+    "הוספה": "isongezo",
+    "ניגוד": "uchasano",
+    "ויתור": "imvume",
+    "סיבה": "isizathu",
+    "תוצאה": "isiphumo",
+    "תכלית": "injongo",
+    "תנאי": "imeko",
+    "זמן": "ixesha",
+    "ברירה": "ukhetho"
+   },
+   "title": "Amagama adibanisayo",
+   "desc": "Khetha igama elidibanisa isivakalisi",
+   "prompt": "Leliphi igama elidibanisa isivakalisi?",
+   "loading": "Silungisa izivakalisi"
+  }
+ },
+ "zh-CN": {
+  "relations": {
+   "title": "反义词和近义词",
+   "desc": "找出意思相反的词和意思差不多的词",
+   "askOpp": "这个词的反义词是什么？",
+   "askSyn": "哪个词和它的意思差不多？",
+   "noteOpp": "{w}的反义词是：{a}",
+   "noteSyn": "{w}和{a}：意思差不多",
+   "oppTitle": "反义词",
+   "oppDesc": "找出每个词的反义词",
+   "synTitle": "近义词",
+   "synDesc": "找出一个意思差不多的词",
+   "loading": "正在准备词语"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "再加一件事",
+    "ניגוד": "把两件相反的事连起来",
+    "ויתור": "有阻碍，也还是发生了",
+    "סיבה": "说明原因",
+    "תוצאה": "说明因此发生了什么",
+    "תכלית": "说明是为了什么",
+    "תנאי": "说明先要满足什么",
+    "זמן": "说明什么时候",
+    "ברירה": "在两个里面选一个"
+   },
+   "names": {
+    "הוספה": "并列",
+    "ניגוד": "转折",
+    "ויתור": "让步",
+    "סיבה": "原因",
+    "תוצאה": "结果",
+    "תכלית": "目的",
+    "תנאי": "条件",
+    "זמן": "时间",
+    "ברירה": "选择"
+   },
+   "title": "连接词",
+   "desc": "选出能把句子连起来的词",
+   "prompt": "哪个词能把句子连起来？",
+   "loading": "正在准备句子"
+  }
+ },
+ "zh-TW": {
+  "relations": {
+   "title": "相反詞和近義詞",
+   "desc": "找出相反詞和意思差不多的詞",
+   "askOpp": "這個詞的相反詞是什麼？",
+   "askSyn": "哪個詞意思差不多？",
+   "noteOpp": "{w}的相反詞：{a}",
+   "noteSyn": "{w}和{a}：意思差不多",
+   "oppTitle": "相反詞",
+   "oppDesc": "找出每個詞的相反詞",
+   "synTitle": "近義詞",
+   "synDesc": "找出意思差不多的詞",
+   "loading": "正在準備詞語"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "再加上一件事",
+    "ניגוד": "把兩件相反的事連起來",
+    "ויתור": "雖然有阻礙，事情還是發生了",
+    "סיבה": "說明原因",
+    "תוצאה": "說明因此發生了什麼事",
+    "תכלית": "說明是為了什麼",
+    "תנאי": "說明先要發生什麼事",
+    "זמן": "說明在什麼時候",
+    "ברירה": "在兩個裡面選一個"
+   },
+   "names": {
+    "הוספה": "並列",
+    "ניגוד": "轉折",
+    "ויתור": "讓步",
+    "סיבה": "原因",
+    "תוצאה": "結果",
+    "תכלית": "目的",
+    "תנאי": "條件",
+    "זמן": "時間",
+    "ברירה": "選擇"
+   },
+   "title": "連接詞",
+   "desc": "選出能把句子連起來的詞",
+   "prompt": "哪個詞能把句子連起來？",
+   "loading": "正在準備句子"
+  }
+ },
+ "zu": {
+  "relations": {
+   "title": "Okuphambene namagama acishe afane",
+   "desc": "Thola okuphambene negama, negama elisho cishe okufanayo",
+   "askOpp": "Yiliphi igama eliphambene naleli gama?",
+   "askSyn": "Yiliphi igama elisho cishe okufanayo?",
+   "noteOpp": "Okuphambene negama elithi {w}: {a}",
+   "noteSyn": "Amagama athi {w} no {a}: acishe afane ngencazelo",
+   "oppTitle": "Okuphambene",
+   "oppDesc": "Thola okuphambene negama ngalinye",
+   "synTitle": "Amagama acishe afane",
+   "synDesc": "Thola igama elisho cishe okufanayo",
+   "loading": "Silungisa amagama"
+  },
+  "connectives": {
+   "notes": {
+    "הוספה": "wengeza okunye",
+    "ניגוד": "hlanganisa izinto ezimbili eziphikisanayo",
+    "ויתור": "isho ukuthi into yenzeka noma kukhona obekungayimisa",
+    "סיבה": "usho ukuthi kungani",
+    "תוצאה": "usho okwenzeke ngenxa yalokho",
+    "תכלית": "usho ukuthi kwenzelwani",
+    "תנאי": "usho okumele kwenzeke kuqala",
+    "זמן": "usho ukuthi nini",
+    "ברירה": "ukhetha okukodwa kokubili"
+   },
+   "names": {
+    "הוספה": "isengezo",
+    "ניגוד": "ukuphikisa",
+    "ויתור": "ukuvuma",
+    "סיבה": "imbangela",
+    "תוצאה": "umphumela",
+    "תכלית": "inhloso",
+    "תנאי": "umbandela",
+    "זמן": "isikhathi",
+    "ברירה": "ukukhetha"
+   },
+   "title": "Amagama axhumanisayo",
+   "desc": "Khetha igama elixhumanisa umusho",
+   "prompt": "Yiliphi igama elixhumanisa umusho?",
+   "loading": "Silungisa imisho"
+  }
+ }
+}

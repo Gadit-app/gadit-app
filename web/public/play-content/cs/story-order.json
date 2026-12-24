@@ -1,0 +1,476 @@
+{
+ "g12": [
+  {
+   "t": "Ranní úklid",
+   "e": "🏠",
+   "s": [
+    "Anička je doma v pokoji.",
+    "Nejprve srovná plyšáky na postel.",
+    "Potom posbírá kostky do krabice.",
+    "Nakonec je pokoj hezky čistý."
+   ]
+  },
+  {
+   "t": "Ve škole",
+   "e": "✏️",
+   "s": [
+    "Matěj sedí ve škole v lavici.",
+    "Paní učitelka rozdá dětem sešity.",
+    "Pak Matěj napíše první řádek.",
+    "Nakonec si zvedne ruku."
+   ]
+  },
+  {
+   "t": "Na hřišti",
+   "e": "🛝",
+   "s": [
+    "Kuba a Tereza jsou na hřišti.",
+    "Nejdřív si půjčí modrý míč.",
+    "Potom spolu hrají na přihrávky.",
+    "Nakonec jdou domů spokojení."
+   ]
+  },
+  {
+   "t": "Kočka Mína",
+   "e": "🐱",
+   "s": [
+    "Sára je doma s kočkou.",
+    "Nejprve Míně nasype granule.",
+    "Pak jí dolije čerstvou vodu.",
+    "Nakonec kočka spokojeně přede."
+   ]
+  },
+  {
+   "t": "Ráno ve chlévě",
+   "e": "🐄",
+   "s": [
+    "Ondra je u dědy ve chlévě.",
+    "Nejprve pohladí malou jalovici.",
+    "Potom nasype slepicím zrní.",
+    "Nakonec dědovi podá vědro."
+   ]
+  },
+  {
+   "t": "V lese",
+   "e": "🌲",
+   "s": [
+    "Klára jde s mámou lesem.",
+    "Nejdřív slyší datla na stromě.",
+    "Pak spolu najdou velké kapradí.",
+    "Nakonec si sednou na pařez."
+   ]
+  },
+  {
+   "t": "Na zahradě",
+   "e": "🌱",
+   "s": [
+    "Filip stojí se strejdou na zahradě.",
+    "Nejprve vykopou malou jamku.",
+    "Potom do ní dají sazenici.",
+    "Nakonec ji zalijí konví."
+   ]
+  },
+  {
+   "t": "Jablečný koláč",
+   "e": "🥧",
+   "s": [
+    "Bára je s babičkou v kuchyni.",
+    "Nejdřív společně nastrouhají jablka.",
+    "Pak těsto nalijí na plech.",
+    "Nakonec byt krásně voní."
+   ]
+  },
+  {
+   "t": "Na bruslích",
+   "e": "⛸️",
+   "s": [
+    "Adam je se sestrou na zimáku.",
+    "Nejdřív si pevně zaváže brusle.",
+    "Potom opatrně vyjede na led.",
+    "Nakonec udělá malé kolečko."
+   ]
+  },
+  {
+   "t": "Velká stavebnice",
+   "e": "🧱",
+   "s": [
+    "Eliška sedí s bráchou v pokoji.",
+    "Nejprve vysypou kostky na koberec.",
+    "Pak hledají dlouhé červené díly.",
+    "Nakonec postaví vysokou věž."
+   ]
+  },
+  {
+   "t": "Výlet vlakem",
+   "e": "🚆",
+   "s": [
+    "Jonáš stojí s tátou na nádraží.",
+    "Nejdřív nastoupí do žlutého vlaku.",
+    "Potom z okna sleduje pole.",
+    "Nakonec vystoupí u hradu."
+   ]
+  },
+  {
+   "t": "U moře",
+   "e": "🌊",
+   "s": [
+    "Linda je s rodiči u moře.",
+    "Nejdřív si staví hrad z písku.",
+    "Pak sbírá malé bílé mušle.",
+    "Nakonec poslouchá šumění vln."
+   ]
+  },
+  {
+   "t": "Krmení kachen",
+   "e": "🦆",
+   "s": [
+    "Nela je s dědou v parku.",
+    "Nejprve dojdou k rybníku.",
+    "Potom hodí kachnám trochu krmiva.",
+    "Nakonec sedí spolu na lavičce."
+   ]
+  },
+  {
+   "t": "První sníh",
+   "e": "❄️",
+   "s": [
+    "Vojta stojí ráno před domem.",
+    "Nejdřív uvidí bílý sníh.",
+    "Pak si oblékne teplé rukavice.",
+    "Nakonec udělá malou kouli."
+   ]
+  },
+  {
+   "t": "Narozeninový den",
+   "e": "🎂",
+   "s": [
+    "Amálka je doma s kamarády.",
+    "Nejdřív sfoukne svíčky na dortu.",
+    "Potom rozbalí modrý balíček.",
+    "Nakonec všichni tleskají a smějí."
+   ]
+  },
+  {
+   "t": "Pomoc mamince",
+   "e": "🧺",
+   "s": [
+    "Šimon je s maminkou v koupelně.",
+    "Nejdřív rozdělí prádlo do hromádek.",
+    "Pak spolu naplní pračku.",
+    "Nakonec zmáčkne kulaté tlačítko."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Nová průkazka",
+   "e": "📚",
+   "s": [
+    "Daniela stojí po škole v městské knihovně.",
+    "Nejprve vyplní s maminkou krátkou přihlášku.",
+    "Potom paní knihovnice ukáže dětské oddělení.",
+    "Pak si Daniela vybere knihu o koních.",
+    "Nakonec si novou průkazku schová do penálu."
+   ]
+  },
+  {
+   "t": "Ranní trh",
+   "e": "🍎",
+   "s": [
+    "Radek jde s tetou na sobotní trh.",
+    "Nejdřív ucítí vůni jahod a kopru.",
+    "Potom teta vybere rajčata a mrkev.",
+    "Pak Radek odnese plátěnou tašku k pokladně.",
+    "Nakonec doma společně uvaří zeleninovou polévku."
+   ]
+  },
+  {
+   "t": "Papírová duha",
+   "e": "🌈",
+   "s": [
+    "Ema sedí ve třídě u přírodovědného stolku.",
+    "Nejprve ponoří konec papíru do barevné vody.",
+    "Potom voda papírem pomalu vystoupá vzhůru.",
+    "Pak se nahoře setkají různé barvy.",
+    "Nakonec Ema vidí na papíře malou duhu."
+   ]
+  },
+  {
+   "t": "Budka pro sýkorky",
+   "e": "🐦",
+   "s": [
+    "Petr pracuje s dědou v dílně za domem.",
+    "Nejprve spolu změří prkénka podle obrázku.",
+    "Potom děda spojí díly malými vruty.",
+    "Pak Petr natře budku hnědou barvou.",
+    "Nakonec ji pověsí na jabloň v zahradě."
+   ]
+  },
+  {
+   "t": "Plakát o vodě",
+   "e": "💧",
+   "s": [
+    "Kristýna sedí ve škole u velkého stolu.",
+    "Nejprve vystřihne modrý nápis o vodě.",
+    "Potom nalepí obrázky mraků a řek.",
+    "Pak dopíše, že voda se vypařuje.",
+    "Nakonec jejich skupina plakát vystaví na chodbě."
+   ]
+  },
+  {
+   "t": "U potoka",
+   "e": "🐸",
+   "s": [
+    "Julie kráčí se třídou kolem lesního potoka.",
+    "Nejprve pozoruje pulce v mělké tůni.",
+    "Potom učitel vysvětlí, že z nich rostou žáby.",
+    "Pak si Julie nakreslí list vrby.",
+    "Nakonec celá třída pokračuje po stezce dál."
+   ]
+  },
+  {
+   "t": "Ředkvičky v hlíně",
+   "e": "🪴",
+   "s": [
+    "Tobiáš klečí s babičkou na malé zahrádce.",
+    "Nejprve udělají mělké řádky v hlíně.",
+    "Potom do nich nasypou semínka ředkviček.",
+    "Pak záhon opatrně pokropí konví s vodou.",
+    "Nakonec si zapíší datum na dřívko."
+   ]
+  },
+  {
+   "t": "Voňavý bramborák",
+   "e": "🥔",
+   "s": [
+    "Hanka stojí s tatínkem doma v kuchyni.",
+    "Nejprve společně nastrouhají brambory do mísy.",
+    "Potom přidají vejce, česnek a majoránku.",
+    "Pak tatínek smaží těsto na pánvi.",
+    "Nakonec si oba dají křupavý oběd."
+   ]
+  },
+  {
+   "t": "Běh v parku",
+   "e": "🏃",
+   "s": [
+    "Lea trénuje s oddílem v městském parku.",
+    "Nejprve si všichni pomalu rozklusají nohy.",
+    "Potom trenér ukáže krátký běžecký okruh.",
+    "Pak Lea doběhne do cíle rychleji.",
+    "Nakonec se vydýchá a napije vody."
+   ]
+  },
+  {
+   "t": "Šnorchl na pláži",
+   "e": "🤿",
+   "s": [
+    "Ondřej je s rodiči na kamenité pláži.",
+    "Nejdřív si nasadí masku a šnorchl.",
+    "Potom ve vodě zahlédne hejna malých ryb.",
+    "Pak mamince ukáže krásnou pruhovanou lasturu.",
+    "Nakonec si všichni sednou do stínu."
+   ]
+  },
+  {
+   "t": "Podzimní vítr",
+   "e": "🍂",
+   "s": [
+    "Barbora jde odpoledne s bratrem do sadu.",
+    "Nejprve se zvedne chladný podzimní vítr.",
+    "Potom z jabloní začnou padat žluté listy.",
+    "Pak děti nasbírají listy do košíku.",
+    "Nakonec doma společně vytvoří barevnou koláž."
+   ]
+  },
+  {
+   "t": "Na hradě",
+   "e": "🏰",
+   "s": [
+    "Robin přijel se třídou na starý hrad.",
+    "Nejprve průvodkyně otevře těžkou dřevěnou bránu.",
+    "Potom děti vystoupají po točitých schodech.",
+    "Pak Robin z věže uvidí řeku.",
+    "Nakonec si třída koupí pohledy domů."
+   ]
+  },
+  {
+   "t": "Tajemství krabice",
+   "e": "🎁",
+   "s": [
+    "Nikola slaví narozeniny doma v obýváku.",
+    "Nejprve od kamarádů dostane velkou krabici.",
+    "Potom opatrně rozváže lesklou modrou stuhu.",
+    "Pak uvnitř objeví sadu na malování.",
+    "Nakonec všem ukáže první namalovaný obrázek."
+   ]
+  },
+  {
+   "t": "Třídění odpadu",
+   "e": "♻️",
+   "s": [
+    "Viktor stojí s mamkou u domu.",
+    "Nejprve vysypou papír do modré popelnice.",
+    "Potom sklenice odnesou do zeleného kontejneru.",
+    "Pak mamka vysvětlí, proč se odpad třídí.",
+    "Nakonec Viktor doma hledá další papír."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Zamlžená sklenice",
+   "e": "🧪",
+   "s": [
+    "Karolína seděla ve školní laboratoři u vysokého stolu s pomůckami.",
+    "Nejprve nalila do sklenice teplou vodu a chvíli čekala.",
+    "Potom přiložila na hrdlo talířek s několika kostkami ledu.",
+    "Pak se na spodní straně talířku objevily drobné kapky.",
+    "Nakonec pochopila, že pára se ochlazením mění znovu ve vodu."
+   ]
+  },
+  {
+   "t": "Od zrna k chlebu",
+   "e": "🌾",
+   "s": [
+    "Jáchym stál s babičkou v malé pekárně na návsi.",
+    "Nejprve pekař ukázal mouku, která vznikla mletím obilných zrn.",
+    "Potom smíchal mouku, vodu, sůl a kvásek do těsta.",
+    "Pak bochníky v teple nakynuly, protože kvasinky vytvářely bublinky plynu.",
+    "Nakonec pec vydechla vůni a křupavé chleby zhnědly."
+   ]
+  },
+  {
+   "t": "U včelína",
+   "e": "🐝",
+   "s": [
+    "Matyáš stál s dědou u včelína za ovocným sadem.",
+    "Nejprve pozoroval včely, jak nosí pyl na zadních nožkách.",
+    "Potom děda vysvětlil, že z nektaru vzniká v úlu med.",
+    "Pak Matyáš ochutnal lžičku světlého medu z jarních květů.",
+    "Nakonec si zapsal, proč jsou včely pro sady užitečné."
+   ]
+  },
+  {
+   "t": "Hledání odpovědi",
+   "e": "📖",
+   "s": [
+    "Veronika seděla po vyučování v tiché městské knihovně u atlasů.",
+    "Nejprve otevřela encyklopedii a našla heslo o sopkách.",
+    "Potom si přečetla, že láva je roztavená hornina.",
+    "Pak zakreslila do sešitu kužel, kráter a podzemní komoru.",
+    "Nakonec připravila referát, kterému bude zítra dobře rozumět."
+   ]
+  },
+  {
+   "t": "Malý robot",
+   "e": "🤖",
+   "s": [
+    "David pracoval v družině u stolu se stavebnicí a návodem.",
+    "Nejprve spojil podvozek, kola a držák pro malý motor.",
+    "Potom přidal baterii, protože motor potřebuje elektrickou energii.",
+    "Pak po zapnutí robot pomalu přejel přes nalepenou čáru.",
+    "Nakonec David upravil kolečko, aby jízda byla rovnější."
+   ]
+  },
+  {
+   "t": "Opravené kolo",
+   "e": "🚲",
+   "s": [
+    "Tereza byla s tatínkem v garáži u svého kola.",
+    "Nejprve objevili, že řetěz spadl z ozubeného kolečka.",
+    "Potom tatínek řetěz nasadil a otočil pedály dozadu.",
+    "Pak Tereza hadrem setřela špínu a rám se zaleskl.",
+    "Nakonec se projela po dvoře a kolo tiše jelo."
+   ]
+  },
+  {
+   "t": "Kompost na zahradě",
+   "e": "🌿",
+   "s": [
+    "Štěpán stál s mamkou u kompostéru v zadní zahradě.",
+    "Nejprve do něj vysypal slupky od jablek a mrkve.",
+    "Potom přidal suché listí, aby směs nebyla příliš mokrá.",
+    "Pak mamka vysvětlila, že drobní rozkladači mění zbytky na humus.",
+    "Nakonec si Štěpán představil, jak humus vyživí příští rajčata."
+   ]
+  },
+  {
+   "t": "Slaná voda",
+   "e": "🌊",
+   "s": [
+    "Bětka stála s rodiči na břehu klidného moře.",
+    "Nejprve si všimla, že po koupání chutnají rty slaně.",
+    "Potom jí táta řekl, že moře obsahuje rozpuštěné soli.",
+    "Pak společně pozorovali, jak se na kamenech třpytí kapky.",
+    "Nakonec Bětka naplnila lahvičku pískem na malou památku."
+   ]
+  },
+  {
+   "t": "V technickém muzeu",
+   "e": "⚙️",
+   "s": [
+    "Mikuláš procházel se třídou velkým technickým muzeem v Brně.",
+    "Nejprve si prohlédl starý psací stroj s kovovými písmeny.",
+    "Potom průvodce ukázal parní stroj, který poháněla vodní pára.",
+    "Pak Mikuláš otočil klikou modelu a sledoval pohyb ozubených kol.",
+    "Nakonec si do zápisníku poznamenal nápady pro domácí model."
+   ]
+  },
+  {
+   "t": "Ranní pozorování",
+   "e": "🐦",
+   "s": [
+    "Eliška seděla s dalekohledem v parku u rybníka.",
+    "Nejprve na hladině uviděla lysku s bílým čelem.",
+    "Potom z rákosí vyletěl sameček kachny s lesklou hlavou.",
+    "Pak si Eliška zapsala barvy peří i tvar zobáku.",
+    "Nakonec doma pečlivě porovnala poznámky s atlasem ptáků."
+   ]
+  },
+  {
+   "t": "Keramický hrnek",
+   "e": "🏺",
+   "s": [
+    "Lucie byla v kroužku keramiky u pracovního ponku.",
+    "Nejprve z kusu hlíny vytvarovala váleček a dno.",
+    "Potom okraje uhladila mokrými prsty, aby při sušení nepopraskaly.",
+    "Pak přidala ouško a na bok vyrýpla drobné lístky.",
+    "Nakonec hrnek odložila schnout před pozdějším vypálením v peci."
+   ]
+  },
+  {
+   "t": "Meruňková marmeláda",
+   "e": "🍑",
+   "s": [
+    "Sabina stála s babičkou v kuchyni plné zralých meruněk.",
+    "Nejprve společně ovoce omyly, vypeckovaly a nakrájely na kousky.",
+    "Potom meruňky vařily s trochou cukru, až změkly.",
+    "Pak Sabina směs promíchala a zjistila, že houstne.",
+    "Nakonec naplnily skleničky a popsaly je letošním datem."
+   ]
+  },
+  {
+   "t": "Na řece",
+   "e": "🛶",
+   "s": [
+    "Vilém seděl s instruktorkou v kánoi na klidné řece.",
+    "Nejprve mu ukázala, jak ponořit list pádla vedle lodi.",
+    "Potom Vilém zabral střídavě na obou stranách, aby jel rovně.",
+    "Pak kánoe tiše proplula kolem vrby a rákosí.",
+    "Nakonec přirazili ke břehu a Vilém vystoupil mnohem jistěji."
+   ]
+  },
+  {
+   "t": "Hvězdný dárek",
+   "e": "🔭",
+   "s": [
+    "Adéla slavila narozeniny večer na zahradě za domem.",
+    "Nejprve rozbalila dlouhou krabici s malým novým dalekohledem.",
+    "Potom jí strýc ukázal, jak zaostřit obraz otáčením kolečka.",
+    "Pak Adéla na obloze našla Měsíc s jasnými krátery.",
+    "Nakonec si přála, aby příště zahlédla i Jupiterovy měsíce."
+   ]
+  }
+ ]
+}

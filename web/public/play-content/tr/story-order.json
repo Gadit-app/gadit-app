@@ -1,0 +1,476 @@
+{
+ "g12": [
+  {
+   "t": "Sıcak Çorba",
+   "e": "🍲",
+   "s": [
+    "Elif evde annesiyle mutfaktaydı.",
+    "Önce tencereye su koydular.",
+    "Sonra mercimek ve tuz eklediler.",
+    "En son sıcak çorbayı gülerek içtiler."
+   ]
+  },
+  {
+   "t": "Sınıfta Yazı",
+   "e": "✏️",
+   "s": [
+    "Can sabah okulda sınıfındaydı.",
+    "Önce öğretmeni defterleri dağıttı.",
+    "Sonra Can kısa bir öykü yazdı.",
+    "Ders bitince yazısını gururla okudu."
+   ]
+  },
+  {
+   "t": "Parkta Buluşma",
+   "e": "🪁",
+   "s": [
+    "Ayşe parkta arkadaşı Eceyle buluştu.",
+    "Önce birlikte ip atladılar.",
+    "Sonra bankta elma paylaştılar.",
+    "En sonda eve neşeyle döndüler."
+   ]
+  },
+  {
+   "t": "Boncuk'un Günü",
+   "e": "🐱",
+   "s": [
+    "Mert evde kedisi Boncuk ileydi.",
+    "Önce mama kabını doldurdu.",
+    "Sonra Boncuk yünü patisiyle itti.",
+    "En son koltukta birlikte uyudular."
+   ]
+  },
+  {
+   "t": "Çiftlik Sabahı",
+   "e": "🐔",
+   "s": [
+    "Zeynep sabah çiftlikte dedesiyleydi.",
+    "Önce tavuklara yem serpti.",
+    "Sonra ineğin suyunu yeniledi.",
+    "En son taze yumurtaları sepete koydu."
+   ]
+  },
+  {
+   "t": "Renkli Gökyüzü",
+   "e": "🌈",
+   "s": [
+    "Deniz tepede babasıyla yürüdü.",
+    "Önce rüzgâr yaprakları savurdu.",
+    "Sonra gökte renkli bir gökkuşağı çıktı.",
+    "En son manzaraya sessizce baktılar."
+   ]
+  },
+  {
+   "t": "Yeni Fide",
+   "e": "🌱",
+   "s": [
+    "Seda bahçede küçük küreğiyle durdu.",
+    "Önce toprağa domates fidesi dikti.",
+    "Sonra nazikçe can suyu verdi.",
+    "En son fideye adını fısıldadı."
+   ]
+  },
+  {
+   "t": "Mis Kokulu Kurabiye",
+   "e": "🍪",
+   "s": [
+    "Arda mutfakta babaannesiyle kurabiye yaptı.",
+    "Önce una yumurta eklediler.",
+    "Sonra hamuru yuvarlayıp tepsiye dizdiler.",
+    "En son mis gibi kurabiye yediler."
+   ]
+  },
+  {
+   "t": "Kaleye Şut",
+   "e": "⚽",
+   "s": [
+    "Efe okul bahçesinde topla çalıştı.",
+    "Önce kaleye doğru yavaşça koştu.",
+    "Sonra topa dikkatle vurdu.",
+    "En son arkadaşları onu alkışladı."
+   ]
+  },
+  {
+   "t": "Yapboz Saati",
+   "e": "🧩",
+   "s": [
+    "İpek odasında yapboz kutusunu açtı.",
+    "Önce kenar parçalarını buldu.",
+    "Sonra resmi yavaş yavaş tamamladı.",
+    "En son yapbozu masada sergiledi."
+   ]
+  },
+  {
+   "t": "Otobüs Yolculuğu",
+   "e": "🚌",
+   "s": [
+    "Kerem otogarda ailesiyle bekledi.",
+    "Önce otobüse valizleri yerleştirdiler.",
+    "Sonra camdan tarlaları izledi.",
+    "En son teyzesinin evine vardılar."
+   ]
+  },
+  {
+   "t": "Kumdan Kule",
+   "e": "🏖️",
+   "s": [
+    "Duru sahilde annesiyle kumdaydı.",
+    "Önce küçük bir kova doldurdu.",
+    "Sonra ıslak kumdan kule yaptı.",
+    "En son dalgaları gülerek izledi."
+   ]
+  },
+  {
+   "t": "Park Gezisi",
+   "e": "🌳",
+   "s": [
+    "Baran parkta dedesiyle gezdi.",
+    "Önce ördeklere uzaktan baktılar.",
+    "Sonra salıncağa sırayla bindiler.",
+    "En son bankta simit yediler."
+   ]
+  },
+  {
+   "t": "Karlı Sabah",
+   "e": "❄️",
+   "s": [
+    "Nisa balkonda kış sabahını izledi.",
+    "Önce camda buğu oluştu.",
+    "Sonra yere yumuşak kar düştü.",
+    "En son atkısını takıp çıktı."
+   ]
+  },
+  {
+   "t": "Tuzlu Deney",
+   "e": "🧪",
+   "s": [
+    "Umut evde masada deney yaptı.",
+    "Önce bardağa su doldurdu.",
+    "Sonra içine tuz ekledi.",
+    "En son yumurta suda yüzdü."
+   ]
+  },
+  {
+   "t": "Doğum Günü Sevinci",
+   "e": "🎂",
+   "s": [
+    "Selin evde doğum gününü kutladı.",
+    "Önce masaya renkli tabaklar koydu.",
+    "Sonra arkadaşları şarkı söyledi.",
+    "En son mumlara bakıp dilek diledi."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Çamaşır Günü",
+   "e": "🧺",
+   "s": [
+    "Yasemin cumartesi sabahı evde annesiyle birlikteydi.",
+    "Önce kirli çamaşırları renklerine göre ayırdılar.",
+    "Sonra makineye deterjan koyup düğmeye bastılar.",
+    "Ardından temiz çamaşırları balkona asmaya başladılar.",
+    "En sonunda Yasemin mis gibi kokuyu içine çekti."
+   ]
+  },
+  {
+   "t": "Kütüphane Arayışı",
+   "e": "📚",
+   "s": [
+    "Emre okul çıkışı mahalle kütüphanesine tek başına gitti.",
+    "Önce raflarda uzayla ilgili kitapları aradı.",
+    "Sonra kalın bir ansiklopediyi dikkatle inceledi.",
+    "Daha sonra ödünç fişini görevliye uzattı.",
+    "Çıkarken yeni şeyler öğrenmenin sevincini taşıyordu."
+   ]
+  },
+  {
+   "t": "Pazar Sepeti",
+   "e": "🧺",
+   "s": [
+    "Defne akşamüstü pazarda babasıyla tezgâhları geziyordu.",
+    "İlk olarak parlak domatesleri sepetlerine yerleştirdiler.",
+    "Sonra kokulu naneleri dikkatle seçip tarttırdılar.",
+    "Ardından satıcı onlara taze çilek ikram etti.",
+    "Eve dönünce Defne salata yapmayı teklif etti."
+   ]
+  },
+  {
+   "t": "Rüzgâr Gülü",
+   "e": "🌬️",
+   "s": [
+    "Burak sınıfta fen köşesinde rüzgâr gülü yapıyordu.",
+    "Önce renkli kâğıdı kare biçiminde kesti.",
+    "Sonra köşelerden ortaya doğru küçük kesikler açtı.",
+    "Daha sonra parçaları raptiyeyle çubuğa tutturdu.",
+    "Bahçeye çıkınca gülü dönerek şarkı söyler gibi oldu."
+   ]
+  },
+  {
+   "t": "Afiş Günü",
+   "e": "🖍️",
+   "s": [
+    "Melis okulda arkadaşlarıyla afiş hazırlamak için toplandı.",
+    "Önce görevleri paylaşıp büyük kâğıdı masaya serdiler.",
+    "Sonra Melis başlığı mavi keçeli kalemle yazdı.",
+    "Ardından diğerleri resimleri boyayıp kenarları süslediler.",
+    "Ders sonunda afişi panoya asıp gururlandılar."
+   ]
+  },
+  {
+   "t": "Köpükle Yürüyüş",
+   "e": "🐶",
+   "s": [
+    "Ali akşamüstü parkta köpeği Köpükle yürüyüşe çıktı.",
+    "Önce tasmasına parlak mavi kayışı taktı.",
+    "Sonra Köpük çimenlerde neşeyle kokular aradı.",
+    "Daha sonra Ali topu uzağa doğru yuvarladı.",
+    "Eve dönünce ikisi de kapıda su içti."
+   ]
+  },
+  {
+   "t": "Ahır Ziyareti",
+   "e": "🐑",
+   "s": [
+    "Ceren sabah köyde halasının ahırına uğradı.",
+    "Önce kuzuların önüne temiz saman bıraktı.",
+    "Sonra keçilerin su kaplarını güzelce doldurdu.",
+    "Ardından halası ona taze süt gösterdi.",
+    "Ceren dönüşte çiftlik seslerini uzun süre düşündü."
+   ]
+  },
+  {
+   "t": "Menemen Kokusu",
+   "e": "🍳",
+   "s": [
+    "Deniz pazar günü mutfakta dedesiyle menemen yaptı.",
+    "Önce domatesleri yıkayıp küçük küçük doğradı.",
+    "Sonra tavaya biberleri koyup biraz çevirdiler.",
+    "Daha sonra yumurtaları kırınca koku tüm odaya yayıldı.",
+    "Kahvaltıda herkes tabağını ekmekle mutluca sıyırdı."
+   ]
+  },
+  {
+   "t": "Yüzme Dersi",
+   "e": "🏊",
+   "s": [
+    "Leyla öğleden sonra havuzda yüzme dersine katıldı.",
+    "Önce hocası ona nefes almayı hatırlattı.",
+    "Sonra Leyla suya uzanıp ayaklarını çırptı.",
+    "Ardından kısa kulvarı durmadan baştan sona geçti.",
+    "Ders bitince saçlarından damlalar gülümseyerek aktı."
+   ]
+  },
+  {
+   "t": "Kutu Oyunu",
+   "e": "🎲",
+   "s": [
+    "Toprak yağmurlu akşamda salonda kuzeniyle kutu oyunu kurdu.",
+    "Önce piyonları seçip tahtaya sırayla dizdiler.",
+    "Sonra zar gelince Toprak üç adım ilerledi.",
+    "Daha sonra kuzeni şans kartıyla ekstra puan aldı.",
+    "Oyun sonunda ikisi de yeniden oynamak istedi."
+   ]
+  },
+  {
+   "t": "Tren Yolculuğu",
+   "e": "🚆",
+   "s": [
+    "Sarp sabah erkenden tren garında ailesiyle buluştu.",
+    "İlk olarak biletlerini kontrol edip perona yürüdüler.",
+    "Sonra tren hareket edince pencereden köyleri izledi.",
+    "Ardından yemek vagonunda sıcak çorba içtiler.",
+    "Akşam olunca vardıkları şehir ışıl ışıl görünüyordu."
+   ]
+  },
+  {
+   "t": "İskelede Akşam",
+   "e": "🐚",
+   "s": [
+    "İdil yaz tatilinde iskelede abisiyle oturuyordu.",
+    "Önce suyun içinde gezen küçük balıkları gördü.",
+    "Sonra abisi ona deniz kabuğu uzattı.",
+    "Ardından birlikte köpüklü dalgaların sesini dinlediler.",
+    "Gün batarken İdil kabuğu cebine sakladı."
+   ]
+  },
+  {
+   "t": "Sonbahar Yolu",
+   "e": "🍂",
+   "s": [
+    "Oğuz sonbaharda okul yolunda yaprakları izliyordu.",
+    "Önce serin rüzgâr atkısını hafifçe savurdu.",
+    "Sonra sarı yapraklar kaldırıma sessizce düştü.",
+    "Ardından ince bir yağmur başlayınca adımlarını hızlandırdı.",
+    "Okula varınca pencereden gri bulutları izledi."
+   ]
+  },
+  {
+   "t": "Fasulye Deneyi",
+   "e": "🫘",
+   "s": [
+    "Sevgi laboratuvar köşesinde arkadaşıyla fasulye deneyi kurdu.",
+    "Önce pamuğu ıslatıp şeffaf kaba yerleştirdiler.",
+    "Sonra fasulyeleri üstüne koyup güneşe bıraktılar.",
+    "Birkaç gün sonra küçük köklerin belirdiğini gördüler.",
+    "Defterlerine bütün gözlemlerini yazınca deney tamamlandı."
+   ]
+  },
+  {
+   "t": "Evde Kutlama",
+   "e": "🎉",
+   "s": [
+    "Buse okul sonrası evde doğum günü hazırlıyordu.",
+    "Önce masaya renkli peçeteler ve bardaklar dizdi.",
+    "Sonra fırından çıkan kekin üstünü meyvelerle süsledi.",
+    "Ardından kapı çalınca arkadaşları şarkı söyleyerek geldi.",
+    "Gece biterken Buse herkese teşekkür edip sarıldı."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Vadide Yürüyüş",
+   "e": "🏞️",
+   "s": [
+    "Elif sabah Kapadokya'daki vadide öğretmeniyle doğa yürüyüşüne çıktı.",
+    "Önce tüf kayalarının rüzgârla yavaş yavaş biçimlendiğini öğrendi.",
+    "Sonra dürbünle uzaktaki kızıl sırtları ve güvercinleri izledi.",
+    "Ardından defterine gördüğü renkleri ve kokuları ayrıntıyla not etti.",
+    "Dönüşte, taşların da uzun zaman içinde değiştiğini arkadaşlarına anlattı."
+   ]
+  },
+  {
+   "t": "Fırındaki Ekmek",
+   "e": "🍞",
+   "s": [
+    "Zehra sabah mahalle fırınında dayısıyla ekmek yapımını izledi.",
+    "Önce un, su, maya ve tuz büyük teknede birleşti.",
+    "Sonra hamur yoğrulup dinlenince içindeki maya kabarcıklar oluşturdu.",
+    "Ardından parçalar kesildi, şekillendi ve sıcak fırına sürüldü.",
+    "Öğlene doğru sokak, yeni pişmiş ekmeğin kokusuyla doldu."
+   ]
+  },
+  {
+   "t": "Kuşların Yolculuğu",
+   "e": "🕊️",
+   "s": [
+    "Selin bugün ilçe kütüphanesinde kuşlar üzerine sunum hazırlıyordu.",
+    "Önce ansiklopedide göç eden türlerin rotalarını dikkatle işaretledi.",
+    "Sonra notlarına, leyleklerin mevsime göre uzun yol aldığını yazdı.",
+    "Ardından sessiz masada çizdiği haritayı renkli kalemlerle düzenledi.",
+    "Çıkışta Selin, araştırmanın sabır isteyen keyifli bir iş olduğunu düşündü."
+   ]
+  },
+  {
+   "t": "Mevsim Pazarı",
+   "e": "🍎",
+   "s": [
+    "Kerem cumartesi pazarında annesiyle birlikte mevsim meyvelerini seçiyordu.",
+    "İlk olarak mandalinaların kabuğunu koklayıp olgun olanları ayırdı.",
+    "Sonra satıcı, kışın yetişen ürünlerin daha taze geldiğini anlattı.",
+    "Ardından Kerem fileye elma, pırasa ve havuç yerleştirdi.",
+    "Eve dönünce aldığı renklerle mutfağın resmini yapmak istedi."
+   ]
+  },
+  {
+   "t": "Denizin İçindekiler",
+   "e": "🌊",
+   "s": [
+    "Aras bugün yaz sabahı kıyı araştırma merkezinde teyzesiyleydi.",
+    "Önce mikroskopta deniz suyundaki minicik canlıları dikkatle inceledi.",
+    "Sonra teyzesi, planktonların birçok deniz canlısına besin olduğunu söyledi.",
+    "Ardından iskelede tuzlu havayı içine çekip dalgaları dinlediler.",
+    "Dönüşte Aras, denizin görünenden çok daha zengin olduğunu düşündü."
+   ]
+  },
+  {
+   "t": "Kelebek Defteri",
+   "e": "🦋",
+   "s": [
+    "Ece mahalle parkında sınıfıyla kelebek gözlem defteri taşıyordu.",
+    "İlk olarak mor çiçeklere konan sarı kelebeği sessizce izledi.",
+    "Sonra öğretmeni, kelebeklerin nektar emerken polen taşıyabildiğini anlattı.",
+    "Ardından Ece defterine kanatlardaki desenleri çizip tarih attı.",
+    "Günün sonunda park, ona küçük canlılarla dolu bir dünya gibi geldi."
+   ]
+  },
+  {
+   "t": "Yeni Kâğıt",
+   "e": "📄",
+   "s": [
+    "Onur bugün atölyede öğretmeniyle geri dönüştürülmüş kâğıt yapıyordu.",
+    "Önce eski gazeteleri küçük parçalara ayırıp suda bekletti.",
+    "Sonra yumuşayan lifleri birlikte ezerek bulamaç haline getirdiler.",
+    "Ardından karışımı eleğe yayıp fazla suyun süzülmesini beklediler.",
+    "Kuruyunca Onur, yeni sayfanın dokusunu parmaklarıyla hayranlıkla yokladı."
+   ]
+  },
+  {
+   "t": "Lastik Motorlu Araba",
+   "e": "🚗",
+   "s": [
+    "İrem okul atölyesinde arkadaşlarıyla lastik motorlu araba kurdu.",
+    "Önce hafif gövdeyi kartondan kesip tekerlekleri dikkatle yerleştirdiler.",
+    "Sonra lastiği arka mile dolayınca içinde enerji depolandı.",
+    "Ardından bırakınca araba masanın üstünde hemen hızla ilerledi.",
+    "İrem, esnek bir cismin enerji saklayabildiğini böylece daha iyi kavradı."
+   ]
+  },
+  {
+   "t": "Küçük Yelken",
+   "e": "⛵",
+   "s": [
+    "Nehir göl kıyısında izcilik kulübüyle küçük yelkenleri deniyordu.",
+    "Önce rüzgâr yönünü kurdeleden anlayıp tekneyi ona çevirdi.",
+    "Sonra yelken gerilince tekne su üzerinde sessizce hızlandı.",
+    "Eğitmeni, rüzgârın kumaşa uyguladığı kuvvetin hareket sağladığını açıkladı.",
+    "Kıyıya dönünce Nehir, doğanın gücüyle çalışmanın inceliğini hissetti."
+   ]
+  },
+  {
+   "t": "Doğum Günü Akşamı",
+   "e": "🎈",
+   "s": [
+    "Yaman akşam evde kuzenleriyle doğum günü hazırlığı yapıyordu.",
+    "İlk olarak masanın ortasına limonlu kek ve meyveler yerleştirdi.",
+    "Sonra küçük kardeşi renkli kâğıtlardan halkalar yapıp duvara astı.",
+    "Ardından kapı çalınınca herkes alkışla içeri girenleri karşıladı.",
+    "Gece sonunda Yaman, paylaşılan neşenin hediyelerden değerli olduğunu düşündü."
+   ]
+  },
+  {
+   "t": "Rasathanede Gece",
+   "e": "🔭",
+   "s": [
+    "Aslı akşamüstü dağ rasathanesinde amcasıyla gökyüzünü sessizce gözlüyordu.",
+    "Önce teleskobu Ay'ın parlak yüzeyine birlikte dikkatle yönelttiler.",
+    "Sonra Aslı kraterlerin dairesel izlerini net biçimde seçebildi.",
+    "Amcası, kraterlerin çoğunun eski çarpmalarla oluştuğunu sakince anlattı.",
+    "Dönüş yolunda Aslı, gece göğünün düşündüğünden daha hareketli olduğunu hissetti."
+   ]
+  },
+  {
+   "t": "Yastık Kılıfı",
+   "e": "🪡",
+   "s": [
+    "Nisan bugün evde anneannesiyle yastık kılıfı dikmeyi öğreniyordu.",
+    "Önce kumaşı ölçüp birlikte sabunla düzgün çizgiler belirlediler.",
+    "Sonra makasla kesilen parçaları iğnelerle özenle karşılıklı tutturdular.",
+    "Ardından dikiş makinesi kenarlarda düzenli izler bırakarak ilerledi.",
+    "Nisan biten kılıfı yastığa geçirince emeğin değerini anladı."
+   ]
+  },
+  {
+   "t": "Sesin İzleri",
+   "e": "🥁",
+   "s": [
+    "Tarık okul müzik odasında arkadaşlarıyla ritim çalışması yapıyordu.",
+    "Önce farklı büyüklükteki kutulara vurarak çıkan sesleri karşılaştırdılar.",
+    "Sonra öğretmenleri, titreşimin sesi oluşturduğunu basit örneklerle gösterdi.",
+    "Ardından Tarık, ince lastiği gerince sesin yükseldiğini fark etti.",
+    "Ders sonunda müzikle bilimin bazen aynı kapıyı açtığını düşündü."
+   ]
+  }
+ ]
+}

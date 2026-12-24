@@ -1,0 +1,445 @@
+{
+ "g12": [
+  {
+   "t": "Klodser i stuen",
+   "e": "🧱",
+   "s": [
+    "Ida er hjemme i stuen.",
+    "Hun finder sine klodser frem.",
+    "Så bygger hun et højt tårn.",
+    "Til sidst viser hun det stolt."
+   ]
+  },
+  {
+   "t": "Nyt hæfte",
+   "e": "📘",
+   "s": [
+    "Ali er i klassen om morgenen.",
+    "Læreren deler nye hæfter ud.",
+    "Så skriver Ali sit navn øverst.",
+    "Bagefter lægger han hæftet i tasken."
+   ]
+  },
+  {
+   "t": "Bold på legepladsen",
+   "e": "⚽",
+   "s": [
+    "Emma er på legepladsen med Noor.",
+    "De finder en stor bold.",
+    "Så kaster de bolden til hinanden.",
+    "Til sidst går de hjem."
+   ]
+  },
+  {
+   "t": "Kattens skål",
+   "e": "🐱",
+   "s": [
+    "Mads er hjemme med sin kat.",
+    "Katten mjaver ved sin skål.",
+    "Så hælder Mads foder op.",
+    "Efterpå spinder katten på tæppet."
+   ]
+  },
+  {
+   "t": "Koen i laden",
+   "e": "🐄",
+   "s": [
+    "Sofie er i laden hos morfar.",
+    "En ko står ved truget.",
+    "Så giver Sofie koen hø.",
+    "Til sidst vinker hun farvel."
+   ]
+  },
+  {
+   "t": "Ærter i haven",
+   "e": "🌱",
+   "s": [
+    "Freja er i haven med mormor.",
+    "Jorden er blød efter regnen.",
+    "Så planter Freja små ærter.",
+    "Senere vander de den korte række."
+   ]
+  },
+  {
+   "t": "Boller i ovnen",
+   "e": "🍞",
+   "s": [
+    "Anton er i køkkenet med mor.",
+    "De måler mel i en skål.",
+    "Så rører Anton dejen godt.",
+    "Til sidst dufter boller i ovnen."
+   ]
+  },
+  {
+   "t": "Håndbold i hallen",
+   "e": "🤾",
+   "s": [
+    "Laura er i hallen til håndbold.",
+    "Træneren lægger bolde på gulvet.",
+    "Så løber Laura hurtigt mellem dem.",
+    "Bagefter klapper holdet af hinanden."
+   ]
+  },
+  {
+   "t": "Det sidste brik",
+   "e": "🧩",
+   "s": [
+    "Oskar er på værelset med Ella.",
+    "De finder et puslespil frem.",
+    "Først lægger Oskar hjørnerne.",
+    "Til sidst passer den sidste brik."
+   ]
+  },
+  {
+   "t": "Tog gennem marker",
+   "e": "🚆",
+   "s": [
+    "Karla er på stationen med onkel.",
+    "Toget kommer ind til perronen.",
+    "Så finder de deres pladser.",
+    "Senere ser Karla marker gennem ruden."
+   ]
+  },
+  {
+   "t": "Ænder i parken",
+   "e": "🦆",
+   "s": [
+    "Liva er i parken med farfar.",
+    "De sætter sig på en bænk.",
+    "Så fodrer Liva ænderne med korn.",
+    "Til sidst går de roligt videre."
+   ]
+  },
+  {
+   "t": "Kælk og kakao",
+   "e": "🛷",
+   "s": [
+    "Jonas er ude en kold vinterdag.",
+    "Sneen ligger hvid på vejen.",
+    "Så trækker Jonas sin kælk.",
+    "Bagefter drikker han varm kakao."
+   ]
+  },
+  {
+   "t": "Blåt vand",
+   "e": "🧪",
+   "s": [
+    "Nora er i klassen med læreren.",
+    "De har glas og vand fremme.",
+    "Så drypper Nora blå farve i.",
+    "Til sidst bliver vandet helt blåt."
+   ]
+  },
+  {
+   "t": "Lys på kagen",
+   "e": "🎂",
+   "s": [
+    "Felix er hjemme til sin fødselsdag.",
+    "På bordet står en lagkage.",
+    "Så puster Felix lysene ud.",
+    "Bagefter deler han kage til alle."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "t": "Papdragen",
+   "e": "🪁",
+   "s": [
+    "Mikkel sidder ved køkkenbordet med sin moster.",
+    "De finder pap, snor og tuscher frem fra skuffen.",
+    "Så tegner Mikkel en stor drage med striber.",
+    "Bagefter klipper moster formen ud og binder snoren fast.",
+    "Til sidst flyver dragen flot ude på gården."
+   ]
+  },
+  {
+   "t": "På biblioteket",
+   "e": "📚",
+   "s": [
+    "Asta går ind på biblioteket sammen med klassen.",
+    "Bibliotekaren viser først hylden med lette mysteriebøger.",
+    "Derefter finder Asta en bog om hemmelige spor.",
+    "Hun låner også en bog, fordi serien er sjov.",
+    "På vej hjem glæder hun sig til læsningen."
+   ]
+  },
+  {
+   "t": "Frugt på torvet",
+   "e": "🍎",
+   "s": [
+    "Yusuf er på torvet sammen med sin mormor.",
+    "De dufter først til jordbær ved den røde bod.",
+    "Derefter vælger Yusuf de sødeste æbler i kurven.",
+    "Mormor betaler, mens han holder stofposen åben.",
+    "Hjemme skyller de frugten og spiser lidt sammen."
+   ]
+  },
+  {
+   "t": "Dag på museet",
+   "e": "🏛️",
+   "s": [
+    "Alma står ved museet sammen med sin klasse.",
+    "Indenfor får alle først et kort over rummene.",
+    "Så leder Alma efter den gamle model af byen.",
+    "Læreren forklarer bagefter, hvordan husene så ud før.",
+    "Til sidst tegner Alma sit yndlingsrum i bussen."
+   ]
+  },
+  {
+   "t": "En bane mere",
+   "e": "🏊",
+   "s": [
+    "Benjamin er i svømmehallen med sit hold.",
+    "Træneren beder dem først varme skuldrene godt op.",
+    "Derefter øver Benjamin benspark langs den blå kant.",
+    "Så svømmer han en bane uden at stoppe.",
+    "Til sidst jubler holdet, fordi alle klarede øvelsen."
+   ]
+  },
+  {
+   "t": "Suppe til aftensmad",
+   "e": "🥣",
+   "s": [
+    "Clara er i køkkenet sammen med sin far.",
+    "Først skyller de gulerødder og porrer i vasken.",
+    "Derefter skærer far grøntsagerne, mens Clara rører rundt.",
+    "Så simrer suppen stille, og duften fylder rummet.",
+    "Til sidst spiser de varm suppe med brød."
+   ]
+  },
+  {
+   "t": "Radiser i haven",
+   "e": "🥗",
+   "s": [
+    "Lea går ud i haven med sin morfar.",
+    "Først løfter de bladene og ser røde radiser.",
+    "Derefter trækker Lea forsigtigt den største radise op.",
+    "Morfar børster jorden af, så farven bliver tydelig.",
+    "Til sidst lægger de høsten i en grøn skål."
+   ]
+  },
+  {
+   "t": "Kanin på tæppet",
+   "e": "🐇",
+   "s": [
+    "Theo sidder i stuen sammen med sin kanin.",
+    "Først lægger han et tæppe på gulvet.",
+    "Derefter hopper kaninen ud og snuser nysgerrigt rundt.",
+    "Theo giver den persille, fordi det er dens favorit.",
+    "Til sidst hviler kaninen roligt ved hans sko."
+   ]
+  },
+  {
+   "t": "Høns og æg",
+   "e": "🐔",
+   "s": [
+    "Rosa står på gårdspladsen sammen med sin faster.",
+    "De går først hen til hønsehuset med korn.",
+    "Så spreder Rosa små håndfulde foran de skrattende høns.",
+    "Bagefter finder faster varme æg i reddekasserne.",
+    "Til sidst bærer Rosa kurven forsigtigt ind i køkkenet."
+   ]
+  },
+  {
+   "t": "Picnic i parken",
+   "e": "🧺",
+   "s": [
+    "Elias er i parken sammen med sin storesøster.",
+    "Først breder de et tæppe ud ved lindetræet.",
+    "Derefter tager Elias madkassen frem fra rygsækken.",
+    "Så deler de æblebåde og rugbrød på tallerkener.",
+    "Til sidst spiller de kort, mens skyerne driver forbi."
+   ]
+  },
+  {
+   "t": "Pytter i foråret",
+   "e": "🌧️",
+   "s": [
+    "Naja står i skolegården efter en blid forårsregn.",
+    "Først ser hun små pytter glimte mellem fliserne.",
+    "Derefter hopper Naja i den største med gummistøvler.",
+    "Vandet sprøjter op, så hendes venner ler højt.",
+    "Til sidst stiller de støvlerne pænt ved døren."
+   ]
+  },
+  {
+   "t": "Krabbe ved kysten",
+   "e": "🦀",
+   "s": [
+    "Maja går langs stranden sammen med sin onkel.",
+    "Først finder de tang og glatte sten ved vandet.",
+    "Derefter opdager Maja en lille krabbe mellem klipperne.",
+    "Onkel viser hende, hvordan den går sidelæns væk.",
+    "Til sidst tegner Maja krabben i sin notesbog."
+   ]
+  },
+  {
+   "t": "Skygge på jorden",
+   "e": "☀️",
+   "s": [
+    "Jonas står på legepladsen sammen med naturholdet.",
+    "Læreren sætter først en pind fast i jorden.",
+    "Derefter tegner Jonas skyggen med et stykke kridt.",
+    "En time senere er stregen flyttet, fordi solen ændrer plads.",
+    "Til sidst sammenligner holdet mærkerne og taler om dagen."
+   ]
+  },
+  {
+   "t": "Kort til festen",
+   "e": "✉️",
+   "s": [
+    "Sara sidder ved spisebordet før sin fødselsdag.",
+    "Først folder hun farvet papir til små kort.",
+    "Derefter skriver Sara navnene med sin pæneste skrift.",
+    "Så putter hun kortene i kuverter med klistermærker.",
+    "Til sidst lægger hun invitationerne klar i tasken."
+   ]
+  },
+  {
+   "t": "Lørdag med spil",
+   "e": "🎲",
+   "s": [
+    "Victor er hjemme hos Emil en lørdag eftermiddag.",
+    "Først finder de et brætspil frem fra reolen.",
+    "Derefter blander Emil kortene, mens Victor tæller brikkerne.",
+    "Så spiller de en runde og følger reglerne nøje.",
+    "Til sidst rydder de spillet op og spiser pærer."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "t": "Svampe i skoven",
+   "e": "🍄",
+   "s": [
+    "Liv går i bøgeskoven sammen med naturvejlederen Morten.",
+    "Først løfter de fugtige blade og finder små svampe.",
+    "Morten forklarer, at svampe hjælper med at nedbryde gammelt plantemateriale.",
+    "Derefter tegner Liv den rundeste hat i sin feltbog.",
+    "Til sidst lægger de bladene tilbage og går roligt videre."
+   ]
+  },
+  {
+   "t": "Bier i bedet",
+   "e": "🐝",
+   "s": [
+    "Kasper står i skolehaven sammen med sin klasse.",
+    "Først ser de bier besøge de lilla blomster ved bedet.",
+    "Læreren forklarer, at bier flytter pollen mellem blomsterne.",
+    "Derefter opdager Kasper små bælge, hvor ærterne senere vokser.",
+    "Til sidst vander klassen bedet, så planterne kan klare solen."
+   ]
+  },
+  {
+   "t": "Nyt papir",
+   "e": "♻️",
+   "s": [
+    "Noah besøger værkstedet på genbrugsstationen med sin mor.",
+    "Først river de gammelt papir i små bløde stykker.",
+    "En medarbejder viser, hvordan vand gør papirfibrene nemme at blande.",
+    "Derefter presser Noah massen flad i en ramme.",
+    "Til sidst tørrer arket og bliver til nyt papir."
+   ]
+  },
+  {
+   "t": "Gamle aviser",
+   "e": "📰",
+   "s": [
+    "Amina er på bibliotekets magasin sammen med bibliotekaren Else.",
+    "Først viser Else gamle aviser pakket ind i syrefrit papir.",
+    "Hun forklarer, at tørt og mørkt rum beskytter siderne bedst.",
+    "Derefter finder Amina en artikel om byens gamle sporvogne.",
+    "Til sidst noterer hun kilderne og takker for hjælpen."
+   ]
+  },
+  {
+   "t": "Luft i dækket",
+   "e": "🚲",
+   "s": [
+    "Freja står i gården sammen med sin storesøster Anna.",
+    "Først vender Anna cyklen om, så hjulet kan dreje.",
+    "Derefter finder Freja pumpen, fordi dækket virker blødt.",
+    "Anna forklarer, at mere luft gør cyklen lettere at trille.",
+    "Til sidst prøvekører Freja roligt rundt om blomsterbedet."
+   ]
+  },
+  {
+   "t": "Månen i aften",
+   "e": "🌙",
+   "s": [
+    "Sami står på altanen sammen med sin nabo Ingrid.",
+    "Først ser de månen som en tynd lys bue.",
+    "Ingrid forklarer, at månen ikke lyser selv, men spejler sollys.",
+    "Derefter tegner Sami formen, så han kan sammenligne i morgen.",
+    "Til sidst sætter han tegningen på køleskabet derhjemme."
+   ]
+  },
+  {
+   "t": "Æg i saltvand",
+   "e": "🥚",
+   "s": [
+    "Nora står i skolekøkkenet sammen med naturfagslæreren Pia.",
+    "Først lægger de et æg i almindeligt vand.",
+    "Ægget synker, så Nora rører salt i det andet glas.",
+    "Derefter flyder ægget højere, fordi saltvand er tættere.",
+    "Til sidst skriver klassen resultatet ned i hæftet."
+   ]
+  },
+  {
+   "t": "Muslinger ved havnen",
+   "e": "🦪",
+   "s": [
+    "Emil går på havnen sammen med sin tante Rikke.",
+    "Først ser de blåmuslinger sidde tæt på pælene.",
+    "Rikke forklarer, at muslinger filtrerer små partikler fra vandet.",
+    "Derefter kikker Emil efter tang, der vugger mellem stenene.",
+    "Til sidst tegner han havnen hjemme ved spisebordet."
+   ]
+  },
+  {
+   "t": "Rim om morgenen",
+   "e": "❄️",
+   "s": [
+    "Oliver står i haven tidligt sammen med sin mor.",
+    "Først ser de hvide mønstre på græs og havestol.",
+    "Mor forklarer, at rim dannes, når vanddamp fryser på kolde flader.",
+    "Derefter puster Oliver varm luft mod ruden og ser dug.",
+    "Til sidst tegner han mønstrene, før solen smelter dem."
+   ]
+  },
+  {
+   "t": "Bro af ispinde",
+   "e": "🛠️",
+   "s": [
+    "Viola sidder i klassens værksted sammen med Malik.",
+    "Først sorterer de ispinde, lim og en lineal på bordet.",
+    "Derefter måler Viola længden, så broen passer over æsken.",
+    "Malik limer trekantede sider, fordi trekanter gør konstruktioner stærkere.",
+    "Til sidst bærer broen deres små viskelædere uden at bøje."
+   ]
+  },
+  {
+   "t": "Færgen til øen",
+   "e": "⛴️",
+   "s": [
+    "Agnes står på færgen sammen med sin bedstefar.",
+    "Først løsner skibet fortøjningerne, og kajen glider langsomt væk.",
+    "Derefter finder Agnes øen på søkortet i salonen.",
+    "Bedstefar peger mod fyrtårnet, som hjælper skibe med retningen.",
+    "Til sidst går de i land og følger stien til havnen."
+   ]
+  },
+  {
+   "t": "Festen begynder",
+   "e": "🎈",
+   "s": [
+    "Magnus er i forsamlingshuset sammen med sin kusine Lea.",
+    "Først puster de balloner op og binder farvede bånd.",
+    "Derefter hænger Magnus papirlanterner op langs den lange væg.",
+    "Snart kommer gæsterne, så Lea stiller saft og frugt frem.",
+    "Til sidst synger alle, og Magnus deler lagkagen rundt."
+   ]
+  }
+ ]
+}
