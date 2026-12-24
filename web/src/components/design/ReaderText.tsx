@@ -22,6 +22,7 @@ import { WordPopover } from "./WordPopover";
 import { QText, stopBubble } from "@/components/play/QText";
 import { SentencePopover } from "./SentencePopover";
 import { tokenizeWords, wordKey, UNSURE_MARK } from "@/lib/tokenize-words";
+import { textLangOf } from "@/lib/play-engine";
 
 type Props = {
   text: string;
@@ -41,30 +42,11 @@ type Props = {
   onStudy?: (study: Study | null) => void;
 };
 
-/** Detect the passage's dominant script so TTS speaks each word in the text's
- *  OWN language (e.g. Hebrew for a Russian-UI reader), not the UI language.
- *  Script-based: exact for Hebrew/Arabic/Cyrillic/Greek/CJK/etc.; Latin scripts
- *  fall back to English (the common case), which Web Speech reads acceptably. */
-function detectTextLang(text: string): string {
-  const c: Record<string, number> = {};
-  const bump = (k: string) => { c[k] = (c[k] ?? 0) + 1; };
-  for (const ch of text) {
-    const cp = ch.codePointAt(0) ?? 0;
-    if (cp >= 0x0590 && cp <= 0x05ff) bump("he");
-    else if ((cp >= 0x0600 && cp <= 0x06ff) || (cp >= 0x0750 && cp <= 0x077f)) bump("ar");
-    else if (cp >= 0x0400 && cp <= 0x04ff) bump("ru");
-    else if (cp >= 0x0370 && cp <= 0x03ff) bump("el");
-    else if (cp >= 0x0900 && cp <= 0x097f) bump("hi");
-    else if (cp >= 0x0e00 && cp <= 0x0e7f) bump("th");
-    else if ((cp >= 0x3040 && cp <= 0x309f) || (cp >= 0x30a0 && cp <= 0x30ff)) bump("ja");
-    else if (cp >= 0xac00 && cp <= 0xd7a3) bump("ko");
-    else if (cp >= 0x4e00 && cp <= 0x9fff) bump("zh-CN");
-    else if ((cp >= 0x41 && cp <= 0x5a) || (cp >= 0x61 && cp <= 0x7a)) bump("en");
-  }
-  let best = "en", bestN = 0;
-  for (const [k, n] of Object.entries(c)) if (n > bestN) { best = k; bestN = n; }
-  return best;
-}
+/** The passage's own language, so simplify writes in it and TTS speaks each
+ *  word in it (e.g. Hebrew for a Russian-UI reader), not the UI language. The
+ *  letters decide the script; within a script the screen language wins, and a
+ *  mostly-English Latin text stays English (lib/play-engine.ts textLangOf). */
+const detectTextLang = (text: string, ui: string): string => textLangOf(text, ui);
 
 const SENTENCE_END = /[.!?؟।。！？]/;
 
@@ -156,7 +138,7 @@ function OtherText({ value, label }: { value: string; label: string }) {
 export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel = "Understand this sentence", unsureLabel = "Unclear word", onStudy }: Props) {
   const { lang } = useLang();
   const tokens = useMemo(() => tokenizeWords(text), [text]);
-  const textLang = useMemo(() => detectTextLang(text), [text]);
+  const textLang = useMemo(() => detectTextLang(text, lang), [text, lang]);
   const sentences = useMemo(() => toSentences(tokens), [tokens]);
 
   const [popover, setPopover] = useState<{ word: string; anchor: HTMLElement; context: string; preset?: string } | null>(null);
@@ -459,7 +441,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
       {simpleShown && simpleNow?.lines && (
         // The text in everyday words, line by line in the text's own language;
         // "line by line" shows each original line with its simple line under it.
-        <div className="wb-reader-body wb-reader-simple" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
+        <div className="wb-reader-body wb-reader-simple" dir={textLang === "he" || textLang === "ar" || textLang === "fa" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
           {sentences.map((s, si) => {
             const raw = s.toks.map(({ tok }) => tok.value).join("");
             const letters = /[\p{L}\p{N}]/u.test(s.text);
@@ -503,7 +485,7 @@ export function ReaderText({ text, reviewed, onReview, hardKeys, understandLabel
       {/* The passage's own direction, set from its script (dir="auto" on a
           wrapper still read English right-to-left inside the Hebrew UI). */}
       {!simpleShown && (
-      <div className="wb-reader-body" dir={textLang === "he" || textLang === "ar" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
+      <div className="wb-reader-body" dir={textLang === "he" || textLang === "ar" || textLang === "fa" ? "rtl" : "ltr"} style={{ textAlign: "start" }}>
         {sentences.map((s, si) => {
           // The bubble sits right after the last word or mark of the sentence,
           // before the line break that closes it, so it stays at the end of its

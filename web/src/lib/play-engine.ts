@@ -497,6 +497,31 @@ export function wordLangOf(p: PlayWord): string {
   return SCRIPT_DEFAULT[sc] ?? (code || "en");
 }
 
+/** Common English words that other Latin-script languages do not use as words. */
+// (Left out on purpose: "to" is Polish/Czech/Slovak, "of" Dutch, "for", "her" and "have" Danish, "is" and "was" Dutch/Afrikaans.)
+const EN_MARKERS = new Set(["the", "and", "that", "you", "are", "with", "this", "from", "they", "what", "which", "their", "there", "would", "were", "it", "she", "he", "his", "not", "but", "can", "when", "your"]);
+
+/**
+ * Language of a pasted text for the Reader (simplify, read-aloud, word taps).
+ * The letters decide the script; within a script the screen language wins
+ * (Gadi 2026-12-24: a French reader's French text was simplified in English,
+ * because every Latin text counted as English). A Latin text in a Latin-script
+ * screen language that is mostly common English words is English.
+ */
+export function textLangOf(text: string, ui: string): string {
+  const sc = dominantScriptOf(text);
+  if (sc === "unknown") return ui || "en";
+  const uiScript = SCRIPT_OF_CODE[ui] ?? "latin";
+  if (sc === "latin" && uiScript === "latin" && ui !== "en") {
+    const words = text.toLowerCase().match(/\p{L}+/gu) ?? [];
+    const en = words.filter((w) => EN_MARKERS.has(w)).length;
+    return words.length >= 4 && en / words.length >= 0.08 ? "en" : ui;
+  }
+  if (uiScript === sc) return ui;
+  if (sc === "cjk") return /[\u3040-\u30ff]/.test(text) ? "ja" : "zh-CN";
+  return SCRIPT_DEFAULT[sc] ?? "en";
+}
+
 /** DOMINANT script of a whole string — counts every letter and returns
  *  the script with the most. Right for sentences, where the first word
  *  can be a Latin brand name inside an otherwise-Hebrew sentence (or
