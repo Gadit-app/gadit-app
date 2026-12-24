@@ -73,9 +73,15 @@ function pickWords(pool: PlayWord[], ui: string, kids: boolean): { words: string
   // child's own, and a child with few words of their own draws from all of
   // them, so the stories written ahead for them rotate instead of the same
   // dozen coming back (Gadi 2026-11-16).
-  const builtin = kids ? CONTEXT_KIDS_WORDS[best] ?? [] : [];
+  // Every other language (Gadi 2026-12-24): its starter words
+  // (/play-content/<lang>/play-words.json, kids list) take the place of the
+  // 60, so a child on any interface gets rotating stories, not the same dozen.
+  // The stories are written by /api/play/context as before, and kept in its store.
+  const starterOf = (l: string, k: boolean) => getCuratedPlayPool(l, k).filter((p) => p.language === l).map((p) => p.word.trim()).filter((w) => w && w.split(/\s+/).length <= 3);
+  const builtin = kids ? (CONTEXT_KIDS_WORDS[best] ?? starterOf(best, true)) : [];
   const key = (w: string) => w.normalize("NFC").toLowerCase();
-  const notOwn = new Set([...builtin, ...getCuratedPlayPool("he", true).map((p) => p.word), ...getCuratedPlayPool("en", true).map((p) => p.word)].map(key));
+  const notOwn = new Set([...builtin, ...getCuratedPlayPool("he", true).map((p) => p.word), ...getCuratedPlayPool("en", true).map((p) => p.word),
+    ...(best && best !== "he" && best !== "en" ? [...starterOf(best, true), ...starterOf(best, false)] : [])].map(key));
   const own = g.filter((w) => !notOwn.has(key(w))).length;
   for (const w of builtin) if (!g.some((x) => same(x, w))) g.push(w);
   const fresh = !kids || own >= n ? g.slice(0, Math.min(g.length, n * 2)) : g;

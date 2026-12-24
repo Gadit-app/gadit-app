@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Kartuku",
+  "count": {
+   "one": "{n} dari {of} kata di koleksimu",
+   "other": "{n} dari {of} kata di koleksimu"
+  },
+  "signIn": "Masuk untuk lihat kartumu",
+  "loading": "Kartumu sedang dibuka",
+  "failed": "Kartumu tidak terbuka",
+  "retry": "Coba lagi",
+  "todayTitle": "Kartu hari ini",
+  "todayCount": {
+   "one": "Ada {n} kartu yang menunggu",
+   "other": "Ada {n} kartu yang menunggu"
+  },
+  "start": "Mulai",
+  "doneToday": "Selesai untuk hari ini. Kartu berikutnya menunggu besok",
+  "fewWords": "Kartu akan terbuka kalau kamu sudah punya tiga kata",
+  "noWords": "Setiap kata yang kamu cari di Gadit akan jadi kartu di sini",
+  "whichMeaning": "Apa arti kata ini?",
+  "whichWord": "Kata mana yang cocok dengan definisinya?",
+  "whichOdd": "Kata mana yang tidak cocok?",
+  "whichSense": "Apakah kalimat ini masuk akal?",
+  "senseYes": "Masuk akal",
+  "senseNo": "Tidak masuk akal",
+  "whichBuild": "Susun kata yang cocok dengan definisinya",
+  "hear": "Dengar",
+  "lesson": "Ini yang benar",
+  "next": "Kartu berikutnya",
+  "finish": "Kembali ke kartuku",
+  "of": "{n} dari {of}",
+  "star": "Bintang {n} dari {of}",
+  "known": "Kata ini ada di koleksimu",
+  "kept": "Kamu ingat",
+  "again": "Kartu ini akan datang lagi besok. Tidak ada yang hilang",
+  "practice": "Latihan",
+  "frameUp": "Bingkai baru: {f}",
+  "frames": {
+   "plain": "Biasa",
+   "silver": "Perak",
+   "gold": "Emas",
+   "rainbow": "Pelangi",
+   "diamond": "Berlian"
+  },
+  "sections": {
+   "index": "Di koleksi",
+   "started": "Menuju koleksi",
+   "fresh": "Kartu tertutup"
+  },
+  "opensTomorrow": "Buka besok",
+  "ready": "Siap dibuka",
+  "found": "Ditemukan pada {d}",
+  "back": "Kembali",
+  "worth": "Nilainya {n} Wordies",
+  "top": "Bingkai tertinggi: Berlian",
+  "demo": "Contoh kartu, begini tampilannya setelah beberapa bulan",
+  "run": "Lari ke benteng",
+  "plain": "Pertanyaan yang sama, tanpa 3D (kalau perangkatmu lambat)",
+  "plainMain": "Mulai kartu",
+  "fortSmall": "Atau lari ke benteng dalam 3D",
+  "backGames": "Kembali ke permainan",
+  "waitIn": {
+   "one": "Ada {n} kartu yang menunggumu di benteng",
+   "other": "Ada {n} kartu yang menunggumu di benteng"
+  },
+  "shop": "Toko",
+  "map": "Petaku",
+  "fortN": "Benteng {n}",
+  "close": "Tutup"
+ },
+ "run": {
+  "title": "Jalan ke benteng",
+  "demo": "Ini contoh permainan. Pelari lain cuma tokoh contoh, bukan anak sungguhan",
+  "holds": {
+   "one": "{name} menyimpan {n} kata di benteng",
+   "other": "{name} menyimpan {n} kata di benteng"
+  },
+  "goFree": "Lari ke benteng dan bebaskan kata-katanya",
+  "how": "Gerakkan pelarimu ke kiri dan kanan, lompat lewat balok, lalu kumpulkan kilau",
+  "go": "Lari",
+  "sparks": "Kilau",
+  "place": "Posisi {p} dari {of}",
+  "left": "Kiri",
+  "right": "Kanan",
+  "jump": "Lompat",
+  "exit": "Keluar",
+  "hintTouch": "Geser ke kiri dan kanan untuk bergerak, lalu ke atas untuk lompat",
+  "hintMouse": "Gerakkan mouse ke kiri dan kanan, lalu klik untuk lompat",
+  "arrived": "Kamu sampai di benteng {name}",
+  "second": "Coba lagi untuk kata yang masih di kurungan",
+  "newToday": "Kata baru yang menunggu di benteng hari ini",
+  "freed": "Kata ini bebas",
+  "held": "{name} masih menyimpan kata ini. Kata ini menunggumu besok, dan tidak ada yang hilang",
+  "nextWord": "Kata berikutnya",
+  "openGate": "Buka benteng",
+  "opened": "Benteng terbuka",
+  "freedCount": {
+   "one": "Kamu membebaskan {n} dari {of} kata",
+   "other": "Kamu membebaskan {n} dari {of} kata"
+  },
+  "nextFort": "Ke benteng berikutnya",
+  "backIndex": "Kembali ke kartuku",
+  "stillHolds": {
+   "one": "{name} masih menyimpan {n} kata",
+   "other": "{name} masih menyimpan {n} kata"
+  },
+  "waitTomorrow": "Semuanya menunggumu besok di benteng ini, dan tidak ada yang hilang",
+  "alsoNow": "Yang juga sedang lari ke bentengnya sekarang: {names}",
+  "earlierToday": "Tadi yang lari di sini: {names}",
+  "worldToday": {
+   "one": "Hari ini anak-anak bersama-sama membebaskan {n} kata",
+   "other": "Hari ini anak-anak bersama-sama membebaskan {n} kata"
+  },
+  "tomorrow": "Monster baru menunggu di benteng berikutnya",
+  "pickRoad": "Jalan mana yang mau kamu pilih?",
+  "picked": "Kamu memilih: {name}",
+  "roads": [
+   "Jalan hutan",
+   "Jalan gurun",
+   "Jalan es"
+  ],
+  "ownWord": "Kata ini kamu cari sendiri",
+  "listWord": "Kata dari daftarmu",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Petaku",
+  "noneToday": "Kata hari ini sudah bebas semua. Benteng berikutnya buka besok",
+  "fewWords": "Benteng pertama buka kalau kamu sudah punya tiga kata",
+  "signIn": "Masuk untuk lari ke benteng",
+  "loading": "Jalannya sedang disiapkan",
+  "failed": "Jalannya tidak terbuka",
+  "monsters": [
+   "Si Lahap",
+   "Si Ngorok",
+   "Si Loncat"
+  ],
+  "sample": "Pelari contoh"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} kata di koleksimu menanam {n} pohon di duniamu",
+   "other": "{n} kata di koleksimu menanam {n} pohon di duniamu"
+  },
+  "none": "Setiap kata yang kamu tahu akan menanam pohon di duniamu",
+  "here": "Kamu di sini",
+  "opened": "Terbuka",
+  "locked": "Terkunci",
+  "friend": "{name} sekarang jadi temanmu",
+  "waits": "{name} menunggumu",
+  "later": "Lebih jauh di jalan",
+  "treesHere": {
+   "one": "{n} pohon ditanam di sini",
+   "other": "{n} pohon ditanam di sini"
+  },
+  "signIn": "Masuk untuk lihat petamu",
+  "loading": "Petanya sedang dibuka",
+  "failed": "Petanya tidak terbuka"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Baju",
+   "hat": "Topi",
+   "back": "Di punggung",
+   "pet": "Teman"
+  },
+  "free": "Gratis",
+  "mine": "Punyaku",
+  "wearing": "Sedang dipakai",
+  "buy": "Beli seharga {n} Wordies",
+  "short": {
+   "one": "Perlu {n} Wordies lagi",
+   "other": "Perlu {n} Wordies lagi"
+  },
+  "how": "Kamu dapat Wordies untuk setiap kata yang kamu tahu. Yang kamu beli akan jadi milikmu selamanya",
+  "signIn": "Masuk untuk masuk ke toko",
+  "loading": "Tokonya sedang dibuka",
+  "failed": "Tokonya tidak terbuka",
+  "bought": "Sudah dibeli! Ini milikmu selamanya",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Saat punya {n} kata",
+   "other": "Saat punya {n} kata"
+  },
+  "earnMore": {
+   "one": "Tambahkan {n} kata lagi ke koleksimu dan ini jadi milikmu. Yang ini tidak dijual",
+   "other": "Tambahkan {n} kata lagi ke koleksimu dan ini jadi milikmu. Yang ini tidak dijual"
+  }
+ },
+ "items": {
+  "shirt-teal": "Toska",
+  "shirt-red": "Merah",
+  "shirt-blue": "Biru",
+  "shirt-green": "Hijau",
+  "shirt-purple": "Ungu",
+  "shirt-pink": "Merah muda",
+  "shirt-orange": "Oranye",
+  "shirt-black": "Hitam",
+  "shirt-white": "Putih",
+  "shirt-gold": "Emas",
+  "shirt-silver": "Perak",
+  "shirt-ice": "Berlian",
+  "hat-cap": "Topi",
+  "hat-party": "Topi pesta",
+  "hat-ears": "Telinga kelinci",
+  "hat-wizard": "Topi penyihir",
+  "hat-helmet": "Helm ksatria",
+  "hat-flower": "Mahkota bunga",
+  "hat-chef": "Topi koki",
+  "hat-pirate": "Topi bajak laut",
+  "hat-top": "Topi tinggi",
+  "hat-crown": "Mahkota",
+  "hat-astro": "Helm antariksa",
+  "hat-star": "Topi bintang",
+  "hat-diamond": "Mahkota berlian",
+  "back-pack": "Tas punggung",
+  "back-cape": "Jubah",
+  "back-shield": "Perisai",
+  "back-wings": "Sayap",
+  "back-balloon": "Balon",
+  "back-guitar": "Gitar",
+  "back-sword": "Pedang kayu",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Sayap kupu-kupu",
+  "back-phoenix": "Sayap api",
+  "back-starcape": "Jubah bintang",
+  "pet-none": "Tanpa teman",
+  "pet-chick": "Anak ayam",
+  "pet-dog": "Anak anjing",
+  "pet-cat": "Anak kucing",
+  "pet-robot": "Robot",
+  "pet-bunny": "Kelinci",
+  "pet-fox": "Rubah kecil",
+  "pet-dragon": "Naga kecil",
+  "pet-unicorn": "Unicorn",
+  "pet-golddragon": "Naga emas",
+  "pet-owl": "Burung hantu bijak"
+ }
+}

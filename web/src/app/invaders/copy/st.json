@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Mantswe a Ikhakantseng",
+  "sub": "Mantswe a ikhakantseng a theoha lehodimong. Tshwara feela ditlhaloso tsa nnete tsa lentswe.",
+  "start": "Qala",
+  "loading": "Ho laelwa mantswe",
+  "notOpen": "Papadi ena e sa ntse e hahwa, mme e buletswe bahlahlobi feela.",
+  "noWords": "Ha ho so be le mantswe bakeng sa papadi ena.",
+  "yourWord": "Lentswe la {i} ho {n}",
+  "goal": {
+   "one": "Tshwara e nepahetseng ho tse {n}, mme o hlokomele ba ikhakantseng",
+   "other": "Tshwara tsohle tse {n} tse nepahetseng, mme o hlokomele ba ikhakantseng"
+  },
+  "go": "Eya",
+  "tip": "Tshwara ditlhaloso tsa {w}",
+  "impostor": "Moikaketsi! Leo ke lentswe la {w}",
+  "allFound": "O tshwere ditlhaloso tsohle!",
+  "someFound": {
+   "one": "O tshwere tlhaloso e {k} ho tse {n}",
+   "other": "O tshwere ditlhaloso tse {k} ho tse {n}"
+  },
+  "missed": "Re tla boela ho lona",
+  "knownNow": "Jwale o se o le tseba",
+  "next": "Lentswe le latelang",
+  "more": "Mantswe a mang",
+  "back": "Kgutlela dipapading",
+  "hear": "Utlwa lentswe",
+  "roundDone": "Potoloho e fedile!",
+  "newToday": {
+   "one": "Kajeno o kopane le tlhaloso e ntjha e {n}",
+   "other": "Kajeno o kopane le ditlhaloso tse ntjha tse {n}"
+  },
+  "newTodayNone": "Kajeno o ikwetlisitse ka ditlhaloso tseo o seng o di tseba",
+  "speed": "Lebelo",
+  "speedName": {
+   "slow": "Butle",
+   "mid": "Mahareng",
+   "fast": "Potlaka"
+  }
+ }
+}

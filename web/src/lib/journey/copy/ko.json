@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "내 카드",
+  "count": {
+   "one": "내 모음집의 낱말 {of}개 중 {n}개",
+   "other": "내 모음집의 낱말 {of}개 중 {n}개"
+  },
+  "signIn": "로그인하고 카드를 봐",
+  "loading": "카드를 여는 중이야",
+  "failed": "카드를 불러오지 못했어",
+  "retry": "다시 해 보기",
+  "todayTitle": "오늘의 카드",
+  "todayCount": {
+   "one": "카드 {n}장이 기다려",
+   "other": "카드 {n}장이 기다려"
+  },
+  "start": "시작",
+  "doneToday": "오늘 카드는 끝. 다음 카드는 내일 기다려",
+  "fewWords": "낱말이 3개 모이면 카드가 열려",
+  "noWords": "Gadit에서 찾은 낱말은 모두 여기 카드가 돼",
+  "whichMeaning": "이 낱말의 뜻은 뭐야?",
+  "whichWord": "뜻에 맞는 낱말은 뭐야?",
+  "whichOdd": "어울리지 않는 낱말은 뭐야?",
+  "whichSense": "이 문장이 말이 돼?",
+  "senseYes": "말이 돼",
+  "senseNo": "말이 안 돼",
+  "whichBuild": "뜻에 맞는 낱말을 만들어 봐",
+  "hear": "듣기",
+  "lesson": "이게 정답이야",
+  "next": "다음 카드",
+  "finish": "내 카드로",
+  "of": "{of}개 중 {n}개",
+  "star": "별 {of}개 중 {n}개",
+  "known": "이 낱말이 모음집에 들어왔어",
+  "kept": "기억하고 있었어",
+  "again": "카드는 내일 다시 와. 잃은 건 없어",
+  "practice": "연습",
+  "frameUp": "새 테두리: {f}",
+  "frames": {
+   "plain": "기본",
+   "silver": "은색",
+   "gold": "금색",
+   "rainbow": "무지개",
+   "diamond": "다이아몬드"
+  },
+  "sections": {
+   "index": "모음집",
+   "started": "모으는 중",
+   "fresh": "닫힌 카드"
+  },
+  "opensTomorrow": "내일 열려",
+  "ready": "열 수 있어",
+  "found": "{d}에 찾았어",
+  "back": "뒤로",
+  "worth": "{n} Wordies 가치",
+  "top": "가장 높은 테두리: 다이아몬드",
+  "demo": "몇 달 뒤 카드가 이렇게 보여. 이건 예시야",
+  "run": "요새로 달리기",
+  "plain": "같은 문제, 3D 없이 (느린 기기용)",
+  "plainMain": "카드 시작하기",
+  "fortSmall": "또는 3D로 요새까지 달리기",
+  "backGames": "게임으로",
+  "waitIn": {
+   "one": "요새에서 카드 {n}장이 기다려",
+   "other": "요새에서 카드 {n}장이 기다려"
+  },
+  "shop": "상점",
+  "map": "내 지도",
+  "fortN": "요새 {n}",
+  "close": "닫기"
+ },
+ "run": {
+  "title": "요새로 가는 길",
+  "demo": "예시 게임이야. 다른 주자들은 진짜 아이가 아니라 예시 모습이야",
+  "holds": {
+   "one": "{name}이 요새에 낱말 {n}개를 잡아 두고 있어",
+   "other": "{name}이 요새에 낱말 {n}개를 잡아 두고 있어"
+  },
+  "goFree": "요새까지 달려가서 낱말을 구해 줘",
+  "how": "주자를 왼쪽 오른쪽으로 움직이고, 블록을 뛰어넘고, 반짝이를 모아",
+  "go": "달리기",
+  "sparks": "반짝이",
+  "place": "{of}명 중 {p}등",
+  "left": "왼쪽",
+  "right": "오른쪽",
+  "jump": "점프",
+  "exit": "나가기",
+  "hintTouch": "왼쪽 오른쪽으로 밀면 움직이고, 위로 밀면 점프해",
+  "hintMouse": "마우스를 왼쪽 오른쪽으로 움직이고, 클릭하면 점프해",
+  "arrived": "{name}의 요새에 도착했어",
+  "second": "아직 우리에 있는 낱말을 한 번 더 해 보자",
+  "newToday": "오늘 요새에서 기다리는 새 낱말",
+  "freed": "낱말을 구했어",
+  "held": "{name}이 아직 이 낱말을 잡고 있어. 내일 다시 기다려. 잃은 건 없어",
+  "nextWord": "다음 낱말",
+  "openGate": "요새 열기",
+  "opened": "요새가 열렸어",
+  "freedCount": {
+   "one": "낱말 {of}개 중 {n}개를 구했어",
+   "other": "낱말 {of}개 중 {n}개를 구했어"
+  },
+  "nextFort": "다음 요새로",
+  "backIndex": "내 카드로",
+  "stillHolds": {
+   "one": "{name}이 아직 낱말 {n}개를 잡고 있어",
+   "other": "{name}이 아직 낱말 {n}개를 잡고 있어"
+  },
+  "waitTomorrow": "이 낱말들은 내일 이 요새에서 다시 기다려. 잃은 건 없어",
+  "alsoNow": "지금 각자 자기 요새로 달리는 중: {names}",
+  "earlierToday": "오늘 조금 전에 여기서 달린 친구들: {names}",
+  "worldToday": {
+   "one": "오늘 아이들이 함께 낱말 {n}개를 구했어",
+   "other": "오늘 아이들이 함께 낱말 {n}개를 구했어"
+  },
+  "tomorrow": "다음 요새에는 새 몬스터가 기다려",
+  "pickRoad": "어느 길로 갈래?",
+  "picked": "고른 길: {name}",
+  "roads": [
+   "숲길",
+   "사막길",
+   "얼음길"
+  ],
+  "ownWord": "네가 직접 찾은 낱말",
+  "listWord": "네 목록의 낱말",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ 내 지도",
+  "noneToday": "오늘 낱말은 이미 다 구했어. 다음 요새는 내일 열려",
+  "fewWords": "낱말이 3개 모이면 첫 요새가 열려",
+  "signIn": "로그인하고 요새로 달려가",
+  "loading": "길을 준비하는 중이야",
+  "failed": "길을 불러오지 못했어",
+  "monsters": [
+   "냠냠이",
+   "코골이",
+   "깡충이"
+  ],
+  "sample": "예시 주자"
+ },
+ "map": {
+  "trees": {
+   "one": "모음집의 낱말 {n}개가 네 세상에 나무 {n}그루를 심었어",
+   "other": "모음집의 낱말 {n}개가 네 세상에 나무 {n}그루를 심었어"
+  },
+  "none": "네가 아는 낱말마다 네 세상에 나무가 심어져",
+  "here": "지금 여기",
+  "opened": "열림",
+  "locked": "잠김",
+  "friend": "{name}은 이제 네 친구야",
+  "waits": "{name}이 기다려",
+  "later": "더 앞으로",
+  "treesHere": {
+   "one": "여기에 나무 {n}그루가 심어졌어",
+   "other": "여기에 나무 {n}그루가 심어졌어"
+  },
+  "signIn": "로그인하고 지도를 봐",
+  "loading": "지도를 펴는 중이야",
+  "failed": "지도를 불러오지 못했어"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "셔츠",
+   "hat": "모자",
+   "back": "등",
+   "pet": "짝꿍"
+  },
+  "free": "무료",
+  "mine": "내 것",
+  "wearing": "지금 사용 중",
+  "buy": "{n} Wordies로 사기",
+  "short": {
+   "one": "Wordies가 {n}개 더 필요해",
+   "other": "Wordies가 {n}개 더 필요해"
+  },
+  "how": "아는 낱말마다 Wordies를 받아. 한 번 사면 계속 네 거야",
+  "signIn": "로그인하고 상점에 들어가",
+  "loading": "상점을 여는 중이야",
+  "failed": "상점을 불러오지 못했어",
+  "bought": "샀어! 이제 계속 네 거야",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "낱말 {n}개를 알면",
+   "other": "낱말 {n}개를 알면"
+  },
+  "earnMore": {
+   "one": "모음집에 낱말이 {n}개 더 있으면 이건 네 거야. 이건 살 수 없어",
+   "other": "모음집에 낱말이 {n}개 더 있으면 이건 네 거야. 이건 살 수 없어"
+  }
+ },
+ "items": {
+  "shirt-teal": "청록색",
+  "shirt-red": "빨강",
+  "shirt-blue": "파랑",
+  "shirt-green": "초록",
+  "shirt-purple": "보라",
+  "shirt-pink": "분홍",
+  "shirt-orange": "주황",
+  "shirt-black": "검정",
+  "shirt-white": "흰색",
+  "shirt-gold": "금색",
+  "shirt-silver": "은색",
+  "shirt-ice": "다이아몬드",
+  "hat-cap": "캡 모자",
+  "hat-party": "파티 모자",
+  "hat-ears": "토끼 귀",
+  "hat-wizard": "마법사 모자",
+  "hat-helmet": "기사 투구",
+  "hat-flower": "꽃 왕관",
+  "hat-chef": "요리사 모자",
+  "hat-pirate": "해적 모자",
+  "hat-top": "탑햇",
+  "hat-crown": "왕관",
+  "hat-astro": "우주 헬멧",
+  "hat-star": "별 모자",
+  "hat-diamond": "다이아 왕관",
+  "back-pack": "배낭",
+  "back-cape": "망토",
+  "back-shield": "방패",
+  "back-wings": "날개",
+  "back-balloon": "풍선",
+  "back-guitar": "기타",
+  "back-sword": "나무 칼",
+  "back-jet": "제트팩",
+  "back-butterfly": "나비 날개",
+  "back-phoenix": "불꽃 날개",
+  "back-starcape": "별 망토",
+  "pet-none": "짝꿍 없음",
+  "pet-chick": "병아리",
+  "pet-dog": "강아지",
+  "pet-cat": "고양이",
+  "pet-robot": "로봇",
+  "pet-bunny": "토끼",
+  "pet-fox": "꼬마 여우",
+  "pet-dragon": "꼬마 용",
+  "pet-unicorn": "유니콘",
+  "pet-golddragon": "황금 용",
+  "pet-owl": "똑똑한 올빼미"
+ }
+}

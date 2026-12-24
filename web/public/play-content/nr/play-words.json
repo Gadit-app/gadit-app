@@ -1,0 +1,722 @@
+{
+ "kids": [
+  {
+   "word": "inja",
+   "meaning": "Sisilwane esihlala emzini labantu.",
+   "examples": [
+    "Ngibona inja egcekeni.",
+    "Le inja idlala lebhola.",
+    "Umfana upha inja amanzi."
+   ]
+  },
+  {
+   "word": "ikati",
+   "meaning": "Sisilwane esincane esithanda ukubamba amagundwana.",
+   "examples": [
+    "Ngibona ikati phansi kombhede.",
+    "Le ikati lilele elangeni.",
+    "Usisi upha ikati ubisi."
+   ]
+  },
+  {
+   "word": "inyoni",
+   "meaning": "Sisidalwa esinamaphiko esindiza phezulu.",
+   "examples": [
+    "Ngibona inyoni esihlahleni.",
+    "Le inyoni iyacula ekuseni.",
+    "Umntwana udweba inyoni ephepheni."
+   ]
+  },
+  {
+   "word": "inkomo",
+   "meaning": "Sisilwane esikhulu esidla utshani.",
+   "examples": [
+    "Ubaba ubona inkomo edlelweni.",
+    "Le inkomo idla utshani.",
+    "Sizwa inkomo ibhonga kude."
+   ]
+  },
+  {
+   "word": "ihhashi",
+   "meaning": "Sisilwane esingakhwelwa njalo sigijima masinya.",
+   "examples": [
+    "Ngibona ihhashi lisemasimini.",
+    "Le ihhashi ligijima masinya.",
+    "Umfana uthanda ihhashi elinsundu."
+   ]
+  },
+  {
+   "word": "indlu",
+   "meaning": "Yindawo abantu abahlala kiyo.",
+   "examples": [
+    "Le indlu inomnyango omkhulu.",
+    "Sifika indlu ntambama.",
+    "Umntwana udweba indlu encwadini."
+   ]
+  },
+  {
+   "word": "itafula",
+   "meaning": "Yifenitjhara ebekwa izinto phezu kwayo.",
+   "examples": [
+    "Leli itafula lihlanzekile.",
+    "Ubisi buphezu kwe itafula.",
+    "Sihlala eduze kwe itafula."
+   ]
+  },
+  {
+   "word": "isitulo",
+   "meaning": "Yinto yokuhlala phezu kwayo.",
+   "examples": [
+    "Umntwana uhlala ku isitulo.",
+    "Leli isitulo liseduze kwe iwindi.",
+    "Udadewethu uletha isitulo."
+   ]
+  },
+  {
+   "word": "umnyango",
+   "meaning": "Yindawo yokungena lokuphuma endlini.",
+   "examples": [
+    "Vala umnyango kancane.",
+    "Le umnyango uvulekile.",
+    "Ikati lilele ngase umnyango."
+   ]
+  },
+  {
+   "word": "iwindi",
+   "meaning": "Isikhala esilegalasi esingenisa ukukhanya endlini.",
+   "examples": [
+    "Ngivula iwindi ekuseni.",
+    "Leli iwindi likhombisa ingadi.",
+    "Umoya ungena nge iwindi."
+   ]
+  },
+  {
+   "word": "amanzi",
+   "meaning": "Yinto ecacileko esiyiphuzako.",
+   "examples": [
+    "Ngiphuza amanzi abandayo.",
+    "Umama uletha amanzi etafuleni.",
+    "Sisebenzisa amanzi ukugeza izandla."
+   ]
+  },
+  {
+   "word": "ubisi",
+   "meaning": "Siphuzo esimhlophe esivela esilwaneni esifuyiwe.",
+   "examples": [
+    "Ngiphuza ubisi ekuseni.",
+    "Umama ufaka ubisi enkomitini.",
+    "Ikati lithanda ubisi."
+   ]
+  },
+  {
+   "word": "isinkwa",
+   "meaning": "Kukudla okuthambileko okwenziwa ngofulawa.",
+   "examples": [
+    "Ngidla isinkwa ekuseni.",
+    "Umama usika isinkwa.",
+    "Ubisi luhamba kuhle le isinkwa."
+   ]
+  },
+  {
+   "word": "iqanda",
+   "meaning": "Kukudla okuneqweqwe okuvela enyunini nanyana enkukhwini.",
+   "examples": [
+    "Ngibona iqanda epuletini.",
+    "Umama upheka iqanda ekuseni.",
+    "Le iqanda limhlophe ngaphandle."
+   ]
+  },
+  {
+   "word": "umama",
+   "meaning": "Nguye okukhulisako ekhaya futhi akubonelele.",
+   "examples": [
+    "Ekuseni umama ungivusa.",
+    "Ngihamba lo umama esitolo.",
+    "Namhlanje umama upheka isobho."
+   ]
+  },
+  {
+   "word": "ubaba",
+   "meaning": "Nguye okukhulisako ekhaya kanye lomndeni.",
+   "examples": [
+    "Ubaba ubuya emsebenzini ntambama.",
+    "Ngidlala lo ubaba egcekeni.",
+    "Namhlanje ubaba ushayela imoto."
+   ]
+  },
+  {
+   "word": "ugogo",
+   "meaning": "Nguye umama ka mama nanyana ka baba.",
+   "examples": [
+    "Ugogo uhlezi ngaphandle.",
+    "Ngivakashela ugogo namhlanje.",
+    "Ugogo ungilandela indaba."
+   ]
+  },
+  {
+   "word": "umkhulu",
+   "meaning": "Nguye ubaba ka mama nanyana ka baba.",
+   "examples": [
+    "Umkhulu uhlala esitulweni.",
+    "Ngilalela umkhulu nxa akhuluma.",
+    "Umkhulu uthanda ingadi."
+   ]
+  },
+  {
+   "word": "isandla",
+   "meaning": "Yingcenye yomzimba esibamba ngayo izinto.",
+   "examples": [
+    "Ngiphakamisa isandla ekilasini.",
+    "Geza isandla ngaphambi kokudla.",
+    "Umntwana ubamba ipensela nge isandla."
+   ]
+  },
+  {
+   "word": "inyawo",
+   "meaning": "Yingcenye yomzimba esihamba ngayo.",
+   "examples": [
+    "Geza inyawo ngaphambi kokulala.",
+    "Umntwana uphakamisa inyawo phezulu.",
+    "Izicathulo zivikela inyawo."
+   ]
+  },
+  {
+   "word": "ikhanda",
+   "meaning": "Yingcenye yomzimba ephezulu emzimbeni.",
+   "examples": [
+    "Umfana uthinta ikhanda kancane.",
+    "Ugqoka isigqoko phezu kwe ikhanda.",
+    "Ugeza ikhanda ekuseni."
+   ]
+  },
+  {
+   "word": "ilihlo",
+   "meaning": "Yingcenye yomzimba esibona ngayo.",
+   "examples": [
+    "Vala ilihlo elilodwa.",
+    "Amanzi angena ilihlo lami.",
+    "Umntwana uthinta ilihlo kancane."
+   ]
+  },
+  {
+   "word": "ilanga",
+   "meaning": "Yikukhanya okukhulu esibhakabhakeni emini.",
+   "examples": [
+    "Namhlanje ilanga liyakhanya.",
+    "Nxa ilanga litshisa sihlala emthunzini.",
+    "Ekuseni ilanga liyaphuma."
+   ]
+  },
+  {
+   "word": "imvula",
+   "meaning": "Ngamanzi awehla avela phezulu.",
+   "examples": [
+    "Namhlanje imvula iyana.",
+    "Sizwa imvula phezu kophahla.",
+    "Abantwana babuka imvula nge iwindi."
+   ]
+  },
+  {
+   "word": "ifu",
+   "meaning": "Yinto emhlophe nanyana emnyama esibhakabhakeni.",
+   "examples": [
+    "Ngibona ifu elimhlophe phezulu.",
+    "Leli ifu lihamba kancane.",
+    "Umoya usunduza ifu."
+   ]
+  },
+  {
+   "word": "umoya",
+   "meaning": "Yinto engabonakali esiyiphefumulako.",
+   "examples": [
+    "Sizwa umoya ubetha ngaphandle.",
+    "Umama uvula iwindi kungene umoya.",
+    "Umuthi uyanyakaza nxa umoya ukhona."
+   ]
+  },
+  {
+   "word": "isihlahla",
+   "meaning": "Yinto emila emhlabathini ibe lesiqu lamagatjha.",
+   "examples": [
+    "Inyoni ihlezi ku isihlahla.",
+    "Sidlala ngaphansi kwe isihlahla.",
+    "Ugogo uthelela isihlahla amanzi."
+   ]
+  },
+  {
+   "word": "imbali",
+   "meaning": "Yingcenye yesitjalo emuhle enuka kamnandi.",
+   "examples": [
+    "Ngipha umama imbali.",
+    "Le imbali inuka kamnandi.",
+    "Umntwana udweba imbali ebomvu."
+   ]
+  },
+  {
+   "word": "isikolo",
+   "meaning": "Yindawo abantwana abafunda kiyo.",
+   "examples": [
+    "Namhlanje siya isikolo ekuseni.",
+    "Leli isikolo likhulu.",
+    "Abantwana bathanda isikolo sabo."
+   ]
+  },
+  {
+   "word": "incwadi",
+   "meaning": "Yinto enamakhasi okutlolweko.",
+   "examples": [
+    "Ngifunda incwadi etafuleni.",
+    "Umama uthenga incwadi entsha.",
+    "Le incwadi inemifanekiso emihle."
+   ]
+  },
+  {
+   "word": "ipensela",
+   "meaning": "Yinto yokutlola ephepheni.",
+   "examples": [
+    "Ngitlola nge ipensela.",
+    "Le ipensela inde.",
+    "Umfana ubeka ipensela etafuleni."
+   ]
+  },
+  {
+   "word": "isikhwama",
+   "meaning": "Yinto yokufaka iincwadi nezinye izinto.",
+   "examples": [
+    "Ngifaka incwadi ku isikhwama.",
+    "Le isikhwama sisinda namhlanje.",
+    "Umntwana uphatha isikhwama sakhe."
+   ]
+  },
+  {
+   "word": "unodoli",
+   "meaning": "Yithoyi elibunjwe njengomntwana.",
+   "examples": [
+    "Usisi udlala lo unodoli.",
+    "Le unodoli ugqoke ingubo.",
+    "Umntwana ubeka unodoli embhedeni."
+   ]
+  },
+  {
+   "word": "ibhola",
+   "meaning": "Yithoyi eliyindingilizi eligiqikako.",
+   "examples": [
+    "Abantwana bakhahlela ibhola egcekeni.",
+    "Le ibhola iyagiqika.",
+    "Inja iletha ibhola kimi."
+   ]
+  },
+  {
+   "word": "imoto",
+   "meaning": "Yinto ehamba endleleni ngamavili.",
+   "examples": [
+    "Ubaba ushayela imoto emgwaqweni.",
+    "Le imoto imhlophe.",
+    "Sibona imoto phandle."
+   ]
+  },
+  {
+   "word": "ibhayisikili",
+   "meaning": "Yinto enamavili amabili ogibelako.",
+   "examples": [
+    "Umfana ugibela ibhayisikili egcekeni.",
+    "Le ibhayisikili inamavili amabili.",
+    "Ubaba ulungisa ibhayisikili."
+   ]
+  },
+  {
+   "word": "ukudlala",
+   "meaning": "Kukwenza izinto zokuzithabisa.",
+   "examples": [
+    "Abantwana bathanda ukudlala ngaphandle.",
+    "Ngemva komsebenzi siya ukudlala.",
+    "Sifuna ukudlala lebhola."
+   ]
+  },
+  {
+   "word": "ukufunda",
+   "meaning": "Kukhangela amagama ukuze wazi okutloliweko.",
+   "examples": [
+    "Ngithanda ukufunda ntambama.",
+    "Sifika ekilasini ukufunda.",
+    "Umfana uzama ukufunda yedwa."
+   ]
+  },
+  {
+   "word": "ukuhleka",
+   "meaning": "Kuphuma ilizwi nxa umuntu athabile.",
+   "examples": [
+    "Abantwana baqala ukuhleka masinya.",
+    "Indaba emnandi iletha ukuhleka.",
+    "Sizwa ukuhleka egcekeni."
+   ]
+  },
+  {
+   "word": "ukujabula",
+   "meaning": "Kuba semoyeni omuhle ngaphakathi.",
+   "examples": [
+    "Ngizwa ukujabula nxa sidlala.",
+    "Umntwana ubonisa ukujabula ngobuso.",
+    "Izipho ziletha ukujabula ekhaya."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "ukuzimisela",
+   "meaning": "ukuma uqine enhlosweni naphezu kobudisi",
+   "examples": [
+    "Abafundi bafunda ukuzimisela esikolweni",
+    "Umsebenzi ufuna ukuzimisela okukhulu",
+    "Umqeqetshi udumise ukuzimisela kweqembu"
+   ]
+  },
+  {
+   "word": "ukuthembeka",
+   "meaning": "ukuba liqiniso nokungalethi inkohliso",
+   "examples": [
+    "Ababelethi bafundisa ukuthembeka ebantwaneni",
+    "Inkampani iyazisa ukuthembeka emsebenzini",
+    "Umngani wakhe ubonise ukuthembeka isikhathi eside"
+   ]
+  },
+  {
+   "word": "ukuhlonipha",
+   "meaning": "ukunika abanye isithunzi ngemikhuba emihle",
+   "examples": [
+    "Esikolweni bafundisa ukuhlonipha abadala",
+    "Umphakathi uthanda ukuhlonipha kwabanye",
+    "Uthisha ubeke ukuhlonipha phambili"
+   ]
+  },
+  {
+   "word": "ukukhuthala",
+   "meaning": "ukusebenza ngamandla lokungavilaphi",
+   "examples": [
+    "Umsebenzi wakhe uveza ukukhuthala nsuku zoke",
+    "Ubaba uthanda ukukhuthala ekhaya"
+   ]
+  },
+  {
+   "word": "ukubekezela",
+   "meaning": "ukulinda ngokuthula lanxa kuthatha isikhathi",
+   "examples": [
+    "Umdlalo ufuna ukubekezela okukhulu",
+    "Umfundi ufunda ukubekezela ekilasini",
+    "Impumelelo iza lapho kukhona ukubekezela lomsebenzi"
+   ]
+  },
+  {
+   "word": "ukunakekela",
+   "meaning": "ukubamba kuhle into kumbe umuntu ukuze kuhlale kuhle",
+   "examples": [
+    "Abantwana bafunda ukunakekela izincwadi",
+    "Umama ukhuthaza ukunakekela imvelo",
+    "Sonke sidinga ukunakekela impahla"
+   ]
+  },
+  {
+   "word": "ukuqaphela",
+   "meaning": "ukubona kuhle nokugcina ingqondo ivulekile",
+   "examples": [
+    "Umfundi omuhle uthanda ukuqaphela imininingwana",
+    "Esifundweni kudingeka ukuqaphela kakhulu",
+    "Uthisha udumise ukuqaphela kwakhe"
+   ]
+  },
+  {
+   "word": "ukucabanga",
+   "meaning": "ukusebenzisa ingqondo ukufuna umbono kumbe isisombululo",
+   "examples": [
+    "Incwadi ivusa ukucabanga okujulile",
+    "Emsebenzini ukucabanga kusiza kakhulu",
+    "Umdwebo wakhe ukhombisa ukucabanga okutjha"
+   ]
+  },
+  {
+   "word": "ukuhlaziya",
+   "meaning": "ukuhlola izingxenye ukuze kuzwakale kuhle",
+   "examples": [
+    "Abafundi bafunda ukuhlaziya imibiko",
+    "Uthisha ufuna ukuhlaziya umbuzo kuqala",
+    "Ukuhlola kudinga ukuhlaziya okucacile"
+   ]
+  },
+  {
+   "word": "ukugxila",
+   "meaning": "ukubeka ingqondo endabeni eyodwa",
+   "examples": [
+    "Umsebenzi omuhle udinga ukugxila isikhathi eside",
+    "Ekilasini bafunda ukugxila emsebenzini",
+    "Umdlali ubonise ukugxila emncintiswaneni"
+   ]
+  },
+  {
+   "word": "ukuphikelela",
+   "meaning": "ukuqhubeka ngomsebenzi lanxa kunobudisi",
+   "examples": [
+    "Impumelelo ithanda ukuphikelela nsuku zoke",
+    "Uthisha ukhuthaza ukuphikelela ekufundeni",
+    "Abafundi babonise ukuphikelela emsebenzini"
+   ]
+  },
+  {
+   "word": "ukusungula",
+   "meaning": "ukuqala into entsha ngombono omutjha",
+   "examples": [
+    "Inkampani ithanda ukusungula imiklamo emitjha",
+    "Esikolweni bakhuthaza ukusungula ebafundini",
+    "Umklomelo uye kulowo olethe ukusungula okuhle"
+   ]
+  },
+  {
+   "word": "ukuhlela",
+   "meaning": "ukubeka izinto ngendlela ehleleke kuhle",
+   "examples": [
+    "Abafundi bafunda ukuhlela imisebenzi yabo",
+    "Uthisha udumise ukuhlela ekilasini",
+    "Emsebenzini ukuhlela kusiza kakhulu"
+   ]
+  },
+  {
+   "word": "ukuthuthukisa",
+   "meaning": "ukwenza into ibe ngcono",
+   "examples": [
+    "Inhlangano ifuna ukuthuthukisa ilwazi labafundi",
+    "Sonke singasiza ukuthuthukisa umphakathi",
+    "Uhlelo lolu luthanda ukuthuthukisa amakhono"
+   ]
+  },
+  {
+   "word": "ukuqondisisa",
+   "meaning": "ukuzwa kuhle okutjhiwo kumbe okutlolwe",
+   "examples": [
+    "Ukufunda njalo kusiza ukuqondisisa",
+    "Uthisha uhlola ukuqondisisa kwabafundi",
+    "Incazelo le iletha ukuqondisisa okungcono"
+   ]
+  },
+  {
+   "word": "ukubuza",
+   "meaning": "ukufuna ilwazi komunye umuntu",
+   "examples": [
+    "Abafundi akufanele besabe ukubuza",
+    "Uthisha ukhuthaza ukubuza eklasini",
+    "Indlela enhle yokufunda ifaka ukubuza"
+   ]
+  },
+  {
+   "word": "ukuphendula",
+   "meaning": "ukunika amazwi abuyisela kulokho okukhulunyiwe",
+   "examples": [
+    "Abafundi bafunda ukuphendula ngemfanelo",
+    "Ukuhlolwa kudinga ukuphendula ngokucacile"
+   ]
+  },
+  {
+   "word": "ukuchaza",
+   "meaning": "ukwenza udaba luzwakale kuhle ngamazwi",
+   "examples": [
+    "Uthisha uthanda ukuchaza kancane kancane",
+    "Incwadi isiza ukuchaza umqondo",
+    "Abafundi bafunda ukuchaza imibono yabo"
+   ]
+  },
+  {
+   "word": "ukuvumelana",
+   "meaning": "ukuba nombono ofanako nabanye",
+   "examples": [
+    "Iqembu lifinyelele ukuvumelana masinyane",
+    "Umsebenzi uba lula lapho kukhona ukuvumelana",
+    "Abafundi bafunda ukuvumelana emisebenzini"
+   ]
+  },
+  {
+   "word": "ukungabaza",
+   "meaning": "ukungabi nesiqiniseko ngento",
+   "examples": [
+    "Ukufunda kususa ukungabaza okunengi",
+    "Uthisha ufuna ukungabaza kuphele",
+    "Umbiko ucacile awulethi ukungabaza"
+   ]
+  },
+  {
+   "word": "ukweseka",
+   "meaning": "ukuma lomunye ukuze aphumelele",
+   "examples": [
+    "Ababelethi banikela ukweseka ebantwaneni",
+    "Iqembu lidinga ukweseka komphakathi",
+    "Umngani wakhe ubonise ukweseka njalo"
+   ]
+  },
+  {
+   "word": "ukuncintisana",
+   "meaning": "ukuzama ukudlula abanye emsebenzini kumbe emdlalweni",
+   "examples": [
+    "Emdlalweni kufumaneka ukuncintisana okunempilo",
+    "Abafundi bathanda ukuncintisana ngobuhlakani",
+    "Umkhosi uletha ukuncintisana phakathi kwezikolo"
+   ]
+  },
+  {
+   "word": "ukusebenzisana",
+   "meaning": "ukwenza umsebenzi ndawonye ngenhloso eyodwa",
+   "examples": [
+    "Inkampani ikhulisa ukusebenzisana emaqenjini",
+    "Abafundi bafunda ukusebenzisana emsebenzini",
+    "Impumelelo ivela lapho kukhona ukusebenzisana"
+   ]
+  },
+  {
+   "word": "ukwamukela",
+   "meaning": "ukuthatha into enikelwako ngenhlonipho",
+   "examples": [
+    "Umfundi ufunda ukwamukela imiyalo",
+    "Umndeni ukhombisa ukwamukela izivakatjhi",
+    "Ukuhlakanipha kufaka ukwamukela imibono emitjha"
+   ]
+  },
+  {
+   "word": "ukuhlukanisa",
+   "meaning": "ukubona umehluko phakathi kwezinto",
+   "examples": [
+    "Uthisha ufundisa ukuhlukanisa imibala",
+    "Abafundi bayakwazi ukuhlukanisa amaqiniso nemibono",
+    "Ukufunda kusiza ukuhlukanisa okubalulekile"
+   ]
+  },
+  {
+   "word": "ukulinganisa",
+   "meaning": "ukukala kumbe ukuqhathanisa ubungako",
+   "examples": [
+    "Esayensini bafunda ukulinganisa izinto",
+    "Umsebenzi udinga ukulinganisa isikhathi",
+    "Uthisha ubonise ukulinganisa okuqondile"
+   ]
+  },
+  {
+   "word": "ukuqinisekisa",
+   "meaning": "ukunika ubufakazi bokuthi into ilungile",
+   "examples": [
+    "Umphathi ufuna ukuqinisekisa amaqiniso",
+    "Umbiko usiza ukuqinisekisa imininingwane",
+    "Uthisha wenza ukuqinisekisa ngaphambi komsebenzi"
+   ]
+  },
+  {
+   "word": "ukucophelela",
+   "meaning": "ukwenza ngokunanza imininingwana",
+   "examples": [
+    "Umsebenzi omuhle udinga ukucophelela",
+    "Abafundi bafunda ukucophelela ekutloleni",
+    "Umakhi ubonise ukucophelela okukhulu"
+   ]
+  },
+  {
+   "word": "ubuqotho",
+   "meaning": "ubuntu bokukhuluma iqiniso lokwenza okulungile",
+   "examples": [
+    "Isikolo sifundisa ubuqotho ebafundini",
+    "Umphakathi uyahlonipha ubuqotho",
+    "Ubaba ubeke ubuqotho phambili ekhaya"
+   ]
+  },
+  {
+   "word": "ubuhlakani",
+   "meaning": "amandla engqondo okucabanga kuhle",
+   "examples": [
+    "Umdlalo lo uvivinya ubuhlakani",
+    "Abafundi batshengise ubuhlakani obukhulu",
+    "Incwadi ikhuthaza ubuhlakani"
+   ]
+  },
+  {
+   "word": "ubungcweti",
+   "meaning": "ikhono eliphakeme emsebenzini othile",
+   "examples": [
+    "Umsebenzi wakhe uveza ubungcweti obukhulu",
+    "Inkampani ifuna ubungcweti kubasebenzi",
+    "Abafundi bayancoma ubungcweti bukaqeqetshi"
+   ]
+  },
+  {
+   "word": "ubulungiswa",
+   "meaning": "indlela efanako nengakhethi abantu",
+   "examples": [
+    "Uthisha ulandela ubulungiswa eklasini",
+    "Abantwana bafunda ubulungiswa emidlalweni"
+   ]
+  },
+  {
+   "word": "ubumnene",
+   "meaning": "ubuntu bokuthula lokungabi lukhuni",
+   "examples": [
+    "Abafundi bathanda ubumnene bukathisha",
+    "Umholi weqembu ubonise ubumnene"
+   ]
+  },
+  {
+   "word": "ubuntu",
+   "meaning": "isimilo sokunanzelela abanye ngenhlonipho",
+   "examples": [
+    "Abadala bafundisa ubuntu ekhaya",
+    "Isikolo sakha ubuntu ebafundini",
+    "Umsebenzi womphakathi ukhuthaza ubuntu"
+   ]
+  },
+  {
+   "word": "isineke",
+   "meaning": "amandla okulinda ngokuthula",
+   "examples": [
+    "Ukufunda kudinga isineke esikhulu",
+    "Uthisha uncoma isineke sabafundi",
+    "Umsebenzi wezandla ufuna isineke"
+   ]
+  },
+  {
+   "word": "isibopho",
+   "meaning": "umsebenzi umuntu okufanele awenze",
+   "examples": [
+    "Umfundi ngamunye uthwala isibopho ekhaya",
+    "Ekhaya isibopho siyahlukaniswa",
+    "Umsebenzi lo uletha isibopho esikhulu"
+   ]
+  },
+  {
+   "word": "umdlandla",
+   "meaning": "amandla okwenza into ngenjabulo",
+   "examples": [
+    "Abafundi batshengisa umdlandla ekilasini",
+    "Umqeqetshi uthanda umdlandla weqembu",
+    "Umsebenzi uba mnandi lapho kukhona umdlandla"
+   ]
+  },
+  {
+   "word": "umgomo",
+   "meaning": "into umuntu afuna ukuyifeza",
+   "examples": [
+    "Umfundi ngamunye ufuna umgomo ocacile",
+    "Iqembu libeke umgomo wonyaka",
+    "Ukufunda kuba lula lapho kukhona umgomo"
+   ]
+  },
+  {
+   "word": "inhloso",
+   "meaning": "isizathu esiqondisa okwenziwako",
+   "examples": [
+    "Umbiko uchaza inhloso yohlelo",
+    "Uthisha ubuze inhloso yomsebenzi",
+    "Ukuhamba kwakhe kwaveza inhloso ecacile"
+   ]
+  },
+  {
+   "word": "ulwazi",
+   "meaning": "imininingwane etholwa ngokufunda lokubona",
+   "examples": [
+    "Incwadi yandisa ulwazi lwabafundi",
+    "Uhambo luletha ulwazi olutjha",
+    "Uthisha ufuna ulwazi lukhule"
+   ]
+  }
+ ]
+}

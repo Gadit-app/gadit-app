@@ -1,0 +1,860 @@
+{
+ "lang": "da",
+ "no": [
+  [
+   "kran",
+   "hane:tap"
+  ],
+  [
+   "hane",
+   "kran:faucet"
+  ],
+  [
+   "blad",
+   "bog"
+  ],
+  [
+   "bog",
+   "blad:magazine"
+  ],
+  [
+   "kort",
+   "lille"
+  ],
+  [
+   "lille",
+   "kort:short"
+  ]
+ ],
+ "words": [
+  {
+   "w": "mus",
+   "n": "mus",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "lille gråt dyr",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer",
+     "g": "håndting til at klikke med",
+     "b": "a hand on a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "arm",
+   "n": "arm",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-part",
+     "g": "del fra skulder til hånd",
+     "b": "an arm from shoulder to hand"
+    },
+    {
+     "id": "poor",
+     "g": "som næsten ingen penge har"
+    }
+   ]
+  },
+  {
+   "w": "ben",
+   "n": "ben",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "del man går på",
+     "b": "two legs and feet"
+    },
+    {
+     "id": "bone",
+     "g": "hårdt stykke inde i kroppen",
+     "b": "a white bone"
+    }
+   ]
+  },
+  {
+   "w": "blad",
+   "n": "blad",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "grøn del på plante",
+     "b": "a green leaf on a stem"
+    },
+    {
+     "id": "page",
+     "g": "enkelt side i bog",
+     "b": "one page in an open book"
+    },
+    {
+     "id": "magazine",
+     "g": "hæfte med billeder og historier",
+     "b": "a colorful children's magazine"
+    }
+   ]
+  },
+  {
+   "w": "nøgle",
+   "n": "nøgle",
+   "t": "home",
+   "s": [
+    {
+     "id": "key",
+     "g": "ting der åbner en lås",
+     "b": "a metal key"
+    },
+    {
+     "id": "clue",
+     "g": "hjælp til at finde svaret"
+    }
+   ]
+  },
+  {
+   "w": "rod",
+   "n": "rod",
+   "t": "nature",
+   "s": [
+    {
+     "id": "root",
+     "g": "del af plante i jorden",
+     "b": "plant roots under the soil"
+    },
+    {
+     "id": "mess",
+     "g": "ting der ligger hulter til bulter",
+     "b": "a messy room with toys on the floor"
+    }
+   ]
+  },
+  {
+   "w": "krone",
+   "n": "krone",
+   "t": "nature",
+   "s": [
+    {
+     "id": "crown",
+     "g": "fin hat til konge",
+     "b": "a golden crown with jewels"
+    },
+    {
+     "id": "money",
+     "g": "én slags danske penge",
+     "b": "a Danish one-krone coin"
+    },
+    {
+     "id": "treetop",
+     "g": "grenet top på et træ",
+     "b": "the leafy top of a tree"
+    }
+   ]
+  },
+  {
+   "w": "pære",
+   "n": "pære",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "frugt bred forneden",
+     "b": "a green pear"
+    },
+    {
+     "id": "light-bulb",
+     "g": "ting der lyser i lampe",
+     "b": "a glowing light bulb"
+    }
+   ]
+  },
+  {
+   "w": "slange",
+   "n": "slange",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "langt dyr uden ben",
+     "b": "a green snake on the ground"
+    },
+    {
+     "id": "hose",
+     "g": "langt rør til vand",
+     "b": "a garden hose spraying water"
+    }
+   ]
+  },
+  {
+   "w": "is",
+   "n": "is",
+   "t": "food",
+   "s": [
+    {
+     "id": "frozen-water",
+     "g": "frosset vand",
+     "b": "ice cubes"
+    },
+    {
+     "id": "ice-cream",
+     "g": "kold sød dessert",
+     "b": "an ice cream cone"
+    }
+   ]
+  },
+  {
+   "w": "kort",
+   "n": "kort",
+   "t": "size",
+   "s": [
+    {
+     "id": "card",
+     "g": "stift lille spillepapir",
+     "b": "a playing card"
+    },
+    {
+     "id": "map",
+     "g": "tegning som viser veje og steder",
+     "b": "a simple map with roads and houses"
+    },
+    {
+     "id": "short",
+     "g": "med lille længde"
+    }
+   ]
+  },
+  {
+   "w": "glas",
+   "n": "glas",
+   "t": "home",
+   "s": [
+    {
+     "id": "drinking-glass",
+     "g": "beholder man drikker af",
+     "b": "a clear drinking glass"
+    },
+    {
+     "id": "material",
+     "g": "klart hårdt materiale",
+     "b": "a shiny sheet of glass"
+    },
+    {
+     "id": "pane",
+     "g": "flad rude i vindue",
+     "b": "a window pane"
+    }
+   ]
+  },
+  {
+   "w": "drage",
+   "n": "drage",
+   "t": "play",
+   "s": [
+    {
+     "id": "kite",
+     "g": "legetøj der flyver i snor",
+     "b": "a colorful kite in the sky"
+    },
+    {
+     "id": "dragon",
+     "g": "stort eventyrdyr med vinger",
+     "b": "a friendly green dragon"
+    }
+   ]
+  },
+  {
+   "w": "kasse",
+   "n": "kasse",
+   "t": "home",
+   "s": [
+    {
+     "id": "box",
+     "g": "beholder med sider og bund",
+     "b": "a cardboard box"
+    },
+    {
+     "id": "checkout",
+     "g": "sted i butik med betaling",
+     "b": "a shop checkout with a cashier"
+    }
+   ]
+  },
+  {
+   "w": "kran",
+   "n": "kran",
+   "t": "home",
+   "s": [
+    {
+     "id": "faucet",
+     "g": "ting man åbner for vand",
+     "b": "a sink faucet with running water"
+    },
+    {
+     "id": "construction-crane",
+     "g": "høj maskine der løfter",
+     "b": "a tall construction crane"
+    }
+   ]
+  },
+  {
+   "w": "bakke",
+   "n": "bakke",
+   "t": "places",
+   "s": [
+    {
+     "id": "hill",
+     "g": "lille høj i landskabet",
+     "b": "a grassy hill"
+    },
+    {
+     "id": "tray",
+     "g": "flad plade til at bære ting",
+     "b": "a tray with cups on it"
+    },
+    {
+     "id": "reverse",
+     "g": "køre baglæns",
+     "b": "a car moving backward"
+    }
+   ]
+  },
+  {
+   "w": "kam",
+   "n": "kam",
+   "t": "body",
+   "s": [
+    {
+     "id": "comb",
+     "g": "redskab til at ordne hår",
+     "b": "a comb with teeth"
+    },
+    {
+     "id": "rooster-crest",
+     "g": "rød top på en hane",
+     "b": "a rooster with a red comb"
+    },
+    {
+     "id": "ridge",
+     "g": "øverste ryg på et tag",
+     "b": "the top ridge of a roof"
+    }
+   ]
+  },
+  {
+   "w": "hane",
+   "n": "hane",
+   "t": "animals",
+   "s": [
+    {
+     "id": "rooster",
+     "g": "hanhøne på en gård",
+     "b": "a rooster standing on a farm"
+    },
+    {
+     "id": "tap",
+     "g": "drejeting på et rør",
+     "b": "a water tap handle"
+    }
+   ]
+  },
+  {
+   "w": "lås",
+   "n": "lås",
+   "t": "home",
+   "s": [
+    {
+     "id": "lock",
+     "g": "ting der holder lukket",
+     "b": "a door lock"
+    },
+    {
+     "id": "hair-lock",
+     "g": "lille samling af hår",
+     "b": "a curl of hair"
+    }
+   ]
+  },
+  {
+   "w": "stjerne",
+   "n": "stjerne",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-object",
+     "g": "lysende kugle på himlen",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "meget kendt person",
+     "b": "a famous singer waving on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "figur med spidser",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "skive",
+   "n": "skive",
+   "t": "food",
+   "s": [
+    {
+     "id": "slice",
+     "g": "tyndt stykke af mad",
+     "b": "a slice of bread"
+    },
+    {
+     "id": "disc",
+     "g": "rund flad ting",
+     "b": "a round flat disc"
+    }
+   ]
+  },
+  {
+   "w": "fløjte",
+   "n": "fløjte",
+   "t": "actions",
+   "s": [
+    {
+     "id": "flute",
+     "g": "rør man spiller toner på",
+     "b": "a child playing a flute"
+    },
+    {
+     "id": "whistle-device",
+     "g": "lille redskab der siger pift",
+     "b": "a small whistle"
+    },
+    {
+     "id": "whistle-action",
+     "g": "lave pift med munden",
+     "b": "a child whistling"
+    }
+   ]
+  },
+  {
+   "w": "søm",
+   "n": "søm",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "nail",
+     "g": "tynd metalpind til træ",
+     "b": "a metal nail"
+    },
+    {
+     "id": "hem",
+     "g": "kant nederst på tøj",
+     "b": "the hem of a pair of pants"
+    }
+   ]
+  },
+  {
+   "w": "note",
+   "n": "note",
+   "t": "school",
+   "s": [
+    {
+     "id": "music-note",
+     "g": "tegn for en tone",
+     "b": "a black music note on lines"
+    },
+    {
+     "id": "message",
+     "g": "lille skrevet besked",
+     "b": "a short handwritten note"
+    }
+   ]
+  },
+  {
+   "w": "mor",
+   "n": "mor",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "kvinde der er forælder",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "far",
+   "n": "far",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "mand der er forælder",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "søster",
+   "n": "søster",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "pige i samme familie",
+     "b": "two sisters together"
+    }
+   ]
+  },
+  {
+   "w": "bror",
+   "n": "bror",
+   "t": "family",
+   "s": [
+    {
+     "id": "brother",
+     "g": "dreng i samme familie",
+     "b": "two brothers together"
+    }
+   ]
+  },
+  {
+   "w": "sko",
+   "n": "sko",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "noget man har på fødderne",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "bukser",
+   "n": "bukser",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "tøj som dækker begge ben",
+     "b": "a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "hue",
+   "n": "hue",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "blødt tøj til hovedet",
+     "b": "a warm wool hat"
+    }
+   ]
+  },
+  {
+   "w": "barn",
+   "n": "barn",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "ung person",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "ven",
+   "n": "ven",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "person man leger godt med",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "lærer",
+   "n": "lærer",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "voksen der underviser børn",
+     "b": "a teacher in a classroom"
+    }
+   ]
+  },
+  {
+   "w": "løbe",
+   "n": "løbe",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "bevæge sig hurtigt med benene",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "hoppe",
+   "n": "hoppe",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "sætte af og lande igen",
+     "b": "a child jumping"
+    }
+   ]
+  },
+  {
+   "w": "læse",
+   "n": "læse",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "se på ord og forstå dem",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "bil",
+   "n": "bil",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "køretøj med fire hjul",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "cykel",
+   "n": "cykel",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "køretøj med pedaler",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "bus",
+   "n": "bus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "stor vogn med mange sæder",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "bog",
+   "n": "bog",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "samlede sider med omslag",
+     "b": "a closed book"
+    }
+   ]
+  },
+  {
+   "w": "blyant",
+   "n": "blyant",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "spids ting man tegner med",
+     "b": "a sharpened pencil"
+    }
+   ]
+  },
+  {
+   "w": "viskelæder",
+   "n": "viskelæder",
+   "t": "school",
+   "s": [
+    {
+     "id": "eraser",
+     "g": "ting der fjerner blyantsstreger",
+     "b": "a pink eraser"
+    }
+   ]
+  },
+  {
+   "w": "glad",
+   "n": "glad",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "med smil og godt humør",
+     "b": "a smiling happy child"
+    }
+   ]
+  },
+  {
+   "w": "sur",
+   "n": "sur",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "grumpy",
+     "g": "i dårligt humør",
+     "b": "a grumpy child with folded arms"
+    }
+   ]
+  },
+  {
+   "w": "bange",
+   "n": "bange",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "afraid",
+     "g": "med uro for noget",
+     "b": "a child looking worried"
+    }
+   ]
+  },
+  {
+   "w": "stor",
+   "n": "stor",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "ikke lille",
+     "b": "a big elephant next to a small mouse"
+    }
+   ]
+  },
+  {
+   "w": "lille",
+   "n": "lille",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "ikke stor",
+     "b": "a small toy car"
+    }
+   ]
+  },
+  {
+   "w": "lang",
+   "n": "lang",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "med stor længde",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "grønt sted i en by",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "strand",
+   "n": "strand",
+   "t": "places",
+   "s": [
+    {
+     "id": "beach",
+     "g": "sted med sand ved vand",
+     "b": "a sandy beach by the sea"
+    }
+   ]
+  },
+  {
+   "w": "by",
+   "n": "by",
+   "t": "places",
+   "s": [
+    {
+     "id": "city",
+     "g": "sted med mange huse",
+     "b": "a town with many houses"
+    }
+   ]
+  },
+  {
+   "w": "bold",
+   "n": "bold",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "rund ting man leger med",
+     "b": "a red ball"
+    }
+   ]
+  },
+  {
+   "w": "dukke",
+   "n": "dukke",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "legetøj der ligner et menneske",
+     "b": "a doll with clothes"
+    }
+   ]
+  },
+  {
+   "w": "puslespil",
+   "n": "puslespil",
+   "t": "play",
+   "s": [
+    {
+     "id": "jigsaw",
+     "g": "mange brikker der passer sammen",
+     "b": "a jigsaw puzzle with pieces"
+    }
+   ]
+  },
+  {
+   "w": "øje",
+   "n": "øje",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "rund del man ser med",
+     "b": "a blue eye"
+    }
+   ]
+  }
+ ]
+}

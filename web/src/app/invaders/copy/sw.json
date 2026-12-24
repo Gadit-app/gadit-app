@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Maneno ya Kujificha",
+  "sub": "Maneno yaliyojificha huanguka kutoka angani. Shika maana za kweli tu za neno.",
+  "start": "Anza",
+  "loading": "Tunapakia maneno",
+  "notOpen": "Mchezo huu bado unatengenezwa na uko wazi kwa wajaribu tu.",
+  "noWords": "Bado hakuna maneno ya mchezo huu.",
+  "yourWord": "Neno {i} kati ya {n}",
+  "goal": {
+   "one": "Shika maana yake {n} na jihadhari na maneno ya kujificha",
+   "other": "Shika maana zake zote {n} na jihadhari na maneno ya kujificha"
+  },
+  "go": "Nenda",
+  "tip": "Shika maana za {w}",
+  "impostor": "Mlaghai! Hilo ni neno {w}",
+  "allFound": "Umeshika maana zote!",
+  "someFound": {
+   "one": "Umeshika maana {k} kati ya {n}",
+   "other": "Umeshika maana {k} kati ya {n}"
+  },
+  "missed": "Tutarudi kwake",
+  "knownNow": "Sasa unalijua",
+  "next": "Neno linalofuata",
+  "more": "Maneno zaidi",
+  "back": "Rudi kwenye michezo",
+  "hear": "Sikia neno",
+  "roundDone": "Raundi imekamilika!",
+  "newToday": {
+   "one": "Leo umekutana na maana mpya {n}",
+   "other": "Leo umekutana na maana mpya {n}"
+  },
+  "newTodayNone": "Leo umefanya mazoezi ya maana ulizokuwa tayari unazijua",
+  "speed": "Kasi",
+  "speedName": {
+   "slow": "Polepole",
+   "mid": "Wastani",
+   "fast": "Haraka"
+  }
+ }
+}

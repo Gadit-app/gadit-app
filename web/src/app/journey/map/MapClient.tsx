@@ -23,6 +23,7 @@ import { useLang } from "@/lib/lang-context";
 import { JRN_CSS, demoData, zone, type Data } from "../JourneyClient";
 import { monsterNames, roadNames } from "../run/RunClient";
 import { THEMES } from "../run/engine";
+import { JourneyGate, journeyCopy } from "@/lib/journey/journey-i18n";
 
 const TREES_PER_ISLAND = 6;
 const AHEAD = 2;
@@ -45,12 +46,18 @@ const COPY = {
   },
 };
 
-export function MapClient({ demo = false }: { demo?: boolean }) {
+/** The page: the screen's language loads first (every UI language, Gadi 2026-12-24). */
+export function MapClient(props: { demo?: boolean }) {
+  const { lang } = useLang();
+  return <JourneyGate lang={lang}><MapScreen {...props} /></JourneyGate>;
+}
+
+function MapScreen({ demo = false }: { demo?: boolean }) {
   const { user: realUser, loading: authLoading } = useAuth();
   // The sample map (?demo=1): a child a few fortresses in. Nothing is read or saved.
   const user = demo ? null : realUser;
   const { lang, dir } = useLang();
-  const c = COPY[lang === "he" ? "he" : "en"];
+  const c = lang === "he" ? COPY.he : journeyCopy(lang, "map", COPY.en, ["index"], { title: "index.map", fort: "index.fortN", back: "index.backGames" }) ?? COPY.en;
   const [realData, setData] = useState<Data | null>(null);
   const [realState, setState] = useState<"loading" | "ready" | "failed">("loading");
   const data = demo ? { ...demoData(lang), stage: 3, roads: { "1": 2, "2": 1 } } : realData;

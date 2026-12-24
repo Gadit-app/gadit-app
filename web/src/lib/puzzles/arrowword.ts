@@ -31,8 +31,8 @@ export type Arrowword = {
 
 const key = (r: number, c: number) => `${r},${c}`;
 
-export function makeArrowword(words: string[], opts: { rtl: boolean; maxSide: number; attempts?: number }): Arrowword {
-  const cw = makeCrossword(words, { rtl: opts.rtl, maxSide: opts.maxSide - 1, attempts: opts.attempts });
+export function makeArrowword(words: string[], opts: { rtl: boolean; maxSide: number; attempts?: number; lang?: string; max?: number }): Arrowword {
+  const cw = makeCrossword(words, { rtl: opts.rtl, maxSide: opts.maxSide - 1, attempts: opts.attempts, lang: opts.lang, max: opts.max });
   const rows = cw.rows + 1, cols = cw.cols + 1;
   const cells: (string | null)[][] = Array.from({ length: rows }, () => Array<string | null>(cols).fill(null));
   for (let r = 0; r < cw.rows; r++) for (let c = 0; c < cw.cols; c++) cells[r + 1][c + 1] = cw.cells[r][c];

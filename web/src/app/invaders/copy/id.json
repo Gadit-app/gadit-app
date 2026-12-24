@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Kata Nyamar",
+  "sub": "Kata yang menyamar turun dari langit. Tangkap hanya definisi yang benar untuk kata itu.",
+  "start": "Mulai",
+  "loading": "Kata-kata sedang dimuat",
+  "notOpen": "Permainan ini masih dibuat dan baru terbuka untuk penguji.",
+  "noWords": "Belum ada kata untuk permainan ini.",
+  "yourWord": "Kata {i} dari {n}",
+  "goal": {
+   "one": "Tangkap {n} definisinya dan hati-hati dengan penyamar",
+   "other": "Tangkap semua {n} definisinya dan hati-hati dengan penyamar"
+  },
+  "go": "Ayo",
+  "tip": "Tangkap definisi {w}",
+  "impostor": "Penyamar! Itu kata {w}",
+  "allFound": "Semua definisinya tertangkap!",
+  "someFound": {
+   "one": "Kamu menangkap {k} dari {n} definisi",
+   "other": "Kamu menangkap {k} dari {n} definisi"
+  },
+  "missed": "Nanti kita coba lagi",
+  "knownNow": "Sekarang kamu sudah tahu",
+  "next": "Kata berikutnya",
+  "more": "Kata lagi",
+  "back": "Kembali ke permainan",
+  "hear": "Dengar katanya",
+  "roundDone": "Ronde selesai!",
+  "newToday": {
+   "one": "Hari ini kamu bertemu {n} definisi baru",
+   "other": "Hari ini kamu bertemu {n} definisi baru"
+  },
+  "newTodayNone": "Hari ini kamu berlatih definisi yang sudah kamu tahu",
+  "speed": "Kecepatan",
+  "speedName": {
+   "slow": "Pelan",
+   "mid": "Sedang",
+   "fast": "Cepat"
+  }
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "pies",
+   "meaning": "To domowe zwierzę, które lubi biegać i merda ogonem.",
+   "examples": [
+    "Nasz pies śpi pod stołem.",
+    "Mały pies biegnie po trawie.",
+    "Ten pies lubi piłkę."
+   ]
+  },
+  {
+   "word": "kot",
+   "meaning": "To domowe zwierzę, które lubi miękkie miejsca i ciche kroki.",
+   "examples": [
+    "Ten kot siedzi na oknie.",
+    "Mały kot pije wodę.",
+    "Szary kot mruczy cicho."
+   ]
+  },
+  {
+   "word": "ryba",
+   "meaning": "To zwierzę żyje w wodzie i ma płetwy.",
+   "examples": [
+    "Ta ryba pływa w akwarium.",
+    "Mała ryba ma złote płetwy.",
+    "Na obrazku ryba skacze z wody."
+   ]
+  },
+  {
+   "word": "ptak",
+   "meaning": "To zwierzę ma pióra, dziób i skrzydła.",
+   "examples": [
+    "Ten ptak siedzi na gałęzi.",
+    "Mały ptak śpiewa rano.",
+    "Kolorowy ptak leci nisko."
+   ]
+  },
+  {
+   "word": "dom",
+   "meaning": "To miejsce, w którym mieszka rodzina.",
+   "examples": [
+    "Nasz dom stoi przy drodze.",
+    "Ten dom ma czerwony dach.",
+    "Duży dom widać z daleka."
+   ]
+  },
+  {
+   "word": "okno",
+   "meaning": "Przez to w pokoju widać świat na dworze.",
+   "examples": [
+    "Przez okno wpada jasne światło.",
+    "To okno jest bardzo czyste.",
+    "Na okno usiadł motyl."
+   ]
+  },
+  {
+   "word": "krzesło",
+   "meaning": "Na tym można siedzieć przy stole.",
+   "examples": [
+    "Moje krzesło stoi przy biurku.",
+    "To krzesło jest z drewna.",
+    "Na krzesło położyłem sweter."
+   ]
+  },
+  {
+   "word": "łyżka",
+   "meaning": "Tym nabiera się zupę z talerza.",
+   "examples": [
+    "Ta łyżka leży obok talerza.",
+    "Duża łyżka nabiera zupę.",
+    "Srebrna łyżka błyszczy w szufladzie."
+   ]
+  },
+  {
+   "word": "chleb",
+   "meaning": "To miękkie jedzenie z piekarni na kanapki.",
+   "examples": [
+    "Świeży chleb pachnie w kuchni.",
+    "Na stole leży chleb i masło.",
+    "Ciepły chleb lubię z serem."
+   ]
+  },
+  {
+   "word": "zupa",
+   "meaning": "To ciepłe danie, które je się łyżką.",
+   "examples": [
+    "Dziś zupa jest pomidorowa.",
+    "Gorąca zupa stoi na stole.",
+    "Ta zupa pachnie warzywami."
+   ]
+  },
+  {
+   "word": "jabłko",
+   "meaning": "To owoc, który bywa słodki i chrupiący.",
+   "examples": [
+    "Czerwone jabłko leży na stole.",
+    "To jabłko jest bardzo słodkie.",
+    "Małe jabłko spadło z drzewa."
+   ]
+  },
+  {
+   "word": "mama",
+   "meaning": "To kobieta, która opiekuje się dzieckiem w rodzinie.",
+   "examples": [
+    "Moja mama czyta bajkę wieczorem.",
+    "Dziś mama pakuje drugie śniadanie.",
+    "Uśmiechnięta mama czeka przy szkole."
+   ]
+  },
+  {
+   "word": "tata",
+   "meaning": "To mężczyzna, który opiekuje się dzieckiem w rodzinie.",
+   "examples": [
+    "Mój tata niesie ciężki plecak.",
+    "Dziś tata naprawia rower.",
+    "Wesoły tata gwiżdże cicho."
+   ]
+  },
+  {
+   "word": "siostra",
+   "meaning": "To dziewczynka albo kobieta z tej samej rodziny co ty.",
+   "examples": [
+    "Moja siostra rysuje domek.",
+    "Starsza siostra czyta komiks.",
+    "Wesoła siostra tańczy w pokoju."
+   ]
+  },
+  {
+   "word": "ręka",
+   "meaning": "Tą częścią ciała można chwytać i machać.",
+   "examples": [
+    "Moja ręka trzyma zieloną kredkę.",
+    "Lewa ręka jest już czysta.",
+    "Ta ręka macha do babci."
+   ]
+  },
+  {
+   "word": "noga",
+   "meaning": "Na tej części ciała stoi się i chodzi.",
+   "examples": [
+    "Ta noga jest w czerwonej skarpetce.",
+    "Moja noga dotyka piłki.",
+    "Jedna noga stoi na stopniu."
+   ]
+  },
+  {
+   "word": "oko",
+   "meaning": "Tym widzi się kolory, ludzi i przedmioty.",
+   "examples": [
+    "Moje oko patrzy w lustro.",
+    "Jedno oko mruga do mamy.",
+    "To oko ma długie rzęsy."
+   ]
+  },
+  {
+   "word": "las",
+   "meaning": "To miejsce, gdzie rośnie wiele drzew.",
+   "examples": [
+    "Ten las jest pełen drzew.",
+    "Za domem rośnie las sosnowy.",
+    "Mały las widać z okna."
+   ]
+  },
+  {
+   "word": "drzewo",
+   "meaning": "To wysoka roślina z pniem i gałęziami.",
+   "examples": [
+    "W ogrodzie rośnie drzewo jabłoni.",
+    "To drzewo ma gruby pień.",
+    "Wysokie drzewo szumi na wietrze."
+   ]
+  },
+  {
+   "word": "kwiat",
+   "meaning": "To część rośliny, która często jest kolorowa i pachnie.",
+   "examples": [
+    "Ten kwiat stoi w wazonie.",
+    "Żółty kwiat pachnie słodko.",
+    "Mały kwiat rośnie przy płocie."
+   ]
+  },
+  {
+   "word": "słońce",
+   "meaning": "To jasna kula na niebie, która daje światło i ciepło.",
+   "examples": [
+    "Dziś słońce świeci od rana.",
+    "Ciepłe słońce grzeje plac zabaw.",
+    "Za chmurą słońce chowa się powoli."
+   ]
+  },
+  {
+   "word": "deszcz",
+   "meaning": "To krople wody spadające z chmur.",
+   "examples": [
+    "Dziś deszcz stuka w szybę.",
+    "Lekki deszcz pada na trawę.",
+    "Po południu deszcz szybko ustał."
+   ]
+  },
+  {
+   "word": "śnieg",
+   "meaning": "To białe płatki, które spadają zimą z nieba.",
+   "examples": [
+    "Biały śnieg leży na dachu.",
+    "Dziś śnieg skrzypi pod butami.",
+    "Za oknem śnieg pada spokojnie."
+   ]
+  },
+  {
+   "word": "wiatr",
+   "meaning": "To poruszające się powietrze na dworze.",
+   "examples": [
+    "Silny wiatr porusza gałęzie.",
+    "Dziś wiatr niesie liście.",
+    "Chłodny wiatr wieje od pola."
+   ]
+  },
+  {
+   "word": "szkoła",
+   "meaning": "To miejsce, gdzie dzieci uczą się wielu rzeczy.",
+   "examples": [
+    "Nasza szkoła stoi obok parku.",
+    "Ta szkoła ma dużą salę.",
+    "Rano szkoła jest bardzo głośna."
+   ]
+  },
+  {
+   "word": "zeszyt",
+   "meaning": "To książeczka z kartkami do pisania.",
+   "examples": [
+    "Mój zeszyt leży w plecaku.",
+    "Nowy zeszyt ma niebieską okładkę.",
+    "Ten zeszyt pachnie papierem."
+   ]
+  },
+  {
+   "word": "kredka",
+   "meaning": "Tym rysuje się kolorowe linie i obrazki.",
+   "examples": [
+    "Ta kredka rysuje grubą linię.",
+    "Czerwona kredka leży pod stołem.",
+    "Moja kredka jest już krótka."
+   ]
+  },
+  {
+   "word": "plecak",
+   "meaning": "To torba na plecy na książki i inne rzeczy.",
+   "examples": [
+    "Mój plecak stoi przy drzwiach.",
+    "Ten plecak ma szerokie szelki.",
+    "Nowy plecak czeka przy ławce."
+   ]
+  },
+  {
+   "word": "lalka",
+   "meaning": "To zabawka, która wygląda jak mała osoba.",
+   "examples": [
+    "Ta lalka ma żółtą sukienkę.",
+    "Moja lalka siedzi na półce.",
+    "Mała lalka śpi w łóżeczku."
+   ]
+  },
+  {
+   "word": "piłka",
+   "meaning": "To okrągła zabawka do rzucania i kopania.",
+   "examples": [
+    "Ta piłka toczy się po trawie.",
+    "Kolorowa piłka leży pod ławką.",
+    "Moja piłka wpada do kosza."
+   ]
+  },
+  {
+   "word": "rower",
+   "meaning": "To pojazd z dwoma kołami, na którym się pedałuje.",
+   "examples": [
+    "Mój rower stoi przy płocie.",
+    "Czerwony rower ma dzwonek.",
+    "Ten rower ma dwa koła."
+   ]
+  },
+  {
+   "word": "czerwony",
+   "meaning": "Ma barwę maku albo truskawki.",
+   "examples": [
+    "Ten balon jest czerwony i lekki.",
+    "Mój klocek jest czerwony z jednej strony.",
+    "Dziś szalik jest czerwony jak mak."
+   ]
+  },
+  {
+   "word": "zielony",
+   "meaning": "Ma barwę trawy i liści.",
+   "examples": [
+    "Ten liść jest zielony i miękki.",
+    "Mój plecak jest zielony z przodu.",
+    "Ogórek jest zielony na obrazku."
+   ]
+  },
+  {
+   "word": "duży",
+   "meaning": "Ma spory rozmiar.",
+   "examples": [
+    "Ten pies jest duży i spokojny.",
+    "Mój zeszyt jest duży jak album.",
+    "Balon jest duży dzisiaj."
+   ]
+  },
+  {
+   "word": "mały",
+   "meaning": "Ma niewielki rozmiar.",
+   "examples": [
+    "Ten kubek jest mały i lekki.",
+    "Ten domek jest mały i biały.",
+    "Ptaszek jest mały na rysunku."
+   ]
+  },
+  {
+   "word": "wesoły",
+   "meaning": "Czuje radość i chętnie się uśmiecha.",
+   "examples": [
+    "Ten chłopiec jest wesoły od rana.",
+    "Nasz pies jest wesoły na spacerze.",
+    "Miś jest wesoły i miękki."
+   ]
+  },
+  {
+   "word": "biegać",
+   "meaning": "Szybko poruszać się na nogach.",
+   "examples": [
+    "Lubię biegać po miękkiej trawie.",
+    "Mogę biegać bardzo szybko.",
+    "Dzieci chcą biegać po boisku."
+   ]
+  },
+  {
+   "word": "czytać",
+   "meaning": "Oglądać litery i poznawać z nich treść.",
+   "examples": [
+    "Lubię czytać przed snem.",
+    "Umiem czytać krótkie bajki.",
+    "W bibliotece można czytać cicho."
+   ]
+  },
+  {
+   "word": "pisać",
+   "meaning": "Robić litery ręką albo na klawiaturze.",
+   "examples": [
+    "Uczę się pisać proste litery.",
+    "Lubię pisać w nowym zeszycie.",
+    "Mogę pisać zieloną kredką."
+   ]
+  },
+  {
+   "word": "skakać",
+   "meaning": "Odbijać się od ziemi i być przez chwilę w górze.",
+   "examples": [
+    "Lubię skakać po kałużach.",
+    "Mogę skakać bardzo wysoko.",
+    "Dzieci chcą skakać na przerwie."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "wytrwałość",
+   "meaning": "zdolność do dalszego działania mimo trudności",
+   "examples": [
+    "W nauce wytrwałość bardzo pomaga.",
+    "Na treningu wytrwałość daje efekty.",
+    "W projektach wytrwałość często wygrywa."
+   ]
+  },
+  {
+   "word": "staranny",
+   "meaning": "dokładny i uważny w działaniu",
+   "examples": [
+    "Ten uczeń jest staranny w notatkach.",
+    "Jej opis był staranny i czytelny.",
+    "Wykonawca okazał się staranny przy pracy."
+   ]
+  },
+  {
+   "word": "dociekliwy",
+   "meaning": "chcący dokładnie poznać przyczyny i szczegóły",
+   "examples": [
+    "Ten reporter jest dociekliwy i spokojny.",
+    "Uczeń bywa dociekliwy podczas zajęć.",
+    "Czytelnik zrobił się dociekliwy po lekturze."
+   ]
+  },
+  {
+   "word": "rzetelny",
+   "meaning": "godny zaufania, solidny i uczciwy",
+   "examples": [
+    "Ten poradnik jest rzetelny i jasny.",
+    "Nasz kolega bywa rzetelny w obowiązkach.",
+    "Wywiad okazał się rzetelny oraz ciekawy."
+   ]
+  },
+  {
+   "word": "trafny",
+   "meaning": "dobrze odpowiadający sytuacji lub tematowi",
+   "examples": [
+    "To był trafny komentarz do sprawy.",
+    "Jej wybór jest trafny w tej sytuacji.",
+    "Ten tytuł wydaje się trafny i prosty."
+   ]
+  },
+  {
+   "word": "zwięzły",
+   "meaning": "krótki, ale zawierający najważniejsze informacje",
+   "examples": [
+    "Ten opis jest zwięzły i jasny.",
+    "Jej styl jest zwięzły w całym tekście.",
+    "Raport jest zwięzły oraz informacyjny."
+   ]
+  },
+  {
+   "word": "przejrzysty",
+   "meaning": "łatwy do zrozumienia i uporządkowany",
+   "examples": [
+    "Układ strony jest przejrzysty i wygodny.",
+    "Ten wykres bywa przejrzysty dla uczniów.",
+    "Opis zadania pozostaje przejrzysty od początku."
+   ]
+  },
+  {
+   "word": "rozsądny",
+   "meaning": "kierujący się namysłem i umiarem",
+   "examples": [
+    "To był rozsądny plan na weekend.",
+    "Jej wybór wydaje się rozsądny i praktyczny.",
+    "Nasz sąsiad jest rozsądny w codziennych sprawach."
+   ]
+  },
+  {
+   "word": "sumienny",
+   "meaning": "pracujący dokładnie i odpowiedzialnie",
+   "examples": [
+    "Ten praktykant jest sumienny i punktualny.",
+    "Uczeń okazał się sumienny podczas projektu.",
+    "Bywa sumienny nawet bez przypominania."
+   ]
+  },
+  {
+   "word": "wnikliwy",
+   "meaning": "uważnie badający szczegóły i zależności",
+   "examples": [
+    "To był wnikliwy komentarz do artykułu.",
+    "Nasz nauczyciel jest wnikliwy i cierpliwy.",
+    "Czytelnik zrobił wnikliwy przegląd źródeł."
+   ]
+  },
+  {
+   "word": "elastyczny",
+   "meaning": "łatwo dostosowujący się do zmian",
+   "examples": [
+    "Ten plan jest elastyczny i wygodny.",
+    "Grafik bywa elastyczny w wakacje.",
+    "Nasz system pozostał elastyczny mimo zmian."
+   ]
+  },
+  {
+   "word": "odporny",
+   "meaning": "dobrze znoszący trudne warunki lub nacisk",
+   "examples": [
+    "Ten materiał jest odporny na deszcz.",
+    "Uczeń stał się odporny na presję.",
+    "Sprzęt okazał się odporny i trwały."
+   ]
+  },
+  {
+   "word": "uważny",
+   "meaning": "skupiony i dostrzegający szczegóły",
+   "examples": [
+    "Ten kierowca jest uważny na drodze.",
+    "Uczeń pozostał uważny przez całą lekcję.",
+    "Badacz jest uważny przy pomiarach."
+   ]
+  },
+  {
+   "word": "skromny",
+   "meaning": "niewyniosły i nielubiący się chwalić",
+   "examples": [
+    "Ten autor jest skromny mimo sukcesu.",
+    "Uczeń pozostał skromny po wygranej.",
+    "Nasz gość był skromny i miły."
+   ]
+  },
+  {
+   "word": "życzliwy",
+   "meaning": "pełen dobrej woli wobec innych",
+   "examples": [
+    "Ten sąsiad jest życzliwy dla wszystkich.",
+    "Nauczyciel pozostał życzliwy wobec klasy.",
+    "Jej ton był życzliwy i spokojny."
+   ]
+  },
+  {
+   "word": "stanowczy",
+   "meaning": "pewny decyzji i jasno je wyrażający",
+   "examples": [
+    "Ten trener jest stanowczy oraz uprzejmy.",
+    "Jej głos zabrzmiał stanowczy w rozmowie.",
+    "Rodzic bywa stanowczy przy zasadach."
+   ]
+  },
+  {
+   "word": "samodzielny",
+   "meaning": "potrafiący działać bez pomocy",
+   "examples": [
+    "Ten uczeń jest samodzielny w pracy.",
+    "Nasz syn stał się samodzielny z czasem.",
+    "Uczeń bywa samodzielny przy zadaniach."
+   ]
+  },
+  {
+   "word": "twórczy",
+   "meaning": "pomysłowy i zdolny do tworzenia nowych rozwiązań",
+   "examples": [
+    "To był twórczy pomysł na plakat.",
+    "Uczeń jest twórczy i pełen energii.",
+    "Zespół pozostaje twórczy mimo ograniczeń."
+   ]
+  },
+  {
+   "word": "praktyczny",
+   "meaning": "przydatny w codziennym użyciu",
+   "examples": [
+    "Ten poradnik jest praktyczny i zrozumiały.",
+    "Jej plan był praktyczny na co dzień.",
+    "Ten schowek jest praktyczny w kuchni."
+   ]
+  },
+  {
+   "word": "bezstronny",
+   "meaning": "nieopowiadający się po żadnej stronie",
+   "examples": [
+    "Ten sędzia jest bezstronny i spokojny.",
+    "Opis powinien być bezstronny i rzeczowy.",
+    "Nasz mediator pozostał bezstronny podczas sporu."
+   ]
+  },
+  {
+   "word": "wysiłek",
+   "meaning": "duży nakład sił potrzebny do działania",
+   "examples": [
+    "W nauce wysiłek zwykle przynosi efekty.",
+    "Każdy wysiłek buduje dobre nawyki.",
+    "Na starcie wysiłek wydawał się duży."
+   ]
+  },
+  {
+   "word": "zamiar",
+   "meaning": "plan tego, co chce się zrobić",
+   "examples": [
+    "Mój zamiar był prosty od początku.",
+    "Ten zamiar brzmi rozsądnie i jasno.",
+    "Ich zamiar szybko stał się znany."
+   ]
+  },
+  {
+   "word": "postawa",
+   "meaning": "sposób zachowania wobec ludzi lub spraw",
+   "examples": [
+    "Jego postawa budziła szacunek w klasie.",
+    "Taka postawa pomaga w pracy zespołowej.",
+    "Jej postawa pozostała spokojna i rzeczowa."
+   ]
+  },
+  {
+   "word": "nawyk",
+   "meaning": "czynność powtarzana tak często, że staje się automatyczna",
+   "examples": [
+    "Ten nawyk ułatwia poranną naukę.",
+    "Dobry nawyk wzmacnia regularność.",
+    "Mój nawyk zmienił tempo pracy."
+   ]
+  },
+  {
+   "word": "zakres",
+   "meaning": "granice czegoś lub liczba objętych elementów",
+   "examples": [
+    "Ten zakres materiału jest szeroki.",
+    "Projekt ma zakres większy niż wcześniej.",
+    "Na dziś zakres pytań jest ograniczony."
+   ]
+  },
+  {
+   "word": "walor",
+   "meaning": "cenna cecha zwiększająca wartość czegoś",
+   "examples": [
+    "Ten album ma walor edukacyjny i estetyczny.",
+    "Jasność to duży walor tego tekstu.",
+    "Cierpliwość to walor w pracy zespołowej."
+   ]
+  },
+  {
+   "word": "sens",
+   "meaning": "powód istnienia lub znaczenie czegoś",
+   "examples": [
+    "Ten przykład dobrze pokazuje sens zadania.",
+    "Dla wielu sens nauki jest oczywisty.",
+    "Bez kontekstu sens wypowiedzi słabnie."
+   ]
+  },
+  {
+   "word": "istota",
+   "meaning": "najważniejsza część danej sprawy",
+   "examples": [
+    "Najważniejsza jest istota całej sprawy.",
+    "W dyskusji istota tematu szybko znika.",
+    "Dla autora istota przekazu była prosta."
+   ]
+  },
+  {
+   "word": "wpływ",
+   "meaning": "oddziaływanie zmieniające coś lub kogoś",
+   "examples": [
+    "Na wybór wpływ ma też doświadczenie.",
+    "Ten kolor ma wpływ na odbiór strony.",
+    "Rodzina ma wpływ na codzienne nawyki."
+   ]
+  },
+  {
+   "word": "cel",
+   "meaning": "to, co chce się osiągnąć",
+   "examples": [
+    "Nasz cel był jasny od rana.",
+    "Każdy cel wymaga cierpliwości.",
+    "Na dziś cel pozostaje prosty."
+   ]
+  },
+  {
+   "word": "dążyć",
+   "meaning": "starać się osiągnąć coś ważnego",
+   "examples": [
+    "Warto dążyć do celu codziennie.",
+    "Trzeba dążyć do poprawy krok po kroku.",
+    "Uczymy się dążyć do jakości."
+   ]
+  },
+  {
+   "word": "ocenić",
+   "meaning": "określić wartość, jakość lub znaczenie",
+   "examples": [
+    "Trudno ocenić ten projekt bez prób.",
+    "Warto ocenić tekst po przerwie.",
+    "Najpierw trzeba ocenić wszystkie możliwości."
+   ]
+  },
+  {
+   "word": "rozważyć",
+   "meaning": "przemyśleć uważnie różne możliwości",
+   "examples": [
+    "Dobrze jest rozważyć każdy wariant przed wyborem.",
+    "Warto rozważyć tę propozycję spokojnie.",
+    "Trzeba rozważyć plusy i minusy."
+   ]
+  },
+  {
+   "word": "wskazać",
+   "meaning": "pokazać lub wyraźnie zaznaczyć",
+   "examples": [
+    "Można wskazać kilka prostych przyczyn.",
+    "Trudno wskazać najlepsze rozwiązanie od razu.",
+    "Raport pozwala wskazać główne problemy."
+   ]
+  },
+  {
+   "word": "ulepszyć",
+   "meaning": "uczynić coś lepszym",
+   "examples": [
+    "Da się ulepszyć ten plan niewielkim kosztem.",
+    "Warto ulepszyć opis przed publikacją.",
+    "Chcemy ulepszyć stronę dla czytelników."
+   ]
+  },
+  {
+   "word": "dostrzec",
+   "meaning": "zauważyć coś, co wcześniej umykało",
+   "examples": [
+    "Łatwo dostrzec różnicę na wykresie.",
+    "Trudno dostrzec sens bez kontekstu.",
+    "Można dostrzec postęp po tygodniu."
+   ]
+  },
+  {
+   "word": "podkreślić",
+   "meaning": "zwrócić szczególną uwagę na coś",
+   "examples": [
+    "Warto podkreślić znaczenie regularnej pracy.",
+    "Autor chciał podkreślić prostotę rozwiązania.",
+    "Trzeba podkreślić najważniejsze wnioski."
+   ]
+  },
+  {
+   "word": "uzasadnić",
+   "meaning": "podać przekonujące powody",
+   "examples": [
+    "Trudno uzasadnić taki wybór bez danych.",
+    "Uczeń potrafi uzasadnić swoją opinię.",
+    "Warto uzasadnić wniosek krótkim przykładem."
+   ]
+  },
+  {
+   "word": "porównać",
+   "meaning": "zestawić rzeczy, by zobaczyć podobieństwa lub różnice",
+   "examples": [
+    "Można porównać oba teksty spokojnie.",
+    "Warto porównać wyniki z poprzednim rokiem.",
+    "Łatwo porównać style tych autorów."
+   ]
+  },
+  {
+   "word": "dopracować",
+   "meaning": "poprawić szczegóły, by osiągnąć lepszy efekt",
+   "examples": [
+    "Trzeba dopracować szczegóły przed pokazem.",
+    "Warto dopracować plan na jutro.",
+    "Zespół chce dopracować nową wersję."
+   ]
+  }
+ ]
+}

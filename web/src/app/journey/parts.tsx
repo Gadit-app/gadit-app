@@ -12,15 +12,38 @@
 import { useMemo, useState } from "react";
 import { TTSButton } from "@/components/design/TTSButton";
 import { QText } from "@/components/play/QText";
+import { useLang } from "@/lib/lang-context";
 import { lettersOf, tilesOf } from "@/lib/journey/build";
+import { scriptOfText, scriptOfUi } from "@/lib/journey/readable";
 
 const isHebrew = (t: string) => /[א-ת]/.test(t);
 
+/** The main language of a script, for a text that is not in the screen's own script. */
+const SCRIPT_LANG: Record<string, string> = { hebrew: "he", arabic: "ar", cyrillic: "ru", greek: "el", devanagari: "hi", thai: "th", bengali: "bn", ethiopic: "am", latin: "en" };
+
+/** The language a text is read in: the screen's own when the text is in its script (a Russian
+ *  word on a Russian screen), else the main language of the text's script (an English word). */
+export function voiceLang(text: string, ui: string): string {
+  const sc = scriptOfText(text);
+  if (!sc) return ui;
+  if (sc === "hebrew") return "he";
+  if (sc === scriptOfUi(ui)) {
+    if (sc !== "cjk") return ui;
+    // Chinese, Japanese and Korean share the "cjk" group: the letters decide.
+    if (/\p{Script=Hangul}/u.test(text)) return "ko";
+    if (/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text)) return "ja";
+    return ui === "ja" || ui.startsWith("zh") ? ui : "zh-CN";
+  }
+  if (sc === "cjk") return /\p{Script=Hangul}/u.test(text) ? "ko" : /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text) ? "ja" : "zh-CN";
+  return SCRIPT_LANG[sc] ?? ui;
+}
+
 /** Reads the text in its own language: Hebrew in our own voice, the rest by the device. */
 export function Say({ text, label }: { text: string; label: string }) {
+  const { lang } = useLang();
   if (!text.trim()) return null;
   const he = isHebrew(text);
-  return <TTSButton text={text} audioLang={he ? "he-IL" : "en-US"} useOpenAI={he} ariaLabel={label} className="jrn-say" rate={0.9} />;
+  return <TTSButton text={text} audioLang={he ? "he-IL" : voiceLang(text, lang)} useOpenAI={he} ariaLabel={label} className="jrn-say" rate={0.9} />;
 }
 
 export function BuildTiles({ word, extra, disabled, onDone }: { word: string; extra: number; disabled: boolean; onDone: (right: boolean) => void }) {
@@ -44,7 +67,7 @@ export function BuildTiles({ word, extra, disabled, onDone }: { word: string; ex
       </div>
       <div className="jrn-tiles" dir={rtl ? "rtl" : "ltr"}>
         {tiles.map((ch, i) => (
-          <button key={i} type="button" className="jrn-tile" onClick={() => put(i)} disabled={disabled || taken.includes(i)} lang={rtl ? "he" : "en"}>{ch}</button>
+          <button key={i} type="button" className="jrn-tile" onClick={() => put(i)} disabled={disabled || taken.includes(i)} lang={rtl ? "he" : undefined}>{ch}</button>
         ))}
       </div>
     </div>

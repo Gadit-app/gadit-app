@@ -13,24 +13,35 @@
 
 /** The letters of a word as the child must place them: no vowel signs, lower case. */
 export function lettersOf(word: string): string[] {
-  return [...word.normalize("NFC").replace(/[֑-ׇ]/g, "").toLowerCase()];
+  return [...word.normalize("NFC").replace(/[֑-ׇ]/g, "").toLowerCase().normalize("NFC")];
 }
 
-/** A single word of 3 to 8 letters, Hebrew or Latin, with nothing else in it. */
+/**
+ * A single word of 3 to 8 letters with nothing else in it, in an alphabet whose
+ * letters stand alone as tiles: Hebrew, Latin (accents included, as one letter
+ * each: "é", "ñ", "ş"), Cyrillic or Greek (Gadi 2026-12-24: the journey in every
+ * language). Scripts whose letters join or stack (Arabic, Indic, Thai) and
+ * the CJK scripts keep the other formats.
+ */
 export function buildable(word: string): boolean {
   const l = lettersOf(word.trim());
   if (l.length < 3 || l.length > 8) return false;
   const s = l.join("");
-  return /^[א-ת]+$/.test(s) || /^[a-z]+$/.test(s);
+  if (!/^\p{L}+$/u.test(s)) return false;
+  return /^[א-ת]+$/.test(s) || /^\p{Script=Latin}+$/u.test(s) || /^\p{Script=Cyrillic}+$/u.test(s) || /^\p{Script=Greek}+$/u.test(s);
 }
 
 const HE = "אבגדהוזחטיכלמנסעפצקרשת";
 const EN = "abcdefghijklmnopqrstuvwxyz";
+const CYR = "абвгдежзийклмнопрстуфхцчшэюя";
+const GR = "αβγδεζηθικλμνξοπρστυφχψω";
+/** The letters an extra tile is drawn from: those of the word's own alphabet. */
+const poolOf = (ch: string) => (/[א-ת]/.test(ch) ? HE : /\p{Script=Cyrillic}/u.test(ch) ? CYR : /\p{Script=Greek}/u.test(ch) ? GR : EN);
 
 /** The tiles to choose from: the word's letters and `extra` letters that are not in it, shuffled. */
 export function tilesOf(word: string, extra: number): string[] {
   const letters = lettersOf(word.trim());
-  const pool = [...(/[א-ת]/.test(letters[0] ?? "") ? HE : EN)].filter((ch) => !letters.includes(ch));
+  const pool = [...poolOf(letters[0] ?? "")].filter((ch) => !letters.includes(ch));
   const out = [...letters];
   for (let i = 0; i < extra && pool.length; i++) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
   for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }

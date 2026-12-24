@@ -1,0 +1,936 @@
+{
+ "lang": "th",
+ "no": [
+  [
+   "ลูก",
+   "บอล"
+  ],
+  [
+   "บอล",
+   "ลูก:ball"
+  ],
+  [
+   "หน้า",
+   "ใบ:sheet"
+  ],
+  [
+   "ใบ",
+   "หน้า:page"
+  ],
+  [
+   "ชั้น",
+   "ห้อง:class-section"
+  ],
+  [
+   "ห้อง",
+   "ชั้น:grade"
+  ],
+  [
+   "เสื้อ",
+   "คอ:collar"
+  ],
+  [
+   "คอ",
+   "เสื้อ"
+  ],
+  [
+   "ชุด",
+   "เสื้อ"
+  ],
+  [
+   "เสื้อ",
+   "ชุด:outfit"
+  ],
+  [
+   "รถ",
+   "ยาง:tire"
+  ],
+  [
+   "จักรยาน",
+   "ยาง:tire"
+  ],
+  [
+   "ยาง",
+   "รถ"
+  ],
+  [
+   "ยาง",
+   "จักรยาน"
+  ],
+  [
+   "ดินสอ",
+   "เข็ม:needle"
+  ],
+  [
+   "เข็ม",
+   "ดินสอ"
+  ],
+  [
+   "แมว",
+   "ขน:fur"
+  ],
+  [
+   "ขน",
+   "แมว"
+  ],
+  [
+   "สมุด",
+   "หน้า:page"
+  ],
+  [
+   "หน้า",
+   "สมุด"
+  ],
+  [
+   "แบบ",
+   "บท:lesson"
+  ],
+  [
+   "บท",
+   "แบบ"
+  ],
+  [
+   "โต๊ะ",
+   "ชั้น:shelf"
+  ],
+  [
+   "ชั้น",
+   "โต๊ะ"
+  ],
+  [
+   "แถว",
+   "ถนน"
+  ],
+  [
+   "ถนน",
+   "แถว:area"
+  ],
+  [
+   "ลูก",
+   "แม่"
+  ],
+  [
+   "แม่",
+   "ลูก:child"
+  ]
+ ],
+ "words": [
+  {
+   "w": "ดาว",
+   "n": "ดาว",
+   "t": "nature",
+   "s": [
+    {
+     "id": "star",
+     "g": "ดวงสว่างบนฟ้า",
+     "b": "white stars in a dark night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "คนดังมาก"
+    },
+    {
+     "id": "shape",
+     "g": "รูปห้าแฉก",
+     "b": "a yellow five-pointed star"
+    }
+   ]
+  },
+  {
+   "w": "ปาก",
+   "n": "ปาก",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "ช่องกินและพูด",
+     "b": "a child's mouth"
+    },
+    {
+     "id": "opening",
+     "g": "รูเปิดของถุง",
+     "b": "an open bag"
+    },
+    {
+     "id": "river-mouth",
+     "g": "ที่น้ำไหลออกทะเล",
+     "b": "a river flowing into the sea"
+    }
+   ]
+  },
+  {
+   "w": "หน้า",
+   "n": "หน้า",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "ด้านที่มีตา จมูก ปาก",
+     "b": "a smiling child's face"
+    },
+    {
+     "id": "page",
+     "g": "แผ่นในหนังสือ",
+     "b": "an open book showing one page"
+    },
+    {
+     "id": "front",
+     "g": "ด้านแรกที่เห็น",
+     "b": "the front side of a box"
+    }
+   ]
+  },
+  {
+   "w": "ไฟ",
+   "n": "ไฟ",
+   "t": "home",
+   "s": [
+    {
+     "id": "flame",
+     "g": "สิ่งร้อนมีแสง",
+     "b": "a small candle flame"
+    },
+    {
+     "id": "electricity",
+     "g": "พลังงานจากปลั๊ก",
+     "b": "a lamp plugged into a wall outlet"
+    },
+    {
+     "id": "traffic-signal",
+     "g": "สัญญาณสีบนถนน",
+     "b": "a traffic light with red yellow and green"
+    }
+   ]
+  },
+  {
+   "w": "ลูก",
+   "n": "ลูก",
+   "t": "family",
+   "s": [
+    {
+     "id": "child",
+     "g": "เด็กของพ่อแม่",
+     "b": "a child standing with parents"
+    },
+    {
+     "id": "ball",
+     "g": "ของกลมไว้โยนเตะ",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "fruit",
+     "g": "ผลของต้นไม้",
+     "b": "a mango hanging on a tree"
+    }
+   ]
+  },
+  {
+   "w": "เขา",
+   "n": "เขา",
+   "t": "nature",
+   "s": [
+    {
+     "id": "mountain",
+     "g": "ภูสูงใหญ่",
+     "b": "a tall green mountain"
+    },
+    {
+     "id": "horn",
+     "g": "ของแข็งบนหัวสัตว์",
+     "b": "horns on a cow's head"
+    },
+    {
+     "id": "pronoun",
+     "g": "คำแทนอีกคนหนึ่ง"
+    }
+   ]
+  },
+  {
+   "w": "ชั้น",
+   "n": "ชั้น",
+   "t": "home",
+   "s": [
+    {
+     "id": "shelf",
+     "g": "ที่วางของเป็นระดับ",
+     "b": "a shelf with books"
+    },
+    {
+     "id": "storey",
+     "g": "ระดับของตึก",
+     "b": "a two-storey house"
+    },
+    {
+     "id": "grade",
+     "g": "ระดับปีที่เรียน",
+     "b": "a school grade sign"
+    }
+   ]
+  },
+  {
+   "w": "เข็ม",
+   "n": "เข็ม",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "needle",
+     "g": "ของแหลมไว้ร้อยด้าย",
+     "b": "a sewing needle with thread"
+    },
+    {
+     "id": "clock-hand",
+     "g": "ตัวชี้เวลาบนนาฬิกา",
+     "b": "clock hands on a round clock"
+    },
+    {
+     "id": "pin",
+     "g": "ของแหลมปักเสื้อ",
+     "b": "a small pin on a shirt"
+    }
+   ]
+  },
+  {
+   "w": "ตา",
+   "n": "ตา",
+   "t": "family",
+   "s": [
+    {
+     "id": "eye",
+     "g": "อวัยวะไว้ดู",
+     "b": "a human eye"
+    },
+    {
+     "id": "grandfather",
+     "g": "พ่อของแม่",
+     "b": "an elderly grandfather smiling"
+    }
+   ]
+  },
+  {
+   "w": "ขา",
+   "n": "ขา",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "อวัยวะไว้เดิน",
+     "b": "a pair of legs"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "ส่วนรองโต๊ะหรือเก้าอี้",
+     "b": "table legs"
+    }
+   ]
+  },
+  {
+   "w": "คอ",
+   "n": "คอ",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "neck",
+     "g": "ส่วนต่อหัวกับตัว",
+     "b": "a child's neck"
+    },
+    {
+     "id": "collar",
+     "g": "ขอบบนของเสื้อ",
+     "b": "the collar of a shirt"
+    }
+   ]
+  },
+  {
+   "w": "ชุด",
+   "n": "ชุด",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "outfit",
+     "g": "เสื้อผ้าเข้าคู่กัน",
+     "b": "a matching shirt and shorts"
+    },
+    {
+     "id": "set",
+     "g": "ของหลายชิ้นรวมกัน",
+     "b": "a set of colored pencils"
+    }
+   ]
+  },
+  {
+   "w": "แถว",
+   "n": "แถว",
+   "t": "places",
+   "s": [
+    {
+     "id": "row",
+     "g": "ของที่เรียงต่อกัน",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "area",
+     "g": "บริเวณใกล้ๆ",
+     "b": "houses nearby on one street"
+    }
+   ]
+  },
+  {
+   "w": "ห้อง",
+   "n": "ห้อง",
+   "t": "school",
+   "s": [
+    {
+     "id": "room",
+     "g": "ที่กั้นไว้ใช้งาน",
+     "b": "a simple room with a door"
+    },
+    {
+     "id": "class-section",
+     "g": "กลุ่มที่เรียนร่วมกัน",
+     "b": "students in one classroom group"
+    }
+   ]
+  },
+  {
+   "w": "ขน",
+   "n": "ขน",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fur",
+     "g": "เส้นที่ปกคลุมตัวสัตว์",
+     "b": "soft fur on a cat"
+    },
+    {
+     "id": "carry",
+     "g": "ย้ายของไปอีกที่",
+     "b": "a child carrying books"
+    }
+   ]
+  },
+  {
+   "w": "แกะ",
+   "n": "แกะ",
+   "t": "animals",
+   "s": [
+    {
+     "id": "sheep",
+     "g": "สัตว์ขนฟูร้องแบะ",
+     "b": "a fluffy white sheep"
+    },
+    {
+     "id": "unwrap",
+     "g": "ค่อยๆ เปิดออก",
+     "b": "hands unwrapping a candy"
+    }
+   ]
+  },
+  {
+   "w": "ดู",
+   "n": "ดู",
+   "t": "actions",
+   "s": [
+    {
+     "id": "look",
+     "g": "ใช้ตาสังเกต",
+     "b": "a child looking at a bird"
+    },
+    {
+     "id": "care",
+     "g": "เอาใจใส่ให้เรียบร้อย",
+     "b": "a child watering a plant"
+    }
+   ]
+  },
+  {
+   "w": "ส้ม",
+   "n": "ส้ม",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "ผลไม้กลมรสเปรี้ยวหวาน",
+     "b": "an orange fruit"
+    },
+    {
+     "id": "color",
+     "g": "สีคล้ายเปลือกผลไม้นี้",
+     "b": "an orange color swatch"
+    }
+   ]
+  },
+  {
+   "w": "ช่อง",
+   "n": "ช่อง",
+   "t": "home",
+   "s": [
+    {
+     "id": "slot",
+     "g": "ที่เว้นเป็นรูยาว",
+     "b": "a narrow slot in a wall"
+    },
+    {
+     "id": "tv-channel",
+     "g": "สถานีรายการโทรทัศน์",
+     "b": "a television with channel number 3"
+    }
+   ]
+  },
+  {
+   "w": "แบบ",
+   "n": "แบบ",
+   "t": "school",
+   "s": [
+    {
+     "id": "style",
+     "g": "ลักษณะที่ทำตาม",
+     "b": "a sample drawing to copy"
+    },
+    {
+     "id": "form",
+     "g": "กระดาษให้เขียนข้อมูล",
+     "b": "a simple form with blank lines"
+    }
+   ]
+  },
+  {
+   "w": "บท",
+   "n": "บท",
+   "t": "play",
+   "s": [
+    {
+     "id": "lesson",
+     "g": "ตอนหนึ่งที่ต้องเรียน",
+     "b": "a lesson page in a textbook"
+    },
+    {
+     "id": "role",
+     "g": "คำพูดของตัวละคร",
+     "b": "a child acting on stage"
+    }
+   ]
+  },
+  {
+   "w": "ใบ",
+   "n": "ใบ",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "ส่วนเขียวของพืช",
+     "b": "a green leaf"
+    },
+    {
+     "id": "sheet",
+     "g": "กระดาษเพียงแผ่นเดียว",
+     "b": "a single sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "ต้น",
+   "n": "ต้น",
+   "t": "nature",
+   "s": [
+    {
+     "id": "plant",
+     "g": "พืชหนึ่งที่ปลูกอยู่",
+     "b": "a small plant growing in soil"
+    },
+    {
+     "id": "beginning",
+     "g": "ช่วงเริ่มแรก"
+    }
+   ]
+  },
+  {
+   "w": "ยาง",
+   "n": "ยาง",
+   "t": "transport",
+   "s": [
+    {
+     "id": "tire",
+     "g": "วงกลมที่ล้อรถ",
+     "b": "a black car tire"
+    },
+    {
+     "id": "rubber",
+     "g": "ของยืดหยุ่นจากต้นไม้",
+     "b": "a rubber band"
+    }
+   ]
+  },
+  {
+   "w": "แมว",
+   "n": "แมว",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "สัตว์เลี้ยงร้องเหมียว",
+     "b": "a small cat"
+    }
+   ]
+  },
+  {
+   "w": "แม่",
+   "n": "แม่",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "ผู้หญิงที่เลี้ยงลูก",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "หู",
+   "n": "หู",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "อวัยวะไว้ฟัง",
+     "b": "a human ear"
+    }
+   ]
+  },
+  {
+   "w": "เสื้อ",
+   "n": "เสื้อ",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "ผ้าที่ใส่ท่อนบน",
+     "b": "a simple shirt"
+    }
+   ]
+  },
+  {
+   "w": "ฝน",
+   "n": "ฝน",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "น้ำที่ตกจากฟ้า",
+     "b": "rain falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "ครู",
+   "n": "ครู",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "คนสอนนักเรียน",
+     "b": "a teacher in a classroom"
+    }
+   ]
+  },
+  {
+   "w": "เพื่อน",
+   "n": "เพื่อน",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "คนที่เล่นด้วยกัน",
+     "b": "two children smiling together"
+    }
+   ]
+  },
+  {
+   "w": "เด็ก",
+   "n": "เด็ก",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "คนอายุน้อย",
+     "b": "a young child"
+    }
+   ]
+  },
+  {
+   "w": "โต๊ะ",
+   "n": "โต๊ะ",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "ของใช้มีพื้นวางของ",
+     "b": "a wooden table"
+    }
+   ]
+  },
+  {
+   "w": "ข้าว",
+   "n": "ข้าว",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "อาหารเม็ดจากนา",
+     "b": "a bowl of cooked rice"
+    }
+   ]
+  },
+  {
+   "w": "นม",
+   "n": "นม",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "เครื่องดื่มสีขาว",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "กล้วย",
+   "n": "กล้วย",
+   "t": "food",
+   "s": [
+    {
+     "id": "banana",
+     "g": "ผลไม้ยาวเปลือกเหลือง",
+     "b": "a yellow banana"
+    }
+   ]
+  },
+  {
+   "w": "วิ่ง",
+   "n": "วิ่ง",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "ไปเร็วด้วยเท้า",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "นั่ง",
+   "n": "นั่ง",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sit",
+     "g": "งอตัวอยู่กับที่",
+     "b": "a child sitting on the floor"
+    }
+   ]
+  },
+  {
+   "w": "อ่าน",
+   "n": "อ่าน",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "ดูตัวหนังสือแล้วรู้ความ",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "รถ",
+   "n": "รถ",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "พาหนะวิ่งบนถนน",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "เรือ",
+   "n": "เรือ",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "พาหนะลอยในน้ำ",
+     "b": "a small boat on water"
+    }
+   ]
+  },
+  {
+   "w": "จักรยาน",
+   "n": "จักรยาน",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "พาหนะสองล้อถีบ",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "ดินสอ",
+   "n": "ดินสอ",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "ของใช้สำหรับเขียน",
+     "b": "a yellow pencil"
+    }
+   ]
+  },
+  {
+   "w": "สมุด",
+   "n": "สมุด",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "เล่มกระดาษสำหรับจด",
+     "b": "a school notebook"
+    }
+   ]
+  },
+  {
+   "w": "ดีใจ",
+   "n": "ดีใจ",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "รู้สึกสุขมาก",
+     "b": "a smiling child jumping"
+    }
+   ]
+  },
+  {
+   "w": "กลัว",
+   "n": "กลัว",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "afraid",
+     "g": "รู้สึกไม่กล้า",
+     "b": "a child hiding behind a chair"
+    }
+   ]
+  },
+  {
+   "w": "เศร้า",
+   "n": "เศร้า",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "รู้สึกไม่สดใส",
+     "b": "a child with a sad face"
+    }
+   ]
+  },
+  {
+   "w": "ใหญ่",
+   "n": "ใหญ่",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "มีขนาดมาก",
+     "b": "a big box next to a small box"
+    }
+   ]
+  },
+  {
+   "w": "เล็ก",
+   "n": "เล็ก",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "มีขนาดน้อย",
+     "b": "a small box next to a big box"
+    }
+   ]
+  },
+  {
+   "w": "สวน",
+   "n": "สวน",
+   "t": "places",
+   "s": [
+    {
+     "id": "garden",
+     "g": "ที่ปลูกต้นไม้",
+     "b": "a green garden with flowers"
+    }
+   ]
+  },
+  {
+   "w": "ตลาด",
+   "n": "ตลาด",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "ที่คนไปซื้อของ",
+     "b": "a busy market with stalls"
+    }
+   ]
+  },
+  {
+   "w": "ถนน",
+   "n": "ถนน",
+   "t": "places",
+   "s": [
+    {
+     "id": "road",
+     "g": "ทางสำหรับรถวิ่ง",
+     "b": "a road with lanes"
+    }
+   ]
+  },
+  {
+   "w": "บอล",
+   "n": "บอล",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "ลูกกลมไว้เล่นเกม",
+     "b": "a soccer ball"
+    }
+   ]
+  },
+  {
+   "w": "ตุ๊กตา",
+   "n": "ตุ๊กตา",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "ของเล่นรูปคนหรือสัตว์",
+     "b": "a stuffed toy doll"
+    }
+   ]
+  },
+  {
+   "w": "เกม",
+   "n": "เกม",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "การเล่นมีกติกา",
+     "b": "children playing a simple board game"
+    }
+   ]
+  }
+ ]
+}

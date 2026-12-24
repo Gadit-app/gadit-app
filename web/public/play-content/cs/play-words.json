@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "pes",
+   "meaning": "Zvíře, které štěká a často bydlí s lidmi.",
+   "examples": [
+    "Na zahradě běhá pes rychle.",
+    "Náš pes má rád míček.",
+    "U plotu stojí pes tiše."
+   ]
+  },
+  {
+   "word": "kočka",
+   "meaning": "Zvíře s vousky, které rádo loví myši.",
+   "examples": [
+    "Na okně sedí kočka dnes.",
+    "Malá kočka pije mléko.",
+    "Doma přede kočka večer."
+   ]
+  },
+  {
+   "word": "kráva",
+   "meaning": "Velké zvíře na farmě, které dává mléko.",
+   "examples": [
+    "Na louce stojí kráva klidně.",
+    "Hnědá kráva jí trávu.",
+    "Ve stáji odpočívá kráva chvíli."
+   ]
+  },
+  {
+   "word": "ryba",
+   "meaning": "Zvíře, které žije ve vodě a plave.",
+   "examples": [
+    "V akváriu plave ryba pomalu.",
+    "Malá ryba má ploutve.",
+    "Na obrázku je ryba modrá."
+   ]
+  },
+  {
+   "word": "dům",
+   "meaning": "Místo, kde lidé bydlí.",
+   "examples": [
+    "Na rohu stojí dům sám.",
+    "Náš dům má zahradu.",
+    "Vedle školy je dům nový."
+   ]
+  },
+  {
+   "word": "židle",
+   "meaning": "Nábytek na sezení.",
+   "examples": [
+    "U stolu stojí židle rovně.",
+    "Dřevěná židle je lehká.",
+    "V pokoji je židle navíc."
+   ]
+  },
+  {
+   "word": "stůl",
+   "meaning": "Nábytek s deskou, na kterém jíme nebo pracujeme.",
+   "examples": [
+    "V kuchyni je stůl velký.",
+    "U okna stojí stůl rovně.",
+    "Dřevěný stůl má čtyři nohy."
+   ]
+  },
+  {
+   "word": "chléb",
+   "meaning": "Pečivo, které jíme třeba k snídani nebo k večeři.",
+   "examples": [
+    "K večeři máme chléb se sýrem.",
+    "Čerstvý chléb voní krásně.",
+    "Na stole leží chléb vedle másla."
+   ]
+  },
+  {
+   "word": "jablko",
+   "meaning": "Kulaté ovoce, které roste na stromě.",
+   "examples": [
+    "Na talíři leží jablko dnes.",
+    "Červené jablko je sladké.",
+    "V batohu mám jablko na svačinu."
+   ]
+  },
+  {
+   "word": "polévka",
+   "meaning": "Teplé jídlo v misce, které se jí lžící.",
+   "examples": [
+    "K obědu je polévka dnes.",
+    "Horká polévka krásně voní.",
+    "V hrnci bublá polévka pomalu."
+   ]
+  },
+  {
+   "word": "máma",
+   "meaning": "Žena, která se stará o dítě a má ho ráda.",
+   "examples": [
+    "Doma čeká máma odpoledne.",
+    "Moje máma peče koláč.",
+    "Do školy jde máma se mnou."
+   ]
+  },
+  {
+   "word": "děda",
+   "meaning": "Tatínek maminky nebo tatínka.",
+   "examples": [
+    "Na lavičce sedí děda venku.",
+    "Můj děda čte noviny.",
+    "Na výlet jde děda rád."
+   ]
+  },
+  {
+   "word": "ruka",
+   "meaning": "Část těla s dlaní a prsty.",
+   "examples": [
+    "Moje ruka drží pastelku.",
+    "Levá ruka má pět prstů.",
+    "Na obrázku je ruka velká."
+   ]
+  },
+  {
+   "word": "oko",
+   "meaning": "Část obličeje, kterou vidíme.",
+   "examples": [
+    "Moje oko vidí daleko.",
+    "Jedno oko mrká pomalu.",
+    "Na obrázku je oko zelené."
+   ]
+  },
+  {
+   "word": "strom",
+   "meaning": "Velká rostlina s kmenem a větvemi.",
+   "examples": [
+    "U cesty roste strom vysoký.",
+    "Na zahradě stojí strom sám.",
+    "Starý strom dává stín."
+   ]
+  },
+  {
+   "word": "květina",
+   "meaning": "Roste v hlíně a často má barevné lístky.",
+   "examples": [
+    "Na stole je květina ve váze.",
+    "Žlutá květina voní hezky.",
+    "V zahradě roste květina u plotu."
+   ]
+  },
+  {
+   "word": "slunce",
+   "meaning": "Je na obloze a dává světlo a teplo.",
+   "examples": [
+    "Ráno svítí slunce jasně.",
+    "Na obrázku je slunce žluté.",
+    "Za mrakem čeká slunce chvíli."
+   ]
+  },
+  {
+   "word": "déšť",
+   "meaning": "Voda padá z mraků dolů.",
+   "examples": [
+    "Venku padá déšť od rána.",
+    "Silný déšť bubnuje na střechu.",
+    "Dnes nás zastihl déšť cestou."
+   ]
+  },
+  {
+   "word": "sníh",
+   "meaning": "Bílá studená věc padá v zimě z nebe.",
+   "examples": [
+    "Ráno leží sníh všude.",
+    "Měkký sníh křupe pod botami.",
+    "Za oknem padá sníh tiše."
+   ]
+  },
+  {
+   "word": "škola",
+   "meaning": "Místo, kam děti chodí učit se.",
+   "examples": [
+    "Každé ráno začíná škola brzy.",
+    "Na kopci stojí škola velká.",
+    "Dnes je škola otevřená."
+   ]
+  },
+  {
+   "word": "sešit",
+   "meaning": "Má listy a děti do něj píší.",
+   "examples": [
+    "V aktovce mám sešit nový.",
+    "Linkovaný sešit leží na lavici.",
+    "Na stole čeká sešit otevřený."
+   ]
+  },
+  {
+   "word": "tužka",
+   "meaning": "Píše a kreslí se s ní na papír.",
+   "examples": [
+    "Na lavici leží tužka vedle gumy.",
+    "Ostrá tužka kreslí tenkou čáru.",
+    "Moje tužka je žlutá."
+   ]
+  },
+  {
+   "word": "kniha",
+   "meaning": "Má stránky a čte se z ní.",
+   "examples": [
+    "Na polici stojí kniha s obrázky.",
+    "Tenká kniha patří sestře.",
+    "Na posteli leží kniha otevřená."
+   ]
+  },
+  {
+   "word": "míč",
+   "meaning": "Kulatá hračka na házení a kopání.",
+   "examples": [
+    "Na trávě leží míč červený.",
+    "Lehký míč skáče vysoko.",
+    "Dnes si beru míč ven."
+   ]
+  },
+  {
+   "word": "panenka",
+   "meaning": "Hračka, která vypadá jako malá holka nebo miminko.",
+   "examples": [
+    "V kočárku sedí panenka tiše.",
+    "Moje panenka má modré šaty.",
+    "Na polici stojí panenka sama."
+   ]
+  },
+  {
+   "word": "vlak",
+   "meaning": "Dlouhé vozidlo jezdí po kolejích.",
+   "examples": [
+    "Na nádraží čeká vlak brzy.",
+    "Dlouhý vlak houká v dálce.",
+    "Modrý vlak jede rychle."
+   ]
+  },
+  {
+   "word": "červený",
+   "meaning": "Má barvu jako jahoda nebo hasičské auto.",
+   "examples": [
+    "Můj balonek je červený dnes.",
+    "List na obrázku je červený celý.",
+    "Ten kabát je červený a teplý."
+   ]
+  },
+  {
+   "word": "modrý",
+   "meaning": "Má barvu jako jasná obloha.",
+   "examples": [
+    "Sešit je modrý zvenku.",
+    "Můj hrnek je modrý dnes.",
+    "Ten míč je modrý a kulatý."
+   ]
+  },
+  {
+   "word": "malý",
+   "meaning": "Není velký a zabere málo místa.",
+   "examples": [
+    "Ten dům je malý ale pěkný.",
+    "Můj batoh je malý dnes.",
+    "Na stole je malý hrnek."
+   ]
+  },
+  {
+   "word": "veselý",
+   "meaning": "Má dobrou náladu a rád se směje.",
+   "examples": [
+    "Dnes jsem veselý od rána.",
+    "Klaun je veselý a barevný.",
+    "Můj bratr je veselý doma."
+   ]
+  },
+  {
+   "word": "běžet",
+   "meaning": "Pohybovat se rychle po nohou.",
+   "examples": [
+    "Umím běžet velmi rychle.",
+    "Chci běžet až k brance.",
+    "Děti budou běžet po hřišti."
+   ]
+  },
+  {
+   "word": "kreslit",
+   "meaning": "Dělat obrázek tužkou nebo pastelkami.",
+   "examples": [
+    "Rád umím kreslit auta.",
+    "Po škole chci kreslit doma.",
+    "Budeme kreslit strom a dům."
+   ]
+  },
+  {
+   "word": "číst",
+   "meaning": "Dívat se na písmena a rozumět jim.",
+   "examples": [
+    "Už umím číst krátké věty.",
+    "Večer chci číst pohádku.",
+    "Budeme číst spolu nahlas."
+   ]
+  },
+  {
+   "word": "spát",
+   "meaning": "Mít zavřené oči a odpočívat.",
+   "examples": [
+    "Po obědě chci spát chvíli.",
+    "Medvídek jde spát brzy.",
+    "Dnes budu spát u babičky."
+   ]
+  },
+  {
+   "word": "sedět",
+   "meaning": "Být na židli nebo na zemi a nestát.",
+   "examples": [
+    "Umím sedět tiše chvíli.",
+    "Na lavičce chci sedět sám.",
+    "Budeme sedět v kruhu."
+   ]
+  },
+  {
+   "word": "skočit",
+   "meaning": "Rychle se odrazit nahoru nebo dopředu.",
+   "examples": [
+    "Umím skočit přes čáru.",
+    "Chci skočit hodně vysoko.",
+    "Zítra zkusím skočit dál."
+   ]
+  },
+  {
+   "word": "voda",
+   "meaning": "Čirá tekutina na pití a mytí.",
+   "examples": [
+    "Ve sklenici je voda studená.",
+    "Čistá voda teče z kohoutku.",
+    "Na stole stojí voda pro všechny."
+   ]
+  },
+  {
+   "word": "mléko",
+   "meaning": "Bílý nápoj, který si děti dávají třeba ke snídani.",
+   "examples": [
+    "V hrnku je mléko teplé.",
+    "Studené mléko chutná dobře.",
+    "Na stole čeká mléko vedle chleba."
+   ]
+  },
+  {
+   "word": "bota",
+   "meaning": "Nosí se na noze venku.",
+   "examples": [
+    "Pod lavičkou leží bota sama.",
+    "Moje bota je mokrá.",
+    "Červená bota stojí v chodbě."
+   ]
+  },
+  {
+   "word": "tričko",
+   "meaning": "Lehké oblečení s rukávy na horní část těla.",
+   "examples": [
+    "Na židli leží tričko bílé.",
+    "Moje tričko má proužky.",
+    "Dnes si beru tričko ven."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "odolný",
+   "meaning": "schopný dobře snášet zátěž a potíže",
+   "examples": [
+    "Ten materiál je odolný vůči vlhkosti.",
+    "Je odolný i při dlouhém používání.",
+    "Zůstává odolný v náročných podmínkách."
+   ]
+  },
+  {
+   "word": "pečlivý",
+   "meaning": "který dbá na přesnost a pořádek",
+   "examples": [
+    "Je pečlivý při každé opravě.",
+    "Bývá pečlivý při zapisování.",
+    "Tak pečlivý přístup oceňuji."
+   ]
+  },
+  {
+   "word": "vstřícný",
+   "meaning": "ochotný vyjít druhým naproti",
+   "examples": [
+    "Byl vstřícný k novým nápadům.",
+    "Zůstává vstřícný i k dotazům.",
+    "Tak vstřícný člověk se hodí do týmu."
+   ]
+  },
+  {
+   "word": "spolehlivý",
+   "meaning": "na koho nebo co je možné se bezpečně opřít",
+   "examples": [
+    "Je spolehlivý při plnění úkolů.",
+    "Tento zdroj je spolehlivý a přehledný.",
+    "Zůstal spolehlivý i po letech."
+   ]
+  },
+  {
+   "word": "pružný",
+   "meaning": "schopný snadno se přizpůsobit změnám",
+   "examples": [
+    "Má pružný způsob uvažování.",
+    "Ten plán je pružný a praktický.",
+    "Zůstává pružný při změně pravidel."
+   ]
+  },
+  {
+   "word": "bystrý",
+   "meaning": "rychle chápající a dobře vnímající",
+   "examples": [
+    "Je bystrý a všímá si detailů.",
+    "Tak bystrý postřeh pomohl všem.",
+    "Zůstal bystrý i po dlouhé debatě."
+   ]
+  },
+  {
+   "word": "skromný",
+   "meaning": "nenáročný a bez zbytečného vychloubání",
+   "examples": [
+    "Je skromný navzdory úspěchu.",
+    "Tak skromný projev působil příjemně.",
+    "Zůstal skromný i po pochvale."
+   ]
+  },
+  {
+   "word": "vytrvalý",
+   "meaning": "který pokračuje i přes obtíže",
+   "examples": [
+    "Je vytrvalý při dlouhém tréninku.",
+    "Tak vytrvalý postup přinesl výsledek.",
+    "Zůstal vytrvalý až do konce."
+   ]
+  },
+  {
+   "word": "klíčový",
+   "meaning": "nejdůležitější pro výsledek nebo celek",
+   "examples": [
+    "To je klíčový bod článku.",
+    "Ukázal se klíčový rozdíl.",
+    "Brzy přišel klíčový moment."
+   ]
+  },
+  {
+   "word": "zásadní",
+   "meaning": "velmi důležitý a určující",
+   "examples": [
+    "To je zásadní změna.",
+    "Padl zásadní argument.",
+    "Otevřená zůstala zásadní otázka."
+   ]
+  },
+  {
+   "word": "přesný",
+   "meaning": "odpovídající skutečnosti bez odchylek",
+   "examples": [
+    "Je přesný při měření.",
+    "Ten popis je přesný a stručný.",
+    "Potřebujeme přesný odhad."
+   ]
+  },
+  {
+   "word": "všestranný",
+   "meaning": "mající mnoho různých schopností",
+   "examples": [
+    "Je všestranný a rychle se učí.",
+    "Tak všestranný člověk se neztratí.",
+    "Program je všestranný a užitečný."
+   ]
+  },
+  {
+   "word": "samostatný",
+   "meaning": "schopný jednat bez cizí pomoci",
+   "examples": [
+    "Je samostatný při řešení úkolů.",
+    "Tak samostatný přístup je cenný.",
+    "Zůstal samostatný i v novém prostředí."
+   ]
+  },
+  {
+   "word": "usilovat",
+   "meaning": "snažit se dlouhodobě dosáhnout cíle",
+   "examples": [
+    "Chce usilovat o lepší výsledek.",
+    "Má smysl usilovat o shodu.",
+    "Budeme usilovat o změnu."
+   ]
+  },
+  {
+   "word": "rozlišit",
+   "meaning": "poznat rozdíl mezi věcmi",
+   "examples": [
+    "Není snadné rozlišit podobné odstíny.",
+    "Dokáže rozlišit důležité detaily.",
+    "Pomůže to rozlišit hlavní body."
+   ]
+  },
+  {
+   "word": "odhadnout",
+   "meaning": "určit přibližně bez přesného měření",
+   "examples": [
+    "Umí odhadnout vzdálenost pohledem.",
+    "Je těžké odhadnout správný čas.",
+    "Dokáže odhadnout náladu ve třídě."
+   ]
+  },
+  {
+   "word": "podpořit",
+   "meaning": "poskytnout pomoc nebo oporu",
+   "examples": [
+    "Můžeme podpořit nový nápad.",
+    "Chci podpořit společný projekt.",
+    "Je dobré podpořit začátečníky."
+   ]
+  },
+  {
+   "word": "vyřešit",
+   "meaning": "najít správnou odpověď nebo způsob",
+   "examples": [
+    "Musíme vyřešit tento úkol.",
+    "Pomohl nám vyřešit drobný problém.",
+    "Podaří se vyřešit i složitou otázku."
+   ]
+  },
+  {
+   "word": "zachovat",
+   "meaning": "udržet beze změny",
+   "examples": [
+    "Je důležité zachovat klid.",
+    "Chceme zachovat původní smysl.",
+    "Není snadné zachovat pořádek."
+   ]
+  },
+  {
+   "word": "ověřit",
+   "meaning": "zkontrolovat správnost nebo pravdivost",
+   "examples": [
+    "Nejdřív musíme ověřit zdroj.",
+    "Pomůže ověřit všechny údaje.",
+    "Je vhodné ověřit termín předem."
+   ]
+  },
+  {
+   "word": "navrhnout",
+   "meaning": "předložit jako možnost",
+   "examples": [
+    "Mohu navrhnout jiné řešení.",
+    "Chceme navrhnout nová pravidla.",
+    "Kdo dokáže navrhnout lepší plán?"
+   ]
+  },
+  {
+   "word": "zmírnit",
+   "meaning": "udělat slabší nebo menší",
+   "examples": [
+    "Může to zmírnit napětí ve třídě.",
+    "Strom dokáže zmírnit hluk z ulice.",
+    "Krátká pauza pomůže zmírnit únavu."
+   ]
+  },
+  {
+   "word": "upozornit",
+   "meaning": "sdělit tak, aby si toho někdo všiml",
+   "examples": [
+    "Chci upozornit na chybu.",
+    "Je třeba upozornit na změnu.",
+    "Dokázal včas upozornit ostatní."
+   ]
+  },
+  {
+   "word": "přispět",
+   "meaning": "pomoci k výsledku nebo zlepšení",
+   "examples": [
+    "Každý může přispět svým nápadem.",
+    "To může přispět k lepší atmosféře.",
+    "Chce přispět vlastní zkušeností."
+   ]
+  },
+  {
+   "word": "zohlednit",
+   "meaning": "vzít v úvahu",
+   "examples": [
+    "Musíme zohlednit věk účastníků.",
+    "Je dobré zohlednit místní podmínky.",
+    "Plán má zohlednit různé potřeby."
+   ]
+  },
+  {
+   "word": "překonat",
+   "meaning": "úspěšně zvládnout obtíž nebo hranici",
+   "examples": [
+    "Dokázal překonat počáteční nejistotu.",
+    "Musíme překonat první překážku.",
+    "Pomůže nám překonat obavy z novinky."
+   ]
+  },
+  {
+   "word": "schopnost",
+   "meaning": "vrozená nebo získaná možnost něco dobře zvládnout",
+   "examples": [
+    "Tahle schopnost se rozvíjí praxí.",
+    "Jeho schopnost improvizovat překvapila tým.",
+    "Taková schopnost soustředit se je cenná."
+   ]
+  },
+  {
+   "word": "ochota",
+   "meaning": "vnitřní připravenost něco udělat",
+   "examples": [
+    "Upřímná ochota pomoci potěší každého.",
+    "Její ochota byla upřímná.",
+    "Postupně rostla ochota ke spolupráci."
+   ]
+  },
+  {
+   "word": "výhoda",
+   "meaning": "příznivá vlastnost nebo okolnost",
+   "examples": [
+    "Blízká zastávka je velká výhoda.",
+    "To byla naše hlavní výhoda.",
+    "Brzy se ukázala výhoda."
+   ]
+  },
+  {
+   "word": "podstata",
+   "meaning": "to hlavní, co tvoří základ věci",
+   "examples": [
+    "Skutečná podstata problému byla jednoduchá.",
+    "Celá podstata zůstala stejná.",
+    "Po vysvětlení je podstata jasná."
+   ]
+  },
+  {
+   "word": "souvislost",
+   "meaning": "vzájemné propojení mezi jevy",
+   "examples": [
+    "Ta souvislost nebyla na první pohled zřejmá.",
+    "Hledali souvislost mezi údaji.",
+    "Ta souvislost se později potvrdila."
+   ]
+  },
+  {
+   "word": "význam",
+   "meaning": "důležitost nebo smysl něčeho",
+   "examples": [
+    "Přesný význam slova se časem mění.",
+    "Jeho význam rychle rostl.",
+    "Také význam této poznámky byl velký."
+   ]
+  },
+  {
+   "word": "úroveň",
+   "meaning": "stupeň kvality nebo vyspělosti",
+   "examples": [
+    "Celková úroveň kurzu byla vysoká.",
+    "Letos je úroveň ještě lepší.",
+    "V posledních letech se úroveň služeb zlepšila."
+   ]
+  },
+  {
+   "word": "dopad",
+   "meaning": "účinek na další vývoj nebo stav",
+   "examples": [
+    "Celkový dopad změny byl malý.",
+    "Zajímá nás dopad nových pravidel.",
+    "Celý tým brzy pocítil dopad rozhodnutí."
+   ]
+  },
+  {
+   "word": "aspekt",
+   "meaning": "jedna stránka nebo část tématu",
+   "examples": [
+    "Tento aspekt bývá přehlížen.",
+    "Zajímal mě praktický aspekt úkolu.",
+    "Každý aspekt má svůj význam."
+   ]
+  },
+  {
+   "word": "názor",
+   "meaning": "osobní mínění o něčem",
+   "examples": [
+    "Osobní názor se může změnit.",
+    "Její názor byl promyšlený.",
+    "Nakonec názor odborníka pomohl debatě."
+   ]
+  },
+  {
+   "word": "postup",
+   "meaning": "sled kroků k cíli",
+   "examples": [
+    "Celý postup je popsán jasně.",
+    "Změnili jsme postup práce.",
+    "Správný postup šetří čas."
+   ]
+  },
+  {
+   "word": "rozsah",
+   "meaning": "velikost nebo šíře něčeho",
+   "examples": [
+    "Celkový rozsah projektu byl překvapivý.",
+    "Teď chápeme rozsah úkolu.",
+    "Ve skutečnosti byl rozsah změn menší."
+   ]
+  },
+  {
+   "word": "jistota",
+   "meaning": "pevné přesvědčení bez pochyb",
+   "examples": [
+    "Větší jistota přichází se zkušeností.",
+    "Ta jistota byla uklidňující.",
+    "Při vystoupení je jistota v projevu důležitá."
+   ]
+  },
+  {
+   "word": "soudržnost",
+   "meaning": "pevné spojení a spolupráce členů celku",
+   "examples": [
+    "Silná soudržnost týmu byla výborná.",
+    "Silná soudržnost pomáhá při změnách.",
+    "Postupně rostla soudržnost skupiny."
+   ]
+  }
+ ]
+}

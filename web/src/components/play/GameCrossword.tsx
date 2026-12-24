@@ -2,10 +2,11 @@
 
 /**
  * Crossword, תשבץ (Gadi 2026-11-11, Osher's idea). The child's practice
- * words crossing each other in a small grid, Hebrew (read right to left) or
- * English, with their meanings as clues and, when the word has one, its
- * picture. Letters come from an on-screen keyboard of the word's language, so
- * no device keyboard switching. An entry turns green by itself when all its
+ * words crossing each other in a small grid, in any language written in
+ * letters (2026-12-24; Hebrew, Arabic and Persian read right to left), with
+ * their definitions as clues and, when the word has one, its picture.
+ * Letters come from an on-screen keyboard of the word's language
+ * (puzzle-levels keyRows), so no device keyboard switching. An entry turns green by itself when all its
  * letters are right; a wrong entry only shakes and keeps the letters, so the
  * child can fix them. Hint fills one letter. Kids Mode: 5 words in a 7×7;
  * grown-ups: 8 words in a 10×10. The UI language's bank fills in when the
@@ -13,7 +14,7 @@
  */
 
 import { inventedBy } from "@/lib/game-inventors";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { sfx } from "@/lib/game-sfx";
 import type { PlayWord } from "@/lib/play-engine";
@@ -24,22 +25,34 @@ import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { QText } from "./QText";
-import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, levelCopy, useCluePics, usePuzzleLevel, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
+import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, gridLangFor, keyRows, levelCopy, puzzleMax, useCluePics, usePuzzleLevel, useStarterBank, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
 import { WaitText } from "@/components/WaitText";
+import { RTL_GRID } from "@/lib/puzzles/word-search";
+import { hasPuzzleText, pzFill, pzText } from "./puzzles-i18n";
 
-type Copy = { title: string; desc: string; across: string; down: string; hint: string; done: string; solved: (n: number, of: number) => string; tapCell: string; picClue: string };
+type Copy = { title: string; desc: string; across: string; down: string; hint: string; done: string; solved: (n: number, of: number) => string; tapCell: string; picClue: string; erase: string };
 const COPY: Record<string, Copy> = {
-  he: { title: "תשבצים", desc: "המילים שלכם משתלבות זו בזו. הרמז הוא ההגדרה, ולפעמים תמונה", across: "מאוזן", down: "מאונך", hint: "רמז", done: "פתרתם את התשבץ", solved: (n, of) => `${n} מתוך ${of}`, tapCell: "לוחצים על משבצת כדי לראות את ההגדרה", picClue: "מה רואים בתמונה?" },
-  en: { title: "Crosswords", desc: "Your words cross each other. The clue is the definition, sometimes a picture", across: "Across", down: "Down", hint: "Hint", done: "You solved the crossword", solved: (n, of) => `${n} of ${of}`, tapCell: "Tap a square to see its clue", picClue: "What is in the picture?" },
-  ar: { title: "الكلمات المتقاطعة", desc: "كلماتك تتقاطع. التعريف هو المعنى، وأحيانًا صورة", across: "أفقي", down: "عمودي", hint: "تلميح", done: "حللت الكلمات المتقاطعة", solved: (n, of) => `${n} من ${of}`, tapCell: "اضغط على مربع لترى التعريف", picClue: "ماذا ترى في الصورة؟" },
-  ru: { title: "Кроссворд", desc: "Твои слова пересекаются. Подсказка: значение, иногда картинка", across: "По горизонтали", down: "По вертикали", hint: "Подсказка", done: "Ты решил кроссворд", solved: (n, of) => `${n} из ${of}`, tapCell: "Нажми на клетку, чтобы увидеть подсказку", picClue: "Что на картинке?" },
+  he: { title: "תשבצים", desc: "המילים שלכם משתלבות זו בזו. הרמז הוא ההגדרה, ולפעמים תמונה", across: "מאוזן", down: "מאונך", hint: "רמז", done: "פתרתם את התשבץ", solved: (n, of) => `${n} מתוך ${of}`, tapCell: "לוחצים על משבצת כדי לראות את ההגדרה", picClue: "מה רואים בתמונה?", erase: "מחיקת אות" },
+  en: { title: "Crosswords", desc: "Your words cross each other. The clue is the definition, sometimes a picture", across: "Across", down: "Down", hint: "Hint", done: "You solved the crossword", solved: (n, of) => `${n} of ${of}`, tapCell: "Tap a square to see its clue", picClue: "What is in the picture?", erase: "Erase a letter" },
+  ar: { title: "الكلمات المتقاطعة", desc: "كلماتك تتقاطع. التعريف هو المعنى، وأحيانًا صورة", across: "أفقي", down: "عمودي", hint: "تلميح", done: "حللت الكلمات المتقاطعة", solved: (n, of) => `${n} من ${of}`, tapCell: "اضغط على مربع لترى التعريف", picClue: "ماذا ترى في الصورة؟", erase: pzText("ar", "erase") },
+  ru: { title: "Кроссворд", desc: "Твои слова пересекаются. Подсказка: значение, иногда картинка", across: "По горизонтали", down: "По вертикали", hint: "Подсказка", done: "Ты решил кроссворд", solved: (n, of) => `${n} из ${of}`, tapCell: "Нажми на клетку, чтобы увидеть подсказку", picClue: "Что на картинке?", erase: pzText("ru", "erase") },
 };
-export const crosswordCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other UI languages, from puzzles-i18n. */
+const MORE = new Map<string, Copy>();
+export const crosswordCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  if (!hasPuzzleText(lang, "cwTitle")) return COPY.en;
+  let c = MORE.get(lang);
+  if (!c) {
+    const x = (k: Parameters<typeof pzText>[1]) => pzText(lang, k);
+    c = { title: x("cwTitle"), desc: x("cwDesc"), across: x("across"), down: x("down"), hint: x("hint"), done: x("cwDone"), solved: (n, of) => pzFill(x("solved"), n, of), tapCell: x("tapCell"), picClue: x("picClue"), erase: x("erase") };
+    MORE.set(lang, c);
+  }
+  return c;
+};
 
 const FINAL: Record<string, string> = { "ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ" };
 const base = (ch: string) => FINAL[ch] ?? ch.toUpperCase();
-const HE_KEYS = ["קראטופ", "שדגכעיחל", "זסבהנמצת"];
-const EN_KEYS = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"];
 
 
 const cellKey = (r: number, c: number) => `${r},${c}`;
@@ -61,16 +74,21 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const set = useMemo(() => clueSettings(level, kids, 12), [level, kids]);
   const [seed, setSeed] = useState(0);
   const [startPool] = useState(pool);
+  // The starter words of the UI language (its bank) load first.
+  const bankReady = useStarterBank(lang);
   // More words than the grid needs; their pictures are looked up first, so a word with nothing to show is never placed.
-  const cands = useMemo(() => clueCandidates(startPool, lang, level, set), [startPool, lang, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const { pics, ready } = useCluePics(user, cands);
+  const cands = useMemo(() => (bankReady ? clueCandidates(startPool, lang, level, set, kids) : []), [bankReady, startPool, lang, level, set, kids, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { pics, ready: picsReady } = useCluePics(user, cands);
+  const ready = bankReady && picsReady;
   const puzzle = useMemo(() => {
-    if (!ready) return { cw: EMPTY, rtl: lang === "he", byWord: new Map<string, ClueItem>() };
+    const none = gridLangFor(lang);
+    if (!ready) return { cw: EMPTY, rtl: RTL_GRID.has(none), wl: none, byWord: new Map<string, ClueItem>() };
     const items = clueItems(cands, pics, level, set.n);
-    const rtl = (items[0]?.lang ?? (lang === "he" ? "he" : "en")) === "he";
-    const cw = makeCrossword(items.map((x) => x.word), { rtl, maxSide: set.maxSide });
+    const wl = items[0]?.lang ?? none;
+    const rtl = RTL_GRID.has(wl);
+    const cw = makeCrossword(items.map((x) => x.word), { rtl, maxSide: set.maxSide, lang: wl, max: puzzleMax(set.n) });
     const byWord = new Map(items.map((x) => [x.word, x]));
-    return { cw, rtl, byWord };
+    return { cw, rtl, wl, byWord };
   }, [ready, cands, pics, level, set, lang]);
   const { cw, rtl } = puzzle;
   const [stage, setStage] = useState<Map<string, number>>(new Map()); // word → hints asked for it
@@ -80,11 +98,14 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   const [sel, setSel] = useState(0); // entry index
   const [cursor, setCursor] = useState<string | null>(null);
   const [shake, setShake] = useState<string | null>(null);
-  const wordLang = rtl ? "he" : "en";
+  const wordLang = puzzle.wl;
   const printOpen = usePrintOpen(lang);
+  // The keyboard of the words' language: for most languages, built from the board's own letters.
+  const keys = useMemo(() => keyRows(wordLang, cw.entries.flatMap((e) => e.letters)), [wordLang, cw]);
 
-  // the first entry starts selected, cursor on its first cell
-  useEffect(() => { const e = cw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }, [cw]);
+  // A new grid starts on its first entry, the cursor on its first cell (set while rendering, not in an effect).
+  const [selFor, setSelFor] = useState<Crossword | null>(null);
+  if (selFor !== cw) { setSelFor(cw); const e = cw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }
 
   const entry = cw.entries[sel];
   const entryCells = entry ? cellsOf(entry) : [];
@@ -191,7 +212,6 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
   // Easy: the picture IS the clue. Medium: the picture sits with the clue. Hard: the picture is the second hint.
   const pic = picUrl && (level !== "hard" || !item?.clue || asked >= 2) ? picUrl : undefined;
   const sentence = asked >= 2 && !(level === "hard" && item?.clue && picUrl) ? item?.example : undefined;
-  const keys = rtl ? HE_KEYS : EN_KEYS;
   return (
     <div className="wb-play-stage cw">
       <style>{CW_CSS + LEVEL_CSS}</style>
@@ -223,8 +243,8 @@ function CrosswordBoard({ pool, onExit, lang, t, level, kids, onLevel }: { pool:
         <div className="cw-keys" dir={rtl ? "rtl" : "ltr"} lang={wordLang}>
           {keys.map((row, i) => (
             <div key={i} className="cw-keyrow">
-              {[...row].map((ch) => <button key={ch} type="button" className="cw-key" onClick={() => type(ch)}>{ch}</button>)}
-              {i === keys.length - 1 && <button type="button" className="cw-key is-wide" onClick={backspace} aria-label="backspace">⌫</button>}
+              {row.map((ch) => <button key={ch} type="button" className="cw-key" onClick={() => type(ch)}>{ch}</button>)}
+              {i === keys.length - 1 && <button type="button" className="cw-key is-wide" onClick={backspace} aria-label={c.erase}>⌫</button>}
             </div>
           ))}
           <div className="cw-keyrow"><button type="button" className="cw-key is-hint" onClick={hint}>💡 {c.hint}</button></div>

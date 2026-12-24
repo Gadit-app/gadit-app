@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Maipfi a U Ḓifhihisa",
+  "sub": "Maipfi o ḓifhihisaho a wa u bva ṱaḓulu. Fara fhedzi ṱhalutshedzo dza vhukuma dza ipfi.",
+  "start": "Thoma",
+  "loading": "Maipfi a khou dzheniswa",
+  "notOpen": "Mutambo uyu u kha di khou fhaṱiwa, nahone wo vulelwa fhedzi vhalingi.",
+  "noWords": "A hu na maipfi a uyu mutambo zwino.",
+  "yourWord": "Ipfi ḽa {i} kha {n}",
+  "goal": {
+   "one": "Fara ṱhalutshedzo ya vhukuma {n}, u dovhe u londe mazwifhi",
+   "other": "Fara ṱhalutshedzo dza vhukuma dzoṱhe {n}, u dovhe u londe mazwifhi"
+  },
+  "go": "Tshimbila",
+  "tip": "Fara ṱhalutshedzo dza {w}",
+  "impostor": "Ya mazwifhi! Iyo ndi ipfi ḽa {w}",
+  "allFound": "Wo fara ṱhalutshedzo dzoṱhe!",
+  "someFound": {
+   "one": "Wo fara ṱhalutshedzo {k} kha {n}",
+   "other": "Wo fara ṱhalutshedzo {k} kha {n}"
+  },
+  "missed": "Ri ḓo vhuya khayo",
+  "knownNow": "Zwino wa i ḓivha",
+  "next": "Ipfi ḽi tevhelaho",
+  "more": "Maipfi manzhi",
+  "back": "Humela mitamboni",
+  "hear": "Pfa ipfi",
+  "roundDone": "Raundi yo fhela!",
+  "newToday": {
+   "one": "Ṋamusi wo guda ṱhalutshedzo ntswa {n}",
+   "other": "Ṋamusi wo guda ṱhalutshedzo ntswa {n}"
+  },
+  "newTodayNone": "Ṋamusi wo ita ndovhololo ya ṱhalutshedzo dze wa no dzi ḓivha",
+  "speed": "Tshivhilo",
+  "speedName": {
+   "slow": "Nga zwiṱuku",
+   "mid": "Vhukati",
+   "fast": "Nga u ṱavhanya"
+  }
+ }
+}

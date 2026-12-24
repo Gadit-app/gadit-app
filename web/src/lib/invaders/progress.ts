@@ -6,7 +6,8 @@
  *  - known: caught on 2 different days, with 2 different clues (picture 1,
  *           picture 2, the written gloss), and no impostor caught for that
  *           word since: an impostor catch starts the not-yet-known meanings
- *           of the word again.
+ *           of the word again. A meaning that has only one clue (no picture
+ *           drawn) needs the 2 days only (`clues` of applyRound).
  *  - Wordies only for learning: a meaning met for the first time (1), a
  *    meaning that becomes known (2), a missed meaning caught later (1), and
  *    the first time all the meanings of a word are caught in one round (2).
@@ -53,9 +54,10 @@ export const WORDIES = { met: 1, known: 2, missedCaught: 1, cleared: 2 } as cons
 /**
  * One round of one word: `events` (each true meaning caught or missed, with
  * the clue it fell as), `mistakes` (impostors caught), `ids` (the meanings in
- * play this round). Returns the new state and what was earned.
+ * play this round), `clues` (how many different clues each meaning can fall
+ * as: 1 + its drawn pictures; 2 when not given). Returns the new state and what was earned.
  */
-export function applyRound(prev: WordState, ids: string[], events: SenseEvent[], mistakes: number, today: string) {
+export function applyRound(prev: WordState, ids: string[], events: SenseEvent[], mistakes: number, today: string, clues?: Record<string, number>) {
   const s: Record<string, SenseState> = {};
   for (const [k, v] of Object.entries(prev.s)) s[k] = cleanSense(v);
   let wordies = 0;
@@ -75,7 +77,10 @@ export function applyRound(prev: WordState, ids: string[], events: SenseEvent[],
     if (mistakes > 0) continue; // a round with an impostor caught never counts toward known
     if (!st.d.includes(today)) st.d = [...st.d, today].slice(-5);
     if (!st.c.includes(e.c)) st.c = [...st.c, e.c];
-    if (!st.k && st.d.length >= 2 && st.c.length >= 2) { st.k = today; wordies += WORDIES.known; known.push(e.id); }
+    // Two different clues where the meaning has two; a meaning shown only as its words (no picture
+    // drawn yet, every language but Hebrew for now) is known after two days (Gadi 2026-12-24).
+    const needClues = Math.max(1, Math.min(2, clues?.[e.id] ?? 2));
+    if (!st.k && st.d.length >= 2 && st.c.length >= needClues) { st.k = today; wordies += WORDIES.known; known.push(e.id); }
   }
   let cleared = prev.cleared;
   if (!cleared && ids.length > 0 && ids.every((id) => caught.has(id))) { cleared = today; wordies += WORDIES.cleared; }

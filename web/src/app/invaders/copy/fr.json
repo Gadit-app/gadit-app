@@ -1,0 +1,44 @@
+{
+ "invaders": {
+  "title": "Les mots déguisés",
+  "sub": "Des mots déguisés tombent du ciel. Attrape seulement les vraies définitions du mot.",
+  "start": "Commencer",
+  "loading": "Chargement des mots",
+  "notOpen": "Ce jeu est encore en construction et réservé aux testeurs.",
+  "noWords": "Il n'y a pas encore de mots pour ce jeu.",
+  "yourWord": "Mot {i} sur {n}",
+  "goal": {
+   "one": "Attrape {n} définition et attention aux intrus",
+   "many": "Attrape les {n} définitions et attention aux intrus",
+   "other": "Attrape les {n} définitions et attention aux intrus"
+  },
+  "go": "Go",
+  "tip": "Attrape les définitions de {w}",
+  "impostor": "Intrus ! C'est le mot {w}",
+  "allFound": "Tu as attrapé toutes les définitions !",
+  "someFound": {
+   "one": "Tu as attrapé {k} définition sur {n}",
+   "many": "Tu as attrapé {k} définitions sur {n}",
+   "other": "Tu as attrapé {k} définitions sur {n}"
+  },
+  "missed": "On y reviendra",
+  "knownNow": "Maintenant, tu le connais",
+  "next": "Mot suivant",
+  "more": "Encore des mots",
+  "back": "Retour aux jeux",
+  "hear": "Écoute le mot",
+  "roundDone": "Manche finie !",
+  "newToday": {
+   "one": "Aujourd'hui, tu as découvert {n} nouvelle définition",
+   "many": "Aujourd'hui, tu as découvert {n} nouvelles définitions",
+   "other": "Aujourd'hui, tu as découvert {n} nouvelles définitions"
+  },
+  "newTodayNone": "Aujourd'hui, tu as révisé des définitions que tu connaissais déjà",
+  "speed": "Vitesse",
+  "speedName": {
+   "slow": "Lente",
+   "mid": "Moyenne",
+   "fast": "Rapide"
+  }
+ }
+}

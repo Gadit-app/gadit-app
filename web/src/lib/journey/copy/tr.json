@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Kartlarım",
+  "count": {
+   "one": "Koleksiyonunda {of} kelimeden {n} tanesi var",
+   "other": "Koleksiyonunda {of} kelimeden {n} tanesi var"
+  },
+  "signIn": "Kartlarını görmek için giriş yap",
+  "loading": "Kartların açılıyor",
+  "failed": "Kartların yüklenemedi",
+  "retry": "Yeniden dene",
+  "todayTitle": "Bugünün kartları",
+  "todayCount": {
+   "one": "{n} kart seni bekliyor",
+   "other": "{n} kart seni bekliyor"
+  },
+  "start": "Başla",
+  "doneToday": "Bugünlük bitti. Sıradaki kartlar yarın seni bekliyor",
+  "fewWords": "Kartlar, üç kelimen olunca açılır",
+  "noWords": "Gadit'te baktığın her kelime burada bir karta dönüşür",
+  "whichMeaning": "Bu kelime ne demek?",
+  "whichWord": "Tanıma hangi kelime uyar?",
+  "whichOdd": "Hangi kelime buraya uymaz?",
+  "whichSense": "Bu cümle anlamlı mı?",
+  "senseYes": "Evet, anlamlı",
+  "senseNo": "Hayır, anlamlı değil",
+  "whichBuild": "Tanıma uyan kelimeyi kur",
+  "hear": "Dinle",
+  "lesson": "Doğru cevap bu",
+  "next": "Sıradaki kart",
+  "finish": "Kartlarıma dön",
+  "of": "{n} / {of}",
+  "star": "Yıldız {n} / {of}",
+  "known": "Bu kelime artık koleksiyonunda",
+  "kept": "Hatırında kaldı",
+  "again": "Kart yarın yine gelir. Hiçbir şey kaybolmadı",
+  "practice": "Alıştırma",
+  "frameUp": "Yeni çerçeve: {f}",
+  "frames": {
+   "plain": "Sade",
+   "silver": "Gümüş",
+   "gold": "Altın",
+   "rainbow": "Gökkuşağı",
+   "diamond": "Elmas"
+  },
+  "sections": {
+   "index": "Koleksiyonda",
+   "started": "Koleksiyona giderken",
+   "fresh": "Kapalı kartlar"
+  },
+  "opensTomorrow": "Yarın açılır",
+  "ready": "Açılmaya hazır",
+  "found": "{d} tarihinde bulundu",
+  "back": "Geri",
+  "worth": "{n} Wordies değerinde",
+  "top": "En yüksek çerçeve: Elmas",
+  "demo": "Birkaç ay sonra kartlar böyle görünür",
+  "run": "Kaleye koş",
+  "plain": "Aynı sorular, 3D olmadan (yavaş bir cihaz için)",
+  "plainMain": "Kartlara başla",
+  "fortSmall": "Ya da 3D kaleye koş",
+  "backGames": "Oyunlara dön",
+  "waitIn": {
+   "one": "Kalede seni {n} kart bekliyor",
+   "other": "Kalede seni {n} kart bekliyor"
+  },
+  "shop": "Dükkan",
+  "map": "Haritam",
+  "fortN": "Kale {n}",
+  "close": "Kapat"
+ },
+ "run": {
+  "title": "Kaleye giden yol",
+  "demo": "Örnek oyun. Diğer koşucular örnek karakterlerdir, gerçek çocuklar değil",
+  "holds": {
+   "one": "{name} kalede {n} kelime tutuyor",
+   "other": "{name} kalede {n} kelime tutuyor"
+  },
+  "goFree": "Kaleye koş ve onları kurtar",
+  "how": "Koşucuyu sağa sola götür, blokların üstünden atla ve kıvılcımları topla",
+  "go": "Koş",
+  "sparks": "Kıvılcım",
+  "place": "Sıra {p} / {of}",
+  "left": "Sol",
+  "right": "Sağ",
+  "jump": "Zıpla",
+  "exit": "Çık",
+  "hintTouch": "Gitmek için sola sağa kaydır, zıplamak için yukarı kaydır",
+  "hintMouse": "Fareyi sola sağa götür, zıplamak için tıkla",
+  "arrived": "{name} kalesine ulaştın",
+  "second": "Kafeste kalan kelime için bir şans daha",
+  "newToday": "Bugün kalede bekleyen yeni kelimeler",
+  "freed": "Kelime özgür",
+  "held": "{name} bu kelimeyi hâlâ tutuyor. Yarın seni bekler, hiçbir şey kaybolmadı",
+  "nextWord": "Sıradaki kelime",
+  "openGate": "Kaleyi aç",
+  "opened": "Kale açıldı",
+  "freedCount": {
+   "one": "{of} kelimeden {n} tanesini kurtardın",
+   "other": "{of} kelimeden {n} tanesini kurtardın"
+  },
+  "nextFort": "Sıradaki kaleye",
+  "backIndex": "Kartlarıma dön",
+  "stillHolds": {
+   "one": "{name} hâlâ {n} kelime tutuyor",
+   "other": "{name} hâlâ {n} kelime tutuyor"
+  },
+  "waitTomorrow": "Bu kalede yarın seni beklerler, hiçbir şey kaybolmadı",
+  "alsoNow": "Şimdi kendi kalesine koşanlar da var: {names}",
+  "earlierToday": "Bugün daha önce burada koşanlar: {names}",
+  "worldToday": {
+   "one": "Bugün çocuklar birlikte {n} kelime kurtardı",
+   "other": "Bugün çocuklar birlikte {n} kelime kurtardı"
+  },
+  "tomorrow": "Sıradaki kalede yeni bir canavar bekliyor",
+  "pickRoad": "Ona hangi yoldan gideceksin?",
+  "picked": "Seçtin: {name}",
+  "roads": [
+   "Orman yolu",
+   "Çöl yolu",
+   "Buz yolu"
+  ],
+  "ownWord": "Bu kelimeye sen baktın",
+  "listWord": "Listendeki bir kelime",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Haritam",
+  "noneToday": "Bugünkü kelimeler zaten özgür. Sıradaki kale yarın açılır",
+  "fewWords": "İlk kale, üç kelimen olunca açılır",
+  "signIn": "Kaleye koşmak için giriş yap",
+  "loading": "Yol hazırlanıyor",
+  "failed": "Yol yüklenemedi",
+  "monsters": [
+   "Oburcuk",
+   "Horhor",
+   "Zıpzıp"
+  ],
+  "sample": "Örnek koşucu"
+ },
+ "map": {
+  "trees": {
+   "one": "Koleksiyonundaki {n} kelime dünyana {n} ağaç dikti",
+   "other": "Koleksiyonundaki {n} kelime dünyana {n} ağaç dikti"
+  },
+  "none": "Bildiğin her kelime dünyana bir ağaç diker",
+  "here": "Buradasın",
+  "opened": "Açık",
+  "locked": "Kilitli",
+  "friend": "{name} artık arkadaşın",
+  "waits": "{name} seni bekliyor",
+  "later": "Yolun ilerisinde",
+  "treesHere": {
+   "one": "Buraya {n} ağaç dikildi",
+   "other": "Buraya {n} ağaç dikildi"
+  },
+  "signIn": "Haritanı görmek için giriş yap",
+  "loading": "Harita açılıyor",
+  "failed": "Harita yüklenemedi"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Tişört",
+   "hat": "Şapka",
+   "back": "Sırtta",
+   "pet": "Dost"
+  },
+  "free": "Bedava",
+  "mine": "Bende var",
+  "wearing": "Şimdi üzerinde",
+  "buy": "{n} Wordies ile al",
+  "short": {
+   "one": "{n} Wordies daha gerek",
+   "other": "{n} Wordies daha gerek"
+  },
+  "how": "Bildiğin her kelime için Wordies kazanırsın. Aldığın şey hep senin olur",
+  "signIn": "Dükkana girmek için giriş yap",
+  "loading": "Dükkan açılıyor",
+  "failed": "Dükkan yüklenemedi",
+  "bought": "Alındı! Artık hep senin",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "{n} kelimede",
+   "other": "{n} kelimede"
+  },
+  "earnMore": {
+   "one": "Koleksiyonuna {n} kelime daha eklenince bu senin. Bu eşya satılık değil",
+   "other": "Koleksiyonuna {n} kelime daha eklenince bu senin. Bu eşya satılık değil"
+  }
+ },
+ "items": {
+  "shirt-teal": "Turkuaz",
+  "shirt-red": "Kırmızı",
+  "shirt-blue": "Mavi",
+  "shirt-green": "Yeşil",
+  "shirt-purple": "Mor",
+  "shirt-pink": "Pembe",
+  "shirt-orange": "Turuncu",
+  "shirt-black": "Siyah",
+  "shirt-white": "Beyaz",
+  "shirt-gold": "Altın",
+  "shirt-silver": "Gümüş",
+  "shirt-ice": "Elmas",
+  "hat-cap": "Kep",
+  "hat-party": "Parti şapkası",
+  "hat-ears": "Tavşan kulakları",
+  "hat-wizard": "Büyücü şapkası",
+  "hat-helmet": "Şövalye miğferi",
+  "hat-flower": "Çiçek tacı",
+  "hat-chef": "Aşçı şapkası",
+  "hat-pirate": "Korsan şapkası",
+  "hat-top": "Silindir şapka",
+  "hat-crown": "Taç",
+  "hat-astro": "Uzay miğferi",
+  "hat-star": "Yıldızlı şapka",
+  "hat-diamond": "Elmas taç",
+  "back-pack": "Sırt çantası",
+  "back-cape": "Pelerin",
+  "back-shield": "Kalkan",
+  "back-wings": "Kanatlar",
+  "back-balloon": "Balon",
+  "back-guitar": "Gitar",
+  "back-sword": "Tahta kılıç",
+  "back-jet": "Jet çanta",
+  "back-butterfly": "Kelebek kanatları",
+  "back-phoenix": "Ateş kanatları",
+  "back-starcape": "Yıldız pelerini",
+  "pet-none": "Dost yok",
+  "pet-chick": "Civciv",
+  "pet-dog": "Yavru köpek",
+  "pet-cat": "Yavru kedi",
+  "pet-robot": "Robot",
+  "pet-bunny": "Tavşan",
+  "pet-fox": "Küçük tilki",
+  "pet-dragon": "Küçük ejderha",
+  "pet-unicorn": "Tekboynuz",
+  "pet-golddragon": "Altın ejderha",
+  "pet-owl": "Bilge baykuş"
+ }
+}

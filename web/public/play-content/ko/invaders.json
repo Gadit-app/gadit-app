@@ -1,0 +1,925 @@
+{
+ "lang": "ko",
+ "no": [
+  [
+   "밤",
+   "달:moon"
+  ],
+  [
+   "밤",
+   "별:celestial"
+  ],
+  [
+   "달",
+   "별:celestial"
+  ],
+  [
+   "사과",
+   "배:pear"
+  ],
+  [
+   "배",
+   "사과:apple"
+  ],
+  [
+   "김",
+   "밥"
+  ],
+  [
+   "차",
+   "우유"
+  ],
+  [
+   "차",
+   "자전거"
+  ],
+  [
+   "차",
+   "배:boat"
+  ],
+  [
+   "배",
+   "자전거"
+  ],
+  [
+   "반",
+   "학교"
+  ],
+  [
+   "반",
+   "선생님"
+  ],
+  [
+   "종",
+   "책"
+  ],
+  [
+   "가위",
+   "책"
+  ],
+  [
+   "학교",
+   "도서관"
+  ],
+  [
+   "방",
+   "침대"
+  ],
+  [
+   "문",
+   "창문"
+  ],
+  [
+   "모자",
+   "쓰다:wear-head"
+  ],
+  [
+   "모자",
+   "엄마"
+  ],
+  [
+   "모자",
+   "아이"
+  ],
+  [
+   "손",
+   "가위:rps-sign"
+  ],
+  [
+   "시장",
+   "공원"
+  ],
+  [
+   "가족",
+   "엄마"
+  ],
+  [
+   "가족",
+   "아빠"
+  ],
+  [
+   "공",
+   "가위:rps-sign"
+  ],
+  [
+   "공",
+   "카드"
+  ],
+  [
+   "다리",
+   "배:boat"
+  ]
+ ],
+ "words": [
+  {
+   "w": "말",
+   "n": "말",
+   "t": "animals",
+   "s": [
+    {
+     "id": "horse",
+     "g": "사람이 타는 동물",
+     "b": "a brown horse with a child riding it"
+    },
+    {
+     "id": "words",
+     "g": "입으로 하는 이야기"
+    }
+   ]
+  },
+  {
+   "w": "토끼",
+   "n": "토끼",
+   "t": "animals",
+   "s": [
+    {
+     "id": "rabbit",
+     "g": "긴 귀를 가진 동물",
+     "b": "a white rabbit with long ears"
+    }
+   ]
+  },
+  {
+   "w": "고양이",
+   "n": "고양이",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "야옹 하고 우는 동물",
+     "b": "a small cat saying meow"
+    }
+   ]
+  },
+  {
+   "w": "개구리",
+   "n": "개구리",
+   "t": "animals",
+   "s": [
+    {
+     "id": "frog",
+     "g": "폴짝 뛰는 초록 동물",
+     "b": "a green frog jumping"
+    }
+   ]
+  },
+  {
+   "w": "엄마",
+   "n": "엄마",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "나를 기르는 여자 어른",
+     "b": "a mother holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "아빠",
+   "n": "아빠",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "나를 기르는 남자 어른",
+     "b": "a father smiling at a child"
+    }
+   ]
+  },
+  {
+   "w": "가족",
+   "n": "가족",
+   "t": "family",
+   "s": [
+    {
+     "id": "family",
+     "g": "함께 사는 가까운 사람들",
+     "b": "a family standing together"
+    }
+   ]
+  },
+  {
+   "w": "할머니",
+   "n": "할머니",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "아빠나 엄마의 엄마",
+     "b": "a smiling grandmother with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "눈",
+   "n": "눈",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "보는 데 쓰는 곳",
+     "b": "a child's eye"
+    },
+    {
+     "id": "snow",
+     "g": "하얗게 내리는 얼음 조각",
+     "b": "white snowflakes falling"
+    }
+   ]
+  },
+  {
+   "w": "다리",
+   "n": "다리",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "몸을 받치는 부분",
+     "b": "a child's two legs"
+    },
+    {
+     "id": "bridge",
+     "g": "물 위를 건너는 길",
+     "b": "a small bridge over a stream"
+    }
+   ]
+  },
+  {
+   "w": "코",
+   "n": "코",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "냄새를 맡는 곳",
+     "b": "a child's nose"
+    }
+   ]
+  },
+  {
+   "w": "손",
+   "n": "손",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "물건을 잡는 부분",
+     "b": "an open hand"
+    }
+   ]
+  },
+  {
+   "w": "벌",
+   "n": "벌",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "outfit-set",
+     "g": "위아래 한 차림",
+     "b": "a matching shirt and pants set"
+    },
+    {
+     "id": "bee",
+     "g": "꿀을 모으는 곤충",
+     "b": "a yellow bee near flowers"
+    }
+   ]
+  },
+  {
+   "w": "모자",
+   "n": "모자",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "머리에 쓰는 것",
+     "b": "a red hat on a child's head"
+    },
+    {
+     "id": "mother-son",
+     "g": "어머니와 아들",
+     "b": "a mother holding her young son"
+    }
+   ]
+  },
+  {
+   "w": "바지",
+   "n": "바지",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "pants",
+     "g": "두 다리에 나눠 입는 옷",
+     "b": "a pair of blue pants"
+    }
+   ]
+  },
+  {
+   "w": "양말",
+   "n": "양말",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "socks",
+     "g": "발에 신는 짧은 옷",
+     "b": "a pair of striped socks"
+    }
+   ]
+  },
+  {
+   "w": "밤",
+   "n": "밤",
+   "t": "nature",
+   "s": [
+    {
+     "id": "night",
+     "g": "해가 지고 어두운 때",
+     "b": "a dark night sky with stars"
+    },
+    {
+     "id": "chestnut",
+     "g": "가시껍질 속 갈색 열매",
+     "b": "a brown chestnut with a spiky shell"
+    }
+   ]
+  },
+  {
+   "w": "달",
+   "n": "달",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "밤하늘의 둥근 빛",
+     "b": "a round moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "서른 날쯤의 기간"
+    }
+   ]
+  },
+  {
+   "w": "별",
+   "n": "별",
+   "t": "nature",
+   "s": [
+    {
+     "id": "celestial",
+     "g": "밤하늘에서 반짝이는 것",
+     "b": "bright stars in the night sky"
+    },
+    {
+     "id": "shape",
+     "g": "뾰족한 모양 표시",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "바람",
+   "n": "바람",
+   "t": "nature",
+   "s": [
+    {
+     "id": "wind",
+     "g": "공기가 세게 움직임",
+     "b": "trees bending in the wind"
+    },
+    {
+     "id": "wish",
+     "g": "이루고 싶은 마음속 생각"
+    }
+   ]
+  },
+  {
+   "w": "친구",
+   "n": "친구",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "사이좋게 함께 노는 사람",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "선생님",
+   "n": "선생님",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "아이들을 가르치는 어른",
+     "b": "a teacher at a classroom board"
+    }
+   ]
+  },
+  {
+   "w": "아이",
+   "n": "아이",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "아직 작은 사람",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "방",
+   "n": "방",
+   "t": "home",
+   "s": [
+    {
+     "id": "room",
+     "g": "집 안에서 나뉜 칸",
+     "b": "a child's room with toys"
+    }
+   ]
+  },
+  {
+   "w": "문",
+   "n": "문",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "들어가고 나오는 판",
+     "b": "an open front door"
+    }
+   ]
+  },
+  {
+   "w": "창문",
+   "n": "창문",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "밖을 보게 만든 틀",
+     "b": "a window with sunshine coming through"
+    }
+   ]
+  },
+  {
+   "w": "침대",
+   "n": "침대",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "누워서 자는 가구",
+     "b": "a bed with a pillow and blanket"
+    }
+   ]
+  },
+  {
+   "w": "사과",
+   "n": "사과",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "빨갛거나 초록인 과일",
+     "b": "a red apple"
+    },
+    {
+     "id": "apology",
+     "g": "미안하다고 말함"
+    }
+   ]
+  },
+  {
+   "w": "김",
+   "n": "김",
+   "t": "food",
+   "s": [
+    {
+     "id": "steam",
+     "g": "뜨거울 때 올라오는 기운",
+     "b": "steam rising from hot soup"
+    },
+    {
+     "id": "seaweed",
+     "g": "밥과 먹는 얇은 해조류",
+     "b": "sheets of roasted seaweed"
+    },
+    {
+     "id": "surname",
+     "g": "아주 많은 사람이 쓰는 성"
+    }
+   ]
+  },
+  {
+   "w": "우유",
+   "n": "우유",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "젖소에서 얻는 흰 음료",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "밥",
+   "n": "밥",
+   "t": "food",
+   "s": [
+    {
+     "id": "cooked-rice",
+     "g": "끼니에 먹는 하얀 음식",
+     "b": "a bowl of cooked rice"
+    }
+   ]
+  },
+  {
+   "w": "쓰다",
+   "n": "쓰다",
+   "t": "actions",
+   "s": [
+    {
+     "id": "write",
+     "g": "글자를 적다",
+     "b": "a child writing with a pencil"
+    },
+    {
+     "id": "use",
+     "g": "도구를 이용하다",
+     "b": "a child using crayons"
+    },
+    {
+     "id": "wear-head",
+     "g": "머리에 얹다",
+     "b": "a child putting on a hat"
+    },
+    {
+     "id": "bitter",
+     "g": "입에 텁텁하고 괴로운 맛"
+    }
+   ]
+  },
+  {
+   "w": "감다",
+   "n": "감다",
+   "t": "actions",
+   "s": [
+    {
+     "id": "close-eyes",
+     "g": "뜨인 눈을 닫다",
+     "b": "a child closing both eyes"
+    },
+    {
+     "id": "wash-hair",
+     "g": "물로 머리를 씻다",
+     "b": "a child washing hair with shampoo"
+    }
+   ]
+  },
+  {
+   "w": "뜨다",
+   "n": "뜨다",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sun-rise",
+     "g": "아침에 해가 나오다",
+     "b": "the sun rising over hills"
+    },
+    {
+     "id": "open-eyes",
+     "g": "감은 눈을 열다",
+     "b": "a child opening eyes in bed"
+    },
+    {
+     "id": "float",
+     "g": "물 위에 올라오다",
+     "b": "a leaf floating on water"
+    }
+   ]
+  },
+  {
+   "w": "달다",
+   "n": "달다",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sweet",
+     "g": "설탕처럼 맛이 남"
+    },
+    {
+     "id": "hang",
+     "g": "높은 곳에 걸리다",
+     "b": "a bag hanging on a hook"
+    }
+   ]
+  },
+  {
+   "w": "차",
+   "n": "차",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "바퀴로 길을 달리는 것",
+     "b": "a small car on a road"
+    },
+    {
+     "id": "tea",
+     "g": "잎이나 열매를 우린 음료",
+     "b": "a warm cup of tea"
+    },
+    {
+     "id": "difference",
+     "g": "서로 다른 정도"
+    }
+   ]
+  },
+  {
+   "w": "배",
+   "n": "배",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "물 위로 다니는 탈것",
+     "b": "a small boat on a river"
+    },
+    {
+     "id": "pear",
+     "g": "물이 많은 둥근 과일",
+     "b": "a yellow-green pear"
+    },
+    {
+     "id": "stomach",
+     "g": "음식이 들어가는 곳",
+     "b": "a child touching their stomach"
+    }
+   ]
+  },
+  {
+   "w": "자전거",
+   "n": "자전거",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "페달을 밟아 가는 탈것",
+     "b": "a child riding a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "반",
+   "n": "반",
+   "t": "school",
+   "s": [
+    {
+     "id": "class",
+     "g": "학교에서 함께 배우는 무리",
+     "b": "students in one classroom group"
+    },
+    {
+     "id": "half",
+     "g": "전체를 둘로 나눈 하나",
+     "b": "an apple cut into two equal halves"
+    }
+   ]
+  },
+  {
+   "w": "종",
+   "n": "종",
+   "t": "school",
+   "s": [
+    {
+     "id": "bell",
+     "g": "흔들면 소리 나는 물건",
+     "b": "a hand bell ringing"
+    },
+    {
+     "id": "paper",
+     "g": "글씨나 그림을 그리는 얇은 것",
+     "b": "a sheet of white paper"
+    }
+   ]
+  },
+  {
+   "w": "가위",
+   "n": "가위",
+   "t": "school",
+   "s": [
+    {
+     "id": "scissors",
+     "g": "종이를 자르는 도구",
+     "b": "a pair of scissors"
+    },
+    {
+     "id": "rps-sign",
+     "g": "손가락 둘을 펴는 손모양",
+     "b": "a hand making the scissors sign"
+    }
+   ]
+  },
+  {
+   "w": "책",
+   "n": "책",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "글과 그림이 묶인 것",
+     "b": "an open children's book"
+    }
+   ]
+  },
+  {
+   "w": "기쁘다",
+   "n": "기쁘다",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "마음이 즐겁고 좋다"
+    }
+   ]
+  },
+  {
+   "w": "슬프다",
+   "n": "슬프다",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "마음이 축 처지고 무겁다"
+    }
+   ]
+  },
+  {
+   "w": "화나다",
+   "n": "화나다",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "angry",
+     "g": "마음이 부글부글하다"
+    }
+   ]
+  },
+  {
+   "w": "크다",
+   "n": "크다",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "길이와 부피가 많다",
+     "b": "a very big box next to a small one"
+    },
+    {
+     "id": "grow",
+     "g": "몸집이 자라다",
+     "b": "a child growing taller"
+    }
+   ]
+  },
+  {
+   "w": "맞다",
+   "n": "맞다",
+   "t": "size",
+   "s": [
+    {
+     "id": "correct",
+     "g": "답이 옳다"
+    },
+    {
+     "id": "fit",
+     "g": "크기나 때가 어울리다",
+     "b": "shoes that fit a child's feet"
+    }
+   ]
+  },
+  {
+   "w": "작다",
+   "n": "작다",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "길이와 부피가 적다",
+     "b": "a very small toy"
+    }
+   ]
+  },
+  {
+   "w": "학교",
+   "n": "학교",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "배우러 가는 곳",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "공원",
+   "n": "공원",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "나무와 길이 있는 쉼터",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "시장",
+   "n": "시장",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "물건을 사고파는 곳",
+     "b": "a market with fruit stalls"
+    },
+    {
+     "id": "mayor",
+     "g": "도시 일을 맡는 사람",
+     "b": "a mayor speaking in front of city hall"
+    }
+   ]
+  },
+  {
+   "w": "도서관",
+   "n": "도서관",
+   "t": "places",
+   "s": [
+    {
+     "id": "library",
+     "g": "책을 빌리고 읽는 곳",
+     "b": "a library with bookshelves"
+    }
+   ]
+  },
+  {
+   "w": "공",
+   "n": "공",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "둥글게 던지고 차는 것",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "zero",
+     "g": "하나도 없는 수",
+     "b": "a scoreboard showing 0"
+    }
+   ]
+  },
+  {
+   "w": "카드",
+   "n": "카드",
+   "t": "play",
+   "s": [
+    {
+     "id": "card",
+     "g": "그림이나 숫자 종이쪽",
+     "b": "playing cards with numbers and pictures"
+    }
+   ]
+  },
+  {
+   "w": "블록",
+   "n": "블록",
+   "t": "play",
+   "s": [
+    {
+     "id": "blocks",
+     "g": "쌓아 모양 만드는 장난감",
+     "b": "colorful toy blocks stacked into a tower"
+    }
+   ]
+  },
+  {
+   "w": "인형",
+   "n": "인형",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "사람이나 동물 모습 장난감",
+     "b": "a doll with a smiling face"
+    }
+   ]
+  }
+ ]
+}

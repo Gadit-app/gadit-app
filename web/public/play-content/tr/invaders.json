@@ -1,0 +1,912 @@
+{
+ "lang": "tr",
+ "no": [
+  [
+   "ocak",
+   "göz:stove-burner"
+  ],
+  [
+   "göz",
+   "ocak:stove"
+  ],
+  [
+   "sıra",
+   "masa"
+  ],
+  [
+   "masa",
+   "sıra:desk"
+  ],
+  [
+   "fil",
+   "taş:game-piece"
+  ],
+  [
+   "taş",
+   "fil:chess-piece"
+  ],
+  [
+   "yaprak",
+   "kitap"
+  ],
+  [
+   "kitap",
+   "yaprak:page"
+  ],
+  [
+   "burun",
+   "ayakkabı"
+  ],
+  [
+   "ayakkabı",
+   "burun:shoe-tip"
+  ],
+  [
+   "oyun",
+   "yapboz"
+  ],
+  [
+   "yapboz",
+   "oyun:game"
+  ],
+  [
+   "yıldız",
+   "ay:moon"
+  ],
+  [
+   "ay",
+   "yıldız:sky-star"
+  ],
+  [
+   "baş",
+   "yüz:face"
+  ],
+  [
+   "yüz",
+   "baş:head"
+  ],
+  [
+   "ocak",
+   "mutfak"
+  ],
+  [
+   "mutfak",
+   "ocak:stove"
+  ],
+  [
+   "ağız",
+   "dil:tongue"
+  ],
+  [
+   "dil",
+   "ağız:mouth"
+  ],
+  [
+   "etek",
+   "ceket"
+  ],
+  [
+   "sıra",
+   "okul"
+  ],
+  [
+   "okul",
+   "sıra:desk"
+  ]
+ ],
+ "words": [
+  {
+   "w": "yüz",
+   "n": "yüz",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "göz, burun ve ağız bölgesi",
+     "b": "a smiling child's face"
+    },
+    {
+     "id": "hundred",
+     "g": "on tane onun toplamı"
+    },
+    {
+     "id": "surface",
+     "g": "bir şeyin dış tarafı",
+     "b": "the front and back of a sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "kol",
+   "n": "kol",
+   "t": "body",
+   "s": [
+    {
+     "id": "arm",
+     "g": "omuzdan ele uzanan bölüm",
+     "b": "a child raising one arm"
+    },
+    {
+     "id": "sleeve",
+     "g": "giyside elin çıktığı uzun bölüm",
+     "b": "a shirt sleeve"
+    },
+    {
+     "id": "branch",
+     "g": "bir işin ayrı bölümü"
+    }
+   ]
+  },
+  {
+   "w": "dil",
+   "n": "dil",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "ağız içindeki tat organı",
+     "b": "a child sticking out tongue"
+    },
+    {
+     "id": "language",
+     "g": "insanların konuşma sistemi"
+    },
+    {
+     "id": "slice",
+     "g": "portakaldan ayrılan ince parça",
+     "b": "an orange slice"
+    }
+   ]
+  },
+  {
+   "w": "baş",
+   "n": "baş",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "saçların bulunduğu üst bölüm",
+     "b": "a child's head"
+    },
+    {
+     "id": "beginning",
+     "g": "bir şeyin ilk bölümü"
+    },
+    {
+     "id": "leader",
+     "g": "grubu yöneten kişi"
+    }
+   ]
+  },
+  {
+   "w": "göz",
+   "n": "göz",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "görmeye yarayan organ",
+     "b": "a big brown eye"
+    },
+    {
+     "id": "stove-burner",
+     "g": "üstünde tencere duran bölüm",
+     "b": "a stove top burner"
+    },
+    {
+     "id": "spring-source",
+     "g": "suyun çıktığı küçük yer",
+     "b": "water coming out of a small spring"
+    }
+   ]
+  },
+  {
+   "w": "yıldız",
+   "n": "yıldız",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "gece göğündeki parlak nokta",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "çok tanınan başarılı kişi"
+    },
+    {
+     "id": "star-shape",
+     "g": "uçları olan parlak şekil",
+     "b": "a yellow five-pointed star"
+    }
+   ]
+  },
+  {
+   "w": "sıra",
+   "n": "sıra",
+   "t": "school",
+   "s": [
+    {
+     "id": "row",
+     "g": "yan yana dizilmiş düzen",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "desk",
+     "g": "okulda oturulan masa",
+     "b": "a school desk"
+    },
+    {
+     "id": "turn",
+     "g": "öncekinden sonra gelen hak"
+    }
+   ]
+  },
+  {
+   "w": "burun",
+   "n": "burun",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "kokuları alan organ",
+     "b": "a child's nose"
+    },
+    {
+     "id": "vehicle-front",
+     "g": "uçağın ya da geminin önü",
+     "b": "the front of an airplane"
+    },
+    {
+     "id": "shoe-tip",
+     "g": "ayakkabının ön ucu",
+     "b": "the tip of a shoe"
+    }
+   ]
+  },
+  {
+   "w": "oyun",
+   "n": "oyun",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "eğlenmek için yapılan etkinlik",
+     "b": "children playing together"
+    },
+    {
+     "id": "stage-play",
+     "g": "sahnede gösterilen hikâye",
+     "b": "children acting on a stage"
+    },
+    {
+     "id": "trick",
+     "g": "birini şaşırtan küçük düzen"
+    }
+   ]
+  },
+  {
+   "w": "ay",
+   "n": "ay",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "gece gökte görünen büyük yuvarlak",
+     "b": "a full moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "yılın on iki parçasından biri"
+    }
+   ]
+  },
+  {
+   "w": "çay",
+   "n": "çay",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tea",
+     "g": "sıcak içilen koyu içecek",
+     "b": "a glass of Turkish tea"
+    },
+    {
+     "id": "stream",
+     "g": "küçük akan su",
+     "b": "a small stream flowing between grass"
+    }
+   ]
+  },
+  {
+   "w": "yaprak",
+   "n": "yaprak",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "dalda büyüyen ince parça",
+     "b": "a green leaf on a branch"
+    },
+    {
+     "id": "page",
+     "g": "defterdeki tek kâğıt",
+     "b": "a single notebook page"
+    }
+   ]
+  },
+  {
+   "w": "ağız",
+   "n": "ağız",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "yemeğin girdiği yer",
+     "b": "an open mouth"
+    },
+    {
+     "id": "opening",
+     "g": "torba ya da kabın açıklığı",
+     "b": "the open top of a bag"
+    }
+   ]
+  },
+  {
+   "w": "kulak",
+   "n": "kulak",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "duymaya yarayan organ",
+     "b": "a child's ear"
+    },
+    {
+     "id": "handle",
+     "g": "fincanı tutmaya yarayan çıkıntı",
+     "b": "the handle of a teacup"
+    }
+   ]
+  },
+  {
+   "w": "etek",
+   "n": "etek",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "skirt",
+     "g": "belden aşağı giyilen giysi",
+     "b": "a red skirt"
+    },
+    {
+     "id": "lower-edge",
+     "g": "dağın alt yan bölümü",
+     "b": "the lower slope of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "yaka",
+   "n": "yaka",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "collar",
+     "g": "gömleğin boyun çevresi",
+     "b": "the collar of a shirt"
+    },
+    {
+     "id": "shore-side",
+     "g": "ırmağın bir yanında kara",
+     "b": "one bank of a river"
+    }
+   ]
+  },
+  {
+   "w": "ocak",
+   "n": "ocak",
+   "t": "home",
+   "s": [
+    {
+     "id": "stove",
+     "g": "üstünde yemek pişen araç",
+     "b": "a kitchen stove"
+    },
+    {
+     "id": "january",
+     "g": "yılın ilk ayı"
+    }
+   ]
+  },
+  {
+   "w": "fil",
+   "n": "fil",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "uzun hortumlu iri hayvan",
+     "b": "a gray elephant with a trunk"
+    },
+    {
+     "id": "chess-piece",
+     "g": "satrançta çapraz giden taş",
+     "b": "a chess bishop piece"
+    }
+   ]
+  },
+  {
+   "w": "taş",
+   "n": "taş",
+   "t": "play",
+   "s": [
+    {
+     "id": "stone",
+     "g": "sert küçük kaya parçası",
+     "b": "a small gray stone"
+    },
+    {
+     "id": "game-piece",
+     "g": "oyunda ilerletilen küçük parça",
+     "b": "a checker piece on a board"
+    }
+   ]
+  },
+  {
+   "w": "dolu",
+   "n": "dolu",
+   "t": "nature",
+   "s": [
+    {
+     "id": "full",
+     "g": "içi boş olmayan",
+     "b": "a full glass of water"
+    },
+    {
+     "id": "hail",
+     "g": "gökten düşen buz taneleri",
+     "b": "hailstones falling from the sky"
+    }
+   ]
+  },
+  {
+   "w": "tek",
+   "n": "tek",
+   "t": "size",
+   "s": [
+    {
+     "id": "single",
+     "g": "yalnız bir tane olan",
+     "b": "one red balloon"
+    },
+    {
+     "id": "odd-number",
+     "g": "ikiye tam bölünmeyen sayı"
+    }
+   ]
+  },
+  {
+   "w": "ben",
+   "n": "ben",
+   "t": "body",
+   "s": [
+    {
+     "id": "pronoun",
+     "g": "kişinin kendisini anlatan söz"
+    },
+    {
+     "id": "mole",
+     "g": "ten üstündeki küçük koyu nokta",
+     "b": "a small dark mole on skin"
+    }
+   ]
+  },
+  {
+   "w": "kedi",
+   "n": "kedi",
+   "t": "animals",
+   "s": [
+    {
+     "id": "main",
+     "g": "miyavlayan evcil hayvan",
+     "b": "a small house cat"
+    }
+   ]
+  },
+  {
+   "w": "kuş",
+   "n": "kuş",
+   "t": "animals",
+   "s": [
+    {
+     "id": "main",
+     "g": "kanatlı küçük canlı",
+     "b": "a small bird on a branch"
+    }
+   ]
+  },
+  {
+   "w": "balık",
+   "n": "balık",
+   "t": "animals",
+   "s": [
+    {
+     "id": "main",
+     "g": "suda yaşayan pullu canlı",
+     "b": "an orange fish swimming"
+    }
+   ]
+  },
+  {
+   "w": "anne",
+   "n": "anne",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "çocuğu büyüten kadın",
+     "b": "a mother with her child"
+    }
+   ]
+  },
+  {
+   "w": "baba",
+   "n": "baba",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "çocuğu büyüten erkek",
+     "b": "a father with his child"
+    }
+   ]
+  },
+  {
+   "w": "kardeş",
+   "n": "kardeş",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "aynı ailedeki çocuk",
+     "b": "two siblings standing together"
+    }
+   ]
+  },
+  {
+   "w": "ayakkabı",
+   "n": "ayakkabı",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "main",
+     "g": "ayağa giyilen eşya",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "ceket",
+   "n": "ceket",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "main",
+     "g": "üst bedene giyilen giysi",
+     "b": "a blue jacket"
+    }
+   ]
+  },
+  {
+   "w": "öğretmen",
+   "n": "öğretmen",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "ders anlatan kişi",
+     "b": "a teacher at a board"
+    }
+   ]
+  },
+  {
+   "w": "komşu",
+   "n": "komşu",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "yakında oturan kişi",
+     "b": "a neighbor at a door"
+    }
+   ]
+  },
+  {
+   "w": "doktor",
+   "n": "doktor",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "sağlık için çalışan kişi",
+     "b": "a doctor with a stethoscope"
+    }
+   ]
+  },
+  {
+   "w": "masa",
+   "n": "masa",
+   "t": "home",
+   "s": [
+    {
+     "id": "main",
+     "g": "üstüne eşya konan mobilya",
+     "b": "a wooden table"
+    }
+   ]
+  },
+  {
+   "w": "sandalye",
+   "n": "sandalye",
+   "t": "home",
+   "s": [
+    {
+     "id": "main",
+     "g": "oturmak için kullanılan eşya",
+     "b": "a simple chair"
+    }
+   ]
+  },
+  {
+   "w": "lamba",
+   "n": "lamba",
+   "t": "home",
+   "s": [
+    {
+     "id": "main",
+     "g": "ışık veren araç",
+     "b": "a glowing desk lamp"
+    }
+   ]
+  },
+  {
+   "w": "ekmek",
+   "n": "ekmek",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "undan yapılan yiyecek",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "elma",
+   "n": "elma",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "ağaçta yetişen yuvarlak meyve",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "süt",
+   "n": "süt",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "beyaz besleyici içecek",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "koşmak",
+   "n": "koşmak",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "ayaklarla hızlı ilerlemek",
+     "b": "a child running fast"
+    }
+   ]
+  },
+  {
+   "w": "okumak",
+   "n": "okumak",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "yazılara ses vererek bakmak",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "çizmek",
+   "n": "çizmek",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "kalemle şekil yapmak",
+     "b": "a child drawing with a pencil"
+    }
+   ]
+  },
+  {
+   "w": "araba",
+   "n": "araba",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "tekerlekli kara taşıtı",
+     "b": "a small red car"
+    }
+   ]
+  },
+  {
+   "w": "otobüs",
+   "n": "otobüs",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "çok yolcu alan taşıt",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "bisiklet",
+   "n": "bisiklet",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "pedallı iki tekerlekli araç",
+     "b": "a bicycle with two wheels"
+    }
+   ]
+  },
+  {
+   "w": "kitap",
+   "n": "kitap",
+   "t": "school",
+   "s": [
+    {
+     "id": "main",
+     "g": "sayfaları çevrilen basılı şey",
+     "b": "an open book"
+    }
+   ]
+  },
+  {
+   "w": "kalem",
+   "n": "kalem",
+   "t": "school",
+   "s": [
+    {
+     "id": "main",
+     "g": "yazı yazmaya yarayan araç",
+     "b": "a pencil"
+    }
+   ]
+  },
+  {
+   "w": "sevinç",
+   "n": "sevinç",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "iyi bir anda duyulan duygu",
+     "b": "a happy child jumping"
+    }
+   ]
+  },
+  {
+   "w": "korku",
+   "n": "korku",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "ürkütücü sanınca duyulan duygu"
+    }
+   ]
+  },
+  {
+   "w": "merak",
+   "n": "merak",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "öğrenmek isteme duygusu"
+    }
+   ]
+  },
+  {
+   "w": "büyük",
+   "n": "büyük",
+   "t": "size",
+   "s": [
+    {
+     "id": "main",
+     "g": "boyutu çok olan",
+     "b": "a big box next to a small box"
+    }
+   ]
+  },
+  {
+   "w": "küçük",
+   "n": "küçük",
+   "t": "size",
+   "s": [
+    {
+     "id": "main",
+     "g": "boyutu az olan",
+     "b": "a small box next to a big box"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "main",
+     "g": "oyun araçları olan alan",
+     "b": "a park with swings"
+    }
+   ]
+  },
+  {
+   "w": "okul",
+   "n": "okul",
+   "t": "places",
+   "s": [
+    {
+     "id": "main",
+     "g": "ders görülen bina",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "mutfak",
+   "n": "mutfak",
+   "t": "places",
+   "s": [
+    {
+     "id": "main",
+     "g": "yemek hazırlanan oda",
+     "b": "a kitchen room"
+    }
+   ]
+  },
+  {
+   "w": "yapboz",
+   "n": "yapboz",
+   "t": "play",
+   "s": [
+    {
+     "id": "main",
+     "g": "parçaları birleştirilen oyun",
+     "b": "a jigsaw puzzle with pieces"
+    }
+   ]
+  }
+ ]
+}

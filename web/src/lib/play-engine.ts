@@ -474,10 +474,14 @@ const LANG_FIELD_CODE: Record<string, string> = {
 const SCRIPT_DEFAULT: Partial<Record<Script, string>> = { hebrew: "he", arabic: "ar", cyrillic: "ru", devanagari: "hi", cjk: "ja", latin: "en" };
 const SCRIPT_OF_CODE: Record<string, Script> = {
   he: "hebrew", yi: "hebrew", ar: "arabic", fa: "arabic", ru: "cyrillic", uk: "cyrillic", hi: "devanagari", ja: "cjk", zh: "cjk", ko: "cjk",
+  "zh-CN": "cjk", "zh-TW": "cjk",
 };
 export function wordLangOf(p: PlayWord): string {
   const field = (p.language || "").trim();
-  const code = LANG_FIELD_CODE[field.toLowerCase()] ?? (field.length <= 3 ? field.toLowerCase() : "");
+  // "zh-CN" / "zh-TW" (the starter words of the Chinese interfaces, 2026-12-24)
+  // keep their region: dropped, Chinese words came out as Japanese.
+  const region = /^zh-(cn|tw)$/i.test(field) ? `zh-${field.slice(3).toUpperCase()}` : "";
+  const code = LANG_FIELD_CODE[field.toLowerCase()] ?? (region || (field.length <= 3 ? field.toLowerCase() : ""));
   const sc = scriptOf(p.word);
   if (sc === "unknown") return code || "en";
   const codeScript = code ? (SCRIPT_OF_CODE[code] ?? "latin") : null;

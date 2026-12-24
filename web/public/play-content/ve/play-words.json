@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "mbwa",
+   "meaning": "Ndi phukha ine ya dzula na vhathu hayani.",
+   "examples": [
+    "Ndi vhona mbwa nnḓa.",
+    "Ṅwana u funa mbwa hayani.",
+    "Kha muta hu na mbwa nthihi."
+   ]
+  },
+  {
+   "word": "mbudzi",
+   "meaning": "Ndi phukha ine ya vha na ṋanga nahone i ḽa zwimela.",
+   "examples": [
+    "Makhulu vha lisa mbudzi masiari.",
+    "Ndi pfa mbudzi i tshi lila.",
+    "Kha tsimu hu na mbudzi mbili."
+   ]
+  },
+  {
+   "word": "khuhu",
+   "meaning": "Ndiṋoni ine ya dzulela tsini na nnḓu nahone i ṋea mahe.",
+   "examples": [
+    "Mme vha ṱhogomela khuhu nḓuni.",
+    "Ndi vhona khuhu tsini na muṋango.",
+    "Vhana vhaḽisa khuhu nga mavhele."
+   ]
+  },
+  {
+   "word": "khovhe",
+   "meaning": "Ndi phukha i tshilaho maḓini.",
+   "examples": [
+    "Ndi vhona khovhe maḓini.",
+    "Bugu iyi i na khovhe kha tshifanyiso.",
+    "Khotsi vha fara khovhe mulamboni."
+   ]
+  },
+  {
+   "word": "mme",
+   "meaning": "Ndi mufumakadzi ane a alusa na u funa ṅwana.",
+   "examples": [
+    "Ndi thusa mme nga mushumo.",
+    "Ro fara tshanḓa tsha mme.",
+    "Khotsi na mme vha khou sea."
+   ]
+  },
+  {
+   "word": "khotsi",
+   "meaning": "Ndi munna ane a ṱhogomela muṱa.",
+   "examples": [
+    "Ndi tshimbila na khotsi matsheloni.",
+    "Ro lindela khotsi henefha.",
+    "mme na khotsi vha dzhena nnḓuni."
+   ]
+  },
+  {
+   "word": "nnḓu",
+   "meaning": "Ndi fhethu hune vhathu vha dzula hone.",
+   "examples": [
+    "Ri na nnḓu khulwane.",
+    "Muṋango wa nnḓu wo vulea.",
+    "Ndi vhona nnḓu kule."
+   ]
+  },
+  {
+   "word": "muṋango",
+   "meaning": "Ndi tshithu tsha u dzhena na u bva ngatsho.",
+   "examples": [
+    "Ndi vala muṋango nga madekwana.",
+    "khuhu i ima tsini na muṋango.",
+    "Khotsi vha khokhonya muṋango zwavhuḓi."
+   ]
+  },
+  {
+   "word": "fasitere",
+   "meaning": "Ndi vhupo ha luvhondo hune tshedza tsha dzhena hone.",
+   "examples": [
+    "Tshedza tshi dzhena nga fasitere matsheloni.",
+    "Ndi vula fasitere musi hu tshi fhisa.",
+    "mbwa i lala tsini na fasitere."
+   ]
+  },
+  {
+   "word": "tafula",
+   "meaning": "Ndi tshithu tshine ra vhea zwiḽiwa kana bugu khatsho.",
+   "examples": [
+    "Bugu i kha tafula ḽihulu.",
+    "mme vha vhea zwiḽiwa kha tafula.",
+    "Ndi phumula tafula nga lapi."
+   ]
+  },
+  {
+   "word": "tshidulo",
+   "meaning": "Ndi tshithu tsha u awela nṱha hatsho.",
+   "examples": [
+    "Ndi dzula kha tshidulo tsha hatsi.",
+    "Ṅwana u hwela kha tshidulo.",
+    "Bolo i re fhasi ha tshidulo."
+   ]
+  },
+  {
+   "word": "mmbete",
+   "meaning": "Ndi fhethu hune ra eḓela hone.",
+   "examples": [
+    "Ndi eḓela kha mmbete vhusiku.",
+    "Kha kamara hu na mmbete muthihi.",
+    "Ndi dzula kha mmbete ndi tshi vhala."
+   ]
+  },
+  {
+   "word": "tshikolo",
+   "meaning": "Ndi fhethu hune vhana vha guda hone.",
+   "examples": [
+    "Vhana vha ya tshikolo matsheloni.",
+    "Bugu ya tshikolo i kha bege.",
+    "Ndi takala ndi tshi swika tshikolo."
+   ]
+  },
+  {
+   "word": "bugu",
+   "meaning": "Ndi tshithu tsha u vhala tshi re na masiaṱari.",
+   "examples": [
+    "Ndi vhala bugu nga madekwana.",
+    "tshikolo tshi na bugu nnzhi.",
+    "Ndi vhea bugu kha tafula."
+   ]
+  },
+  {
+   "word": "bolo",
+   "meaning": "Ndi tshithu tsha u tambela tshi mona.",
+   "examples": [
+    "Vhana vha raha bolo nnḓa.",
+    "Ndi fara bolo nga tshanḓa.",
+    "mbwa i tevhela bolo."
+   ]
+  },
+  {
+   "word": "maḓi",
+   "meaning": "Ndi tshinwiwa tshine ra nwa ḓuvha ḽiṅwe na ḽiṅwe.",
+   "examples": [
+    "Ndi nwa maḓi nga khaphu.",
+    "Mme vha shela maḓi mbiteni.",
+    "mvula i ita maḓi milindini."
+   ]
+  },
+  {
+   "word": "vhurotho",
+   "meaning": "Ndi zwiḽiwa zwine vhathu vhaḽa nga matsheloni kana nga masiari.",
+   "examples": [
+    "Ndi ḽa vhurotho nga matsheloni.",
+    "Mme vha rema vhurotho nga banga.",
+    "Kha tafula hu na vhurotho."
+   ]
+  },
+  {
+   "word": "apula",
+   "meaning": "Ndi mutshelo une wa nga ḽiwa wo to ralo.",
+   "examples": [
+    "Ṅwana uḽa apula nga mulomo.",
+    "Ndi vhea apula kha tafula.",
+    "Bege i na apula nthihi."
+   ]
+  },
+  {
+   "word": "ṱhoho",
+   "meaning": "Ndi tshipida tsha muvhili tshi re nṱha.",
+   "examples": [
+    "Kofia i vha kha ṱhoho ya ṅwana.",
+    "Ndi fara ṱhoho nga tshanḓa.",
+    "Ṅwana u imisa ṱhoho nṱha."
+   ]
+  },
+  {
+   "word": "tshanḓa",
+   "meaning": "Ndi tshipida tsha muvhili tsha u fara zwithu.",
+   "examples": [
+    "Ndi fara bolo nga tshanḓa.",
+    "Mme vha ṱanzwa tshanḓa nga maḓi.",
+    "Murathu u imisa tshanḓa tshawe."
+   ]
+  },
+  {
+   "word": "mulenzhe",
+   "meaning": "Ndi tshipida tsha muvhili tsha u tshimbila.",
+   "examples": [
+    "Ndi khou ima nga mulenzhe muthihi.",
+    "Bolo yo kwama mulenzhe waṋu.",
+    "Ndi ṱamba mulenzhe nga maḓi."
+   ]
+  },
+  {
+   "word": "mulomo",
+   "meaning": "Ndi tshipida tsha muvhili tsha u amba na u ḽa.",
+   "examples": [
+    "Ndi vula mulomo musi ndi tshi sea.",
+    "Ṅwana uḽa nga mulomo.",
+    "Mme vha ri mulomo u dzule wo kuna."
+   ]
+  },
+  {
+   "word": "ndevhe",
+   "meaning": "Ndi tshipida tsha muvhili tsha u pfa mubvumo.",
+   "examples": [
+    "Ndi pfa nga ndevhe dzanga.",
+    "Ṅwana u fara ndevhe nga tshanḓa.",
+    "Mudededzi vha ri ndevhe dzi thetshelese."
+   ]
+  },
+  {
+   "word": "ningo",
+   "meaning": "Ndi tshipida tsha muvhili tsha u pfa munukho.",
+   "examples": [
+    "Ndi pfa munukho nga ningo.",
+    "Ṅwana u fara ningo nga tshanḓa.",
+    "Bugu iyi i na ningo kha tshifanyiso."
+   ]
+  },
+  {
+   "word": "maṱo",
+   "meaning": "Ndi zwipida zwa muvhili zwine ra vhona ngazwo.",
+   "examples": [
+    "Ndi vhona nga maṱo anga.",
+    "Ṅwana u vala maṱo musi a tshi eḓela.",
+    "Mudzidzi u lavhelesa bugu nga maṱo."
+   ]
+  },
+  {
+   "word": "muri",
+   "meaning": "Ndi tshimela tshihulwane tshi re na thanda na matari.",
+   "examples": [
+    "Vhana vha dzula fhasi ha muri.",
+    "ṋoni i fhaṱa tshiṱaha kha muri.",
+    "Ndi kona u vhona muri kule."
+   ]
+  },
+  {
+   "word": "maluvha",
+   "meaning": "Ndi zwimela zwine zwa nakisa nga mivhala.",
+   "examples": [
+    "Ndi vhona maluvha mivhalavhala.",
+    "maḓi a thusa maluvha u mela.",
+    "Vhana vha takalela maluvha tsimuni."
+   ]
+  },
+  {
+   "word": "ḓuvha",
+   "meaning": "Ndi tshithu tsha ṱadulu tshiṋe tshedza nga masiari.",
+   "examples": [
+    "ḽino ḓuvha ḽi a penya.",
+    "Ri awela musi ḓuvha ḽi tshi fhisa.",
+    "Muri u ita murunzi nga ḓuvha."
+   ]
+  },
+  {
+   "word": "ṅaledzi",
+   "meaning": "Ndi tshithu tsha ṱadulu tshi vhonalaho vhusiku.",
+   "examples": [
+    "Vhana vha vhona ṅaledzi vhusiku.",
+    "Kha bugu hu na ṅaledzi nnzhi.",
+    "Ṅwana u ola ṅaledzi nga khirayoni."
+   ]
+  },
+  {
+   "word": "mvula",
+   "meaning": "Ndi maḓi a bvaho maruni.",
+   "examples": [
+    "Ri pfa mvula i tshi na.",
+    "maru a ḓisa mvula nga madekwana.",
+    "Vhana vha sedza mvula nga fasitere."
+   ]
+  },
+  {
+   "word": "moya",
+   "meaning": "Ndi u fhunga hu sa vhonali.",
+   "examples": [
+    "Matari a sudzuluswa nga moya.",
+    "Ndi pfa moya wo rotholaho.",
+    "ṋoni i fhufha na moya."
+   ]
+  },
+  {
+   "word": "maru",
+   "meaning": "Ndi zwithu zwitshena kana zwitswu zwo kuvhangana ṱadulu.",
+   "examples": [
+    "Kha ṱadulu hu na maru manzhi.",
+    "mvula i bva kha maru matswu.",
+    "Vhana vha sedza maru nga nṱha."
+   ]
+  },
+  {
+   "word": "tswuku",
+   "meaning": "Ndi muvhala wa tamati yo vhibvaho.",
+   "examples": [
+    "Bolo iyi ndi tswuku nahone i penya.",
+    "Apula ḽeneli ndi tswuku vhukuma.",
+    "Khirayoni yanga ndi tswuku namusi."
+   ]
+  },
+  {
+   "word": "tshena",
+   "meaning": "Ndi muvhala wa mapepa manzhi.",
+   "examples": [
+    "Mapepa aya ndi tshena nahone o kuna.",
+    "Hembe yanga ndi tshena namusi.",
+    "Nguvho iyi ndi tshena fhedzi."
+   ]
+  },
+  {
+   "word": "dala",
+   "meaning": "Ndi muvhala wa hatsi na matari maswa.",
+   "examples": [
+    "Hatsi i vhonala dala nga mvula.",
+    "Matari aya ndi dala nahone a sa athu oma.",
+    "Khirayoni iyi ndi dala bogisini."
+   ]
+  },
+  {
+   "word": "tamba",
+   "meaning": "Ndi u ita zwithu zwa u ḓiphina.",
+   "examples": [
+    "Vhana vha funa u tamba nnḓa.",
+    "Ndi ya tamba nga bolo.",
+    "Ri tshi awela ri a tamba."
+   ]
+  },
+  {
+   "word": "gidima",
+   "meaning": "Ndi u tshimbila nga luvhilo.",
+   "examples": [
+    "Vhana vha gidima kha lebala.",
+    "Ndi funa u gidima nga matsheloni.",
+    "Mutukana u gidima a tshi sea."
+   ]
+  },
+  {
+   "word": "ima",
+   "meaning": "Ndi u vha na milenzhe fhasi wo ololowa.",
+   "examples": [
+    "Vhana vha tea u ima nga mutevhe.",
+    "Ndi kona u ima tsini na tafula.",
+    "Riṋe roṱhe ri a ima musi mudededzi vha tshi dzhena."
+   ]
+  },
+  {
+   "word": "dzula",
+   "meaning": "Ndi u awela fhasi kana kha tshithu.",
+   "examples": [
+    "Ndi funa u dzula kha tshidulo.",
+    "Gogo vha dzula fhasi ha muri.",
+    "Vhana vha dzula vha tshi vhala."
+   ]
+  },
+  {
+   "word": "takala",
+   "meaning": "Ndi u pfa mbilu yo leluwa.",
+   "examples": [
+    "Vhana vha takala musi hu na mitambo.",
+    "Ndi takala musi mme vha tshi sea.",
+    "Roṱhe ri takala tshikoloni nga masiari."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "ndeme",
+   "meaning": "vhuvha ha tshithu vhu no tea u dzhielwa nṱha",
+   "examples": [
+    "Ri vhona ndeme kha pfunzo iyi.",
+    "Mufunzi o amba nga ndeme ya tshifhinga.",
+    "Vhagudi vho guda ndeme ya u thetshelesa."
+   ]
+  },
+  {
+   "word": "vhukoni",
+   "meaning": "nḓila ine muthu a kona ngayo u ita zwavhuḓi",
+   "examples": [
+    "Vhathu vha takalela vhukoni hawe.",
+    "Ri khou alusa vhukoni nga u ita mushumo.",
+    "Muṅwe na muṅwe a nga khwinisa vhukoni hawe."
+   ]
+  },
+  {
+   "word": "maitele",
+   "meaning": "nḓila ine mushumo wa itwa ngayo",
+   "examples": [
+    "Ri tevhedza maitele aya mushumoni.",
+    "Mudzulatshidulo o ṱalusa maitele a muṱangano.",
+    "Vhagudi vho tevhedza maitele a u ṅwala."
+   ]
+  },
+  {
+   "word": "mvelelo",
+   "meaning": "zwe zwa swikelwa nga murahu ha mushumo",
+   "examples": [
+    "Mulingo uyu wo vha na mvelelo yo takadzaho.",
+    "Ri lindela mvelelo nga mbilu yo dzikaho.",
+    "Vhuḓidini vhu bveledza mvelelo yavhuḓi."
+   ]
+  },
+  {
+   "word": "thaidzo",
+   "meaning": "tshiimiswa tshi kondisaho u bvela phanḓa",
+   "examples": [
+    "Ri kona u sedza thaidzo nga mbilu yo dzikaho.",
+    "Ri fanela u vhona thaidzo nga nḓila yo teaho.",
+    "Mufunzi o thusa kilasi kha thaidzo iyi."
+   ]
+  },
+  {
+   "word": "thandululo",
+   "meaning": "nḓila ya u fhelisa vhuleme",
+   "examples": [
+    "Riṋe ro wana thandululo nga u shumisana.",
+    "Ri khou ṱoḓa thandululo ya mafhungo aya.",
+    "Vhoṱhe vho ṱanganedza thandululo ntswa."
+   ]
+  },
+  {
+   "word": "vhuḓidini",
+   "meaning": "mafulufulu a u shumela zwithu nga mbilu",
+   "examples": [
+    "Mvelelo yavhuḓi i bva kha vhuḓidini.",
+    "Muthu u alusa vhuḓidini nga u dzulela mushumo.",
+    "Vhagudi vha tea u vha na vhuḓidini."
+   ]
+  },
+  {
+   "word": "fulufhelo",
+   "meaning": "u lavhelela zwavhuḓi nga mbilu yo dzikaho",
+   "examples": [
+    "Mbilu i dzika nga fulufhelo.",
+    "Riṋe ri dzula na fulufhelo nga matshelo.",
+    "Muthu a songo litsha fulufhelo."
+   ]
+  },
+  {
+   "word": "ndivho",
+   "meaning": "he mushumo wa livha hone",
+   "examples": [
+    "Kilasi yashu i na ndivho ya u guda.",
+    "Ri fanela u vhea ndivho i re khagala.",
+    "Mushumo u na ndivho i pfalaho."
+   ]
+  },
+  {
+   "word": "tshenzhemo",
+   "meaning": "zwe muthu a zwi guda nga u tshila",
+   "examples": [
+    "Tsheo yavhuḓi i bva kha tshenzhemo.",
+    "Muthu o wana tshenzhemo nga mushumo.",
+    "Vhahulwane vha kovhekana tshenzhemo na vhaswa."
+   ]
+  },
+  {
+   "word": "vhuṱanzi",
+   "meaning": "zwiga kana mafhungo a sumbedzaho ngoho",
+   "examples": [
+    "Ngoho i khwaṱhiswa nga vhuṱanzi.",
+    "Ri khou ṱoḓa vhuṱanzi ha mafhungo aya.",
+    "Muvhigo u tea u vha na vhuṱanzi."
+   ]
+  },
+  {
+   "word": "pfanelo",
+   "meaning": "zwe muthu a tea u ṋewa kana u tendelwa",
+   "examples": [
+    "Muṅwe na muṅwe u na pfanelo ya u guda.",
+    "Zwenezwo ndi pfanelo i fanelaho u ṱhonifhiwa nga vhoṱhe.",
+    "Mufunzi o ṱalutshedza pfanelo dza vhana."
+   ]
+  },
+  {
+   "word": "ndavha",
+   "meaning": "tshipiḓa tsha mafhungo tshi no ambiwa",
+   "examples": [
+    "Ri khou amba nga ndavha iyi namusi.",
+    "Ri ḓo vhuya kha ndavha yeneyo matshelo.",
+    "Muvhigo u bvisa ndavha khagala."
+   ]
+  },
+  {
+   "word": "ṱhalutshedzo",
+   "meaning": "maipfi a bvukululaho muhumbulo",
+   "examples": [
+    "Ri khou ṱoḓa ṱhalutshedzo ya ipfi ili.",
+    "Ri ṱoḓa ṱhalutshedzo i pfalaho.",
+    "Mufunzi o ṋea ṱhalutshedzo yavhuḓi."
+   ]
+  },
+  {
+   "word": "ṱhogomelo",
+   "meaning": "u dzhiela nṱha nga mbilu yoṱhe",
+   "examples": [
+    "Mushumo u ṱoḓa ṱhogomelo yo fhelelaho.",
+    "Muthu a ite mushumo nga ṱhogomelo yo fhelelaho.",
+    "Vhagudi vha tea u vha na ṱhogomelo kilasini."
+   ]
+  },
+  {
+   "word": "khonadzeo",
+   "meaning": "u vha hone ha nḓila ya u bvelela",
+   "examples": [
+    "Ri vhona khonadzeo ya mvelelo.",
+    "Ri vhona khonadzeo kha pulane iyi.",
+    "Muṱa u takalela khonadzeo ntswa."
+   ]
+  },
+  {
+   "word": "thikhedzo",
+   "meaning": "thuso ine ya khwaṱhisa muṅwe",
+   "examples": [
+    "Khonani iṋe ya ṋea thikhedzo khulu.",
+    "Kilasi iṋe ya ṋea thikhedzo kha vhaswa.",
+    "Ri livhuwa thikhedzo yoṱhe."
+   ]
+  },
+  {
+   "word": "nyeletshedzo",
+   "meaning": "mafhungo a thusaho u nanga zwavhuḓi",
+   "examples": [
+    "Tsheo yavhuḓi i bva kha nyeletshedzo.",
+    "Ndi takalela nyeletshedzo ya mufunzi.",
+    "Vhabebi vho ṋea nyeletshedzo nga vhulenda."
+   ]
+  },
+  {
+   "word": "khwaṱhisedzo",
+   "meaning": "mafhungo a sumbedzaho u tiya ha tshithu",
+   "examples": [
+    "Mulaedza uṋe wo ṋea khwaṱhisedzo.",
+    "Ri lindela khwaṱhisedzo ya muṱangano.",
+    "Mafhungo aya o ṋea khwaṱhisedzo kha vhoṱhe."
+   ]
+  },
+  {
+   "word": "tsivhudzo",
+   "meaning": "mulaedza wa u ṱhogomedza hu sa athu bvelela vhuleme",
+   "examples": [
+    "Mulaedza uyu wo vha tsivhudzo ya ndeme.",
+    "Ri fanela u dzhia tsivhudzo nga mbilu yo dzikaho.",
+    "Kilasi yo pfa tsivhudzo ya u dzula yo lugela."
+   ]
+  },
+  {
+   "word": "mbonalo",
+   "meaning": "kuvhonele kwa nnḓa kwa tshithu kana muthu",
+   "examples": [
+    "Bugu iyi i na mbonalo i kungaho.",
+    "Ri sedza mbonalo ya mushumo uyu.",
+    "Muhumbulo wa vhavhali u shanduka nga mbonalo."
+   ]
+  },
+  {
+   "word": "mushumo",
+   "meaning": "zwe muthu a fanela u zwi ita",
+   "examples": [
+    "Uyu mushumo u ṱoḓa vhuḓidini.",
+    "Ri fhedza mushumo nga tshifhinga.",
+    "Mufunzi o kovhela mushumo wa tshigwada."
+   ]
+  },
+  {
+   "word": "ngudo",
+   "meaning": "zwe zwa wanwa kha tshikolo kana tshenzhemo",
+   "examples": [
+    "Bugu iyi i na ngudo ya ndeme.",
+    "Ri dzhia ngudo kha mafhungo aya.",
+    "Bugu iyi i na ngudo nnzhi."
+   ]
+  },
+  {
+   "word": "vhutali",
+   "meaning": "u kona u humbula na u nanga zwavhuḓi",
+   "examples": [
+    "Tsheo yavhuḓi i ṱoḓa vhutali.",
+    "Mufunzi u khuthadza vhutali ha vhana.",
+    "Vhukonani vhu alusa vhutali nga u amba."
+   ]
+  },
+  {
+   "word": "vhulenda",
+   "meaning": "maitele a u fara vhaṅwe nga mbilu yavhuḓi",
+   "examples": [
+    "Vhushaka havhuḓi vhu bva kha vhulenda.",
+    "Muṱhannga o sumbedza vhulenda kha vhoṱhe.",
+    "Ri funa vhulenda kha maipfi ashu."
+   ]
+  },
+  {
+   "word": "vhuthu",
+   "meaning": "maitshilele a muthu a re na maano mavhuḓi",
+   "examples": [
+    "U ṱhonifha vhaṅwe ndi vhuthu.",
+    "Muṅwe na muṅwe u tea u alusa vhuthu.",
+    "Kilasi yashu i dzhiela vhuthu nṱha."
+   ]
+  },
+  {
+   "word": "ngoho",
+   "meaning": "tshithu tshi re nga yone nḓila ya vhukuma",
+   "examples": [
+    "Muthu u tea u amba ngoho nga vhulenda.",
+    "Ri khou ṱoḓa ngoho kha muvhigo.",
+    "Bugu i sumbedza ngoho ya mafhungo."
+   ]
+  },
+  {
+   "word": "pfunzo",
+   "meaning": "nḓila ya u wana nḓivho na maitele",
+   "examples": [
+    "Muṱa u dzhiela pfunzo nṱha.",
+    "Vhabebi vha dzhiela pfunzo nṱha.",
+    "Ri guda nga mbilu kha pfunzo iyi."
+   ]
+  },
+  {
+   "word": "vhushaka",
+   "meaning": "u vhofhana ha vhathu kana zwithu",
+   "examples": [
+    "Muṱa u tea u londola vhushaka havhuḓi.",
+    "Mushumo wa tshigwada u fhaṱa vhushaka havhuḓi.",
+    "Ri takalela vhushaka vhukati ha vhagudi."
+   ]
+  },
+  {
+   "word": "nyaluwo",
+   "meaning": "u engedzea kana u bvelela ha tshithu",
+   "examples": [
+    "Ri vhona nyaluwo ya muthu nga tshifhinga.",
+    "Ri vhona nyaluwo kha mushumo wawe.",
+    "Pfunzo i thusa nyaluwo ya muhumbulo."
+   ]
+  },
+  {
+   "word": "tshanduko",
+   "meaning": "u bva kha kale u ya kha ntswa",
+   "examples": [
+    "Ri ṱoḓa tshanduko kha nḓila ya u guda.",
+    "Vhoṱhe vho ṱanganedza tshanduko ntswa.",
+    "Mafhungo aya a bveledza tshanduko yavhuḓi."
+   ]
+  },
+  {
+   "word": "mvelaphanḓa",
+   "meaning": "u bvelela ha zwithu nga u engedzea",
+   "examples": [
+    "Vhuḓidini vhu bveledza mvelaphanḓa.",
+    "Ri vhona mvelaphanḓa nga ṅwedzi muṅwe na muṅwe.",
+    "Pfunzo i tikedza mvelaphanḓa ya tshigwada."
+   ]
+  },
+  {
+   "word": "muvhigo",
+   "meaning": "mafhungo o lugiselwaho u ṋea vhaṅwe",
+   "examples": [
+    "Tshikolo tshi vhala muvhigo wa ṅwedzi.",
+    "Ri vhala muvhigo wa tshikolo.",
+    "Mudzulatshidulo o ṱalusa muvhigo mutswa."
+   ]
+  },
+  {
+   "word": "dzangalelo",
+   "meaning": "u funesa u dzhia tshipiḓa kha tshithu",
+   "examples": [
+    "U guda hu takadza nga dzangalelo.",
+    "Mufunzi o alusa dzangalelo ya u vhala.",
+    "Ri vhona dzangalelo kha mushumo uyu."
+   ]
+  },
+  {
+   "word": "tsheo",
+   "meaning": "u nanga hu fhelelaho nga murahu ha u humbula",
+   "examples": [
+    "Vhutali vhu thusa kha tsheo.",
+    "Ri fanela u humbula musi ri sa athu ita tsheo.",
+    "Tshigwada tsho swika kha tsheo nthihi."
+   ]
+  },
+  {
+   "word": "pfufhifhadzo",
+   "meaning": "maipfi maṱuku a vhekanyaho zwa ndeme",
+   "examples": [
+    "Bugu i fhedzisa nga pfufhifhadzo.",
+    "Mufunzi o humbela pfufhifhadzo ya ndima.",
+    "Ri ṅwala pfufhifhadzo musi ri tshi vhala."
+   ]
+  },
+  {
+   "word": "tshikalo",
+   "meaning": "tshiga tsha muelo kana vhuimo",
+   "examples": [
+    "Mulingo u na tshikalo tsha vhuimo.",
+    "Ri khou engedza tshikalo nga zwituku.",
+    "Mufunzi o sumbedza tshikalo tsha mulingo."
+   ]
+  },
+  {
+   "word": "milayo",
+   "meaning": "mbekanyo dza maitele a fanaho u tevhedzwa",
+   "examples": [
+    "Vhoṱhe vha tea u tevhedza milayo ya kilasi.",
+    "Ri vhala milayo nga duvha ḽa u thoma.",
+    "Mudzulatshidulo o ṱalutshedza milayo yoṱhe."
+   ]
+  },
+  {
+   "word": "ṱhonifho",
+   "meaning": "u fara muṅwe nga nḓila ya nṱha",
+   "examples": [
+    "Vhushaka havhuḓi vhu fhaṱwa nga ṱhonifho.",
+    "Vhana vha guda ṱhonifho hayani.",
+    "Ri sumbedza ṱhonifho nga maipfi avhuḓi."
+   ]
+  },
+  {
+   "word": "mbuno",
+   "meaning": "tshiitisi kana tshipiḓa tsha muhumbulo",
+   "examples": [
+    "Ri ṱoḓa mbuno khulwane ya nyambedzano.",
+    "Mufunzi o humbela mbuno mbili fhedzi.",
+    "Ri pfesesa mbuno ya muṅwali."
+   ]
+  }
+ ]
+}

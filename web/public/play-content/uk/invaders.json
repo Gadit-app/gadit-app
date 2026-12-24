@@ -1,0 +1,853 @@
+{
+ "lang": "uk",
+ "no": [
+  [
+   "м'яч",
+   "кулька:ball"
+  ],
+  [
+   "кулька",
+   "м'яч"
+  ],
+  [
+   "сорочка",
+   "рукав:sleeve"
+  ],
+  [
+   "рукав",
+   "сорочка"
+  ],
+  [
+   "лист",
+   "зошит"
+  ],
+  [
+   "зошит",
+   "лист:sheet"
+  ]
+ ],
+ "words": [
+  {
+   "w": "миша",
+   "n": "миша",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "маленький сірий гризун",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer",
+     "g": "пристрій для керування курсором",
+     "b": "a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "лисичка",
+   "n": "лисичка",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fox",
+     "g": "руда лісова тварина",
+     "b": "a small red fox in the forest"
+    },
+    {
+     "id": "mushroom",
+     "g": "жовтий лісовий гриб",
+     "b": "yellow chanterelle mushrooms on the forest ground"
+    }
+   ]
+  },
+  {
+   "w": "кіт",
+   "n": "кіт",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "домашня тварина, що нявкає",
+     "b": "a fluffy cat sitting at home"
+    }
+   ]
+  },
+  {
+   "w": "собака",
+   "n": "собака",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "вірна тварина, що гавкає",
+     "b": "a friendly dog wagging its tail"
+    }
+   ]
+  },
+  {
+   "w": "мама",
+   "n": "мама",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "жінка, що дбає про дитину",
+     "b": "a mother hugging a child"
+    }
+   ]
+  },
+  {
+   "w": "тато",
+   "n": "тато",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "чоловік, що дбає про дитину",
+     "b": "a father holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "бабуся",
+   "n": "бабуся",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "мамина або татова мама",
+     "b": "a smiling grandmother with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "язик",
+   "n": "язик",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "орган у роті",
+     "b": "a child sticking out a tongue"
+    },
+    {
+     "id": "language",
+     "g": "слова певного народу"
+    },
+    {
+     "id": "bell-clapper",
+     "g": "частина дзвона всередині",
+     "b": "the clapper inside a bell"
+    }
+   ]
+  },
+  {
+   "w": "кісточка",
+   "n": "кісточка",
+   "t": "body",
+   "s": [
+    {
+     "id": "bone",
+     "g": "тверда частинка в тілі",
+     "b": "a small bone"
+    },
+    {
+     "id": "pit",
+     "g": "тверда середина плода",
+     "b": "a cherry pit next to a cherry"
+    }
+   ]
+  },
+  {
+   "w": "око",
+   "n": "око",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "ним бачать світ",
+     "b": "a close-up of one eye"
+    }
+   ]
+  },
+  {
+   "w": "нога",
+   "n": "нога",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "нею ходять і біжать",
+     "b": "a child's leg and foot"
+    }
+   ]
+  },
+  {
+   "w": "голка",
+   "n": "голка",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sewing",
+     "g": "тонка річ для шиття",
+     "b": "a sewing needle with thread"
+    },
+    {
+     "id": "pine-needle",
+     "g": "гострий листок сосни",
+     "b": "green pine needles on a branch"
+    }
+   ]
+  },
+  {
+   "w": "рукав",
+   "n": "рукав",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sleeve",
+     "g": "частина одягу для руки",
+     "b": "a shirt sleeve"
+    },
+    {
+     "id": "river-branch",
+     "g": "відгалуження річки",
+     "b": "a river splitting into two branches"
+    }
+   ]
+  },
+  {
+   "w": "сорочка",
+   "n": "сорочка",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "одяг для верху тіла",
+     "b": "a clean shirt on a hanger"
+    }
+   ]
+  },
+  {
+   "w": "шарф",
+   "n": "шарф",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "scarf",
+     "g": "довга тепла тканина для шиї",
+     "b": "a long scarf wrapped around a neck"
+    }
+   ]
+  },
+  {
+   "w": "місяць",
+   "n": "місяць",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "нічне світило біля Землі",
+     "b": "the moon in a dark sky"
+    },
+    {
+     "id": "month",
+     "g": "тридцять днів приблизно",
+     "b": "a calendar page for one month"
+    }
+   ]
+  },
+  {
+   "w": "корінь",
+   "n": "корінь",
+   "t": "nature",
+   "s": [
+    {
+     "id": "plant",
+     "g": "частина рослини в землі",
+     "b": "plant roots under the soil"
+    },
+    {
+     "id": "word-part",
+     "g": "спільна частина споріднених слів"
+    },
+    {
+     "id": "math",
+     "g": "число з особливої дії"
+    }
+   ]
+  },
+  {
+   "w": "зірка",
+   "n": "зірка",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "далеке сонце на небі",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "дуже відома людина"
+    },
+    {
+     "id": "shape",
+     "g": "фігура з промінчиками",
+     "b": "a yellow five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "дощ",
+   "n": "дощ",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "вода, що падає з хмар",
+     "b": "rain falling from gray clouds"
+    }
+   ]
+  },
+  {
+   "w": "коса",
+   "n": "коса",
+   "t": "people",
+   "s": [
+    {
+     "id": "braid",
+     "g": "сплетене довге волосся",
+     "b": "a girl with a long braid"
+    },
+    {
+     "id": "scythe",
+     "g": "довге лезо на держаку",
+     "b": "a scythe leaning on grass"
+    }
+   ]
+  },
+  {
+   "w": "лікар",
+   "n": "лікар",
+   "t": "people",
+   "s": [
+    {
+     "id": "doctor",
+     "g": "фахівець у білому халаті",
+     "b": "a doctor in a white coat"
+    }
+   ]
+  },
+  {
+   "w": "учитель",
+   "n": "учитель",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "дорослий, що навчає в школі",
+     "b": "a teacher standing by a board"
+    }
+   ]
+  },
+  {
+   "w": "друг",
+   "n": "друг",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "людина, з якою добре разом",
+     "b": "two friends smiling together"
+    }
+   ]
+  },
+  {
+   "w": "ключ",
+   "n": "ключ",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "чим відмикають двері",
+     "b": "a metal key for a door"
+    },
+    {
+     "id": "spring",
+     "g": "джерело чистої води",
+     "b": "a clear spring in the grass"
+    },
+    {
+     "id": "music",
+     "g": "знак на початку нот",
+     "b": "a treble clef on music lines"
+    }
+   ]
+  },
+  {
+   "w": "кран",
+   "n": "кран",
+   "t": "home",
+   "s": [
+    {
+     "id": "faucet",
+     "g": "ним пускають воду",
+     "b": "a water faucet over a sink"
+    },
+    {
+     "id": "machine",
+     "g": "велика машина з гаком",
+     "b": "a tall construction crane lifting a load"
+    }
+   ]
+  },
+  {
+   "w": "вікно",
+   "n": "вікно",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "отвір у стіні зі склом",
+     "b": "a house window with curtains"
+    },
+    {
+     "id": "computer",
+     "g": "рамка на екрані",
+     "b": "a computer screen with one open window"
+    }
+   ]
+  },
+  {
+   "w": "стіл",
+   "n": "стіл",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "меблі для їжі й роботи",
+     "b": "a wooden table with books and a plate"
+    }
+   ]
+  },
+  {
+   "w": "баранка",
+   "n": "баранка",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "круглий хлібчик з діркою",
+     "b": "a ring-shaped bread bun"
+    },
+    {
+     "id": "steering-wheel",
+     "g": "круг у руках водія",
+     "b": "hands holding a steering wheel"
+    }
+   ]
+  },
+  {
+   "w": "хліб",
+   "n": "хліб",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "м'яка їжа з борошна",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "яблуко",
+   "n": "яблуко",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "круглий солодкий плід",
+     "b": "a red apple with a leaf"
+    }
+   ]
+  },
+  {
+   "w": "суп",
+   "n": "суп",
+   "t": "food",
+   "s": [
+    {
+     "id": "soup",
+     "g": "гаряча страва з ложки",
+     "b": "a bowl of soup with a spoon"
+    }
+   ]
+  },
+  {
+   "w": "зарядка",
+   "n": "зарядка",
+   "t": "actions",
+   "s": [
+    {
+     "id": "exercise",
+     "g": "ранкові рухи для тіла",
+     "b": "a child doing morning exercises"
+    },
+    {
+     "id": "charging",
+     "g": "поповнення сили батареї",
+     "b": "a phone connected to a charger"
+    }
+   ]
+  },
+  {
+   "w": "бігти",
+   "n": "бігти",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "швидко рухатися ногами",
+     "b": "a child running on a path"
+    }
+   ]
+  },
+  {
+   "w": "стрибати",
+   "n": "стрибати",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "різко відриватися від землі",
+     "b": "a child jumping up"
+    }
+   ]
+  },
+  {
+   "w": "читати",
+   "n": "читати",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "дивитися слова й розуміти",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "автобус",
+   "n": "автобус",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "велика машина для пасажирів",
+     "b": "a yellow bus on a street"
+    }
+   ]
+  },
+  {
+   "w": "потяг",
+   "n": "потяг",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "вагони, з'єднані разом",
+     "b": "a long train on rails"
+    }
+   ]
+  },
+  {
+   "w": "велосипед",
+   "n": "велосипед",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "двоколісний транспорт з педалями",
+     "b": "a bicycle with two wheels"
+    }
+   ]
+  },
+  {
+   "w": "лист",
+   "n": "лист",
+   "t": "school",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "зелена частина на гілці",
+     "b": "a green leaf on a branch"
+    },
+    {
+     "id": "sheet",
+     "g": "окремий шматок паперу",
+     "b": "one blank sheet of paper"
+    },
+    {
+     "id": "letter",
+     "g": "паперове повідомлення в конверті",
+     "b": "a letter in an envelope"
+    }
+   ]
+  },
+  {
+   "w": "ручка",
+   "n": "ручка",
+   "t": "school",
+   "s": [
+    {
+     "id": "pen",
+     "g": "чим пишуть у зошиті",
+     "b": "a blue pen on a desk"
+    },
+    {
+     "id": "handle",
+     "g": "за неї беруть двері",
+     "b": "a hand holding a door handle"
+    },
+    {
+     "id": "little-hand",
+     "g": "маленька дитяча рука",
+     "b": "a small child's hand"
+    }
+   ]
+  },
+  {
+   "w": "клас",
+   "n": "клас",
+   "t": "school",
+   "s": [
+    {
+     "id": "group",
+     "g": "діти, що вчаться разом",
+     "b": "schoolchildren standing together"
+    },
+    {
+     "id": "room",
+     "g": "шкільна кімната з партами",
+     "b": "a classroom with desks and a board"
+    }
+   ]
+  },
+  {
+   "w": "зошит",
+   "n": "зошит",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "книжечка для письма",
+     "b": "an open notebook with lines"
+    }
+   ]
+  },
+  {
+   "w": "радість",
+   "n": "радість",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "приємне світле відчуття"
+    }
+   ]
+  },
+  {
+   "w": "страх",
+   "n": "страх",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "коли дуже лячно"
+    }
+   ]
+  },
+  {
+   "w": "сум",
+   "n": "сум",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sadness",
+     "g": "тихе невеселе відчуття"
+    }
+   ]
+  },
+  {
+   "w": "великий",
+   "n": "великий",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "займає багато місця",
+     "b": "a big box beside a small box"
+    }
+   ]
+  },
+  {
+   "w": "малий",
+   "n": "малий",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "займає мало місця",
+     "b": "a small box beside a big box"
+    }
+   ]
+  },
+  {
+   "w": "довгий",
+   "n": "довгий",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "від одного краю далеко",
+     "b": "a long rope stretched out"
+    }
+   ]
+  },
+  {
+   "w": "замок",
+   "n": "замок",
+   "t": "places",
+   "s": [
+    {
+     "id": "castle",
+     "g": "кам'яний дім для короля",
+     "b": "a fairy-tale castle with towers"
+    },
+    {
+     "id": "lock",
+     "g": "річ на дверях для ключа",
+     "b": "a door lock close up"
+    }
+   ]
+  },
+  {
+   "w": "поле",
+   "n": "поле",
+   "t": "places",
+   "s": [
+    {
+     "id": "land",
+     "g": "великий рівний простір",
+     "b": "a wide open field"
+    },
+    {
+     "id": "margin",
+     "g": "вільна смуга біля краю сторінки",
+     "b": "a notebook page with a wide margin"
+    },
+    {
+     "id": "sports",
+     "g": "місце для гри команди",
+     "b": "a football field with lines"
+    }
+   ]
+  },
+  {
+   "w": "карта",
+   "n": "карта",
+   "t": "places",
+   "s": [
+    {
+     "id": "map",
+     "g": "малюнок місцевості зверху",
+     "b": "a colorful map with roads and rivers"
+    },
+    {
+     "id": "card",
+     "g": "невеликий прямокутник для гри",
+     "b": "a playing card with symbols"
+    }
+   ]
+  },
+  {
+   "w": "адреса",
+   "n": "адреса",
+   "t": "places",
+   "s": [
+    {
+     "id": "home",
+     "g": "де хтось живе"
+    },
+    {
+     "id": "web",
+     "g": "місце сторінки в інтернеті"
+    }
+   ]
+  },
+  {
+   "w": "команда",
+   "n": "команда",
+   "t": "play",
+   "s": [
+    {
+     "id": "team",
+     "g": "гурт гравців разом",
+     "b": "a team of children in matching shirts"
+    },
+    {
+     "id": "command",
+     "g": "слово для початку дії"
+    }
+   ]
+  },
+  {
+   "w": "кулька",
+   "n": "кулька",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "маленький круглий предмет",
+     "b": "a small round ball"
+    },
+    {
+     "id": "balloon",
+     "g": "надута прикраса на нитці",
+     "b": "a colorful balloon on a string"
+    }
+   ]
+  },
+  {
+   "w": "стрілка",
+   "n": "стрілка",
+   "t": "play",
+   "s": [
+    {
+     "id": "arrow",
+     "g": "знак, що показує напрям",
+     "b": "a bold arrow pointing right"
+    },
+    {
+     "id": "clock-hand",
+     "g": "тонка паличка на годиннику",
+     "b": "clock hands on a round clock"
+    }
+   ]
+  },
+  {
+   "w": "м'яч",
+   "n": "м'яч",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "велика куля для гри",
+     "b": "a striped ball on the ground"
+    }
+   ]
+  }
+ ]
+}

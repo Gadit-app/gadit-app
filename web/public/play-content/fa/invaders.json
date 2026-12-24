@@ -1,0 +1,939 @@
+{
+ "lang": "fa",
+ "no": [
+  [
+   "زمین",
+   "کف:floor"
+  ],
+  [
+   "کف",
+   "زمین:ground"
+  ],
+  [
+   "زمین",
+   "پارک"
+  ],
+  [
+   "پارک",
+   "زمین:field"
+  ],
+  [
+   "ماه",
+   "ستاره:sky-star"
+  ],
+  [
+   "ستاره",
+   "ماه:moon"
+  ],
+  [
+   "گل",
+   "برگ:leaf"
+  ],
+  [
+   "برگ",
+   "گل:flower"
+  ],
+  [
+   "زنگ",
+   "ساعت:clock"
+  ],
+  [
+   "زنگ",
+   "ساعت:hour"
+  ],
+  [
+   "ساعت",
+   "زنگ:class-period"
+  ],
+  [
+   "زبان",
+   "خط:handwriting"
+  ],
+  [
+   "خط",
+   "زبان:language"
+  ],
+  [
+   "کتاب",
+   "برگ:paper-sheet"
+  ],
+  [
+   "برگ",
+   "کتاب"
+  ],
+  [
+   "گل",
+   "توپ"
+  ],
+  [
+   "توپ",
+   "گل:soccer-goal"
+  ],
+  [
+   "ماشین",
+   "اتوبوس"
+  ],
+  [
+   "اتوبوس",
+   "ماشین"
+  ],
+  [
+   "ماشین",
+   "دوچرخه"
+  ],
+  [
+   "دوچرخه",
+   "ماشین"
+  ],
+  [
+   "شیر",
+   "گربه"
+  ],
+  [
+   "گربه",
+   "شیر:animal"
+  ],
+  [
+   "چراغ",
+   "رنگ:color"
+  ],
+  [
+   "رنگ",
+   "چراغ:traffic-light"
+  ],
+  [
+   "خوشحال",
+   "آرام"
+  ],
+  [
+   "آرام",
+   "خوشحال"
+  ]
+ ],
+ "words": [
+  {
+   "w": "شیر",
+   "n": "شیر",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "جانور بزرگِ یال دار",
+     "b": "a golden lion with a big mane"
+    },
+    {
+     "id": "milk",
+     "g": "نوشیدنی سفید و مقوی",
+     "b": "a glass of white milk"
+    },
+    {
+     "id": "tap",
+     "g": "وسیلهٔ باز و بست آب",
+     "b": "a silver water tap over a sink"
+    }
+   ]
+  },
+  {
+   "w": "موش",
+   "n": "موش",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "جانور کوچکِ دُم دار",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "وسیلهٔ کوچک کنار رایانه",
+     "b": "a hand using a computer mouse"
+    }
+   ]
+  },
+  {
+   "w": "پروانه",
+   "n": "پروانه",
+   "t": "animals",
+   "s": [
+    {
+     "id": "butterfly",
+     "g": "حشرهٔ رنگارنگِ بال دار",
+     "b": "a colorful butterfly flying near a flower"
+    },
+    {
+     "id": "permit",
+     "g": "برگهٔ اجازهٔ یک کار",
+     "b": "a paper permit card with a stamp"
+    }
+   ]
+  },
+  {
+   "w": "گربه",
+   "n": "گربه",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "جانور نرم و سبیل دار",
+     "b": "a fluffy cat sitting and looking up"
+    }
+   ]
+  },
+  {
+   "w": "مادر",
+   "n": "مادر",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "مامانِ یک بچه",
+     "b": "a mother hugging her child"
+    }
+   ]
+  },
+  {
+   "w": "پدر",
+   "n": "پدر",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "بابای یک بچه",
+     "b": "a father holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "خواهر",
+   "n": "خواهر",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "دخترِ همان خانواده",
+     "b": "two sisters smiling together"
+    }
+   ]
+  },
+  {
+   "w": "سر",
+   "n": "سر",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "بخش بالای بدن",
+     "b": "a child's head with hair and eyes"
+    },
+    {
+     "id": "top",
+     "g": "بالاترین جای چیزی",
+     "b": "the top of a tall mountain"
+    },
+    {
+     "id": "front",
+     "g": "اولِ راه یا صف",
+     "b": "the front child in a line"
+    }
+   ]
+  },
+  {
+   "w": "زبان",
+   "n": "زبان",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "عضو نرم داخل دهان",
+     "b": "a child sticking out the tongue a little"
+    },
+    {
+     "id": "language",
+     "g": "شیوهٔ حرف زدن مردم"
+    }
+   ]
+  },
+  {
+   "w": "گوش",
+   "n": "گوش",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "عضو شنیدن دو طرف سر",
+     "b": "a close view of a human ear"
+    },
+    {
+     "id": "handle",
+     "g": "دستهٔ فنجان یا قابلمه",
+     "b": "a cup with one curved handle"
+    }
+   ]
+  },
+  {
+   "w": "شانه",
+   "n": "شانه",
+   "t": "body",
+   "s": [
+    {
+     "id": "comb",
+     "g": "وسیلهٔ مرتب کردن مو",
+     "b": "a comb beside a child's hair"
+    },
+    {
+     "id": "shoulder",
+     "g": "جای بالای بازو",
+     "b": "a child pointing to one shoulder"
+    },
+    {
+     "id": "egg-tray",
+     "g": "جا برای چند تخم مرغ",
+     "b": "an egg tray holding several eggs"
+    }
+   ]
+  },
+  {
+   "w": "کف",
+   "n": "کف",
+   "t": "body",
+   "s": [
+    {
+     "id": "floor",
+     "g": "سطح پایین اتاق",
+     "b": "the floor of a simple room"
+    },
+    {
+     "id": "palm-sole",
+     "g": "بخش زیرِ دست یا پا",
+     "b": "an open hand showing the palm"
+    },
+    {
+     "id": "foam",
+     "g": "حبابِ ریز روی آب",
+     "b": "white foam on soapy water"
+    }
+   ]
+  },
+  {
+   "w": "لب",
+   "n": "لب",
+   "t": "body",
+   "s": [
+    {
+     "id": "lip",
+     "g": "کنارهٔ نرم دهان",
+     "b": "a close view of smiling lips"
+    },
+    {
+     "id": "edge",
+     "g": "کنارهٔ لیوان یا چاه",
+     "b": "the rim of a drinking glass"
+    }
+   ]
+  },
+  {
+   "w": "کفش",
+   "n": "کفش",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "پوشیدنیِ پا برای بیرون",
+     "b": "a pair of children's shoes"
+    }
+   ]
+  },
+  {
+   "w": "پیراهن",
+   "n": "پیراهن",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "لباسِ تن با آستین",
+     "b": "a clean shirt hanging on a hook"
+    }
+   ]
+  },
+  {
+   "w": "جوراب",
+   "n": "جوراب",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sock",
+     "g": "پوشیدنیِ نرمِ پا",
+     "b": "a pair of colorful socks"
+    }
+   ]
+  },
+  {
+   "w": "برگ",
+   "n": "برگ",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "قسمت سبزِ درخت",
+     "b": "a green leaf on a branch"
+    },
+    {
+     "id": "paper-sheet",
+     "g": "ورق نازکِ کاغذ",
+     "b": "one white sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "ماه",
+   "n": "ماه",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "گردِ روشنِ شب",
+     "b": "a bright moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "یکی از بخش های سال"
+    }
+   ]
+  },
+  {
+   "w": "زمین",
+   "n": "زمین",
+   "t": "nature",
+   "s": [
+    {
+     "id": "ground",
+     "g": "جای سفت زیر پا",
+     "b": "brown ground under a child's feet"
+    },
+    {
+     "id": "planet",
+     "g": "سیارهٔ ما در فضا",
+     "b": "planet Earth seen from space"
+    },
+    {
+     "id": "field",
+     "g": "جای صاف برای فوتبال",
+     "b": "a green soccer field"
+    }
+   ]
+  },
+  {
+   "w": "گل",
+   "n": "گل",
+   "t": "play",
+   "s": [
+    {
+     "id": "flower",
+     "g": "بخش رنگیِ گیاه",
+     "b": "a red flower with green leaves"
+    },
+    {
+     "id": "soccer-goal",
+     "g": "امتیاز در فوتبال",
+     "b": "a soccer ball going into a goal"
+    },
+    {
+     "id": "mud",
+     "g": "خاکِ خیس و نرم",
+     "b": "brown mud after rain"
+    }
+   ]
+  },
+  {
+   "w": "ستاره",
+   "n": "ستاره",
+   "t": "people",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "نور دور در آسمان",
+     "b": "a shining star in the dark sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "آدم خیلی معروف"
+    },
+    {
+     "id": "star-shape",
+     "g": "شکل پنج نوک",
+     "b": "a yellow five pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "معلم",
+   "n": "معلم",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "کسی که درس یاد می دهد",
+     "b": "a teacher standing by a board"
+    }
+   ]
+  },
+  {
+   "w": "دوست",
+   "n": "دوست",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "کسی که با او بازی می کنی",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "راننده",
+   "n": "راننده",
+   "t": "people",
+   "s": [
+    {
+     "id": "driver",
+     "g": "کسی پشت فرمان خودرو",
+     "b": "a driver sitting behind a steering wheel"
+    }
+   ]
+  },
+  {
+   "w": "چراغ",
+   "n": "چراغ",
+   "t": "home",
+   "s": [
+    {
+     "id": "lamp",
+     "g": "وسیلهٔ روشن کردن جا",
+     "b": "a glowing lamp on a table"
+    },
+    {
+     "id": "traffic-light",
+     "g": "علامت رنگی کنار خیابان",
+     "b": "a traffic light with red yellow and green"
+    }
+   ]
+  },
+  {
+   "w": "پیچ",
+   "n": "پیچ",
+   "t": "home",
+   "s": [
+    {
+     "id": "screw",
+     "g": "فلز کوچکی برای بستن",
+     "b": "a small metal screw"
+    },
+    {
+     "id": "bend",
+     "g": "خمِ تندِ راه",
+     "b": "a road turning sharply around a corner"
+    }
+   ]
+  },
+  {
+   "w": "میز",
+   "n": "میز",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "وسیله ای با روی صاف",
+     "b": "a wooden table with four legs"
+    }
+   ]
+  },
+  {
+   "w": "پنجره",
+   "n": "پنجره",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "جای شیشه ای روی دیوار",
+     "b": "a window with sunlight coming through"
+    }
+   ]
+  },
+  {
+   "w": "شیرینی",
+   "n": "شیرینی",
+   "t": "food",
+   "s": [
+    {
+     "id": "sweetness",
+     "g": "مزهٔ مثل قند"
+    },
+    {
+     "id": "pastry",
+     "g": "خوراکیِ قنادی برای مهمانی",
+     "b": "a plate of small pastries"
+    }
+   ]
+  },
+  {
+   "w": "سیر",
+   "n": "سیر",
+   "t": "food",
+   "s": [
+    {
+     "id": "garlic",
+     "g": "سبزیِ تندِ سفید",
+     "b": "a white bulb of garlic"
+    },
+    {
+     "id": "full",
+     "g": "دیگر جا برای خوردن نیست"
+    }
+   ]
+  },
+  {
+   "w": "تخم",
+   "n": "تخم",
+   "t": "food",
+   "s": [
+    {
+     "id": "egg",
+     "g": "چیزی که جوجه از آن درمی آید",
+     "b": "a white egg in a nest"
+    },
+    {
+     "id": "seed",
+     "g": "دانه ای برای روییدن گیاه",
+     "b": "small seeds in a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "نان",
+   "n": "نان",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "خوراکیِ آردی برای غذا",
+     "b": "a piece of fresh bread"
+    }
+   ]
+  },
+  {
+   "w": "دویدن",
+   "n": "دویدن",
+   "t": "actions",
+   "s": [
+    {
+     "id": "running",
+     "g": "تند رفتن با پاها",
+     "b": "a child running fast"
+    }
+   ]
+  },
+  {
+   "w": "پریدن",
+   "n": "پریدن",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jumping",
+     "g": "جدا شدن از زمین",
+     "b": "a child jumping in the air"
+    }
+   ]
+  },
+  {
+   "w": "خندیدن",
+   "n": "خندیدن",
+   "t": "actions",
+   "s": [
+    {
+     "id": "laughing",
+     "g": "درآوردن صدای شادی",
+     "b": "a child laughing with a wide smile"
+    }
+   ]
+  },
+  {
+   "w": "نشستن",
+   "n": "نشستن",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sitting",
+     "g": "قرار گرفتن روی صندلی",
+     "b": "a child sitting on a chair"
+    }
+   ]
+  },
+  {
+   "w": "راه",
+   "n": "راه",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road",
+     "g": "جایی برای رفتن",
+     "b": "a long road through a town"
+    },
+    {
+     "id": "method",
+     "g": "روشِ انجامِ کار"
+    }
+   ]
+  },
+  {
+   "w": "ماشین",
+   "n": "ماشین",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "وسیلهٔ چهارچرخِ خیابان",
+     "b": "a small family car on a road"
+    }
+   ]
+  },
+  {
+   "w": "اتوبوس",
+   "n": "اتوبوس",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "وسیلهٔ بزرگ برای مسافرها",
+     "b": "a yellow bus with many windows"
+    }
+   ]
+  },
+  {
+   "w": "دوچرخه",
+   "n": "دوچرخه",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "وسیلهٔ رکابیِ بی موتور",
+     "b": "a child's bicycle with two pedals"
+    }
+   ]
+  },
+  {
+   "w": "زنگ",
+   "n": "زنگ",
+   "t": "school",
+   "s": [
+    {
+     "id": "bell",
+     "g": "صدای بلندِ مدرسه",
+     "b": "a school bell ringing"
+    },
+    {
+     "id": "class-period",
+     "g": "فاصلهٔ میان دو درس"
+    },
+    {
+     "id": "rust",
+     "g": "لایهٔ قهوه ای روی آهن",
+     "b": "brown rust on an old metal gate"
+    }
+   ]
+  },
+  {
+   "w": "خط",
+   "n": "خط",
+   "t": "school",
+   "s": [
+    {
+     "id": "line",
+     "g": "رد باریک روی کاغذ",
+     "b": "a straight line drawn on paper"
+    },
+    {
+     "id": "handwriting",
+     "g": "مدلِ نوشتنِ حروف",
+     "b": "a page with neat handwriting"
+    }
+   ]
+  },
+  {
+   "w": "رنگ",
+   "n": "رنگ",
+   "t": "school",
+   "s": [
+    {
+     "id": "color",
+     "g": "چیزی مثل قرمز و سبز",
+     "b": "several colored circles on a page"
+    },
+    {
+     "id": "paint",
+     "g": "مایعی برای مالیدن روی دیوار",
+     "b": "a paint brush and a pot of paint"
+    }
+   ]
+  },
+  {
+   "w": "ساعت",
+   "n": "ساعت",
+   "t": "school",
+   "s": [
+    {
+     "id": "clock",
+     "g": "وسیلهٔ نشان دادن زمان",
+     "b": "a round wall clock"
+    },
+    {
+     "id": "hour",
+     "g": "بخش شصت دقیقه ای زمان"
+    }
+   ]
+  },
+  {
+   "w": "کتاب",
+   "n": "کتاب",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "چند برگِ بسته برای خواندن",
+     "b": "an open book with pictures"
+    }
+   ]
+  },
+  {
+   "w": "خوشحال",
+   "n": "خوشحال",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "دلِ روشن و شاد",
+     "b": "a happy child smiling brightly"
+    }
+   ]
+  },
+  {
+   "w": "ناراحت",
+   "n": "ناراحت",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "دلِ گرفته و بی حال",
+     "b": "a sad child looking down"
+    }
+   ]
+  },
+  {
+   "w": "آرام",
+   "n": "آرام",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "calm",
+     "g": "بی هیاهو و آسوده",
+     "b": "a calm child sitting quietly"
+    }
+   ]
+  },
+  {
+   "w": "بزرگ",
+   "n": "بزرگ",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "دارای اندازهٔ خیلی زیاد",
+     "b": "a very big box"
+    }
+   ]
+  },
+  {
+   "w": "کوچک",
+   "n": "کوچک",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "دارای اندازهٔ کم",
+     "b": "a tiny ladybug on a leaf"
+    }
+   ]
+  },
+  {
+   "w": "بلند",
+   "n": "بلند",
+   "t": "size",
+   "s": [
+    {
+     "id": "tall-long",
+     "g": "دارای قد یا درازای زیاد",
+     "b": "a tall tree beside a child"
+    }
+   ]
+  },
+  {
+   "w": "پارک",
+   "n": "پارک",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "جای سبزِ بازی و گردش",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "مدرسه",
+   "n": "مدرسه",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "جایی برای درس خواندن",
+     "b": "a school building with children outside"
+    }
+   ]
+  },
+  {
+   "w": "خانه",
+   "n": "خانه",
+   "t": "places",
+   "s": [
+    {
+     "id": "home",
+     "g": "جای زندگیِ خانواده",
+     "b": "a small house with a door and windows"
+    }
+   ]
+  },
+  {
+   "w": "توپ",
+   "n": "توپ",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "چیز گرد برای بازی",
+     "b": "a colorful ball on the ground"
+    }
+   ]
+  },
+  {
+   "w": "عروسک",
+   "n": "عروسک",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "اسباب بازیِ شبیه آدم",
+     "b": "a doll with a dress and yarn hair"
+    }
+   ]
+  }
+ ]
+}

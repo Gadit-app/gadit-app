@@ -1,0 +1,968 @@
+{
+ "lang": "sw",
+ "no": [
+  [
+   "panda",
+   "paa:climb-on"
+  ],
+  [
+   "paa",
+   "panda:climb"
+  ],
+  [
+   "shuka",
+   "kitanda"
+  ],
+  [
+   "kitanda",
+   "shuka:bedsheet"
+  ],
+  [
+   "mto",
+   "kitanda"
+  ],
+  [
+   "kitanda",
+   "mto:pillow"
+  ],
+  [
+   "darasa",
+   "shule"
+  ],
+  [
+   "shule",
+   "darasa:classroom"
+  ],
+  [
+   "mwezi",
+   "nyota:sky-star"
+  ],
+  [
+   "nyota",
+   "mwezi:moon"
+  ],
+  [
+   "jua",
+   "mwezi:moon"
+  ],
+  [
+   "mwezi",
+   "jua:sun"
+  ],
+  [
+   "jua",
+   "nyota:sky-star"
+  ],
+  [
+   "nyota",
+   "jua:sun"
+  ],
+  [
+   "kanga",
+   "shati"
+  ],
+  [
+   "shati",
+   "kanga:cloth"
+  ],
+  [
+   "kanga",
+   "shuka:bedsheet"
+  ],
+  [
+   "meza",
+   "kitanda"
+  ],
+  [
+   "kitanda",
+   "meza:table"
+  ],
+  [
+   "saa",
+   "mwezi:month"
+  ],
+  [
+   "mwezi",
+   "saa:hour"
+  ],
+  [
+   "ndege",
+   "basi"
+  ],
+  [
+   "basi",
+   "ndege:airplane"
+  ],
+  [
+   "ndege",
+   "mashua"
+  ],
+  [
+   "mashua",
+   "ndege:airplane"
+  ],
+  [
+   "daftari",
+   "jani:page"
+  ],
+  [
+   "mguu",
+   "kiatu"
+  ],
+  [
+   "kiatu",
+   "mguu:leg"
+  ],
+  [
+   "kiatu",
+   "pua:tip"
+  ],
+  [
+   "pamba",
+   "rangi:paint"
+  ],
+  [
+   "rangi",
+   "pamba:decorate"
+  ],
+  [
+   "mashua",
+   "mto:river"
+  ],
+  [
+   "mto",
+   "mashua"
+  ]
+ ],
+ "words": [
+  {
+   "w": "panda",
+   "n": "panda",
+   "t": "actions",
+   "s": [
+    {
+     "id": "climb",
+     "g": "enda juu ya kitu",
+     "b": "a child climbing up a tree"
+    },
+    {
+     "id": "plant",
+     "g": "weka mbegu au mche",
+     "b": "small hands planting a seedling"
+    }
+   ]
+  },
+  {
+   "w": "shuka",
+   "n": "shuka",
+   "t": "home",
+   "s": [
+    {
+     "id": "descend",
+     "g": "toka juu uje chini",
+     "b": "a child coming down stairs"
+    },
+    {
+     "id": "bedsheet",
+     "g": "kitambaa cha kitandani",
+     "b": "a folded bedsheet on a bed"
+    }
+   ]
+  },
+  {
+   "w": "kaa",
+   "n": "kaa",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sit",
+     "g": "tulia juu ya kiti",
+     "b": "a child sitting on a chair"
+    },
+    {
+     "id": "live",
+     "g": "ishi mahali fulani",
+     "b": "a family living in a small house"
+    },
+    {
+     "id": "crab",
+     "g": "mdudu wa pwani mwenye koleo",
+     "b": "a red crab on sand"
+    }
+   ]
+  },
+  {
+   "w": "ua",
+   "n": "ua",
+   "t": "nature",
+   "s": [
+    {
+     "id": "flower",
+     "g": "kitu cha mmea chenye rangi",
+     "b": "a bright flower on a stem"
+    },
+    {
+     "id": "fence",
+     "g": "uzio wa kuzunguka eneo",
+     "b": "a simple wooden fence around a yard"
+    },
+    {
+     "id": "yard",
+     "g": "eneo la nje la nyumba",
+     "b": "a house yard with a tree"
+    }
+   ]
+  },
+  {
+   "w": "jani",
+   "n": "jani",
+   "t": "nature",
+   "s": [
+    {
+     "id": "page",
+     "g": "ukurasa mmoja wa daftari",
+     "b": "one notebook page with lines"
+    }
+   ]
+  },
+  {
+   "w": "meza",
+   "n": "meza",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "samani ya kuwekea vitu",
+     "b": "a small wooden table"
+    },
+    {
+     "id": "swallow",
+     "g": "pitisha chakula kooni",
+     "b": "a child swallowing food"
+    }
+   ]
+  },
+  {
+   "w": "kata",
+   "n": "kata",
+   "t": "actions",
+   "s": [
+    {
+     "id": "cut",
+     "g": "tenganisha kwa makasi",
+     "b": "scissors cutting paper"
+    },
+    {
+     "id": "cross",
+     "g": "pita hadi upande mwingine",
+     "b": "a child crossing a small bridge"
+    },
+    {
+     "id": "refuse",
+     "g": "sema hutaki kufanya",
+     "b": "a child shaking head no"
+    }
+   ]
+  },
+  {
+   "w": "kanga",
+   "n": "kanga",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "cloth",
+     "g": "nguo ya kujifunga kiunoni",
+     "b": "a colorful kanga cloth"
+    },
+    {
+     "id": "bird",
+     "g": "ndege wa doa doa",
+     "b": "a guinea fowl with spotted feathers"
+    }
+   ]
+  },
+  {
+   "w": "nyota",
+   "n": "nyota",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "taa ndogo angani usiku",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "famous-person",
+     "g": "mtu maarufu sana"
+    },
+    {
+     "id": "star-shape",
+     "g": "alama ya pembe tano",
+     "b": "a yellow five pointed star"
+    }
+   ]
+  },
+  {
+   "w": "jicho",
+   "n": "jicho",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "kiungo cha kuona",
+     "b": "a child's eye"
+    },
+    {
+     "id": "needle-hole",
+     "g": "tundu la sindano",
+     "b": "the small hole of a sewing needle"
+    }
+   ]
+  },
+  {
+   "w": "mguu",
+   "n": "mguu",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "kiungo cha kutembelea",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "sehemu inayoshikilia kiti",
+     "b": "the leg of a chair"
+    },
+    {
+     "id": "mountain-foot",
+     "g": "chini ya mlima",
+     "b": "the base of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "darasa",
+   "n": "darasa",
+   "t": "school",
+   "s": [
+    {
+     "id": "classroom",
+     "g": "chumba cha kusomea",
+     "b": "a classroom with desks"
+    },
+    {
+     "id": "class-group",
+     "g": "wanafunzi wa kundi moja",
+     "b": "a group of pupils together"
+    },
+    {
+     "id": "lesson-period",
+     "g": "kipindi kimoja cha somo",
+     "b": "a teacher teaching one lesson"
+    }
+   ]
+  },
+  {
+   "w": "saa",
+   "n": "saa",
+   "t": "school",
+   "s": [
+    {
+     "id": "clock",
+     "g": "kifaa cha kuonyesha muda",
+     "b": "a round wall clock"
+    },
+    {
+     "id": "hour",
+     "g": "dakika sitini mfululizo",
+     "b": "a clock showing one full hour"
+    }
+   ]
+  },
+  {
+   "w": "mwezi",
+   "n": "mwezi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "duara kubwa angani usiku",
+     "b": "a full moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "siku karibu thelathini",
+     "b": "one page of a calendar month"
+    }
+   ]
+  },
+  {
+   "w": "simu",
+   "n": "simu",
+   "t": "home",
+   "s": [
+    {
+     "id": "phone-device",
+     "g": "kifaa cha kuwasiliana mbali",
+     "b": "a mobile phone"
+    },
+    {
+     "id": "call",
+     "g": "mwito wa kuongea mbali",
+     "b": "a phone ringing with a call"
+    }
+   ]
+  },
+  {
+   "w": "panya",
+   "n": "panya",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "mnyama mdogo mwenye mkia mrefu",
+     "b": "a small gray mouse"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "kifaa cha kusogeza kishale",
+     "b": "a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "mpira",
+   "n": "mpira",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "kitu cha duara cha kuchezea",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "rubber",
+     "g": "kitu laini cha kunyooshwa",
+     "b": "a stretchy rubber band"
+    }
+   ]
+  },
+  {
+   "w": "ndege",
+   "n": "ndege",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "kiumbe mwenye manyoya na mabawa",
+     "b": "a small bird on a branch"
+    },
+    {
+     "id": "airplane",
+     "g": "chombo cha kuruka angani",
+     "b": "an airplane flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "pua",
+   "n": "pua",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "sehemu ya kunusa usoni",
+     "b": "a child's nose"
+    },
+    {
+     "id": "tip",
+     "g": "sehemu ya mbele ya kiatu",
+     "b": "the front tip of a shoe"
+    }
+   ]
+  },
+  {
+   "w": "ulimi",
+   "n": "ulimi",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "kiungo cha kuonja mdomoni",
+     "b": "a tongue inside an open mouth"
+    },
+    {
+     "id": "language",
+     "g": "njia ya watu kuzungumza"
+    }
+   ]
+  },
+  {
+   "w": "kioo",
+   "n": "kioo",
+   "t": "home",
+   "s": [
+    {
+     "id": "mirror",
+     "g": "kitu cha kujionea uso",
+     "b": "a wall mirror"
+    },
+    {
+     "id": "window-glass",
+     "g": "sehemu wazi ya dirisha",
+     "b": "a clear glass window pane"
+    }
+   ]
+  },
+  {
+   "w": "jua",
+   "n": "jua",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "mwanga wa mchana angani",
+     "b": "the sun in a blue sky"
+    },
+    {
+     "id": "know",
+     "g": "kuwa na habari ya jambo"
+    }
+   ]
+  },
+  {
+   "w": "pamba",
+   "n": "pamba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "cotton",
+     "g": "manyoya meupe ya mmea",
+     "b": "white cotton on a plant"
+    },
+    {
+     "id": "decorate",
+     "g": "weka vitu vya kupendeza",
+     "b": "a child decorating a room"
+    }
+   ]
+  },
+  {
+   "w": "rangi",
+   "n": "rangi",
+   "t": "school",
+   "s": [
+    {
+     "id": "color",
+     "g": "kama nyekundu au bluu",
+     "b": "patches of red blue and yellow colors"
+    },
+    {
+     "id": "paint",
+     "g": "kimiminika cha kupaka ukuta",
+     "b": "a bucket of paint and a brush"
+    }
+   ]
+  },
+  {
+   "w": "paa",
+   "n": "paa",
+   "t": "animals",
+   "s": [
+    {
+     "id": "roof",
+     "g": "sehemu ya juu ya nyumba",
+     "b": "the roof of a house"
+    },
+    {
+     "id": "antelope",
+     "g": "mnyama mwepesi wa porini",
+     "b": "a brown antelope running"
+    },
+    {
+     "id": "climb-on",
+     "g": "ingia juu ya kitu",
+     "b": "a child climbing onto a stool"
+    }
+   ]
+  },
+  {
+   "w": "mto",
+   "n": "mto",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "maji mengi yanayotembea",
+     "b": "a flowing river"
+    },
+    {
+     "id": "pillow",
+     "g": "kitu laini cha kulalia kichwa",
+     "b": "a soft pillow"
+    }
+   ]
+  },
+  {
+   "w": "babu",
+   "n": "babu",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandfather",
+     "g": "baba wa mama au baba",
+     "b": "a smiling grandfather"
+    }
+   ]
+  },
+  {
+   "w": "mjomba",
+   "n": "mjomba",
+   "t": "family",
+   "s": [
+    {
+     "id": "uncle",
+     "g": "kaka wa mama yako",
+     "b": "an uncle waving"
+    }
+   ]
+  },
+  {
+   "w": "shangazi",
+   "n": "shangazi",
+   "t": "family",
+   "s": [
+    {
+     "id": "aunt",
+     "g": "dada wa baba yako",
+     "b": "an aunt smiling"
+    }
+   ]
+  },
+  {
+   "w": "kiatu",
+   "n": "kiatu",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "kitu cha kuvaa mguuni",
+     "b": "a single shoe"
+    }
+   ]
+  },
+  {
+   "w": "kofia",
+   "n": "kofia",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "nguo ya kufunika kichwa",
+     "b": "a red hat"
+    }
+   ]
+  },
+  {
+   "w": "shati",
+   "n": "shati",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "nguo ya juu yenye mikono",
+     "b": "a child's shirt"
+    }
+   ]
+  },
+  {
+   "w": "mtoto",
+   "n": "mtoto",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "mtu mwenye miaka michache",
+     "b": "a happy young child"
+    }
+   ]
+  },
+  {
+   "w": "mwalimu",
+   "n": "mwalimu",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "mtu anayefundisha shuleni",
+     "b": "a teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "rafiki",
+   "n": "rafiki",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "mtu wa kucheza naye",
+     "b": "two children playing together"
+    }
+   ]
+  },
+  {
+   "w": "kitanda",
+   "n": "kitanda",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "samani ya kulalia usiku",
+     "b": "a small bed"
+    }
+   ]
+  },
+  {
+   "w": "mlango",
+   "n": "mlango",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "sehemu ya kuingia ndani",
+     "b": "an open door"
+    }
+   ]
+  },
+  {
+   "w": "wali",
+   "n": "wali",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "mchele uliopikwa tayari",
+     "b": "a bowl of cooked rice"
+    }
+   ]
+  },
+  {
+   "w": "maziwa",
+   "n": "maziwa",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "kinywaji cheupe cha ngombe",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "embe",
+   "n": "embe",
+   "t": "food",
+   "s": [
+    {
+     "id": "mango",
+     "g": "tunda lenye kokwa kubwa",
+     "b": "a ripe mango"
+    }
+   ]
+  },
+  {
+   "w": "basi",
+   "n": "basi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "gari kubwa la watu",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "baiskeli",
+   "n": "baiskeli",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "chombo cha magurudumu mawili",
+     "b": "a blue bicycle"
+    }
+   ]
+  },
+  {
+   "w": "mashua",
+   "n": "mashua",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "chombo cha kusafiria majini",
+     "b": "a small wooden boat"
+    }
+   ]
+  },
+  {
+   "w": "penseli",
+   "n": "penseli",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "kifaa chembamba cha kuandikia",
+     "b": "a sharpened pencil"
+    }
+   ]
+  },
+  {
+   "w": "daftari",
+   "n": "daftari",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "kitabu chenye kurasa tupu",
+     "b": "a school notebook"
+    }
+   ]
+  },
+  {
+   "w": "furaha",
+   "n": "furaha",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "moyo kuwa mwepesi",
+     "b": "a smiling child with raised hands"
+    }
+   ]
+  },
+  {
+   "w": "huzuni",
+   "n": "huzuni",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sadness",
+     "g": "macho kutaka kulia",
+     "b": "a sad child with downturned mouth"
+    }
+   ]
+  },
+  {
+   "w": "hasira",
+   "n": "hasira",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "uso kuwa mkali",
+     "b": "an angry face with crossed arms"
+    }
+   ]
+  },
+  {
+   "w": "kubwa",
+   "n": "kubwa",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "si kidogo kabisa",
+     "b": "a big elephant beside a small mouse"
+    }
+   ]
+  },
+  {
+   "w": "ndogo",
+   "n": "ndogo",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "si kikubwa kabisa",
+     "b": "a small mouse beside a big elephant"
+    }
+   ]
+  },
+  {
+   "w": "ndefu",
+   "n": "ndefu",
+   "t": "size",
+   "s": [
+    {
+     "id": "long-tall",
+     "g": "si kifupi hata",
+     "b": "a tall tree next to a short plant"
+    }
+   ]
+  },
+  {
+   "w": "shule",
+   "n": "shule",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "mahali pa kufundisha na kujifunza",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "soko",
+   "n": "soko",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "mahali pa kuuza na kununua",
+     "b": "an outdoor market"
+    }
+   ]
+  },
+  {
+   "w": "uwanja",
+   "n": "uwanja",
+   "t": "places",
+   "s": [
+    {
+     "id": "field",
+     "g": "eneo kubwa la wazi",
+     "b": "a wide open field"
+    }
+   ]
+  },
+  {
+   "w": "mdoli",
+   "n": "mdoli",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "kitu cha kuchezea kama mtoto",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "bembea",
+   "n": "bembea",
+   "t": "play",
+   "s": [
+    {
+     "id": "swing",
+     "g": "kiti kinachoninginia kuchezea",
+     "b": "a playground swing"
+    }
+   ]
+  }
+ ]
+}

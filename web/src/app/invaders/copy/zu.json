@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Amazwi Azifihlile",
+  "sub": "Amazwi azifihle ayawa evela esibhakabhakeni. Bamba kuphela izincazelo zangempela zegama.",
+  "start": "Qala",
+  "loading": "Kulayishwa amagama",
+  "notOpen": "Lo mdlalo usakhiwa futhi uvulekele abahloli kuphela.",
+  "noWords": "Akukabi namagama alo mdlalo.",
+  "yourWord": "Igama {i} ku-{n}",
+  "goal": {
+   "one": "Bamba {n} incazelo yalo, uqaphele amazwi azifihlile",
+   "other": "Bamba zonke izincazelo zalo ezingu-{n}, uqaphele amazwi azifihlile"
+  },
+  "go": "Hamba",
+  "tip": "Bamba izincazelo zegama elithi {w}",
+  "impostor": "Elizifihlile! Lelo yigama elithi {w}",
+  "allFound": "Ubambe zonke izincazelo!",
+  "someFound": {
+   "one": "Ubambe {k} ku-{n} incazelo",
+   "other": "Ubambe {k} ku-{n} izincazelo"
+  },
+  "missed": "Sizobuyela kulo",
+  "knownNow": "Manje usuyalazi",
+  "next": "Igama elilandelayo",
+  "more": "Amanye amagama",
+  "back": "Emuva emidlalweni",
+  "hear": "Lalela igama",
+  "roundDone": "Umzuliswano uphelile!",
+  "newToday": {
+   "one": "Namuhla uhlangane nencazelo entsha engu-{n}",
+   "other": "Namuhla uhlangane nezincazelo ezintsha ezingu-{n}"
+  },
+  "newTodayNone": "Namuhla uzilolonge ngezincazelo obusuvele uzazi",
+  "speed": "Ijubane",
+  "speedName": {
+   "slow": "Kancane",
+   "mid": "Maphakathi",
+   "fast": "Shesha"
+  }
+ }
+}

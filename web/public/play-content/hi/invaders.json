@@ -1,0 +1,867 @@
+{
+ "lang": "hi",
+ "no": [
+  [
+   "आम",
+   "फल:fruit"
+  ],
+  [
+   "कप",
+   "कान:handle"
+  ],
+  [
+   "कप",
+   "मुँह:opening"
+  ],
+  [
+   "कुर्सी",
+   "पैर:furniture-leg"
+  ],
+  [
+   "किताब",
+   "पीठ:backside"
+  ],
+  [
+   "रेल",
+   "बस:vehicle"
+  ],
+  [
+   "रेल",
+   "लाइन:rail-line"
+  ],
+  [
+   "गेंद",
+   "गोला:ball-object"
+  ],
+  [
+   "गोला",
+   "गेंद"
+  ],
+  [
+   "लाइन",
+   "नंबर:turn"
+  ],
+  [
+   "कक्षा",
+   "घंटा:hour"
+  ],
+  [
+   "कप",
+   "पीठ:backside"
+  ]
+ ],
+ "words": [
+  {
+   "w": "कल",
+   "n": "कल",
+   "t": "school",
+   "s": [
+    {
+     "id": "yesterday",
+     "g": "बीता हुआ एक दिन"
+    },
+    {
+     "id": "tomorrow",
+     "g": "आने वाला एक दिन"
+    },
+    {
+     "id": "machine",
+     "g": "काम करने वाली मशीन",
+     "b": "a simple machine with wheels and gears"
+    }
+   ]
+  },
+  {
+   "w": "हार",
+   "n": "हार",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "necklace",
+     "g": "गले में पहनने की चीज",
+     "b": "a shiny necklace around a child's neck"
+    },
+    {
+     "id": "defeat",
+     "g": "खेल में न जीतना"
+    }
+   ]
+  },
+  {
+   "w": "आम",
+   "n": "आम",
+   "t": "nature",
+   "s": [
+    {
+     "id": "mango",
+     "g": "मीठा रस वाला फल",
+     "b": "a ripe yellow mango hanging on a tree"
+    },
+    {
+     "id": "common",
+     "g": "बहुत जगह मिलने वाला"
+    }
+   ]
+  },
+  {
+   "w": "हल",
+   "n": "हल",
+   "t": "school",
+   "s": [
+    {
+     "id": "plough",
+     "g": "खेत जोतने का औजार",
+     "b": "a farmer using a plough in a field"
+    },
+    {
+     "id": "solution",
+     "g": "सवाल का सही जवाब"
+    }
+   ]
+  },
+  {
+   "w": "फल",
+   "n": "फल",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "पेड़ पर लगने वाला खाना",
+     "b": "different fruits in a basket"
+    },
+    {
+     "id": "result",
+     "g": "किए काम का नतीजा"
+    }
+   ]
+  },
+  {
+   "w": "पत्ता",
+   "n": "पत्ता",
+   "t": "play",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "डाली पर उगी हरी चीज",
+     "b": "a single green leaf on a branch"
+    },
+    {
+     "id": "card",
+     "g": "ताश का एक कार्ड",
+     "b": "one playing card with a big heart symbol"
+    }
+   ]
+  },
+  {
+   "w": "तारा",
+   "n": "तारा",
+   "t": "people",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "रात में चमकता छोटा बिंदु",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "बहुत मशहूर कलाकार",
+     "b": "a smiling famous performer on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "पांच नोक वाला आकार",
+     "b": "a simple five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "कान",
+   "n": "कान",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "सुनने वाला अंग",
+     "b": "a child's ear"
+    },
+    {
+     "id": "handle",
+     "g": "पकड़ने वाला छोटा घेरा",
+     "b": "the handle on the side of a cup"
+    }
+   ]
+  },
+  {
+   "w": "पैर",
+   "n": "पैर",
+   "t": "body",
+   "s": [
+    {
+     "id": "foot",
+     "g": "चलने वाला अंग",
+     "b": "two feet standing on the ground"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "मेज या कुर्सी का सहारा",
+     "b": "the wooden leg of a table"
+    }
+   ]
+  },
+  {
+   "w": "मुँह",
+   "n": "मुँह",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "खाने की खुली जगह",
+     "b": "a smiling mouth"
+    },
+    {
+     "id": "opening",
+     "g": "बर्तन की ऊपर खुली जगह",
+     "b": "the open top of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "चाल",
+   "n": "चाल",
+   "t": "play",
+   "s": [
+    {
+     "id": "walk-style",
+     "g": "चलने का ढंग",
+     "b": "a child walking in a funny style"
+    },
+    {
+     "id": "game-move",
+     "g": "खेल में एक कदम",
+     "b": "one move on a board game"
+    },
+    {
+     "id": "trick",
+     "g": "छिपी हुई छोटी तरकीब"
+    }
+   ]
+  },
+  {
+   "w": "सुई",
+   "n": "सुई",
+   "t": "home",
+   "s": [
+    {
+     "id": "needle",
+     "g": "सीने की नुकीली चीज",
+     "b": "a sewing needle with thread"
+    },
+    {
+     "id": "clock-hand",
+     "g": "घड़ी में घूमने वाली पतली पट्टी",
+     "b": "the hand of a wall clock"
+    }
+   ]
+  },
+  {
+   "w": "बिल",
+   "n": "बिल",
+   "t": "places",
+   "s": [
+    {
+     "id": "burrow",
+     "g": "जानवर का रहने का गड्ढा",
+     "b": "a small hole in the ground with a mouse peeking out"
+    },
+    {
+     "id": "receipt",
+     "g": "पैसे देने की पर्ची",
+     "b": "a shop bill with numbers on it"
+    }
+   ]
+  },
+  {
+   "w": "कक्षा",
+   "n": "कक्षा",
+   "t": "school",
+   "s": [
+    {
+     "id": "room",
+     "g": "बच्चों के पढ़ने का कमरा",
+     "b": "a classroom with desks and a blackboard"
+    },
+    {
+     "id": "grade",
+     "g": "स्कूल का दर्जा",
+     "b": "children standing with a big number 3 sign"
+    }
+   ]
+  },
+  {
+   "w": "चूहा",
+   "n": "चूहा",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "छोटा दुम वाला जानवर",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "mouse",
+     "g": "कंप्यूटर चलाने का छोटा यंत्र",
+     "b": "a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "बस",
+   "n": "बस",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "बहुत लोगों वाली बड़ी गाड़ी",
+     "b": "a yellow bus full of children"
+    },
+    {
+     "id": "enough",
+     "g": "अब और नहीं"
+    }
+   ]
+  },
+  {
+   "w": "पीठ",
+   "n": "पीठ",
+   "t": "body",
+   "s": [
+    {
+     "id": "back",
+     "g": "शरीर का पीछे वाला भाग",
+     "b": "the back of a child standing sideways"
+    },
+    {
+     "id": "backside",
+     "g": "किसी चीज का पीछे वाला हिस्सा",
+     "b": "the back cover of a book"
+    }
+   ]
+  },
+  {
+   "w": "चोटी",
+   "n": "चोटी",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "braid",
+     "g": "बालों की गूंथी लट",
+     "b": "a girl with one long braid"
+    },
+    {
+     "id": "peak",
+     "g": "पहाड़ का सबसे ऊंचा भाग",
+     "b": "the top peak of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "घंटा",
+   "n": "घंटा",
+   "t": "school",
+   "s": [
+    {
+     "id": "bell",
+     "g": "टनटन करने वाली चीज",
+     "b": "a hanging school bell"
+    },
+    {
+     "id": "hour",
+     "g": "साठ मिनट का समय"
+    }
+   ]
+  },
+  {
+   "w": "गोला",
+   "n": "गोला",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball-object",
+     "g": "गेंद जैसा बना टुकड़ा",
+     "b": "a round ball of clay"
+    },
+    {
+     "id": "circle",
+     "g": "कलम से बना बंद घेरा",
+     "b": "a neat circle drawn on paper"
+    },
+    {
+     "id": "dough-ball",
+     "g": "आटे की बनी छोटी लोई",
+     "b": "a small ball of dough on a plate"
+    }
+   ]
+  },
+  {
+   "w": "लाइन",
+   "n": "लाइन",
+   "t": "school",
+   "s": [
+    {
+     "id": "queue",
+     "g": "एक सीध में खड़े लोग",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "stroke",
+     "g": "खींची हुई सीधी रेखा",
+     "b": "one straight line drawn with a pencil"
+    },
+    {
+     "id": "rail-line",
+     "g": "रेल के लिए पटरी वाला रास्ता",
+     "b": "railway tracks stretching ahead"
+    }
+   ]
+  },
+  {
+   "w": "नंबर",
+   "n": "नंबर",
+   "t": "school",
+   "s": [
+    {
+     "id": "digit",
+     "g": "गिनती का चिन्ह",
+     "b": "the number 7 written large"
+    },
+    {
+     "id": "marks",
+     "g": "परीक्षा में मिले अंक",
+     "b": "a report card with a high score"
+    },
+    {
+     "id": "turn",
+     "g": "किसी की आने वाली बारी"
+    }
+   ]
+  },
+  {
+   "w": "सिर",
+   "n": "सिर",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "शरीर का सबसे ऊपर भाग",
+     "b": "a child's head with hair"
+    },
+    {
+     "id": "top-end",
+     "g": "किसी चीज का सबसे ऊपर किनारा",
+     "b": "the top end of a pencil"
+    }
+   ]
+  },
+  {
+   "w": "कप",
+   "n": "कप",
+   "t": "home",
+   "s": [
+    {
+     "id": "cup-vessel",
+     "g": "पीने का छोटा बर्तन",
+     "b": "a cup filled with milk"
+    },
+    {
+     "id": "trophy",
+     "g": "जीतने पर मिलने वाला प्याला",
+     "b": "a golden trophy cup with handles"
+    }
+   ]
+  },
+  {
+   "w": "कुत्ता",
+   "n": "कुत्ता",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "भौंकने वाला पालतू जानवर",
+     "b": "a friendly brown dog sitting"
+    }
+   ]
+  },
+  {
+   "w": "हाथी",
+   "n": "हाथी",
+   "t": "animals",
+   "s": [
+    {
+     "id": "elephant",
+     "g": "बहुत बड़ा सूंड वाला जानवर",
+     "b": "a big gray elephant with a long trunk"
+    }
+   ]
+  },
+  {
+   "w": "तितली",
+   "n": "तितली",
+   "t": "animals",
+   "s": [
+    {
+     "id": "butterfly",
+     "g": "रंगीन पंखों वाला कीड़ा",
+     "b": "a colorful butterfly on a flower"
+    }
+   ]
+  },
+  {
+   "w": "माँ",
+   "n": "माँ",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "घर की मम्मी",
+     "b": "a mother hugging her child"
+    }
+   ]
+  },
+  {
+   "w": "पिता",
+   "n": "पिता",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "घर के पापा",
+     "b": "a father smiling with a child"
+    }
+   ]
+  },
+  {
+   "w": "बहन",
+   "n": "बहन",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "माता पिता की बेटी",
+     "b": "two sisters standing together"
+    }
+   ]
+  },
+  {
+   "w": "टोपी",
+   "n": "टोपी",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "cap",
+     "g": "सिर पर पहनने वाली चीज",
+     "b": "a red cap"
+    }
+   ]
+  },
+  {
+   "w": "बादल",
+   "n": "बादल",
+   "t": "nature",
+   "s": [
+    {
+     "id": "cloud",
+     "g": "आसमान में तैरता धूसर गुच्छा",
+     "b": "a fluffy gray cloud in the sky"
+    }
+   ]
+  },
+  {
+   "w": "नदी",
+   "n": "नदी",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "बहता हुआ लंबा पानी",
+     "b": "a blue river flowing between green banks"
+    }
+   ]
+  },
+  {
+   "w": "रोटी",
+   "n": "रोटी",
+   "t": "food",
+   "s": [
+    {
+     "id": "roti",
+     "g": "आटे की गोल बनी चीज",
+     "b": "a round roti on a plate"
+    }
+   ]
+  },
+  {
+   "w": "दूध",
+   "n": "दूध",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "सफेद पीने वाला तरल",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "चावल",
+   "n": "चावल",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "छोटे सफेद दाने",
+     "b": "a bowl of white rice grains"
+    }
+   ]
+  },
+  {
+   "w": "चलना",
+   "n": "चलना",
+   "t": "actions",
+   "s": [
+    {
+     "id": "walk",
+     "g": "पैरों से आगे बढ़ना",
+     "b": "a child walking on a path"
+    }
+   ]
+  },
+  {
+   "w": "लिखना",
+   "n": "लिखना",
+   "t": "actions",
+   "s": [
+    {
+     "id": "write",
+     "g": "अक्षर उतारना",
+     "b": "a child writing in a notebook"
+    }
+   ]
+  },
+  {
+   "w": "हँसना",
+   "n": "हँसना",
+   "t": "actions",
+   "s": [
+    {
+     "id": "laugh",
+     "g": "खुशी में मुसकराना",
+     "b": "a child laughing with eyes bright"
+    }
+   ]
+  },
+  {
+   "w": "रेल",
+   "n": "रेल",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "पटरी पर चलने वाली लंबी गाड़ी",
+     "b": "a long train on railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "साइकिल",
+   "n": "साइकिल",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "दो पहियों वाली सवारी",
+     "b": "a blue bicycle"
+    }
+   ]
+  },
+  {
+   "w": "खुशी",
+   "n": "खुशी",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happiness",
+     "g": "मन में अच्छा लगना",
+     "b": "a happy smiling face"
+    }
+   ]
+  },
+  {
+   "w": "डर",
+   "n": "डर",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "मन का घबराया भाव",
+     "b": "a child looking scared in the dark"
+    }
+   ]
+  },
+  {
+   "w": "गुस्सा",
+   "n": "गुस्सा",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "मन का गरम भाव",
+     "b": "an angry face with crossed arms"
+    }
+   ]
+  },
+  {
+   "w": "बड़ा",
+   "n": "बड़ा",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "आकार में बहुत अधिक",
+     "b": "a big elephant beside a small stool"
+    }
+   ]
+  },
+  {
+   "w": "छोटा",
+   "n": "छोटा",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "आकार में कम",
+     "b": "a small mouse beside a large box"
+    }
+   ]
+  },
+  {
+   "w": "लंबा",
+   "n": "लंबा",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "ऊंचाई या दूरी में ज्यादा",
+     "b": "a long rope stretched out"
+    }
+   ]
+  },
+  {
+   "w": "बाजार",
+   "n": "बाजार",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "जहां बहुत सी दुकानें हों",
+     "b": "a busy market street with many shops"
+    }
+   ]
+  },
+  {
+   "w": "पार्क",
+   "n": "पार्क",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "घूमने खेलने की हरी जगह",
+     "b": "a green park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "कुर्सी",
+   "n": "कुर्सी",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "बैठने का अकेला आसन",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "दोस्त",
+   "n": "दोस्त",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "खेलने वाला अपना साथी",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "शिक्षक",
+   "n": "शिक्षक",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "बच्चों को पढ़ाने वाला",
+     "b": "a teacher pointing at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "गांव",
+   "n": "गांव",
+   "t": "places",
+   "s": [
+    {
+     "id": "village",
+     "g": "खेतों के पास बसी जगह",
+     "b": "a small village with huts and fields"
+    }
+   ]
+  },
+  {
+   "w": "गेंद",
+   "n": "गेंद",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "उछलने वाली गोल चीज",
+     "b": "a bright red ball bouncing"
+    }
+   ]
+  },
+  {
+   "w": "बच्चा",
+   "n": "बच्चा",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "छोटी उम्र का इंसान",
+     "b": "a young child waving"
+    }
+   ]
+  },
+  {
+   "w": "किताब",
+   "n": "किताब",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "पन्नों वाली पढ़ने की चीज",
+     "b": "an open book with pictures"
+    }
+   ]
+  }
+ ]
+}

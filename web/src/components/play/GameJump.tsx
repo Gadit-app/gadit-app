@@ -23,6 +23,7 @@ import { GameResult, type GameResultData } from "./GameResult";
 import type { PlayT } from "./GameQuiz";
 import { useFrozenPool } from "./use-frozen-pool";
 import { startJump, type JumpHandle, type JumpRound, type JumpWorld } from "./jump/engine";
+import JUMP_LANGS from "./jump-langs.json";
 
 type Copy = { title: string; desc: string; ask: string; startHow: string; startBtn: string; right: (w: string) => string; wrong: (w: string) => string; hearts: string; stars: string };
 const COPY: Record<string, Copy> = {
@@ -49,7 +50,16 @@ const COPY: Record<string, Copy> = {
     stars: "Stars",
   },
 };
-export const jumpCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other 39 interface languages (scripts/games-copy-langs.mjs, 2026-12-24): {w} is the word. */
+type CopyRow = Record<"title" | "desc" | "ask" | "startHow" | "startBtn" | "right" | "wrong" | "hearts" | "stars", string>;
+const ROWS = JUMP_LANGS as Record<string, CopyRow>;
+const built: Record<string, Copy> = {};
+export const jumpCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= { ...r, right: (w) => r.right.replace("{w}", () => w), wrong: (w) => r.wrong.replace("{w}", () => w) });
+};
 
 /** Each run takes place in one of the illustrated worlds, with its own things on the road. */
 const WORLDS: JumpWorld[] = ([

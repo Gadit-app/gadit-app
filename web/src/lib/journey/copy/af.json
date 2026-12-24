@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "My kaartjies",
+  "count": {
+   "one": "{n} van {of} woord in jou versameling",
+   "other": "{n} van {of} woorde in jou versameling"
+  },
+  "signIn": "Meld aan om jou kaartjies te sien",
+  "loading": "Jou kaartjies maak oop",
+  "failed": "Jou kaartjies wou nie laai nie",
+  "retry": "Probeer weer",
+  "todayTitle": "Vandag se kaartjies",
+  "todayCount": {
+   "one": "{n} kaart wag",
+   "other": "{n} kaarte wag"
+  },
+  "start": "Begin",
+  "doneToday": "Klaar vir vandag. Die volgende kaartjies wag vir môre",
+  "fewWords": "Die kaartjies maak oop as jy drie woorde het",
+  "noWords": "Elke woord wat jy in Gadit opsoek, word hier 'n kaartjie",
+  "whichMeaning": "Wat beteken die woord?",
+  "whichWord": "Watter woord pas by die betekenis?",
+  "whichOdd": "Watter woord hoort nie hier nie?",
+  "whichSense": "Maak hierdie sin sin?",
+  "senseYes": "Dit maak sin",
+  "senseNo": "Dit maak nie sin nie",
+  "whichBuild": "Bou die woord wat by die betekenis pas",
+  "hear": "Luister",
+  "lesson": "Hierdie een is reg",
+  "next": "Volgende kaartjie",
+  "finish": "Terug na my kaartjies",
+  "of": "{n} van {of}",
+  "star": "Ster {n} van {of}",
+  "known": "Die woord is in jou versameling",
+  "kept": "Jy het onthou",
+  "again": "Die kaartjie kom môre terug. Niks is weg nie",
+  "practice": "Oefen",
+  "frameUp": "Nuwe raam: {f}",
+  "frames": {
+   "plain": "Gewoon",
+   "silver": "Silwer",
+   "gold": "Goud",
+   "rainbow": "Reënboog",
+   "diamond": "Diamant"
+  },
+  "sections": {
+   "index": "In die versameling",
+   "started": "Op pad na die versameling",
+   "fresh": "Geslote kaartjies"
+  },
+  "opensTomorrow": "Maak môre oop",
+  "ready": "Reg om oop te maak",
+  "found": "Gevind op {d}",
+  "back": "Terug",
+  "worth": "Werd {n} Wordies",
+  "top": "Die hoogste raam: Diamant",
+  "demo": "Voorbeeldkaartjies, soos hulle na 'n paar maande lyk",
+  "run": "Hardloop na die vesting",
+  "plain": "Dieselfde vrae, sonder 3D (vir 'n stadige toestel)",
+  "plainMain": "Begin die kaartjies",
+  "fortSmall": "Of hardloop in 3D na die vesting",
+  "backGames": "Terug na speletjies",
+  "waitIn": {
+   "one": "{n} kaart wag vir jou in die vesting",
+   "other": "{n} kaarte wag vir jou in die vesting"
+  },
+  "shop": "Die winkel",
+  "map": "My kaart",
+  "fortN": "Vesting {n}",
+  "close": "Maak toe"
+ },
+ "run": {
+  "title": "Die pad na die vesting",
+  "demo": "'n Voorbeeldspeletjie. Die ander hardlopers is voorbeeldfigure, nie regte kinders nie",
+  "holds": {
+   "one": "{name} hou {n} woord in die vesting",
+   "other": "{name} hou {n} woorde in die vesting"
+  },
+  "goFree": "Hardloop na die vesting en maak hulle vry",
+  "how": "Beweeg die hardloper links en regs, spring oor die blokke en tel vonke op",
+  "go": "Hardloop",
+  "sparks": "Vonke",
+  "place": "Plek {p} van {of}",
+  "left": "Links",
+  "right": "Regs",
+  "jump": "Spring",
+  "exit": "Gaan uit",
+  "hintTouch": "Vee links en regs om te beweeg, en op om te spring",
+  "hintMouse": "Beweeg die muis links en regs, en klik om te spring",
+  "arrived": "Jy het by {name} se vesting gekom",
+  "second": "Nog 'n kans vir 'n woord wat nog in sy hok wag",
+  "newToday": "Die nuwe woorde wat vandag in die vesting wag",
+  "freed": "Die woord is vry",
+  "held": "{name} hou hierdie woord nog. Dit wag môre vir jou, en niks is weg nie",
+  "nextWord": "Volgende woord",
+  "openGate": "Maak die vesting oop",
+  "opened": "Die vesting is oop",
+  "freedCount": {
+   "one": "Jy het {n} van {of} woord vrygemaak",
+   "other": "Jy het {n} van {of} woorde vrygemaak"
+  },
+  "nextFort": "Na die volgende vesting",
+  "backIndex": "Terug na my kaartjies",
+  "stillHolds": {
+   "one": "{name} hou nog {n} woord",
+   "other": "{name} hou nog {n} woorde"
+  },
+  "waitTomorrow": "Hulle wag môre vir jou in hierdie vesting, en niks is weg nie",
+  "alsoNow": "Hardloop nou ook na hulle eie vestings: {names}",
+  "earlierToday": "Vroeër vandag het hierdie hier gehardloop: {names}",
+  "worldToday": {
+   "one": "Kinders het vandag saam {n} woord bevry",
+   "other": "Kinders het vandag saam {n} woorde bevry"
+  },
+  "tomorrow": "'n Nuwe monster wag in die volgende vesting",
+  "pickRoad": "Watter pad kies jy soontoe?",
+  "picked": "Jy het gekies: {name}",
+  "roads": [
+   "Die bospaadjie",
+   "Die woestynpad",
+   "Die yspad"
+  ],
+  "ownWord": "Jy het self hierdie woord opgesoek",
+  "listWord": "'n Woord uit jou lys",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ My kaart",
+  "noneToday": "Vandag se woorde is al klaar vry. Die volgende vesting maak môre oop",
+  "fewWords": "Die eerste vesting maak oop as jy drie woorde het",
+  "signIn": "Meld aan om na die vesting te hardloop",
+  "loading": "Die pad word reggemaak",
+  "failed": "Die pad wou nie laai nie",
+  "monsters": [
+   "Smulbek",
+   "Snorkbek",
+   "Springbek"
+  ],
+  "sample": "Voorbeeldhardloper"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} woord in jou versameling het {n} boom in jou wêreld geplant",
+   "other": "{n} woorde in jou versameling het {n} bome in jou wêreld geplant"
+  },
+  "none": "Elke woord wat jy ken, plant 'n boom in jou wêreld",
+  "here": "Jy is hier",
+  "opened": "Oop",
+  "locked": "Gesluit",
+  "friend": "{name} is nou jou maat",
+  "waits": "{name} wag vir jou",
+  "later": "Verder op die pad",
+  "treesHere": {
+   "one": "{n} boom is hier geplant",
+   "other": "{n} bome is hier geplant"
+  },
+  "signIn": "Meld aan om jou kaart te sien",
+  "loading": "Die kaart rol oop",
+  "failed": "Die kaart wou nie laai nie"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Hemp",
+   "hat": "Hoed",
+   "back": "Op die rug",
+   "pet": "Maatjie"
+  },
+  "free": "Gratis",
+  "mine": "Myne",
+  "wearing": "Nou gebruik",
+  "buy": "Koop vir {n} Wordies",
+  "short": {
+   "one": "{n} meer Wordies nodig",
+   "other": "{n} meer Wordies nodig"
+  },
+  "how": "Jy kry Wordies vir elke woord wat jy ken. Wat jy koop, bly vir altyd joune",
+  "signIn": "Meld aan om in die winkel te gaan",
+  "loading": "Die winkel maak oop",
+  "failed": "Die winkel wou nie laai nie",
+  "bought": "Gekoop! Dit bly vir altyd joune",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "By {n} woord",
+   "other": "By {n} woorde"
+  },
+  "earnMore": {
+   "one": "{n} woord meer in jou versameling en dit is joune. Hierdie een is nie te koop nie",
+   "other": "{n} woorde meer in jou versameling en dit is joune. Hierdie een is nie te koop nie"
+  }
+ },
+ "items": {
+  "shirt-teal": "Blougroen",
+  "shirt-red": "Rooi",
+  "shirt-blue": "Blou",
+  "shirt-green": "Groen",
+  "shirt-purple": "Pers",
+  "shirt-pink": "Pienk",
+  "shirt-orange": "Oranje",
+  "shirt-black": "Swart",
+  "shirt-white": "Wit",
+  "shirt-gold": "Goud",
+  "shirt-silver": "Silwer",
+  "shirt-ice": "Diamant",
+  "hat-cap": "Pet",
+  "hat-party": "Partytjiehoed",
+  "hat-ears": "Hasie-ore",
+  "hat-wizard": "Towerhoed",
+  "hat-helmet": "Ridderhelm",
+  "hat-flower": "Blommekrans",
+  "hat-chef": "Sjefhoed",
+  "hat-pirate": "Seerowerhoed",
+  "hat-top": "Hoë hoed",
+  "hat-crown": "Kroon",
+  "hat-astro": "Ruimtehelm",
+  "hat-star": "Sterpet",
+  "hat-diamond": "Diamantkroon",
+  "back-pack": "Rugsak",
+  "back-cape": "Kaap",
+  "back-shield": "Skild",
+  "back-wings": "Vlerke",
+  "back-balloon": "Ballon",
+  "back-guitar": "Kitaar",
+  "back-sword": "Houtswaard",
+  "back-jet": "Raketpak",
+  "back-butterfly": "Skoenlappervlerke",
+  "back-phoenix": "Vuurvlerke",
+  "back-starcape": "Sterkaap",
+  "pet-none": "Geen maatjie",
+  "pet-chick": "Kuikentjie",
+  "pet-dog": "Hondjie",
+  "pet-cat": "Katjie",
+  "pet-robot": "Robot",
+  "pet-bunny": "Hasie",
+  "pet-fox": "Jakkalsie",
+  "pet-dragon": "Klein draak",
+  "pet-unicorn": "Eenhoring",
+  "pet-golddragon": "Goue draak",
+  "pet-owl": "Wyse uil"
+ }
+}

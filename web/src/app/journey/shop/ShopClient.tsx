@@ -21,6 +21,7 @@ import { setWordies } from "@/lib/use-wordies";
 import { DEFAULT_LOOK, SHOP, SLOTS, owns, shopItem, type Look, type Slot } from "@/lib/journey/shop";
 import { JRN_CSS, zone, type Data } from "../JourneyClient";
 import { startPreview, type PreviewHandle } from "../run/figure";
+import { JourneyGate, itemName, journeyCopy } from "@/lib/journey/journey-i18n";
 
 type Copy = {
   title: string; coins: string; slots: Record<Slot, string>; free: string; mine: string; wearing: string;
@@ -47,16 +48,22 @@ const COPY: Record<"he" | "en", Copy> = {
     back: "Back to games", run: "Run to the fortress",
     signIn: "Sign in to enter the shop", loading: "Opening the shop", failed: "The shop did not load", retry: "Try again",
     bought: "Bought! It is yours for good", price: (n) => `${n} Wordies`,
-    earn: (n) => `At ${n} words`, earnMore: (n) => (n === 1 ? "One more word in your collection and it is yours. This one is not for sale" : `${n} more words in your index and it is yours. This one is not for sale`),
+    earn: (n) => `At ${n} words`, earnMore: (n) => (n === 1 ? "One more word in your collection and it is yours. This one is not for sale" : `${n} more words in your collection and it is yours. This one is not for sale`),
   },
 };
 
-export function ShopClient({ demo = false }: { demo?: boolean }) {
+/** The page: the screen's language loads first (every UI language, Gadi 2026-12-24). */
+export function ShopClient(props: { demo?: boolean }) {
+  const { lang } = useLang();
+  return <JourneyGate lang={lang}><ShopScreen {...props} /></JourneyGate>;
+}
+
+function ShopScreen({ demo = false }: { demo?: boolean }) {
   const { user: realUser, loading: authLoading } = useAuth();
   // The sample shop (?demo=1): 500 coins and 30 words to try things with. Nothing is read or saved.
   const user = demo ? null : realUser;
   const { lang, dir } = useLang();
-  const c = COPY[lang === "he" ? "he" : "en"];
+  const c = lang === "he" ? COPY.he : journeyCopy(lang, "shop", COPY.en, ["index"], { title: "index.shop", back: "index.backGames" }) ?? COPY.en;
   const [state, setState] = useState<"loading" | "ready" | "failed">(demo ? "ready" : "loading");
   const [earned, setEarned] = useState(demo ? 500 : 0);
   const [owned, setOwned] = useState<string[]>([]);
@@ -193,7 +200,7 @@ export function ShopClient({ demo = false }: { demo?: boolean }) {
                 return (
                   <button key={i.id} type="button" className={`shop-item${on ? " is-on" : ""}${sel ? " is-try" : ""}`} onClick={() => tap(i.id)} aria-pressed={on || sel}>
                     <span className="shop-icon" aria-hidden="true" style={i.color !== undefined ? { color: `#${i.color.toString(16).padStart(6, "0")}` } : undefined}>{i.icon}</span>
-                    <span className="shop-name">{lang === "he" ? i.he : i.en}</span>
+                    <span className="shop-name">{itemName(i, lang)}</span>
                     <span className={`shop-tag${mine ? " is-mine" : ""}`}>{on ? c.wearing : mine ? (i.price === 0 && !i.need ? c.free : c.mine) : i.need ? c.earn(i.need) : c.price(i.price)}</span>
                   </button>
                 );

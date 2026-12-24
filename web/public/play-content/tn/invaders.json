@@ -1,0 +1,904 @@
+{
+ "lang": "tn",
+ "no": [
+  [
+   "tafole",
+   "leoto:furniture-leg"
+  ],
+  [
+   "kgogo",
+   "nko:beak"
+  ],
+  [
+   "sefofane",
+   "nko:front-tip"
+  ],
+  [
+   "koloi",
+   "nko:front-tip"
+  ],
+  [
+   "ntlo",
+   "pele:front"
+  ],
+  [
+   "ntlo",
+   "morago:rear"
+  ],
+  [
+   "tafole",
+   "pele:front"
+  ],
+  [
+   "tafole",
+   "morago:rear"
+  ],
+  [
+   "bethe",
+   "tlhogo:top"
+  ],
+  [
+   "ntlo",
+   "tlhogo:top"
+  ],
+  [
+   "buka",
+   "mola:line"
+  ],
+  [
+   "buka",
+   "serapa:paragraph"
+  ],
+  [
+   "serapa",
+   "mola:line"
+  ],
+  [
+   "leina",
+   "lentswe:word"
+  ],
+  [
+   "morutabana",
+   "rre:mister"
+  ],
+  [
+   "morutabana",
+   "mma:madam"
+  ],
+  [
+   "mosimane",
+   "nnyane:young"
+  ],
+  [
+   "mosetsana",
+   "nnyane:young"
+  ],
+  [
+   "ngwana",
+   "nnyane:young"
+  ],
+  [
+   "koloi",
+   "tsela:road"
+  ]
+ ],
+ "words": [
+  {
+   "w": "ntša",
+   "n": "ntša",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "seruiwa se se boang",
+     "b": "a brown dog wagging its tail"
+    }
+   ]
+  },
+  {
+   "w": "katse",
+   "n": "katse",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "seruiwa se se tshwarang peba",
+     "b": "a small cat sitting"
+    }
+   ]
+  },
+  {
+   "w": "kgogo",
+   "n": "kgogo",
+   "t": "animals",
+   "s": [
+    {
+     "id": "chicken",
+     "g": "nonyane ya mo lwapeng",
+     "b": "a chicken in a yard"
+    }
+   ]
+  },
+  {
+   "w": "mma",
+   "n": "mma",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "mosadi yo o go tsetseng",
+     "b": "a mother with a child"
+    },
+    {
+     "id": "madam",
+     "g": "go bitsa mosadi ka tlotlo"
+    }
+   ]
+  },
+  {
+   "w": "rre",
+   "n": "rre",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "monna yo o go tsetseng",
+     "b": "a father standing with a child"
+    },
+    {
+     "id": "mister",
+     "g": "go bitsa monna ka tlotlo"
+    }
+   ]
+  },
+  {
+   "w": "ausi",
+   "n": "ausi",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "morwadi wa batsadi ba gago",
+     "b": "two sisters standing together"
+    }
+   ]
+  },
+  {
+   "w": "ngwana",
+   "n": "ngwana",
+   "t": "family",
+   "s": [
+    {
+     "id": "child",
+     "g": "morwa kgotsa morwadi wa lelapa",
+     "b": "a young child standing"
+    }
+   ]
+  },
+  {
+   "w": "leleme",
+   "n": "leleme",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "karolo e e mo molomong",
+     "b": "a tongue inside an open mouth"
+    },
+    {
+     "id": "language",
+     "g": "puo ya batho"
+    }
+   ]
+  },
+  {
+   "w": "lentswe",
+   "n": "lentswe",
+   "t": "body",
+   "s": [
+    {
+     "id": "voice",
+     "g": "modumo wa motho fa a bua"
+    },
+    {
+     "id": "word",
+     "g": "lefoko le le lengwe"
+    }
+   ]
+  },
+  {
+   "w": "molomo",
+   "n": "molomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "lefelo la go ja",
+     "b": "a smiling mouth on a face"
+    },
+    {
+     "id": "opening",
+     "g": "phatlha ya botlolo",
+     "b": "the opening of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "nko",
+   "n": "nko",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "karolo ya go hema",
+     "b": "a child's nose on a face"
+    },
+    {
+     "id": "beak",
+     "g": "molomo wa nonyane",
+     "b": "a bird with a pointed beak"
+    },
+    {
+     "id": "front-tip",
+     "g": "karolo e e etelelang sepalangwa",
+     "b": "the front nose of an airplane"
+    }
+   ]
+  },
+  {
+   "w": "tlhogo",
+   "n": "tlhogo",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "karolo e e nang le moriri",
+     "b": "a child's head with hair"
+    },
+    {
+     "id": "top",
+     "g": "karolo e e kwa godimo",
+     "b": "the top of a hill"
+    },
+    {
+     "id": "leader",
+     "g": "yo o gogelang ba bangwe"
+    }
+   ]
+  },
+  {
+   "w": "leoto",
+   "n": "leoto",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-part",
+     "g": "karolo ya go tsamaya",
+     "b": "a child's foot and leg"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "thupa e e tshwereng tafole",
+     "b": "one leg of a table"
+    },
+    {
+     "id": "mountain-foot",
+     "g": "kwa tlase ga thaba",
+     "b": "the base of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "hempe",
+   "n": "hempe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "seaparo sa mmele o o kwa godimo",
+     "b": "a blue shirt"
+    }
+   ]
+  },
+  {
+   "w": "borokgwe",
+   "n": "borokgwe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "seaparo sa maoto a mabedi",
+     "b": "a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "katiba",
+   "n": "katiba",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "seaparo sa tlhogo",
+     "b": "a sun hat"
+    }
+   ]
+  },
+  {
+   "w": "letsatsi",
+   "n": "letsatsi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "selo se se bonesang motshegare",
+     "b": "a bright yellow sun"
+    },
+    {
+     "id": "day",
+     "g": "motshegare le bosigo mmogo",
+     "b": "sunrise and sunset in one day"
+    },
+    {
+     "id": "date",
+     "g": "nomoro mo khalendareng",
+     "b": "a calendar page with one date circled"
+    }
+   ]
+  },
+  {
+   "w": "kgwedi",
+   "n": "kgwedi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "selo se segolo sa bosigo",
+     "b": "a white moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "karolo ya ngwaga e e nang le malatsi",
+     "b": "one month on a calendar"
+    }
+   ]
+  },
+  {
+   "w": "pula",
+   "n": "pula",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "metsi a a wang mo marung",
+     "b": "rain falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "noka",
+   "n": "noka",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "metsi a a elelang a le mantsi",
+     "b": "a wide river flowing"
+    }
+   ]
+  },
+  {
+   "w": "sefate",
+   "n": "sefate",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "semela se se nang le kutu",
+     "b": "a green tree with a trunk"
+    }
+   ]
+  },
+  {
+   "w": "mosimane",
+   "n": "mosimane",
+   "t": "people",
+   "s": [
+    {
+     "id": "boy",
+     "g": "ngwana wa bong jwa monna",
+     "b": "a young boy standing"
+    }
+   ]
+  },
+  {
+   "w": "mosetsana",
+   "n": "mosetsana",
+   "t": "people",
+   "s": [
+    {
+     "id": "girl",
+     "g": "ngwana wa bong jwa mosadi",
+     "b": "a young girl standing"
+    }
+   ]
+  },
+  {
+   "w": "morutabana",
+   "n": "morutabana",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "motho wa go ruta bana",
+     "b": "a teacher in front of a class"
+    }
+   ]
+  },
+  {
+   "w": "naledi",
+   "n": "naledi",
+   "t": "people",
+   "s": [
+    {
+     "id": "star-sky",
+     "g": "selo se se phatsimang bosigo",
+     "b": "a shining star in the night sky"
+    },
+    {
+     "id": "famous-person",
+     "g": "motho yo o itseweng ke ba bantsi"
+    },
+    {
+     "id": "star-shape",
+     "g": "setshwantsho sa dintlha di tlhano",
+     "b": "a five-point star shape"
+    }
+   ]
+  },
+  {
+   "w": "ntlo",
+   "n": "ntlo",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "lefelo la go nna le lelapa",
+     "b": "a small family house"
+    }
+   ]
+  },
+  {
+   "w": "tafole",
+   "n": "tafole",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "selo sa go baya dilo",
+     "b": "a wooden table"
+    }
+   ]
+  },
+  {
+   "w": "bethe",
+   "n": "bethe",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "lefelo la go robala",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "bogobe",
+   "n": "bogobe",
+   "t": "food",
+   "s": [
+    {
+     "id": "porridge",
+     "g": "dijo tse di dirwang ka bupi",
+     "b": "a bowl of porridge"
+    }
+   ]
+  },
+  {
+   "w": "apole",
+   "n": "apole",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "leungo le le khibidu kgotsa le tala",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "mašwi",
+   "n": "mašwi",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "seno se sesweu se tswang mo kgomong",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "bala",
+   "n": "bala",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "go leba mafoko mo bukeng",
+     "b": "a child reading a book"
+    },
+    {
+     "id": "count",
+     "g": "go umaka dipalo ka tatelano",
+     "b": "numbers 1 to 5 in order"
+    }
+   ]
+  },
+  {
+   "w": "tshwara",
+   "n": "tshwara",
+   "t": "actions",
+   "s": [
+    {
+     "id": "hold",
+     "g": "go tshola ka seatla",
+     "b": "a hand holding a cup"
+    },
+    {
+     "id": "catch",
+     "g": "go amogela sengwe se se tlang",
+     "b": "a child catching a ball"
+    }
+   ]
+  },
+  {
+   "w": "tsamaya",
+   "n": "tsamaya",
+   "t": "actions",
+   "s": [
+    {
+     "id": "walk",
+     "g": "go ya ka dinao",
+     "b": "a child walking on a path"
+    }
+   ]
+  },
+  {
+   "w": "opela",
+   "n": "opela",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sing",
+     "g": "go dira pina ka lentswe",
+     "b": "a child singing"
+    }
+   ]
+  },
+  {
+   "w": "koloi",
+   "n": "koloi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "sepalangwa sa ditsela",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "bese",
+   "n": "bese",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "koloi e e rwalang batho ba bantsi",
+     "b": "a yellow bus with many windows"
+    }
+   ]
+  },
+  {
+   "w": "sefofane",
+   "n": "sefofane",
+   "t": "transport",
+   "s": [
+    {
+     "id": "airplane",
+     "g": "sepalangwa se se fofang",
+     "b": "an airplane in the sky"
+    }
+   ]
+  },
+  {
+   "w": "leina",
+   "n": "leina",
+   "t": "school",
+   "s": [
+    {
+     "id": "personal-name",
+     "g": "se o bidiwang ka sone",
+     "b": "a name tag that says Neo"
+    },
+    {
+     "id": "noun",
+     "g": "lefoko la motho kgotsa selo"
+    }
+   ]
+  },
+  {
+   "w": "serapa",
+   "n": "serapa",
+   "t": "school",
+   "s": [
+    {
+     "id": "garden",
+     "g": "lefelo la dimela kwa gae",
+     "b": "a garden with flowers"
+    },
+    {
+     "id": "paragraph",
+     "g": "mokgobo wa mela mo go kwaleng",
+     "b": "a block of text lines"
+    }
+   ]
+  },
+  {
+   "w": "mola",
+   "n": "mola",
+   "t": "school",
+   "s": [
+    {
+     "id": "line",
+     "g": "tshalo e telele e sesane",
+     "b": "one straight drawn line"
+    },
+    {
+     "id": "rule",
+     "g": "se se bolelang se se tshwanetseng"
+    }
+   ]
+  },
+  {
+   "w": "rabara",
+   "n": "rabara",
+   "t": "school",
+   "s": [
+    {
+     "id": "rubber-material",
+     "g": "selo se bonolo se otlologang",
+     "b": "a stretchy rubber band"
+    },
+    {
+     "id": "eraser",
+     "g": "selo sa go phimola pensele",
+     "b": "a pink eraser"
+    }
+   ]
+  },
+  {
+   "w": "buka",
+   "n": "buka",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "selo sa dipampiri sa go bala",
+     "b": "an open book"
+    }
+   ]
+  },
+  {
+   "w": "utlwa",
+   "n": "utlwa",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "hear",
+     "g": "go amogela modumo ka ditsebe",
+     "b": "an ear listening"
+    },
+    {
+     "id": "feel",
+     "g": "go lemoga mo mmeleng"
+    },
+    {
+     "id": "obey",
+     "g": "go dira se mogolo a se buang"
+    }
+   ]
+  },
+  {
+   "w": "pelo",
+   "n": "pelo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "heart",
+     "g": "setho se se itayang mo sehubeng",
+     "b": "a heart inside a chest"
+    },
+    {
+     "id": "courage",
+     "g": "go se boife go leka"
+    }
+   ]
+  },
+  {
+   "w": "boitumelo",
+   "n": "boitumelo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "maikutlo a monate mo pelong",
+     "b": "a smiling happy child"
+    }
+   ]
+  },
+  {
+   "w": "kgolo",
+   "n": "kgolo",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "e seng nnye",
+     "b": "a big box beside a small box"
+    },
+    {
+     "id": "adult",
+     "g": "yo o seng ngwana",
+     "b": "a grown person standing next to a child"
+    }
+   ]
+  },
+  {
+   "w": "nnyane",
+   "n": "nnyane",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "e seng kgolo",
+     "b": "a small box beside a big box"
+    },
+    {
+     "id": "young",
+     "g": "yo o nang le dingwaga di se kae",
+     "b": "a very young child"
+    }
+   ]
+  },
+  {
+   "w": "telele",
+   "n": "telele",
+   "t": "size",
+   "s": [
+    {
+     "id": "tall-long",
+     "g": "e nang le boleele jo bontsi",
+     "b": "a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "khutshwane",
+   "n": "khutshwane",
+   "t": "size",
+   "s": [
+    {
+     "id": "short",
+     "g": "e nang le boleele jo bonnye",
+     "b": "a short pencil"
+    }
+   ]
+  },
+  {
+   "w": "tsela",
+   "n": "tsela",
+   "t": "places",
+   "s": [
+    {
+     "id": "road",
+     "g": "lefelo la dikoloi le batho",
+     "b": "a road with a car and people"
+    },
+    {
+     "id": "method",
+     "g": "mokgwa wa go dira sengwe"
+    }
+   ]
+  },
+  {
+   "w": "pele",
+   "n": "pele",
+   "t": "places",
+   "s": [
+    {
+     "id": "front",
+     "g": "kwa matlho a lebileng teng",
+     "b": "the front of a bus"
+    },
+    {
+     "id": "before",
+     "g": "go ise go diragale sengwe"
+    },
+    {
+     "id": "first",
+     "g": "yo o etelelang ba bangwe",
+     "b": "a child first in a line"
+    }
+   ]
+  },
+  {
+   "w": "morago",
+   "n": "morago",
+   "t": "places",
+   "s": [
+    {
+     "id": "rear",
+     "g": "karolo e e sa lebang pele",
+     "b": "the back of a house"
+    },
+    {
+     "id": "behind",
+     "g": "kwa sengwe se fitlhilweng teng",
+     "b": "a cat behind a box"
+    },
+    {
+     "id": "after",
+     "g": "fa sengwe se setse se diragetse"
+    }
+   ]
+  },
+  {
+   "w": "bolo",
+   "n": "bolo",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "selo se se dikologang sa go tshameka",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "popi",
+   "n": "popi",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "selo sa go tshameka se tshwanang le ngwana",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "papadi",
+   "n": "papadi",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "sengwe se se dirwang go itumela",
+     "b": "children playing a game together"
+    }
+   ]
+  }
+ ]
+}

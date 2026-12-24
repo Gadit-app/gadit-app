@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "gato",
+   "meaning": "Es un animal pequeño que maúlla y tiene bigotes.",
+   "examples": [
+    "Veo un gato aquí.",
+    "El gato duerme en la silla.",
+    "Dibujé un gato en clase."
+   ]
+  },
+  {
+   "word": "perro",
+   "meaning": "Es un animal que ladra y mueve la cola.",
+   "examples": [
+    "Hay un perro en el patio.",
+    "El perro corre con Ana.",
+    "Oigo un perro afuera."
+   ]
+  },
+  {
+   "word": "pájaro",
+   "meaning": "Es un animal con plumas que vuela por el aire.",
+   "examples": [
+    "Un pájaro canta temprano.",
+    "Veo un pájaro en el árbol.",
+    "El pájaro busca semillas."
+   ]
+  },
+  {
+   "word": "pez",
+   "meaning": "Es un animal que vive en el agua y nada.",
+   "examples": [
+    "El pez nada despacio.",
+    "Veo un pez azul.",
+    "Un pez vive en agua."
+   ]
+  },
+  {
+   "word": "mesa",
+   "meaning": "Es un mueble con patas donde ponemos cosas.",
+   "examples": [
+    "La mesa está junto a la pared.",
+    "Pongo el libro sobre la mesa.",
+    "La mesa tiene cuatro patas."
+   ]
+  },
+  {
+   "word": "silla",
+   "meaning": "Es un asiento con respaldo para una persona.",
+   "examples": [
+    "La silla está cerca de la mesa.",
+    "Me siento en la silla roja.",
+    "La silla hace sombra."
+   ]
+  },
+  {
+   "word": "puerta",
+   "meaning": "Es la parte que se abre y se cierra para entrar o salir.",
+   "examples": [
+    "La puerta está abierta ahora.",
+    "Cierro la puerta con cuidado.",
+    "La puerta es de madera."
+   ]
+  },
+  {
+   "word": "ventana",
+   "meaning": "Es una abertura con vidrio por donde entra la luz.",
+   "examples": [
+    "La ventana deja entrar luz.",
+    "Miro la lluvia por la ventana.",
+    "La ventana está muy alta."
+   ]
+  },
+  {
+   "word": "pan",
+   "meaning": "Es un alimento hecho con harina que se come a menudo.",
+   "examples": [
+    "Como pan con queso.",
+    "El pan está en la mesa.",
+    "Traje pan para la merienda."
+   ]
+  },
+  {
+   "word": "leche",
+   "meaning": "Es una bebida blanca que viene de algunos animales.",
+   "examples": [
+    "Bebo leche por la mañana.",
+    "La leche está en el vaso.",
+    "Quiero leche con galletas."
+   ]
+  },
+  {
+   "word": "manzana",
+   "meaning": "Es una fruta redonda, dulce o ácida, que crece en un árbol.",
+   "examples": [
+    "La manzana está muy roja.",
+    "Como una manzana en recreo.",
+    "Pinté una manzana hoy."
+   ]
+  },
+  {
+   "word": "arroz",
+   "meaning": "Son granos blancos que se cocinan para comer.",
+   "examples": [
+    "Hoy comemos arroz blanco.",
+    "El arroz está en el plato.",
+    "Mamá cocina arroz rico."
+   ]
+  },
+  {
+   "word": "mamá",
+   "meaning": "Es la mujer de la familia que te cuida y te quiere.",
+   "examples": [
+    "Mi mamá lee conmigo.",
+    "Hoy abrazo a mamá fuerte.",
+    "La mochila de mamá es azul."
+   ]
+  },
+  {
+   "word": "abuelo",
+   "meaning": "Es el papá de tu mamá o de tu papá.",
+   "examples": [
+    "Mi abuelo cuenta historias.",
+    "Voy al parque con abuelo.",
+    "El sombrero de abuelo es grande."
+   ]
+  },
+  {
+   "word": "hermano",
+   "meaning": "Es el hijo de tus padres que nació antes o después que tú.",
+   "examples": [
+    "Mi hermano juega conmigo.",
+    "El hermano de Luis canta.",
+    "Tengo un hermano menor."
+   ]
+  },
+  {
+   "word": "mano",
+   "meaning": "Es la parte del cuerpo con dedos para agarrar cosas.",
+   "examples": [
+    "Levanto la mano en clase.",
+    "Mi mano tiene pintura.",
+    "Lavo mi mano con agua."
+   ]
+  },
+  {
+   "word": "nariz",
+   "meaning": "Es la parte de la cara con la que hueles.",
+   "examples": [
+    "Mi nariz huele la sopa.",
+    "La nariz de Sofía es pequeña.",
+    "Toco mi nariz con un dedo."
+   ]
+  },
+  {
+   "word": "ojo",
+   "meaning": "Es la parte de la cara con la que ves.",
+   "examples": [
+    "Me tapo un ojo un momento.",
+    "El ojo ve la luz.",
+    "Dibujé un ojo grande."
+   ]
+  },
+  {
+   "word": "árbol",
+   "meaning": "Es una planta alta con tronco y ramas.",
+   "examples": [
+    "El árbol da buena sombra.",
+    "Veo un árbol en el patio.",
+    "Un árbol tiene muchas hojas."
+   ]
+  },
+  {
+   "word": "flor",
+   "meaning": "Es la parte colorida de muchas plantas.",
+   "examples": [
+    "La flor huele muy bien.",
+    "Veo una flor amarilla.",
+    "Dibujé una flor en clase."
+   ]
+  },
+  {
+   "word": "nube",
+   "meaning": "Es una masa blanca o gris que está en el cielo.",
+   "examples": [
+    "La nube tapa el sol.",
+    "Esa nube parece algodón.",
+    "Una nube pasa despacio."
+   ]
+  },
+  {
+   "word": "lluvia",
+   "meaning": "Es el agua que cae de las nubes.",
+   "examples": [
+    "La lluvia moja el suelo.",
+    "Oigo la lluvia en casa.",
+    "La lluvia cae suave hoy."
+   ]
+  },
+  {
+   "word": "sol",
+   "meaning": "Es lo que ilumina y calienta el día desde el cielo.",
+   "examples": [
+    "El sol calienta la cara.",
+    "Veo el sol desde aquí.",
+    "El sol sale temprano."
+   ]
+  },
+  {
+   "word": "viento",
+   "meaning": "Es el aire que se mueve.",
+   "examples": [
+    "El viento mueve las hojas.",
+    "Siento el viento en la cara.",
+    "Hoy el viento suena fuerte."
+   ]
+  },
+  {
+   "word": "escuela",
+   "meaning": "Es el lugar donde aprendes y estudias con otras personas.",
+   "examples": [
+    "La escuela está cerca de casa.",
+    "Voy a la escuela temprano.",
+    "La escuela tiene un patio."
+   ]
+  },
+  {
+   "word": "libro",
+   "meaning": "Es un conjunto de páginas con historias o información.",
+   "examples": [
+    "Leo un libro corto.",
+    "El libro está en la mochila.",
+    "Abrí el libro en clase."
+   ]
+  },
+  {
+   "word": "lápiz",
+   "meaning": "Es un objeto para escribir o dibujar.",
+   "examples": [
+    "Mi lápiz está en la mesa.",
+    "Uso un lápiz amarillo.",
+    "El lápiz pinta una línea."
+   ]
+  },
+  {
+   "word": "mochila",
+   "meaning": "Es una bolsa con tiras que llevas en la espalda.",
+   "examples": [
+    "La mochila pesa un poco.",
+    "Pongo el cuaderno en la mochila.",
+    "Mi mochila es verde."
+   ]
+  },
+  {
+   "word": "pelota",
+   "meaning": "Es un objeto redondo para jugar.",
+   "examples": [
+    "La pelota rueda por el piso.",
+    "Lanzo la pelota al aire.",
+    "La pelota está debajo de la mesa."
+   ]
+  },
+  {
+   "word": "muñeca",
+   "meaning": "Es un juguete con forma de persona.",
+   "examples": [
+    "La muñeca tiene sombrero.",
+    "Peino la muñeca con cuidado.",
+    "La muñeca duerme en la cama."
+   ]
+  },
+  {
+   "word": "rojo",
+   "meaning": "Es de un color como el de una fresa madura.",
+   "examples": [
+    "Mi globo es rojo brillante.",
+    "El coche rojo pasa lento.",
+    "Pinté un círculo rojo ayer."
+   ]
+  },
+  {
+   "word": "azul",
+   "meaning": "Es de un color como el cielo en un día claro.",
+   "examples": [
+    "El mar azul se ve bonito.",
+    "Mi cuaderno azul está aquí.",
+    "Pinté un cielo azul hoy."
+   ]
+  },
+  {
+   "word": "grande",
+   "meaning": "Tiene mucho tamaño.",
+   "examples": [
+    "Ese árbol es grande de verdad.",
+    "Mi salón parece grande hoy.",
+    "El oso de peluche es grande."
+   ]
+  },
+  {
+   "word": "feliz",
+   "meaning": "Se siente contento y con alegría.",
+   "examples": [
+    "Hoy me siento feliz en clase.",
+    "El perro feliz mueve la cola.",
+    "Estoy feliz con mi dibujo."
+   ]
+  },
+  {
+   "word": "saltar",
+   "meaning": "Levantarse del suelo con el cuerpo.",
+   "examples": [
+    "Me gusta saltar en el patio.",
+    "Puedo saltar muy alto.",
+    "Vamos a saltar la cuerda."
+   ]
+  },
+  {
+   "word": "correr",
+   "meaning": "Moverse muy rápido con las piernas.",
+   "examples": [
+    "Quiero correr en el parque.",
+    "Puedo correr muy rápido.",
+    "Vamos a correr juntos."
+   ]
+  },
+  {
+   "word": "mirar",
+   "meaning": "Usar los ojos para ver algo.",
+   "examples": [
+    "Me gusta mirar las nubes.",
+    "Puedo mirar ese dibujo.",
+    "Vamos a mirar por la ventana."
+   ]
+  },
+  {
+   "word": "dormir",
+   "meaning": "Descansar con los ojos cerrados.",
+   "examples": [
+    "Ya quiero dormir un poco.",
+    "Voy a dormir temprano.",
+    "Es hora de dormir ahora."
+   ]
+  },
+  {
+   "word": "frío",
+   "meaning": "Tiene poca temperatura y da ganas de abrigarse.",
+   "examples": [
+    "El día está frío hoy.",
+    "Tengo un jugo frío aquí.",
+    "El viento se siente frío."
+   ]
+  },
+  {
+   "word": "limpio",
+   "meaning": "Está sin polvo, manchas ni basura.",
+   "examples": [
+    "El piso está limpio ahora.",
+    "Dejo mi pupitre limpio siempre.",
+    "Mi vaso quedó limpio hoy."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "resiliencia",
+   "meaning": "capacidad de recuperarse ante dificultades",
+   "examples": [
+    "La resiliencia ayuda en los cambios",
+    "Su resiliencia inspira al grupo",
+    "Aprender exige resiliencia y paciencia"
+   ]
+  },
+  {
+   "word": "meticuloso",
+   "meaning": "muy cuidadoso con los detalles",
+   "examples": [
+    "Es meticuloso con cada detalle",
+    "Un lector meticuloso nota matices",
+    "Ser meticuloso evita errores"
+   ]
+  },
+  {
+   "word": "esfuerzo",
+   "meaning": "uso intenso de energía para lograr algo",
+   "examples": [
+    "El esfuerzo trae progreso",
+    "Valoro tu esfuerzo diario",
+    "Sin esfuerzo no hay avance"
+   ]
+  },
+  {
+   "word": "íntegro",
+   "meaning": "honesto y fiel a sus principios",
+   "examples": [
+    "Un amigo íntegro cumple su palabra",
+    "Ser íntegro importa siempre",
+    "El equipo busca personal íntegro"
+   ]
+  },
+  {
+   "word": "prudente",
+   "meaning": "que actúa con cuidado y buen juicio",
+   "examples": [
+    "Fue prudente revisar el plan",
+    "Parece prudente esperar un poco",
+    "Ser prudente evita problemas"
+   ]
+  },
+  {
+   "word": "versátil",
+   "meaning": "capaz de adaptarse a usos o tareas distintas",
+   "examples": [
+    "Es versátil en clase y trabajo",
+    "Ese recurso es versátil",
+    "Un perfil versátil aprende rápido"
+   ]
+  },
+  {
+   "word": "criterio",
+   "meaning": "capacidad para juzgar con fundamento",
+   "examples": [
+    "Tu criterio mejora con lectura",
+    "Falta criterio en esa elección",
+    "El criterio guía la decisión"
+   ]
+  },
+  {
+   "word": "matiz",
+   "meaning": "diferencia leve que modifica el sentido",
+   "examples": [
+    "Cada matiz cambia el sentido",
+    "Noté un matiz de ironía",
+    "El texto perdió un matiz importante"
+   ]
+  },
+  {
+   "word": "vínculo",
+   "meaning": "lazo o relación entre personas o cosas",
+   "examples": [
+    "El vínculo sigue fuerte",
+    "Leer crea vínculo con ideas",
+    "Existe vínculo entre práctica y mejora"
+   ]
+  },
+  {
+   "word": "gestionar",
+   "meaning": "tramitar y coordinar recursos o asuntos",
+   "examples": [
+    "Conviene gestionar bien el tiempo",
+    "Aprendió a gestionar varios proyectos",
+    "Podemos gestionar los recursos juntos"
+   ]
+  },
+  {
+   "word": "plantear",
+   "meaning": "proponer una idea o cuestión para tratar",
+   "examples": [
+    "Quiero plantear una duda",
+    "Supo plantear el problema",
+    "Vamos a plantear otra opción"
+   ]
+  },
+  {
+   "word": "afrontar",
+   "meaning": "encarar una dificultad o tarea",
+   "examples": [
+    "Debemos afrontar el reto",
+    "Prefiero afrontar la tarea temprano",
+    "Supo afrontar la crítica"
+   ]
+  },
+  {
+   "word": "respaldar",
+   "meaning": "apoyar con argumentos o recursos",
+   "examples": [
+    "Los datos pueden respaldar la propuesta",
+    "Quise respaldar tu idea",
+    "Una fuente fiable debe respaldar el informe"
+   ]
+  },
+  {
+   "word": "fomentar",
+   "meaning": "impulsar el desarrollo de algo",
+   "examples": [
+    "Leer puede fomentar la imaginación",
+    "Buscan fomentar hábitos útiles",
+    "Conviene fomentar el diálogo"
+   ]
+  },
+  {
+   "word": "indagar",
+   "meaning": "buscar información con atención",
+   "examples": [
+    "Me gusta indagar antes de opinar",
+    "Decidió indagar por su cuenta",
+    "Conviene indagar con paciencia"
+   ]
+  },
+  {
+   "word": "deducir",
+   "meaning": "obtener una conclusión desde datos o señales",
+   "examples": [
+    "Podemos deducir la respuesta",
+    "Supe deducir la regla",
+    "Es fácil deducir el patrón"
+   ]
+  },
+  {
+   "word": "percibir",
+   "meaning": "captar por los sentidos o la mente",
+   "examples": [
+    "Logró percibir un cambio leve",
+    "Puedo percibir tu intención",
+    "Cuesta percibir ese detalle"
+   ]
+  },
+  {
+   "word": "aludir",
+   "meaning": "mencionar algo de forma indirecta",
+   "examples": [
+    "Prefirió aludir al tema con cuidado",
+    "Sin nombrarlo logró aludir al error",
+    "El texto parece aludir a otro libro"
+   ]
+  },
+  {
+   "word": "asumir",
+   "meaning": "aceptar una obligación o una idea",
+   "examples": [
+    "Debes asumir tu parte",
+    "Prefiero asumir esa tarea",
+    "Le costó asumir el cambio"
+   ]
+  },
+  {
+   "word": "vigente",
+   "meaning": "que sigue válido en el presente",
+   "examples": [
+    "La norma sigue vigente",
+    "Su estilo continúa vigente",
+    "Es un tema vigente"
+   ]
+  },
+  {
+   "word": "nítido",
+   "meaning": "claro y fácil de distinguir",
+   "examples": [
+    "El mensaje quedó nítido",
+    "Busco un sonido nítido",
+    "Su recuerdo sigue nítido"
+   ]
+  },
+  {
+   "word": "riguroso",
+   "meaning": "muy exacto y atento a las reglas",
+   "examples": [
+    "Fue riguroso con las fuentes",
+    "Un método riguroso da confianza",
+    "Ser riguroso mejora el resultado"
+   ]
+  },
+  {
+   "word": "sólido",
+   "meaning": "firme y bien fundamentado",
+   "examples": [
+    "Necesitamos un argumento sólido",
+    "Su progreso parece sólido",
+    "Un hábito sólido dura más"
+   ]
+  },
+  {
+   "word": "tenaz",
+   "meaning": "constante ante obstáculos",
+   "examples": [
+    "Es tenaz frente al desafío",
+    "Una mente tenaz no se rinde",
+    "Ser tenaz ayuda mucho"
+   ]
+  },
+  {
+   "word": "hábil",
+   "meaning": "con capacidad y destreza",
+   "examples": [
+    "Fue hábil al responder",
+    "Una persona hábil aprende pronto",
+    "Ser hábil abre puertas"
+   ]
+  },
+  {
+   "word": "sereno",
+   "meaning": "tranquilo y sin agitación",
+   "examples": [
+    "Mantuvo un tono sereno",
+    "Respirar ayuda a estar sereno",
+    "Su gesto parecía sereno"
+   ]
+  },
+  {
+   "word": "afable",
+   "meaning": "amable en el trato",
+   "examples": [
+    "Tiene un trato afable",
+    "Un profesor afable anima a preguntar",
+    "Parecía afable desde el inicio"
+   ]
+  },
+  {
+   "word": "escaso",
+   "meaning": "poco en cantidad",
+   "examples": [
+    "El tiempo era escaso",
+    "Hubo apoyo escaso al comienzo",
+    "El margen resultó escaso"
+   ]
+  },
+  {
+   "word": "idóneo",
+   "meaning": "adecuado para un fin",
+   "examples": [
+    "Buscamos el momento idóneo",
+    "Es un lugar idóneo para estudiar",
+    "Eligieron el método idóneo"
+   ]
+  },
+  {
+   "word": "ambiguo",
+   "meaning": "que permite más de una interpretación",
+   "examples": [
+    "El mensaje sonó ambiguo",
+    "Su gesto fue ambiguo",
+    "Quedó un final ambiguo"
+   ]
+  },
+  {
+   "word": "efímero",
+   "meaning": "que dura muy poco tiempo",
+   "examples": [
+    "Fue un éxito efímero",
+    "Todo aplauso puede ser efímero",
+    "El interés parecía efímero"
+   ]
+  },
+  {
+   "word": "sutil",
+   "meaning": "delicado y difícil de notar",
+   "examples": [
+    "Noté un cambio sutil",
+    "Fue una señal sutil",
+    "El humor del texto es sutil"
+   ]
+  },
+  {
+   "word": "rotundo",
+   "meaning": "claro y sin dudas",
+   "examples": [
+    "Su no fue rotundo",
+    "El apoyo resultó rotundo",
+    "Lograron un éxito rotundo"
+   ]
+  },
+  {
+   "word": "coherente",
+   "meaning": "con relación lógica entre sus partes",
+   "examples": [
+    "Tu explicación suena coherente",
+    "Un plan coherente avanza mejor",
+    "Procura ser coherente siempre"
+   ]
+  },
+  {
+   "word": "relevante",
+   "meaning": "importante o significativo",
+   "examples": [
+    "Es un dato relevante",
+    "Nada relevante ocurrió hoy",
+    "Quiero destacar lo relevante"
+   ]
+  },
+  {
+   "word": "autónomo",
+   "meaning": "capaz de actuar por sí mismo",
+   "examples": [
+    "Ya es autónomo en casa",
+    "Un lector autónomo busca respuestas",
+    "Ser autónomo exige disciplina"
+   ]
+  },
+  {
+   "word": "ínfimo",
+   "meaning": "extremadamente pequeño",
+   "examples": [
+    "Recibió un cambio ínfimo",
+    "El error fue ínfimo",
+    "Quedó un margen ínfimo"
+   ]
+  },
+  {
+   "word": "notorio",
+   "meaning": "evidente y conocido por muchos",
+   "examples": [
+    "El progreso fue notorio",
+    "Hay un cambio notorio",
+    "Su talento resulta notorio"
+   ]
+  },
+  {
+   "word": "acatar",
+   "meaning": "obedecer una norma o decisión",
+   "examples": [
+    "Toca acatar las reglas",
+    "Debemos acatar el horario",
+    "Le costó acatar la decisión"
+   ]
+  },
+  {
+   "word": "persuasivo",
+   "meaning": "capaz de convencer",
+   "examples": [
+    "Fue persuasivo sin alzar la voz",
+    "Un anuncio persuasivo capta atención",
+    "Su argumento parecía persuasivo"
+   ]
+  }
+ ]
+}

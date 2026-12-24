@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Amagama Anyonyobelako",
+  "sub": "Amagama azifihlileko awa esibhakabhakeni. Bamba kuphela iincazelo eziqondileko zegama.",
+  "start": "Qala",
+  "loading": "Kulayitjhwa amagama",
+  "notOpen": "Umdlalo lo usakhiwa. Okwanje uvuleleke kuphela kwabahlolako.",
+  "noWords": "Akukabi namagama alo mdlalo.",
+  "yourWord": "Igama {i} kela {n}",
+  "goal": {
+   "one": "Bamba incazelo yalo engu-{n}, uqaphele abanyonyobelako",
+   "other": "Bamba zoke iincazelo zalo ezingu-{n}, uqaphele abanyonyobelako"
+  },
+  "go": "Hamba",
+  "tip": "Bamba iincazelo ze-{w}",
+  "impostor": "Mzenzisi! Lelo ligama elithi {w}",
+  "allFound": "Ubambe zoke iincazelo!",
+  "someFound": {
+   "one": "Ubambe {k} kela {n} ncazelo",
+   "other": "Ubambe {k} kela {n} zincazelo"
+  },
+  "missed": "Sizabuya kilo",
+  "knownNow": "Sewuliyazi",
+  "next": "Igama elilandelako",
+  "more": "Amagama amanengi",
+  "back": "Buyela emidlalweni",
+  "hear": "Lalela igama",
+  "roundDone": "Irhawundi liphelile!",
+  "newToday": {
+   "one": "Namhlanje uhlangane lencazelo etja engu-{n}",
+   "other": "Namhlanje uhlangane leencazelo ezitjha ezingu-{n}"
+  },
+  "newTodayNone": "Namhlanje uzilolonge ngeencazelo obusele uzazi",
+  "speed": "Isivinini",
+  "speedName": {
+   "slow": "Kancani",
+   "mid": "Phakathi",
+   "fast": "Msinya"
+  }
+ }
+}

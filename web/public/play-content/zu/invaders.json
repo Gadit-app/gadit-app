@@ -1,0 +1,836 @@
+{
+ "lang": "zu",
+ "no": [
+  [
+   "ilanga",
+   "inyanga"
+  ],
+  [
+   "inyanga",
+   "ilanga"
+  ],
+  [
+   "ilanga",
+   "inkanyezi:sky-star"
+  ],
+  [
+   "inkanyezi",
+   "ilanga:sky-sun"
+  ],
+  [
+   "umlomo",
+   "ulimi:body-tongue"
+  ],
+  [
+   "ulimi",
+   "umlomo:body-mouth"
+  ],
+  [
+   "ibhulukwe",
+   "umlenze:trouser-leg"
+  ],
+  [
+   "isitimela",
+   "isiteshi:station"
+  ],
+  [
+   "isiteshi",
+   "isitimela"
+  ],
+  [
+   "ikhasi",
+   "iphepha:sheet"
+  ],
+  [
+   "iphepha",
+   "ikhasi:page"
+  ],
+  [
+   "incwadi",
+   "ikhasi:page"
+  ],
+  [
+   "ibhola",
+   "umdlalo:game"
+  ],
+  [
+   "umdlalo",
+   "ibhola:soccer-game"
+  ],
+  [
+   "imvula",
+   "isimo:weather"
+  ],
+  [
+   "isimo",
+   "imvula"
+  ],
+  [
+   "ulwandle",
+   "umlomo:river-mouth"
+  ],
+  [
+   "ibala",
+   "isimo:shape"
+  ],
+  [
+   "isikhwama",
+   "ibhulukwe"
+  ],
+  [
+   "inkanyezi",
+   "isimo:shape"
+  ],
+  [
+   "usiba",
+   "iphiko:bird-wing"
+  ],
+  [
+   "itafula",
+   "ikhiye:answer-key"
+  ],
+  [
+   "iphepha",
+   "incwadi"
+  ],
+  [
+   "ucingo",
+   "isikhwama:bag"
+  ]
+ ],
+ "words": [
+  {
+   "w": "iphiko",
+   "n": "iphiko",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird-wing",
+     "g": "ingalo yenyoni yokundiza"
+    },
+    {
+     "id": "building-wing",
+     "g": "ingxenye yesakhiwo eceleni"
+    }
+   ]
+  },
+  {
+   "w": "inja",
+   "n": "inja",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "isilwane esikhonkothayo"
+    }
+   ]
+  },
+  {
+   "w": "ikati",
+   "n": "ikati",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "isilwane esithanda ubisi"
+    }
+   ]
+  },
+  {
+   "w": "umama",
+   "n": "umama",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "owesifazane okukhulisayo ekhaya"
+    }
+   ]
+  },
+  {
+   "w": "ubaba",
+   "n": "ubaba",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "owesilisa okukhulisayo ekhaya"
+    }
+   ]
+  },
+  {
+   "w": "ugogo",
+   "n": "ugogo",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "umama womzali wakho"
+    }
+   ]
+  },
+  {
+   "w": "umalume",
+   "n": "umalume",
+   "t": "family",
+   "s": [
+    {
+     "id": "uncle",
+     "g": "umfowabo kamama noma kababa"
+    }
+   ]
+  },
+  {
+   "w": "umlenze",
+   "n": "umlenze",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "ingxenye yokuhamba yomzimba"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "okusekela ifenisha phansi"
+    },
+    {
+     "id": "trouser-leg",
+     "g": "umgudu owodwa webhulukwe"
+    }
+   ]
+  },
+  {
+   "w": "umlomo",
+   "n": "umlomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-mouth",
+     "g": "indawo yokudla nokukhuluma"
+    },
+    {
+     "id": "opening",
+     "g": "imbobo engenhla yesikhwama"
+    },
+    {
+     "id": "river-mouth",
+     "g": "lapho umfula ungena olwandle"
+    }
+   ]
+  },
+  {
+   "w": "ulimi",
+   "n": "ulimi",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-tongue",
+     "g": "into emlonyeni enambithayo"
+    },
+    {
+     "id": "language",
+     "g": "indlela abantu abakhuluma ngayo"
+    }
+   ]
+  },
+  {
+   "w": "isandla",
+   "n": "isandla",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-hand",
+     "g": "ingxenye eneminwe emihlanu"
+    },
+    {
+     "id": "clock-hand",
+     "g": "umcibisholo ewashini"
+    }
+   ]
+  },
+  {
+   "w": "iso",
+   "n": "iso",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "indawo yokubona ebusweni"
+    }
+   ]
+  },
+  {
+   "w": "umkhono",
+   "n": "umkhono",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sleeve",
+     "g": "ingxenye yehembe yengalo"
+    },
+    {
+     "id": "handle",
+     "g": "okubanjwa enkomishini"
+    }
+   ]
+  },
+  {
+   "w": "isigqoko",
+   "n": "isigqoko",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "okugqokwa phezu kwekhanda"
+    },
+    {
+     "id": "lid",
+     "g": "okuvala ibhodlela noma ibhodwe"
+    }
+   ]
+  },
+  {
+   "w": "isikhwama",
+   "n": "isikhwama",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "bag",
+     "g": "into yokufaka izinto"
+    },
+    {
+     "id": "pocket",
+     "g": "indawo encane engutsheni"
+    }
+   ]
+  },
+  {
+   "w": "ibhulukwe",
+   "n": "ibhulukwe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "ingubo enemigudu emibili"
+    }
+   ]
+  },
+  {
+   "w": "ilanga",
+   "n": "ilanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-sun",
+     "g": "inkanyezi ekhanyisa emini"
+    },
+    {
+     "id": "day",
+     "g": "usuku olulodwa"
+    },
+    {
+     "id": "date",
+     "g": "inombolo yosuku kukhalenda"
+    }
+   ]
+  },
+  {
+   "w": "inyanga",
+   "n": "inyanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "okukhanya ebusuku phezulu"
+    },
+    {
+     "id": "month",
+     "g": "isikhathi samasonto amane"
+    }
+   ]
+  },
+  {
+   "w": "isimo",
+   "n": "isimo",
+   "t": "nature",
+   "s": [
+    {
+     "id": "weather",
+     "g": "indlela izulu elinjalo"
+    },
+    {
+     "id": "shape",
+     "g": "umumo wento oyibonayo"
+    },
+    {
+     "id": "state",
+     "g": "indlela into ekuyo manje"
+    }
+   ]
+  },
+  {
+   "w": "imvula",
+   "n": "imvula",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "amanzi avela emafwini"
+    }
+   ]
+  },
+  {
+   "w": "inkanyezi",
+   "n": "inkanyezi",
+   "t": "people",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "ukukhanya okuncane phezulu"
+    },
+    {
+     "id": "famous-person",
+     "g": "umuntu odume kakhulu"
+    },
+    {
+     "id": "star-shape",
+     "g": "umumo onezinhloko ezicijile"
+    }
+   ]
+  },
+  {
+   "w": "uthisha",
+   "n": "uthisha",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "ofundisa izingane esikoleni"
+    }
+   ]
+  },
+  {
+   "w": "umngane",
+   "n": "umngane",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "umuntu othanda ukudlala nawe"
+    }
+   ]
+  },
+  {
+   "w": "itafula",
+   "n": "itafula",
+   "t": "home",
+   "s": [
+    {
+     "id": "furniture-table",
+     "g": "ifenisha yokubeka izinto"
+    },
+    {
+     "id": "chart-table",
+     "g": "uhlu oluhlelwe emigqeni"
+    }
+   ]
+  },
+  {
+   "w": "umbhede",
+   "n": "umbhede",
+   "t": "home",
+   "s": [
+    {
+     "id": "sleep-bed",
+     "g": "indawo yokulala endlini"
+    },
+    {
+     "id": "flower-bed",
+     "g": "umhlabathi wezimbali ohlanziwe"
+    }
+   ]
+  },
+  {
+   "w": "ibala",
+   "n": "ibala",
+   "t": "home",
+   "s": [
+    {
+     "id": "colour",
+     "g": "ukubukeka njengobomvu noma luhlaza"
+    },
+    {
+     "id": "yard",
+     "g": "indawo evulekile ekhaya"
+    },
+    {
+     "id": "stain",
+     "g": "umaka ongcolile engutsheni"
+    }
+   ]
+  },
+  {
+   "w": "ucingo",
+   "n": "ucingo",
+   "t": "home",
+   "s": [
+    {
+     "id": "fence",
+     "g": "okubiyela indawo ngaphandle"
+    },
+    {
+     "id": "telephone",
+     "g": "into yokukhuluma ukude"
+    },
+    {
+     "id": "wire",
+     "g": "insimbi emide emincane"
+    }
+   ]
+  },
+  {
+   "w": "indlu",
+   "n": "indlu",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "isakhiwo sokuhlala abantu"
+    }
+   ]
+  },
+  {
+   "w": "isinkwa",
+   "n": "isinkwa",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "ukudla okwenziwa ngofulawa"
+    }
+   ]
+  },
+  {
+   "w": "ubisi",
+   "n": "ubisi",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "isiphuzo esimhlophe esiphuma enkomeni"
+    }
+   ]
+  },
+  {
+   "w": "ibhanana",
+   "n": "ibhanana",
+   "t": "food",
+   "s": [
+    {
+     "id": "banana",
+     "g": "isithelo eside esiphuzi"
+    }
+   ]
+  },
+  {
+   "w": "ukugijima",
+   "n": "ukugijima",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "ukuhamba ngokushesha ngezinyawo"
+    }
+   ]
+  },
+  {
+   "w": "ukulala",
+   "n": "ukulala",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "ukuvala amehlo uphumule"
+    }
+   ]
+  },
+  {
+   "w": "ukucula",
+   "n": "ukucula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sing",
+     "g": "ukukhipha amazwi ngomculo"
+    }
+   ]
+  },
+  {
+   "w": "isiteshi",
+   "n": "isiteshi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "station",
+     "g": "indawo yokuma kwezitimela"
+    },
+    {
+     "id": "channel",
+     "g": "umzila owodwa kuthelevishini"
+    }
+   ]
+  },
+  {
+   "w": "imoto",
+   "n": "imoto",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "into enamasondo yokuhamba"
+    }
+   ]
+  },
+  {
+   "w": "ibhasi",
+   "n": "ibhasi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "imoto enkulu yabagibeli"
+    }
+   ]
+  },
+  {
+   "w": "isitimela",
+   "n": "isitimela",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "izinqola ezihamba kojantshi"
+    }
+   ]
+  },
+  {
+   "w": "ikhiye",
+   "n": "ikhiye",
+   "t": "school",
+   "s": [
+    {
+     "id": "lock-key",
+     "g": "into yokuvula isivalo"
+    },
+    {
+     "id": "answer-key",
+     "g": "izimpendulo eziqondisa umsebenzi"
+    }
+   ]
+  },
+  {
+   "w": "usiba",
+   "n": "usiba",
+   "t": "school",
+   "s": [
+    {
+     "id": "feather",
+     "g": "okukhula enyonini ngaphandle"
+    },
+    {
+     "id": "pen",
+     "g": "into yokubhala oyibambayo"
+    }
+   ]
+  },
+  {
+   "w": "ikhasi",
+   "n": "ikhasi",
+   "t": "school",
+   "s": [
+    {
+     "id": "page",
+     "g": "uhlangothi olulodwa lwencwadi"
+    },
+    {
+     "id": "leaf",
+     "g": "okuhluma egatsheni lesihlahla"
+    }
+   ]
+  },
+  {
+   "w": "ikilasi",
+   "n": "ikilasi",
+   "t": "school",
+   "s": [
+    {
+     "id": "class-group",
+     "g": "iqembu labafundi ndawonye"
+    },
+    {
+     "id": "classroom",
+     "g": "igumbi lokufundela ndawonye"
+    }
+   ]
+  },
+  {
+   "w": "iphepha",
+   "n": "iphepha",
+   "t": "school",
+   "s": [
+    {
+     "id": "sheet",
+     "g": "into emhlophe yokubhala"
+    },
+    {
+     "id": "newspaper",
+     "g": "amakhasi anezindaba zanamuhla"
+    },
+    {
+     "id": "test-paper",
+     "g": "imibuzo ebhalelwa amamaki"
+    }
+   ]
+  },
+  {
+   "w": "incwadi",
+   "n": "incwadi",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "amakhasi aboshiwe okufunda"
+    }
+   ]
+  },
+  {
+   "w": "injabulo",
+   "n": "injabulo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "umuzwa omuhle enhliziyweni"
+    }
+   ]
+  },
+  {
+   "w": "usizi",
+   "n": "usizi",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sadness",
+     "g": "umuzwa osinda ngaphakathi"
+    }
+   ]
+  },
+  {
+   "w": "ukumangala",
+   "n": "ukumangala",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "surprise",
+     "g": "umuzwa uma ubone okusha"
+    }
+   ]
+  },
+  {
+   "w": "nkulu",
+   "n": "nkulu",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "okunesikhala esiningi"
+    }
+   ]
+  },
+  {
+   "w": "fushane",
+   "n": "fushane",
+   "t": "size",
+   "s": [
+    {
+     "id": "short",
+     "g": "okungeluli kude"
+    }
+   ]
+  },
+  {
+   "w": "isitolo",
+   "n": "isitolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "indawo yokuthenga izinto"
+    }
+   ]
+  },
+  {
+   "w": "ipaki",
+   "n": "ipaki",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "indawo yokudlala enotshani"
+    }
+   ]
+  },
+  {
+   "w": "ulwandle",
+   "n": "ulwandle",
+   "t": "places",
+   "s": [
+    {
+     "id": "sea",
+     "g": "amanzi amaningi anosawoti"
+    }
+   ]
+  },
+  {
+   "w": "ibhola",
+   "n": "ibhola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball-object",
+     "g": "into eyindilinga yokudlala"
+    },
+    {
+     "id": "soccer-game",
+     "g": "umdlalo wezinyawo enkundleni"
+    }
+   ]
+  },
+  {
+   "w": "umdlalo",
+   "n": "umdlalo",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "into yokuzijabulisa ngemithetho"
+    },
+    {
+     "id": "stage-play",
+     "g": "indaba edlalwa phambi kwabantu"
+    }
+   ]
+  },
+  {
+   "w": "ithoyizi",
+   "n": "ithoyizi",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy",
+     "g": "into yezingane yokudlala"
+    }
+   ]
+  }
+ ]
+}

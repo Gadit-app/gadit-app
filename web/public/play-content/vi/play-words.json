@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "mèo",
+   "meaning": "Con vật nhỏ, thường bắt chuột.",
+   "examples": [
+    "Con mèo ngủ trên ghế.",
+    "Em vuốt mèo rất nhẹ.",
+    "Bức tranh có mèo và cá."
+   ]
+  },
+  {
+   "word": "chó",
+   "meaning": "Con vật hay giữ nhà và thích chạy theo người.",
+   "examples": [
+    "Con chó chạy ra sân.",
+    "Em cho chó uống nước.",
+    "Tiếng chó làm em chú ý."
+   ]
+  },
+  {
+   "word": "cá",
+   "meaning": "Con vật sống dưới nước và bơi bằng vây.",
+   "examples": [
+    "Con cá bơi rất nhanh.",
+    "Em nhìn cá trong bể.",
+    "Bé thích vẽ cá màu vàng."
+   ]
+  },
+  {
+   "word": "chim",
+   "meaning": "Con vật có cánh, biết bay và hót.",
+   "examples": [
+    "Con chim đậu trên cành.",
+    "Em nghe chim hót sớm.",
+    "Bức tranh có chim và cây."
+   ]
+  },
+  {
+   "word": "bàn",
+   "meaning": "Đồ dùng có mặt phẳng để đặt đồ hoặc học bài.",
+   "examples": [
+    "Quyển sách ở trên bàn.",
+    "Em ngồi vào bàn học.",
+    "Mẹ lau bàn sạch sẽ."
+   ]
+  },
+  {
+   "word": "ghế",
+   "meaning": "Đồ dùng để ngồi.",
+   "examples": [
+    "Em ngồi lên ghế gỗ.",
+    "Chiếc ghế ở cạnh bàn.",
+    "Bé đặt cặp lên ghế."
+   ]
+  },
+  {
+   "word": "cửa",
+   "meaning": "Vật để đóng mở lối ra vào.",
+   "examples": [
+    "Em mở cửa cho gió vào.",
+    "Con mèo nằm cạnh cửa.",
+    "Mẹ đóng cửa trước giờ ngủ."
+   ]
+  },
+  {
+   "word": "giường",
+   "meaning": "Đồ dùng để nằm ngủ.",
+   "examples": [
+    "Em nhảy xuống giường.",
+    "Gối ở trên giường.",
+    "Bé ngồi đọc sách trên giường."
+   ]
+  },
+  {
+   "word": "cơm",
+   "meaning": "Món ăn làm từ gạo đã nấu chín.",
+   "examples": [
+    "Em ăn cơm cùng gia đình.",
+    "Bát cơm còn nóng.",
+    "Mẹ xới cơm cho em."
+   ]
+  },
+  {
+   "word": "sữa",
+   "meaning": "Thức uống màu trắng, giúp cơ thể lớn lên.",
+   "examples": [
+    "Em uống sữa mỗi sáng.",
+    "Hộp sữa để trong bếp.",
+    "Bé thích sữa ấm."
+   ]
+  },
+  {
+   "word": "bánh",
+   "meaning": "Món ăn làm từ bột hoặc gạo, thường có vị ngon.",
+   "examples": [
+    "Em chia bánh cho bạn.",
+    "Chiếc bánh có mùi thơm.",
+    "Mẹ mua bánh sau giờ học."
+   ]
+  },
+  {
+   "word": "táo",
+   "meaning": "Quả tròn, giòn, thường có vị ngọt.",
+   "examples": [
+    "Em rửa táo trước khi ăn.",
+    "Quả táo nằm trên đĩa.",
+    "Bé thích táo giòn."
+   ]
+  },
+  {
+   "word": "mẹ",
+   "meaning": "Người phụ nữ chăm sóc em trong gia đình.",
+   "examples": [
+    "Em ôm mẹ trước giờ ngủ.",
+    "Hôm nay mẹ đưa em đi học.",
+    "Buổi tối mẹ đọc sách cùng em."
+   ]
+  },
+  {
+   "word": "bà",
+   "meaning": "Mẹ của cha hoặc mẹ.",
+   "examples": [
+    "Em chào bà mỗi sáng.",
+    "Chiều nay bà tưới cây.",
+    "Em ngồi nghe bà kể chuyện."
+   ]
+  },
+  {
+   "word": "anh",
+   "meaning": "Người con trai lớn hơn em trong gia đình.",
+   "examples": [
+    "Em chơi bóng cùng anh.",
+    "Buổi tối anh giúp em học.",
+    "Sáng nay anh đạp xe đi học."
+   ]
+  },
+  {
+   "word": "tay",
+   "meaning": "Bộ phận dùng để cầm, nắm và vỗ.",
+   "examples": [
+    "Em rửa tay bằng xà phòng.",
+    "Bé vỗ tay theo nhạc.",
+    "Mẹ nắm tay em qua đường."
+   ]
+  },
+  {
+   "word": "mắt",
+   "meaning": "Bộ phận trên mặt dùng để nhìn.",
+   "examples": [
+    "Em nhắm mắt khi ngủ.",
+    "Bé mở to mắt nhìn tranh.",
+    "Cát bay vào mắt nên em chớp liên tục."
+   ]
+  },
+  {
+   "word": "mũi",
+   "meaning": "Bộ phận trên mặt dùng để ngửi và thở.",
+   "examples": [
+    "Em hít hoa bằng mũi.",
+    "Bé chạm nhẹ vào mũi.",
+    "Kính nằm trên mũi của ông."
+   ]
+  },
+  {
+   "word": "cây",
+   "meaning": "Loài thực vật có thân, cành và lá.",
+   "examples": [
+    "Sân trường có nhiều cây.",
+    "Em tưới cây mỗi chiều.",
+    "Chim đậu trên cây cao."
+   ]
+  },
+  {
+   "word": "hoa",
+   "meaning": "Phần đẹp của cây, thường có màu và mùi thơm.",
+   "examples": [
+    "Mẹ cắm hoa vào lọ.",
+    "Bức tranh có hoa đỏ.",
+    "Em ngửi hoa ngoài sân."
+   ]
+  },
+  {
+   "word": "lá",
+   "meaning": "Phần mỏng màu xanh mọc trên cành.",
+   "examples": [
+    "Gió làm lá rung nhẹ.",
+    "Em nhặt lá rơi dưới gốc cây.",
+    "Con sâu bò trên lá."
+   ]
+  },
+  {
+   "word": "mây",
+   "meaning": "Đám trắng hoặc xám trôi trên trời.",
+   "examples": [
+    "Trên trời có nhiều mây.",
+    "Em nhìn mây qua cửa sổ.",
+    "Gió đẩy mây đi xa."
+   ]
+  },
+  {
+   "word": "mưa",
+   "meaning": "Nước từ trên trời rơi xuống.",
+   "examples": [
+    "Chiều nay có mưa nhẹ.",
+    "Tiếng mưa nghe rất êm.",
+    "Mẹ đóng cửa vì mưa."
+   ]
+  },
+  {
+   "word": "nắng",
+   "meaning": "Ánh sáng và hơi ấm từ mặt trời.",
+   "examples": [
+    "Sáng nay có nắng đẹp.",
+    "Em đội mũ khi nắng lên.",
+    "Cây ngoài sân gặp nắng nên sáng hơn."
+   ]
+  },
+  {
+   "word": "gió",
+   "meaning": "Không khí chuyển động mà ta có thể cảm thấy.",
+   "examples": [
+    "Chiều nay có gió mát.",
+    "Em nghe gió ngoài cửa.",
+    "Lá bay theo gió."
+   ]
+  },
+  {
+   "word": "sông",
+   "meaning": "Dòng nước lớn chảy trên mặt đất.",
+   "examples": [
+    "Con thuyền đi trên sông.",
+    "Em vẽ sông và núi.",
+    "Hai bờ sông có nhiều cây."
+   ]
+  },
+  {
+   "word": "sách",
+   "meaning": "Đồ để đọc, có nhiều trang giấy.",
+   "examples": [
+    "Em mở sách ra đọc.",
+    "Quyển sách ở trong cặp.",
+    "Mẹ mua sách cho em."
+   ]
+  },
+  {
+   "word": "vở",
+   "meaning": "Tập giấy đóng lại để viết bài.",
+   "examples": [
+    "Em viết bài vào vở.",
+    "Quyển vở có bìa xanh.",
+    "Bạn để vở trên bàn."
+   ]
+  },
+  {
+   "word": "bút chì",
+   "meaning": "Đồ dùng để viết hoặc vẽ, có ruột than.",
+   "examples": [
+    "Em gọt bút chì thật nhọn.",
+    "Bạn để bút chì trong hộp.",
+    "Cô dùng bút chì để vẽ."
+   ]
+  },
+  {
+   "word": "bảng",
+   "meaning": "Mặt phẳng để viết chữ lên trong lớp học.",
+   "examples": [
+    "Cô viết lên bảng.",
+    "Em lau bảng sau giờ học.",
+    "Chữ trên bảng rất rõ."
+   ]
+  },
+  {
+   "word": "lớp",
+   "meaning": "Nơi học sinh ngồi học cùng nhau.",
+   "examples": [
+    "Em vào lớp đúng giờ.",
+    "Cả lớp cùng hát.",
+    "Tranh treo ở trong lớp."
+   ]
+  },
+  {
+   "word": "bóng",
+   "meaning": "Đồ tròn để đá, ném hoặc chơi.",
+   "examples": [
+    "Em đá bóng ngoài sân.",
+    "Quả bóng lăn qua cửa.",
+    "Bạn ôm bóng màu đỏ."
+   ]
+  },
+  {
+   "word": "diều",
+   "meaning": "Đồ chơi bay trên trời nhờ gió.",
+   "examples": [
+    "Em thả diều khi có gió.",
+    "Chiếc diều bay rất cao.",
+    "Anh cầm diều chạy trên cỏ."
+   ]
+  },
+  {
+   "word": "búp bê",
+   "meaning": "Đồ chơi giống em bé hoặc người nhỏ.",
+   "examples": [
+    "Em chải tóc cho búp bê.",
+    "Bạn đặt búp bê lên ghế.",
+    "Bé ôm búp bê khi ngủ."
+   ]
+  },
+  {
+   "word": "đỏ",
+   "meaning": "Có màu như quả dâu chín.",
+   "examples": [
+    "Quả táo này đỏ.",
+    "Cái nơ của em đỏ.",
+    "Bông hoa ngoài sân đỏ."
+   ]
+  },
+  {
+   "word": "xanh",
+   "meaning": "Có màu như lá non hoặc bầu trời trong.",
+   "examples": [
+    "Lá non rất xanh.",
+    "Cái cặp của em xanh.",
+    "Bầu trời hôm nay xanh."
+   ]
+  },
+  {
+   "word": "chạy",
+   "meaning": "Di chuyển thật nhanh bằng chân.",
+   "examples": [
+    "Em chạy quanh sân.",
+    "Bạn nhỏ chạy rất nhanh.",
+    "Chuông reo là các em chạy vào lớp."
+   ]
+  },
+  {
+   "word": "đọc",
+   "meaning": "Nhìn chữ và hiểu điều chữ nói.",
+   "examples": [
+    "Em đọc truyện mỗi tối.",
+    "Bạn thích đọc sách tranh.",
+    "Cô mời cả lớp đọc to."
+   ]
+  },
+  {
+   "word": "vui",
+   "meaning": "Có cảm giác thích và dễ chịu.",
+   "examples": [
+    "Em thấy vui khi được vẽ.",
+    "Cả lớp rất vui.",
+    "Mẹ cười nên em vui."
+   ]
+  },
+  {
+   "word": "nhảy",
+   "meaning": "Bật người lên khỏi mặt đất.",
+   "examples": [
+    "Em nhảy theo nhạc.",
+    "Bạn nhỏ nhảy qua vạch.",
+    "Bé thích nhảy ngoài sân."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "kiên cường",
+   "meaning": "vững vàng, không dễ bỏ cuộc",
+   "examples": [
+    "Bạn ấy rất kiên cường khi gặp bài khó.",
+    "Cả lớp khâm phục tinh thần kiên cường của bạn ấy.",
+    "Người đọc cần kiên cường trước những thử thách dài."
+   ]
+  },
+  {
+   "word": "tỉ mỉ",
+   "meaning": "chú ý từng chi tiết nhỏ",
+   "examples": [
+    "Bạn ấy làm bài rất tỉ mỉ mỗi ngày.",
+    "Người biên tập đọc lại rất tỉ mỉ trước khi in.",
+    "Tính tỉ mỉ giúp công việc ít sai hơn."
+   ]
+  },
+  {
+   "word": "nỗ lực",
+   "meaning": "cố gắng bền bỉ để đạt mục tiêu",
+   "examples": [
+    "Cả nhóm nỗ lực hoàn thành báo cáo đúng hạn.",
+    "Bạn ấy luôn nỗ lực trong từng buổi học.",
+    "Sự nỗ lực thường đem lại tiến bộ rõ rệt."
+   ]
+  },
+  {
+   "word": "thận trọng",
+   "meaning": "biết cân nhắc kỹ để tránh sai sót",
+   "examples": [
+    "Em nên thận trọng khi chọn nguồn tài liệu.",
+    "Người viết thận trọng với từng con số.",
+    "Thái độ thận trọng giúp cuộc họp hiệu quả hơn."
+   ]
+  },
+  {
+   "word": "linh hoạt",
+   "meaning": "dễ thay đổi cách làm cho phù hợp",
+   "examples": [
+    "Bạn ấy rất linh hoạt trong lúc giải bài.",
+    "Nhóm cần linh hoạt khi lịch học đổi.",
+    "Cách trình bày linh hoạt làm bài viết dễ đọc."
+   ]
+  },
+  {
+   "word": "minh bạch",
+   "meaning": "rõ ràng, không che giấu",
+   "examples": [
+    "Quy trình tuyển chọn khá minh bạch với mọi người.",
+    "Bản báo cáo minh bạch về chi phí và thời gian.",
+    "Thông tin minh bạch giúp người đọc yên tâm."
+   ]
+  },
+  {
+   "word": "bền bỉ",
+   "meaning": "duy trì cố gắng lâu dài, không dễ nản",
+   "examples": [
+    "Bạn ấy bền bỉ luyện đọc mỗi sáng.",
+    "Tinh thần bền bỉ giúp nhóm đi xa hơn.",
+    "Công việc này cần sự bền bỉ từng ngày."
+   ]
+  },
+  {
+   "word": "chín chắn",
+   "meaning": "suy nghĩ kỹ và cư xử hợp lý",
+   "examples": [
+    "Bạn ấy ngày càng chín chắn trong lời nói.",
+    "Quyết định chín chắn thường tránh nhiều rắc rối.",
+    "Người đọc chín chắn không vội tin mọi tin đồn."
+   ]
+  },
+  {
+   "word": "tận tâm",
+   "meaning": "hết lòng với việc mình làm",
+   "examples": [
+    "Cô giáo rất tận tâm với từng học sinh.",
+    "Người hướng dẫn tận tâm nên ai cũng tiến bộ.",
+    "Một người tận tâm thường được tin cậy."
+   ]
+  },
+  {
+   "word": "điềm tĩnh",
+   "meaning": "giữ bình tĩnh, không cuống",
+   "examples": [
+    "Bạn ấy vẫn điềm tĩnh trước giờ thuyết trình.",
+    "Người điềm tĩnh thường xử lý việc tốt hơn.",
+    "Thái độ điềm tĩnh làm cả nhóm yên tâm."
+   ]
+  },
+  {
+   "word": "nhạy bén",
+   "meaning": "nhanh nhận ra điều quan trọng",
+   "examples": [
+    "Bạn ấy rất nhạy bén với các lỗi nhỏ.",
+    "Người đọc nhạy bén sẽ hiểu ý tác giả sớm.",
+    "Sự nhạy bén giúp cuộc trao đổi trôi chảy."
+   ]
+  },
+  {
+   "word": "khẩn trương",
+   "meaning": "nhanh chóng và nghiêm túc",
+   "examples": [
+    "Cả nhóm làm việc khẩn trương trước hạn nộp.",
+    "Không khí khẩn trương bao trùm phòng học.",
+    "Bạn ấy khẩn trương hoàn tất phần còn lại."
+   ]
+  },
+  {
+   "word": "thiết thực",
+   "meaning": "gần nhu cầu thật, có ích rõ ràng",
+   "examples": [
+    "Lời góp ý này rất thiết thực cho bài viết.",
+    "Chúng tôi cần giải pháp thiết thực hơn.",
+    "Kinh nghiệm thiết thực thường đến từ việc làm."
+   ]
+  },
+  {
+   "word": "sâu sắc",
+   "meaning": "có chiều sâu về hiểu biết hoặc cảm nhận",
+   "examples": [
+    "Bài bình luận khá sâu sắc và dễ nhớ.",
+    "Bạn ấy đặt câu hỏi sâu sắc trong buổi thảo luận.",
+    "Một nhận xét sâu sắc có thể mở rộng suy nghĩ."
+   ]
+  },
+  {
+   "word": "khách quan",
+   "meaning": "dựa trên sự thật, không thiên vị",
+   "examples": [
+    "Người viết cần khách quan khi nhận xét sách.",
+    "Bài báo khách quan nên được nhiều người tin.",
+    "Thảo luận khách quan giúp nhóm hiểu nhau hơn."
+   ]
+  },
+  {
+   "word": "công bằng",
+   "meaning": "không thiên vị, đối xử hợp lý",
+   "examples": [
+    "Người quản lý rất công bằng với mọi thành viên.",
+    "Một luật chơi công bằng làm ai cũng thoải mái.",
+    "Cách chấm điểm công bằng khiến lớp hài lòng."
+   ]
+  },
+  {
+   "word": "ngăn nắp",
+   "meaning": "được sắp xếp gọn và có thứ tự",
+   "examples": [
+    "Bàn học ngăn nắp giúp em dễ tìm sách.",
+    "Hồ sơ ngăn nắp làm công việc nhanh hơn.",
+    "Phòng đọc ngăn nắp tạo cảm giác dễ chịu."
+   ]
+  },
+  {
+   "word": "gọn gàng",
+   "meaning": "sạch sẽ và không bừa bộn",
+   "examples": [
+    "Bạn ấy ăn mặc gọn gàng mỗi ngày.",
+    "Góc làm việc gọn gàng giúp tập trung hơn.",
+    "Bài trình bày gọn gàng rất dễ theo dõi."
+   ]
+  },
+  {
+   "word": "độc lập",
+   "meaning": "tự quyết, không phụ thuộc người khác",
+   "examples": [
+    "Bạn ấy sống khá độc lập từ sớm.",
+    "Người đọc độc lập thường có ý kiến riêng.",
+    "Tư duy độc lập rất cần trong học tập."
+   ]
+  },
+  {
+   "word": "kỷ luật",
+   "meaning": "sự tuân theo quy tắc và giờ giấc",
+   "examples": [
+    "Kỷ luật giúp lớp học hoạt động trật tự.",
+    "Bạn ấy có kỷ luật nên luôn đúng giờ.",
+    "Một đội mạnh cần kỷ luật trong từng việc."
+   ]
+  },
+  {
+   "word": "trách nhiệm",
+   "meaning": "phần việc phải làm và chịu về kết quả",
+   "examples": [
+    "Bạn ấy có trách nhiệm với công việc chung.",
+    "Nhận lỗi cũng là trách nhiệm của mỗi người.",
+    "Ý thức trách nhiệm làm nhóm đáng tin hơn."
+   ]
+  },
+  {
+   "word": "sáng suốt",
+   "meaning": "biết chọn điều hợp lý trong lúc khó",
+   "examples": [
+    "Bạn ấy khá sáng suốt khi sắp xếp thời gian.",
+    "Quyết định sáng suốt giúp tiết kiệm công sức.",
+    "Người lãnh đạo sáng suốt khiến nhóm yên tâm."
+   ]
+  },
+  {
+   "word": "nhẫn nại",
+   "meaning": "chịu khó lâu dài mà không nóng vội",
+   "examples": [
+    "Bạn ấy nhẫn nại giải từng câu khó.",
+    "Sự nhẫn nại giúp người học tiến bộ đều.",
+    "Công việc này cần nhẫn nại hơn là vội vàng."
+   ]
+  },
+  {
+   "word": "quyết đoán",
+   "meaning": "dám chọn nhanh và rõ ràng khi cần",
+   "examples": [
+    "Bạn ấy rất quyết đoán trong lúc phân công.",
+    "Người quyết đoán thường giữ nhịp công việc tốt.",
+    "Một lựa chọn quyết đoán có thể tiết kiệm thời gian."
+   ]
+  },
+  {
+   "word": "trung thực",
+   "meaning": "nói và làm đúng với sự thật",
+   "examples": [
+    "Bạn ấy trung thực khi tự nhận sai sót.",
+    "Bài viết trung thực tạo được lòng tin.",
+    "Người trung thực thường được bạn bè quý mến."
+   ]
+  },
+  {
+   "word": "khiêm tốn",
+   "meaning": "không tự đề cao mình",
+   "examples": [
+    "Dù giỏi bạn ấy vẫn rất khiêm tốn.",
+    "Thái độ khiêm tốn làm cuộc trò chuyện dễ chịu.",
+    "Người khiêm tốn thường lắng nghe kỹ hơn."
+   ]
+  },
+  {
+   "word": "hài hòa",
+   "meaning": "phù hợp với nhau, tạo cảm giác dễ chịu",
+   "examples": [
+    "Màu sắc hài hòa làm trang sách đẹp hơn.",
+    "Lịch học hài hòa giúp ai cũng thoải mái.",
+    "Một bài viết hài hòa cần ý và lời ăn khớp."
+   ]
+  },
+  {
+   "word": "ổn định",
+   "meaning": "giữ trạng thái vững và ít thay đổi",
+   "examples": [
+    "Kết quả học tập của bạn ấy khá ổn định.",
+    "Mạng ổn định giúp buổi học trực tuyến suôn sẻ.",
+    "Giọng nói ổn định làm bài thuyết trình rõ hơn."
+   ]
+  },
+  {
+   "word": "hiệu quả",
+   "meaning": "đạt kết quả tốt với ít tốn kém",
+   "examples": [
+    "Cách ôn này khá hiệu quả cho kỳ kiểm tra.",
+    "Làm việc theo nhóm có thể rất hiệu quả.",
+    "Một kế hoạch hiệu quả cần mục tiêu rõ ràng."
+   ]
+  },
+  {
+   "word": "tiến bộ",
+   "meaning": "khá hơn trước qua quá trình rèn luyện",
+   "examples": [
+    "Bạn ấy tiến bộ rõ sau một tháng đọc sách.",
+    "Sự tiến bộ nhỏ mỗi ngày rất đáng quý.",
+    "Cả nhóm đều tiến bộ nhờ góp ý đều đặn."
+   ]
+  },
+  {
+   "word": "phát triển",
+   "meaning": "lớn mạnh hoặc tốt hơn theo thời gian",
+   "examples": [
+    "Thói quen đọc giúp tư duy phát triển nhanh.",
+    "Thành phố phát triển nên dịch vụ rất thuận tiện.",
+    "Kỹ năng này phát triển qua nhiều lần thực hành."
+   ]
+  },
+  {
+   "word": "cải thiện",
+   "meaning": "làm cho tốt hơn trước",
+   "examples": [
+    "Bạn ấy muốn cải thiện cách ghi chú.",
+    "Chúng ta cần cải thiện chất lượng bài viết.",
+    "Thói quen ngủ sớm giúp cải thiện sự tập trung."
+   ]
+  },
+  {
+   "word": "thích nghi",
+   "meaning": "làm quen để phù hợp hoàn cảnh mới",
+   "examples": [
+    "Bạn ấy thích nghi nhanh với lớp mới.",
+    "Người đọc tốt biết thích nghi với nhiều thể loại.",
+    "Nhóm đã thích nghi sau khi lịch thay đổi."
+   ]
+  },
+  {
+   "word": "đánh giá",
+   "meaning": "nhận xét mức độ tốt xấu dựa trên tiêu chí",
+   "examples": [
+    "Giáo viên đánh giá bài làm rất rõ ràng.",
+    "Bạn nên đánh giá nguồn tin trước khi dùng.",
+    "Chúng tôi đánh giá cao ý tưởng đó."
+   ]
+  },
+  {
+   "word": "điều chỉnh",
+   "meaning": "sửa đổi cho phù hợp hơn",
+   "examples": [
+    "Bạn ấy điều chỉnh kế hoạch sau buổi họp.",
+    "Cần điều chỉnh tốc độ nói cho dễ nghe.",
+    "Nhóm điều chỉnh mục tiêu để kịp thời gian."
+   ]
+  },
+  {
+   "word": "hợp tác",
+   "meaning": "cùng làm việc với nhau để đạt mục tiêu",
+   "examples": [
+    "Hai lớp hợp tác tổ chức ngày hội sách.",
+    "Biết lắng nghe sẽ giúp hợp tác tốt hơn.",
+    "Chúng tôi hợp tác rất ăn ý trong dự án."
+   ]
+  },
+  {
+   "word": "đảm nhận",
+   "meaning": "phụ trách và thực hiện một phần việc",
+   "examples": [
+    "Bạn ấy đảm nhận phần mở đầu của bài nói.",
+    "Mỗi người đảm nhận một nhiệm vụ riêng.",
+    "Anh ấy đảm nhận việc tổng hợp tài liệu."
+   ]
+  },
+  {
+   "word": "ưu tiên",
+   "meaning": "đặt lên trước vì quan trọng hơn",
+   "examples": [
+    "Bạn nên ưu tiên việc cần gấp trước.",
+    "Nhóm ưu tiên chất lượng hơn số lượng.",
+    "Trong tuần này tôi ưu tiên nghỉ ngơi và đọc sách."
+   ]
+  },
+  {
+   "word": "tích lũy",
+   "meaning": "gom góp dần theo thời gian",
+   "examples": [
+    "Bạn ấy tích lũy từ mới qua mỗi bài đọc.",
+    "Kinh nghiệm được tích lũy sau nhiều lần thực hành.",
+    "Thói quen tốt tích lũy thành kết quả lớn."
+   ]
+  },
+  {
+   "word": "khám phá",
+   "meaning": "tìm ra điều mới bằng quan sát hoặc trải nghiệm",
+   "examples": [
+    "Người học thích khám phá những ý tưởng khác nhau.",
+    "Bạn ấy khám phá ra cách học phù hợp.",
+    "Đọc sách giúp ta khám phá nhiều góc nhìn mới."
+   ]
+  }
+ ]
+}

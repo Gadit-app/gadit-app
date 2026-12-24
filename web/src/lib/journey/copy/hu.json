@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Kártyáim",
+  "count": {
+   "one": "A gyűjteményedben {n} / {of} szó van",
+   "other": "A gyűjteményedben {n} / {of} szó van"
+  },
+  "signIn": "Jelentkezz be, hogy lásd a kártyáidat",
+  "loading": "Nyílnak a kártyáid",
+  "failed": "A kártyák nem töltődtek be",
+  "retry": "Próbáld újra",
+  "todayTitle": "Mai kártyák",
+  "todayCount": {
+   "one": "{n} kártya vár",
+   "other": "{n} kártya vár"
+  },
+  "start": "Kezdés",
+  "doneToday": "Mára kész. A következő kártyák holnap várnak",
+  "fewWords": "A kártyák akkor nyílnak ki, ha már van három szavad",
+  "noWords": "Minden szó, amit megnézel a Gadit appban, itt kártya lesz",
+  "whichMeaning": "Mit jelent ez a szó?",
+  "whichWord": "Melyik szó illik a jelentéshez?",
+  "whichOdd": "Melyik szó nem illik ide?",
+  "whichSense": "Van értelme ennek a mondatnak?",
+  "senseYes": "Van értelme",
+  "senseNo": "Nincs értelme",
+  "whichBuild": "Rakd ki azt a szót, ami illik a jelentéshez",
+  "hear": "Hallgasd meg",
+  "lesson": "Ez a jó válasz",
+  "next": "Következő kártya",
+  "finish": "Vissza a kártyáimhoz",
+  "of": "{n} / {of}",
+  "star": "Csillag {n} / {of}",
+  "known": "Ez a szó már a gyűjteményedben van",
+  "kept": "Emlékeztél rá",
+  "again": "A kártya holnap visszajön. Semmi sem veszett el",
+  "practice": "Gyakorlás",
+  "frameUp": "Új keret: {f}",
+  "frames": {
+   "plain": "Sima",
+   "silver": "Ezüst",
+   "gold": "Arany",
+   "rainbow": "Szivárvány",
+   "diamond": "Gyémánt"
+  },
+  "sections": {
+   "index": "A gyűjteményben",
+   "started": "Úton a gyűjteménybe",
+   "fresh": "Zárt kártyák"
+  },
+  "opensTomorrow": "Holnap nyílik",
+  "ready": "Nyitható",
+  "found": "Megtalálva: {d}",
+  "back": "Vissza",
+  "worth": "Értéke: {n} Wordies",
+  "top": "A legmagasabb keret: Gyémánt",
+  "demo": "Mintakártyák, ilyenek lesznek pár hónap múlva",
+  "run": "Fuss az erődhöz",
+  "plain": "Ugyanezek a kérdések, 3D nélkül, lassabb eszközhöz",
+  "plainMain": "Kártyák indítása",
+  "fortSmall": "Vagy fuss 3D-ben az erődhöz",
+  "backGames": "Vissza a játékokhoz",
+  "waitIn": {
+   "one": "{n} kártya vár rád az erődben",
+   "other": "{n} kártya vár rád az erődben"
+  },
+  "shop": "Bolt",
+  "map": "Térképem",
+  "fortN": "Erőd {n}",
+  "close": "Bezárás"
+ },
+ "run": {
+  "title": "Út az erődhöz",
+  "demo": "Ez egy mintajáték. A többi futó csak mintafigura, nem valódi gyerek",
+  "holds": {
+   "one": "{name} {n} szót tart az erődben",
+   "other": "{name} {n} szót tart az erődben"
+  },
+  "goFree": "Fuss az erődhöz, és szabadítsd ki őket",
+  "how": "Irányítsd a futót balra és jobbra, ugord át a kockákat, és gyűjts szikrákat",
+  "go": "Futás",
+  "sparks": "Szikrák",
+  "place": "Helyezés: {p} / {of}",
+  "left": "Balra",
+  "right": "Jobbra",
+  "jump": "Ugrás",
+  "exit": "Kilépés",
+  "hintTouch": "Húzz balra és jobbra a mozgáshoz, felfelé az ugráshoz",
+  "hintMouse": "Mozgasd az egeret balra és jobbra, kattints az ugráshoz",
+  "arrived": "Megérkeztél. Ez {name} erődje",
+  "second": "Még egy próba egy szóért, ami még ketrecben van",
+  "newToday": "Ma új szavak várnak az erődben",
+  "freed": "A szó kiszabadult",
+  "held": "{name} még fogva tartja ezt a szót. Holnap újra vár, és semmi sem veszett el",
+  "nextWord": "Következő szó",
+  "openGate": "Nyisd ki az erődöt",
+  "opened": "Az erőd nyitva van",
+  "freedCount": {
+   "one": "Kiszabadítottál {n} / {of} szót",
+   "other": "Kiszabadítottál {n} / {of} szót"
+  },
+  "nextFort": "Tovább a következő erődhöz",
+  "backIndex": "Vissza a kártyáimhoz",
+  "stillHolds": {
+   "one": "{name} még {n} szót tart fogva",
+   "other": "{name} még {n} szót tart fogva"
+  },
+  "waitTomorrow": "Holnap várnak itt ebben az erődben, és semmi sem veszett el",
+  "alsoNow": "Most ők is a saját erődjükhöz futnak: {names}",
+  "earlierToday": "Ma korábban ők futottak itt: {names}",
+  "worldToday": {
+   "one": "Ma a gyerekek együtt {n} szót szabadítottak ki",
+   "other": "Ma a gyerekek együtt {n} szót szabadítottak ki"
+  },
+  "tomorrow": "A következő erődben új szörny vár",
+  "pickRoad": "Melyik úton indulsz hozzá?",
+  "picked": "Ezt választottad: {name}",
+  "roads": [
+   "Az erdei út",
+   "A sivatagi út",
+   "A jeges út"
+  ],
+  "ownWord": "Ezt a szót te kerested ki",
+  "listWord": "Szó a listádról",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Térképem",
+  "noneToday": "A mai szavak már szabadok. A következő erőd holnap nyílik",
+  "fewWords": "Az első erőd akkor nyílik ki, ha már van három szavad",
+  "signIn": "Jelentkezz be, hogy fuss az erődhöz",
+  "loading": "Készül az út",
+  "failed": "Az út nem töltődött be",
+  "monsters": [
+   "Habzsi",
+   "Szundi",
+   "Ugribugri"
+  ],
+  "sample": "Mintafutó"
+ },
+ "map": {
+  "trees": {
+   "one": "A gyűjteményedben {n} szó {n} fát ültetett a világodba",
+   "other": "A gyűjteményedben {n} szó {n} fát ültetett a világodba"
+  },
+  "none": "Minden szó, amit tudsz, egy fát ültet a világodba",
+  "here": "Itt vagy",
+  "opened": "Nyitva",
+  "locked": "Zárva",
+  "friend": "{name} most már a barátod",
+  "waits": "{name} vár rád",
+  "later": "Tovább az úton",
+  "treesHere": {
+   "one": "Itt {n} fa nőtt",
+   "other": "Itt {n} fa nőtt"
+  },
+  "signIn": "Jelentkezz be, hogy lásd a térképedet",
+  "loading": "Gurul ki a térkép",
+  "failed": "A térkép nem töltődött be"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Póló",
+   "hat": "Fejre",
+   "back": "Hátra",
+   "pet": "Kis társ"
+  },
+  "free": "Ingyenes",
+  "mine": "Az enyém",
+  "wearing": "Most ezt viseled",
+  "buy": "Megveszem. Ár: {n} Wordies",
+  "short": {
+   "one": "Még {n} Wordies kell",
+   "other": "Még {n} Wordies kell"
+  },
+  "how": "Minden ismert szóért jár Wordies. Amit megveszel, az örökre a tiéd",
+  "signIn": "Jelentkezz be, hogy belépj a boltba",
+  "loading": "Nyílik a bolt",
+  "failed": "A bolt nem töltődött be",
+  "bought": "Megvan! Ez már örökre a tiéd",
+  "price": "Ár: {n} Wordies",
+  "earn": {
+   "one": "Akkor jár, ha elérsz {n} szót",
+   "other": "Akkor jár, ha elérsz {n} szót"
+  },
+  "earnMore": {
+   "one": "Ha még {n} szó bekerül a gyűjteményedbe, a tiéd lesz. Ezt nem lehet megvenni",
+   "other": "Ha még {n} szó bekerül a gyűjteményedbe, a tiéd lesz. Ezt nem lehet megvenni"
+  }
+ },
+ "items": {
+  "shirt-teal": "Türkiz",
+  "shirt-red": "Piros",
+  "shirt-blue": "Kék",
+  "shirt-green": "Zöld",
+  "shirt-purple": "Lila",
+  "shirt-pink": "Pink",
+  "shirt-orange": "Narancs",
+  "shirt-black": "Fekete",
+  "shirt-white": "Fehér",
+  "shirt-gold": "Arany",
+  "shirt-silver": "Ezüst",
+  "shirt-ice": "Gyémánt",
+  "hat-cap": "Sapka",
+  "hat-party": "Bulis sapka",
+  "hat-ears": "Nyuszifülek",
+  "hat-wizard": "Varázslókalap",
+  "hat-helmet": "Lovagsisak",
+  "hat-flower": "Virágkoszorú",
+  "hat-chef": "Séfsapka",
+  "hat-pirate": "Kalózkalap",
+  "hat-top": "Cilinder",
+  "hat-crown": "Korona",
+  "hat-astro": "Űrsisak",
+  "hat-star": "Csillagsapka",
+  "hat-diamond": "Gyémántkorona",
+  "back-pack": "Hátizsák",
+  "back-cape": "Köpeny",
+  "back-shield": "Pajzs",
+  "back-wings": "Szárnyak",
+  "back-balloon": "Lufi",
+  "back-guitar": "Gitár",
+  "back-sword": "Fakard",
+  "back-jet": "Rakétahátizsák",
+  "back-butterfly": "Pillangószárnyak",
+  "back-phoenix": "Tűzszárnyak",
+  "back-starcape": "Csillagköpeny",
+  "pet-none": "Nincs társ",
+  "pet-chick": "Csibe",
+  "pet-dog": "Kiskutya",
+  "pet-cat": "Kiscica",
+  "pet-robot": "Robot",
+  "pet-bunny": "Nyuszi",
+  "pet-fox": "Kis róka",
+  "pet-dragon": "Kis sárkány",
+  "pet-unicorn": "Unikornis",
+  "pet-golddragon": "Aranysárkány",
+  "pet-owl": "Bölcs bagoly"
+ }
+}

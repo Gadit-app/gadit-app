@@ -1,0 +1,853 @@
+{
+ "lang": "zh-CN",
+ "no": [
+  [
+   "桌子",
+   "脚:furniture-leg"
+  ],
+  [
+   "床",
+   "脚:furniture-leg"
+  ],
+  [
+   "包",
+   "背:carry-on-back"
+  ],
+  [
+   "门",
+   "开:open"
+  ],
+  [
+   "车",
+   "坐:ride"
+  ],
+  [
+   "船",
+   "坐:ride"
+  ],
+  [
+   "飞机",
+   "坐:ride"
+  ],
+  [
+   "自行车",
+   "车:vehicle"
+  ],
+  [
+   "星",
+   "光:light"
+  ]
+ ],
+ "words": [
+  {
+   "w": "角",
+   "n": "角",
+   "t": "school",
+   "s": [
+    {
+     "id": "horn",
+     "g": "动物头上的硬尖尖",
+     "b": "a goat with two horns"
+    },
+    {
+     "id": "corner",
+     "g": "墙边相碰的地方",
+     "b": "the inside corner where two walls meet"
+    },
+    {
+     "id": "angle",
+     "g": "两条边张开大小",
+     "b": "two lines making an angle"
+    }
+   ]
+  },
+  {
+   "w": "面",
+   "n": "面",
+   "t": "food",
+   "s": [
+    {
+     "id": "side",
+     "g": "物体的一边",
+     "b": "one side of a box"
+    },
+    {
+     "id": "noodles",
+     "g": "煮着吃的长条",
+     "b": "a bowl of noodles"
+    }
+   ]
+  },
+  {
+   "w": "花",
+   "n": "花",
+   "t": "nature",
+   "s": [
+    {
+     "id": "flower",
+     "g": "植物开的彩色朵",
+     "b": "a red flower on a stem"
+    },
+    {
+     "id": "pattern",
+     "g": "布上好看的图样",
+     "b": "cloth with colorful patterns"
+    },
+    {
+     "id": "spend",
+     "g": "用掉钱或时间"
+    }
+   ]
+  },
+  {
+   "w": "星",
+   "n": "星",
+   "t": "play",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "夜空发亮小点",
+     "b": "small stars in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "大家都知道的名人",
+     "b": "a famous singer on a stage"
+    },
+    {
+     "id": "star-shape",
+     "g": "五个尖角图形",
+     "b": "a yellow five-point star"
+    }
+   ]
+  },
+  {
+   "w": "线",
+   "n": "线",
+   "t": "home",
+   "s": [
+    {
+     "id": "thread",
+     "g": "缝东西的细丝",
+     "b": "a needle with thread"
+    },
+    {
+     "id": "drawn-line",
+     "g": "笔画出的长痕",
+     "b": "a straight line drawn on paper"
+    },
+    {
+     "id": "wire",
+     "g": "通电用的细长条",
+     "b": "an electric wire plugged into a wall"
+    }
+   ]
+  },
+  {
+   "w": "开",
+   "n": "开",
+   "t": "actions",
+   "s": [
+    {
+     "id": "open",
+     "g": "让门窗不关着",
+     "b": "a window being opened"
+    },
+    {
+     "id": "drive",
+     "g": "驾驶车子前进",
+     "b": "a person driving a car"
+    }
+   ]
+  },
+  {
+   "w": "点",
+   "n": "点",
+   "t": "school",
+   "s": [
+    {
+     "id": "oclock",
+     "g": "钟表上的时刻",
+     "b": "a clock showing three o'clock"
+    },
+    {
+     "id": "order",
+     "g": "说出要吃什么",
+     "b": "a child pointing at food to order"
+    }
+   ]
+  },
+  {
+   "w": "背",
+   "n": "背",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-back",
+     "g": "身体后面这一块",
+     "b": "the back of a child"
+    },
+    {
+     "id": "carry-on-back",
+     "g": "把东西放后面带着",
+     "b": "a child carrying a bag on the back"
+    },
+    {
+     "id": "recite",
+     "g": "不看书说出来"
+    }
+   ]
+  },
+  {
+   "w": "脚",
+   "n": "脚",
+   "t": "body",
+   "s": [
+    {
+     "id": "foot",
+     "g": "腿最下面部分",
+     "b": "two bare feet"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "桌椅下面的支柱",
+     "b": "the legs of a table"
+    },
+    {
+     "id": "foot-of-mountain",
+     "g": "山最下面地方",
+     "b": "the foot of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "长",
+   "n": "长",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "两头离得很远",
+     "b": "a very long rope"
+    },
+    {
+     "id": "grow",
+     "g": "慢慢变大变高",
+     "b": "a plant growing taller"
+    }
+   ]
+  },
+  {
+   "w": "画",
+   "n": "画",
+   "t": "school",
+   "s": [
+    {
+     "id": "picture",
+     "g": "纸上做好的图",
+     "b": "a drawing of a house on paper"
+    },
+    {
+     "id": "draw",
+     "g": "用笔做出图",
+     "b": "a child drawing with crayons"
+    }
+   ]
+  },
+  {
+   "w": "光",
+   "n": "光",
+   "t": "nature",
+   "s": [
+    {
+     "id": "light",
+     "g": "让东西看见的亮",
+     "b": "sunlight shining through a window"
+    },
+    {
+     "id": "all-gone",
+     "g": "一点儿也不剩"
+    }
+   ]
+  },
+  {
+   "w": "包",
+   "n": "包",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "bag",
+     "g": "装东西的袋子",
+     "b": "a schoolbag with books"
+    },
+    {
+     "id": "wrap",
+     "g": "用纸布裹起来",
+     "b": "a gift wrapped in paper"
+    }
+   ]
+  },
+  {
+   "w": "皮",
+   "n": "皮",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "skin",
+     "g": "身体外面的软层",
+     "b": "skin on a child's arm"
+    },
+    {
+     "id": "leather",
+     "g": "做鞋包的材料",
+     "b": "brown leather shoes"
+    }
+   ]
+  },
+  {
+   "w": "车",
+   "n": "车",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "有轮子能载人的东西",
+     "b": "a car on a road"
+    },
+    {
+     "id": "chess-rook",
+     "g": "棋盘上直走棋子",
+     "b": "a rook piece in Chinese chess"
+    }
+   ]
+  },
+  {
+   "w": "门",
+   "n": "门",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "进出要推拉的板",
+     "b": "a wooden door"
+    },
+    {
+     "id": "subject",
+     "g": "学习的一种课"
+    }
+   ]
+  },
+  {
+   "w": "棒",
+   "n": "棒",
+   "t": "play",
+   "s": [
+    {
+     "id": "stick",
+     "g": "细长的棍子",
+     "b": "a simple wooden stick"
+    },
+    {
+     "id": "great",
+     "g": "很好很厉害"
+    }
+   ]
+  },
+  {
+   "w": "卡",
+   "n": "卡",
+   "t": "play",
+   "s": [
+    {
+     "id": "card",
+     "g": "小小的硬纸片",
+     "b": "a game card in a child's hand"
+    },
+    {
+     "id": "stuck",
+     "g": "夹住不能动"
+    }
+   ]
+  },
+  {
+   "w": "排",
+   "n": "排",
+   "t": "places",
+   "s": [
+    {
+     "id": "row",
+     "g": "一个挨一个的队",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "arrange",
+     "g": "按顺序放好",
+     "b": "books arranged neatly on a shelf"
+    }
+   ]
+  },
+  {
+   "w": "嘴",
+   "n": "嘴",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "吃饭说话的地方",
+     "b": "a child's mouth smiling"
+    },
+    {
+     "id": "spout",
+     "g": "倒水用的尖口",
+     "b": "the spout of a teapot"
+    }
+   ]
+  },
+  {
+   "w": "对",
+   "n": "对",
+   "t": "school",
+   "s": [
+    {
+     "id": "correct",
+     "g": "和答案一样"
+    },
+    {
+     "id": "pair",
+     "g": "两个正好一起",
+     "b": "a pair of matching socks"
+    }
+   ]
+  },
+  {
+   "w": "坐",
+   "n": "坐",
+   "t": "transport",
+   "s": [
+    {
+     "id": "sit",
+     "g": "身子放下不站",
+     "b": "a child sitting on a chair"
+    },
+    {
+     "id": "ride",
+     "g": "乘车船去别处",
+     "b": "a child riding on a bus"
+    }
+   ]
+  },
+  {
+   "w": "穿",
+   "n": "穿",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "wear",
+     "g": "把衣鞋放身上",
+     "b": "a child putting on a coat"
+    },
+    {
+     "id": "go-through",
+     "g": "从这边到那边",
+     "b": "a road going through a tunnel"
+    }
+   ]
+  },
+  {
+   "w": "猫",
+   "n": "猫",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "会喵喵叫的小动物",
+     "b": "a small cat sitting"
+    }
+   ]
+  },
+  {
+   "w": "狗",
+   "n": "狗",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "会汪汪叫的小动物",
+     "b": "a happy dog wagging its tail"
+    }
+   ]
+  },
+  {
+   "w": "鸟",
+   "n": "鸟",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "有翅膀会飞的小动物",
+     "b": "a bird flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "鱼",
+   "n": "鱼",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "在水里游的小动物",
+     "b": "a fish swimming in water"
+    }
+   ]
+  },
+  {
+   "w": "妈妈",
+   "n": "妈妈",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "生我养我的女家人",
+     "b": "a mother hugging a child"
+    }
+   ]
+  },
+  {
+   "w": "爸爸",
+   "n": "爸爸",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "生我养我的男家人",
+     "b": "a father holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "哥哥",
+   "n": "哥哥",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-brother",
+     "g": "家里比我大的男孩",
+     "b": "an older brother smiling"
+    }
+   ]
+  },
+  {
+   "w": "妹妹",
+   "n": "妹妹",
+   "t": "family",
+   "s": [
+    {
+     "id": "younger-sister",
+     "g": "家里比我小的女孩",
+     "b": "a younger sister playing"
+    }
+   ]
+  },
+  {
+   "w": "雨",
+   "n": "雨",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "从云里落下的水",
+     "b": "raindrops falling from a cloud"
+    }
+   ]
+  },
+  {
+   "w": "树",
+   "n": "树",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "地上长着的高植物",
+     "b": "a green tree with a trunk"
+    }
+   ]
+  },
+  {
+   "w": "老师",
+   "n": "老师",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "教大家学习的人",
+     "b": "a teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "同学",
+   "n": "同学",
+   "t": "people",
+   "s": [
+    {
+     "id": "classmate",
+     "g": "一起上课的孩子",
+     "b": "two classmates at desks"
+    }
+   ]
+  },
+  {
+   "w": "朋友",
+   "n": "朋友",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "能一起玩的人",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "邻居",
+   "n": "邻居",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "住得很近的人",
+     "b": "neighbors waving at each other"
+    }
+   ]
+  },
+  {
+   "w": "床",
+   "n": "床",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "睡觉休息的家具",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "桌子",
+   "n": "桌子",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "放东西写字的家具",
+     "b": "a table with books on it"
+    }
+   ]
+  },
+  {
+   "w": "米饭",
+   "n": "米饭",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "煮熟的白米",
+     "b": "a bowl of steamed rice"
+    }
+   ]
+  },
+  {
+   "w": "苹果",
+   "n": "苹果",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "圆圆的甜水果",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "牛奶",
+   "n": "牛奶",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "白白的营养饮品",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "跑",
+   "n": "跑",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "两脚很快前进",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "跳",
+   "n": "跳",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "身体离地一下",
+     "b": "a child jumping"
+    }
+   ]
+  },
+  {
+   "w": "看",
+   "n": "看",
+   "t": "actions",
+   "s": [
+    {
+     "id": "look",
+     "g": "用眼睛去瞧",
+     "b": "a child looking at a picture"
+    }
+   ]
+  },
+  {
+   "w": "船",
+   "n": "船",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "水上行走的交通工具",
+     "b": "a boat on a river"
+    }
+   ]
+  },
+  {
+   "w": "飞机",
+   "n": "飞机",
+   "t": "transport",
+   "s": [
+    {
+     "id": "airplane",
+     "g": "天上飞的交通工具",
+     "b": "an airplane in the sky"
+    }
+   ]
+  },
+  {
+   "w": "自行车",
+   "n": "自行车",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "两个轮子的交通工具",
+     "b": "a child riding a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "高兴",
+   "n": "高兴",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "心里很快乐",
+     "b": "a smiling child with raised arms"
+    }
+   ]
+  },
+  {
+   "w": "生气",
+   "n": "生气",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "angry",
+     "g": "心里很不满",
+     "b": "a child with crossed arms and a frown"
+    }
+   ]
+  },
+  {
+   "w": "害怕",
+   "n": "害怕",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "afraid",
+     "g": "想躲开的感觉",
+     "b": "a child hiding behind a chair"
+    }
+   ]
+  },
+  {
+   "w": "大",
+   "n": "大",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "占地方比较多",
+     "b": "a big ball next to a small ball"
+    }
+   ]
+  },
+  {
+   "w": "小",
+   "n": "小",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "占地方比较少",
+     "b": "a small ball next to a big ball"
+    }
+   ]
+  },
+  {
+   "w": "学校",
+   "n": "学校",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "学习上课的地方",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "公园",
+   "n": "公园",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "有树有路能玩处",
+     "b": "children playing in a park"
+    }
+   ]
+  },
+  {
+   "w": "商店",
+   "n": "商店",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "买东西的地方",
+     "b": "a small shop with items on shelves"
+    }
+   ]
+  }
+ ]
+}

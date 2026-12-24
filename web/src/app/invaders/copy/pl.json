@@ -1,0 +1,47 @@
+{
+ "invaders": {
+  "title": "Słowa incognito",
+  "sub": "Słowa w przebraniu spadają z nieba. Łap tylko prawdziwe definicje tego słowa.",
+  "start": "Start",
+  "loading": "Ładowanie słów",
+  "notOpen": "Ta gra jeszcze powstaje i jest na razie tylko dla testerów.",
+  "noWords": "Nie ma jeszcze słów do tej gry.",
+  "yourWord": "Słowo {i} z {n}",
+  "goal": {
+   "one": "Łap {n} prawdziwą definicję i uważaj na przebierańce",
+   "few": "Łap wszystkie {n} prawdziwe definicje i uważaj na przebierańce",
+   "many": "Łap wszystkie {n} prawdziwych definicji i uważaj na przebierańce",
+   "other": "Łap wszystkie {n} prawdziwe definicje i uważaj na przebierańce"
+  },
+  "go": "Start",
+  "tip": "Łap definicje słowa {w}",
+  "impostor": "Przebieraniec! To słowo {w}",
+  "allFound": "Złapano wszystkie definicje!",
+  "someFound": {
+   "one": "Złapano {k} z {n} definicji",
+   "few": "Złapano {k} z {n} definicji",
+   "many": "Złapano {k} z {n} definicji",
+   "other": "Złapano {k} z {n} definicji"
+  },
+  "missed": "Wrócimy do tego",
+  "knownNow": "Teraz już znasz to słowo",
+  "next": "Następne słowo",
+  "more": "Więcej słów",
+  "back": "Wróć do gier",
+  "hear": "Posłuchaj słowa",
+  "roundDone": "Runda skończona!",
+  "newToday": {
+   "one": "Dziś poznano {n} nową definicję",
+   "few": "Dziś poznano {n} nowe definicje",
+   "many": "Dziś poznano {n} nowych definicji",
+   "other": "Dziś poznano {n} nowe definicje"
+  },
+  "newTodayNone": "Dziś było ćwiczenie definicji, które już znasz",
+  "speed": "Szybkość",
+  "speedName": {
+   "slow": "Wolna",
+   "mid": "Średnia",
+   "fast": "Szybka"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Marito yo Tifihla",
+  "sub": "Marito lama tifihlaka ma wa hi le tilweni. Khoma ntsena tinhlamuselo ta ntiyiso ta rito.",
+  "start": "Sungula",
+  "loading": "Ku lulamisiwa marito",
+  "notOpen": "Ntlangu lowu wa ha akiwa, naswona sweswi wu pfulekele vanhu va ku wu ringeta ntsena.",
+  "noWords": "A ka si va na marito ya ntlangu lowu.",
+  "yourWord": "Rito ra {i} eka {n}",
+  "goal": {
+   "one": "Khoma {n} nhlamuselo ya rona u tivonela marito ya ku tifihla",
+   "other": "Khoma tinhlamuselo ta rona hinkwato ta {n} u tivonela marito ya ku tifihla"
+  },
+  "go": "Famba",
+  "tip": "Khoma tinhlamuselo ta {w}",
+  "impostor": "I ro tikanganyisa! Rero i rito ra {w}",
+  "allFound": "U khomile nhlamuselo yin'wana ni yin'wana!",
+  "someFound": {
+   "one": "U khomile {k} eka {n} nhlamuselo",
+   "other": "U khomile {k} eka {n} tinhlamuselo"
+  },
+  "missed": "Hi ta tlhela eka rona",
+  "knownNow": "Sweswi wa ri tiva",
+  "next": "Rito leri landzelaka",
+  "more": "Marito man'wana",
+  "back": "Tlhela eka mintlangu",
+  "hear": "Yingisa rito",
+  "roundDone": "Raundu ri herile!",
+  "newToday": {
+   "one": "Namuntlha u kumane ni {n} nhlamuselo leyintshwa",
+   "other": "Namuntlha u kumane ni {n} tinhlamuselo letintshwa"
+  },
+  "newTodayNone": "Namuntlha u titolovetile tinhlamuselo leti se a wu ti tiva",
+  "speed": "Rivilo",
+  "speedName": {
+   "slow": "Ku nonoka",
+   "mid": "Xikarhi",
+   "fast": "Ku hatlisa"
+  }
+ }
+}

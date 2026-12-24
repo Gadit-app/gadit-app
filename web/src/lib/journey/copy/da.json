@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Mine kort",
+  "count": {
+   "one": "Du har {n} af {of} ord i din samling",
+   "other": "Du har {n} af {of} ord i din samling"
+  },
+  "signIn": "Log ind for at se dine kort",
+  "loading": "Åbner dine kort",
+  "failed": "Dine kort kunne ikke åbnes",
+  "retry": "Prøv igen",
+  "todayTitle": "Dagens kort",
+  "todayCount": {
+   "one": "Der venter {n} kort",
+   "other": "Der venter {n} kort"
+  },
+  "start": "Start",
+  "doneToday": "Færdig for i dag. De næste kort venter i morgen",
+  "fewWords": "Kortene åbner, når du har tre ord",
+  "noWords": "Hvert ord, du slår op i Gadit, bliver til et kort her",
+  "whichMeaning": "Hvad betyder ordet?",
+  "whichWord": "Hvilket ord passer til forklaringen?",
+  "whichOdd": "Hvilket ord passer ikke ind?",
+  "whichSense": "Giver sætningen mening?",
+  "senseYes": "Ja, den giver mening",
+  "senseNo": "Nej, den giver ikke mening",
+  "whichBuild": "Byg ordet, der passer til forklaringen",
+  "hear": "Lyt",
+  "lesson": "Det er det rigtige",
+  "next": "Næste kort",
+  "finish": "Tilbage til mine kort",
+  "of": "{n} af {of}",
+  "star": "Stjerne {n} af {of}",
+  "known": "Ordet er i din samling",
+  "kept": "Du huskede det",
+  "again": "Kortet kommer igen i morgen. Du mister ikke noget",
+  "practice": "Øv",
+  "frameUp": "Ny ramme: {f}",
+  "frames": {
+   "plain": "Enkel",
+   "silver": "Sølv",
+   "gold": "Guld",
+   "rainbow": "Regnbue",
+   "diamond": "Diamant"
+  },
+  "sections": {
+   "index": "I samlingen",
+   "started": "På vej til samlingen",
+   "fresh": "Lukkede kort"
+  },
+  "opensTomorrow": "Åbner i morgen",
+  "ready": "Klar til at åbne",
+  "found": "Fundet {d}",
+  "back": "Tilbage",
+  "worth": "Værd {n} Wordies",
+  "top": "Den højeste ramme: Diamant",
+  "demo": "Eksempelkort, sådan kan de se ud efter nogle måneder",
+  "run": "Løb til borgen",
+  "plain": "Samme spørgsmål uden 3D (til en langsom enhed)",
+  "plainMain": "Start kortene",
+  "fortSmall": "Eller løb til borgen i 3D",
+  "backGames": "Tilbage til spil",
+  "waitIn": {
+   "one": "Der venter {n} kort på dig i borgen",
+   "other": "Der venter {n} kort på dig i borgen"
+  },
+  "shop": "Butikken",
+  "map": "Mit kort",
+  "fortN": "Borg {n}",
+  "close": "Luk"
+ },
+ "run": {
+  "title": "Vejen til borgen",
+  "demo": "Et eksempelspil. De andre løbere er eksempelfigurer, ikke rigtige børn",
+  "holds": {
+   "one": "{name} holder {n} ord fanget i borgen",
+   "other": "{name} holder {n} ord fanget i borgen"
+  },
+  "goFree": "Løb til borgen og sæt dem fri",
+  "how": "Flyt løberen til venstre og højre, hop over blokkene, og saml gnister",
+  "go": "Løb",
+  "sparks": "Gnister",
+  "place": "Plads {p} af {of}",
+  "left": "Venstre",
+  "right": "Højre",
+  "jump": "Hop",
+  "exit": "Afslut",
+  "hintTouch": "Stryg til venstre og højre for at flytte, og op for at hoppe",
+  "hintMouse": "Flyt musen til venstre og højre, og klik for at hoppe",
+  "arrived": "Du nåede borgen hos {name}",
+  "second": "Prøv én gang mere for et ord, der stadig er i sit bur",
+  "newToday": "De nye ord, der venter i borgen i dag",
+  "freed": "Ordet er frit",
+  "held": "{name} holder stadig dette ord fanget. Det venter på dig i morgen, og du mister ikke noget",
+  "nextWord": "Næste ord",
+  "openGate": "Åbn porten",
+  "opened": "Borgen er åben",
+  "freedCount": {
+   "one": "Du satte {n} af {of} ord fri",
+   "other": "Du satte {n} af {of} ord fri"
+  },
+  "nextFort": "Til næste borg",
+  "backIndex": "Tilbage til mine kort",
+  "stillHolds": {
+   "one": "{name} holder stadig {n} ord fanget",
+   "other": "{name} holder stadig {n} ord fanget"
+  },
+  "waitTomorrow": "De venter på dig i morgen i denne borg, og du mister ikke noget",
+  "alsoNow": "Løber også til deres egne borge nu: {names}",
+  "earlierToday": "Løb her tidligere i dag: {names}",
+  "worldToday": {
+   "one": "I dag satte børn {n} ord fri tilsammen",
+   "other": "I dag satte børn {n} ord fri tilsammen"
+  },
+  "tomorrow": "Et nyt monster venter i den næste borg",
+  "pickRoad": "Hvilken vej vil du tage derhen?",
+  "picked": "Du valgte: {name}",
+  "roads": [
+   "Skovvejen",
+   "Ørkenvejen",
+   "Isvejen"
+  ],
+  "ownWord": "Du slog selv dette ord op",
+  "listWord": "Et ord fra din liste",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Mit kort",
+  "noneToday": "Dagens ord er allerede fri. Næste borg åbner i morgen",
+  "fewWords": "Den første borg åbner, når du har tre ord",
+  "signIn": "Log ind for at løbe til borgen",
+  "loading": "Gør vejen klar",
+  "failed": "Vejen kunne ikke åbnes",
+  "monsters": [
+   "Mumser",
+   "Snorker",
+   "Hopser"
+  ],
+  "sample": "Eksempelløber"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} ord i din samling har plantet {n} træ i din verden",
+   "other": "{n} ord i din samling har plantet {n} træer i din verden"
+  },
+  "none": "Hvert ord, du kan, planter et træ i din verden",
+  "here": "Du er her",
+  "opened": "Åben",
+  "locked": "Låst",
+  "friend": "{name} er din ven nu",
+  "waits": "{name} venter på dig",
+  "later": "Længere fremme på vejen",
+  "treesHere": {
+   "one": "{n} træ er plantet her",
+   "other": "{n} træer er plantet her"
+  },
+  "signIn": "Log ind for at se dit kort",
+  "loading": "Ruller kortet ud",
+  "failed": "Kortet kunne ikke åbnes"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Trøje",
+   "hat": "Hat",
+   "back": "På ryggen",
+   "pet": "Makker"
+  },
+  "free": "Gratis",
+  "mine": "Min",
+  "wearing": "På nu",
+  "buy": "Køb for {n} Wordies",
+  "short": {
+   "one": "Der mangler {n} Wordies mere",
+   "other": "Der mangler {n} Wordies mere"
+  },
+  "how": "Du får Wordies for hvert ord, du kan. Det, du køber, er dit for altid",
+  "signIn": "Log ind for at gå ind i butikken",
+  "loading": "Åbner butikken",
+  "failed": "Butikken kunne ikke åbnes",
+  "bought": "Købt! Det er dit for altid",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Du får den ved {n} ord",
+   "other": "Du får den ved {n} ord"
+  },
+  "earnMore": {
+   "one": "Du mangler {n} ord i din samling, så er den din. Denne er ikke til salg",
+   "other": "Du mangler {n} ord i din samling, så er den din. Denne er ikke til salg"
+  }
+ },
+ "items": {
+  "shirt-teal": "Blågrøn",
+  "shirt-red": "Rød",
+  "shirt-blue": "Blå",
+  "shirt-green": "Grøn",
+  "shirt-purple": "Lilla",
+  "shirt-pink": "Pink",
+  "shirt-orange": "Orange",
+  "shirt-black": "Sort",
+  "shirt-white": "Hvid",
+  "shirt-gold": "Guld",
+  "shirt-silver": "Sølv",
+  "shirt-ice": "Diamant",
+  "hat-cap": "Kasket",
+  "hat-party": "Festhat",
+  "hat-ears": "Kaninører",
+  "hat-wizard": "Troldmandshat",
+  "hat-helmet": "Ridderhjelm",
+  "hat-flower": "Blomsterkrans",
+  "hat-chef": "Kokkehue",
+  "hat-pirate": "Pirathat",
+  "hat-top": "Høj hat",
+  "hat-crown": "Krone",
+  "hat-astro": "Rumhjelm",
+  "hat-star": "Stjernekasket",
+  "hat-diamond": "Diamantkrone",
+  "back-pack": "Rygsæk",
+  "back-cape": "Kappe",
+  "back-shield": "Skjold",
+  "back-wings": "Vinger",
+  "back-balloon": "Ballon",
+  "back-guitar": "Guitar",
+  "back-sword": "Træsværd",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Sommerfuglevinger",
+  "back-phoenix": "Ildvinger",
+  "back-starcape": "Stjernekappe",
+  "pet-none": "Ingen makker",
+  "pet-chick": "Kylling",
+  "pet-dog": "Hvalp",
+  "pet-cat": "Killing",
+  "pet-robot": "Robot",
+  "pet-bunny": "Kanin",
+  "pet-fox": "Lille ræv",
+  "pet-dragon": "Lille drage",
+  "pet-unicorn": "Enhjørning",
+  "pet-golddragon": "Gulddrage",
+  "pet-owl": "Klog ugle"
+ }
+}

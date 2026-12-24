@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Sluipwoorden",
+  "sub": "Verklede woorden vallen uit de lucht. Vang alleen de echte betekenissen van het woord.",
+  "start": "Start",
+  "loading": "Woorden laden",
+  "notOpen": "Dit spel wordt nog gebouwd en is alleen voor testers.",
+  "noWords": "Er zijn nog geen woorden voor dit spel.",
+  "yourWord": "Woord {i} van {n}",
+  "goal": {
+   "one": "Vang {n} betekenis en pas op voor de sluipwoorden.",
+   "other": "Vang alle {n} betekenissen en pas op voor de sluipwoorden."
+  },
+  "go": "Ga",
+  "tip": "Vang de betekenissen van {w}",
+  "impostor": "Sluipwoord! Dat is het woord {w}",
+  "allFound": "Je hebt alle betekenissen gevangen!",
+  "someFound": {
+   "one": "Je hebt {k} van {n} betekenis gevangen.",
+   "other": "Je hebt {k} van {n} betekenissen gevangen."
+  },
+  "missed": "Daar komen we later op terug",
+  "knownNow": "Nu ken je het",
+  "next": "Volgend woord",
+  "more": "Meer woorden",
+  "back": "Terug naar de spellen",
+  "hear": "Hoor het woord",
+  "roundDone": "Ronde klaar!",
+  "newToday": {
+   "one": "Vandaag heb je {n} nieuwe betekenis gezien.",
+   "other": "Vandaag heb je {n} nieuwe betekenissen gezien."
+  },
+  "newTodayNone": "Vandaag oefende je met betekenissen die je al kende",
+  "speed": "Snelheid",
+  "speedName": {
+   "slow": "Langzaam",
+   "mid": "Normaal",
+   "fast": "Snel"
+  }
+ }
+}

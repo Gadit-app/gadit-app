@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "ntja",
+   "meaning": "Ke phoofolo ya gae ye e boelago batho.",
+   "examples": [
+    "Ke bona ntja lehono.",
+    "Ngwana o rata ntja kudu.",
+    "Ka ntle go na le ntja mo."
+   ]
+  },
+  {
+   "word": "katse",
+   "meaning": "Ke phoofolo ya gae ye e ratago go swara legotlo.",
+   "examples": [
+    "Ke bona katse ka gae.",
+    "Ngwana o gokara katse ka bonolo.",
+    "Ka ntle go robala katse lehono."
+   ]
+  },
+  {
+   "word": "kgogo",
+   "meaning": "Ke nonyana ya lapeng ye e beelago mae.",
+   "examples": [
+    "Re fepa kgogo ka mabele.",
+    "Ka jareteng go sepela kgogo morago.",
+    "Ngwana o bona kgogo kgauswi."
+   ]
+  },
+  {
+   "word": "kgomo",
+   "meaning": "Ke phoofolo ye kgolo ya gae ye e neago maswi.",
+   "examples": [
+    "Re bona kgomo mašing.",
+    "Ka tšhemong go ema kgomo kgole.",
+    "Tate o fepa kgomo mesong."
+   ]
+  },
+  {
+   "word": "hlapi",
+   "meaning": "Ke phoofolo ye e phelago ka meetseng.",
+   "examples": [
+    "Ngwana o ja hlapi lehono.",
+    "Ka letamong go na le hlapi tše dintši.",
+    "Mma o reka hlapi mmarakeng."
+   ]
+  },
+  {
+   "word": "nonyana",
+   "meaning": "Ke phoofolo ye nnyane ye e fofago ka maphego.",
+   "examples": [
+    "Ka sefateng go opela nonyana lehono.",
+    "Ngwana o bona nonyana ka ntle.",
+    "Mo marulelong go dutše nonyana bjale."
+   ]
+  },
+  {
+   "word": "mmutla",
+   "meaning": "Ke phoofolo ye nnyane ya ditsebe tše telele.",
+   "examples": [
+    "Ke bona mmutla ka tšhemong.",
+    "Ngwana o rata mmutla wa gagwe.",
+    "Ka bjang go tlola mmutla ka lebelo."
+   ]
+  },
+  {
+   "word": "ntlo",
+   "meaning": "Ke moago wo batho ba dulago go wona.",
+   "examples": [
+    "Ka thoko go eme ntlo ye botse.",
+    "Re bona ntlo kgauswi.",
+    "Ngwana o thala ntlo pampiring."
+   ]
+  },
+  {
+   "word": "mojako",
+   "meaning": "Ke karolo ya go tsena le go tšwa ka phapošing.",
+   "examples": [
+    "Mma o bula mojako mesong.",
+    "Ke tswalela mojako ka boleta.",
+    "Katse e dutše kgauswi le mojako."
+   ]
+  },
+  {
+   "word": "tafola",
+   "meaning": "Ke selo sa maoto seo re beago dilo godimo ga sona.",
+   "examples": [
+    "Dijo di godimo ga tafola lehono.",
+    "Re dula go dikologa tafola ka moka.",
+    "Ngwana o phumola tafola ka lešela."
+   ]
+  },
+  {
+   "word": "setulo",
+   "meaning": "Ke selo seo re dulago godimo ga sona.",
+   "examples": [
+    "Ke dula godimo ga setulo sa ka.",
+    "Mma o šuthiša setulo kgauswi.",
+    "Puku e godimo ga setulo se sengwe."
+   ]
+  },
+  {
+   "word": "mpete",
+   "meaning": "Ke moo re robalago gona bosego.",
+   "examples": [
+    "Ngwana o robala mo mpete wa gagwe.",
+    "Kobo e godimo ga mpete wa ka.",
+    "Ka phapošing go na le mpete o moswa."
+   ]
+  },
+  {
+   "word": "puku",
+   "meaning": "Ke selo sa maphepha seo re balago go sona.",
+   "examples": [
+    "Ke bala puku ka sehlopheng.",
+    "Ngwana o bula puku ka boleta.",
+    "Pene e godimo ga puku ya gagwe."
+   ]
+  },
+  {
+   "word": "pene",
+   "meaning": "Ke selo sa go ngwala ka enke.",
+   "examples": [
+    "Ke ngwala ka pene ya ka.",
+    "Mo tafoleng go na le pene e tee.",
+    "Ngwana o topa pene fase."
+   ]
+  },
+  {
+   "word": "phensele",
+   "meaning": "Ke selo sa go ngwala seo se ka phumolwago.",
+   "examples": [
+    "Ke thala ka phensele ye ntsho.",
+    "Ngwana o loutša phensele pele ga tiro.",
+    "Mo begeng go na le phensele e telele."
+   ]
+  },
+  {
+   "word": "sekolo",
+   "meaning": "Ke lefelo leo bana ba ithutago go lona.",
+   "examples": [
+    "Ngwana o ya sekolo mesong.",
+    "Ka pele ga sekolo go na le sefate.",
+    "Re fihla sekolo ka nako."
+   ]
+  },
+  {
+   "word": "thabile",
+   "meaning": "Ke ge motho a myemyela a ikwa gabotse.",
+   "examples": [
+    "Ngwana o thabile lehono kudu.",
+    "Ka morago ga papadi o thabile fela.",
+    "Mma o bona ngwana a thabile kudu."
+   ]
+  },
+  {
+   "word": "bolo",
+   "meaning": "Ke selo sa go bapala seo se dikologilego.",
+   "examples": [
+    "Bana ba raloka ka bolo ka ntle.",
+    "Ke topa bolo fase.",
+    "Ka mokotleng go na le bolo e khubedu."
+   ]
+  },
+  {
+   "word": "popi",
+   "meaning": "Ke sebapadi se se swanago le ngwana.",
+   "examples": [
+    "Ngwana o gokara popi ya gagwe.",
+    "Mo mpeteng go robetše popi e nnyane.",
+    "Ke reka popi mmarakeng."
+   ]
+  },
+  {
+   "word": "bogobe",
+   "meaning": "Ke dijo tše di dirwago ka bupi le meetse.",
+   "examples": [
+    "Mma o apea bogobe ka pitšeng.",
+    "Ke ja bogobe ka lebelelo.",
+    "Mo tafoleng go na le bogobe bja go fiša."
+   ]
+  },
+  {
+   "word": "borotho",
+   "meaning": "Ke dijo tša bupi tšeo di segwago dikarolo.",
+   "examples": [
+    "Ke ja borotho mesong.",
+    "Mma o sega borotho ka bonolo.",
+    "Ka lepokising go na le borotho bjo boswa."
+   ]
+  },
+  {
+   "word": "apole",
+   "meaning": "Ke seenywa se se nago le letlalo le boreledi.",
+   "examples": [
+    "Ngwana o ja apole sekolong.",
+    "Ka tafoleng go na le apole e tee.",
+    "Mma o hlatswa apole pele."
+   ]
+  },
+  {
+   "word": "maswi",
+   "meaning": "Ke seno se se tšwago kgomong.",
+   "examples": [
+    "Ke nwa maswi mesong.",
+    "Ka senwelo go na le maswi a borutho.",
+    "Mma o tšhela maswi ka koping."
+   ]
+  },
+  {
+   "word": "meetse",
+   "meaning": "Ke selo se se nwewago ge motho a nyorilwe.",
+   "examples": [
+    "Ke nwa meetse ge ke nyorilwe.",
+    "Ka nkhong go na le meetse a mantši.",
+    "Mma o tšhela meetse ka pitšeng."
+   ]
+  },
+  {
+   "word": "sefate",
+   "meaning": "Ke semela se segolo seo se nago le kutu.",
+   "examples": [
+    "Ka jareteng go na le sefate se segolo.",
+    "Ngwana o thala sefate pampiring.",
+    "Re dula fase ga sefate sehlabela."
+   ]
+  },
+  {
+   "word": "letšatši",
+   "meaning": "Ke selo sa godimo seo se re neago seetša motshegare.",
+   "examples": [
+    "Lehono letšatši le fiša kudu.",
+    "Ka mesong letšatši le hlaba ka bohlabela.",
+    "Re bona letšatši godimo ga maru."
+   ]
+  },
+  {
+   "word": "pula",
+   "meaning": "Ke meetse ao a wa go tšwa marung.",
+   "examples": [
+    "Lehono pula e a na.",
+    "Ka ntle go na le pula ye nnyane.",
+    "Leru le tliša pula ka pela."
+   ]
+  },
+  {
+   "word": "leru",
+   "meaning": "Ke sebopego sa godimo seo se ka tlišago pula.",
+   "examples": [
+    "Legodimo le na le leru le lesweu.",
+    "Pula e tšwa go leru le legolo.",
+    "Ngwana o bona leru godimo."
+   ]
+  },
+  {
+   "word": "seatla",
+   "meaning": "Ke karolo ya mmele ye e swarago dilo.",
+   "examples": [
+    "Ke hlatswa seatla pele ga dijo.",
+    "Ngwana o emiša seatla ka sehlopheng.",
+    "Mma o swara seatla sa ngwana."
+   ]
+  },
+  {
+   "word": "leihlo",
+   "meaning": "Ke karolo ya mmele ye e bonago.",
+   "examples": [
+    "Lerole le tsena ka leihlo la ka.",
+    "Ke tswalela leihlo le tee.",
+    "Ngwana o panya leihlo ka papadi."
+   ]
+  },
+  {
+   "word": "nko",
+   "meaning": "Ke karolo ya sefahlego ye e hemago le go nkga.",
+   "examples": [
+    "Monko o fihla nko ya ka.",
+    "Ngwana o phumula nko ka thaole.",
+    "Ke swara nko ge ke thimola."
+   ]
+  },
+  {
+   "word": "leoto",
+   "meaning": "Ke karolo ya mmele ye e thušago go sepela.",
+   "examples": [
+    "Ke hlatswa leoto pele ga go robala.",
+    "Ngwana o emiša leoto godimo.",
+    "Seeta se godimo ga leoto la gagwe."
+   ]
+  },
+  {
+   "word": "mma",
+   "meaning": "Ke mosadi yo a go godišago ka gae.",
+   "examples": [
+    "Ke bitša mma ka boleta.",
+    "Re thuša mma ka gae.",
+    "Mantsiboa mma o apea dijo."
+   ]
+  },
+  {
+   "word": "tate",
+   "meaning": "Ke monna yo a go hlokomelago ka gae.",
+   "examples": [
+    "Ke sepela le tate mmarakeng.",
+    "Re thuša tate ka jareteng.",
+    "Mesong tate o re dumediša."
+   ]
+  },
+  {
+   "word": "koko",
+   "meaning": "Ke mmamogolo wa lapa.",
+   "examples": [
+    "Ke etela koko mafelong a beke.",
+    "Bošego koko o re anegela kanegelo.",
+    "Re thuša koko ka mehla."
+   ]
+  },
+  {
+   "word": "ngwana",
+   "meaning": "Ke motho yo monyenyane yo a sa golago.",
+   "examples": [
+    "Mma o bitša ngwana ka leina.",
+    "Ke bona ngwana ka jareteng.",
+    "Morutiši o reta ngwana ka mošomo."
+   ]
+  },
+  {
+   "word": "khubedu",
+   "meaning": "Ke mmala wa tamati ye e butšwitšego.",
+   "examples": [
+    "Tamati ke khubedu kudu.",
+    "Bolo ye ke khubedu ka moka.",
+    "Seaparo sa gagwe ke khubedu lehono."
+   ]
+  },
+  {
+   "word": "tala",
+   "meaning": "Ke mmala wa bjang le matlakala a difate.",
+   "examples": [
+    "Bjang bo tala ka morago ga pula.",
+    "Sefate se tala kudu lehono.",
+    "Khreyone ye ke tala mo lebokoseng."
+   ]
+  },
+  {
+   "word": "bapala",
+   "meaning": "Ke go dira dilo tša boithabišo.",
+   "examples": [
+    "Bana ba rata go bapala ka ntle.",
+    "Ka nako ya boikhutšo re ya go bapala.",
+    "Ngwana o nyaka go bapala le bagwera."
+   ]
+  },
+  {
+   "word": "kitima",
+   "meaning": "Ke go sepela ka lebelo ka maoto.",
+   "examples": [
+    "Bana ba thoma go kitima ka lebaleng.",
+    "Ke kgona go kitima ka lebelo.",
+    "Ka ntle re rata go kitima ge go sa fiše."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "kgotlelela",
+   "meaning": "go ema o tiile ge maemo a imela",
+   "examples": [
+    "Go kgotlelela go thuša ge mošomo o le boima.",
+    "Re swanetše go kgotlelela ge re ithuta.",
+    "Motho wa mafolofolo o tseba go kgotlelela."
+   ]
+  },
+  {
+   "word": "akanya",
+   "meaning": "go nagana ka taba ka kelohloko",
+   "examples": [
+    "Ke rata go akanya pele ke araba.",
+    "Ba ile ba dula fase go akanya.",
+    "Go akanya ka kelohloko go thuša diphetho."
+   ]
+  },
+  {
+   "word": "lemoga",
+   "meaning": "go bona goba go kwešiša selo se bohlokwa",
+   "examples": [
+    "O ile a lemoga phošo ka pela.",
+    "Re ka lemoga phapano ge re lebelela gabotse.",
+    "Go lemoga dintlha go bohlokwa."
+   ]
+  },
+  {
+   "word": "nyakišiša",
+   "meaning": "go hwetša dintlha ka go botšiša le go lekola",
+   "examples": [
+    "Barutwana ba swanetše go nyakišiša taba ye.",
+    "Go nyakišiša pele go tliša tsebo.",
+    "Re ile ra kopana go nyakišiša mabaka."
+   ]
+  },
+  {
+   "word": "sekaseka",
+   "meaning": "go aroganya taba gore e kwešišwe gabotse",
+   "examples": [
+    "Tichere e re thušitše go sekaseka sengwalo.",
+    "Go sekaseka dintlha go nyaka nako.",
+    "Re swanetše go sekaseka diphetho tša rena."
+   ]
+  },
+  {
+   "word": "rarolla",
+   "meaning": "go hwetša tharollo ya bothata",
+   "examples": [
+    "Sehlopha se lekile go rarolla bothata.",
+    "Go rarolla kganetšo go nyaka bohlale.",
+    "Re ka rarolla seo ka poledišano."
+   ]
+  },
+  {
+   "word": "hlamolla",
+   "meaning": "go dira gore taba e kwešišege gabotse",
+   "examples": [
+    "Ke kgopela o hlamolla karabo ye.",
+    "Puku ye e leka go hlamolla kgopolo.",
+    "Go hlamolla melao go thuša bana."
+   ]
+  },
+  {
+   "word": "lokiša",
+   "meaning": "go beakanya selo gore se šome gabotse",
+   "examples": [
+    "Re swanetše go lokiša peakanyo.",
+    "O ile a lokiša tafola pele ga kopano.",
+    "Go lokiša diphošo go aga bokgoni."
+   ]
+  },
+  {
+   "word": "phethagatša",
+   "meaning": "go dira se se rerilwego go fihla mafelelong",
+   "examples": [
+    "Sehlopha se ikemišeditše go phethagatša morero.",
+    "Go phethagatša tshepišo go aga botshepegi.",
+    "Re nyaka go phethagatša seo lehono."
+   ]
+  },
+  {
+   "word": "lekalekanya",
+   "meaning": "go dira gore mahlakore a lekane",
+   "examples": [
+    "Go lekalekanya nako le mošomo go bohlokwa.",
+    "O kgona go lekalekanya ditshenyegelo le poelo.",
+    "Re swanetše go lekalekanya maikutlo le nnete."
+   ]
+  },
+  {
+   "word": "tiiša",
+   "meaning": "go dira gore selo se tie goba se kgonthišege",
+   "examples": [
+    "Hle tiiša karabo pele o e romela.",
+    "Teko ye e tla tiiša sephetho.",
+    "Mantšu a gagwe a ile a tiiša kgopolo ye."
+   ]
+  },
+  {
+   "word": "godiša",
+   "meaning": "go thuša selo go gola goba go oketšega",
+   "examples": [
+    "Go bala go godiša tsebo.",
+    "Balemi ba leka go godiša dienywa tše dibotse.",
+    "Tikologo ye e thuša go godiša bokgoni."
+   ]
+  },
+  {
+   "word": "šireletša",
+   "meaning": "go boloka sengwe se sa senyege goba sa tshwenyega",
+   "examples": [
+    "Melawana ye e šireletša bana sekolong.",
+    "Re swanetše go šireletša dipuku tša rena.",
+    "Go šireletša tikologo ke boikarabelo bja bohle."
+   ]
+  },
+  {
+   "word": "potlakiša",
+   "meaning": "go dira gore selo se direge ka pela",
+   "examples": [
+    "Theknolotši e ka potlakiša mošomo.",
+    "Ga se gabotse go potlakiša sephetho se segolo.",
+    "Re nyaka go potlakiša thulaganyo ya go ngwadiša."
+   ]
+  },
+  {
+   "word": "šomiša",
+   "meaning": "go diriša selo bakeng sa morero",
+   "examples": [
+    "Hle šomiša mantšu a bonolo.",
+    "Re ka šomiša nako gabotse.",
+    "O swanetše go šomiša bokgoni bja gago."
+   ]
+  },
+  {
+   "word": "kgetha",
+   "meaning": "go tšea se tee gare ga tše dintši",
+   "examples": [
+    "Go kgetha puku ye maleba go bohlokwa.",
+    "Ba tla kgetha moemedi gosasa.",
+    "Ke rata go kgetha ka mabaka a kwagalago."
+   ]
+  },
+  {
+   "word": "šupa",
+   "meaning": "go laetša ka go lebanya",
+   "examples": [
+    "Mmapa wo o ka šupa tsela.",
+    "Dintlha tše di šupa tšwelopele.",
+    "O ile a šupa karabo ka monwana."
+   ]
+  },
+  {
+   "word": "hlwekiša",
+   "meaning": "go tloša ditšhila goba go dira gore go be pepeneneng",
+   "examples": [
+    "Re swanetše go hlwekiša phapoši.",
+    "Go hlwekiša polelo go dira molaetša wa kwagala.",
+    "Ba ile ba kopana go hlwekiša jarata."
+   ]
+  },
+  {
+   "word": "boikarabelo",
+   "meaning": "mošomo wo motho a swanetšego go o hlokomela",
+   "examples": [
+    "Boikarabelo bo ruta motho go tshepega.",
+    "Ke amogetše boikarabelo bjo bofsa.",
+    "Boikarabelo bja moetapele bo boima."
+   ]
+  },
+  {
+   "word": "bokgoni",
+   "meaning": "maatla a go dira selo gabotse",
+   "examples": [
+    "Bokgoni bo gola ka tlwaelo.",
+    "O bontšhitše bokgoni bja go ngwala.",
+    "Puku ye e godiša bokgoni bja polelo."
+   ]
+  },
+  {
+   "word": "boikemišetšo",
+   "meaning": "pelo ya go phegelela morero ka tieo",
+   "examples": [
+    "Boikemišetšo bo tliša mafelelo a mabotse.",
+    "Ka boikemišetšo re ka fihla kgole.",
+    "Tichere e reta boikemišetšo bja gagwe."
+   ]
+  },
+  {
+   "word": "bohlale",
+   "meaning": "bokgoni bja go nagana le go dira diphetho tše botse",
+   "examples": [
+    "Bohlale bo bonagala diphethong.",
+    "Bana ba ithuta bohlale dipukung.",
+    "Bohlale bo thuša mo poledišanong."
+   ]
+  },
+  {
+   "word": "botshepegi",
+   "meaning": "mokgwa wa go ka dumelwa ka mehla",
+   "examples": [
+    "Botshepegi bo aga setswalle sa mošomo.",
+    "Mošomi o tsebja ka botshepegi.",
+    "Botshepegi bo bohlokwa sehlopheng."
+   ]
+  },
+  {
+   "word": "tlhompho",
+   "meaning": "mokgwa wa go godiša seriti sa ba bangwe",
+   "examples": [
+    "Tlhompho e swanetše go bonagala ka mantšu.",
+    "Bana ba rutwa tlhompho gae.",
+    "Tlhompho e aga kwano."
+   ]
+  },
+  {
+   "word": "mafolofolo",
+   "meaning": "mokgwa wa go šoma ka maatla le ka maikemišetšo",
+   "examples": [
+    "Mafolofolo a gagwe a a kgahliša.",
+    "Ka mafolofolo re feditše mošomo.",
+    "Tichere e rata mafolofolo ka phapošing."
+   ]
+  },
+  {
+   "word": "tšwelopele",
+   "meaning": "phetogo ye e bontšhago go kaonafala",
+   "examples": [
+    "Tšwelopele e bonagala ka dipoelo.",
+    "Re nyaka tšwelopele ngwageng wo.",
+    "Tšwelopele ya gagwe e a lemogega."
+   ]
+  },
+  {
+   "word": "boleng",
+   "meaning": "seemo sa go loka goba go phala",
+   "examples": [
+    "Boleng bja puku ye bo godimo.",
+    "Re nyaka boleng mošomong wa rena.",
+    "Boleng bo feta bontši."
+   ]
+  },
+  {
+   "word": "boitshwaro",
+   "meaning": "ditsela tše motho a phelago le ba bangwe ka tšona",
+   "examples": [
+    "Boitshwaro bja gagwe bo a hlomphega.",
+    "Sekolo se gatelela boitshwaro bjo bobotse.",
+    "Boitshwaro bo botse bo aga tshepo."
+   ]
+  },
+  {
+   "word": "tebogo",
+   "meaning": "pontšho ya go amogela thušo ka lethabo",
+   "examples": [
+    "Ke rometše tebogo ka molaetša.",
+    "Tebogo ya bana e kgahlile tichere.",
+    "O bontšhitše tebogo ka mantšu a bonolo."
+   ]
+  },
+  {
+   "word": "bonnete",
+   "meaning": "seemo sa ge selo se se na pelaelo",
+   "examples": [
+    "Ga go na bonnete ka nako ye.",
+    "Bonnete bo tliša khutšo monaganong.",
+    "Re nyaka bonnete pele re thoma."
+   ]
+  },
+  {
+   "word": "bohlokwa",
+   "meaning": "se se swanetšego go elwa hloko kudu",
+   "examples": [
+    "Taba ye e na le bohlokwa bjo bogolo.",
+    "Bohlokwa bja go bala bo a tsebja.",
+    "O gateletše bohlokwa bja nako."
+   ]
+  },
+  {
+   "word": "maleba",
+   "meaning": "se se loketšego boemo goba morero",
+   "examples": [
+    "Kgetho ye maleba e boloka nako.",
+    "Seaparo se maleba bakeng sa sekolo.",
+    "Mokgwa wo maleba o thuša bohle."
+   ]
+  },
+  {
+   "word": "nepagetše",
+   "meaning": "seo se se nago phošo",
+   "examples": [
+    "Karabo ye nepagetše e tšwa tshekatshekong.",
+    "Tsela ye nepagetše e bonagala mo mapeng.",
+    "Nako ye nepagetše bakeng sa kopano."
+   ]
+  },
+  {
+   "word": "kgotsofalo",
+   "meaning": "maikutlo a go thaba ka se o nago naso",
+   "examples": [
+    "Kgotsofalo ya gagwe e bonagala sefahlegong.",
+    "Mošomo wo o tlišitše kgotsofalo.",
+    "Re ile ra sepela ka kgotsofalo."
+   ]
+  },
+  {
+   "word": "tshwanelo",
+   "meaning": "se motho a se swanetšego ka toka",
+   "examples": [
+    "Ngoana mongwe le mongwe o na le tshwanelo ya go ithuta.",
+    "Taba ye ga e na tshwanelo mo.",
+    "Tichere e hlalositše tshwanelo ya potšišo."
+   ]
+  },
+  {
+   "word": "tsenelelo",
+   "meaning": "go ba karolo ka mafolofolo mo tirong",
+   "examples": [
+    "Tsenelelo ya barutwana e matlafaditše thuto.",
+    "Re kgothaletša tsenelelo kopanong.",
+    "Tsenelelo e tliša mekgwa e mefsa."
+   ]
+  },
+  {
+   "word": "kakaretšo",
+   "meaning": "mantšu a makopana a tšeago taba ka moka",
+   "examples": [
+    "Ngwala kakaretšo ya kgaolo ye.",
+    "Kakaretšo e thuša go gopola dintlha.",
+    "Tichere e badile kakaretšo ya puku."
+   ]
+  },
+  {
+   "word": "thulaganyo",
+   "meaning": "mokgwa wa go beakanya dilo ka tatelano",
+   "examples": [
+    "Thulaganyo ya letsatsi e ngwadilwe godimo.",
+    "Re latela thulaganyo ya mošomo.",
+    "Thulaganyo e botse e fokotša tlhakahlakano."
+   ]
+  },
+  {
+   "word": "ponelopele",
+   "meaning": "bokgoni bja go akanya ka ditlamorago tša nako ye e tlago",
+   "examples": [
+    "Ponelopele e thuša kgwebo go gola.",
+    "Moetapele o hloka ponelopele.",
+    "Ponelopele ya gagwe e re diretše tsela."
+   ]
+  },
+  {
+   "word": "bokamoso",
+   "meaning": "nako ye e sa tlago",
+   "examples": [
+    "Re dira ka thata bakeng sa bokamoso.",
+    "Thuto e bopa bokamoso bjo bobotse.",
+    "Bana ba bolela ka bokamoso bja bona."
+   ]
+  }
+ ]
+}

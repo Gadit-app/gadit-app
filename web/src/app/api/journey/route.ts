@@ -5,6 +5,7 @@ import { oddQuestions } from "@/lib/journey/odd";
 import { senseQuestions } from "@/lib/journey/sense";
 import { buildable } from "@/lib/journey/build";
 import { nextListWords } from "@/lib/journey/list-words";
+import { hasStarterWords, nextStarterWords } from "@/lib/journey/starter-words";
 import { afterFirstAnswer, cleanLevel, currentLevel } from "@/lib/journey/ladder";
 import { readableIn } from "@/lib/journey/readable";
 import { cleanLook, cleanOwned, owns, shopItem } from "@/lib/journey/shop";
@@ -35,6 +36,8 @@ import {
  *   is, and is never the notebook alone: enough unopened words to fill a
  *   day, at least LEVEL_POOL waiting, one of the day's new words is one of
  *   them, and on a day with little else to do up to LEVEL_DAY are asked.
+ *   A screen language with no grade words (all but he/en for now) gets the
+ *   native starter words of the games in their place (lib/journey/starter-words.ts).
  * POST /api/journey  { id, choice, format, tz }
  *   `choice` is the id of the card the child picked as the answer. The
  *   scheduler decides what the answer does; the card after it is returned.
@@ -63,7 +66,8 @@ const isLevel = (c: Card) => c.id.startsWith("lvl-");
 const LIST_WAITING = 12;
 /** Words of a topic (Games, words by topic) that may wait unopened at once: about one topic. */
 const TOPIC_WAITING = 8;
-const UI_LANG = /^[a-z]{2}(-[A-Z]{2})?$/;
+// Two or three letters ("fil", "nso"), with a region for Chinese ("zh-CN").
+const UI_LANG = /^[a-z]{2,3}(-[A-Z]{2})?$/;
 
 /** The school grade of the profile behind a token: its family member doc. */
 async function gradeOf(token: string | null): Promise<number | null> {
@@ -231,11 +235,29 @@ export async function GET(req: NextRequest) {
       } catch (e) { console.warn("journey: level words not read", String(e)); }
     }
   }
+  // A screen language with no grade words yet (all but he/en, Gadi 2026-12-24): the
+  // native starter words of the games stand in for them (lib/journey/starter-words.ts),
+  // with the same rules, and never move a ladder (no lvlGrade).
+  const starter = !lv && uiOk && hasStarterWords(ui);
+  if (starter) {
+    const need = Math.min(Math.max(DAILY_MAX - unopened(() => true), LEVEL_POOL - unopened(isLevel)), MAX_CARDS - cards.length);
+    if (need > 0) {
+      const level = nextStarterWords(ui, grade, have, cards.map((c) => c.word), need);
+      const found = addDays(today, -1);
+      const add: Stored[] = level.map((w) => ({ ...newCard(w.id, found), word: w.word, language: w.language, meaning: w.meaning, foundDay: found }));
+      if (add.length && !user.impersonating) {
+        const batch = db.batch();
+        for (const c of add) { const { id, ...rest } = c; batch.create(cardsOf(user.userId).doc(id), { ...rest, source: "starter" }); }
+        try { await batch.commit(); } catch (e) { console.warn("journey: starter cards not created", String(e)); }
+      }
+      cards.push(...add);
+    }
+  }
   // A day with little to review asks more unopened words than the usual three.
   const shown = cards.filter(readable);
   const older = shown.filter((c) => isDue(c, today) && (isKnown(c) || c.stars > 0)).length;
   const newMax = Math.max(NEW_PER_DAY, LEVEL_DAY - older);
-  const due = dueToday(shown, today, { usedToday: used, newMax, oneNew: lv ? isLevel : undefined });
+  const due = dueToday(shown, today, { usedToday: used, newMax, oneNew: lv || starter ? isLevel : undefined });
   const [odd, sense] = await Promise.all([oddQuestions(due as Stored[]), senseQuestions(due as Stored[], today)]);
   const todays = due.map((c) => {
     const o = odd.get(c.id), s = sense.get(c.id);

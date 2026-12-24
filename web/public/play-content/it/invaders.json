@@ -1,0 +1,951 @@
+{
+ "lang": "it",
+ "no": [
+  [
+   "tavolo",
+   "gamba:table-leg"
+  ],
+  [
+   "tavolo",
+   "banco:school-desk"
+  ],
+  [
+   "bicicletta",
+   "gomma:tire"
+  ],
+  [
+   "treno",
+   "posto:seat"
+  ],
+  [
+   "autobus",
+   "posto:seat"
+  ],
+  [
+   "gatto",
+   "coda:tail"
+  ],
+  [
+   "rosa",
+   "pianta:living-plant"
+  ],
+  [
+   "pianta",
+   "rosa:flower"
+  ],
+  [
+   "parco",
+   "posto:place"
+  ],
+  [
+   "campo",
+   "parco"
+  ],
+  [
+   "parco",
+   "campo:field"
+  ],
+  [
+   "porta",
+   "finestra"
+  ],
+  [
+   "finestra",
+   "porta"
+  ],
+  [
+   "scala",
+   "piano:floor"
+  ],
+  [
+   "piano",
+   "scala:staircase"
+  ],
+  [
+   "maglia",
+   "pantaloni"
+  ],
+  [
+   "maglia",
+   "cappello"
+  ],
+  [
+   "gioia",
+   "riso:laughter"
+  ],
+  [
+   "riso",
+   "gioia"
+  ],
+  [
+   "campo",
+   "porta:goal"
+  ],
+  [
+   "palla",
+   "porta:goal"
+  ],
+  [
+   "banco",
+   "tavolo"
+  ],
+  [
+   "posto",
+   "parco"
+  ],
+  [
+   "piano",
+   "posto:place"
+  ],
+  [
+   "campo",
+   "posto:place"
+  ],
+  [
+   "topo",
+   "gatto"
+  ],
+  [
+   "scarpa",
+   "pantaloni"
+  ],
+  [
+   "arancia",
+   "rosa:pink"
+  ],
+  [
+   "rosa",
+   "arancia:orange"
+  ],
+  [
+   "dado",
+   "puzzle"
+  ],
+  [
+   "squadra",
+   "palla"
+  ],
+  [
+   "nascondino",
+   "parco"
+  ]
+ ],
+ "words": [
+  {
+   "w": "topo",
+   "n": "topo",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "piccolo animale grigio",
+     "b": "a small gray mouse with whiskers"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "oggetto per muovere il cursore",
+     "b": "a computer mouse next to a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "penna",
+   "n": "penna",
+   "t": "animals",
+   "s": [
+    {
+     "id": "feather",
+     "g": "piuma rigida di uccello",
+     "b": "a white feather"
+    },
+    {
+     "id": "writing-pen",
+     "g": "oggetto con inchiostro",
+     "b": "a blue ink pen"
+    }
+   ]
+  },
+  {
+   "w": "coda",
+   "n": "coda",
+   "t": "animals",
+   "s": [
+    {
+     "id": "tail",
+     "g": "parte dietro di un animale",
+     "b": "a cat with a long tail"
+    },
+    {
+     "id": "queue",
+     "g": "fila di persone in attesa",
+     "b": "children standing in a line"
+    }
+   ]
+  },
+  {
+   "w": "gatto",
+   "n": "gatto",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "animale domestico che fa miao",
+     "b": "a small cat sitting"
+    }
+   ]
+  },
+  {
+   "w": "mamma",
+   "n": "mamma",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "la donna da cui sei nato",
+     "b": "a mother hugging a child"
+    }
+   ]
+  },
+  {
+   "w": "nonno",
+   "n": "nonno",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandfather",
+     "g": "papà di un genitore",
+     "b": "a grandfather with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "cugino",
+   "n": "cugino",
+   "t": "family",
+   "s": [
+    {
+     "id": "cousin",
+     "g": "figlio di zio o zia",
+     "b": "two cousins playing together"
+    }
+   ]
+  },
+  {
+   "w": "gamba",
+   "n": "gamba",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "parte del corpo per camminare",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "table-leg",
+     "g": "sostegno di tavolo o sedia",
+     "b": "a wooden table leg"
+    }
+   ]
+  },
+  {
+   "w": "dente",
+   "n": "dente",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "pezzo duro nella bocca",
+     "b": "a smiling mouth with white teeth"
+    },
+    {
+     "id": "comb-tooth",
+     "g": "punta stretta del pettine",
+     "b": "close-up of a comb teeth"
+    }
+   ]
+  },
+  {
+   "w": "faccia",
+   "n": "faccia",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "parte davanti della testa",
+     "b": "a smiling child's face"
+    }
+   ]
+  },
+  {
+   "w": "mano",
+   "n": "mano",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "parte del corpo con cinque dita",
+     "b": "an open hand with five fingers"
+    },
+    {
+     "id": "handwriting",
+     "g": "modo personale di scrivere"
+    },
+    {
+     "id": "turn",
+     "g": "turno di chi sta giocando"
+    }
+   ]
+  },
+  {
+   "w": "maglia",
+   "n": "maglia",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "indumento per la parte sopra",
+     "b": "a red shirt"
+    },
+    {
+     "id": "net-hole",
+     "g": "foro di una rete",
+     "b": "close-up of a net mesh hole"
+    },
+    {
+     "id": "chain-link",
+     "g": "anello di una catena",
+     "b": "a metal chain link"
+    }
+   ]
+  },
+  {
+   "w": "scarpa",
+   "n": "scarpa",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "cosa che metti ai piedi",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "pantaloni",
+   "n": "pantaloni",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "indumento con due gambe",
+     "b": "blue trousers"
+    }
+   ]
+  },
+  {
+   "w": "cappello",
+   "n": "cappello",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "cosa che copre il capo",
+     "b": "a yellow hat"
+    }
+   ]
+  },
+  {
+   "w": "stella",
+   "n": "stella",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "astro visibile nel cielo notturno",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "persona conosciuta da tutti"
+    },
+    {
+     "id": "shape",
+     "g": "figura con tante punte",
+     "b": "a five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "pianta",
+   "n": "pianta",
+   "t": "nature",
+   "s": [
+    {
+     "id": "living-plant",
+     "g": "essere verde che cresce dal suolo",
+     "b": "a green plant in a pot"
+    },
+    {
+     "id": "map",
+     "g": "disegno di stanze dall'alto",
+     "b": "a simple floor plan of rooms"
+    }
+   ]
+  },
+  {
+   "w": "rosa",
+   "n": "rosa",
+   "t": "nature",
+   "s": [
+    {
+     "id": "flower",
+     "g": "fiore profumato con spine",
+     "b": "a pink rose flower"
+    },
+    {
+     "id": "pink",
+     "g": "colore chiaro tra rosso e bianco",
+     "b": "a pink color swatch"
+    }
+   ]
+  },
+  {
+   "w": "fiume",
+   "n": "fiume",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "lunga acqua che scorre",
+     "b": "a river flowing between grassy banks"
+    }
+   ]
+  },
+  {
+   "w": "amico",
+   "n": "amico",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "persona con cui stai bene",
+     "b": "two friends smiling together"
+    }
+   ]
+  },
+  {
+   "w": "vicino",
+   "n": "vicino",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "persona che abita accanto",
+     "b": "a neighbor standing by the next door"
+    }
+   ]
+  },
+  {
+   "w": "artista",
+   "n": "artista",
+   "t": "people",
+   "s": [
+    {
+     "id": "artist",
+     "g": "persona che crea cose belle",
+     "b": "an artist painting a picture"
+    }
+   ]
+  },
+  {
+   "w": "pilota",
+   "n": "pilota",
+   "t": "people",
+   "s": [
+    {
+     "id": "pilot",
+     "g": "persona che porta un aereo",
+     "b": "an airplane pilot in the cockpit"
+    }
+   ]
+  },
+  {
+   "w": "porta",
+   "n": "porta",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "apertura da cui si passa",
+     "b": "an open house door"
+    },
+    {
+     "id": "goal",
+     "g": "rettangolo con rete del calcio",
+     "b": "a soccer goal on a field"
+    }
+   ]
+  },
+  {
+   "w": "finestra",
+   "n": "finestra",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "apertura di vetro nel muro",
+     "b": "a house window with curtains"
+    }
+   ]
+  },
+  {
+   "w": "tavolo",
+   "n": "tavolo",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "mobile con piano e gambe",
+     "b": "a wooden table"
+    }
+   ]
+  },
+  {
+   "w": "scala",
+   "n": "scala",
+   "t": "home",
+   "s": [
+    {
+     "id": "staircase",
+     "g": "serie di gradini in casa",
+     "b": "stairs inside a house"
+    },
+    {
+     "id": "ladder",
+     "g": "attrezzo per salire in alto",
+     "b": "a ladder leaning against a wall"
+    },
+    {
+     "id": "music-scale",
+     "g": "note messe una dopo l'altra",
+     "b": "musical notes going upward"
+    }
+   ]
+  },
+  {
+   "w": "pesca",
+   "n": "pesca",
+   "t": "food",
+   "s": [
+    {
+     "id": "fishing",
+     "g": "cercare creature nell'acqua con lenza",
+     "b": "a child fishing by a pond"
+    },
+    {
+     "id": "peach",
+     "g": "frutto dolce con nocciolo",
+     "b": "a ripe peach cut in half"
+    }
+   ]
+  },
+  {
+   "w": "arancia",
+   "n": "arancia",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "agrume tondo dal gusto dolce",
+     "b": "an orange fruit with a leaf"
+    },
+    {
+     "id": "orange",
+     "g": "colore tra giallo e rosso",
+     "b": "an orange color swatch"
+    }
+   ]
+  },
+  {
+   "w": "riso",
+   "n": "riso",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "chicchi bianchi da cuocere",
+     "b": "a bowl of white rice grains"
+    },
+    {
+     "id": "laughter",
+     "g": "suono allegro della bocca",
+     "b": "a child laughing"
+    }
+   ]
+  },
+  {
+   "w": "dado",
+   "n": "dado",
+   "t": "food",
+   "s": [
+    {
+     "id": "bouillon-cube",
+     "g": "cubetto per dare sapore",
+     "b": "a small bouillon cube"
+    }
+   ]
+  },
+  {
+   "w": "correre",
+   "n": "correre",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "andare molto veloce a piedi",
+     "b": "a child running fast"
+    }
+   ]
+  },
+  {
+   "w": "leggere",
+   "n": "leggere",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "guardare parole e capirle",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "dormire",
+   "n": "dormire",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "riposare con gli occhi chiusi",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "saltare",
+   "n": "saltare",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "staccarsi da terra per poco",
+     "b": "a child jumping up"
+    }
+   ]
+  },
+  {
+   "w": "treno",
+   "n": "treno",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "mezzo lungo che va sui binari",
+     "b": "a train on railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "autobus",
+   "n": "autobus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "mezzo grande che porta passeggeri",
+     "b": "a city bus"
+    }
+   ]
+  },
+  {
+   "w": "bicicletta",
+   "n": "bicicletta",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "mezzo a due ruote con pedali",
+     "b": "a bicycle with two wheels"
+    }
+   ]
+  },
+  {
+   "w": "banco",
+   "n": "banco",
+   "t": "school",
+   "s": [
+    {
+     "id": "school-desk",
+     "g": "tavolo usato a lezione",
+     "b": "a school desk in a classroom"
+    },
+    {
+     "id": "counter",
+     "g": "ripiano di vendita in negozio",
+     "b": "a shop counter with items on it"
+    },
+    {
+     "id": "fish-school",
+     "g": "gruppo di pesci molto vicino",
+     "b": "a school of fish swimming together"
+    }
+   ]
+  },
+  {
+   "w": "gomma",
+   "n": "gomma",
+   "t": "school",
+   "s": [
+    {
+     "id": "rubber-material",
+     "g": "materiale morbido che si allunga",
+     "b": "a stretchy piece of rubber"
+    },
+    {
+     "id": "eraser",
+     "g": "cosa che cancella la matita",
+     "b": "a pink eraser"
+    },
+    {
+     "id": "tire",
+     "g": "anello nero attorno alla ruota",
+     "b": "a black bicycle tire"
+    }
+   ]
+  },
+  {
+   "w": "nota",
+   "n": "nota",
+   "t": "school",
+   "s": [
+    {
+     "id": "music-note",
+     "g": "segno scritto della musica",
+     "b": "a black music note on a staff"
+    },
+    {
+     "id": "message",
+     "g": "messaggio scritto molto breve",
+     "b": "a small handwritten note"
+    }
+   ]
+  },
+  {
+   "w": "squadra",
+   "n": "squadra",
+   "t": "school",
+   "s": [
+    {
+     "id": "team",
+     "g": "gruppo che gioca insieme",
+     "b": "a team of children in matching shirts"
+    },
+    {
+     "id": "set-square",
+     "g": "attrezzo triangolare per righe",
+     "b": "a triangular set square"
+    }
+   ]
+  },
+  {
+   "w": "paura",
+   "n": "paura",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "sentire forte timore",
+     "b": "a child looking scared in the dark"
+    }
+   ]
+  },
+  {
+   "w": "gioia",
+   "n": "gioia",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "felicità che fa sorridere",
+     "b": "a child smiling with joy"
+    }
+   ]
+  },
+  {
+   "w": "rabbia",
+   "n": "rabbia",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "gran nervoso per qualcosa",
+     "b": "a child with an angry face"
+    }
+   ]
+  },
+  {
+   "w": "grande",
+   "n": "grande",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "che occupa tanto spazio",
+     "b": "a big box next to a small box"
+    }
+   ]
+  },
+  {
+   "w": "piccolo",
+   "n": "piccolo",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "che occupa pochissimo spazio",
+     "b": "a small pebble next to a big stone"
+    }
+   ]
+  },
+  {
+   "w": "lungo",
+   "n": "lungo",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "che va molto da un capo all'altro",
+     "b": "a long rope stretched out"
+    }
+   ]
+  },
+  {
+   "w": "posto",
+   "n": "posto",
+   "t": "places",
+   "s": [
+    {
+     "id": "place",
+     "g": "punto dove si può stare"
+    },
+    {
+     "id": "seat",
+     "g": "sedile per una persona",
+     "b": "an empty seat in a bus"
+    }
+   ]
+  },
+  {
+   "w": "campo",
+   "n": "campo",
+   "t": "places",
+   "s": [
+    {
+     "id": "field",
+     "g": "terreno ampio all'aperto",
+     "b": "a grassy open field"
+    },
+    {
+     "id": "sports-field",
+     "g": "spazio segnato per lo sport",
+     "b": "a soccer field with white lines"
+    },
+    {
+     "id": "camp",
+     "g": "luogo con tende",
+     "b": "a campsite with tents"
+    }
+   ]
+  },
+  {
+   "w": "piano",
+   "n": "piano",
+   "t": "places",
+   "s": [
+    {
+     "id": "floor",
+     "g": "livello di un palazzo",
+     "b": "a building with one floor highlighted"
+    },
+    {
+     "id": "plan",
+     "g": "idea pronta da seguire"
+    },
+    {
+     "id": "softly",
+     "g": "con calma e senza rumore"
+    }
+   ]
+  },
+  {
+   "w": "parco",
+   "n": "parco",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "luogo verde per passeggiare",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "palla",
+   "n": "palla",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "oggetto rotondo per giocare",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "bambola",
+   "n": "bambola",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "giocattolo a forma di persona",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "puzzle",
+   "n": "puzzle",
+   "t": "play",
+   "s": [
+    {
+     "id": "puzzle",
+     "g": "gioco di pezzi da unire",
+     "b": "jigsaw puzzle pieces being joined"
+    }
+   ]
+  },
+  {
+   "w": "nascondino",
+   "n": "nascondino",
+   "t": "play",
+   "s": [
+    {
+     "id": "hide-and-seek",
+     "g": "gioco in cui ci si nasconde",
+     "b": "children playing hide and seek"
+    }
+   ]
+  }
+ ]
+}

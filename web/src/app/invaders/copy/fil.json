@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Salitang Puslit",
+  "sub": "May mga salitang nagkukunwari na bumabagsak mula sa langit. Hulihin lang ang mga totoong kahulugan ng salita.",
+  "start": "Simulan",
+  "loading": "Naglo load ang mga salita",
+  "notOpen": "Ginagawa pa ang larong ito at bukas lang muna sa mga tester.",
+  "noWords": "Wala pang mga salita para sa larong ito.",
+  "yourWord": "Salita {i} sa {n}",
+  "goal": {
+   "one": "Hulihin ang lahat ng {n} kahulugan nito at iwasan ang mga nagkukunwari",
+   "other": "Hulihin ang lahat ng {n} kahulugan nito at iwasan ang mga nagkukunwari"
+  },
+  "go": "Tara",
+  "tip": "Hulihin ang mga kahulugan ng {w}",
+  "impostor": "Nagkukunwari! Salitang {w} iyon",
+  "allFound": "Nahuli mo ang lahat ng kahulugan!",
+  "someFound": {
+   "one": "Nahuli mo ang {k} sa {n} na kahulugan",
+   "other": "Nahuli mo ang {k} sa {n} na kahulugan"
+  },
+  "missed": "Babalikan natin ito",
+  "knownNow": "Alam mo na ito ngayon",
+  "next": "Susunod na salita",
+  "more": "Mas marami pang salita",
+  "back": "Balik sa mga laro",
+  "hear": "Pakinggan ang salita",
+  "roundDone": "Tapos ang round!",
+  "newToday": {
+   "one": "Ngayon, may {n} bago kang nakilalang kahulugan",
+   "other": "Ngayon, may {n} bago kang nakilalang kahulugan"
+  },
+  "newTodayNone": "Ngayon, nag ensayo ka ng mga kahulugang alam mo na",
+  "speed": "Bilis",
+  "speedName": {
+   "slow": "Mabagal",
+   "mid": "Katamtaman",
+   "fast": "Mabilis"
+  }
+ }
+}

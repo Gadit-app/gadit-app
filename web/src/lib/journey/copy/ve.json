@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Makhadi anga",
+  "count": {
+   "one": "{n} kha {of} ipfi kha kuvhanganyo yau",
+   "other": "{n} kha {of} maipfi kha kuvhanganyo yau"
+  },
+  "signIn": "Dzhena u vhone makhadi au",
+  "loading": "Makhadi au a khou vulwa",
+  "failed": "Makhadi au a ngo vulea",
+  "retry": "Lingedza hafhu",
+  "todayTitle": "Makhadi a ṋamusi",
+  "todayCount": {
+   "one": "{n} khadi yo lindela",
+   "other": "{n} makhadi a lindela"
+  },
+  "start": "Thoma",
+  "doneToday": "Zwo fhela ṋamusi. Makhadi a tevhelaho a lindela matshelo",
+  "fewWords": "Makhadi a vula musi u tshi vha na maipfi mararu",
+  "noWords": "Ipfi ḽiṅwe na ḽiṅwe ḽine wa ḽi ṱoḓa kha Gadit ḽi vha khadi hafha",
+  "whichMeaning": "Ipfi iḽi ḽi amba mini?",
+  "whichWord": "Ndi ipfi lifhio line la tea na ṱhalutshedzo?",
+  "whichOdd": "Ndi ipfi lifhio ḽi sa fani na maṅwe?",
+  "whichSense": "Hei fhungo i a pfala?",
+  "senseYes": "I a pfala",
+  "senseNo": "A i pfali",
+  "whichBuild": "Vhumba ipfi line la tea na ṱhalutshedzo",
+  "hear": "Pfa",
+  "lesson": "Heḽi ndi ḽone",
+  "next": "Khadi i tevhelaho",
+  "finish": "Humela kha makhadi anga",
+  "of": "{n} kha {of}",
+  "star": "Naledzi ya {n} kha {of}",
+  "known": "Ipfi ḽi kha kuvhanganyo yau",
+  "kept": "Wo ḽi humbula",
+  "again": "Khadi i vhuya matshelo. A hu na tsho xelelaho",
+  "practice": "Ita ndovhololo",
+  "frameUp": "Fureme ntswa: {f}",
+  "frames": {
+   "plain": "Yo leluwaho",
+   "silver": "Siḽiva",
+   "gold": "Musuku",
+   "rainbow": "Mvula ya mivhala",
+   "diamond": "Daimondi"
+  },
+  "sections": {
+   "index": "Kha kuvhanganyo",
+   "started": "Nḓilani ya u ya kuvhanganyoni",
+   "fresh": "Makhadi o valwaho"
+  },
+  "opensTomorrow": "I vula matshelo",
+  "ready": "Yo lugela u vulwa",
+  "found": "Yo wanala nga {d}",
+  "back": "Humela murahu",
+  "worth": "I na ndeme ya {n} Wordies",
+  "top": "Fureme ya nṱhesa: Daimondi",
+  "demo": "Makhadi a tsumbo, a nga vha ngaurali nga murahu ha miṅwedzi i si gathi",
+  "run": "Gijimela qhobosheaneni",
+  "plain": "Mbudziso dzi fanaho, hu si na 3D (kha tshishumiswa tshi sa ṱavhanyi)",
+  "plainMain": "Thoma makhadi",
+  "fortSmall": "Kana gijima u ya qhobosheaneni nga 3D",
+  "backGames": "Humela mitamboni",
+  "waitIn": {
+   "one": "{n} khadi yo u lindela qhobosheaneni",
+   "other": "{n} makhadi a u lindela qhobosheaneni"
+  },
+  "shop": "Vhengeleni",
+  "map": "Mepe yanga",
+  "fortN": "Qhobosheane ya {n}",
+  "close": "Vala"
+ },
+ "run": {
+  "title": "Ndila ya u ya qhobosheaneni",
+  "demo": "Uyu ndi mutambo wa tsumbo. Vhagijimi vhaṅwe ndi vha tsumbo, a si vhana vha vhukuma",
+  "holds": {
+   "one": "{name} u vhulunga {n} ipfi qhobosheaneni",
+   "other": "{name} u vhulunga {n} maipfi qhobosheaneni"
+  },
+  "goFree": "Gijima u ye qhobosheaneni u yo a vhofholola",
+  "how": "Sudzulusela mugijimi monde na u ḽa, fhira nṱha ha mabuloko, u kuvhanganye zwikwekwe",
+  "go": "Gijima",
+  "sparks": "Zwikwekwe",
+  "place": "Vhuimo {p} kha {of}",
+  "left": "Monde",
+  "right": "U ḽa",
+  "jump": "Kula",
+  "exit": "Bva",
+  "hintTouch": "Swayipa monde na u ḽa u tshimbila, na nṱha u kula",
+  "hintMouse": "Sudzulusela mausu monde na u ḽa, u puṱedze u kule",
+  "arrived": "Wo swika qhobosheaneni ya {name}",
+  "second": "Lingedza hafhu kha ipfi ḽi tshee ngomu",
+  "newToday": "Maipfi maswa ane a u lindela qhobosheaneni ṋamusi",
+  "freed": "Ipfi ḽo vhofhololwa",
+  "held": "{name} u kha ḓi vhulunga ili ipfi. Ḽi u lindela matshelo, nahone a hu na tsho xelelaho",
+  "nextWord": "Ipfi ḽi tevhelaho",
+  "openGate": "Vula qhobosheane",
+  "opened": "Qhobosheane yo vulea",
+  "freedCount": {
+   "one": "Wo vhofholola {n} kha {of} ipfi",
+   "other": "Wo vhofholola {n} kha {of} maipfi"
+  },
+  "nextFort": "U ya kha qhobosheane i tevhelaho",
+  "backIndex": "Humela kha makhadi anga",
+  "stillHolds": {
+   "one": "{name} u kha ḓi vhulunga {n} ipfi",
+   "other": "{name} u kha ḓi vhulunga {n} maipfi"
+  },
+  "waitTomorrow": "Maipfi aya a u lindela matshelo kha hei qhobosheane, nahone a hu na tsho xelelaho",
+  "alsoNow": "Naho avha vha khou gijimela kha qhobosheane dzavho zwino: {names}",
+  "earlierToday": "Mathomoni a ṋamusi avha vho gidima hafha: {names}",
+  "worldToday": {
+   "one": "Ṋamusi vhana vho vhofholola {n} ipfi vhoṱhe",
+   "other": "Ṋamusi vhana vho vhofholola {n} maipfi vhoṱhe"
+  },
+  "tomorrow": "Tshivhumbwa tshiswa tshi u lindela kha qhobosheane i tevhelaho",
+  "pickRoad": "U dzhia ndila ifhio u ya khatsho?",
+  "picked": "Wo nanga: {name}",
+  "roads": [
+   "Ndila ya daka",
+   "Ndila ya sogani",
+   "Ndila ya ḽiqhwa"
+  ],
+  "ownWord": "Wo ṱoḓa ili ipfi iwe muṋe",
+  "listWord": "Ipfi ḽi bvaho kha mutevhe wau",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Mepe yanga",
+  "noneToday": "Maipfi a ṋamusi o no vhofhololwa. Qhobosheane i tevhelaho i vula matshelo",
+  "fewWords": "Qhobosheane ya u thoma i vula musi u tshi vha na maipfi mararu",
+  "signIn": "Dzhena u gijimela qhobosheaneni",
+  "loading": "Ndila i khou lugiswa",
+  "failed": "Ndila a yo ngo vulea",
+  "monsters": [
+   "Mulomulomu",
+   "Murothorotho",
+   "Mutlulatlula"
+  ],
+  "sample": "Mugijimi wa tsumbo"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} ipfi kha kuvhanganyo yau ḽo zwala muri {n} shangoni ḽau",
+   "other": "{n} maipfi kha kuvhanganyo yau o zwala miri {n} shangoni ḽau"
+  },
+  "none": "Ipfi ḽiṅwe na ḽiṅwe ḽine wa ḽi ḓivha ḽi ḓo zwala muri shangoni ḽau",
+  "here": "U hafha",
+  "opened": "Yo vulea",
+  "locked": "Yo valelwa",
+  "friend": "{name} ndi khonani yau zwino",
+  "waits": "{name} u u lindela",
+  "later": "Phanḓa kha ndila",
+  "treesHere": {
+   "one": "{n} muri wo zwalwa hafha",
+   "other": "{n} miri yo zwalwa hafha"
+  },
+  "signIn": "Dzhena u vhone mepe yau",
+  "loading": "Mepe i khou vulwa",
+  "failed": "Mepe a yo ngo vulea"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Hembe",
+   "hat": "Hete",
+   "back": "Nga murahu",
+   "pet": "Khonani"
+  },
+  "free": "Mahala",
+  "mine": "Zwau",
+  "wearing": "Zwo ambariwa zwino",
+  "buy": "Renga nga {n} Wordies",
+  "short": {
+   "one": "Hu kha di ṱoḓea {n} Wordies iṅwe",
+   "other": "Hu kha di ṱoḓea {n} Wordies"
+  },
+  "how": "U wana Wordies nga ipfi ḽiṅwe na ḽiṅwe ḽine wa ḽi ḓivha. Zwine wa renga ndi zwau lini na lini",
+  "signIn": "Dzhena u ye vhengeleni",
+  "loading": "Vhengela ḽi khou vulwa",
+  "failed": "Vhengela a ḽo ngo vulea",
+  "bought": "Zwo rengwa! Ndi zwau lini na lini",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Musi u tshi swika kha {n} ipfi",
+   "other": "Musi u tshi swika kha {n} maipfi"
+  },
+  "earnMore": {
+   "one": "Musi kuvhanganyo yau i tshi engedza nga {n} ipfi, zwi ḓo vha zwau. Hezwi a zwi rengiswi",
+   "other": "Musi kuvhanganyo yau i tshi engedza nga {n} maipfi, zwi ḓo vha zwau. Hezwi a zwi rengiswi"
+  }
+ },
+ "items": {
+  "shirt-teal": "Buluu ya tala",
+  "shirt-red": "Tshivhili",
+  "shirt-blue": "Buluu",
+  "shirt-green": "Tala",
+  "shirt-purple": "Phaphuḽa",
+  "shirt-pink": "Pinki",
+  "shirt-orange": "Orenzhi",
+  "shirt-black": "Ntsho",
+  "shirt-white": "Tshena",
+  "shirt-gold": "Goudu",
+  "shirt-silver": "Siḽiva",
+  "shirt-ice": "Daimondi",
+  "hat-cap": "Khepu",
+  "hat-party": "Hete ya phathi",
+  "hat-ears": "Nḓevhe dza mmutla",
+  "hat-wizard": "Hete ya masalamusi",
+  "hat-helmet": "Helimete ya muhlabani",
+  "hat-flower": "Khoroṋa ya maluvha",
+  "hat-chef": "Hete ya muapheki",
+  "hat-pirate": "Hete ya pharaithi",
+  "hat-top": "Hete khulwane",
+  "hat-crown": "Khoroṋa",
+  "hat-astro": "Helimete ya ṱaḓulu",
+  "hat-star": "Khepu ya naledzi",
+  "hat-diamond": "Khoroṋa ya daimondi",
+  "back-pack": "Begi ya murahu",
+  "back-cape": "Kheiphi",
+  "back-shield": "Gundo",
+  "back-wings": "Mapapa",
+  "back-balloon": "Bhaluuni",
+  "back-guitar": "Gita",
+  "back-sword": "Banga ḽa thanda",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Mapapa a phaphatshi",
+  "back-phoenix": "Mapapa a mulilo",
+  "back-starcape": "Kheiphi ya naledzi",
+  "pet-none": "A hu na khonani",
+  "pet-chick": "Tshihuhwane",
+  "pet-dog": "Mbwana",
+  "pet-cat": "Khwana",
+  "pet-robot": "Roboto",
+  "pet-bunny": "Mmutla",
+  "pet-fox": "Phunguwe ṱhukhu",
+  "pet-dragon": "Dhiragoni ṱhukhu",
+  "pet-unicorn": "Yunikhoni",
+  "pet-golddragon": "Dhiragoni ya musuku",
+  "pet-owl": "Nyoni ya vhusiku yo ṱalifhaho"
+ }
+}

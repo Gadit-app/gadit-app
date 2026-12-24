@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "aso",
+   "meaning": "Ito ay alagang hayop na madalas tumatahol.",
+   "examples": [
+    "May aso sa bakuran.",
+    "Ang aso ay mabait.",
+    "Nakita ko ang aso kanina."
+   ]
+  },
+  {
+   "word": "pusa",
+   "meaning": "Ito ay alagang hayop na malambot at mahilig maglinis ng balahibo.",
+   "examples": [
+    "May pusa sa upuan.",
+    "Ang pusa ay tulog.",
+    "Hinaplos ko ang pusa kahapon."
+   ]
+  },
+  {
+   "word": "ibon",
+   "meaning": "Ito ay hayop na may pakpak at nakalilipad.",
+   "examples": [
+    "May ibon sa puno.",
+    "Ang ibon ay umawit.",
+    "Nakita namin ang ibon sa umaga."
+   ]
+  },
+  {
+   "word": "isda",
+   "meaning": "Ito ay hayop na lumalangoy sa tubig.",
+   "examples": [
+    "May isda sa lawa.",
+    "Ang isda ay maliit.",
+    "Gusto ko ang isda sa ulam."
+   ]
+  },
+  {
+   "word": "bahay",
+   "meaning": "Ito ang lugar na tinitirhan ng pamilya.",
+   "examples": [
+    "Malinis ang bahay namin.",
+    "May bahay sa dulo.",
+    "Uuwi kami sa bahay mamaya."
+   ]
+  },
+  {
+   "word": "pinto",
+   "meaning": "Ito ang harang na binubuksan at isinasara sa pasukan.",
+   "examples": [
+    "Bukas ang pinto ngayon.",
+    "Isara mo ang pinto nang marahan.",
+    "May pinto sa silid."
+   ]
+  },
+  {
+   "word": "bintana",
+   "meaning": "Dito pumapasok ang liwanag at hangin sa silid.",
+   "examples": [
+    "Malaki ang bintana sa klase.",
+    "Buksan mo ang bintana saglit.",
+    "May ibon sa bintana namin."
+   ]
+  },
+  {
+   "word": "mesa",
+   "meaning": "Ito ay gamit na may patag na ibabaw para sa mga bagay.",
+   "examples": [
+    "Nasa mesa ang baso.",
+    "Malinis ang mesa sa kusina.",
+    "May lapis sa mesa niya."
+   ]
+  },
+  {
+   "word": "upuan",
+   "meaning": "Ito ay gamit na may sandalan o patungan para sa tao.",
+   "examples": [
+    "May upuan para sa akin.",
+    "Malapit ang upuan sa mesa.",
+    "Nilinis niya ang upuan kahapon."
+   ]
+  },
+  {
+   "word": "nanay",
+   "meaning": "Siya ang babaeng magulang sa pamilya.",
+   "examples": [
+    "Masipag si nanay sa kusina.",
+    "Kasama ko si nanay sa palengke.",
+    "Ngumiti si nanay sa akin."
+   ]
+  },
+  {
+   "word": "tatay",
+   "meaning": "Siya ang lalaking magulang sa pamilya.",
+   "examples": [
+    "Maaga si tatay umuwi.",
+    "Kasama ko si tatay sa parke.",
+    "Masaya si tatay ngayon."
+   ]
+  },
+  {
+   "word": "kapatid",
+   "meaning": "Siya ay anak din ng iyong mga magulang.",
+   "examples": [
+    "May kapatid ako na bunso.",
+    "Mabait ang kapatid ko.",
+    "Naglalaro kami ng kapatid ko."
+   ]
+  },
+  {
+   "word": "kanin",
+   "meaning": "Ito ang puting pagkain na madalas kasama ng ulam.",
+   "examples": [
+    "Mainit ang kanin sa mesa.",
+    "May kanin sa plato.",
+    "Kumain ako ng kanin kanina."
+   ]
+  },
+  {
+   "word": "gatas",
+   "meaning": "Ito ang puting inumin na madalas nasa baso o kahon.",
+   "examples": [
+    "May gatas sa baso.",
+    "Malamig ang gatas ngayon.",
+    "Uminom ako ng gatas bago matulog."
+   ]
+  },
+  {
+   "word": "saging",
+   "meaning": "Ito ang pahabang prutas na matamis kapag hinog.",
+   "examples": [
+    "May saging sa bag.",
+    "Matamis ang saging na ito.",
+    "Kumain siya ng saging kanina."
+   ]
+  },
+  {
+   "word": "itlog",
+   "meaning": "Ito ang bilog na pagkain na may puti at dilaw sa loob.",
+   "examples": [
+    "May itlog sa pinggan.",
+    "Puti ang balat ng itlog na ito.",
+    "Kumain ako ng itlog sa umaga."
+   ]
+  },
+  {
+   "word": "mata",
+   "meaning": "Ito ang gamit sa pagtingin.",
+   "examples": [
+    "Malaki ang mata ng kuwago.",
+    "May luha sa mata niya.",
+    "Ingat sa mata kapag maalikabok."
+   ]
+  },
+  {
+   "word": "ilong",
+   "meaning": "Ito ang bahagi ng mukha na gamit sa pag-amoy.",
+   "examples": [
+    "Maliit ang ilong ng bata.",
+    "May dumi sa ilong niya.",
+    "Huwag mong galawin ang ilong mo."
+   ]
+  },
+  {
+   "word": "kamay",
+   "meaning": "Ito ang bahagi ng katawan na gamit sa paghawak.",
+   "examples": [
+    "Malinis ang kamay ko.",
+    "May pintura sa kamay niya.",
+    "Hawak ko ang kamay ni bunso."
+   ]
+  },
+  {
+   "word": "paa",
+   "meaning": "Ito ang bahagi ng katawan na gamit sa paglakad.",
+   "examples": [
+    "Marumi ang paa niya.",
+    "May medyas sa paa ko.",
+    "Mabilis ang paa ng bata."
+   ]
+  },
+  {
+   "word": "araw",
+   "meaning": "Ito ang maliwanag na nasa langit at nagbibigay ng init.",
+   "examples": [
+    "Mainit ang araw ngayon.",
+    "Maliwanag ang araw sa umaga.",
+    "Gumuhit ako ng araw sa papel."
+   ]
+  },
+  {
+   "word": "buwan",
+   "meaning": "Ito ang bilog na nakikita sa langit tuwing gabi.",
+   "examples": [
+    "Maliwanag ang buwan kagabi.",
+    "Bilog ang buwan sa langit.",
+    "Gumuhit siya ng buwan sa papel."
+   ]
+  },
+  {
+   "word": "ulap",
+   "meaning": "Ito ang puti o abong anyo na makikita sa langit.",
+   "examples": [
+    "Maputi ang ulap sa langit.",
+    "Maraming ulap ngayong hapon.",
+    "Gumuhit ako ng ulap sa pisara."
+   ]
+  },
+  {
+   "word": "ulan",
+   "meaning": "Ito ang patak ng tubig mula sa langit.",
+   "examples": [
+    "Malakas ang ulan kanina.",
+    "May ulan sa labas.",
+    "Nagsuot kami ng bota dahil sa ulan."
+   ]
+  },
+  {
+   "word": "puno",
+   "meaning": "Ito ay mataas na halaman na may katawan at mga sanga.",
+   "examples": [
+    "May puno sa bakuran.",
+    "Mataas ang puno sa tabi.",
+    "Umakyat ang pusa sa puno."
+   ]
+  },
+  {
+   "word": "bulaklak",
+   "meaning": "Ito ang makulay na bahagi ng halaman na mabango o maganda.",
+   "examples": [
+    "Mabango ang bulaklak sa paso.",
+    "May bulaklak sa hardin.",
+    "Gumuhit ako ng bulaklak sa papel."
+   ]
+  },
+  {
+   "word": "lapis",
+   "meaning": "Ito ang gamit sa pagguhit at pagsulat.",
+   "examples": [
+    "Matalas ang lapis ko.",
+    "May lapis sa bag.",
+    "Hiniram ko ang lapis niya."
+   ]
+  },
+  {
+   "word": "libro",
+   "meaning": "Ito ay maraming pahina na may kuwento o aralin.",
+   "examples": [
+    "Makapal ang libro sa mesa.",
+    "May libro sa bag ko.",
+    "Binasa ko ang libro kahapon."
+   ]
+  },
+  {
+   "word": "guro",
+   "meaning": "Siya ang nagtuturo sa mga bata sa paaralan.",
+   "examples": [
+    "Mabait ang guro namin.",
+    "Dumating ang guro sa klase.",
+    "Nakinig kami sa guro kanina."
+   ]
+  },
+  {
+   "word": "papel",
+   "meaning": "Dito nagsusulat o gumuguhit ang bata.",
+   "examples": [
+    "May papel sa mesa.",
+    "Malinis ang papel ko.",
+    "Gumuhit siya sa papel."
+   ]
+  },
+  {
+   "word": "bola",
+   "meaning": "Ito ay laruan na bilog at naigugulong.",
+   "examples": [
+    "May bola sa ilalim.",
+    "Mabilis gumulong ang bola.",
+    "Sinipa niya ang bola kanina."
+   ]
+  },
+  {
+   "word": "manika",
+   "meaning": "Ito ay laruan na kahawig ng tao.",
+   "examples": [
+    "May manika sa kama.",
+    "Maganda ang manika niya.",
+    "Niyakap niya ang manika niya."
+   ]
+  },
+  {
+   "word": "pula",
+   "meaning": "Ito ang kulay ng kamatis at hinog na mansanas.",
+   "examples": [
+    "Ang krayola ay pula ngayon.",
+    "Ang mansanas ay pula na.",
+    "Mas gusto ko ang pula kaysa asul."
+   ]
+  },
+  {
+   "word": "asul",
+   "meaning": "Ito ang kulay ng malinaw na langit at malinis na dagat.",
+   "examples": [
+    "Ang langit ay asul ngayon.",
+    "Ang bag niya ay asul.",
+    "Mas gusto ko ang asul na tasa."
+   ]
+  },
+  {
+   "word": "dilaw",
+   "meaning": "Ito ang kulay ng araw sa guhit at hinog na saging.",
+   "examples": [
+    "Ang araw ay dilaw sa guhit.",
+    "Ang saging ay dilaw kapag hinog.",
+    "Gusto niya ang dilaw na papel."
+   ]
+  },
+  {
+   "word": "berde",
+   "meaning": "Ito ang kulay ng damo at maraming dahon.",
+   "examples": [
+    "Ang dahon ay berde pa.",
+    "Ang bag ko ay berde.",
+    "Mas gusto ko ang berde kaysa pula."
+   ]
+  },
+  {
+   "word": "takbo",
+   "meaning": "Ito ay paggalaw nang mabilis gamit ang mga paa.",
+   "examples": [
+    "Mabilis ang takbo ng aso.",
+    "Masaya ang takbo nila sa parke.",
+    "Pinanood ko ang takbo sa palaro."
+   ]
+  },
+  {
+   "word": "sulat",
+   "meaning": "Ito ay mga titik na inilalagay sa papel.",
+   "examples": [
+    "May sulat sa papel.",
+    "Malinaw ang sulat niya.",
+    "Tiningnan ko ang sulat sa pisara."
+   ]
+  },
+  {
+   "word": "masaya",
+   "meaning": "Ito ang pakiramdam kapag magaan ang loob at nakangiti.",
+   "examples": [
+    "Masaya ang bata sa laro.",
+    "Masaya si nanay ngayon.",
+    "Mukhang masaya ang guro namin."
+   ]
+  },
+  {
+   "word": "mabait",
+   "meaning": "Ganito ang taong magiliw at marunong tumulong.",
+   "examples": [
+    "Mabait ang aso namin.",
+    "Mabait si kuya sa bunso.",
+    "Tuwang tuwa ako sa mabait na guro."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "masinop",
+   "meaning": "maingat at mahusay sa paggamit ng oras o gamit.",
+   "examples": [
+    "Si Lara ay masinop sa kanyang kuwaderno.",
+    "Sa proyekto, masinop magtala ang pangkat.",
+    "Kahit abala, masinop pa rin ang kanyang mesa."
+   ]
+  },
+  {
+   "word": "matatag",
+   "meaning": "matibay ang loob at hindi madaling matinag.",
+   "examples": [
+    "Sa bagong hamon, matatag ang kanyang loob.",
+    "Nanatiling matatag ang pasya ng guro.",
+    "Kahit mabagal ang simula, matatag siya."
+   ]
+  },
+  {
+   "word": "masigasig",
+   "meaning": "punong puno ng sigla at kusa sa paggawa.",
+   "examples": [
+    "Laging masigasig ang klase sa talakayan.",
+    "Sa ensayo, masigasig sumagot si Paolo.",
+    "Tuwing umaga, masigasig ang pangkat sa gawain."
+   ]
+  },
+  {
+   "word": "maalalahanin",
+   "meaning": "madaling makapansin sa pangangailangan ng iba.",
+   "examples": [
+    "Talagang maalalahanin si Bea sa mga kasamahan.",
+    "Sa biyahe, maalalahanin siya sa matatanda.",
+    "Labis na maalalahanin ang kapatid ko sa oras ng iba."
+   ]
+  },
+  {
+   "word": "mahinahon",
+   "meaning": "kalmado at hindi biglaang kumilos o magsalita.",
+   "examples": [
+    "Sa pulong, mahinahon siyang magsalita.",
+    "Kahit may ingay, mahinahon ang guro.",
+    "Mas mahinahon ang usapan ngayon."
+   ]
+  },
+  {
+   "word": "masusi",
+   "meaning": "napakadetalyado at maingat sa pagtingin.",
+   "examples": [
+    "Sa ulat, masusi ang pagbasa niya.",
+    "Sa pagsusulit, masusi maghanap ng sagot si Mia.",
+    "Sa proyekto, masusi ang paghahanda ng koponan."
+   ]
+  },
+  {
+   "word": "matapat",
+   "meaning": "totoo at hindi nanlilinlang.",
+   "examples": [
+    "Talagang matapat siya sa kanyang ulat.",
+    "Sa usapan, matapat sumagot ang bata.",
+    "Palaging matapat ang kaibigan ko sa payo."
+   ]
+  },
+  {
+   "word": "matiyaga",
+   "meaning": "hindi agad sumusuko sa hirap o tagal.",
+   "examples": [
+    "Talagang matiyaga si Nilo sa ensayo.",
+    "Sa mahabang pila, matiyaga ang mga kalahok.",
+    "Palaging matiyaga ang ate ko sa pagtuturo."
+   ]
+  },
+  {
+   "word": "responsable",
+   "meaning": "marunong tumupad sa tungkulin at umako sa bunga ng kilos.",
+   "examples": [
+    "Lubhang responsable si Ana sa paggamit ng oras.",
+    "Sa bahay, responsable ang bawat isa sa gawain.",
+    "Kahit bata pa, responsable na siya."
+   ]
+  },
+  {
+   "word": "masalimuot",
+   "meaning": "maraming bahagi at mahirap unawain.",
+   "examples": [
+    "Minsan masalimuot ang paliwanag sa aklat.",
+    "Sa umpisa, masalimuot ang proseso.",
+    "Para sa akin, masalimuot ang tanong ngunit kaya naman."
+   ]
+  },
+  {
+   "word": "payak",
+   "meaning": "simple at walang sobrang palamuti.",
+   "examples": [
+    "Sadyang payak ang disenyo ng silid.",
+    "Sa sanaysay, payak ngunit malinaw ang wika.",
+    "Karaniwang payak ang suot niya araw araw."
+   ]
+  },
+  {
+   "word": "angkop",
+   "meaning": "bagay sa pangangailangan o sitwasyon.",
+   "examples": [
+    "Lubos na angkop ang halimbawa sa aralin.",
+    "Sa okasyon, angkop ang kanyang sagot.",
+    "Talagang angkop ang oras para magsimula."
+   ]
+  },
+  {
+   "word": "tukuyin",
+   "meaning": "sabihin nang tiyak kung ano o sino.",
+   "examples": [
+    "Mahalagang tukuyin ang pangunahing ideya.",
+    "Sa talaan, tukuyin ang tamang sagot.",
+    "Subukang tukuyin ang sanhi ng problema."
+   ]
+  },
+  {
+   "word": "suriin",
+   "meaning": "tingnang mabuti upang maunawaan o masukat.",
+   "examples": [
+    "Dapat suriin muna ang datos.",
+    "Bago pumili, suriin ang bawat opsyon.",
+    "Sa klase, suriin ang larawan nang mabuti."
+   ]
+  },
+  {
+   "word": "linawin",
+   "meaning": "gawing madaling maintindihan.",
+   "examples": [
+    "Pakiusap na linawin ang huling punto.",
+    "Sa talakayan, linawin ang gamit ng salita.",
+    "Mahalagang linawin ang panuto bago magsimula."
+   ]
+  },
+  {
+   "word": "ipaliwanag",
+   "meaning": "ilahad nang malinaw ang dahilan o kahulugan.",
+   "examples": [
+    "Maaari mo bang ipaliwanag ang sagot mo?",
+    "Sa klase, ipaliwanag ang simbolo sa grap.",
+    "Pakiusap na ipaliwanag ang unang hakbang."
+   ]
+  },
+  {
+   "word": "tugunan",
+   "meaning": "bigyan ng angkop na aksyon o sagot.",
+   "examples": [
+    "Kailangang tugunan ang kakulangan sa aklat.",
+    "Agad na tugunan ang tanong ng pangkat.",
+    "Sa ulat, tugunan ang puna ng guro."
+   ]
+  },
+  {
+   "word": "buuin",
+   "meaning": "pagsamahin ang bahagi upang maging ganap.",
+   "examples": [
+    "Subukang buuin ang larawan mula sa piraso.",
+    "Sa sanaysay, buuin ang malinaw na kaisipan.",
+    "Mahalagang buuin ang plano nang maaga."
+   ]
+  },
+  {
+   "word": "tuklasin",
+   "meaning": "hanapin at matagpuan sa unang pagkakataon.",
+   "examples": [
+    "Nais naming tuklasin ang bagong paraan.",
+    "Sa aklatan, tuklasin ang paksang kinagigiliwan mo.",
+    "Unti unti nating tuklasin ang sagot."
+   ]
+  },
+  {
+   "word": "paghusayin",
+   "meaning": "paunlarin upang maging mas epektibo.",
+   "examples": [
+    "Dapat paghusayin ang pagbasa araw araw.",
+    "Sa ensayo, paghusayin ang pagbigkas.",
+    "Patuloy na paghusayin ang iyong gawa."
+   ]
+  },
+  {
+   "word": "isakatuparan",
+   "meaning": "gawin ayon sa plano hanggang matapos.",
+   "examples": [
+    "Kayang isakatuparan ang plano kung sama sama.",
+    "Unti unting isakatuparan ang mga layunin.",
+    "Sa paaralan, isakatuparan ang mungkahing napili."
+   ]
+  },
+  {
+   "word": "ihambing",
+   "meaning": "tingnan ang pagkakatulad at pagkakaiba.",
+   "examples": [
+    "Mabuting ihambing ang dalawang sagot.",
+    "Sa aralin, ihambing ang dating at bagong paraan.",
+    "Bago mamili, ihambing ang presyo at kalidad."
+   ]
+  },
+  {
+   "word": "kakayahan",
+   "meaning": "likas o natutunang abilidad sa isang gawain.",
+   "examples": [
+    "Makikita ang kakayahan niya sa pagguhit.",
+    "May kakayahan ang pangkat na matapos ito.",
+    "Ang kakayahan sa pakikinig ay mahalaga."
+   ]
+  },
+  {
+   "word": "layunin",
+   "meaning": "nais na maabot o makamit.",
+   "examples": [
+    "Malinaw ang layunin ng proyekto.",
+    "Bawat gawain ay may layunin.",
+    "Ang layunin natin ay matuto."
+   ]
+  },
+  {
+   "word": "pananaw",
+   "meaning": "paraan ng pagtingin o pag unawa sa bagay.",
+   "examples": [
+    "Iba ang pananaw niya sa sining.",
+    "Sa usapan, mahalaga ang bukas na pananaw.",
+    "Lumawak ang pananaw ko dahil sa aklat."
+   ]
+  },
+  {
+   "word": "adhikain",
+   "meaning": "mataas na hangaring nais abutin.",
+   "examples": [
+    "Mataas ang adhikain ng aming pangkat.",
+    "Ang adhikain niya ay makatulong sa komunidad.",
+    "Sa talumpati, binanggit niya ang adhikain ng samahan."
+   ]
+  },
+  {
+   "word": "pagsisikap",
+   "meaning": "matinding paggawa upang makamit ang nais.",
+   "examples": [
+    "Bunga ng pagsisikap ang kanyang pag unlad.",
+    "Kita sa resulta ang pagsisikap ng klase.",
+    "Ang pagsisikap araw araw ay may balik."
+   ]
+  },
+  {
+   "word": "paggalang",
+   "meaning": "maayos na pagtrato na may pagpapahalaga.",
+   "examples": [
+    "Ipinakita niya ang paggalang sa guro.",
+    "Sa tahanan, mahalaga ang paggalang sa lahat.",
+    "Ang paggalang ay nagsisimula sa pakikinig."
+   ]
+  },
+  {
+   "word": "pangangasiwa",
+   "meaning": "pamamahala at paggabay sa gawain ng iba.",
+   "examples": [
+    "Maayos ang pangangasiwa sa aklatan.",
+    "Kailangan ng mahusay na pangangasiwa ang proyekto.",
+    "Sa paligsahan, tahimik ang pangangasiwa ng mga guro."
+   ]
+  },
+  {
+   "word": "pananagutan",
+   "meaning": "obligasyong akuin ang resulta ng kilos o tungkulin.",
+   "examples": [
+    "May pananagutan ang lider sa desisyon.",
+    "Ang pananagutan ay kaakibat ng tiwala.",
+    "Sa pangkat, bawat isa ay may pananagutan."
+   ]
+  },
+  {
+   "word": "kapakinabangan",
+   "meaning": "mabuting naidudulot o natatamong gamit.",
+   "examples": [
+    "Malinaw ang kapakinabangan ng regular na pagbasa.",
+    "Sa klase, nakita namin ang kapakinabangan ng tala.",
+    "May kapakinabangan ang maayos na iskedyul."
+   ]
+  },
+  {
+   "word": "pagninilay",
+   "meaning": "tahimik na malalim na pag iisip.",
+   "examples": [
+    "Naglaan siya ng oras sa pagninilay.",
+    "Sa umaga, nakatutulong ang pagninilay.",
+    "Ang pagninilay ay nagbibigay ng linaw."
+   ]
+  },
+  {
+   "word": "kapakanan",
+   "meaning": "kalagayan at kabutihang dapat ingatan.",
+   "examples": [
+    "Iniisip niya ang kapakanan ng pangkat.",
+    "Para sa kapakanan ng lahat, maaga tayong magsimula.",
+    "Mahalaga ang kapakanan ng mga mag aaral."
+   ]
+  },
+  {
+   "word": "pamamaraan",
+   "meaning": "ayos na mga hakbang sa paggawa.",
+   "examples": [
+    "May bagong pamamaraan ang guro sa pagtuturo.",
+    "Ang pamamaraan na ito ay madaling sundan.",
+    "Sa kusina, iba iba ang pamamaraan ng bawat tao."
+   ]
+  },
+  {
+   "word": "batayan",
+   "meaning": "dahilan o sukatan na ginagamit sa paghatol.",
+   "examples": [
+    "Ano ang batayan ng iyong pasya?",
+    "May malinaw na batayan ang pagpili ng kalahok.",
+    "Sa ulat, datos ang batayan ng konklusyon."
+   ]
+  },
+  {
+   "word": "kakulangan",
+   "meaning": "hindi sapat na dami o antas.",
+   "examples": [
+    "May kakulangan pa sa detalye ang sanaysay.",
+    "Ang kakulangan sa oras ang hadlang.",
+    "Nakita niya ang kakulangan ng plano."
+   ]
+  },
+  {
+   "word": "ugnayan",
+   "meaning": "koneksyon sa pagitan ng mga bagay o tao.",
+   "examples": [
+    "Mahalaga ang ugnayan ng guro at mag aaral.",
+    "Makikita ang ugnayan ng sanhi at bunga.",
+    "Lumalim ang ugnayan namin sa pangkatang gawain."
+   ]
+  },
+  {
+   "word": "tuntunin",
+   "meaning": "patakarang dapat sundin.",
+   "examples": [
+    "Basahin ang tuntunin bago sumagot.",
+    "May malinaw na tuntunin ang palaro.",
+    "Sinunod namin ang tuntunin ng silid aklatan."
+   ]
+  },
+  {
+   "word": "antas",
+   "meaning": "sukat ng taas dami o kalidad.",
+   "examples": [
+    "Mataas ang antas ng kanyang pag unawa.",
+    "Unti unting tumataas ang antas ng gawain.",
+    "Ang antas ng tubig sa baso ay sapat."
+   ]
+  },
+  {
+   "word": "salik",
+   "meaning": "bahaging may epekto sa kinalabasan.",
+   "examples": [
+    "Maraming salik ang nakaaapekto sa pagkatuto.",
+    "Oras ang isang salik sa maayos na plano.",
+    "Sa ulat, tinukoy ang pangunahing salik."
+   ]
+  }
+ ]
+}

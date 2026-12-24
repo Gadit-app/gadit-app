@@ -1,0 +1,819 @@
+{
+ "lang": "st",
+ "no": [
+  [
+   "roala",
+   "katiba"
+  ],
+  [
+   "roala",
+   "hempe"
+  ],
+  [
+   "tafole",
+   "leoto:furniture-leg"
+  ],
+  [
+   "ntlo",
+   "monyako"
+  ],
+  [
+   "lula",
+   "ntlo"
+  ],
+  [
+   "bohobe",
+   "ja:eat"
+  ],
+  [
+   "nama",
+   "ja:eat"
+  ],
+  [
+   "bapala",
+   "bolo"
+  ],
+  [
+   "bapala",
+   "papadi"
+  ],
+  [
+   "papadi",
+   "bolo"
+  ],
+  [
+   "letsatsi",
+   "kgwedi"
+  ],
+  [
+   "kgwedi",
+   "letsatsi"
+  ],
+  [
+   "leleme",
+   "molomo"
+  ],
+  [
+   "molomo",
+   "leleme"
+  ],
+  [
+   "sekolo",
+   "tichere"
+  ],
+  [
+   "sekolo",
+   "buka"
+  ],
+  [
+   "sekolo",
+   "pene"
+  ]
+ ],
+ "words": [
+  {
+   "w": "pere",
+   "n": "pere",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "phoofolo e palwang"
+    },
+    {
+     "id": "fruit",
+     "g": "tholwana e monate e tala"
+    }
+   ]
+  },
+  {
+   "w": "toeba",
+   "n": "toeba",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "phoofolo e nyane e nang le mohatla"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "sesebediswa sa khomphutha sa letsoho"
+    }
+   ]
+  },
+  {
+   "w": "ntja",
+   "n": "ntja",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "phoofolo ya lapeng e boholang"
+    }
+   ]
+  },
+  {
+   "w": "mme",
+   "n": "mme",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "mosadi ya hodisang ngwana"
+    }
+   ]
+  },
+  {
+   "w": "ntate",
+   "n": "ntate",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "monna ya hodisang ngwana"
+    }
+   ]
+  },
+  {
+   "w": "nkgono",
+   "n": "nkgono",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "mme wa mme kapa ntate"
+    }
+   ]
+  },
+  {
+   "w": "leleme",
+   "n": "leleme",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "setho sa ka hanong"
+    },
+    {
+     "id": "language",
+     "g": "mokgwa wa ho bua"
+    }
+   ]
+  },
+  {
+   "w": "leoto",
+   "n": "leoto",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "karolo ya ho tsamaya"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "tshehetso ya tafole kapa setulo"
+    }
+   ]
+  },
+  {
+   "w": "hlooho",
+   "n": "hlooho",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-head",
+     "g": "karolo e hodimo ya mmele"
+    },
+    {
+     "id": "leader",
+     "g": "motho ya etellang pele"
+    },
+    {
+     "id": "top-part",
+     "g": "qalo kapa bokahodimo ba ntho"
+    }
+   ]
+  },
+  {
+   "w": "letsoho",
+   "n": "letsoho",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "setho sa ho tshwara"
+    },
+    {
+     "id": "clock-hand",
+     "g": "mola o bontshang nako"
+    }
+   ]
+  },
+  {
+   "w": "molomo",
+   "n": "molomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "lesoba la ho ja"
+    },
+    {
+     "id": "opening",
+     "g": "kgoro e nyane ya setshelo"
+    }
+   ]
+  },
+  {
+   "w": "nko",
+   "n": "nko",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "setho sa ho fofonela"
+    },
+    {
+     "id": "front-tip",
+     "g": "qetello e ka pele"
+    }
+   ]
+  },
+  {
+   "w": "nama",
+   "n": "nama",
+   "t": "body",
+   "s": [
+    {
+     "id": "meat",
+     "g": "dijo tse tswang phoofolong"
+    },
+    {
+     "id": "flesh",
+     "g": "karolo e bonolo ya mmele"
+    }
+   ]
+  },
+  {
+   "w": "roala",
+   "n": "roala",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "wear",
+     "g": "beha seaparo hloohong"
+    },
+    {
+     "id": "carry-load",
+     "g": "jara moroalo ka hodimo"
+    }
+   ]
+  },
+  {
+   "w": "katiba",
+   "n": "katiba",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "seaparo sa hloho"
+    }
+   ]
+  },
+  {
+   "w": "hempe",
+   "n": "hempe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "seaparo sa mmele o ka hodimo"
+    }
+   ]
+  },
+  {
+   "w": "noka",
+   "n": "noka",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "metsi a maholo a phallang"
+    },
+    {
+     "id": "waist",
+     "g": "karolo e mahareng ya mmele"
+    }
+   ]
+  },
+  {
+   "w": "letsatsi",
+   "n": "letsatsi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "naledi e fanang ka lesedi"
+    },
+    {
+     "id": "day",
+     "g": "nako pakeng tsa mafube le bosiu"
+    },
+    {
+     "id": "date",
+     "g": "nomoro ya kajeno khalendareng"
+    }
+   ]
+  },
+  {
+   "w": "kgwedi",
+   "n": "kgwedi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "sebonoang bosiu lehodimong"
+    },
+    {
+     "id": "month",
+     "g": "nako ya matsatsi a mashome a mararo"
+    }
+   ]
+  },
+  {
+   "w": "ngwana",
+   "n": "ngwana",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "motho ya sa le monyane"
+    }
+   ]
+  },
+  {
+   "w": "tichere",
+   "n": "tichere",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "motho ya rutang bana"
+    }
+   ]
+  },
+  {
+   "w": "motswalle",
+   "n": "motswalle",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "motho eo o tshepang"
+    }
+   ]
+  },
+  {
+   "w": "ntlo",
+   "n": "ntlo",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "sebaka sa ho dula"
+    }
+   ]
+  },
+  {
+   "w": "monyako",
+   "n": "monyako",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "moo batho ba kenang teng"
+    }
+   ]
+  },
+  {
+   "w": "tafole",
+   "n": "tafole",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "thepa ya ho behela dintho"
+    }
+   ]
+  },
+  {
+   "w": "ja",
+   "n": "ja",
+   "t": "food",
+   "s": [
+    {
+     "id": "eat",
+     "g": "kenya dijo ka hanong"
+    },
+    {
+     "id": "use-up",
+     "g": "fedisa tjhelete kapa nako"
+    }
+   ]
+  },
+  {
+   "w": "bohobe",
+   "n": "bohobe",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "dijo tse entsweng ka phofo"
+    }
+   ]
+  },
+  {
+   "w": "lebese",
+   "n": "lebese",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "seno se sweu sa kgomo"
+    }
+   ]
+  },
+  {
+   "w": "bala",
+   "n": "bala",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "sheba mantswe bukeng"
+    },
+    {
+     "id": "count",
+     "g": "bua dipalo ka tatellano"
+    }
+   ]
+  },
+  {
+   "w": "bitsa",
+   "n": "bitsa",
+   "t": "actions",
+   "s": [
+    {
+     "id": "call",
+     "g": "hoeletsa motho hore a tle"
+    },
+    {
+     "id": "name",
+     "g": "fa ntho lebitso"
+    },
+    {
+     "id": "cost",
+     "g": "hloka tjhelete e kae"
+    }
+   ]
+  },
+  {
+   "w": "tsamaya",
+   "n": "tsamaya",
+   "t": "actions",
+   "s": [
+    {
+     "id": "go",
+     "g": "ya sebakeng se seng"
+    },
+    {
+     "id": "function",
+     "g": "sesebediswa se a kgona"
+    }
+   ]
+  },
+  {
+   "w": "ema",
+   "n": "ema",
+   "t": "actions",
+   "s": [
+    {
+     "id": "stand",
+     "g": "ba ka maoto o otlolohile"
+    },
+    {
+     "id": "stop",
+     "g": "se sa sisinyeha"
+    },
+    {
+     "id": "wait",
+     "g": "qeta motsotso o sa ye"
+    }
+   ]
+  },
+  {
+   "w": "lula",
+   "n": "lula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sit",
+     "g": "phomola setulong"
+    },
+    {
+     "id": "live",
+     "g": "ba le lehae moo"
+    },
+    {
+     "id": "stay",
+     "g": "se ke wa tloha"
+    }
+   ]
+  },
+  {
+   "w": "tlola",
+   "n": "tlola",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump-over",
+     "g": "feta ka hodimo"
+    },
+    {
+     "id": "skip",
+     "g": "siela karolo e nngwe"
+    },
+    {
+     "id": "break-rule",
+     "g": "etsa se hanetsweng"
+    }
+   ]
+  },
+  {
+   "w": "tseba",
+   "n": "tseba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "know",
+     "g": "e hlakile kelellong"
+    },
+    {
+     "id": "know-how",
+     "g": "kgona ho e etsa"
+    },
+    {
+     "id": "recognize",
+     "g": "lemoha hang ha o e bona"
+    }
+   ]
+  },
+  {
+   "w": "lla",
+   "n": "lla",
+   "t": "actions",
+   "s": [
+    {
+     "id": "cry",
+     "g": "ntsha meokgo"
+    },
+    {
+     "id": "ring",
+     "g": "ntsha modumo o phahameng"
+    }
+   ]
+  },
+  {
+   "w": "khanna",
+   "n": "khanna",
+   "t": "transport",
+   "s": [
+    {
+     "id": "drive",
+     "g": "tsamaisa koloi tseleng"
+    },
+    {
+     "id": "lead-animals",
+     "g": "tsamaisa diphoofolo pele"
+    }
+   ]
+  },
+  {
+   "w": "bese",
+   "n": "bese",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "koloi e nkang batho ba bangata"
+    }
+   ]
+  },
+  {
+   "w": "baesekele",
+   "n": "baesekele",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "koloi ya mabidi a mabedi"
+    }
+   ]
+  },
+  {
+   "w": "terene",
+   "n": "terene",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "dipalangwang tse tsamayang diporong"
+    }
+   ]
+  },
+  {
+   "w": "buka",
+   "n": "buka",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "ntho ya ho bala e nang le maqephe"
+    }
+   ]
+  },
+  {
+   "w": "pene",
+   "n": "pene",
+   "t": "school",
+   "s": [
+    {
+     "id": "pen",
+     "g": "sesebediswa sa ho ngola"
+    }
+   ]
+  },
+  {
+   "w": "rula",
+   "n": "rula",
+   "t": "school",
+   "s": [
+    {
+     "id": "ruler",
+     "g": "sesebediswa sa mela e otlolohileng"
+    }
+   ]
+  },
+  {
+   "w": "thabo",
+   "n": "thabo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "maikutlo a monate pelong"
+    }
+   ]
+  },
+  {
+   "w": "maswabi",
+   "n": "maswabi",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sadness",
+     "g": "maikutlo a pelo e boima"
+    }
+   ]
+  },
+  {
+   "w": "kgotso",
+   "n": "kgotso",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "peace",
+     "g": "maikutlo a bonolo kahare"
+    }
+   ]
+  },
+  {
+   "w": "kgolo",
+   "n": "kgolo",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "e seng nyane"
+    }
+   ]
+  },
+  {
+   "w": "nyane",
+   "n": "nyane",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "e seng kgolo"
+    }
+   ]
+  },
+  {
+   "w": "telele",
+   "n": "telele",
+   "t": "size",
+   "s": [
+    {
+     "id": "long-tall",
+     "g": "e seng kgutshwane"
+    }
+   ]
+  },
+  {
+   "w": "sekolo",
+   "n": "sekolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "moo ho ithutwang teng"
+    }
+   ]
+  },
+  {
+   "w": "lebenkele",
+   "n": "lebenkele",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "sebaka sa ho reka dintho"
+    }
+   ]
+  },
+  {
+   "w": "lebala",
+   "n": "lebala",
+   "t": "places",
+   "s": [
+    {
+     "id": "yard-field",
+     "g": "sebaka se bulehileng sa ho bapalla"
+    }
+   ]
+  },
+  {
+   "w": "bapala",
+   "n": "bapala",
+   "t": "play",
+   "s": [
+    {
+     "id": "play-game",
+     "g": "etsa boithabiso ka melao"
+    },
+    {
+     "id": "act-role",
+     "g": "etsa eka o motho e mong"
+    },
+    {
+     "id": "play-instrument",
+     "g": "ntsha mmino ka seletsa"
+    }
+   ]
+  },
+  {
+   "w": "bolo",
+   "n": "bolo",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "ntho e chitja ya dipapadi"
+    }
+   ]
+  },
+  {
+   "w": "popi",
+   "n": "popi",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "sebapadiswa se tshwanang le ngwana"
+    }
+   ]
+  },
+  {
+   "w": "papadi",
+   "n": "papadi",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "boithabiso bo nang le melao"
+    }
+   ]
+  }
+ ]
+}

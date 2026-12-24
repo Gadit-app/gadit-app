@@ -1,0 +1,944 @@
+{
+ "lang": "ve",
+ "no": [
+  [
+   "ṋoni",
+   "khuhu"
+  ],
+  [
+   "khuhu",
+   "ṋoni"
+  ],
+  [
+   "nnḓu",
+   "mudi:home-place"
+  ],
+  [
+   "mudi",
+   "nnḓu:home"
+  ],
+  [
+   "muṱa",
+   "nnḓu:home"
+  ],
+  [
+   "muṱa",
+   "mudi:home-place"
+  ],
+  [
+   "nnḓu",
+   "muṱa:homestead"
+  ],
+  [
+   "mudi",
+   "muṱa:homestead"
+  ],
+  [
+   "tshikolo",
+   "kilasi:classroom"
+  ],
+  [
+   "kilasi",
+   "tshikolo"
+  ],
+  [
+   "tafula",
+   "mulenzhe:furniture-leg"
+  ],
+  [
+   "tshidulo",
+   "mulenzhe:furniture-leg"
+  ],
+  [
+   "bola",
+   "mutambo:game"
+  ],
+  [
+   "mutambo",
+   "bola:football"
+  ],
+  [
+   "ngoma",
+   "mutambo:dance"
+  ],
+  [
+   "mutambo",
+   "ngoma:traditional-dance"
+  ],
+  [
+   "bugu",
+   "vhala:read"
+  ],
+  [
+   "vhala",
+   "bugu"
+  ],
+  [
+   "tshidulo",
+   "dzula:sit"
+  ],
+  [
+   "dzula",
+   "tshidulo"
+  ],
+  [
+   "bisi",
+   "goloi"
+  ],
+  [
+   "goloi",
+   "bisi"
+  ],
+  [
+   "mudededzi",
+   "tshikolo"
+  ],
+  [
+   "doḽi",
+   "ṅwana"
+  ],
+  [
+   "mudi",
+   "ḓorobo"
+  ],
+  [
+   "ḓorobo",
+   "mudi:village"
+  ],
+  [
+   "ṋama",
+   "mbilu:heart"
+  ],
+  [
+   "muṱa",
+   "murathu"
+  ],
+  [
+   "khulwane",
+   "ṱuku:young"
+  ],
+  [
+   "ṱuku",
+   "khulwane:adult"
+  ]
+ ],
+ "words": [
+  {
+   "w": "mbwa",
+   "n": "mbwa",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "phukha ya u lindela hayani",
+     "b": "a brown dog standing by a house"
+    }
+   ]
+  },
+  {
+   "w": "khuhu",
+   "n": "khuhu",
+   "t": "animals",
+   "s": [
+    {
+     "id": "chicken",
+     "g": "ṋoni ya hayani i funa mabele",
+     "b": "a chicken pecking grain"
+    }
+   ]
+  },
+  {
+   "w": "khovhe",
+   "n": "khovhe",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fish",
+     "g": "phukha ya maḓini i re na zwikero",
+     "b": "a fish swimming in water"
+    }
+   ]
+  },
+  {
+   "w": "ṋoni",
+   "n": "ṋoni",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "phukha i fhufhaho ṱadulu",
+     "b": "a small bird flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "mme",
+   "n": "mme",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "musadzi ane a alusa ṅwana",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "khotsi",
+   "n": "khotsi",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "munna wa hayani ane a alusa",
+     "b": "a father standing with children"
+    }
+   ]
+  },
+  {
+   "w": "murathu",
+   "n": "murathu",
+   "t": "family",
+   "s": [
+    {
+     "id": "sibling",
+     "g": "ṅwana wa mme na khotsi vho fanaho",
+     "b": "two children from the same parents"
+    }
+   ]
+  },
+  {
+   "w": "muṱa",
+   "n": "muṱa",
+   "t": "family",
+   "s": [
+    {
+     "id": "family",
+     "g": "vhathu vha tshilaho hayani",
+     "b": "a family standing together"
+    },
+    {
+     "id": "clan",
+     "g": "vhathu vha dzina ḽi fanaho"
+    },
+    {
+     "id": "homestead",
+     "g": "nnḓu na jarete yayo",
+     "b": "a homestead with houses and a yard"
+    }
+   ]
+  },
+  {
+   "w": "ṱhoho",
+   "n": "ṱhoho",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "tshipiḓa tsha nṱha tsha muvhili",
+     "b": "a child's head"
+    },
+    {
+     "id": "top",
+     "g": "nṱha ha tshithu",
+     "b": "the top of a hill"
+    },
+    {
+     "id": "leader",
+     "g": "ane a ranga phanḓa",
+     "b": "a child leading a line"
+    }
+   ]
+  },
+  {
+   "w": "mulenzhe",
+   "n": "mulenzhe",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "tshipiḓa tsha u tshimbila",
+     "b": "a child's leg"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "thikho i tikaho tshithu",
+     "b": "a table leg"
+    }
+   ]
+  },
+  {
+   "w": "mulomo",
+   "n": "mulomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "fhethu ha u ḽa",
+     "b": "a child's mouth"
+    },
+    {
+     "id": "opening",
+     "g": "vhupo hune ha bva tshithu",
+     "b": "the opening of a bottle"
+    },
+    {
+     "id": "rim",
+     "g": "mukando wa tshinwelo",
+     "b": "the rim of a cup"
+    }
+   ]
+  },
+  {
+   "w": "mbilu",
+   "n": "mbilu",
+   "t": "body",
+   "s": [
+    {
+     "id": "heart",
+     "g": "tshithu tsha ngomu tshi pompa malofha",
+     "b": "a simple heart inside a body"
+    },
+    {
+     "id": "courage",
+     "g": "maanda a ngomu a sa ofhi"
+    }
+   ]
+  },
+  {
+   "w": "lukanda",
+   "n": "lukanda",
+   "t": "body",
+   "s": [
+    {
+     "id": "skin",
+     "g": "tshiambaro tsha muvhili",
+     "b": "skin on an arm"
+    },
+    {
+     "id": "bark",
+     "g": "tshiambaro tsha muri",
+     "b": "tree bark on a trunk"
+    },
+    {
+     "id": "peel",
+     "g": "tshipiḓa tsha nṱha tsha mutshelo",
+     "b": "a banana peel"
+    }
+   ]
+  },
+  {
+   "w": "hembe",
+   "n": "hembe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "zwiambaro zwa nṱha",
+     "b": "a blue shirt"
+    }
+   ]
+  },
+  {
+   "w": "rokho",
+   "n": "rokho",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "dress",
+     "g": "zwiambaro zwa musidzana",
+     "b": "a girl's dress"
+    }
+   ]
+  },
+  {
+   "w": "zwienda",
+   "n": "zwienda",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "zwiambaro zwa milenzhe",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "borukhu",
+   "n": "borukhu",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "zwiambaro zwa milenzhe mivhili",
+     "b": "a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "ḓuvha",
+   "n": "ḓuvha",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "tshine tsha bvisa tshedza",
+     "b": "the bright sun in the sky"
+    },
+    {
+     "id": "day",
+     "g": "tshifhinga tsha u sa lala",
+     "b": "a bright daytime sky"
+    }
+   ]
+  },
+  {
+   "w": "ṅwedzi",
+   "n": "ṅwedzi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "tshine tsha penya vhusiku",
+     "b": "the moon in a night sky"
+    },
+    {
+     "id": "month",
+     "g": "tshifhinga tsha matsiku manzhi",
+     "b": "a calendar page for one month"
+    }
+   ]
+  },
+  {
+   "w": "mavu",
+   "n": "mavu",
+   "t": "nature",
+   "s": [
+    {
+     "id": "soil",
+     "g": "tshithu tsha fhasi ha milenzhe",
+     "b": "brown soil on the ground"
+    },
+    {
+     "id": "country",
+     "g": "shango ḽa vhathu",
+     "b": "a map with one country colored"
+    },
+    {
+     "id": "earth",
+     "g": "ḽifhasi ḽoṱhe",
+     "b": "planet Earth seen from space"
+    }
+   ]
+  },
+  {
+   "w": "mvula",
+   "n": "mvula",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "maḓi ane a wa ṱadulu",
+     "b": "rain falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "ṅwana",
+   "n": "ṅwana",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "muthu ane a khaḓi aluwa",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "mudededzi",
+   "n": "mudededzi",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "muthu ane a gudisa",
+     "b": "a teacher at a board"
+    }
+   ]
+  },
+  {
+   "w": "khonani",
+   "n": "khonani",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "muthu ane na takalela u vha nae",
+     "b": "two friends holding hands"
+    }
+   ]
+  },
+  {
+   "w": "nnḓu",
+   "n": "nnḓu",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "fhethu ho fhaṱwaho ha u dzula",
+     "b": "a small house"
+    },
+    {
+     "id": "home",
+     "g": "hayani hune wa humela",
+     "b": "a child arriving home"
+    }
+   ]
+  },
+  {
+   "w": "mubedo",
+   "n": "mubedo",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "fhethu ha u eḓela",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "tafula",
+   "n": "tafula",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "tshithu tsha u vhea zwiḽiwa",
+     "b": "a table with plates"
+    }
+   ]
+  },
+  {
+   "w": "tshidulo",
+   "n": "tshidulo",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "tshithu tsha u dzula",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "vhuswa",
+   "n": "vhuswa",
+   "t": "food",
+   "s": [
+    {
+     "id": "porridge",
+     "g": "zwiḽiwa zwa mupfumbu",
+     "b": "a bowl of porridge"
+    }
+   ]
+  },
+  {
+   "w": "mafhi",
+   "n": "mafhi",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "tshinwiwa tshitshena tsha kholomo",
+     "b": "a cup of milk"
+    }
+   ]
+  },
+  {
+   "w": "vhurotho",
+   "n": "vhurotho",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "zwiḽiwa zwa fulawa zwo bakwaho",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "ṋama",
+   "n": "ṋama",
+   "t": "food",
+   "s": [
+    {
+     "id": "meat",
+     "g": "zwiḽiwa zwi bvaho kha phukha",
+     "b": "pieces of cooked meat on a plate"
+    },
+    {
+     "id": "flesh",
+     "g": "tsha muvhili tshi si marambo",
+     "b": "the flesh on an arm"
+    }
+   ]
+  },
+  {
+   "w": "vhala",
+   "n": "vhala",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "u sedza zwo ṅwalwaho"
+    },
+    {
+     "id": "count",
+     "g": "u bula nomboro nga mutevhe"
+    }
+   ]
+  },
+  {
+   "w": "dzula",
+   "n": "dzula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sit",
+     "g": "u dzika nga fhasi",
+     "b": "a child sitting on a chair"
+    },
+    {
+     "id": "live",
+     "g": "u vha fhethu huthihi tshifhinga"
+    }
+   ]
+  },
+  {
+   "w": "pfa",
+   "n": "pfa",
+   "t": "actions",
+   "s": [
+    {
+     "id": "hear",
+     "g": "u wana mibvumo nga nḓevhe"
+    },
+    {
+     "id": "feel",
+     "g": "u wana u fhisa kana u rothola"
+    },
+    {
+     "id": "understand",
+     "g": "u ḓivha zwine zwa ambiwa"
+    }
+   ]
+  },
+  {
+   "w": "ima",
+   "n": "ima",
+   "t": "actions",
+   "s": [
+    {
+     "id": "stand",
+     "g": "u vha wo ṱwa",
+     "b": "a child standing still"
+    },
+    {
+     "id": "stop",
+     "g": "u litsha u enda",
+     "b": "a bus stopping at a stop"
+    }
+   ]
+  },
+  {
+   "w": "goloi",
+   "n": "goloi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "tshithu tsha u tshimbila nga magondo",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "bisi",
+   "n": "bisi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "goloi khulu ya vhathu vhanzhi",
+     "b": "a yellow bus with windows"
+    }
+   ]
+  },
+  {
+   "w": "baesekele",
+   "n": "baesekele",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "tshithu tsha mavili mavhili",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "nḓila",
+   "n": "nḓila",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road",
+     "g": "fhethu ha magoloi na vhathu",
+     "b": "a road between houses"
+    },
+    {
+     "id": "method",
+     "g": "maitele a u ita"
+    }
+   ]
+  },
+  {
+   "w": "bugu",
+   "n": "bugu",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "tshithu tsha u vhala tsha maphepha",
+     "b": "an open book"
+    }
+   ]
+  },
+  {
+   "w": "peni",
+   "n": "peni",
+   "t": "school",
+   "s": [
+    {
+     "id": "pen",
+     "g": "tshithu tsha u ṅwala nga inki",
+     "b": "a blue pen"
+    }
+   ]
+  },
+  {
+   "w": "kilasi",
+   "n": "kilasi",
+   "t": "school",
+   "s": [
+    {
+     "id": "classroom",
+     "g": "kamara ya u guda",
+     "b": "a classroom with desks"
+    },
+    {
+     "id": "grade",
+     "g": "vhana vha gudo ḽithihi",
+     "b": "a group of schoolchildren in one class"
+    }
+   ]
+  },
+  {
+   "w": "dakalo",
+   "n": "dakalo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "u takala mbilu"
+    }
+   ]
+  },
+  {
+   "w": "nyofho",
+   "n": "nyofho",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "u pfa u sa tsireledzei"
+    }
+   ]
+  },
+  {
+   "w": "ṱhoni",
+   "n": "ṱhoni",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "shyness",
+     "g": "u pfa u sa vhofholowa"
+    }
+   ]
+  },
+  {
+   "w": "khulwane",
+   "n": "khulwane",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "ḽi re ḽihulu nga muelo",
+     "b": "a big ball next to a small ball"
+    },
+    {
+     "id": "adult",
+     "g": "o no aluwa vhukuma",
+     "b": "an adult standing beside a child"
+    }
+   ]
+  },
+  {
+   "w": "ṱuku",
+   "n": "ṱuku",
+   "t": "size",
+   "s": [
+    {
+     "id": "young",
+     "g": "a sa athu aluwa",
+     "b": "a very young child"
+    }
+   ]
+  },
+  {
+   "w": "lapfu",
+   "n": "lapfu",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "ḽi ya kule u fhira zwiṅwe",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "mudi",
+   "n": "mudi",
+   "t": "places",
+   "s": [
+    {
+     "id": "village",
+     "g": "fhethu ha vhathu na nnḓu",
+     "b": "a village with many homes"
+    },
+    {
+     "id": "home-place",
+     "g": "hune wa bva hone",
+     "b": "a child pointing to home on a map"
+    }
+   ]
+  },
+  {
+   "w": "tshitolo",
+   "n": "tshitolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "fhethu ha u renga",
+     "b": "a small shop"
+    }
+   ]
+  },
+  {
+   "w": "tshikolo",
+   "n": "tshikolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "fhethu ha u guda",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "ḓorobo",
+   "n": "ḓorobo",
+   "t": "places",
+   "s": [
+    {
+     "id": "town",
+     "g": "fhethu hune ha vha na zwifhaṱo zwinzhi",
+     "b": "a town with many buildings"
+    }
+   ]
+  },
+  {
+   "w": "bola",
+   "n": "bola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "tshithu tshi monaho tsha u raha",
+     "b": "a soccer ball"
+    },
+    {
+     "id": "football",
+     "g": "mutambo wa u raha tshithu tshi monaho",
+     "b": "children playing football"
+    }
+   ]
+  },
+  {
+   "w": "mutambo",
+   "n": "mutambo",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "u takalela u ita na vhaṅwe",
+     "b": "children playing a game together"
+    },
+    {
+     "id": "dance",
+     "g": "u tshina nga dakalo",
+     "b": "children dancing"
+    },
+    {
+     "id": "show",
+     "g": "u sumbedza phanḓa ha vhathu",
+     "b": "children performing on a stage"
+    }
+   ]
+  },
+  {
+   "w": "doḽi",
+   "n": "doḽi",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "tshithu tsha u tambisa tshi fanaho na ṅwana",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "ngoma",
+   "n": "ngoma",
+   "t": "play",
+   "s": [
+    {
+     "id": "drum",
+     "g": "tshithu tsha u lidza nga zwanḓa",
+     "b": "a drum"
+    },
+    {
+     "id": "traditional-dance",
+     "g": "u tshina ha sialala",
+     "b": "children doing a traditional dance"
+    }
+   ]
+  }
+ ]
+}

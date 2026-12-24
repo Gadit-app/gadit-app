@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Meine Karten",
+  "count": {
+   "one": "Du hast {n} von {of} Wörtern in deiner Sammlung",
+   "other": "Du hast {n} von {of} Wörtern in deiner Sammlung"
+  },
+  "signIn": "Melde dich an, um deine Karten zu sehen",
+  "loading": "Deine Karten werden geöffnet",
+  "failed": "Deine Karten konnten nicht geladen werden",
+  "retry": "Nochmal versuchen",
+  "todayTitle": "Heutige Karten",
+  "todayCount": {
+   "one": "Es wartet {n} Karte",
+   "other": "Es warten {n} Karten"
+  },
+  "start": "Los",
+  "doneToday": "Für heute fertig. Die nächsten Karten warten morgen",
+  "fewWords": "Die Karten öffnen sich, sobald du drei Wörter hast",
+  "noWords": "Jedes Wort, das du in Gadit nachschlägst, wird hier zu einer Karte",
+  "whichMeaning": "Was bedeutet das Wort?",
+  "whichWord": "Welches Wort passt zur Erklärung?",
+  "whichOdd": "Welches Wort passt nicht dazu?",
+  "whichSense": "Ergibt dieser Satz Sinn?",
+  "senseYes": "Ja, das ergibt Sinn",
+  "senseNo": "Nein, das ergibt keinen Sinn",
+  "whichBuild": "Baue das Wort, das zur Erklärung passt",
+  "hear": "Anhören",
+  "lesson": "Das ist richtig",
+  "next": "Nächste Karte",
+  "finish": "Zurück zu meinen Karten",
+  "of": "{n} von {of}",
+  "star": "Stern {n} von {of}",
+  "known": "Das Wort ist in deiner Sammlung",
+  "kept": "Du hast dich erinnert",
+  "again": "Die Karte kommt morgen zurück. Nichts ist verloren",
+  "practice": "Üben",
+  "frameUp": "Neuer Rahmen: {f}",
+  "frames": {
+   "plain": "Einfach",
+   "silver": "Silber",
+   "gold": "Gold",
+   "rainbow": "Regenbogen",
+   "diamond": "Diamant"
+  },
+  "sections": {
+   "index": "In der Sammlung",
+   "started": "Auf dem Weg zur Sammlung",
+   "fresh": "Geschlossene Karten"
+  },
+  "opensTomorrow": "Öffnet morgen",
+  "ready": "Bereit zum Öffnen",
+  "found": "Gefunden am {d}",
+  "back": "Zurück",
+  "worth": "Wert: {n} Wordies",
+  "top": "Der höchste Rahmen: Diamant",
+  "demo": "Beispielkarten, so sehen sie nach ein paar Monaten aus",
+  "run": "Lauf zur Festung",
+  "plain": "Gleiche Fragen, ohne 3D, wenn dein Gerät langsam ist",
+  "plainMain": "Karten starten",
+  "fortSmall": "Oder lauf in 3D zur Festung",
+  "backGames": "Zurück zu den Spielen",
+  "waitIn": {
+   "one": "In der Festung wartet {n} Karte auf dich",
+   "other": "In der Festung warten {n} Karten auf dich"
+  },
+  "shop": "Der Shop",
+  "map": "Meine Karte",
+  "fortN": "Festung {n}",
+  "close": "Schließen"
+ },
+ "run": {
+  "title": "Der Weg zur Festung",
+  "demo": "Ein Beispielspiel. Die anderen Läufer sind Beispielfiguren, keine echten Kinder",
+  "holds": {
+   "one": "{name} bewacht {n} Wort in der Festung",
+   "other": "{name} bewacht {n} Wörter in der Festung"
+  },
+  "goFree": "Lauf zur Festung und befreie sie",
+  "how": "Steuere die Figur nach links und rechts, spring über die Blöcke und sammle Funken",
+  "go": "Los",
+  "sparks": "Funken",
+  "place": "Platz {p} von {of}",
+  "left": "Links",
+  "right": "Rechts",
+  "jump": "Springen",
+  "exit": "Beenden",
+  "hintTouch": "Wische nach links und rechts, um dich zu bewegen, und nach oben, um zu springen",
+  "hintMouse": "Bewege die Maus nach links und rechts und klicke, um zu springen",
+  "arrived": "Du hast die Festung von {name} erreicht",
+  "second": "Noch ein Versuch für ein Wort, das noch im Käfig ist",
+  "newToday": "Die neuen Wörter, die heute in der Festung warten",
+  "freed": "Das Wort ist frei",
+  "held": "{name} bewacht dieses Wort noch. Morgen wartet es wieder auf dich, und nichts ist verloren",
+  "nextWord": "Nächstes Wort",
+  "openGate": "Festung öffnen",
+  "opened": "Die Festung ist offen",
+  "freedCount": {
+   "one": "Du hast {n} von {of} Wörtern befreit",
+   "other": "Du hast {n} von {of} Wörtern befreit"
+  },
+  "nextFort": "Zur nächsten Festung",
+  "backIndex": "Zurück zu meinen Karten",
+  "stillHolds": {
+   "one": "{name} bewacht noch {n} Wort",
+   "other": "{name} bewacht noch {n} Wörter"
+  },
+  "waitTomorrow": "Sie warten morgen wieder auf dich in dieser Festung, und nichts ist verloren",
+  "alsoNow": "Auch gerade auf dem Weg zu einer eigenen Festung: {names}",
+  "earlierToday": "Schon heute hier gelaufen: {names}",
+  "worldToday": {
+   "one": "Heute haben Kinder zusammen {n} Wort befreit",
+   "other": "Heute haben Kinder zusammen {n} Wörter befreit"
+  },
+  "tomorrow": "In der nächsten Festung wartet ein neues Monster",
+  "pickRoad": "Welchen Weg nimmst du dorthin?",
+  "picked": "Du hast gewählt: {name}",
+  "roads": [
+   "Der Waldweg",
+   "Der Wüstenweg",
+   "Der Eisweg"
+  ],
+  "ownWord": "Dieses Wort hast du selbst nachgeschlagen",
+  "listWord": "Ein Wort aus deiner Liste",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Meine Karte",
+  "noneToday": "Die Wörter von heute sind schon frei. Die nächste Festung öffnet morgen",
+  "fewWords": "Die erste Festung öffnet sich, sobald du drei Wörter hast",
+  "signIn": "Melde dich an, um zur Festung zu laufen",
+  "loading": "Der Weg wird vorbereitet",
+  "failed": "Der Weg konnte nicht geladen werden",
+  "monsters": [
+   "Mampfus",
+   "Schnarcho",
+   "Hopsi"
+  ],
+  "sample": "Beispielläufer"
+ },
+ "map": {
+  "trees": {
+   "one": "Mit {n} Wort in deiner Sammlung wächst {n} Baum in deiner Welt",
+   "other": "Mit {n} Wörtern in deiner Sammlung wachsen {n} Bäume in deiner Welt"
+  },
+  "none": "Jedes Wort, das du kennst, pflanzt einen Baum in deiner Welt",
+  "here": "Du bist hier",
+  "opened": "Offen",
+  "locked": "Zu",
+  "friend": "{name} ist jetzt mit dir befreundet",
+  "waits": "{name} wartet auf dich",
+  "later": "Weiter vorne auf dem Weg",
+  "treesHere": {
+   "one": "Hier wächst {n} Baum",
+   "other": "Hier wachsen {n} Bäume"
+  },
+  "signIn": "Melde dich an, um deine Karte zu sehen",
+  "loading": "Die Karte wird ausgerollt",
+  "failed": "Die Karte konnte nicht geladen werden"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Shirt",
+   "hat": "Hut",
+   "back": "Auf dem Rücken",
+   "pet": "Begleiter"
+  },
+  "free": "Gratis",
+  "mine": "Gehört mir",
+  "wearing": "Jetzt an",
+  "buy": "Für {n} Wordies kaufen",
+  "short": {
+   "one": "Noch {n} Wordies nötig",
+   "other": "Noch {n} Wordies nötig"
+  },
+  "how": "Für jedes Wort, das du kennst, bekommst du Wordies. Was du kaufst, gehört dir für immer",
+  "signIn": "Melde dich an, um in den Shop zu gehen",
+  "loading": "Der Shop wird geöffnet",
+  "failed": "Der Shop konnte nicht geladen werden",
+  "bought": "Gekauft! Das gehört dir für immer",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Ab {n} Wort",
+   "other": "Ab {n} Wörtern"
+  },
+  "earnMore": {
+   "one": "Noch {n} Wort in deiner Sammlung, dann gehört es dir. Dieses hier ist nicht zu kaufen",
+   "other": "Noch {n} Wörter in deiner Sammlung, dann gehört es dir. Dieses hier ist nicht zu kaufen"
+  }
+ },
+ "items": {
+  "shirt-teal": "Türkis",
+  "shirt-red": "Rot",
+  "shirt-blue": "Blau",
+  "shirt-green": "Grün",
+  "shirt-purple": "Lila",
+  "shirt-pink": "Rosa",
+  "shirt-orange": "Orange",
+  "shirt-black": "Schwarz",
+  "shirt-white": "Weiß",
+  "shirt-gold": "Gold",
+  "shirt-silver": "Silber",
+  "shirt-ice": "Diamant",
+  "hat-cap": "Kappe",
+  "hat-party": "Partyhut",
+  "hat-ears": "Hasenohren",
+  "hat-wizard": "Zauberhut",
+  "hat-helmet": "Ritterhelm",
+  "hat-flower": "Blumenkranz",
+  "hat-chef": "Kochmütze",
+  "hat-pirate": "Piratenhut",
+  "hat-top": "Zylinder",
+  "hat-crown": "Krone",
+  "hat-astro": "Weltraumhelm",
+  "hat-star": "Sternenkappe",
+  "hat-diamond": "Diamantkrone",
+  "back-pack": "Rucksack",
+  "back-cape": "Umhang",
+  "back-shield": "Schild",
+  "back-wings": "Flügel",
+  "back-balloon": "Luftballon",
+  "back-guitar": "Gitarre",
+  "back-sword": "Holzschwert",
+  "back-jet": "Raketenrucksack",
+  "back-butterfly": "Schmetterlingsflügel",
+  "back-phoenix": "Feuerflügel",
+  "back-starcape": "Sternenumhang",
+  "pet-none": "Kein Begleiter",
+  "pet-chick": "Küken",
+  "pet-dog": "Welpe",
+  "pet-cat": "Kätzchen",
+  "pet-robot": "Roboter",
+  "pet-bunny": "Häschen",
+  "pet-fox": "Kleiner Fuchs",
+  "pet-dragon": "Kleiner Drache",
+  "pet-unicorn": "Einhorn",
+  "pet-golddragon": "Goldener Drache",
+  "pet-owl": "Schlaue Eule"
+ }
+}

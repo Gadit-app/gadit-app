@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Mga card ko",
+  "count": {
+   "one": "May {n} sa {of} na salita sa koleksyon mo",
+   "other": "May {n} sa {of} na salita sa koleksyon mo"
+  },
+  "signIn": "Mag sign in para makita ang mga card mo",
+  "loading": "Binubuksan ang mga card mo",
+  "failed": "Hindi nabuksan ang mga card mo",
+  "retry": "Subukan ulit",
+  "todayTitle": "Mga card ngayon",
+  "todayCount": {
+   "one": "May {n} card na naghihintay",
+   "other": "May {n} card na naghihintay"
+  },
+  "start": "Simulan",
+  "doneToday": "Tapos na sa araw na ito. Bukas na uli ang susunod na mga card",
+  "fewWords": "Magbubukas ang mga card kapag may tatlo ka nang salita",
+  "noWords": "Bawat salitang hahanapin mo sa Gadit ay magiging card dito",
+  "whichMeaning": "Ano ang kahulugan ng salita?",
+  "whichWord": "Aling salita ang tugma sa kahulugan?",
+  "whichOdd": "Aling salita ang hindi bagay?",
+  "whichSense": "May saysay ba ang pangungusap na ito?",
+  "senseYes": "May saysay",
+  "senseNo": "Walang saysay",
+  "whichBuild": "Buuin ang salitang tugma sa kahulugan",
+  "hear": "Pakinggan",
+  "lesson": "Ito ang tamang sagot",
+  "next": "Susunod na card",
+  "finish": "Balik sa mga card ko",
+  "of": "{n} sa {of}",
+  "star": "Bituin {n} sa {of}",
+  "known": "Nasa koleksyon mo na ang salita",
+  "kept": "Naalala mo ito",
+  "again": "Babalik ang card bukas. Walang nawala",
+  "practice": "Mag ensayo",
+  "frameUp": "Bagong frame: {f}",
+  "frames": {
+   "plain": "Payak",
+   "silver": "Pilak",
+   "gold": "Ginto",
+   "rainbow": "Bahaghari",
+   "diamond": "Brilyante"
+  },
+  "sections": {
+   "index": "Nasa koleksyon",
+   "started": "Papunta sa koleksyon",
+   "fresh": "Mga saradong card"
+  },
+  "opensTomorrow": "Bubukas bukas",
+  "ready": "Puwede nang buksan",
+  "found": "Nahanap noong {d}",
+  "back": "Balik",
+  "worth": "Katumbas ng {n} Wordies",
+  "top": "Pinakamataas na frame: Brilyante",
+  "demo": "Mga halimbawang card, ganito ang hitsura nila pagkalipas ng ilang buwan",
+  "run": "Tumakbo papunta sa kuta",
+  "plain": "Parehong mga tanong, walang 3D (para sa mabagal na device)",
+  "plainMain": "Simulan ang mga card",
+  "fortSmall": "O tumakbo papunta sa kuta sa 3D",
+  "backGames": "Balik sa mga laro",
+  "waitIn": {
+   "one": "May {n} card na naghihintay sa iyo sa kuta",
+   "other": "May {n} card na naghihintay sa iyo sa kuta"
+  },
+  "shop": "Ang shop",
+  "map": "Mapa ko",
+  "fortN": "Kuta {n}",
+  "close": "Isara"
+ },
+ "run": {
+  "title": "Daan papunta sa kuta",
+  "demo": "Halimbawang laro. Ang ibang runner ay mga halimbawang itsura lang, hindi totoong mga bata",
+  "holds": {
+   "one": "{name} ang may hawak ng {n} salita sa kuta",
+   "other": "{name} ang may hawak ng {n} salita sa kuta"
+  },
+  "goFree": "Tumakbo papunta sa kuta at palayain ang mga ito",
+  "how": "Ilipat ang runner pakaliwa at pakanan, lumundag sa mga harang, at kunin ang mga kislap",
+  "go": "Takbo",
+  "sparks": "Mga kislap",
+  "place": "Pwesto {p} sa {of}",
+  "left": "Kaliwa",
+  "right": "Kanan",
+  "jump": "Lundag",
+  "exit": "Lumabas",
+  "hintTouch": "I swipe pakaliwa at pakanan para gumalaw, at paitaas para lumundag",
+  "hintMouse": "Igala ang mouse pakaliwa at pakanan, at i click para lumundag",
+  "arrived": "Narating mo ang kuta ni {name}",
+  "second": "Isa pang subok para sa salitang nasa hawla pa",
+  "newToday": "Mga bagong salitang naghihintay ngayon sa kuta",
+  "freed": "Malaya na ang salita",
+  "held": "{name} pa rin ang may hawak sa salitang ito. Hihintay ito bukas, at walang nawala",
+  "nextWord": "Susunod na salita",
+  "openGate": "Buksan ang kuta",
+  "opened": "Bukas na ang kuta",
+  "freedCount": {
+   "one": "Napalaya mo ang {n} sa {of} na salita",
+   "other": "Napalaya mo ang {n} sa {of} na salita"
+  },
+  "nextFort": "Sa susunod na kuta",
+  "backIndex": "Balik sa mga card ko",
+  "stillHolds": {
+   "one": "{name} pa rin ang may hawak ng {n} salita",
+   "other": "{name} pa rin ang may hawak ng {n} salita"
+  },
+  "waitTomorrow": "Hihintay ang mga ito bukas sa kutang ito, at walang nawala",
+  "alsoNow": "Tumatakbo rin ngayon papunta sa sarili nilang kuta: {names}",
+  "earlierToday": "Mas maaga ngayon, dito tumakbo ang mga ito: {names}",
+  "worldToday": {
+   "one": "Ngayon, magkakasamang nagpalaya ang mga bata ng {n} salita",
+   "other": "Ngayon, magkakasamang nagpalaya ang mga bata ng {n} salita"
+  },
+  "tomorrow": "Isang bagong halimaw ang naghihintay sa susunod na kuta",
+  "pickRoad": "Aling daan ang pipiliin mo?",
+  "picked": "Pinili mo: {name}",
+  "roads": [
+   "Daan sa gubat",
+   "Daan sa disyerto",
+   "Daan sa yelo"
+  ],
+  "ownWord": "Ikaw mismo ang naghanap ng salitang ito",
+  "listWord": "Salita mula sa listahan mo",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Mapa ko",
+  "noneToday": "Malaya na ang mga salita ngayon. Magbubukas ang susunod na kuta bukas",
+  "fewWords": "Magbubukas ang unang kuta kapag may tatlo ka nang salita",
+  "signIn": "Mag sign in para tumakbo papunta sa kuta",
+  "loading": "Inihahanda ang daan",
+  "failed": "Hindi nagbukas ang daan",
+  "monsters": [
+   "Lamonyo",
+   "Hiliko",
+   "Talono"
+  ],
+  "sample": "Halimbawang runner"
+ },
+ "map": {
+  "trees": {
+   "one": "May {n} salita sa koleksyon mo na nagtanim ng {n} puno sa mundo mo",
+   "other": "May {n} salita sa koleksyon mo na nagtanim ng {n} puno sa mundo mo"
+  },
+  "none": "Bawat salitang alam mo ay magtatanim ng puno sa mundo mo",
+  "here": "Nandito ka",
+  "opened": "Bukas",
+  "locked": "Naka lock",
+  "friend": "Kaibigan mo na ngayon si {name}",
+  "waits": "Naghihintay sa iyo si {name}",
+  "later": "Mas malayo pa sa daan",
+  "treesHere": {
+   "one": "May {n} punong nakatanim dito",
+   "other": "May {n} punong nakatanim dito"
+  },
+  "signIn": "Mag sign in para makita ang mapa mo",
+  "loading": "Binubuksan ang mapa",
+  "failed": "Hindi nagbukas ang mapa"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Damit",
+   "hat": "Sumbrero",
+   "back": "Sa likod",
+   "pet": "Kasama"
+  },
+  "free": "Libre",
+  "mine": "Akin",
+  "wearing": "Suot ngayon",
+  "buy": "Bilhin sa halagang {n} Wordies",
+  "short": {
+   "one": "Kailangan mo pa ng {n} Wordies",
+   "other": "Kailangan mo pa ng {n} Wordies"
+  },
+  "how": "Makakakuha ka ng Wordies sa bawat salitang alam mo. Ang mabibili mo ay sa iyo na habambuhay",
+  "signIn": "Mag sign in para makapasok sa shop",
+  "loading": "Binubuksan ang shop",
+  "failed": "Hindi nagbukas ang shop",
+  "bought": "Nabili na! Sa iyo na ito habambuhay",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Makukuha ito sa {n} salita",
+   "other": "Makukuha ito sa {n} salita"
+  },
+  "earnMore": {
+   "one": "Kapag may {n} pang salita sa koleksyon mo, mapapasaiyo na ito. Hindi ito mabibili",
+   "other": "Kapag may {n} pang salita sa koleksyon mo, mapapasaiyo na ito. Hindi ito mabibili"
+  }
+ },
+ "items": {
+  "shirt-teal": "Turkesa",
+  "shirt-red": "Pula",
+  "shirt-blue": "Asul",
+  "shirt-green": "Berde",
+  "shirt-purple": "Lila",
+  "shirt-pink": "Rosas",
+  "shirt-orange": "Kahel",
+  "shirt-black": "Itim",
+  "shirt-white": "Puti",
+  "shirt-gold": "Ginto",
+  "shirt-silver": "Pilak",
+  "shirt-ice": "Brilyante",
+  "hat-cap": "Cap",
+  "hat-party": "Sumbrerong party",
+  "hat-ears": "Tengang kuneho",
+  "hat-wizard": "Sumbrero ng salamangkero",
+  "hat-helmet": "Helmet ng kabalyero",
+  "hat-flower": "Koronang bulaklak",
+  "hat-chef": "Sumbrero ng kusinero",
+  "hat-pirate": "Sumbrero ng pirata",
+  "hat-top": "Mataas na sumbrero",
+  "hat-crown": "Korona",
+  "hat-astro": "Helmet pangkalawakan",
+  "hat-star": "Cap na bituin",
+  "hat-diamond": "Koronang brilyante",
+  "back-pack": "Backpack",
+  "back-cape": "Balabal",
+  "back-shield": "Kalasag",
+  "back-wings": "Pakpak",
+  "back-balloon": "Lobo",
+  "back-guitar": "Gitara",
+  "back-sword": "Kahoy na espada",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Pakpak ng paruparo",
+  "back-phoenix": "Apoy na pakpak",
+  "back-starcape": "Balabal ng mga bituin",
+  "pet-none": "Walang kasama",
+  "pet-chick": "Sisiw",
+  "pet-dog": "Tuta",
+  "pet-cat": "Kuting",
+  "pet-robot": "Robot",
+  "pet-bunny": "Kuneho",
+  "pet-fox": "Munting soro",
+  "pet-dragon": "Munting dragon",
+  "pet-unicorn": "Unicorn",
+  "pet-golddragon": "Gintong dragon",
+  "pet-owl": "Matalinong kuwago"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Từ Lẻn Vào",
+  "sub": "Những từ giả dạng rơi từ trên trời xuống. Chỉ bắt đúng các định nghĩa của từ đó.",
+  "start": "Bắt đầu",
+  "loading": "Đang tải từ",
+  "notOpen": "Trò này vẫn đang được làm và mới mở cho người thử trước thôi.",
+  "noWords": "Chưa có từ nào cho trò này.",
+  "yourWord": "Từ {i} trên {n}",
+  "goal": {
+   "one": "Bắt đủ {n} định nghĩa đúng của từ đó và coi chừng từ giả dạng",
+   "other": "Bắt đủ {n} định nghĩa đúng của từ đó và coi chừng từ giả dạng"
+  },
+  "go": "Đi thôi",
+  "tip": "Bắt các định nghĩa của {w}",
+  "impostor": "Từ giả dạng! Đó là từ {w}",
+  "allFound": "Bạn đã bắt đủ mọi định nghĩa!",
+  "someFound": {
+   "one": "Bạn đã bắt được {k} trên {n} định nghĩa",
+   "other": "Bạn đã bắt được {k} trên {n} định nghĩa"
+  },
+  "missed": "Mình sẽ quay lại từ này sau",
+  "knownNow": "Giờ bạn đã biết từ này",
+  "next": "Từ tiếp theo",
+  "more": "Thêm từ",
+  "back": "Về trò chơi",
+  "hear": "Nghe từ",
+  "roundDone": "Xong một lượt!",
+  "newToday": {
+   "one": "Hôm nay bạn đã gặp {n} định nghĩa mới",
+   "other": "Hôm nay bạn đã gặp {n} định nghĩa mới"
+  },
+  "newTodayNone": "Hôm nay bạn đã luyện những định nghĩa mình đã biết",
+  "speed": "Tốc độ",
+  "speedName": {
+   "slow": "Chậm",
+   "mid": "Vừa",
+   "fast": "Nhanh"
+  }
+ }
+}

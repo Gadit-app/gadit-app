@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Amagama aZenza",
+  "sub": "Amagama azifihlileyo awa esibhakabhakeni. Bamba kuphela iinkcazo zokwenene zegama.",
+  "start": "Qala",
+  "loading": "Kulayishwa amagama",
+  "notOpen": "Lo mdlalo usakhiwa. Okwangoku uvulelwe abavavanyi kuphela.",
+  "noWords": "Akukabikho magama alo mdlalo okwangoku.",
+  "yourWord": "Igama {i} kweziyi {n}",
+  "goal": {
+   "one": "Bamba inkcazo yalo eyi {n}, uze ulumkele abazenzisayo",
+   "other": "Bamba zonke iinkcazo zalo eziyi {n}, uze ulumkele abazenzisayo"
+  },
+  "go": "Hamba",
+  "tip": "Bamba iinkcazo ze {w}",
+  "impostor": "Liyazenza. Ligama elithi {w}",
+  "allFound": "Ubambe zonke iinkcazo!",
+  "someFound": {
+   "one": "Ubambe inkcazo eyi {k} kweziyi {n}",
+   "other": "Ubambe iinkcazo eziyi {k} kweziyi {n}"
+  },
+  "missed": "Siza kubuyela kulo",
+  "knownNow": "Ngoku uyalazi",
+  "next": "Igama elilandelayo",
+  "more": "Amanye amagama",
+  "back": "Buyela kwimidlalo",
+  "hear": "Phulaphula igama",
+  "roundDone": "Umjikelo ugqityiwe!",
+  "newToday": {
+   "one": "Namhlanje udibene nenkcazo entsha eyi {n}",
+   "other": "Namhlanje udibene neenkcazo ezintsha eziyi {n}"
+  },
+  "newTodayNone": "Namhlanje uqhelisele iinkcazo osele uzazi",
+  "speed": "Isantya",
+  "speedName": {
+   "slow": "Cotha",
+   "mid": "Phakathi",
+   "fast": "Khawuleza"
+  }
+ }
+}

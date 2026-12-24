@@ -17,6 +17,8 @@ const SCRIPTS: Array<[string, RegExp]> = [
   ["cjk", /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu],
   ["devanagari", /\p{Script=Devanagari}/gu],
   ["thai", /\p{Script=Thai}/gu],
+  ["bengali", /\p{Script=Bengali}/gu],
+  ["ethiopic", /\p{Script=Ethiopic}/gu],
   ["latin", /\p{Script=Latin}/gu],
 ];
 
@@ -33,9 +35,11 @@ export function scriptOfText(text: string): string | null {
 const UI_SCRIPT: Record<string, string> = {
   he: "hebrew", ar: "arabic", fa: "arabic", ur: "arabic",
   ru: "cyrillic", uk: "cyrillic", bg: "cyrillic", sr: "cyrillic",
-  el: "greek", zh: "cjk", ja: "cjk", ko: "cjk", hi: "devanagari", th: "thai",
+  el: "greek", zh: "cjk", ja: "cjk", ko: "cjk", hi: "devanagari", th: "thai", bn: "bengali", am: "ethiopic",
 };
-const LATIN = new Set(["en", "es", "fr", "de", "it", "pt", "nl", "pl", "tr", "sv", "da", "no", "nb", "fi", "cs", "sk", "sl", "hr", "ro", "hu", "id", "ms", "vi", "af", "sw", "zu", "ca", "lt", "lv", "et", "tl"]);
+const LATIN = new Set(["en", "es", "fr", "de", "it", "pt", "nl", "pl", "tr", "sv", "da", "no", "nb", "fi", "cs", "sk", "sl", "hr", "ro", "hu", "id", "ms", "vi", "af", "sw", "zu", "ca", "lt", "lv", "et", "tl",
+  // the Filipino and South African screens (three-letter codes too)
+  "fil", "xh", "nso", "tn", "st", "ts", "ss", "ve", "nr"]);
 
 /**
  * Languages that share the Latin letters are told apart by their small
@@ -65,10 +69,16 @@ export function latinLanguageOf(text: string): string | null {
   return most >= 2 && most > second ? best : null;
 }
 
+/** The script a screen language is written in (a name of SCRIPTS), or null when it cannot be placed. */
+export function scriptOfUi(ui: string): string | null {
+  const lang = (ui || "").split("-")[0].toLowerCase();
+  return UI_SCRIPT[lang] ?? (LATIN.has(lang) ? "latin" : null);
+}
+
 /** True when a meaning can be read on a screen in `ui`. A screen language we cannot place shows everything. */
 export function readableIn(meaning: string, ui: string): boolean {
-  const lang = (ui || "").slice(0, 2).toLowerCase();
-  const want = UI_SCRIPT[lang] ?? (LATIN.has(lang) ? "latin" : null);
+  const lang = (ui || "").split("-")[0].toLowerCase();
+  const want = scriptOfUi(ui);
   if (!want) return true;
   const got = scriptOfText(meaning);
   if (got === null) return true;

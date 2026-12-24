@@ -128,8 +128,10 @@ export function DuelGame({ code: firstCode, lang, dir, onExit, onAgain }: {
   const now = Date.now() + offset.current;
   const me: Seat = view.you;
   const other: Seat = me === "a" ? "b" : "a";
-  const meP = view.players[me] ?? view.players.a;
-  const otherP = view.players[other];
+  // Word Bot by its name in the interface language (the server names it in Hebrew or English).
+  const named = (p: DuelPlayerPublic | null | undefined) => (p && p.kind === "bot" ? { ...p, name: t.botName } : p ?? null);
+  const meP = named(view.players[me]) ?? view.players.a;
+  const otherP = named(view.players[other]);
   const ph = view.phase;
   const link = typeof window !== "undefined" ? `${window.location.origin}${lang === "en" ? "" : `/${lang}`}/duel/${view.code}` : "";
 
@@ -240,7 +242,7 @@ export function DuelGame({ code: firstCode, lang, dir, onExit, onAgain }: {
           </div>
           <div className="duel-end-scores">
             {([me, other] as Seat[]).map((s) => {
-              const p = view.players[s] ?? meP;
+              const p = named(view.players[s]) ?? meP;
               const lead = view.scores[s] > view.scores[s === "a" ? "b" : "a"];
               return (
                 <div key={s} className={`duel-end-player${s === me ? " is-me" : ""}${lead ? " is-lead" : ""}`}>

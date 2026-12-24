@@ -1,0 +1,908 @@
+{
+ "lang": "cs",
+ "no": [
+  [
+   "strom",
+   "koruna:tree-crown"
+  ],
+  [
+   "strom",
+   "list:leaf"
+  ],
+  [
+   "koruna",
+   "strom"
+  ],
+  [
+   "list",
+   "strom"
+  ],
+  [
+   "lístek",
+   "list:leaf"
+  ],
+  [
+   "lístek",
+   "list:sheet"
+  ],
+  [
+   "list",
+   "lístek:leaf"
+  ],
+  [
+   "hrnek",
+   "ucho:handle"
+  ],
+  [
+   "ucho",
+   "hrnek"
+  ],
+  [
+   "dveře",
+   "zámek:lock"
+  ],
+  [
+   "zámek",
+   "dveře"
+  ],
+  [
+   "škola",
+   "lavice:school-desk"
+  ],
+  [
+   "lavice",
+   "škola"
+  ],
+  [
+   "škola",
+   "učitel"
+  ],
+  [
+   "škola",
+   "pero:pen"
+  ],
+  [
+   "balón",
+   "míč"
+  ],
+  [
+   "míč",
+   "balón:ball"
+  ],
+  [
+   "park",
+   "strom"
+  ],
+  [
+   "postel",
+   "pero:spring"
+  ]
+ ],
+ "words": [
+  {
+   "w": "myš",
+   "n": "myš",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "malý šedý hlodavec",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "ruční ovladač k počítači",
+     "b": "a computer mouse next to a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "klíč",
+   "n": "klíč",
+   "t": "school",
+   "s": [
+    {
+     "id": "unlock",
+     "g": "věc na odemykání dveří",
+     "b": "a small metal key"
+    },
+    {
+     "id": "wrench",
+     "g": "nástroj na povolení šroubů",
+     "b": "a metal wrench"
+    },
+    {
+     "id": "clef",
+     "g": "značka na notové osnově",
+     "b": "a treble clef on music lines"
+    }
+   ]
+  },
+  {
+   "w": "jazyk",
+   "n": "jazyk",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "sval v ústech",
+     "b": "a child sticking out their tongue"
+    },
+    {
+     "id": "language",
+     "g": "řeč lidí v zemi"
+    },
+    {
+     "id": "bell-clapper",
+     "g": "část zvonu, co cinká",
+     "b": "the inside clapper of a bell"
+    }
+   ]
+  },
+  {
+   "w": "zámek",
+   "n": "zámek",
+   "t": "places",
+   "s": [
+    {
+     "id": "castle",
+     "g": "velký dům pro šlechtu",
+     "b": "a large castle with towers"
+    },
+    {
+     "id": "lock",
+     "g": "věc, kam patří klíč",
+     "b": "a door lock"
+    }
+   ]
+  },
+  {
+   "w": "pero",
+   "n": "pero",
+   "t": "school",
+   "s": [
+    {
+     "id": "feather",
+     "g": "lehká ptačí ozdoba",
+     "b": "a white bird feather"
+    },
+    {
+     "id": "pen",
+     "g": "věc na psaní inkoustem",
+     "b": "a blue ink pen"
+    },
+    {
+     "id": "spring",
+     "g": "kovová zatočená pružina",
+     "b": "a shiny metal spring"
+    }
+   ]
+  },
+  {
+   "w": "koruna",
+   "n": "koruna",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree-crown",
+     "g": "horní část stromu",
+     "b": "the leafy top of a tree"
+    },
+    {
+     "id": "royal-crown",
+     "g": "ozdoba na hlavě krále",
+     "b": "a golden royal crown"
+    },
+    {
+     "id": "currency",
+     "g": "česká peněžní jednotka",
+     "b": "a Czech one-crown coin"
+    }
+   ]
+  },
+  {
+   "w": "lístek",
+   "n": "lístek",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ticket",
+     "g": "malý papír na cestu",
+     "b": "a bus or train ticket"
+    },
+    {
+     "id": "leaf",
+     "g": "drobný zelený dílek rostliny",
+     "b": "a small green leaf"
+    }
+   ]
+  },
+  {
+   "w": "kohoutek",
+   "n": "kohoutek",
+   "t": "home",
+   "s": [
+    {
+     "id": "rooster",
+     "g": "samec slepice",
+     "b": "a colorful rooster standing in a yard"
+    },
+    {
+     "id": "faucet",
+     "g": "část umyvadla s vodou",
+     "b": "a bathroom faucet over a sink"
+    }
+   ]
+  },
+  {
+   "w": "ucho",
+   "n": "ucho",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "orgán na slyšení",
+     "b": "a child's ear"
+    },
+    {
+     "id": "handle",
+     "g": "držadlo na hrnku",
+     "b": "a mug handle"
+    }
+   ]
+  },
+  {
+   "w": "křídlo",
+   "n": "křídlo",
+   "t": "animals",
+   "s": [
+    {
+     "id": "wing",
+     "g": "část těla na létání",
+     "b": "a bird wing"
+    },
+    {
+     "id": "building-wing",
+     "g": "boční část velké budovy",
+     "b": "one side wing of a big building"
+    }
+   ]
+  },
+  {
+   "w": "krk",
+   "n": "krk",
+   "t": "body",
+   "s": [
+    {
+     "id": "neck",
+     "g": "místo mezi hlavou a rameny",
+     "b": "a child's neck"
+    },
+    {
+     "id": "bottle-neck",
+     "g": "úzká horní část lahve",
+     "b": "the narrow neck of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "zebra",
+   "n": "zebra",
+   "t": "transport",
+   "s": [
+    {
+     "id": "animal",
+     "g": "pruhované africké zvíře",
+     "b": "a black and white zebra"
+    },
+    {
+     "id": "crossing",
+     "g": "bílé pruhy přes silnici",
+     "b": "a pedestrian crossing on a road"
+    }
+   ]
+  },
+  {
+   "w": "ježek",
+   "n": "ježek",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "malý pichlavý savec",
+     "b": "a hedgehog curled in grass"
+    },
+    {
+     "id": "haircut",
+     "g": "krátký účes do špiček",
+     "b": "a child with short spiky hair"
+    }
+   ]
+  },
+  {
+   "w": "drak",
+   "n": "drak",
+   "t": "play",
+   "s": [
+    {
+     "id": "dragon",
+     "g": "pohádkový létající tvor",
+     "b": "a friendly green dragon"
+    },
+    {
+     "id": "kite",
+     "g": "papírová hračka na provázku",
+     "b": "a colorful kite flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "raketa",
+   "n": "raketa",
+   "t": "transport",
+   "s": [
+    {
+     "id": "rocket",
+     "g": "stroj letící do vesmíru",
+     "b": "a space rocket launching upward"
+    },
+    {
+     "id": "racket",
+     "g": "sportovní pálka se strunami",
+     "b": "a tennis racket"
+    }
+   ]
+  },
+  {
+   "w": "lavice",
+   "n": "lavice",
+   "t": "school",
+   "s": [
+    {
+     "id": "school-desk",
+     "g": "stůl pro žáky",
+     "b": "a school desk with two chairs"
+    },
+    {
+     "id": "bench",
+     "g": "dlouhé sedadlo pro víc lidí",
+     "b": "a wooden bench in a park"
+    }
+   ]
+  },
+  {
+   "w": "houba",
+   "n": "houba",
+   "t": "food",
+   "s": [
+    {
+     "id": "mushroom",
+     "g": "lesní klobouk na nožce",
+     "b": "a brown mushroom in the forest"
+    },
+    {
+     "id": "sponge",
+     "g": "měkká věc na mytí",
+     "b": "a yellow washing sponge"
+    }
+   ]
+  },
+  {
+   "w": "šnek",
+   "n": "šnek",
+   "t": "food",
+   "s": [
+    {
+     "id": "snail",
+     "g": "pomalu lezoucí tvor s ulitou",
+     "b": "a snail with a spiral shell"
+    },
+    {
+     "id": "pastry",
+     "g": "sladké pečivo do spirály",
+     "b": "a cinnamon roll pastry"
+    }
+   ]
+  },
+  {
+   "w": "zub",
+   "n": "zub",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "tvrdá část v puse",
+     "b": "a white tooth"
+    },
+    {
+     "id": "gear-tooth",
+     "g": "výstupek na kolečku",
+     "b": "the teeth on a gear"
+    }
+   ]
+  },
+  {
+   "w": "kolej",
+   "n": "kolej",
+   "t": "transport",
+   "s": [
+    {
+     "id": "rail-track",
+     "g": "ocelová dráha pro vlak",
+     "b": "railway tracks"
+    },
+    {
+     "id": "dormitory",
+     "g": "dům pro studenty",
+     "b": "a student dorm building"
+    },
+    {
+     "id": "rut",
+     "g": "vyjetá stopa od kol",
+     "b": "deep wheel ruts in mud"
+    }
+   ]
+  },
+  {
+   "w": "kolo",
+   "n": "kolo",
+   "t": "play",
+   "s": [
+    {
+     "id": "wheel",
+     "g": "kulatá část vozidla",
+     "b": "a car wheel"
+    },
+    {
+     "id": "bicycle",
+     "g": "dopravní prostředek se šlapkami",
+     "b": "a bicycle"
+    },
+    {
+     "id": "round",
+     "g": "jedna část soutěže"
+    }
+   ]
+  },
+  {
+   "w": "balón",
+   "n": "balón",
+   "t": "play",
+   "s": [
+    {
+     "id": "air-balloon",
+     "g": "velký vak letící vzduchem",
+     "b": "a hot air balloon in the sky"
+    },
+    {
+     "id": "ball",
+     "g": "kulatý míč na fotbal",
+     "b": "a black and white football"
+    }
+   ]
+  },
+  {
+   "w": "kostka",
+   "n": "kostka",
+   "t": "play",
+   "s": [
+    {
+     "id": "cube-block",
+     "g": "hranatá dřevěná hračka",
+     "b": "a wooden toy block"
+    },
+    {
+     "id": "ankle-bone",
+     "g": "hrbolek u kotníku",
+     "b": "the bony bump on the side of an ankle"
+    }
+   ]
+  },
+  {
+   "w": "list",
+   "n": "list",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "plochá část rostliny",
+     "b": "a green leaf"
+    },
+    {
+     "id": "sheet",
+     "g": "tenký kus papíru",
+     "b": "a blank sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "čelo",
+   "n": "čelo",
+   "t": "body",
+   "s": [
+    {
+     "id": "forehead",
+     "g": "horní část obličeje",
+     "b": "a child's forehead"
+    },
+    {
+     "id": "front",
+     "g": "přední strana věci",
+     "b": "the front of a train"
+    }
+   ]
+  },
+  {
+   "w": "máma",
+   "n": "máma",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "žena, co je tvůj rodič",
+     "b": "a smiling mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "táta",
+   "n": "táta",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "muž, co je tvůj rodič",
+     "b": "a smiling father with a child"
+    }
+   ]
+  },
+  {
+   "w": "babička",
+   "n": "babička",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "maminka tvé mámy nebo táty",
+     "b": "a grandmother with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "tričko",
+   "n": "tričko",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "t-shirt",
+     "g": "lehké oblečení na trup",
+     "b": "a red T-shirt"
+    }
+   ]
+  },
+  {
+   "w": "kalhoty",
+   "n": "kalhoty",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "oblečení na obě nohy",
+     "b": "a pair of blue trousers"
+    }
+   ]
+  },
+  {
+   "w": "čepice",
+   "n": "čepice",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "cap",
+     "g": "pokrývka na hlavu",
+     "b": "a warm winter hat"
+    }
+   ]
+  },
+  {
+   "w": "strom",
+   "n": "strom",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "vysoká rostlina s kmenem",
+     "b": "a green tree with a trunk"
+    }
+   ]
+  },
+  {
+   "w": "řeka",
+   "n": "řeka",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "dlouhá tekoucí voda",
+     "b": "a wide river flowing between banks"
+    }
+   ]
+  },
+  {
+   "w": "slunce",
+   "n": "slunce",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "žlutá hvězda na obloze",
+     "b": "the bright sun in the sky"
+    }
+   ]
+  },
+  {
+   "w": "kamarád",
+   "n": "kamarád",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "dítě, se kterým si hraješ",
+     "b": "two children playing together"
+    }
+   ]
+  },
+  {
+   "w": "učitel",
+   "n": "učitel",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "člověk, který učí děti",
+     "b": "a teacher standing by a board"
+    }
+   ]
+  },
+  {
+   "w": "soused",
+   "n": "soused",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "člověk z vedlejšího bytu",
+     "b": "a neighbor waving at the door"
+    }
+   ]
+  },
+  {
+   "w": "okno",
+   "n": "okno",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "sklo ve stěně domu",
+     "b": "a house window"
+    }
+   ]
+  },
+  {
+   "w": "postel",
+   "n": "postel",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "nábytek na spaní",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "hrnek",
+   "n": "hrnek",
+   "t": "home",
+   "s": [
+    {
+     "id": "mug",
+     "g": "nádoba s uchem",
+     "b": "a mug with a handle"
+    }
+   ]
+  },
+  {
+   "w": "dveře",
+   "n": "dveře",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "část domu na vstup",
+     "b": "a wooden door"
+    }
+   ]
+  },
+  {
+   "w": "jablko",
+   "n": "jablko",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "kulaté ovoce ze sadu",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "chléb",
+   "n": "chléb",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "upečené jídlo z mouky",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "běžet",
+   "n": "běžet",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "rychle se hýbat po nohách",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "skákat",
+   "n": "skákat",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "odrážet se od země",
+     "b": "a child jumping up"
+    }
+   ]
+  },
+  {
+   "w": "kreslit",
+   "n": "kreslit",
+   "t": "actions",
+   "s": [
+    {
+     "id": "draw",
+     "g": "dělat obrázky tužkou",
+     "b": "a child drawing on paper"
+    }
+   ]
+  },
+  {
+   "w": "radost",
+   "n": "radost",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "pocit velkého potěšení",
+     "b": "a very happy smiling child"
+    }
+   ]
+  },
+  {
+   "w": "strach",
+   "n": "strach",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "pocit, když se bojíš",
+     "b": "a worried child in a dark room"
+    }
+   ]
+  },
+  {
+   "w": "vztek",
+   "n": "vztek",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "silné naštvání",
+     "b": "a child with an angry face"
+    }
+   ]
+  },
+  {
+   "w": "velký",
+   "n": "velký",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "zabere hodně místa",
+     "b": "a big elephant next to a small mouse"
+    }
+   ]
+  },
+  {
+   "w": "malý",
+   "n": "malý",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "zabere málo místa",
+     "b": "a tiny ant next to a big shoe"
+    }
+   ]
+  },
+  {
+   "w": "dlouhý",
+   "n": "dlouhý",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "má velkou délku",
+     "b": "a long rope stretched out"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "místo se stromy ve městě",
+     "b": "a city park with paths and trees"
+    }
+   ]
+  },
+  {
+   "w": "škola",
+   "n": "škola",
+   "t": "places",
+   "s": [
+    {
+     "id": "school",
+     "g": "dům, kde se učí",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "obchod",
+   "n": "obchod",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "místo, kde se nakupuje",
+     "b": "a small shop with a sign"
+    }
+   ]
+  },
+  {
+   "w": "míč",
+   "n": "míč",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "kulatá hračka na házení",
+     "b": "a colorful ball"
+    }
+   ]
+  }
+ ]
+}

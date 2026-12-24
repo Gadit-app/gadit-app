@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Thẻ của mình",
+  "count": {
+   "one": "{n} trên {of} từ trong bộ sưu tập của bạn",
+   "other": "{n} trên {of} từ trong bộ sưu tập của bạn"
+  },
+  "signIn": "Đăng nhập để xem thẻ",
+  "loading": "Đang mở thẻ",
+  "failed": "Không tải được thẻ",
+  "retry": "Thử lại",
+  "todayTitle": "Thẻ hôm nay",
+  "todayCount": {
+   "one": "{n} thẻ đang chờ",
+   "other": "{n} thẻ đang chờ"
+  },
+  "start": "Bắt đầu",
+  "doneToday": "Hôm nay xong rồi. Thẻ tiếp theo sẽ chờ vào ngày mai",
+  "fewWords": "Khi có ba từ, thẻ sẽ mở ra",
+  "noWords": "Mỗi từ bạn tra trong Gadit sẽ thành một thẻ ở đây",
+  "whichMeaning": "Từ này có nghĩa gì?",
+  "whichWord": "Từ nào hợp với định nghĩa?",
+  "whichOdd": "Từ nào không cùng nhóm?",
+  "whichSense": "Câu này có hợp nghĩa không?",
+  "senseYes": "Có hợp nghĩa",
+  "senseNo": "Không hợp nghĩa",
+  "whichBuild": "Ghép thành từ hợp với định nghĩa",
+  "hear": "Nghe",
+  "lesson": "Đây là đáp án đúng",
+  "next": "Thẻ tiếp theo",
+  "finish": "Về thẻ của mình",
+  "of": "{n} trên {of}",
+  "star": "Sao {n} trên {of}",
+  "known": "Từ này đã vào bộ sưu tập",
+  "kept": "Bạn đã nhớ được",
+  "again": "Thẻ này sẽ quay lại vào ngày mai. Không mất gì cả",
+  "practice": "Luyện tập",
+  "frameUp": "Khung mới: {f}",
+  "frames": {
+   "plain": "Thường",
+   "silver": "Bạc",
+   "gold": "Vàng",
+   "rainbow": "Cầu vồng",
+   "diamond": "Kim cương"
+  },
+  "sections": {
+   "index": "Trong bộ sưu tập",
+   "started": "Đang trên đường vào bộ sưu tập",
+   "fresh": "Thẻ chưa mở"
+  },
+  "opensTomorrow": "Mở vào ngày mai",
+  "ready": "Sẵn sàng mở",
+  "found": "Tìm thấy ngày {d}",
+  "back": "Quay lại",
+  "worth": "Được {n} Wordies",
+  "top": "Khung cao nhất là Kim cương",
+  "demo": "Thẻ mẫu, trông sẽ như thế này sau vài tháng",
+  "run": "Chạy đến pháo đài",
+  "plain": "Cùng câu hỏi, không có 3D, cho máy chậm",
+  "plainMain": "Bắt đầu thẻ",
+  "fortSmall": "Hoặc chạy đến pháo đài trong 3D",
+  "backGames": "Về trò chơi",
+  "waitIn": {
+   "one": "{n} thẻ đang chờ bạn trong pháo đài",
+   "other": "{n} thẻ đang chờ bạn trong pháo đài"
+  },
+  "shop": "Cửa hàng",
+  "map": "Bản đồ của mình",
+  "fortN": "Pháo đài {n}",
+  "close": "Đóng"
+ },
+ "run": {
+  "title": "Con đường đến pháo đài",
+  "demo": "Đây là ván mẫu. Những người chạy khác chỉ là hình mẫu, không phải bạn nhỏ thật",
+  "holds": {
+   "one": "{name} đang giữ {n} từ trong pháo đài",
+   "other": "{name} đang giữ {n} từ trong pháo đài"
+  },
+  "goFree": "Chạy đến pháo đài và giải cứu chúng",
+  "how": "Di chuyển người chạy sang trái và phải, nhảy qua các khối và nhặt tia sáng",
+  "go": "Chạy",
+  "sparks": "Tia sáng",
+  "place": "Hạng {p} trên {of}",
+  "left": "Trái",
+  "right": "Phải",
+  "jump": "Nhảy",
+  "exit": "Thoát",
+  "hintTouch": "Vuốt sang trái phải để di chuyển, vuốt lên để nhảy",
+  "hintMouse": "Di chuột sang trái phải và bấm để nhảy",
+  "arrived": "Bạn đã đến pháo đài của {name}",
+  "second": "Thử thêm một lần nữa với từ vẫn còn trong lồng",
+  "newToday": "Những từ mới đang chờ trong pháo đài hôm nay",
+  "freed": "Từ này đã được giải cứu",
+  "held": "{name} vẫn giữ từ này. Từ này sẽ chờ bạn vào ngày mai, không mất gì cả",
+  "nextWord": "Từ tiếp theo",
+  "openGate": "Mở pháo đài",
+  "opened": "Pháo đài đã mở",
+  "freedCount": {
+   "one": "Bạn đã giải cứu {n} trên {of} từ",
+   "other": "Bạn đã giải cứu {n} trên {of} từ"
+  },
+  "nextFort": "Đến pháo đài tiếp theo",
+  "backIndex": "Về thẻ của mình",
+  "stillHolds": {
+   "one": "{name} vẫn giữ {n} từ",
+   "other": "{name} vẫn giữ {n} từ"
+  },
+  "waitTomorrow": "Chúng sẽ chờ bạn ở pháo đài này vào ngày mai, không mất gì cả",
+  "alsoNow": "Cũng đang chạy đến pháo đài của mình lúc này: {names}",
+  "earlierToday": "Hôm nay những bạn này đã chạy ở đây trước: {names}",
+  "worldToday": {
+   "one": "Hôm nay các bạn nhỏ đã cùng giải cứu {n} từ",
+   "other": "Hôm nay các bạn nhỏ đã cùng giải cứu {n} từ"
+  },
+  "tomorrow": "Một quái vật mới đang chờ ở pháo đài tiếp theo",
+  "pickRoad": "Bạn sẽ đi đường nào đến đó?",
+  "picked": "Bạn đã chọn: {name}",
+  "roads": [
+   "Đường rừng",
+   "Đường sa mạc",
+   "Đường băng giá"
+  ],
+  "ownWord": "Bạn đã tự tra từ này",
+  "listWord": "Một từ trong danh sách của bạn",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Bản đồ của mình",
+  "noneToday": "Những từ hôm nay đã được giải cứu hết rồi. Pháo đài tiếp theo sẽ mở vào ngày mai",
+  "fewWords": "Pháo đài đầu tiên mở khi bạn có ba từ",
+  "signIn": "Đăng nhập để chạy đến pháo đài",
+  "loading": "Đang chuẩn bị đường chạy",
+  "failed": "Không tải được đường chạy",
+  "monsters": [
+   "Măm Măm",
+   "Khò Khò",
+   "Tưng Tưng"
+  ],
+  "sample": "Người chạy mẫu"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} từ trong bộ sưu tập của bạn đã trồng {n} cây trong thế giới của bạn",
+   "other": "{n} từ trong bộ sưu tập của bạn đã trồng {n} cây trong thế giới của bạn"
+  },
+  "none": "Mỗi từ bạn biết sẽ trồng một cây trong thế giới của bạn",
+  "here": "Bạn đang ở đây",
+  "opened": "Đã mở",
+  "locked": "Đã khóa",
+  "friend": "Giờ {name} là bạn của bạn",
+  "waits": "{name} đang chờ bạn",
+  "later": "Xa hơn trên đường",
+  "treesHere": {
+   "one": "{n} cây được trồng ở đây",
+   "other": "{n} cây được trồng ở đây"
+  },
+  "signIn": "Đăng nhập để xem bản đồ",
+  "loading": "Đang mở bản đồ",
+  "failed": "Không tải được bản đồ"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Áo",
+   "hat": "Mũ",
+   "back": "Sau lưng",
+   "pet": "Bạn đồng hành"
+  },
+  "free": "Miễn phí",
+  "mine": "Của bạn",
+  "wearing": "Đang mặc",
+  "buy": "Mua với {n} Wordies",
+  "short": {
+   "one": "Cần thêm {n} Wordies",
+   "other": "Cần thêm {n} Wordies"
+  },
+  "how": "Mỗi từ bạn biết cho bạn Wordies. Món đã mua sẽ là của bạn mãi",
+  "signIn": "Đăng nhập để vào cửa hàng",
+  "loading": "Đang mở cửa hàng",
+  "failed": "Không tải được cửa hàng",
+  "bought": "Mua xong rồi. Món này là của bạn mãi",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Mở ở mốc {n} từ",
+   "other": "Mở ở mốc {n} từ"
+  },
+  "earnMore": {
+   "one": "Chỉ cần thêm {n} từ trong bộ sưu tập là món này sẽ là của bạn. Món này không bán",
+   "other": "Chỉ cần thêm {n} từ trong bộ sưu tập là món này sẽ là của bạn. Món này không bán"
+  }
+ },
+ "items": {
+  "shirt-teal": "Xanh ngọc",
+  "shirt-red": "Đỏ",
+  "shirt-blue": "Xanh dương",
+  "shirt-green": "Xanh lá",
+  "shirt-purple": "Tím",
+  "shirt-pink": "Hồng",
+  "shirt-orange": "Cam",
+  "shirt-black": "Đen",
+  "shirt-white": "Trắng",
+  "shirt-gold": "Vàng",
+  "shirt-silver": "Bạc",
+  "shirt-ice": "Kim cương",
+  "hat-cap": "Mũ lưỡi trai",
+  "hat-party": "Mũ tiệc",
+  "hat-ears": "Tai thỏ",
+  "hat-wizard": "Mũ phù thủy",
+  "hat-helmet": "Mũ hiệp sĩ",
+  "hat-flower": "Vòng hoa",
+  "hat-chef": "Mũ đầu bếp",
+  "hat-pirate": "Mũ cướp biển",
+  "hat-top": "Mũ chóp cao",
+  "hat-crown": "Vương miện",
+  "hat-astro": "Mũ không gian",
+  "hat-star": "Mũ ngôi sao",
+  "hat-diamond": "Vương miện kim cương",
+  "back-pack": "Ba lô",
+  "back-cape": "Áo choàng",
+  "back-shield": "Khiên",
+  "back-wings": "Cánh",
+  "back-balloon": "Bóng bay",
+  "back-guitar": "Đàn ghi ta",
+  "back-sword": "Kiếm gỗ",
+  "back-jet": "Ba lô phản lực",
+  "back-butterfly": "Cánh bướm",
+  "back-phoenix": "Cánh lửa",
+  "back-starcape": "Áo choàng sao",
+  "pet-none": "Không có bạn đồng hành",
+  "pet-chick": "Gà con",
+  "pet-dog": "Cún con",
+  "pet-cat": "Mèo con",
+  "pet-robot": "Rô bốt",
+  "pet-bunny": "Thỏ con",
+  "pet-fox": "Cáo con",
+  "pet-dragon": "Rồng con",
+  "pet-unicorn": "Kỳ lân",
+  "pet-golddragon": "Rồng vàng",
+  "pet-owl": "Cú thông thái"
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "hund",
+   "meaning": "Et dyr med hale, der ofte bor hos mennesker.",
+   "examples": [
+    "Jeg ser en hund i haven",
+    "En hund løber på vejen",
+    "Min ven har en hund"
+   ]
+  },
+  {
+   "word": "kat",
+   "meaning": "Et lille dyr med blød pels, som ofte siger miav.",
+   "examples": [
+    "En kat sover i solen",
+    "Jeg hører en kat miave",
+    "Min kat sidder på stolen"
+   ]
+  },
+  {
+   "word": "fugl",
+   "meaning": "Et dyr med vinger og fjer, som kan flyve.",
+   "examples": [
+    "En fugl sidder i træet",
+    "Jeg kan høre en fugl",
+    "Den lille fugl flyver væk"
+   ]
+  },
+  {
+   "word": "fisk",
+   "meaning": "Et dyr, der lever i vand og svømmer med finner.",
+   "examples": [
+    "En fisk svømmer i vandet",
+    "Jeg ser en fisk i akvariet",
+    "Far tegner en fisk"
+   ]
+  },
+  {
+   "word": "hus",
+   "meaning": "En bygning, hvor mennesker kan bo.",
+   "examples": [
+    "Vores hus er gult",
+    "Jeg bor i et hus",
+    "Et hus står ved vejen"
+   ]
+  },
+  {
+   "word": "stol",
+   "meaning": "Et møbel man sidder på.",
+   "examples": [
+    "Jeg sidder på en stol",
+    "En stol står ved bordet",
+    "Min stol er blå"
+   ]
+  },
+  {
+   "word": "seng",
+   "meaning": "Et møbel man ligger og sover i.",
+   "examples": [
+    "Jeg hopper på min seng",
+    "En seng står på værelset",
+    "Mor reder min seng"
+   ]
+  },
+  {
+   "word": "brød",
+   "meaning": "Mad bagt af mel, som mange spiser til morgen eller frokost.",
+   "examples": [
+    "Der ligger brød på bordet",
+    "Jeg smører brød med smør",
+    "Vi køber brød i butikken"
+   ]
+  },
+  {
+   "word": "æble",
+   "meaning": "En rund frugt, som kan være rød, grøn eller gul.",
+   "examples": [
+    "Jeg spiser et æble",
+    "Et æble ligger i tasken",
+    "Hun tegner et æble"
+   ]
+  },
+  {
+   "word": "mælk",
+   "meaning": "En hvid drik, som mange hælder på morgenmad.",
+   "examples": [
+    "Jeg drikker mælk til morgenmad",
+    "Der er mælk i glasset",
+    "Vi køber mælk i butikken"
+   ]
+  },
+  {
+   "word": "mor",
+   "meaning": "En kvinde i familien, som passer på et barn.",
+   "examples": [
+    "Min mor læser højt",
+    "Jeg krammer min mor",
+    "I dag henter mor mig"
+   ]
+  },
+  {
+   "word": "far",
+   "meaning": "En mand i familien, som passer på et barn.",
+   "examples": [
+    "Min far cykler hurtigt",
+    "Jeg hjælper min far",
+    "I dag læser far en bog"
+   ]
+  },
+  {
+   "word": "hånd",
+   "meaning": "Den del af armen med fingre på.",
+   "examples": [
+    "Min hånd er varm",
+    "Jeg løfter en hånd",
+    "Far holder min hånd"
+   ]
+  },
+  {
+   "word": "øje",
+   "meaning": "Den del af ansigtet, man ser med.",
+   "examples": [
+    "Jeg tegner et øje",
+    "Mit øje er brunt",
+    "Hun lukker et øje"
+   ]
+  },
+  {
+   "word": "næse",
+   "meaning": "Den del af ansigtet, man lugter med.",
+   "examples": [
+    "Min næse er kold",
+    "Jeg tegner en næse",
+    "Katten har en lille næse"
+   ]
+  },
+  {
+   "word": "træ",
+   "meaning": "En høj plante med stamme og grene.",
+   "examples": [
+    "Et træ står i haven",
+    "Jeg klatrer på et træ",
+    "Fuglen sidder i et træ"
+   ]
+  },
+  {
+   "word": "blomst",
+   "meaning": "En plante med fine blade og ofte flotte farver.",
+   "examples": [
+    "En blomst står i vasen",
+    "Jeg plukker en blomst",
+    "Hun tegner en blomst"
+   ]
+  },
+  {
+   "word": "sky",
+   "meaning": "En hvid eller grå ting på himlen.",
+   "examples": [
+    "En sky er helt hvid",
+    "Jeg ser en sky på himlen",
+    "Vinden flytter en sky"
+   ]
+  },
+  {
+   "word": "regn",
+   "meaning": "Vand, der falder ned fra himlen.",
+   "examples": [
+    "Jeg hører regn på ruden",
+    "Der kommer regn i dag",
+    "Meget regn gør vejen våd"
+   ]
+  },
+  {
+   "word": "sne",
+   "meaning": "Hvide fnug fra himlen, når det er meget koldt.",
+   "examples": [
+    "Der ligger sne på jorden",
+    "Jeg rører ved sne",
+    "Meget sne dækker vejen"
+   ]
+  },
+  {
+   "word": "skole",
+   "meaning": "Et sted, hvor børn lærer og har timer.",
+   "examples": [
+    "Jeg går i skole hver dag",
+    "Min søster skal i skole",
+    "Vi er på vej til skole"
+   ]
+  },
+  {
+   "word": "bog",
+   "meaning": "Noget med sider, som man kan læse i.",
+   "examples": [
+    "Jeg læser en bog",
+    "En bog ligger på bordet",
+    "Min lærer åbner en bog"
+   ]
+  },
+  {
+   "word": "blyant",
+   "meaning": "Et redskab man kan skrive og tegne med.",
+   "examples": [
+    "Jeg skriver med en blyant",
+    "En blyant ligger i tasken",
+    "Hun tegner med en blå blyant"
+   ]
+  },
+  {
+   "word": "bold",
+   "meaning": "En rund ting, man kan kaste og sparke til.",
+   "examples": [
+    "Jeg kaster en bold",
+    "En bold triller hen ad gulvet",
+    "Vi spiller med en bold"
+   ]
+  },
+  {
+   "word": "dukke",
+   "meaning": "Et stykke legetøj, som ligner et menneske.",
+   "examples": [
+    "Hun leger med en dukke",
+    "En dukke ligger i sengen",
+    "Jeg finder en dukke i kassen"
+   ]
+  },
+  {
+   "word": "rød",
+   "meaning": "En farve som jordbær ofte har.",
+   "examples": [
+    "Min trøje er rød",
+    "Bilen er rød",
+    "Blomsten er rød"
+   ]
+  },
+  {
+   "word": "blå",
+   "meaning": "En farve som himlen ofte har.",
+   "examples": [
+    "Himlen er blå i dag",
+    "Min taske er blå",
+    "Cyklen er blå"
+   ]
+  },
+  {
+   "word": "stor",
+   "meaning": "Sådan noget er, når det fylder meget.",
+   "examples": [
+    "Elefanten er stor",
+    "Min sko er for stor",
+    "Kassen ser stor ud"
+   ]
+  },
+  {
+   "word": "lille",
+   "meaning": "Sådan noget er, når det ikke fylder meget.",
+   "examples": [
+    "Musen er lille",
+    "Min kop er lille",
+    "Den nye bil er lille"
+   ]
+  },
+  {
+   "word": "glad",
+   "meaning": "Sådan er man, når man smiler og har det godt.",
+   "examples": [
+    "Jeg er glad i dag",
+    "Hun bliver glad for gaven",
+    "Min ven ser glad ud"
+   ]
+  },
+  {
+   "word": "sur",
+   "meaning": "Sådan er man, når man er i dårligt humør.",
+   "examples": [
+    "Han er sur nu",
+    "Min søster bliver sur",
+    "Jeg lyder sur om morgenen"
+   ]
+  },
+  {
+   "word": "hoppe",
+   "meaning": "At løfte sig fra jorden med benene.",
+   "examples": [
+    "Jeg kan hoppe højt",
+    "Vi vil hoppe i pytter",
+    "Kan du hoppe over stregen"
+   ]
+  },
+  {
+   "word": "løbe",
+   "meaning": "At bevæge sig hurtigt på benene.",
+   "examples": [
+    "Jeg kan løbe hurtigt",
+    "Vi skal løbe i gården",
+    "Hun elsker at løbe"
+   ]
+  },
+  {
+   "word": "spise",
+   "meaning": "At tage mad ind i munden og sluge den.",
+   "examples": [
+    "Jeg vil spise nu",
+    "Vi kan spise æbler",
+    "Kan du spise gulerødder"
+   ]
+  },
+  {
+   "word": "drikke",
+   "meaning": "At tage væske ind gennem munden.",
+   "examples": [
+    "Jeg må drikke vand",
+    "Vi skal drikke mælk",
+    "Kan katten drikke af skålen"
+   ]
+  },
+  {
+   "word": "sove",
+   "meaning": "At hvile med lukkede øjne om natten.",
+   "examples": [
+    "Jeg vil sove nu",
+    "Baby vil sove",
+    "Katten kan sove længe"
+   ]
+  },
+  {
+   "word": "læse",
+   "meaning": "At se på ord og forstå dem.",
+   "examples": [
+    "Jeg kan læse selv",
+    "Vi skal læse en bog",
+    "Far vil læse højt"
+   ]
+  },
+  {
+   "word": "tegne",
+   "meaning": "At lave billeder med blyant eller farver.",
+   "examples": [
+    "Jeg elsker at tegne",
+    "Vi skal tegne i timen",
+    "Kan du tegne en sol"
+   ]
+  },
+  {
+   "word": "vaske",
+   "meaning": "At gøre noget rent med vand.",
+   "examples": [
+    "Jeg skal vaske hænder",
+    "Mor vil vaske bilen",
+    "Kan du vaske koppen"
+   ]
+  },
+  {
+   "word": "åbne",
+   "meaning": "At gøre, så noget ikke længere er lukket.",
+   "examples": [
+    "Kan du åbne døren",
+    "Jeg vil åbne gaven",
+    "Far skal åbne vinduet"
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "afklare",
+   "meaning": "gøre noget tydeligt og forståeligt",
+   "examples": [
+    "Vi skal afklare planen i morgen.",
+    "Læreren vil afklare opgaven for holdet.",
+    "Et møde kan afklare flere spørgsmål."
+   ]
+  },
+  {
+   "word": "begrunde",
+   "meaning": "forklare hvorfor noget er rigtigt eller passende",
+   "examples": [
+    "Du skal begrunde dit valg kort.",
+    "Hun kan begrunde sin mening tydeligt.",
+    "Rapporten bør begrunde hver anbefaling."
+   ]
+  },
+  {
+   "word": "overveje",
+   "meaning": "tænke grundigt før et valg",
+   "examples": [
+    "Jeg vil overveje tilbuddet i aften.",
+    "Man bør overveje flere muligheder.",
+    "De skal overveje en ny løsning."
+   ]
+  },
+  {
+   "word": "vurdere",
+   "meaning": "bedømme efter nøje overvejelse",
+   "examples": [
+    "Panelet kan vurdere forslaget hurtigt.",
+    "Det er svært at vurdere tonen.",
+    "Læreren skal vurdere besvarelsen senere."
+   ]
+  },
+  {
+   "word": "forbedre",
+   "meaning": "gøre bedre i kvalitet eller funktion",
+   "examples": [
+    "Små ændringer kan forbedre teksten meget.",
+    "Vi vil forbedre rutinen sammen.",
+    "Feedback kan forbedre resultatet mærkbart."
+   ]
+  },
+  {
+   "word": "udtrykke",
+   "meaning": "vise tanker eller følelser med ord",
+   "examples": [
+    "Han kan udtrykke sig roligt.",
+    "Et billede kan udtrykke meget.",
+    "De vil udtrykke deres syn klart."
+   ]
+  },
+  {
+   "word": "påpege",
+   "meaning": "gøre opmærksom på noget bestemt",
+   "examples": [
+    "Jeg vil påpege en lille fejl.",
+    "Hun kunne påpege det vigtige.",
+    "Rapporten skal påpege flere mangler."
+   ]
+  },
+  {
+   "word": "erkende",
+   "meaning": "forstå og acceptere som sandt",
+   "examples": [
+    "Det kan være svært at erkende en fejl.",
+    "Han måtte erkende problemet tidligt.",
+    "Vi bør erkende vores begrænsninger."
+   ]
+  },
+  {
+   "word": "fremhæve",
+   "meaning": "rette særlig opmærksomhed mod noget",
+   "examples": [
+    "Læreren vil fremhæve de stærke sider.",
+    "Artiklen kan fremhæve et vigtigt mønster.",
+    "Jeg vil fremhæve hendes indsats."
+   ]
+  },
+  {
+   "word": "fastholde",
+   "meaning": "blive ved med at støtte eller følge",
+   "examples": [
+    "De vil fastholde den gode vane.",
+    "Det er svært at fastholde fokus længe.",
+    "Vi skal fastholde en klar linje."
+   ]
+  },
+  {
+   "word": "indsigt",
+   "meaning": "dyb forståelse af et emne",
+   "examples": [
+    "Hun har indsigt i sprogets mønstre.",
+    "Bogen giver indsigt i hverdagen.",
+    "God feedback skaber indsigt hos elever."
+   ]
+  },
+  {
+   "word": "omtanke",
+   "meaning": "venlig og opmærksom hensyntagen",
+   "examples": [
+    "Han viser omtanke i små ting.",
+    "Beskeden var skrevet med omtanke.",
+    "God omtanke gør samarbejde lettere."
+   ]
+  },
+  {
+   "word": "overblik",
+   "meaning": "samlet forståelse af helheden",
+   "examples": [
+    "Grafen giver overblik over tallene.",
+    "Jeg mangler overblik i starten.",
+    "Et skema skaber overblik for alle."
+   ]
+  },
+  {
+   "word": "hensyn",
+   "meaning": "opmærksomhed på andres behov eller forhold",
+   "examples": [
+    "Vi tager hensyn til tiden.",
+    "God planlægning kræver hensyn til alle.",
+    "De viste hensyn i debatten."
+   ]
+  },
+  {
+   "word": "kvalitet",
+   "meaning": "hvor god noget er",
+   "examples": [
+    "Skolen prioriterer kvalitet i arbejdet.",
+    "Teksten har høj kvalitet nu.",
+    "Små detaljer kan løfte kvalitet mærkbart."
+   ]
+  },
+  {
+   "word": "udvikling",
+   "meaning": "gradvis forandring mod noget nyt",
+   "examples": [
+    "Der er udvikling i hendes stil.",
+    "Kurset viser udvikling hos mange.",
+    "Teknologi skaber hurtig udvikling."
+   ]
+  },
+  {
+   "word": "sammenhæng",
+   "meaning": "klar forbindelse mellem dele",
+   "examples": [
+    "Nu ser jeg sammenhæng i teksten.",
+    "Læreren forklarer sammenhæng mellem begreberne.",
+    "Et kort notat kan vise sammenhæng."
+   ]
+  },
+  {
+   "word": "tillid",
+   "meaning": "tro på at nogen eller noget er pålideligt",
+   "examples": [
+    "Åbenhed skaber tillid i gruppen.",
+    "Det kræver tid at bygge tillid.",
+    "God dialog styrker tillid hos alle."
+   ]
+  },
+  {
+   "word": "ansvar",
+   "meaning": "pligt til at tage følgerne af noget",
+   "examples": [
+    "Alle har ansvar for fælles rum.",
+    "Han tager ansvar uden at klage.",
+    "Projektet giver stort ansvar til holdet."
+   ]
+  },
+  {
+   "word": "omhu",
+   "meaning": "stor og nøje opmærksomhed",
+   "examples": [
+    "Arbejdet blev udført med omhu.",
+    "Små fejl forsvinder med omhu.",
+    "En god redaktør læser med omhu."
+   ]
+  },
+  {
+   "word": "robust",
+   "meaning": "stærk og modstandsdygtig",
+   "examples": [
+    "Systemet virker robust under pres.",
+    "Hun er robust i nye situationer.",
+    "Planen ser robust ud i praksis."
+   ]
+  },
+  {
+   "word": "systematisk",
+   "meaning": "ordnet og trinvis i metode",
+   "examples": [
+    "Han arbejder systematisk hver morgen.",
+    "En systematisk tilgang sparer tid.",
+    "Noterne er systematisk ordnet."
+   ]
+  },
+  {
+   "word": "tydelig",
+   "meaning": "let at se eller forstå",
+   "examples": [
+    "Hendes pointe er tydelig for alle.",
+    "En tydelig struktur hjælper læseren.",
+    "Skærmen er tydelig selv på afstand."
+   ]
+  },
+  {
+   "word": "præcis",
+   "meaning": "nøjagtig og uden uklarhed",
+   "examples": [
+    "Du skal være præcis i svaret.",
+    "En præcis formulering hjælper meget.",
+    "Tiden er præcis angivet her."
+   ]
+  },
+  {
+   "word": "fleksibel",
+   "meaning": "let at tilpasse til nye forhold",
+   "examples": [
+    "En fleksibel plan virker bedst.",
+    "Hun er fleksibel i gruppearbejde.",
+    "Ordningen er fleksibel nok for alle."
+   ]
+  },
+  {
+   "word": "nysgerrig",
+   "meaning": "ivrig efter at lære eller vide mere",
+   "examples": [
+    "Barnet er nysgerrig på sproget.",
+    "En nysgerrig læser stiller gode spørgsmål.",
+    "Han blev nysgerrig efter første kapitel."
+   ]
+  },
+  {
+   "word": "pålidelig",
+   "meaning": "til at stole på",
+   "examples": [
+    "En pålidelig kilde er vigtig.",
+    "Hun virker pålidelig i pressede perioder.",
+    "Løsningen er pålidelig nok til daglig brug."
+   ]
+  },
+  {
+   "word": "selvstændig",
+   "meaning": "i stand til at klare sig uden meget hjælp",
+   "examples": [
+    "Han blev selvstændig i arbejdet.",
+    "En selvstændig elev finder svar.",
+    "Hun virker selvstændig allerede nu."
+   ]
+  },
+  {
+   "word": "effektiv",
+   "meaning": "som virker godt med lidt spild",
+   "examples": [
+    "En effektiv metode sparer tid.",
+    "Gruppen var effektiv fra starten.",
+    "Rutinen er effektiv i hverdagen."
+   ]
+  },
+  {
+   "word": "relevant",
+   "meaning": "vigtig og passende i sammenhængen",
+   "examples": [
+    "Det spørgsmål er relevant nu.",
+    "En relevant pointe styrker teksten.",
+    "Kurset føles relevant for mange."
+   ]
+  },
+  {
+   "word": "væsentlig",
+   "meaning": "særlig vigtig eller central",
+   "examples": [
+    "En væsentlig detalje mangler endnu.",
+    "Pointen er væsentlig for emnet.",
+    "Det blev en væsentlig forbedring."
+   ]
+  },
+  {
+   "word": "rimelig",
+   "meaning": "fair og passende efter forholdene",
+   "examples": [
+    "Prisen virker rimelig for kvaliteten.",
+    "Det er en rimelig forventning.",
+    "Hun kom med en rimelig idé."
+   ]
+  },
+  {
+   "word": "omfattende",
+   "meaning": "meget stor eller dækkende på mange områder",
+   "examples": [
+    "Rapporten er omfattende men klar.",
+    "De lavede en omfattende undersøgelse.",
+    "Kurset giver omfattende viden."
+   ]
+  },
+  {
+   "word": "beskeden",
+   "meaning": "uden trang til at fremhæve sig selv",
+   "examples": [
+    "Han er beskeden trods erfaring.",
+    "En beskeden tone klæder teksten.",
+    "Hun virker beskeden i gruppen."
+   ]
+  },
+  {
+   "word": "målrettet",
+   "meaning": "klart styret mod et bestemt mål",
+   "examples": [
+    "De arbejder målrettet hver uge.",
+    "En målrettet indsats hjælper meget.",
+    "Hun blev mere målrettet med tiden."
+   ]
+  },
+  {
+   "word": "tålmodig",
+   "meaning": "rolig og vedholdende når noget tager tid",
+   "examples": [
+    "En tålmodig lærer forklarer igen.",
+    "Han er tålmodig i køen.",
+    "Du må være tålmodig med processen."
+   ]
+  },
+  {
+   "word": "saglig",
+   "meaning": "baseret på fakta og rolig vurdering",
+   "examples": [
+    "Debatten blev saglig og nyttig.",
+    "En saglig tone styrker teksten.",
+    "Hun gav saglig kritik."
+   ]
+  },
+  {
+   "word": "nuanceret",
+   "meaning": "med flere sider og små forskelle",
+   "examples": [
+    "Svaret var nuanceret og gennemtænkt.",
+    "En nuanceret artikel hjælper læseren.",
+    "Hun gav et nuanceret billede."
+   ]
+  },
+  {
+   "word": "arbejdsom",
+   "meaning": "flittig og villig til at gøre en indsats",
+   "examples": [
+    "Han er arbejdsom i skolen.",
+    "En arbejdsom person når langt.",
+    "Hun virker arbejdsom og stabil."
+   ]
+  },
+  {
+   "word": "stabil",
+   "meaning": "jævn og sikker uden store ændringer",
+   "examples": [
+    "Forbindelsen er stabil hele dagen.",
+    "En stabil rytme hjælper mange.",
+    "Hun virker stabil under pres."
+   ]
+  }
+ ]
+}

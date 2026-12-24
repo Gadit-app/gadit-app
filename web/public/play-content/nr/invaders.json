@@ -1,0 +1,878 @@
+{
+ "lang": "nr",
+ "no": [
+  [
+   "ilanga",
+   "inyanga"
+  ],
+  [
+   "inyanga",
+   "ilanga:day"
+  ],
+  [
+   "itafula",
+   "umlenze:furniture-leg"
+  ],
+  [
+   "ibhulukwe",
+   "umlenze:trouser-leg"
+  ],
+  [
+   "ifasitela",
+   "igilasi:glass-material"
+  ],
+  [
+   "umfula",
+   "umlomo:opening"
+  ],
+  [
+   "ibhola",
+   "umdlalo"
+  ],
+  [
+   "umdlalo",
+   "ibhola:soccer-game"
+  ],
+  [
+   "umnyango",
+   "ukuvula"
+  ],
+  [
+   "umnyango",
+   "ukuvala"
+  ],
+  [
+   "ifasitela",
+   "ukuvula"
+  ],
+  [
+   "ifasitela",
+   "ukuvala"
+  ],
+  [
+   "ipensela",
+   "irabha:eraser"
+  ],
+  [
+   "ikhibhodi",
+   "ipensela"
+  ],
+  [
+   "igilasi",
+   "ifasitela"
+  ],
+  [
+   "umama",
+   "usisi:respectful-address"
+  ],
+  [
+   "ubhuti",
+   "umngani"
+  ],
+  [
+   "usisi",
+   "umngani"
+  ],
+  [
+   "iklasi",
+   "utitjhere"
+  ],
+  [
+   "iklasi",
+   "umntwana"
+  ]
+ ],
+ "words": [
+  {
+   "w": "inja",
+   "n": "inja",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "isilwana esigada ekhaya",
+     "b": "a small dog standing near a house"
+    }
+   ]
+  },
+  {
+   "w": "ikati",
+   "n": "ikati",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "isilwana esithanda ubisi",
+     "b": "a cat sitting beside a bowl of milk"
+    }
+   ]
+  },
+  {
+   "w": "inyoni",
+   "n": "inyoni",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "isilwana esindiza ngamaphiko",
+     "b": "a little bird flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "umama",
+   "n": "umama",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "umzali wesifazana",
+     "b": "a mother standing with her child"
+    },
+    {
+     "id": "respectful-address",
+     "g": "ukubiza umfazi ngenhlonipho"
+    }
+   ]
+  },
+  {
+   "w": "ubhuti",
+   "n": "ubhuti",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-brother",
+     "g": "umnakwenu wesilisa omdala",
+     "b": "an older brother smiling"
+    },
+    {
+     "id": "respectful-address",
+     "g": "ukubiza umfana omdala ngenhlonipho"
+    }
+   ]
+  },
+  {
+   "w": "usisi",
+   "n": "usisi",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-sister",
+     "g": "umnakwenu wesifazana omdala",
+     "b": "an older sister waving"
+    },
+    {
+     "id": "respectful-address",
+     "g": "ukubiza intombazana ngenhlonipho"
+    }
+   ]
+  },
+  {
+   "w": "ikhanda",
+   "n": "ikhanda",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "ingcenye yomzimba enobuso",
+     "b": "a child's head with eyes nose and mouth"
+    },
+    {
+     "id": "top",
+     "g": "ingcenye engaphezulu kwento",
+     "b": "the top of a hill or pole"
+    }
+   ]
+  },
+  {
+   "w": "isandla",
+   "n": "isandla",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "ingcenye yomzimba yokubamba",
+     "b": "an open hand with five fingers"
+    },
+    {
+     "id": "clock-hand",
+     "g": "ingcenye ewashini etjengisa isikhathi",
+     "b": "a clock face with a pointing hand"
+    }
+   ]
+  },
+  {
+   "w": "ilihlo",
+   "n": "ilihlo",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "indawo yokubona ebusweni",
+     "b": "a close-up of one eye"
+    },
+    {
+     "id": "needle-eye",
+     "g": "imbobo encani yenaliti",
+     "b": "a sewing needle showing its tiny hole"
+    },
+    {
+     "id": "potato-bud",
+     "g": "indawo yezambane ehlumako",
+     "b": "a potato with a small sprout"
+    }
+   ]
+  },
+  {
+   "w": "umlomo",
+   "n": "umlomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "indawo yokufaka ukudla",
+     "b": "a smiling mouth"
+    },
+    {
+     "id": "opening",
+     "g": "isikhala sokungena esitsheni",
+     "b": "the opening of a bag or bottle"
+    }
+   ]
+  },
+  {
+   "w": "indlebe",
+   "n": "indlebe",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "ingcenye yokuzwa ekhanda",
+     "b": "one ear on the side of a head"
+    },
+    {
+     "id": "handle",
+     "g": "isiphatho sembiza",
+     "b": "a pot with a side handle"
+    }
+   ]
+  },
+  {
+   "w": "ulimi",
+   "n": "ulimi",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "ingcenye emlonyeni yokunambitha",
+     "b": "a child sticking out a tongue"
+    },
+    {
+     "id": "language",
+     "g": "indlela abantu abakhuluma ngayo"
+    },
+    {
+     "id": "flame",
+     "g": "ingcenye yomlilo ephakama",
+     "b": "a flame rising from a candle"
+    }
+   ]
+  },
+  {
+   "w": "umlenze",
+   "n": "umlenze",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "ingcenye yomzimba yokuhamba",
+     "b": "a pair of legs walking"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "ukusekela phasi kwefenitjha",
+     "b": "the leg of a table"
+    },
+    {
+     "id": "trouser-leg",
+     "g": "ingcenye yebhulukwe yomlenze",
+     "b": "one leg of a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "ibhulukwe",
+   "n": "ibhulukwe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "isambatho semilenze emibili",
+     "b": "a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "isigqoko",
+   "n": "isigqoko",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "isambatho sekhanda",
+     "b": "a hat on a child's head"
+    }
+   ]
+  },
+  {
+   "w": "isikibha",
+   "n": "isikibha",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "isambatho somzimba ongenhla",
+     "b": "a short-sleeved shirt"
+    }
+   ]
+  },
+  {
+   "w": "ilanga",
+   "n": "ilanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "inkanyiso enkulu emini",
+     "b": "a bright yellow sun in the sky"
+    },
+    {
+     "id": "day",
+     "g": "isikhathi sokusa ukuya ebusuku"
+    }
+   ]
+  },
+  {
+   "w": "inyanga",
+   "n": "inyanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "okukhanya ebusuku phezulu",
+     "b": "a white moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "isikhathi samalanga amatjhumi amathathu"
+    }
+   ]
+  },
+  {
+   "w": "imvula",
+   "n": "imvula",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "amanzi avela emafwini",
+     "b": "raindrops falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "umntwana",
+   "n": "umntwana",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "umuntu osasemncani",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "umngani",
+   "n": "umngani",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "umuntu odlala nawe kuhle",
+     "b": "two children playing together"
+    }
+   ]
+  },
+  {
+   "w": "utitjhere",
+   "n": "utitjhere",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "umuntu ofundisa esikolweni",
+     "b": "a teacher standing by a board"
+    }
+   ]
+  },
+  {
+   "w": "umnyango",
+   "n": "umnyango",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "indawo yokungena endlini",
+     "b": "a front door of a house"
+    }
+   ]
+  },
+  {
+   "w": "ifasitela",
+   "n": "ifasitela",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "indawo yokukhanyisa endlini",
+     "b": "a window with sunlight coming in"
+    }
+   ]
+  },
+  {
+   "w": "itafula",
+   "n": "itafula",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "ifenitjha yokubeka izinto",
+     "b": "a table with books on top"
+    }
+   ]
+  },
+  {
+   "w": "igilasi",
+   "n": "igilasi",
+   "t": "home",
+   "s": [
+    {
+     "id": "drinking-glass",
+     "g": "isitja esicacile sokunatha",
+     "b": "a clear drinking glass with water"
+    },
+    {
+     "id": "glass-material",
+     "g": "into ecacile yamafasitela",
+     "b": "a sheet of clear window glass"
+    }
+   ]
+  },
+  {
+   "w": "orenji",
+   "n": "orenji",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "isithelo esimnandi esinamanzi",
+     "b": "an orange fruit cut open"
+    },
+    {
+     "id": "color",
+     "g": "umbala phakathi kobomvu nokuphuzi",
+     "b": "a bright orange color swatch"
+    }
+   ]
+  },
+  {
+   "w": "isinkwa",
+   "n": "isinkwa",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "ukudla okwenziwa ngofulawa",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "ubisi",
+   "n": "ubisi",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "okunathwako okumhlophe",
+     "b": "a cup of milk"
+    }
+   ]
+  },
+  {
+   "w": "iqanda",
+   "n": "iqanda",
+   "t": "food",
+   "s": [
+    {
+     "id": "egg",
+     "g": "okuphuma enkhukhwini",
+     "b": "a chicken egg"
+    }
+   ]
+  },
+  {
+   "w": "ukuvula",
+   "n": "ukuvula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "open",
+     "g": "ukususa okuvimbe ukungena"
+    },
+    {
+     "id": "turn-on",
+     "g": "ukwenza umutjhini uthome"
+    }
+   ]
+  },
+  {
+   "w": "ukuvala",
+   "n": "ukuvala",
+   "t": "actions",
+   "s": [
+    {
+     "id": "close",
+     "g": "ukubeka isivalo endaweni"
+    },
+    {
+     "id": "turn-off",
+     "g": "ukwenza umutjhini uyekele"
+    }
+   ]
+  },
+  {
+   "w": "ukufunda",
+   "n": "ukufunda",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "ukubona amagama emtlolweni"
+    },
+    {
+     "id": "learn",
+     "g": "ukuthola ilwazi elitjha"
+    }
+   ]
+  },
+  {
+   "w": "ukukhwela",
+   "n": "ukukhwela",
+   "t": "actions",
+   "s": [
+    {
+     "id": "climb",
+     "g": "ukunyuka entweni ende"
+    },
+    {
+     "id": "ride",
+     "g": "ukungena phezu kwento ehambako"
+    }
+   ]
+  },
+  {
+   "w": "ukuhamba",
+   "n": "ukuhamba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "go",
+     "g": "ukusuka uye kwenye indawo"
+    },
+    {
+     "id": "work-function",
+     "g": "ukusebenza njengokufaneleko"
+    }
+   ]
+  },
+  {
+   "w": "ukubamba",
+   "n": "ukubamba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "hold",
+     "g": "ukuphatha ungayekeli"
+    },
+    {
+     "id": "catch",
+     "g": "ukuthola into esiwa ngesandla"
+    },
+    {
+     "id": "understand",
+     "g": "ukuzwa kuhle umqondo"
+    }
+   ]
+  },
+  {
+   "w": "ukucima",
+   "n": "ukucima",
+   "t": "actions",
+   "s": [
+    {
+     "id": "switch-off",
+     "g": "ukuphelisa ukukhanya kwesibane"
+    },
+    {
+     "id": "erase",
+     "g": "ukususa okulotjiwe ephepheni"
+    },
+    {
+     "id": "extinguish",
+     "g": "ukwenza umlilo uphele"
+    }
+   ]
+  },
+  {
+   "w": "imoto",
+   "n": "imoto",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "indlela yokuthutha yamasondo amane",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "ibhasi",
+   "n": "ibhasi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "imoto enkulu yabantu abanengi",
+     "b": "a yellow bus with children"
+    }
+   ]
+  },
+  {
+   "w": "ibhayisikili",
+   "n": "ibhayisikili",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "indlela yokuhamba yamasondo amabili",
+     "b": "a bicycle with two wheels"
+    }
+   ]
+  },
+  {
+   "w": "irabha",
+   "n": "irabha",
+   "t": "school",
+   "s": [
+    {
+     "id": "rubber-material",
+     "g": "into ethambile enwebekako",
+     "b": "a stretchy rubber band"
+    },
+    {
+     "id": "eraser",
+     "g": "into yokusula ipensela",
+     "b": "a pink eraser beside a pencil"
+    }
+   ]
+  },
+  {
+   "w": "ikhibhodi",
+   "n": "ikhibhodi",
+   "t": "school",
+   "s": [
+    {
+     "id": "computer-keyboard",
+     "g": "amaqhosha wokutlola kukhompyutha",
+     "b": "a computer keyboard"
+    },
+    {
+     "id": "music-keyboard",
+     "g": "umtjhina womculo onamaqhosha",
+     "b": "a piano keyboard"
+    },
+    {
+     "id": "phone-keypad",
+     "g": "amaqhosha wokubhala efonini",
+     "b": "a phone keypad"
+    }
+   ]
+  },
+  {
+   "w": "iklasi",
+   "n": "iklasi",
+   "t": "school",
+   "s": [
+    {
+     "id": "school-class",
+     "g": "iqhema labafundi ndawonye"
+    },
+    {
+     "id": "classroom",
+     "g": "igumbi lokufundela",
+     "b": "a classroom with desks"
+    },
+    {
+     "id": "category",
+     "g": "iqembu lezinto ezifanako"
+    }
+   ]
+  },
+  {
+   "w": "ipensela",
+   "n": "ipensela",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "into yokutlola engasulwa",
+     "b": "a sharpened pencil"
+    }
+   ]
+  },
+  {
+   "w": "ukuthaba",
+   "n": "ukuthaba",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "ukuzizwa ujabule ngaphakathi"
+    }
+   ]
+  },
+  {
+   "w": "ukusaba",
+   "n": "ukusaba",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "ukuzizwa ufuna ukufihla"
+    }
+   ]
+  },
+  {
+   "w": "ukuthukuthela",
+   "n": "ukuthukuthela",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "ukuzizwa unolaka olukhulu"
+    }
+   ]
+  },
+  {
+   "w": "khulu",
+   "n": "khulu",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "okuthatha indawo enengi"
+    }
+   ]
+  },
+  {
+   "w": "fitjhani",
+   "n": "fitjhani",
+   "t": "size",
+   "s": [
+    {
+     "id": "short",
+     "g": "okunganabi kude phezulu"
+    }
+   ]
+  },
+  {
+   "w": "ipaki",
+   "n": "ipaki",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "indawo yokudlala lokuphumula",
+     "b": "children playing in a park"
+    }
+   ]
+  },
+  {
+   "w": "isitolo",
+   "n": "isitolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "indawo yokuthenga izinto",
+     "b": "a small shop with goods"
+    }
+   ]
+  },
+  {
+   "w": "umfula",
+   "n": "umfula",
+   "t": "places",
+   "s": [
+    {
+     "id": "river",
+     "g": "amanzi ageleza emhlabathini",
+     "b": "a river flowing between banks"
+    }
+   ]
+  },
+  {
+   "w": "ibhola",
+   "n": "ibhola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "into eyindilinga yokudlala",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "soccer-game",
+     "g": "umdlalo wokukora ngamanyawo",
+     "b": "children playing soccer"
+    }
+   ]
+  },
+  {
+   "w": "unodoli",
+   "n": "unodoli",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "ithoyi elifana nomntwana",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "umdlalo",
+   "n": "umdlalo",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "into yokuzithabisa ngemithetho",
+     "b": "children playing a simple game"
+    }
+   ]
+  }
+ ]
+}

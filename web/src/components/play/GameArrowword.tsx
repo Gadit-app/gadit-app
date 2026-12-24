@@ -10,6 +10,9 @@
  * meaning stand in. Tapping a clue cell (or any letter of the word) selects
  * the word and shows the full clue and picture in the panel. Typing, the
  * on-screen keyboard, the gentle checking and the hint are the crossword's.
+ * Any language written in letters (2026-12-24): the starter words of a
+ * language beyond he/en bring their definition, whose first words stand in
+ * the cell, so they cost no clue writing; the child's own words get theirs.
  */
 
 import { inventedBy } from "@/lib/game-inventors";
@@ -24,29 +27,46 @@ import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { QText } from "./QText";
-import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, levelCopy, useCluePics, usePuzzleLevel, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
+import { LEVEL_CSS, LevelChip, LevelChooser, clueCandidates, clueItems, clueSettings, gridLangFor, keyRows, levelCopy, puzzleMax, useCluePics, usePuzzleLevel, useStarterBank, type ClueItem, type PuzzleLevel } from "./puzzle-levels";
+import { RTL_GRID } from "@/lib/puzzles/word-search";
+import { hasPuzzleText, pzFill, pzText } from "./puzzles-i18n";
 import { WaitText } from "@/components/WaitText";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 import { ARROW_THEMES, THEME_GROUPS, arrowTheme, pickThemeEntries, themeSettings, type ArrowTheme, type ThemeEntry, type ThemeGroup, themeEntries, givesAway, loadThemeSets, themeSetsReady } from "@/lib/play-content/arrowword-themes";
 import { ARROW_SAYINGS_OPEN, ARROW_THEMES_OPEN, PREVIEW_LOCAL } from "@/lib/preview-games";
 import { placeSaying, sayingGroups, sayingLetters, type Saying } from "@/lib/play-content/sayings";
 
-type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string };
+type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string; bank: string; erase: string };
 const COPY: Record<string, Copy> = {
-  he: { title: "תשחצים", desc: "ההגדרות בתוך הלוח, עם חץ לכיוון המילה. כמו בעיתון, עם המילים שלכם", hint: "רמז", done: "פתרתם את התשחץ", solved: (n, of) => `${n} מתוך ${of}`, picClue: "מה רואים בתמונה?", tap: "לוחצים על הגדרה או על משבצת" },
-  en: { title: "Arrowwords", desc: "The clues sit inside the grid, with an arrow to the word. Like a newspaper, with your words", hint: "Hint", done: "You solved the arrowword", solved: (n, of) => `${n} of ${of}`, picClue: "What is in the picture?", tap: "Tap a clue or a square" },
-  ar: { title: "الكلمات المسهّمة", desc: "التعريفات داخل الشبكة، مع سهم نحو الكلمة. كما في الجريدة، بكلماتك", hint: "تلميح", done: "حللت اللغز", solved: (n, of) => `${n} من ${of}`, picClue: "ماذا ترى في الصورة؟", tap: "اضغط على تعريف أو مربع" },
-  ru: { title: "Сканворд", desc: "Подсказки внутри сетки, со стрелкой к слову. Как в газете, с твоими словами", hint: "Подсказка", done: "Ты решил сканворд", solved: (n, of) => `${n} из ${of}`, picClue: "Что на картинке?", tap: "Нажми на подсказку или клетку" },
+  he: { title: "תשחצים", desc: "ההגדרות בתוך הלוח, עם חץ לכיוון המילה. כמו בעיתון, עם המילים שלכם", hint: "רמז", done: "פתרתם את התשחץ", solved: (n, of) => `${n} מתוך ${of}`, picClue: "מה רואים בתמונה?", tap: "לוחצים על הגדרה או על משבצת", bank: "מאגר מילים", erase: "מחיקת אות" },
+  en: { title: "Arrowwords", desc: "The clues sit inside the grid, with an arrow to the word. Like a newspaper, with your words", hint: "Hint", done: "You solved the arrowword", solved: (n, of) => `${n} of ${of}`, picClue: "What is in the picture?", tap: "Tap a clue or a square", bank: "Word bank", erase: "Erase a letter" },
+  ar: { title: "الكلمات المسهّمة", desc: "التعريفات داخل الشبكة، مع سهم نحو الكلمة. كما في الجريدة، بكلماتك", hint: "تلميح", done: "حللت اللغز", solved: (n, of) => `${n} من ${of}`, picClue: "ماذا ترى في الصورة؟", tap: "اضغط على تعريف أو مربع", bank: pzText("ar", "bank"), erase: pzText("ar", "erase") },
+  ru: { title: "Сканворд", desc: "Подсказки внутри сетки, со стрелкой к слову. Как в газете, с твоими словами", hint: "Подсказка", done: "Ты решил сканворд", solved: (n, of) => `${n} из ${of}`, picClue: "Что на картинке?", tap: "Нажми на подсказку или клетку", bank: pzText("ru", "bank"), erase: pzText("ru", "erase") },
 };
-export const arrowwordCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other UI languages, from puzzles-i18n. */
+const MORE = new Map<string, Copy>();
+export const arrowwordCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  if (!hasPuzzleText(lang, "awTitle")) return COPY.en;
+  let c = MORE.get(lang);
+  if (!c) {
+    const x = (k: Parameters<typeof pzText>[1]) => pzText(lang, k);
+    c = { title: x("awTitle"), desc: x("awDesc"), hint: x("hint"), done: x("awDone"), solved: (n, of) => pzFill(x("solved"), n, of), picClue: x("picClue"), tap: x("tap"), bank: x("bank"), erase: x("erase") };
+    MORE.set(lang, c);
+  }
+  return c;
+};
 
 const FINAL: Record<string, string> = { "ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ" };
 const base = (ch: string) => FINAL[ch] ?? ch.toUpperCase();
-const HE_KEYS = ["קראטופ", "שדגכעיחל", "זסבהנמצת"];
-const EN_KEYS = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"];
 
-/** What fits in a clue cell: the arrowword clue, else the first words of the meaning. */
-const cellClue = (short: string | undefined, clue: string) => short || clue.split(" ").slice(0, 3).join(" ");
+/** What fits in a clue cell: the arrowword clue, else the first words of the meaning (a script with no spaces, Thai: its first letters). */
+const cellClue = (short: string | undefined, clue: string) => {
+  if (short) return short;
+  const cut = clue.split(" ").slice(0, 3).join(" ");
+  const chars = Array.from(cut);
+  return !cut.includes(" ") && chars.length > 14 ? `${chars.slice(0, 12).join("")}…` : cut;
+};
 
 const cellKey = (r: number, c: number) => `${r},${c}`;
 const cellsOf = (e: Entry) => e.letters.map((_, k) => (e.dir === "across" ? cellKey(e.row, e.col + k) : cellKey(e.row + k, e.col)));
@@ -75,7 +95,6 @@ const TCOPY = {
   saying: "הפתגם הנסתר",
   sayingLine: "האותיות במשבצות הממוספרות יוצרות פתגם",
   meaning: "פירוש",
-  bank: "מאגר מילים",
   // A topic puzzle's levels (QA 2026-12-14: the usual lines spoke of pictures and of the player's own words).
   levelLines: { easy: "לוח קטן, מילים קצרות ומאגר מילים מתחת ללוח", medium: "לוח בינוני ומילים ארוכות יותר", hard: "לוח גדול ומילים קשות יותר" } as Record<PuzzleLevel, string>,
 };
@@ -208,18 +227,23 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   }, [level, kids, theme]);
   const [seed, setSeed] = useState(0);
   const [startPool] = useState(pool);
+  // The starter words of the UI language (its bank) load first.
+  const bankReady = useStarterBank(lang);
   // A topic puzzle: its own checked words and clues, more than fit; the layout keeps as many as cross.
   const themedPick = useMemo(() => (theme ? themeLayout(theme.k, level, set) : null), [theme, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const themed = themedPick?.entries ?? null;
-  const cands = useMemo(() => (themed ? themed.map((e): ClueItem => ({ word: e.w, lang: "he", clue: e.f })) : clueCandidates(startPool, lang, level, set)), [themed, startPool, lang, level, set, seed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const { pics, ready } = useCluePics(user, cands);
+  const cands = useMemo(() => (themed ? themed.map((e): ClueItem => ({ word: e.w, lang: "he", clue: e.f })) : bankReady ? clueCandidates(startPool, lang, level, set, kids) : []), [themed, bankReady, startPool, lang, level, set, kids, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { pics, ready: picsReady } = useCluePics(user, cands);
+  const ready = (bankReady || !!themed) && picsReady;
   const puzzle = useMemo(() => {
-    if (!ready) return { aw: EMPTY, rtl: lang === "he", byWord: new Map<string, ClueItem>() };
+    const none = gridLangFor(lang);
+    if (!ready) return { aw: EMPTY, rtl: RTL_GRID.has(none), wl: none, byWord: new Map<string, ClueItem>() };
     const items = themed ? cands : clueItems(cands, pics, level, set.n);
-    const rtl = (items[0]?.lang ?? (lang === "he" ? "he" : "en")) === "he";
-    const aw = themedPick ? themedPick.aw : makeArrowword(items.map((x) => x.word), { rtl, maxSide: set.maxSide });
+    const wl = items[0]?.lang ?? none;
+    const rtl = RTL_GRID.has(wl);
+    const aw = themedPick ? themedPick.aw : makeArrowword(items.map((x) => x.word), { rtl, maxSide: set.maxSide, lang: wl, max: puzzleMax(set.n) });
     const byWord = new Map(items.map((x) => [x.word, x]));
-    return { aw, rtl, byWord };
+    return { aw, rtl, wl, byWord };
   }, [ready, cands, pics, level, set, lang, themed, themedPick]);
   const [stage, setStage] = useState<Map<string, number>>(new Map()); // word → hints asked for it
   const [hintsUsed, setHintsUsed] = useState(0);
@@ -232,13 +256,17 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   const [fetched, setShort] = useState<Record<string, string>>({});
   // A topic's short clues come with it; the player's own words get theirs from the server.
   const short = useMemo(() => (themed ? Object.fromEntries(themed.map((e) => [e.w, e.c])) : fetched), [themed, fetched]);
-  const wordLang = rtl ? "he" : "en";
+  const wordLang = puzzle.wl;
+  // The keyboard of the words' language: for most languages, built from the board's own letters.
+  const keys = useMemo(() => keyRows(wordLang, aw.entries.flatMap((e) => e.letters)), [wordLang, aw]);
 
   // the short in-grid clues, cached on the server
   useEffect(() => {
     if (!user || !ready || themed) return;
     let alive = true;
-    const words = aw.entries.map((e) => e.word);
+    // Beyond Hebrew and English, a bank (starter) word's definition is its clue already: only the
+    // child's own words are sent, so playing on the starter words never asks for a clue to be written.
+    const words = aw.entries.map((e) => e.word).filter((w) => wordLang === "he" || wordLang === "en" || !puzzle.byWord.get(w)?.bank);
     if (!words.length) return;
     void (async () => {
       try {
@@ -247,9 +275,11 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
       } catch { /* the meaning's first words stand in */ }
     })();
     return () => { alive = false; };
-  }, [user, ready, aw, wordLang, themed]);
+  }, [user, ready, aw, wordLang, themed, puzzle]);
 
-  useEffect(() => { const e = aw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }, [aw]);
+  // A new grid starts on its first entry, the cursor on its first cell (set while rendering, not in an effect).
+  const [selFor, setSelFor] = useState<Arrowword | null>(null);
+  if (selFor !== aw) { setSelFor(aw); const e = aw.entries[0]; if (e) { setSel(0); setCursor(cellsOf(e)[0]); } }
 
   const entry = aw.entries[sel];
   const entryCells = entry ? cellsOf(entry) : [];
@@ -259,12 +289,12 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   // in numbered squares of the grid, and the row under the panel fills as those squares are solved.
   // On a medium or hard Hebrew board the squares spell a saying instead, when the board's letters allow it (2026-12-14).
   const hidden = useMemo((): Hidden | null => {
-    if (sayingsOn && rtl && level !== "easy") {
+    if (sayingsOn && wordLang === "he" && level !== "easy") {
       const s = hideSaying(aw, level);
       if (s) return s;
     }
     return theme && themed ? hideWord([...themed, ...themeEntries(theme.k, level)], aw, themed) : null;
-  }, [sayingsOn, rtl, theme, level, themed, aw]);
+  }, [sayingsOn, wordLang, theme, level, themed, aw]);
   const sayingDone = !!hidden?.saying && hidden.cells.every((k) => lockedCells.has(k));
   const hidNo = useMemo(() => new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1])), [hidden]);
   // The youngest get the answers as a word bank under the panel, crossed out as they are solved (as beginners' puzzle books print).
@@ -361,7 +391,6 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   const asked = stage.get(entry.word) ?? 0;
   const pic = picUrl && (level !== "hard" || !item?.clue || asked >= 2) ? picUrl : undefined;
   const sentence = asked >= 2 && !(level === "hard" && item?.clue && picUrl) ? item?.example : undefined;
-  const keys = rtl ? HE_KEYS : EN_KEYS;
   // The panel has room for the full clue; the short one is for the cell (and stands in when there is no full one).
   const panelClue = item?.clue || short[entry.word] || "";
   // On paper the youngest get the picture in the clue cell, as the game shows it first; everyone else the words.
@@ -408,7 +437,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
         )}
         {wordBank.length > 0 && (
           <div className="aw-bank" dir={rtl ? "rtl" : "ltr"} lang={wordLang}>
-            <span className="aw-bank-label" dir={dirForLang(lang)}>{TCOPY.bank}</span>
+            <span className="aw-bank-label" dir={dirForLang(lang)}>{c.bank}</span>
             {wordBank.map((w) => <span key={w} className={`aw-bank-word${solved.has(w) ? " is-done" : ""}`}>{nq(w)}</span>)}
           </div>
         )}
@@ -444,8 +473,8 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
         <div className="aw-keys" dir={rtl ? "rtl" : "ltr"} lang={wordLang}>
           {keys.map((row, i) => (
             <div key={i} className="aw-keyrow">
-              {[...row].map((ch) => <button key={ch} type="button" className="aw-key" onClick={() => type(ch)}>{ch}</button>)}
-              {i === keys.length - 1 && <button type="button" className="aw-key is-wide" onClick={backspace} aria-label="backspace">⌫</button>}
+              {row.map((ch) => <button key={ch} type="button" className="aw-key" onClick={() => type(ch)}>{ch}</button>)}
+              {i === keys.length - 1 && <button type="button" className="aw-key is-wide" onClick={backspace} aria-label={c.erase}>⌫</button>}
             </div>
           ))}
           <div className="aw-keyrow"><button type="button" className="aw-key is-hint" onClick={hint}>💡 {c.hint}</button></div>
@@ -458,7 +487,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
               game={theme ? `arrowword&set=${theme.k}` : "arrowword"}
               lang={lang}
               dir={dirForLang(lang)}
-              puzzle={<AwPrint aw={aw} rtl={rtl} fill={false} clueOf={printClue} hidden={hidden} bank={wordBank} />}
+              puzzle={<AwPrint aw={aw} rtl={rtl} fill={false} clueOf={printClue} hidden={hidden} bank={wordBank} bankLabel={c.bank} />}
               answers={<AwPrint aw={aw} rtl={rtl} fill clueOf={printClue} hidden={hidden} />}
             />
           </>
@@ -562,7 +591,7 @@ type PrintClue = { cell: string; full: string; pic?: string };
  * no cell in the grid gets a number in its first square and its clue under
  * the grid, as in the game's panel.
  */
-function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue; hidden?: Hidden | null; bank?: string[] }) {
+function AwPrint({ aw, rtl, fill, clueOf, hidden, bank, bankLabel }: { aw: Arrowword; rtl: boolean; fill: boolean; clueOf: (i: number) => PrintClue; hidden?: Hidden | null; bank?: string[]; bankLabel?: string }) {
   const hidNo = new Map((hidden?.cells ?? []).map((k, i) => [k, i + 1]));
   // as wide as the page allows: about 180mm across, never above 17mm a square
   const side = Math.min(17, Math.floor((178 / Math.max(aw.cols, 1)) * 10) / 10);
@@ -612,7 +641,7 @@ function AwPrint({ aw, rtl, fill, clueOf, hidden, bank }: { aw: Arrowword; rtl: 
           {fill && hidden.saying && <span className="gp-saying-meaning">{TCOPY.meaning}: {hidden.saying.m}</span>}
         </div>
       )}
-      {!fill && bank && bank.length > 0 && <p className="gp-bank"><b>{TCOPY.bank}:</b> {bank.join("  ·  ")}</p>}
+      {!fill && bank && bank.length > 0 && <p className="gp-bank"><b>{bankLabel}:</b> {bank.join("  ·  ")}</p>}
       {!fill && loose.length > 0 && (
         <ol className="gp-defs">
           {loose.map((i) => {

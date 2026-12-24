@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Kadi zangu",
+  "count": {
+   "one": "Neno {n} kati ya {of} kwenye mkusanyiko wako",
+   "other": "Maneno {n} kati ya {of} kwenye mkusanyiko wako"
+  },
+  "signIn": "Ingia ili kuona kadi zako",
+  "loading": "Tunafungua kadi zako",
+  "failed": "Kadi zako hazikufunguka",
+  "retry": "Jaribu tena",
+  "todayTitle": "Kadi za leo",
+  "todayCount": {
+   "one": "Kadi {n} inakusubiri",
+   "other": "Kadi {n} zinakusubiri"
+  },
+  "start": "Anza",
+  "doneToday": "Imekwisha kwa leo. Kadi zinazofuata zitasubiri hadi kesho",
+  "fewWords": "Kadi zitafunguka ukishapata maneno matatu",
+  "noWords": "Kila neno unalotafuta kwenye Gadit linakuwa kadi hapa",
+  "whichMeaning": "Neno hili lina maana gani?",
+  "whichWord": "Ni neno gani linafaa kwa maana hii?",
+  "whichOdd": "Ni neno gani halifanani na mengine?",
+  "whichSense": "Sentensi hii ina maana?",
+  "senseYes": "Ina maana",
+  "senseNo": "Haina maana",
+  "whichBuild": "Tengeneza neno linalofaa kwa maana hii",
+  "hear": "Sikiliza",
+  "lesson": "Hili ndilo sahihi",
+  "next": "Kadi inayofuata",
+  "finish": "Rudi kwenye kadi zangu",
+  "of": "{n} kati ya {of}",
+  "star": "Nyota ya {n} kati ya {of}",
+  "known": "Neno hili limo kwenye mkusanyiko wako",
+  "kept": "Ulikumbuka",
+  "again": "Kadi itarudi kesho. Hakuna kilichopotea",
+  "practice": "Fanya mazoezi",
+  "frameUp": "Fremu mpya: {f}",
+  "frames": {
+   "plain": "Kawaida",
+   "silver": "Fedha",
+   "gold": "Dhahabu",
+   "rainbow": "Upinde wa mvua",
+   "diamond": "Almasi"
+  },
+  "sections": {
+   "index": "Kwenye mkusanyiko",
+   "started": "Njiani kwenda kwenye mkusanyiko",
+   "fresh": "Kadi zilizofungwa"
+  },
+  "opensTomorrow": "Inafunguka kesho",
+  "ready": "Tayari kufunguliwa",
+  "found": "Ilipatikana {d}",
+  "back": "Rudi",
+  "worth": "Ina thamani ya Wordies {n}",
+  "top": "Fremu ya juu kabisa: Almasi",
+  "demo": "Kadi za mfano, jinsi zinavyoonekana baada ya miezi michache",
+  "run": "Kimbia hadi ngomeni",
+  "plain": "Maswali yale yale, bila 3D",
+  "plainMain": "Anza kadi",
+  "fortSmall": "Au kimbia hadi ngomeni kwa 3D",
+  "backGames": "Rudi kwenye michezo",
+  "waitIn": {
+   "one": "Kadi {n} inakusubiri ndani ya ngome",
+   "other": "Kadi {n} zinakusubiri ndani ya ngome"
+  },
+  "shop": "Duka",
+  "map": "Ramani yangu",
+  "fortN": "Ngome {n}",
+  "close": "Funga"
+ },
+ "run": {
+  "title": "Njia ya kwenda ngomeni",
+  "demo": "Huu ni mchezo wa mfano. Wakimbiaji wengine ni wa mfano tu, si watoto halisi",
+  "holds": {
+   "one": "{name} ameweka neno {n} ndani ya ngome",
+   "other": "{name} ameweka maneno {n} ndani ya ngome"
+  },
+  "goFree": "Kimbia hadi ngomeni na uyaweke huru",
+  "how": "Mwendeshe mkimbiaji kushoto na kulia, ruka juu ya vizuizi na kusanya vimeta",
+  "go": "Kimbia",
+  "sparks": "Vimeta",
+  "place": "Nafasi ya {p} kati ya {of}",
+  "left": "Kushoto",
+  "right": "Kulia",
+  "jump": "Ruka",
+  "exit": "Toka",
+  "hintTouch": "Telezesha kushoto na kulia ili kusogea, na juu ili kuruka",
+  "hintMouse": "Sogeza kipanya kushoto na kulia, na bofya ili kuruka",
+  "arrived": "Umefika kwenye ngome ya {name}",
+  "second": "Jaribio moja zaidi kwa neno ambalo bado limo kwenye kizimba chake",
+  "newToday": "Maneno mapya yanayosubiri leo ndani ya ngome",
+  "freed": "Neno liko huru",
+  "held": "{name} bado ameweka neno hili. Litakusubiri kesho, na hakuna kilichopotea",
+  "nextWord": "Neno linalofuata",
+  "openGate": "Fungua ngome",
+  "opened": "Ngome imefunguka",
+  "freedCount": {
+   "one": "Umeweka huru neno {n} kati ya {of}",
+   "other": "Umeweka huru maneno {n} kati ya {of}"
+  },
+  "nextFort": "Kwenye ngome inayofuata",
+  "backIndex": "Rudi kwenye kadi zangu",
+  "stillHolds": {
+   "one": "{name} bado ameweka neno {n}",
+   "other": "{name} bado ameweka maneno {n}"
+  },
+  "waitTomorrow": "Yatakusubiri kesho ndani ya ngome hii, na hakuna kilichopotea",
+  "alsoNow": "Pia wanakimbia sasa kwenda kwenye ngome zao: {names}",
+  "earlierToday": "Leo mapema hawa walikimbia hapa: {names}",
+  "worldToday": {
+   "one": "Leo watoto wameweka huru neno {n} kwa pamoja",
+   "other": "Leo watoto wameweka huru maneno {n} kwa pamoja"
+  },
+  "tomorrow": "Kiumbe kipya kinakusubiri kwenye ngome inayofuata",
+  "pickRoad": "Utachukua njia gani?",
+  "picked": "Umechagua: {name}",
+  "roads": [
+   "Njia ya msituni",
+   "Njia ya jangwani",
+   "Njia ya barafuni"
+  ],
+  "ownWord": "Ulitafuta neno hili mwenyewe",
+  "listWord": "Neno kutoka kwenye orodha yako",
+  "coinsN": "Wordies {n}",
+  "map": "🗺️ Ramani yangu",
+  "noneToday": "Maneno ya leo tayari yako huru. Ngome inayofuata itafunguka kesho",
+  "fewWords": "Ngome ya kwanza itafunguka ukishapata maneno matatu",
+  "signIn": "Ingia ili ukimbie hadi ngomeni",
+  "loading": "Tunaandaa njia",
+  "failed": "Njia haikufunguka",
+  "monsters": [
+   "Mlafi",
+   "Mkoromaji",
+   "Mrukaji"
+  ],
+  "sample": "Mkimbiaji wa mfano"
+ },
+ "map": {
+  "trees": {
+   "one": "Neno {n} kwenye mkusanyiko wako limepanda mti {n} duniani kwako",
+   "other": "Maneno {n} kwenye mkusanyiko wako yamepanda miti {n} duniani kwako"
+  },
+  "none": "Kila neno unalojua litapanda mti duniani kwako",
+  "here": "Uko hapa",
+  "opened": "Imefunguliwa",
+  "locked": "Imefungwa",
+  "friend": "{name} ni rafiki yako sasa",
+  "waits": "{name} anakusubiri",
+  "later": "Mbele zaidi kwenye njia",
+  "treesHere": {
+   "one": "Mti {n} umepandwa hapa",
+   "other": "Miti {n} imepandwa hapa"
+  },
+  "signIn": "Ingia ili kuona ramani yako",
+  "loading": "Tunafungua ramani",
+  "failed": "Ramani haikufunguka"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Shati",
+   "hat": "Kofia",
+   "back": "Mgongoni",
+   "pet": "Mwenzi"
+  },
+  "free": "Bure",
+  "mine": "Yangu",
+  "wearing": "Umevaa sasa",
+  "buy": "Nunua kwa Wordies {n}",
+  "short": {
+   "one": "Wordies {n} zaidi zinahitajika",
+   "other": "Wordies {n} zaidi zinahitajika"
+  },
+  "how": "Unapata Wordies kwa kila neno unalojua. Ukishanunua, ni yako milele",
+  "signIn": "Ingia ili uingie dukani",
+  "loading": "Tunafungua duka",
+  "failed": "Duka halikufunguka",
+  "bought": "Umenunua! Sasa ni yako milele",
+  "price": "Wordies {n}",
+  "earn": {
+   "one": "Ukifika neno {n}",
+   "other": "Ukifika maneno {n}"
+  },
+  "earnMore": {
+   "one": "Ukiongeza neno {n} kwenye mkusanyiko wako, hiki kitakuwa chako. Hiki hakiuzwi",
+   "other": "Ukiongeza maneno {n} kwenye mkusanyiko wako, hiki kitakuwa chako. Hiki hakiuzwi"
+  }
+ },
+ "items": {
+  "shirt-teal": "Samawati ya kijani",
+  "shirt-red": "Nyekundu",
+  "shirt-blue": "Bluu",
+  "shirt-green": "Kijani",
+  "shirt-purple": "Zambarau",
+  "shirt-pink": "Pinki",
+  "shirt-orange": "Machungwa",
+  "shirt-black": "Nyeusi",
+  "shirt-white": "Nyeupe",
+  "shirt-gold": "Dhahabu",
+  "shirt-silver": "Fedha",
+  "shirt-ice": "Almasi",
+  "hat-cap": "Kofia ya kawaida",
+  "hat-party": "Kofia ya sherehe",
+  "hat-ears": "Masikio ya sungura",
+  "hat-wizard": "Kofia ya mchawi",
+  "hat-helmet": "Kofia ya shujaa",
+  "hat-flower": "Taji la maua",
+  "hat-chef": "Kofia ya mpishi",
+  "hat-pirate": "Kofia ya maharamia",
+  "hat-top": "Kofia ndefu",
+  "hat-crown": "Taji",
+  "hat-astro": "Kofia ya anga",
+  "hat-star": "Kofia ya nyota",
+  "hat-diamond": "Taji la almasi",
+  "back-pack": "Begibegi",
+  "back-cape": "Joho",
+  "back-shield": "Ngao",
+  "back-wings": "Mabawa",
+  "back-balloon": "Puto",
+  "back-guitar": "Gitaa",
+  "back-sword": "Upanga wa mti",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Mabawa ya kipepeo",
+  "back-phoenix": "Mabawa ya moto",
+  "back-starcape": "Joho la nyota",
+  "pet-none": "Hakuna mwenzi",
+  "pet-chick": "Kifaranga",
+  "pet-dog": "Mbwa mdogo",
+  "pet-cat": "Paka mdogo",
+  "pet-robot": "Roboti",
+  "pet-bunny": "Sungura",
+  "pet-fox": "Mbweha mdogo",
+  "pet-dragon": "Joka mdogo",
+  "pet-unicorn": "Unicorn",
+  "pet-golddragon": "Joka la dhahabu",
+  "pet-owl": "Bundi mwenye busara"
+ }
+}

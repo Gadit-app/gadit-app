@@ -1,0 +1,906 @@
+{
+ "lang": "es",
+ "no": [
+  [
+   "banco",
+   "silla"
+  ],
+  [
+   "banco",
+   "sofá"
+  ],
+  [
+   "muñeca",
+   "juguete"
+  ],
+  [
+   "juguete",
+   "muñeca:doll"
+  ],
+  [
+   "estrella",
+   "cometa:comet"
+  ],
+  [
+   "cometa",
+   "estrella:sky"
+  ],
+  [
+   "carta",
+   "nota:message"
+  ],
+  [
+   "nota",
+   "carta:letter"
+  ],
+  [
+   "carta",
+   "hoja:paper-sheet"
+  ],
+  [
+   "nota",
+   "hoja:paper-sheet"
+  ],
+  [
+   "sierra",
+   "pico:pickaxe"
+  ],
+  [
+   "pico",
+   "sierra:saw"
+  ],
+  [
+   "vela",
+   "llama:flame"
+  ],
+  [
+   "llama",
+   "vela:candle"
+  ],
+  [
+   "planta",
+   "hoja:leaf"
+  ],
+  [
+   "cara",
+   "nariz"
+  ],
+  [
+   "gato",
+   "cola:tail"
+  ],
+  [
+   "ratón",
+   "cola:tail"
+  ]
+ ],
+ "words": [
+  {
+   "w": "banco",
+   "n": "banco",
+   "t": "home",
+   "s": [
+    {
+     "id": "seat",
+     "g": "asiento largo sin respaldo",
+     "b": "a simple wooden bench"
+    },
+    {
+     "id": "money-place",
+     "g": "lugar donde guardan dinero",
+     "b": "a bank building with a sign"
+    }
+   ]
+  },
+  {
+   "w": "planta",
+   "n": "planta",
+   "t": "nature",
+   "s": [
+    {
+     "id": "living-thing",
+     "g": "ser verde que crece",
+     "b": "a green plant in a pot"
+    },
+    {
+     "id": "floor",
+     "g": "cada nivel de un edificio",
+     "b": "a building with several floors"
+    },
+    {
+     "id": "sole",
+     "g": "parte de abajo del pie",
+     "b": "the sole of a child's foot"
+    }
+   ]
+  },
+  {
+   "w": "muñeca",
+   "n": "muñeca",
+   "t": "body",
+   "s": [
+    {
+     "id": "doll",
+     "g": "juguete con forma de persona",
+     "b": "a smiling doll with clothes"
+    },
+    {
+     "id": "wrist",
+     "g": "parte entre mano y brazo",
+     "b": "a child's wrist"
+    }
+   ]
+  },
+  {
+   "w": "gato",
+   "n": "gato",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "felino doméstico que maúlla",
+     "b": "a pet cat sitting"
+    },
+    {
+     "id": "jack",
+     "g": "aparato que levanta coches",
+     "b": "a car jack lifting one side of a car"
+    }
+   ]
+  },
+  {
+   "w": "copa",
+   "n": "copa",
+   "t": "food",
+   "s": [
+    {
+     "id": "glass",
+     "g": "vaso con pie",
+     "b": "a drinking glass with a stem"
+    },
+    {
+     "id": "trophy",
+     "g": "premio con asas",
+     "b": "a shiny trophy cup"
+    },
+    {
+     "id": "treetop",
+     "g": "parte más alta del árbol",
+     "b": "the leafy top of a tree"
+    }
+   ]
+  },
+  {
+   "w": "hoja",
+   "n": "hoja",
+   "t": "school",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "parte verde de una planta",
+     "b": "a single green leaf"
+    },
+    {
+     "id": "paper-sheet",
+     "g": "trozo plano de papel",
+     "b": "a blank sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "vela",
+   "n": "vela",
+   "t": "home",
+   "s": [
+    {
+     "id": "candle",
+     "g": "barra de cera con mecha",
+     "b": "a lit candle"
+    },
+    {
+     "id": "sail",
+     "g": "tela que mueve un barco",
+     "b": "a boat sail in the wind"
+    }
+   ]
+  },
+  {
+   "w": "ratón",
+   "n": "ratón",
+   "t": "school",
+   "s": [
+    {
+     "id": "animal",
+     "g": "animal pequeño de hocico fino",
+     "b": "a small gray mouse"
+    },
+    {
+     "id": "mouse",
+     "g": "aparato para mover el cursor",
+     "b": "a computer mouse next to a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "naranja",
+   "n": "naranja",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "fruta redonda y jugosa",
+     "b": "a peeled orange fruit"
+    },
+    {
+     "id": "color",
+     "g": "color entre rojo y amarillo",
+     "b": "an orange color swatch"
+    }
+   ]
+  },
+  {
+   "w": "estrella",
+   "n": "estrella",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "astro que brilla de noche",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "persona muy famosa",
+     "b": "a famous singer on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "figura de varias puntas",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "pluma",
+   "n": "pluma",
+   "t": "school",
+   "s": [
+    {
+     "id": "feather",
+     "g": "pieza suave de las aves",
+     "b": "a white feather"
+    },
+    {
+     "id": "pen",
+     "g": "objeto para escribir con tinta",
+     "b": "a blue ink pen"
+    }
+   ]
+  },
+  {
+   "w": "botón",
+   "n": "botón",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "fastener",
+     "g": "pieza para abrochar ropa",
+     "b": "a shirt button"
+    },
+    {
+     "id": "push-button",
+     "g": "pieza que se aprieta",
+     "b": "a round elevator button"
+    },
+    {
+     "id": "bud",
+     "g": "flor todavía cerrada",
+     "b": "a flower bud about to open"
+    }
+   ]
+  },
+  {
+   "w": "carta",
+   "n": "carta",
+   "t": "play",
+   "s": [
+    {
+     "id": "letter",
+     "g": "mensaje dentro de un sobre",
+     "b": "a letter inside an envelope"
+    },
+    {
+     "id": "menu",
+     "g": "lista de platos y bebidas",
+     "b": "a restaurant menu"
+    },
+    {
+     "id": "card",
+     "g": "naipe para jugar",
+     "b": "a playing card"
+    }
+   ]
+  },
+  {
+   "w": "llama",
+   "n": "llama",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "animal andino de cuello largo",
+     "b": "a llama standing in the mountains"
+    },
+    {
+     "id": "flame",
+     "g": "fuego que sube al arder",
+     "b": "a small orange flame"
+    }
+   ]
+  },
+  {
+   "w": "cometa",
+   "n": "cometa",
+   "t": "play",
+   "s": [
+    {
+     "id": "kite",
+     "g": "juguete que vuela con hilo",
+     "b": "a colorful kite flying in the sky"
+    },
+    {
+     "id": "comet",
+     "g": "cuerpo de hielo espacial",
+     "b": "a comet with a long tail in space"
+    }
+   ]
+  },
+  {
+   "w": "nota",
+   "n": "nota",
+   "t": "school",
+   "s": [
+    {
+     "id": "grade",
+     "g": "número de un examen",
+     "b": "a test paper marked with a grade"
+    },
+    {
+     "id": "music-note",
+     "g": "signo de una canción",
+     "b": "a black music note on a staff"
+    },
+    {
+     "id": "message",
+     "g": "papel con aviso corto",
+     "b": "a small handwritten note"
+    }
+   ]
+  },
+  {
+   "w": "pila",
+   "n": "pila",
+   "t": "home",
+   "s": [
+    {
+     "id": "battery",
+     "g": "pieza que guarda energía",
+     "b": "a small battery"
+    },
+    {
+     "id": "pile",
+     "g": "montón de cosas",
+     "b": "a pile of books"
+    }
+   ]
+  },
+  {
+   "w": "sierra",
+   "n": "sierra",
+   "t": "nature",
+   "s": [
+    {
+     "id": "saw",
+     "g": "herramienta con dientes para cortar",
+     "b": "a hand saw"
+    },
+    {
+     "id": "mountain-range",
+     "g": "conjunto de montañas",
+     "b": "a mountain range"
+    }
+   ]
+  },
+  {
+   "w": "red",
+   "n": "red",
+   "t": "school",
+   "s": [
+    {
+     "id": "net",
+     "g": "malla de hilos cruzados",
+     "b": "a net made of crossed strings"
+    },
+    {
+     "id": "network",
+     "g": "grupo de equipos conectados",
+     "b": "several computers linked together"
+    }
+   ]
+  },
+  {
+   "w": "canal",
+   "n": "canal",
+   "t": "places",
+   "s": [
+    {
+     "id": "waterway",
+     "g": "paso de agua artificial",
+     "b": "a narrow canal with water"
+    },
+    {
+     "id": "tv-channel",
+     "g": "emisora de televisión",
+     "b": "a television screen showing channel numbers"
+    }
+   ]
+  },
+  {
+   "w": "cola",
+   "n": "cola",
+   "t": "school",
+   "s": [
+    {
+     "id": "tail",
+     "g": "parte larga trasera de un animal",
+     "b": "an animal tail"
+    },
+    {
+     "id": "line",
+     "g": "fila de personas esperando",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "glue",
+     "g": "pegamento para papel",
+     "b": "a bottle of school glue"
+    }
+   ]
+  },
+  {
+   "w": "pico",
+   "n": "pico",
+   "t": "animals",
+   "s": [
+    {
+     "id": "beak",
+     "g": "boca dura de las aves",
+     "b": "a bird beak"
+    },
+    {
+     "id": "summit",
+     "g": "punta aguda de una montaña",
+     "b": "a sharp mountain peak"
+    },
+    {
+     "id": "pickaxe",
+     "g": "herramienta para romper tierra",
+     "b": "a pickaxe"
+    }
+   ]
+  },
+  {
+   "w": "capa",
+   "n": "capa",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "layer",
+     "g": "cubierta fina sobre algo",
+     "b": "a layer of icing on a cake"
+    },
+    {
+     "id": "cape",
+     "g": "ropa que cae por detrás",
+     "b": "a superhero cape"
+    }
+   ]
+  },
+  {
+   "w": "cara",
+   "n": "cara",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "parte delantera de la cabeza",
+     "b": "a smiling child's face"
+    }
+   ]
+  },
+  {
+   "w": "madre",
+   "n": "madre",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "la mujer que es tu mamá",
+     "b": "a mother with her child"
+    }
+   ]
+  },
+  {
+   "w": "padre",
+   "n": "padre",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "el hombre que es tu papá",
+     "b": "a father with his child"
+    }
+   ]
+  },
+  {
+   "w": "hermano",
+   "n": "hermano",
+   "t": "family",
+   "s": [
+    {
+     "id": "brother",
+     "g": "hijo de los mismos padres",
+     "b": "two brothers together"
+    }
+   ]
+  },
+  {
+   "w": "nariz",
+   "n": "nariz",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "parte para oler y respirar",
+     "b": "a child's nose"
+    }
+   ]
+  },
+  {
+   "w": "rodilla",
+   "n": "rodilla",
+   "t": "body",
+   "s": [
+    {
+     "id": "knee",
+     "g": "parte que dobla la pierna",
+     "b": "a bent knee"
+    }
+   ]
+  },
+  {
+   "w": "camisa",
+   "n": "camisa",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "prenda con mangas y cuello",
+     "b": "a collared shirt"
+    }
+   ]
+  },
+  {
+   "w": "zapato",
+   "n": "zapato",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "calzado duro para caminar",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "amigo",
+   "n": "amigo",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "persona que juega contigo",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "maestra",
+   "n": "maestra",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "mujer que enseña en la escuela",
+     "b": "a teacher in front of a class"
+    }
+   ]
+  },
+  {
+   "w": "vecino",
+   "n": "vecino",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "persona que vive al lado",
+     "b": "a neighbor waving from next door"
+    }
+   ]
+  },
+  {
+   "w": "pan",
+   "n": "pan",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "alimento hecho con harina",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "queso",
+   "n": "queso",
+   "t": "food",
+   "s": [
+    {
+     "id": "cheese",
+     "g": "alimento hecho con leche",
+     "b": "a piece of cheese"
+    }
+   ]
+  },
+  {
+   "w": "saltar",
+   "n": "saltar",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "subir al aire con impulso",
+     "b": "a child jumping"
+    }
+   ]
+  },
+  {
+   "w": "leer",
+   "n": "leer",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "mirar palabras y entenderlas",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "abrir",
+   "n": "abrir",
+   "t": "actions",
+   "s": [
+    {
+     "id": "open",
+     "g": "hacer que algo se destape",
+     "b": "a child opening a box"
+    }
+   ]
+  },
+  {
+   "w": "cantar",
+   "n": "cantar",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sing",
+     "g": "hacer música con la voz",
+     "b": "a child singing"
+    }
+   ]
+  },
+  {
+   "w": "coche",
+   "n": "coche",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "vehículo pequeño de cuatro ruedas",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "tren",
+   "n": "tren",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "vehículo largo sobre rieles",
+     "b": "a train on tracks"
+    }
+   ]
+  },
+  {
+   "w": "avión",
+   "n": "avión",
+   "t": "transport",
+   "s": [
+    {
+     "id": "airplane",
+     "g": "vehículo que vuela por el cielo",
+     "b": "an airplane in the sky"
+    }
+   ]
+  },
+  {
+   "w": "alegría",
+   "n": "alegría",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "sentirse muy contento",
+     "b": "a child smiling with joy"
+    }
+   ]
+  },
+  {
+   "w": "miedo",
+   "n": "miedo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "sentir que algo asusta",
+     "b": "a child looking scared"
+    }
+   ]
+  },
+  {
+   "w": "enojo",
+   "n": "enojo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "sentirse muy molesto",
+     "b": "a child with an angry face"
+    }
+   ]
+  },
+  {
+   "w": "grande",
+   "n": "grande",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "de mucho tamaño",
+     "b": "a big ball beside a small one"
+    }
+   ]
+  },
+  {
+   "w": "pequeño",
+   "n": "pequeño",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "de poco tamaño",
+     "b": "a small ball beside a big one"
+    }
+   ]
+  },
+  {
+   "w": "alto",
+   "n": "alto",
+   "t": "size",
+   "s": [
+    {
+     "id": "tall",
+     "g": "con mucha altura",
+     "b": "a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "parque",
+   "n": "parque",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "lugar con juegos y árboles",
+     "b": "a park with swings and trees"
+    }
+   ]
+  },
+  {
+   "w": "playa",
+   "n": "playa",
+   "t": "places",
+   "s": [
+    {
+     "id": "beach",
+     "g": "orilla de arena junto al mar",
+     "b": "a sandy beach by the sea"
+    }
+   ]
+  },
+  {
+   "w": "ciudad",
+   "n": "ciudad",
+   "t": "places",
+   "s": [
+    {
+     "id": "city",
+     "g": "lugar grande con muchas calles",
+     "b": "a city with many streets and buildings"
+    }
+   ]
+  },
+  {
+   "w": "pelota",
+   "n": "pelota",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "bola para muchos juegos",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "juguete",
+   "n": "juguete",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy",
+     "g": "objeto para divertirse",
+     "b": "a box of toys"
+    }
+   ]
+  },
+  {
+   "w": "silla",
+   "n": "silla",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "asiento con respaldo",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "sofá",
+   "n": "sofá",
+   "t": "home",
+   "s": [
+    {
+     "id": "sofa",
+     "g": "asiento blando para varias personas",
+     "b": "a living room sofa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Mafoko a Matsietsi",
+  "sub": "Mafoko a iphitlhileng a wa go tswa legodimong. Tshwara fela ditlhaloso tsa nnete tsa lefoko.",
+  "start": "Simolola",
+  "loading": "Re bula mafoko",
+  "notOpen": "Papadi eno e sa ntse e agiwa, mme e buletswe fela batlhatlhobi.",
+  "noWords": "Ga go ise go nne le mafoko a papadi eno.",
+  "yourWord": "Lefoko {i} mo go {n}",
+  "goal": {
+   "one": "Tshwara {n} ya ditlhaloso tsa lone, mme o tlhokomele matsietsi",
+   "other": "Tshwara {n} ya ditlhaloso tsa lone, mme o tlhokomele matsietsi"
+  },
+  "go": "Tsamaya",
+  "tip": "Tshwara ditlhaloso tsa {w}",
+  "impostor": "Motsietsi! Leo ke lefoko {w}",
+  "allFound": "O tshwere ditlhaloso tsotlhe!",
+  "someFound": {
+   "one": "O tshwere tlhaloso {k} mo go {n}",
+   "other": "O tshwere ditlhaloso {k} mo go {n}"
+  },
+  "missed": "Re tla boa kwa go lone",
+  "knownNow": "Jaanong o a le itse",
+  "next": "Lefoko le le latelang",
+  "more": "Mafoko a mangwe",
+  "back": "Boela kwa dipapading",
+  "hear": "Reetsa lefoko",
+  "roundDone": "Tikologo e fedile!",
+  "newToday": {
+   "one": "Gompieno o kopane le tlhaloso e ntsha e le {n}",
+   "other": "Gompieno o kopane le ditlhaloso tse ntsha tse {n}"
+  },
+  "newTodayNone": "Gompieno o ikatisa ditlhaloso tse o neng o setse o di itse",
+  "speed": "Bonako",
+  "speedName": {
+   "slow": "Bonya",
+   "mid": "Magareng",
+   "fast": "Bonako"
+  }
+ }
+}

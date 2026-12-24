@@ -1,11 +1,16 @@
 /**
- * Word-search (תפזורת) grids, Hebrew or English (Gadi 2026-11-11, an idea
- * that started with Osher wanting to do a crossword).
+ * Word-search (תפזורת) grids, in any language whose words are written in
+ * letters (Gadi 2026-11-11, an idea that started with Osher wanting to do a
+ * crossword; every UI language since 2026-12-24).
  *
- * Words are hidden in straight lines; in Hebrew a word reads right to left,
- * so its "forward" directions run leftwards. Words may share a letter where
- * they cross. The rest of the grid is filled with letters that look like the
- * words' own, so a hidden word does not stand out.
+ * Words are hidden in straight lines; in Hebrew, Arabic and Persian a word
+ * reads right to left, so its "forward" directions run leftwards. Words may
+ * share a letter where they cross. The rest of the grid is filled with
+ * letters that look like the words' own, so a hidden word does not stand out.
+ *
+ * A grid cell holds one letter as the eye sees it (a grapheme: Hindi कि,
+ * Thai น้ำ, Korean 고 stay whole). Japanese and Chinese are written in
+ * characters, not letters, and get no grid (as the letter games, lib/world/letters.ts).
  */
 
 export type Cell = [row: number, col: number];
@@ -14,12 +19,77 @@ export type WordSearch = { size: number; grid: string[][]; placed: PlacedWord[] 
 
 const HEBREW_LETTERS = "אבגדהוזחטיכלמנסעפצקרשת".split("");
 const ENGLISH_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-const NIQQUD = /[֑-ׇ]/g;
+const ARABIC_LETTERS = "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
+const PERSIAN_LETTERS = "ابپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی".split("");
+const NIQQUD = /[\u0591-\u05C7]/g;
+/** Arabic vowel signs and the stretching tatweel: not letters of the grid. */
+const TASHKEEL = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
+/** Joiners (Persian half-space and the like) sit between letters, never in a cell. */
+const JOINERS = /[\u200B-\u200D\u2060\uFEFF]/g;
 
-/** The letters of a word as grid cells: no vowel signs, no spaces, English in capitals. */
-export function gridLetters(word: string, rtl: boolean): string[] {
-  const w = rtl ? word.normalize("NFC").replace(NIQQUD, "") : word.toUpperCase();
-  return [...w].filter((ch) => (rtl ? /[א-ת]/ : /[A-Z]/).test(ch));
+/** UI languages with no letter grid (characters, not letters). */
+export const NO_GRID_LANGS = new Set(["ja", "zh-CN", "zh-TW", "zh"]);
+/** Can the puzzles be played in this language? */
+export const gridLangOk = (lang: string) => !NO_GRID_LANGS.has(lang);
+/** The /play games built on a letter grid; their cards are not offered where there is none. */
+const GRID_GAMES = new Set(["wordsearch", "crossword", "arrowword", "transsearch"]);
+export const gridGameHidden = (game: string, lang: string) => GRID_GAMES.has(game) && !gridLangOk(lang);
+/** Grids that read right to left. */
+export const RTL_GRID = new Set(["he", "ar", "fa", "yi"]);
+
+const seg = typeof Intl !== "undefined" && "Segmenter" in Intl ? new Intl.Segmenter(undefined, { granularity: "grapheme" }) : null;
+
+/** One grapheme per item; without Intl.Segmenter, combining marks stay with their letter. */
+export function graphemes(s: string): string[] {
+  if (seg) return Array.from(seg.segment(s), (x) => x.segment);
+  const out: string[] = [];
+  for (const ch of s) {
+    if (out.length && /[\p{M}]/u.test(ch)) out[out.length - 1] += ch; else out.push(ch);
+  }
+  return out;
+}
+
+/** The grid's language from the legacy flag: true is Hebrew, false English. */
+const langOf = (l: string | boolean) => (l === true ? "he" : l === false ? "en" : l);
+
+/**
+ * The letters of a word as grid cells. `lang` is the word's language (or,
+ * as before 2026-12-24, true for Hebrew and false for English). Hebrew: no
+ * vowel signs, final letters kept; English: capitals A to Z; Arabic and
+ * Persian: no vowel signs; every other language: capitals where the script
+ * has them (by the language's own rules: Turkish İ, Greek without accents,
+ * German ß as SS), one grapheme per cell, letters only.
+ */
+export function gridLetters(word: string, lang: string | boolean): string[] {
+  const l = langOf(lang);
+  if (l === "he" || l === "yi") return [...word.normalize("NFC").replace(NIQQUD, "")].filter((ch) => /[א-ת]/.test(ch));
+  if (l === "en") return [...word.toUpperCase()].filter((ch) => /[A-Z]/.test(ch));
+  let w = word.normalize("NFC").replace(JOINERS, "");
+  if (l === "ar" || l === "fa") w = w.replace(TASHKEEL, "");
+  else { try { w = w.toLocaleUpperCase(l); } catch { w = w.toUpperCase(); } }
+  return graphemes(w.normalize("NFC")).filter((g) => /^\p{L}/u.test(g));
+}
+
+/** Scripts whose cells hold whole syllables (Korean blocks, Amharic syllables, Hindi and Bengali
+ *  joined letters): their words are short in cells, so two cells make a word there. */
+const SYLLABLE_GRID = new Set(["ko", "am", "hi", "bn"]);
+/** The fewest cells of a word in a puzzle of this language. */
+export const minLetters = (lang: string) => (SYLLABLE_GRID.has(lang) ? 2 : 3);
+/** Is this a language whose words cross rarely (cells are syllables, or the letters many)? Its puzzles get more words to choose from. */
+export const sparseGrid = (lang: string) => lang !== "he" && lang !== "en";
+
+/** A word that can go in a grid: one word, letters (and their marks) only. */
+export function gridWord(word: string): boolean {
+  return /^[\p{L}\p{M}\u0591-\u05C7\u200C\u200D]+$/u.test(word.trim());
+}
+
+/** Fill letters for a grid of this language: the alphabet where it is built in, else none (the words' own letters fill). */
+function alphabetOf(lang: string): string[] {
+  if (lang === "he" || lang === "yi") return HEBREW_LETTERS;
+  if (lang === "en") return ENGLISH_LETTERS;
+  if (lang === "ar") return ARABIC_LETTERS;
+  if (lang === "fa") return PERSIAN_LETTERS;
+  return [];
 }
 
 /** Reading-direction steps: [dRow, dCol]. Hebrew reads leftwards. */
@@ -37,12 +107,13 @@ const rnd = (n: number) => Math.floor(Math.random() * n);
  * `words` are plain strings; letters are taken with gridLetters(). Returns
  * the grid and where each hidden word is; words that did not fit are left out.
  */
-export function makeWordSearch(words: string[], size: number, opts: { rtl: boolean; backwards: boolean }): WordSearch {
+export function makeWordSearch(words: string[], size: number, opts: { rtl: boolean; backwards: boolean; lang?: string; alphabet?: string[] }): WordSearch {
+  const lang = opts.lang ?? (opts.rtl ? "he" : "en");
   const dirs = directions(opts.rtl, opts.backwards);
   const grid: string[][] = Array.from({ length: size }, () => Array<string>(size).fill(""));
   const placed: PlacedWord[] = [];
   const items = words
-    .map((w) => ({ word: w, letters: gridLetters(w, opts.rtl) }))
+    .map((w) => ({ word: w, letters: gridLetters(w, lang) }))
     .filter((x) => x.letters.length >= 2 && x.letters.length <= size)
     .sort((a, b) => b.letters.length - a.letters.length);
 
@@ -69,9 +140,10 @@ export function makeWordSearch(words: string[], size: number, opts: { rtl: boole
       done = true;
     }
   }
-  // Fill: mostly the words' own letters, with the alphabet mixed in.
-  const alphabet = opts.rtl ? HEBREW_LETTERS : ENGLISH_LETTERS;
-  const own = placed.flatMap((p) => gridLetters(p.word, opts.rtl)).filter((ch) => !/[ךםןףץ]/.test(ch));
+  // Fill: mostly the words' own letters, with the alphabet mixed in (for the languages
+  // with no built-in alphabet, the letters of that language's word bank, from the caller).
+  const alphabet = opts.alphabet?.length ? opts.alphabet : alphabetOf(lang);
+  const own = placed.flatMap((p) => gridLetters(p.word, lang)).filter((ch) => !/[ךםןףץ]/.test(ch));
   const pool = [...own, ...own, ...alphabet];
   for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) if (!grid[r][c]) grid[r][c] = pool[rnd(pool.length)];
   return { size, grid, placed };

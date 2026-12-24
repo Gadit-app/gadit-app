@@ -1,0 +1,928 @@
+{
+ "lang": "vi",
+ "no": [
+  [
+   "nước",
+   "biển"
+  ],
+  [
+   "biển",
+   "nước:water"
+  ],
+  [
+   "mưa",
+   "nước:water"
+  ],
+  [
+   "đảo",
+   "biển:sea"
+  ],
+  [
+   "biển",
+   "đảo"
+  ],
+  [
+   "tàu",
+   "thuyền"
+  ],
+  [
+   "thuyền",
+   "tàu:ship"
+  ],
+  [
+   "tàu",
+   "xe:vehicle"
+  ],
+  [
+   "thuyền",
+   "xe:vehicle"
+  ],
+  [
+   "cô",
+   "thầy"
+  ],
+  [
+   "thầy",
+   "cô:teacher"
+  ],
+  [
+   "lớp",
+   "trường"
+  ],
+  [
+   "trường",
+   "lớp:class"
+  ],
+  [
+   "bài",
+   "vở"
+  ],
+  [
+   "vở",
+   "bài:lesson"
+  ],
+  [
+   "bài",
+   "bút"
+  ],
+  [
+   "vở",
+   "bút"
+  ],
+  [
+   "nhà",
+   "cửa"
+  ],
+  [
+   "cửa",
+   "nhà:house"
+  ],
+  [
+   "bóng",
+   "bi"
+  ],
+  [
+   "bi",
+   "bóng:ball"
+  ],
+  [
+   "mẹ",
+   "bố"
+  ],
+  [
+   "bố",
+   "mẹ"
+  ],
+  [
+   "ông",
+   "bố"
+  ],
+  [
+   "cô",
+   "mẹ"
+  ]
+ ],
+ "words": [
+  {
+   "w": "sao",
+   "n": "sao",
+   "t": "nature",
+   "s": [
+    {
+     "id": "star",
+     "g": "điểm sáng trên trời đêm",
+     "b": "small stars in a dark night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "người rất nổi tiếng",
+     "b": "a famous singer on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "hình có cánh nhọn",
+     "b": "a yellow five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "nước",
+   "n": "nước",
+   "t": "nature",
+   "s": [
+    {
+     "id": "water",
+     "g": "chất lỏng để uống",
+     "b": "a glass of clear water"
+    },
+    {
+     "id": "country",
+     "g": "vùng đất của dân mình",
+     "b": "a simple country map with children"
+    },
+    {
+     "id": "move",
+     "g": "mỗi lần đi trong trò"
+    }
+   ]
+  },
+  {
+   "w": "biển",
+   "n": "biển",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sea",
+     "g": "vùng nước mặn rất rộng",
+     "b": "blue sea with waves"
+    },
+    {
+     "id": "sign",
+     "g": "tấm ghi chữ hoặc hình",
+     "b": "a road sign with a picture"
+    }
+   ]
+  },
+  {
+   "w": "chân",
+   "n": "chân",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg-foot",
+     "g": "bộ phận để đứng đi",
+     "b": "a child's legs and feet"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "phần đỡ dưới bàn ghế",
+     "b": "the legs of a wooden table"
+    },
+    {
+     "id": "base-foot",
+     "g": "phần thấp sát dưới",
+     "b": "the foot of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "tay",
+   "n": "tay",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand-arm",
+     "g": "bộ phận để cầm nắm",
+     "b": "a child's hand"
+    },
+    {
+     "id": "skilled-person",
+     "g": "người giỏi một việc"
+    },
+    {
+     "id": "handle",
+     "g": "phần để nắm của đồ",
+     "b": "the handle of a cup"
+    }
+   ]
+  },
+  {
+   "w": "đầu",
+   "n": "đầu",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "bộ phận trên cổ",
+     "b": "a child's head"
+    },
+    {
+     "id": "front-top",
+     "g": "phần trước hoặc trên cùng",
+     "b": "the front end of a train"
+    }
+   ]
+  },
+  {
+   "w": "mặt",
+   "n": "mặt",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "phần trước của đầu",
+     "b": "a smiling child's face"
+    },
+    {
+     "id": "surface",
+     "g": "phần ngoài phẳng của đồ",
+     "b": "the flat top surface of a table"
+    }
+   ]
+  },
+  {
+   "w": "nhà",
+   "n": "nhà",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "nơi mọi người sống",
+     "b": "a small family house"
+    },
+    {
+     "id": "family",
+     "g": "những người sống cùng nhau",
+     "b": "a family standing together"
+    },
+    {
+     "id": "specialist",
+     "g": "người giỏi trong một nghề"
+    }
+   ]
+  },
+  {
+   "w": "bàn",
+   "n": "bàn",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "đồ có mặt phẳng và chân",
+     "b": "a simple wooden table"
+    },
+    {
+     "id": "discuss",
+     "g": "cùng nói để tìm cách"
+    }
+   ]
+  },
+  {
+   "w": "bài",
+   "n": "bài",
+   "t": "school",
+   "s": [
+    {
+     "id": "lesson",
+     "g": "việc học sinh làm ở lớp",
+     "b": "a worksheet with a pencil"
+    },
+    {
+     "id": "song",
+     "g": "khúc nhạc có lời",
+     "b": "children singing a song"
+    },
+    {
+     "id": "card",
+     "g": "tờ dùng trong trò chơi",
+     "b": "a few playing cards"
+    }
+   ]
+  },
+  {
+   "w": "lớp",
+   "n": "lớp",
+   "t": "school",
+   "s": [
+    {
+     "id": "class",
+     "g": "nhóm học cùng cô",
+     "b": "a classroom full of children"
+    },
+    {
+     "id": "layer",
+     "g": "tầng mỏng phủ bên ngoài",
+     "b": "layers on a cake cross-section"
+    }
+   ]
+  },
+  {
+   "w": "vở",
+   "n": "vở",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "quyển giấy để viết",
+     "b": "an open notebook"
+    },
+    {
+     "id": "play",
+     "g": "chuyện diễn trên sân khấu",
+     "b": "children acting on a stage"
+    }
+   ]
+  },
+  {
+   "w": "đường",
+   "n": "đường",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road",
+     "g": "lối đi cho xe cộ",
+     "b": "a road with cars"
+    },
+    {
+     "id": "sugar",
+     "g": "hạt ngọt bỏ vào đồ ăn",
+     "b": "a bowl of white sugar"
+    },
+    {
+     "id": "line",
+     "g": "nét kéo dài liền nhau",
+     "b": "a straight line on paper"
+    }
+   ]
+  },
+  {
+   "w": "tàu",
+   "n": "tàu",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ship",
+     "g": "phương tiện lớn đi trên nước",
+     "b": "a big ship on the sea"
+    },
+    {
+     "id": "train",
+     "g": "phương tiện chạy trên đường ray",
+     "b": "a train on railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "xe",
+   "n": "xe",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "đồ chở người hoặc hàng",
+     "b": "a small car"
+    },
+    {
+     "id": "rook",
+     "g": "quân đi ngang dọc trong cờ",
+     "b": "a rook chess piece"
+    }
+   ]
+  },
+  {
+   "w": "bóng",
+   "n": "bóng",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "vật tròn để đá ném",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "shadow",
+     "g": "hình tối do che sáng",
+     "b": "a child's shadow on the ground"
+    },
+    {
+     "id": "light-bulb",
+     "g": "đồ phát sáng trong đèn",
+     "b": "a glowing light bulb"
+    }
+   ]
+  },
+  {
+   "w": "bánh",
+   "n": "bánh",
+   "t": "food",
+   "s": [
+    {
+     "id": "cake-food",
+     "g": "món bột nặn rồi chín",
+     "b": "a small steamed cake"
+    },
+    {
+     "id": "wheel",
+     "g": "vòng tròn giúp xe lăn",
+     "b": "a bicycle wheel"
+    }
+   ]
+  },
+  {
+   "w": "cam",
+   "n": "cam",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "quả tròn có múi ngọt",
+     "b": "a ripe orange fruit"
+    },
+    {
+     "id": "color",
+     "g": "màu giống vỏ quả chín",
+     "b": "a bright orange color swatch"
+    }
+   ]
+  },
+  {
+   "w": "áo",
+   "n": "áo",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "đồ mặc ở thân trên",
+     "b": "a T-shirt"
+    },
+    {
+     "id": "cover",
+     "g": "lớp bọc ngoài của đồ",
+     "b": "a book cover"
+    }
+   ]
+  },
+  {
+   "w": "mũ",
+   "n": "mũ",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "đồ đội trên đầu",
+     "b": "a sun hat"
+    },
+    {
+     "id": "circumflex",
+     "g": "dấu nhỏ nhọn trên chữ",
+     "b": "the circumflex mark on a vowel"
+    }
+   ]
+  },
+  {
+   "w": "chạy",
+   "n": "chạy",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "di chuyển thật nhanh bằng chân",
+     "b": "a child running"
+    },
+    {
+     "id": "operate",
+     "g": "hoạt động bình thường"
+    }
+   ]
+  },
+  {
+   "w": "cô",
+   "n": "cô",
+   "t": "family",
+   "s": [
+    {
+     "id": "aunt",
+     "g": "chị hoặc em của bố",
+     "b": "a smiling aunt with a child"
+    },
+    {
+     "id": "teacher",
+     "g": "người phụ nữ dạy em",
+     "b": "a female teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "ông",
+   "n": "ông",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandfather",
+     "g": "bố của bố hoặc mẹ",
+     "b": "a grandfather with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "đảo",
+   "n": "đảo",
+   "t": "places",
+   "s": [
+    {
+     "id": "island",
+     "g": "mảnh đất giữa nước",
+     "b": "a small island with palm trees"
+    },
+    {
+     "id": "turn-over",
+     "g": "lật sang phía ngược"
+    }
+   ]
+  },
+  {
+   "w": "chó",
+   "n": "chó",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "con vật hay giữ nhà",
+     "b": "a brown dog"
+    }
+   ]
+  },
+  {
+   "w": "mèo",
+   "n": "mèo",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "con vật bắt chuột giỏi",
+     "b": "a cat"
+    }
+   ]
+  },
+  {
+   "w": "cá",
+   "n": "cá",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fish",
+     "g": "con vật sống dưới nước",
+     "b": "a fish"
+    }
+   ]
+  },
+  {
+   "w": "mẹ",
+   "n": "mẹ",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "người sinh ra em",
+     "b": "a mother hugging a child"
+    }
+   ]
+  },
+  {
+   "w": "bố",
+   "n": "bố",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "người cha trong nhà",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "giày",
+   "n": "giày",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "đồ mang ở bàn chân",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "mưa",
+   "n": "mưa",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "nước từ mây rơi xuống",
+     "b": "rain falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "cây",
+   "n": "cây",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "thân gỗ có lá cành",
+     "b": "a green tree"
+    }
+   ]
+  },
+  {
+   "w": "bạn",
+   "n": "bạn",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "người học chơi cùng em",
+     "b": "two children as friends"
+    }
+   ]
+  },
+  {
+   "w": "bé",
+   "n": "bé",
+   "t": "people",
+   "s": [
+    {
+     "id": "small-child",
+     "g": "trẻ còn ít tuổi",
+     "b": "a small child"
+    }
+   ]
+  },
+  {
+   "w": "thầy",
+   "n": "thầy",
+   "t": "people",
+   "s": [
+    {
+     "id": "male-teacher",
+     "g": "người đàn ông dạy học",
+     "b": "a male teacher"
+    }
+   ]
+  },
+  {
+   "w": "cửa",
+   "n": "cửa",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "chỗ ra vào có cánh đóng",
+     "b": "a house door"
+    }
+   ]
+  },
+  {
+   "w": "giường",
+   "n": "giường",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "đồ để nằm ngủ",
+     "b": "a bed"
+    }
+   ]
+  },
+  {
+   "w": "cơm",
+   "n": "cơm",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice-meal",
+     "g": "gạo nấu chín để ăn",
+     "b": "a bowl of rice"
+    }
+   ]
+  },
+  {
+   "w": "sữa",
+   "n": "sữa",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "đồ uống màu trắng",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "mở",
+   "n": "mở",
+   "t": "actions",
+   "s": [
+    {
+     "id": "open",
+     "g": "làm cho không còn đóng",
+     "b": "a hand opening a door"
+    }
+   ]
+  },
+  {
+   "w": "đóng",
+   "n": "đóng",
+   "t": "actions",
+   "s": [
+    {
+     "id": "close",
+     "g": "làm cho kín lại",
+     "b": "a hand closing a box"
+    }
+   ]
+  },
+  {
+   "w": "nhảy",
+   "n": "nhảy",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "bật người lên khỏi đất",
+     "b": "a child jumping"
+    }
+   ]
+  },
+  {
+   "w": "thuyền",
+   "n": "thuyền",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "đồ đi lại nhỏ trên nước",
+     "b": "a small boat"
+    }
+   ]
+  },
+  {
+   "w": "bút",
+   "n": "bút",
+   "t": "school",
+   "s": [
+    {
+     "id": "pen-pencil",
+     "g": "đồ dùng để viết",
+     "b": "a pencil"
+    }
+   ]
+  },
+  {
+   "w": "vui",
+   "n": "vui",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "cảm thấy thích và hớn hở",
+     "b": "a happy child smiling"
+    }
+   ]
+  },
+  {
+   "w": "buồn",
+   "n": "buồn",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "cảm thấy không vui",
+     "b": "a sad child"
+    }
+   ]
+  },
+  {
+   "w": "lo",
+   "n": "lo",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "worried",
+     "g": "nghĩ nhiều vì sợ",
+     "b": "a worried child"
+    }
+   ]
+  },
+  {
+   "w": "nhỏ",
+   "n": "nhỏ",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "có kích thước ít",
+     "b": "a small box beside a big box"
+    }
+   ]
+  },
+  {
+   "w": "dài",
+   "n": "dài",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "có chiều kéo ra xa",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "cao",
+   "n": "cao",
+   "t": "size",
+   "s": [
+    {
+     "id": "tall-high",
+     "g": "có đỉnh cách đất xa",
+     "b": "a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "trường",
+   "n": "trường",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "nơi thầy trò học tập",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "chợ",
+   "n": "chợ",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "nơi nhiều người mua bán",
+     "b": "a busy market"
+    }
+   ]
+  },
+  {
+   "w": "công viên",
+   "n": "công viên",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "nơi mọi người đến dạo chơi",
+     "b": "a park with trees and benches"
+    }
+   ]
+  },
+  {
+   "w": "bi",
+   "n": "bi",
+   "t": "play",
+   "s": [
+    {
+     "id": "marble",
+     "g": "viên tròn nhỏ để chơi",
+     "b": "glass marbles"
+    }
+   ]
+  },
+  {
+   "w": "búp bê",
+   "n": "búp bê",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "đồ chơi hình em bé",
+     "b": "a doll"
+    }
+   ]
+  },
+  {
+   "w": "xích đu",
+   "n": "xích đu",
+   "t": "play",
+   "s": [
+    {
+     "id": "swing",
+     "g": "ghế treo để đưa qua lại",
+     "b": "a playground swing"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "paka",
+   "meaning": "Ni mnyama wa nyumbani anayependa maziwa na kukamata panya.",
+   "examples": [
+    "Ninaona paka leo.",
+    "Yule paka analala hapa.",
+    "Tunaweka chakula kwa paka kila asubuhi."
+   ]
+  },
+  {
+   "word": "mbwa",
+   "meaning": "Ni mnyama wa nyumbani anayebweka na hulinda nyumba.",
+   "examples": [
+    "Yule mbwa anakaa nje.",
+    "Ninasikia mbwa akibweka mbali.",
+    "Mtoto anacheza na mbwa bustanini."
+   ]
+  },
+  {
+   "word": "ndege",
+   "meaning": "Ni mnyama mwenye mabawa anayeruka angani.",
+   "examples": [
+    "Yule ndege ameruka juu.",
+    "Tunaona ndege dirishani asubuhi.",
+    "Mtoto anachora ndege kwenye karatasi."
+   ]
+  },
+  {
+   "word": "samaki",
+   "meaning": "Ni mnyama anayeishi majini na kuogelea.",
+   "examples": [
+    "Yule samaki anaogelea polepole.",
+    "Tunatazama samaki kwenye maji.",
+    "Picha inaonyesha samaki wa bluu."
+   ]
+  },
+  {
+   "word": "nyumba",
+   "meaning": "Ni mahali watu huishi na kupumzika.",
+   "examples": [
+    "Hii nyumba ina paa jekundu.",
+    "Watoto wanaingia ndani ya nyumba sasa.",
+    "Nje ya nyumba kuna mti."
+   ]
+  },
+  {
+   "word": "meza",
+   "meaning": "Ni fanicha ya kuweka vitu au kula juu yake.",
+   "examples": [
+    "Kitabu kiko juu ya meza.",
+    "Tunakula karibu na meza leo.",
+    "Kalamu ipo chini ya meza."
+   ]
+  },
+  {
+   "word": "kiti",
+   "meaning": "Ni fanicha ya kukalia.",
+   "examples": [
+    "Mimi nakalia kiti darasani.",
+    "Kuna kiti karibu na dirisha.",
+    "Babu anavuta kiti polepole."
+   ]
+  },
+  {
+   "word": "kitabu",
+   "meaning": "Ni kitu chenye kurasa za kusoma na picha.",
+   "examples": [
+    "Ninafungua kitabu sasa.",
+    "Mwalimu amebeba kitabu kikubwa.",
+    "Picha iko ndani ya kitabu."
+   ]
+  },
+  {
+   "word": "kalamu",
+   "meaning": "Ni kifaa cha kuandika kwenye karatasi.",
+   "examples": [
+    "Ninaandika kwa kalamu mpya.",
+    "Kalamu iko kwenye meza.",
+    "Mwalimu amenipa kalamu leo."
+   ]
+  },
+  {
+   "word": "mfuko",
+   "meaning": "Ni kitu cha kubeba vitu vidogo.",
+   "examples": [
+    "Ndizi ziko ndani ya mfuko.",
+    "Mama anabeba mfuko mkubwa.",
+    "Nimeweka kalamu kwenye mfuko."
+   ]
+  },
+  {
+   "word": "mpira",
+   "meaning": "Ni kitu cha mviringo cha kuchezea.",
+   "examples": [
+    "Watoto wanarusha mpira nje.",
+    "Leo mpira uko chini ya kiti.",
+    "Kaka anapiga mpira uwanjani."
+   ]
+  },
+  {
+   "word": "gari",
+   "meaning": "Ni chombo cha usafiri kinachotembea barabarani.",
+   "examples": [
+    "Baba anaosha gari asubuhi.",
+    "Tunaona gari barabarani.",
+    "Leo gari limesimama karibu na shule."
+   ]
+  },
+  {
+   "word": "mlango",
+   "meaning": "Ni sehemu ya kuingilia na kutoka ndani.",
+   "examples": [
+    "Mama anafunga mlango polepole.",
+    "Paka amekaa karibu na mlango.",
+    "Tafadhali fungua mlango sasa."
+   ]
+  },
+  {
+   "word": "dirisha",
+   "meaning": "Ni sehemu ya ukutani ya kuingiza mwanga na hewa.",
+   "examples": [
+    "Jua linaingia kupitia dirisha.",
+    "Ndege yuko karibu na dirisha.",
+    "Tafadhali funga dirisha wakati wa mvua."
+   ]
+  },
+  {
+   "word": "sahani",
+   "meaning": "Ni chombo cha kuweka chakula wakati wa kula.",
+   "examples": [
+    "Wali uko kwenye sahani.",
+    "Leo sahani iko mezani.",
+    "Mama anaweka ndizi kwenye sahani."
+   ]
+  },
+  {
+   "word": "kikombe",
+   "meaning": "Ni chombo cha kunywea maji au juisi.",
+   "examples": [
+    "Maji yako ndani ya kikombe.",
+    "Mtoto ameshika kikombe mezani.",
+    "Ninaosha kikombe baada ya juisi."
+   ]
+  },
+  {
+   "word": "ndizi",
+   "meaning": "Ni tunda refu lenye ganda la njano au kijani.",
+   "examples": [
+    "Ninakula ndizi moja.",
+    "Ndizi iko ndani ya mfuko.",
+    "Mama amenunua ndizi sokoni."
+   ]
+  },
+  {
+   "word": "embe",
+   "meaning": "Ni tunda tamu lenye kokwa kubwa.",
+   "examples": [
+    "Leo embe limeiva kabisa.",
+    "Mama anakata embe jikoni.",
+    "Mtoto anapenda embe tamu."
+   ]
+  },
+  {
+   "word": "wali",
+   "meaning": "Ni chakula cha nafaka nyeupe kilichopikwa.",
+   "examples": [
+    "Tunakula wali mchana.",
+    "Wali uko tayari mezani.",
+    "Mama anapika wali jikoni."
+   ]
+  },
+  {
+   "word": "maji",
+   "meaning": "Ni kinywaji safi kisicho na rangi.",
+   "examples": [
+    "Ninakunywa maji sasa.",
+    "Leo maji yako kwenye kikombe.",
+    "Samaki anaishi ndani ya maji."
+   ]
+  },
+  {
+   "word": "mama",
+   "meaning": "Ni mzazi wa kike wa mtoto.",
+   "examples": [
+    "Leo mama anapika wali.",
+    "Namshika mama mkono.",
+    "Tunaenda na mama sokoni."
+   ]
+  },
+  {
+   "word": "baba",
+   "meaning": "Ni mzazi wa kiume wa mtoto.",
+   "examples": [
+    "Leo baba anaendesha gari.",
+    "Ninamsubiri baba nyumbani.",
+    "Tunakula pamoja na baba jioni."
+   ]
+  },
+  {
+   "word": "dada",
+   "meaning": "Ni mtoto wa kike wa familia yako mwenye uhusiano wa karibu nawe.",
+   "examples": [
+    "Leo dada anasoma kitabu.",
+    "Ninacheza na dada nje.",
+    "Mama anaita dada jikoni."
+   ]
+  },
+  {
+   "word": "kaka",
+   "meaning": "Ni mtoto wa kiume wa familia yako mwenye uhusiano wa karibu nawe.",
+   "examples": [
+    "Leo kaka anarusha mpira.",
+    "Ninamfuata kaka shuleni.",
+    "Baba anamsaidia kaka leo."
+   ]
+  },
+  {
+   "word": "mkono",
+   "meaning": "Ni sehemu ya mwili ya kushika vitu.",
+   "examples": [
+    "Ninaosha mkono wangu.",
+    "Mtoto ameinua mkono darasani.",
+    "Mama ameshika mkono wa dada."
+   ]
+  },
+  {
+   "word": "jicho",
+   "meaning": "Ni sehemu ya mwili ya kuona.",
+   "examples": [
+    "Vumbi limeingia jicho moja.",
+    "Mtoto anafumba jicho moja.",
+    "Picha ya jicho iko kitabuni."
+   ]
+  },
+  {
+   "word": "sikio",
+   "meaning": "Ni sehemu ya mwili ya kusikia sauti.",
+   "examples": [
+    "Nilisikia sauti kwa sikio moja.",
+    "Mtoto anagusa sikio lake.",
+    "Kofia imefunika sikio moja."
+   ]
+  },
+  {
+   "word": "pua",
+   "meaning": "Ni sehemu ya uso ya kunusa na kupitisha hewa.",
+   "examples": [
+    "Harufu nzuri imefika pua yangu.",
+    "Mtoto anagusa pua kwa kidole.",
+    "Leo pua yako ni safi."
+   ]
+  },
+  {
+   "word": "mti",
+   "meaning": "Ni mmea mkubwa wenye shina na matawi.",
+   "examples": [
+    "Ndege yuko juu ya mti.",
+    "Tunakaa chini ya mti.",
+    "Leo mti una majani mengi."
+   ]
+  },
+  {
+   "word": "jua",
+   "meaning": "Ni kitu kikubwa angani kinachotoa mwanga wa mchana.",
+   "examples": [
+    "Leo jua linawaka sana.",
+    "Tunaona jua asubuhi.",
+    "Mawingu yanaficha jua kidogo."
+   ]
+  },
+  {
+   "word": "mvua",
+   "meaning": "Ni matone ya maji yanayoanguka kutoka mawinguni.",
+   "examples": [
+    "Leo mvua inanyesha nje.",
+    "Tunasikia mvua juu ya paa.",
+    "Baada ya mvua kuna matope."
+   ]
+  },
+  {
+   "word": "wingu",
+   "meaning": "Ni kitu cheupe au kijivu kinachoonekana angani.",
+   "examples": [
+    "Lile wingu ni jeupe.",
+    "Watoto wanaona wingu angani.",
+    "Jua liko nyuma ya wingu."
+   ]
+  },
+  {
+   "word": "nyasi",
+   "meaning": "Ni mmea mfupi wa kijani unaoota ardhini.",
+   "examples": [
+    "Mbwa anakimbia juu ya nyasi.",
+    "Tunakaa karibu na nyasi bustanini.",
+    "Leo nyasi zina rangi ya kijani."
+   ]
+  },
+  {
+   "word": "shule",
+   "meaning": "Ni mahali pa kujifunza na kukutana na walimu.",
+   "examples": [
+    "Tunaenda shule asubuhi.",
+    "Njia ya shule ni fupi.",
+    "Mtoto amefika shule mapema."
+   ]
+  },
+  {
+   "word": "mwalimu",
+   "meaning": "Ni mtu anayewaonyesha watoto mambo mapya darasani.",
+   "examples": [
+    "Leo mwalimu anatabasamu darasani.",
+    "Tunamsikiliza mwalimu kwa makini.",
+    "Kitabu cha mwalimu kiko mezani."
+   ]
+  },
+  {
+   "word": "rangi",
+   "meaning": "Ni namna kitu kinavyoonekana kwa macho kama bluu au kijani.",
+   "examples": [
+    "Kalamu hii ina rangi ya bluu.",
+    "Tunapenda rangi ya jani.",
+    "Umechagua rangi gani leo?"
+   ]
+  },
+  {
+   "word": "nyekundu",
+   "meaning": "Ni rangi inayofanana na maua mengi na tofaa fulani.",
+   "examples": [
+    "Kalamu nyekundu iko mezani.",
+    "Rangi nyekundu inapendeza sana.",
+    "Ile nyumba nyekundu iko mbali."
+   ]
+  },
+  {
+   "word": "furaha",
+   "meaning": "Ni hali ya kujisikia vizuri na kutabasamu.",
+   "examples": [
+    "Watoto wanaimba kwa furaha.",
+    "Ninaona furaha usoni kwake.",
+    "Siku ya mchezo ina furaha nyingi."
+   ]
+  },
+  {
+   "word": "kucheza",
+   "meaning": "Ni kufanya mchezo au kuruka kwa furaha.",
+   "examples": [
+    "Watoto wanapenda kucheza nje.",
+    "Baada ya shule tunaweza kucheza.",
+    "Mpira huu ni wa kucheza."
+   ]
+  },
+  {
+   "word": "kukimbia",
+   "meaning": "Ni kwenda haraka kwa miguu.",
+   "examples": [
+    "Watoto wanataka kukimbia uwanjani.",
+    "Mbwa anaweza kukimbia haraka.",
+    "Tunaanza kukimbia baada ya kengele."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "kubaini",
+   "meaning": "kutambua jambo baada ya kulichunguza",
+   "examples": [
+    "Ni muhimu kubaini kosa mapema.",
+    "Watafiti walijaribu kubaini chanzo cha tatizo.",
+    "Alisaidiwa kubaini tofauti ndogo."
+   ]
+  },
+  {
+   "word": "kuzingatia",
+   "meaning": "kuelekeza fikra kwa jambo muhimu",
+   "examples": [
+    "Unapaswa kuzingatia maelekezo yote.",
+    "Walimu hushauri kuzingatia muda.",
+    "Ni rahisi kuzingatia lengo moja."
+   ]
+  },
+  {
+   "word": "kuthibitisha",
+   "meaning": "kuonyesha wazi kuwa jambo ni kweli",
+   "examples": [
+    "Ripoti ilisaidia kuthibitisha taarifa.",
+    "Vipimo vitaweza kuthibitisha ubora.",
+    "Ni vigumu kuthibitisha madai bila ushahidi."
+   ]
+  },
+  {
+   "word": "kuboresha",
+   "meaning": "kufanya kitu kiwe cha kiwango kizuri zaidi",
+   "examples": [
+    "Tunataka kuboresha huduma za maktaba.",
+    "Mazoezi yanaweza kuboresha uandishi.",
+    "Maoni yao yatasaidia kuboresha mpango."
+   ]
+  },
+  {
+   "word": "kutathmini",
+   "meaning": "kupima ubora au hali kwa vigezo",
+   "examples": [
+    "Timu itaanza kutathmini matokeo kesho.",
+    "Walimu wanapaswa kutathmini kazi kwa haki.",
+    "Ni muhimu kutathmini maendeleo mara kwa mara."
+   ]
+  },
+  {
+   "word": "kushawishi",
+   "meaning": "kumfanya mtu akubali kwa hoja",
+   "examples": [
+    "Takwimu nzuri inaweza kushawishi wasomaji.",
+    "Si rahisi kushawishi watu wote.",
+    "Alitumia mifano kushawishi darasa."
+   ]
+  },
+  {
+   "word": "kuhimiza",
+   "meaning": "kutoa moyo wa kufanya jambo",
+   "examples": [
+    "Walimu hujaribu kuhimiza usomaji nyumbani.",
+    "Tunapaswa kuhimiza ushirikiano kazini.",
+    "Maneno yake yalisaidia kuhimiza matumaini."
+   ]
+  },
+  {
+   "word": "kukadiria",
+   "meaning": "kutoa kiasi cha karibu bila uhakika kamili",
+   "examples": [
+    "Ni vigumu kukadiria gharama leo.",
+    "Alijifunza kukadiria umbali kwa macho.",
+    "Ripoti ilisaidia kukadiria mahitaji."
+   ]
+  },
+  {
+   "word": "kutambua",
+   "meaning": "kujua au kuona jambo kwa usahihi",
+   "examples": [
+    "Watoto hufundishwa kutambua alama muhimu.",
+    "Ni rahisi kutambua sauti yake.",
+    "Uzoefu humwezesha kutambua makosa."
+   ]
+  },
+  {
+   "word": "kusisitiza",
+   "meaning": "kutilia uzito jambo fulani",
+   "examples": [
+    "Mwalimu aliendelea kusisitiza usafi.",
+    "Wazazi hupenda kusisitiza adabu.",
+    "Ripoti inajaribu kusisitiza umuhimu wa muda."
+   ]
+  },
+  {
+   "word": "kuendeleza",
+   "meaning": "kukuza jambo hatua kwa hatua",
+   "examples": [
+    "Vikundi vinaweza kuendeleza vipaji vyao.",
+    "Ni busara kuendeleza ujuzi mpya.",
+    "Mradi huu utasaidia kuendeleza biashara ndogo."
+   ]
+  },
+  {
+   "word": "kupunguza",
+   "meaning": "kufanya kiasi kiwe kidogo",
+   "examples": [
+    "Tunajaribu kupunguza matumizi ya karatasi.",
+    "Lishe bora inaweza kupunguza uchovu.",
+    "Teknolojia husaidia kupunguza makosa."
+   ]
+  },
+  {
+   "word": "kuongeza",
+   "meaning": "kufanya kiasi kiwe kikubwa zaidi",
+   "examples": [
+    "Vitabu vizuri vinaweza kuongeza maarifa.",
+    "Zoezi hili litasaidia kuongeza kasi.",
+    "Tuongee namna ya kuongeza ubora."
+   ]
+  },
+  {
+   "word": "kuimarisha",
+   "meaning": "kufanya jambo liwe na uwezo mkubwa zaidi",
+   "examples": [
+    "Mazoezi yanaweza kuimarisha umakini.",
+    "Walitaka kuimarisha ushirikiano shuleni.",
+    "Mpango mpya utasaidia kuimarisha huduma."
+   ]
+  },
+  {
+   "word": "kubuni",
+   "meaning": "kuleta wazo jipya akilini",
+   "examples": [
+    "Anapenda kubuni michezo ya maneno.",
+    "Darasa lilijifunza kubuni suluhisho rahisi.",
+    "Washiriki waliombwa kubuni kauli mbiu."
+   ]
+  },
+  {
+   "word": "kuafikiana",
+   "meaning": "kuwa na makubaliano kuhusu jambo",
+   "examples": [
+    "Ni vyema kuafikiana kabla ya kuanza.",
+    "Wajumbe walishindwa kuafikiana haraka.",
+    "Tunahitaji kuafikiana kuhusu ratiba."
+   ]
+  },
+  {
+   "word": "kutekeleza",
+   "meaning": "kufanya lililopangwa lifanyike",
+   "examples": [
+    "Ni wakati wa kutekeleza mpango mzima.",
+    "Shirika litaanza kutekeleza mapendekezo.",
+    "Wanafunzi walijifunza kutekeleza maelekezo."
+   ]
+  },
+  {
+   "word": "kuhusisha",
+   "meaning": "kuunganisha jambo na jingine",
+   "examples": [
+    "Usikose kuhusisha ushahidi katika jibu.",
+    "Habari hii inaweza kuhusisha maeneo mengi.",
+    "Walitaka kuhusisha wazazi kwenye mradi."
+   ]
+  },
+  {
+   "word": "kuhamasisha",
+   "meaning": "kuamsha ari ya kutenda",
+   "examples": [
+    "Picha nzuri zinaweza kuhamasisha wasomaji.",
+    "Lengo letu ni kuhamasisha ubunifu.",
+    "Walimu walitaka kuhamasisha mazungumzo."
+   ]
+  },
+  {
+   "word": "kudumisha",
+   "meaning": "kuhifadhi hali nzuri iendelee",
+   "examples": [
+    "Ni muhimu kudumisha usafi wa darasa.",
+    "Tunapaswa kudumisha nidhamu kila siku.",
+    "Mazoea mazuri husaidia kudumisha umoja."
+   ]
+  },
+  {
+   "word": "juhudi",
+   "meaning": "bidii ya kufanya jambo",
+   "examples": [
+    "Kila siku juhudi huleta matokeo mazuri.",
+    "Wazazi waliona juhudi yake.",
+    "Bila juhudi hakuna maendeleo."
+   ]
+  },
+  {
+   "word": "nidhamu",
+   "meaning": "utii wa kanuni na mpangilio mzuri",
+   "examples": [
+    "Shule yetu inathamini nidhamu sana.",
+    "Katika shule yetu nidhamu hujengwa vizuri.",
+    "Wanafunzi walionyesha nidhamu uwanjani."
+   ]
+  },
+  {
+   "word": "ufanisi",
+   "meaning": "uwezo wa kupata matokeo mazuri bila upotevu",
+   "examples": [
+    "Teknolojia imeongeza ufanisi kazini.",
+    "Timu inahitaji ufanisi zaidi.",
+    "Ratiba nzuri huleta ufanisi."
+   ]
+  },
+  {
+   "word": "uadilifu",
+   "meaning": "tabia ya kusema kweli na kutenda sawa",
+   "examples": [
+    "Watu wengi huheshimu uadilifu.",
+    "Biashara ndogo ilijulikana kwa uadilifu.",
+    "Mwalimu alisisitiza uadilifu kwenye mtihani."
+   ]
+  },
+  {
+   "word": "uwajibikaji",
+   "meaning": "hali ya kukubali jukumu la matendo",
+   "examples": [
+    "Kazi hii inahitaji uwajibikaji mkubwa.",
+    "Wazazi hufundisha uwajibikaji mapema.",
+    "Kwa ujumla uwajibikaji hujenga imani."
+   ]
+  },
+  {
+   "word": "msimamo",
+   "meaning": "maoni ya mtu kuhusu jambo",
+   "examples": [
+    "Alieleza msimamo wake kwa utulivu.",
+    "Gazeti lilichapisha msimamo wa wahariri.",
+    "Ni muhimu kuwa na msimamo thabiti."
+   ]
+  },
+  {
+   "word": "mtazamo",
+   "meaning": "namna mtu anavyoona jambo",
+   "examples": [
+    "Kwa wengi mtazamo chanya husaidia kujifunza.",
+    "Walibadilisha mtazamo baada ya mjadala.",
+    "Kitabu kilitoa mtazamo mpya."
+   ]
+  },
+  {
+   "word": "mwelekeo",
+   "meaning": "njia au upande jambo linakoenda",
+   "examples": [
+    "Soko linaonyesha mwelekeo mzuri.",
+    "Ripoti ilibaini mwelekeo mpya.",
+    "Walijadili mwelekeo wa mradi."
+   ]
+  },
+  {
+   "word": "kipaumbele",
+   "meaning": "jambo linalopewa nafasi ya kwanza",
+   "examples": [
+    "Usafi ni kipaumbele shuleni.",
+    "Familia iliweka elimu kuwa kipaumbele.",
+    "Kwa sasa kipaumbele ni ubora."
+   ]
+  },
+  {
+   "word": "changamoto",
+   "meaning": "jambo gumu linalohitaji suluhisho",
+   "examples": [
+    "Kila somo lina changamoto zake.",
+    "Kwao changamoto mpya ilitokea mapema.",
+    "Waliona changamoto kama nafasi ya kujifunza."
+   ]
+  },
+  {
+   "word": "mazingira",
+   "meaning": "hali na vitu vinavyozunguka mahali",
+   "examples": [
+    "Katika kijiji mazingira safi huvutia wageni.",
+    "Watoto wanahitaji mazingira ya kujifunza.",
+    "Mradi utaboresha mazingira ya kazi."
+   ]
+  },
+  {
+   "word": "thamani",
+   "meaning": "ubora au umuhimu wa kitu",
+   "examples": [
+    "Kitabu hiki kina thamani kubwa.",
+    "Walijifunza kuthamini thamani ya muda.",
+    "Bidhaa bora huonyesha thamani yake."
+   ]
+  },
+  {
+   "word": "hoja",
+   "meaning": "sababu inayotumiwa kuunga mkono wazo",
+   "examples": [
+    "Alitoa hoja fupi lakini nzito.",
+    "Mjadala ulianza kwa hoja moja.",
+    "Waandishi hutegemea hoja wazi."
+   ]
+  },
+  {
+   "word": "dhana",
+   "meaning": "wazo la jumla kuhusu jambo",
+   "examples": [
+    "Kitabu kilieleza dhana kwa mifano.",
+    "Wanafunzi walijadili dhana mpya.",
+    "Si kila mtu alielewa dhana hiyo."
+   ]
+  },
+  {
+   "word": "ustahimilivu",
+   "meaning": "uwezo wa kuvumilia ugumu kwa muda",
+   "examples": [
+    "Mafanikio yanahitaji ustahimilivu wa kweli.",
+    "Katika mazoezi ustahimilivu ni muhimu.",
+    "Wazazi walifundisha ustahimilivu nyumbani."
+   ]
+  },
+  {
+   "word": "maarifa",
+   "meaning": "ujuzi na uelewa unaopatikana kwa kujifunza",
+   "examples": [
+    "Vitabu vimejaa maarifa muhimu.",
+    "Safari huongeza maarifa mapya.",
+    "Alitumia maarifa yake darasani."
+   ]
+  },
+  {
+   "word": "thabiti",
+   "meaning": "iliyokaa imara na kuaminika",
+   "examples": [
+    "Msimamo wake ulikuwa thabiti tangu mwanzo.",
+    "Ratiba thabiti husaidia kujifunza.",
+    "Ushahidi thabiti uliimarisha hoja."
+   ]
+  },
+  {
+   "word": "makini",
+   "meaning": "anayezingatia jambo kwa uangalifu mkubwa",
+   "examples": [
+    "Mwanafunzi huyo ni makini darasani.",
+    "Kuwa makini wakati wa kusoma.",
+    "Mhariri makini hugundua makosa madogo."
+   ]
+  },
+  {
+   "word": "hodari",
+   "meaning": "anayefanya jambo vizuri sana",
+   "examples": [
+    "Yule kijana ni hodari kwenye hesabu.",
+    "Mchezaji hodari alisaidia timu.",
+    "Waandishi hodari huchagua maneno vizuri."
+   ]
+  },
+  {
+   "word": "mahiri",
+   "meaning": "mwenye ustadi wa kiwango cha juu",
+   "examples": [
+    "Alionekana mahiri katika mjadala.",
+    "Fundi mahiri hupanga kazi vizuri.",
+    "Msimamizi mahiri huwasikiliza wote."
+   ]
+  }
+ ]
+}

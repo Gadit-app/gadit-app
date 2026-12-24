@@ -1,0 +1,874 @@
+{
+ "lang": "fr",
+ "no": [
+  [
+   "page",
+   "feuille:paper"
+  ],
+  [
+   "feuille",
+   "page:book-page"
+  ],
+  [
+   "cahier",
+   "page:book-page"
+  ],
+  [
+   "cahier",
+   "feuille:paper"
+  ],
+  [
+   "table",
+   "pied:object-support"
+  ],
+  [
+   "banc",
+   "pied:object-support"
+  ],
+  [
+   "arbre",
+   "feuille:leaf"
+  ],
+  [
+   "arbre",
+   "pied:plant-base"
+  ],
+  [
+   "gâteau",
+   "glace:dessert"
+  ],
+  [
+   "glace",
+   "gâteau"
+  ],
+  [
+   "orange",
+   "avocat:fruit"
+  ],
+  [
+   "avocat",
+   "orange:fruit"
+  ],
+  [
+   "bus",
+   "train"
+  ],
+  [
+   "train",
+   "bus"
+  ]
+ ],
+ "words": [
+  {
+   "w": "souris",
+   "n": "souris",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "petit rongeur gris",
+     "b": "a small gray mouse near a piece of cheese"
+    },
+    {
+     "id": "computer",
+     "g": "outil de main pour l'ordinateur",
+     "b": "a hand using a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "chien",
+   "n": "chien",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "animal qui aboie",
+     "b": "a happy dog with its tail up"
+    }
+   ]
+  },
+  {
+   "w": "lapin",
+   "n": "lapin",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "animal aux longues oreilles",
+     "b": "a rabbit sitting with long ears"
+    }
+   ]
+  },
+  {
+   "w": "poisson",
+   "n": "poisson",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "animal qui nage dans l'eau",
+     "b": "a small fish swimming in blue water"
+    }
+   ]
+  },
+  {
+   "w": "mère",
+   "n": "mère",
+   "t": "family",
+   "s": [
+    {
+     "id": "parent",
+     "g": "parent qui est une femme",
+     "b": "a mother holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "père",
+   "n": "père",
+   "t": "family",
+   "s": [
+    {
+     "id": "parent",
+     "g": "parent qui est un homme",
+     "b": "a father smiling with a child"
+    }
+   ]
+  },
+  {
+   "w": "oncle",
+   "n": "oncle",
+   "t": "family",
+   "s": [
+    {
+     "id": "uncle",
+     "g": "frère d'un parent",
+     "b": "an uncle visiting family"
+    }
+   ]
+  },
+  {
+   "w": "pied",
+   "n": "pied",
+   "t": "body",
+   "s": [
+    {
+     "id": "body",
+     "g": "partie au bout de la jambe",
+     "b": "a child's bare foot"
+    },
+    {
+     "id": "plant-base",
+     "g": "bas d'une plante",
+     "b": "the base of a flower in the soil"
+    },
+    {
+     "id": "object-support",
+     "g": "partie qui soutient un objet",
+     "b": "the leg of a table"
+    }
+   ]
+  },
+  {
+   "w": "dent",
+   "n": "dent",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "petit os dans la bouche",
+     "b": "a smiling mouth showing a tooth"
+    },
+    {
+     "id": "point",
+     "g": "pointe d'une scie ou d'un peigne",
+     "b": "close-up of one tooth of a comb"
+    }
+   ]
+  },
+  {
+   "w": "langue",
+   "n": "langue",
+   "t": "body",
+   "s": [
+    {
+     "id": "organ",
+     "g": "organe pour goûter et parler",
+     "b": "a child sticking out the tongue"
+    },
+    {
+     "id": "language",
+     "g": "façon de parler d'un pays"
+    }
+   ]
+  },
+  {
+   "w": "main",
+   "n": "main",
+   "t": "body",
+   "s": [
+    {
+     "id": "body",
+     "g": "partie au bout du bras",
+     "b": "an open hand with five fingers"
+    }
+   ]
+  },
+  {
+   "w": "bouton",
+   "n": "bouton",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing",
+     "g": "petite attache de chemise",
+     "b": "a shirt with a round button"
+    },
+    {
+     "id": "control",
+     "g": "petite commande à presser",
+     "b": "a finger pressing a round button"
+    },
+    {
+     "id": "bud",
+     "g": "fleur pas encore ouverte",
+     "b": "a flower bud on a stem"
+    }
+   ]
+  },
+  {
+   "w": "masque",
+   "n": "masque",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "costume",
+     "g": "objet de déguisement pour le visage",
+     "b": "a colorful carnival mask"
+    },
+    {
+     "id": "protection",
+     "g": "tissu devant le nez et la bouche",
+     "b": "a child wearing a face mask"
+    }
+   ]
+  },
+  {
+   "w": "pantalon",
+   "n": "pantalon",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing",
+     "g": "vêtement pour les jambes",
+     "b": "a pair of blue pants"
+    }
+   ]
+  },
+  {
+   "w": "bonnet",
+   "n": "bonnet",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing",
+     "g": "vêtement pour la tête",
+     "b": "a warm wool hat"
+    }
+   ]
+  },
+  {
+   "w": "feuille",
+   "n": "feuille",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "partie verte d'un arbre",
+     "b": "a green leaf on a branch"
+    },
+    {
+     "id": "paper",
+     "g": "morceau de papier mince",
+     "b": "a blank sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "mousse",
+   "n": "mousse",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moss",
+     "g": "petite plante douce et verte",
+     "b": "green moss on a rock"
+    },
+    {
+     "id": "foam",
+     "g": "plein de petites bulles",
+     "b": "white foam on soapy water"
+    }
+   ]
+  },
+  {
+   "w": "étoile",
+   "n": "étoile",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "point brillant dans le ciel",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "personne très connue du spectacle"
+    },
+    {
+     "id": "shape",
+     "g": "forme à plusieurs pointes",
+     "b": "a yellow five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "arbre",
+   "n": "arbre",
+   "t": "nature",
+   "s": [
+    {
+     "id": "plant",
+     "g": "grande plante avec tronc",
+     "b": "a tall tree with a brown trunk"
+    }
+   ]
+  },
+  {
+   "w": "nuage",
+   "n": "nuage",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "masse blanche dans le ciel",
+     "b": "a fluffy white cloud"
+    }
+   ]
+  },
+  {
+   "w": "avocat",
+   "n": "avocat",
+   "t": "people",
+   "s": [
+    {
+     "id": "lawyer",
+     "g": "personne qui défend quelqu'un au tribunal"
+    },
+    {
+     "id": "fruit",
+     "g": "fruit vert à gros noyau",
+     "b": "a cut avocado showing the pit"
+    }
+   ]
+  },
+  {
+   "w": "ami",
+   "n": "ami",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "personne qu'on aime bien",
+     "b": "two children smiling together"
+    }
+   ]
+  },
+  {
+   "w": "voisin",
+   "n": "voisin",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "personne qui habite à côté",
+     "b": "a neighbor waving from next door"
+    }
+   ]
+  },
+  {
+   "w": "verre",
+   "n": "verre",
+   "t": "home",
+   "s": [
+    {
+     "id": "material",
+     "g": "matière transparente et cassante",
+     "b": "a clear glass window"
+    },
+    {
+     "id": "cup",
+     "g": "récipient pour boire",
+     "b": "a drinking glass filled with water"
+    }
+   ]
+  },
+  {
+   "w": "table",
+   "n": "table",
+   "t": "home",
+   "s": [
+    {
+     "id": "furniture",
+     "g": "meuble avec un plateau",
+     "b": "a wooden table with four legs"
+    },
+    {
+     "id": "chart",
+     "g": "liste en lignes et colonnes",
+     "b": "a simple multiplication table grid"
+    }
+   ]
+  },
+  {
+   "w": "lampe",
+   "n": "lampe",
+   "t": "home",
+   "s": [
+    {
+     "id": "object",
+     "g": "objet qui fait de la lumière",
+     "b": "a lamp shining on a table"
+    }
+   ]
+  },
+  {
+   "w": "porte",
+   "n": "porte",
+   "t": "home",
+   "s": [
+    {
+     "id": "object",
+     "g": "panneau pour entrer ou sortir",
+     "b": "an open door in a wall"
+    }
+   ]
+  },
+  {
+   "w": "orange",
+   "n": "orange",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "agrume rond et juteux",
+     "b": "a whole orange and a slice"
+    },
+    {
+     "id": "color",
+     "g": "couleur entre rouge et jaune",
+     "b": "an orange paint splash"
+    }
+   ]
+  },
+  {
+   "w": "glace",
+   "n": "glace",
+   "t": "food",
+   "s": [
+    {
+     "id": "ice",
+     "g": "eau devenue très froide",
+     "b": "ice cubes on a plate"
+    },
+    {
+     "id": "dessert",
+     "g": "dessert très froid et sucré",
+     "b": "an ice cream cone with two scoops"
+    },
+    {
+     "id": "mirror",
+     "g": "surface qui montre ton visage",
+     "b": "a child looking in a mirror"
+    }
+   ]
+  },
+  {
+   "w": "gâteau",
+   "n": "gâteau",
+   "t": "food",
+   "s": [
+    {
+     "id": "food",
+     "g": "dessert cuit et sucré",
+     "b": "a birthday cake with candles"
+    }
+   ]
+  },
+  {
+   "w": "soupe",
+   "n": "soupe",
+   "t": "food",
+   "s": [
+    {
+     "id": "food",
+     "g": "plat liquide chaud",
+     "b": "a bowl of hot soup"
+    }
+   ]
+  },
+  {
+   "w": "porter",
+   "n": "porter",
+   "t": "actions",
+   "s": [
+    {
+     "id": "carry",
+     "g": "tenir ou emmener avec soi",
+     "b": "a child carrying a school bag"
+    },
+    {
+     "id": "wear",
+     "g": "avoir sur soi comme vêtement",
+     "b": "a child wearing a red coat"
+    }
+   ]
+  },
+  {
+   "w": "jouer",
+   "n": "jouer",
+   "t": "actions",
+   "s": [
+    {
+     "id": "game",
+     "g": "s'amuser avec un jeu",
+     "b": "children playing a board game"
+    },
+    {
+     "id": "music",
+     "g": "faire de la musique",
+     "b": "a child playing the piano"
+    },
+    {
+     "id": "act",
+     "g": "faire un rôle sur scène",
+     "b": "a child acting in a school play"
+    }
+   ]
+  },
+  {
+   "w": "sentir",
+   "n": "sentir",
+   "t": "actions",
+   "s": [
+    {
+     "id": "smell",
+     "g": "percevoir une odeur",
+     "b": "a child smelling a flower"
+    },
+    {
+     "id": "feel",
+     "g": "avoir une sensation"
+    }
+   ]
+  },
+  {
+   "w": "compter",
+   "n": "compter",
+   "t": "actions",
+   "s": [
+    {
+     "id": "count",
+     "g": "dire les nombres dans l'ordre",
+     "b": "a child counting on fingers"
+    },
+    {
+     "id": "matter",
+     "g": "être important"
+    }
+   ]
+  },
+  {
+   "w": "servir",
+   "n": "servir",
+   "t": "actions",
+   "s": [
+    {
+     "id": "serve",
+     "g": "donner à manger ou boire",
+     "b": "a child serving juice at the table"
+    },
+    {
+     "id": "useful",
+     "g": "être utile"
+    }
+   ]
+  },
+  {
+   "w": "marcher",
+   "n": "marcher",
+   "t": "actions",
+   "s": [
+    {
+     "id": "walk",
+     "g": "avancer avec ses jambes",
+     "b": "a child walking on a path"
+    },
+    {
+     "id": "work",
+     "g": "bien fonctionner"
+    }
+   ]
+  },
+  {
+   "w": "vélo",
+   "n": "vélo",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "engin à deux roues",
+     "b": "a blue bicycle"
+    }
+   ]
+  },
+  {
+   "w": "bus",
+   "n": "bus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "grand véhicule de ville",
+     "b": "a city bus at a stop"
+    }
+   ]
+  },
+  {
+   "w": "train",
+   "n": "train",
+   "t": "transport",
+   "s": [
+    {
+     "id": "vehicle",
+     "g": "long véhicule sur rails",
+     "b": "a train on railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "carte",
+   "n": "carte",
+   "t": "school",
+   "s": [
+    {
+     "id": "map",
+     "g": "dessin d'un pays ou lieu",
+     "b": "a colorful map with rivers and roads"
+    },
+    {
+     "id": "card",
+     "g": "petit carton pour un jeu",
+     "b": "a playing card with hearts"
+    }
+   ]
+  },
+  {
+   "w": "page",
+   "n": "page",
+   "t": "school",
+   "s": [
+    {
+     "id": "book-page",
+     "g": "un côté d'une feuille dans un livre",
+     "b": "an open book showing one page"
+    },
+    {
+     "id": "web-page",
+     "g": "écran d'un site internet",
+     "b": "a simple website page on a computer screen"
+    }
+   ]
+  },
+  {
+   "w": "règle",
+   "n": "règle",
+   "t": "school",
+   "s": [
+    {
+     "id": "ruler",
+     "g": "bande droite pour tracer",
+     "b": "a school ruler beside a pencil"
+    },
+    {
+     "id": "rule",
+     "g": "consigne à respecter"
+    }
+   ]
+  },
+  {
+   "w": "cahier",
+   "n": "cahier",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "livre de feuilles pour l'école",
+     "b": "a school notebook with lines"
+    }
+   ]
+  },
+  {
+   "w": "joie",
+   "n": "joie",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "feeling",
+     "g": "grand bonheur qui fait sourire",
+     "b": "a child jumping with joy"
+    }
+   ]
+  },
+  {
+   "w": "peur",
+   "n": "peur",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "feeling",
+     "g": "sentiment quand quelque chose inquiète"
+    }
+   ]
+  },
+  {
+   "w": "calme",
+   "n": "calme",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "state",
+     "g": "état sans bruit ni agitation"
+    }
+   ]
+  },
+  {
+   "w": "géant",
+   "n": "géant",
+   "t": "size",
+   "s": [
+    {
+     "id": "size",
+     "g": "beaucoup plus grand que normal",
+     "b": "a giant-sized apple beside a normal one"
+    }
+   ]
+  },
+  {
+   "w": "minuscule",
+   "n": "minuscule",
+   "t": "size",
+   "s": [
+    {
+     "id": "size",
+     "g": "très très petit",
+     "b": "a tiny ant beside a leaf"
+    }
+   ]
+  },
+  {
+   "w": "énorme",
+   "n": "énorme",
+   "t": "size",
+   "s": [
+    {
+     "id": "size",
+     "g": "vraiment très grand",
+     "b": "a very large pumpkin"
+    }
+   ]
+  },
+  {
+   "w": "banc",
+   "n": "banc",
+   "t": "places",
+   "s": [
+    {
+     "id": "bench",
+     "g": "siège long pour plusieurs personnes",
+     "b": "a park bench"
+    },
+    {
+     "id": "school",
+     "g": "groupe de poissons ensemble",
+     "b": "a school of fish swimming together"
+    }
+   ]
+  },
+  {
+   "w": "tour",
+   "n": "tour",
+   "t": "places",
+   "s": [
+    {
+     "id": "tower",
+     "g": "bâtiment très haut",
+     "b": "a tall stone tower"
+    },
+    {
+     "id": "turn",
+     "g": "moment où c'est à toi"
+    }
+   ]
+  },
+  {
+   "w": "parc",
+   "n": "parc",
+   "t": "places",
+   "s": [
+    {
+     "id": "place",
+     "g": "grand jardin public",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "balle",
+   "n": "balle",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy",
+     "g": "objet rond pour jouer",
+     "b": "a red ball bouncing"
+    }
+   ]
+  },
+  {
+   "w": "poupée",
+   "n": "poupée",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy",
+     "g": "jouet en forme de personne",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "puzzle",
+   "n": "puzzle",
+   "t": "play",
+   "s": [
+    {
+     "id": "game",
+     "g": "jeu d'image à assembler",
+     "b": "a child putting puzzle pieces together"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "kids": [
+  {
+   "word": "kat",
+   "meaning": "Een zacht dier dat vaak in huis woont en miauwt.",
+   "examples": [
+    "Ik zie de kat daar.",
+    "De kat slaapt op de stoel.",
+    "Mila aait de kat zacht."
+   ]
+  },
+  {
+   "word": "hond",
+   "meaning": "Een dier dat vaak blaft en graag met mensen meegaat.",
+   "examples": [
+    "De hond rent in de tuin.",
+    "Ik geef de hond water.",
+    "De hond wacht bij de deur."
+   ]
+  },
+  {
+   "word": "vogel",
+   "meaning": "Een dier met veren en vleugels dat vaak kan vliegen.",
+   "examples": [
+    "Een vogel zit op het dak.",
+    "Ik hoor de vogel fluiten.",
+    "De vogel pikt wat zaad."
+   ]
+  },
+  {
+   "word": "vis",
+   "meaning": "Een dier in het water met vinnen en een staart.",
+   "examples": [
+    "De vis zwemt in het water.",
+    "Ik teken een vis vandaag.",
+    "De vis heeft een staart."
+   ]
+  },
+  {
+   "word": "boom",
+   "meaning": "Een hoge plant met een stam en takken.",
+   "examples": [
+    "De boom staat in de tuin.",
+    "Wij zien een boom daar.",
+    "In de boom zit een vogel."
+   ]
+  },
+  {
+   "word": "bloem",
+   "meaning": "Een plant met mooie blaadjes en vaak een fijne geur.",
+   "examples": [
+    "De bloem staat in een vaas.",
+    "Ik ruik de bloem graag.",
+    "De bloem heeft gele blaadjes."
+   ]
+  },
+  {
+   "word": "gras",
+   "meaning": "Groene sprietjes die op veel velden en in tuinen groeien.",
+   "examples": [
+    "Het gras is nat buiten.",
+    "Wij zitten op het gras samen.",
+    "In het gras ligt een bal."
+   ]
+  },
+  {
+   "word": "regen",
+   "meaning": "Water dat uit de lucht valt.",
+   "examples": [
+    "De regen tikt op het raam.",
+    "Wij horen de regen buiten.",
+    "Na de regen glimt de straat."
+   ]
+  },
+  {
+   "word": "zon",
+   "meaning": "De grote felle ster die overdag licht geeft.",
+   "examples": [
+    "De zon schijnt in de tuin.",
+    "Met de zon wordt het warm.",
+    "Ik teken de zon bovenaan."
+   ]
+  },
+  {
+   "word": "wolk",
+   "meaning": "Een witte of grijze vlek hoog in de lucht.",
+   "examples": [
+    "Een wolk drijft in de lucht.",
+    "Die wolk is heel wit.",
+    "Achter de wolk zit de zon."
+   ]
+  },
+  {
+   "word": "jas",
+   "meaning": "Kleding die je over je trui draagt buiten.",
+   "examples": [
+    "Ik hang de jas aan de kapstok.",
+    "De jas is warm buiten.",
+    "Papa zoekt de jas snel."
+   ]
+  },
+  {
+   "word": "broek",
+   "meaning": "Kleding met twee pijpen voor je benen.",
+   "examples": [
+    "De broek ligt op het bed.",
+    "Ik trek de broek aan.",
+    "De broek heeft een zak."
+   ]
+  },
+  {
+   "word": "sok",
+   "meaning": "Zacht kledingstuk voor je voet in een schoen.",
+   "examples": [
+    "In de lade ligt een sok.",
+    "Ik vind de sok zacht.",
+    "De sok past in de schoen."
+   ]
+  },
+  {
+   "word": "schoen",
+   "meaning": "Iets dat je aan je voet draagt buiten.",
+   "examples": [
+    "Mijn schoen staat bij de deur.",
+    "Ik maak de schoen schoon.",
+    "In de schoen zit zand."
+   ]
+  },
+  {
+   "word": "tafel",
+   "meaning": "Een meubel met een blad en poten.",
+   "examples": [
+    "Op de tafel staat fruit.",
+    "Wij zitten aan de tafel samen.",
+    "Onder de tafel ligt een bal."
+   ]
+  },
+  {
+   "word": "stoel",
+   "meaning": "Een meubel om op te zitten.",
+   "examples": [
+    "Oma zit op de stoel rustig.",
+    "De stoel staat bij het raam.",
+    "Ik schuif de stoel terug."
+   ]
+  },
+  {
+   "word": "bed",
+   "meaning": "De plek waar je 's nachts ligt.",
+   "examples": [
+    "Mijn bed staat naast het raam.",
+    "De knuffel ligt op het bed.",
+    "Naast het bed staan schoenen."
+   ]
+  },
+  {
+   "word": "raam",
+   "meaning": "Glas in de muur waardoor je naar buiten kijkt.",
+   "examples": [
+    "Het raam is open vandaag.",
+    "Ik kijk door het raam naar buiten.",
+    "Op het raam valt regen."
+   ]
+  },
+  {
+   "word": "deur",
+   "meaning": "Een deel van een muur dat open en dicht kan.",
+   "examples": [
+    "De deur staat nog open.",
+    "Ik klop op de deur zacht.",
+    "Achter de deur hangen jassen."
+   ]
+  },
+  {
+   "word": "appel",
+   "meaning": "Een ronde vrucht die vaak rood of groen is.",
+   "examples": [
+    "De appel ligt op de tafel.",
+    "Ik eet een appel graag.",
+    "In mijn tas zit een appel."
+   ]
+  },
+  {
+   "word": "brood",
+   "meaning": "Eten van deeg dat je vaak bij ontbijt eet.",
+   "examples": [
+    "Bij het ontbijt eet ik brood met kaas.",
+    "Het brood ligt in de trommel.",
+    "Mama snijdt het brood thuis."
+   ]
+  },
+  {
+   "word": "melk",
+   "meaning": "Een witte drank die veel kinderen graag drinken.",
+   "examples": [
+    "In het glas zit melk klaar.",
+    "Ik drink graag melk erbij.",
+    "Voor de pap is melk nodig."
+   ]
+  },
+  {
+   "word": "soep",
+   "meaning": "Warm eten dat je uit een kom eet.",
+   "examples": [
+    "In de kom zit soep warm.",
+    "Wij eten soep met brood.",
+    "De soep ruikt heel lekker."
+   ]
+  },
+  {
+   "word": "lepel",
+   "meaning": "Een ding waarmee je eten uit een kom schept.",
+   "examples": [
+    "Met de lepel eet ik soep.",
+    "De lepel ligt naast het bord.",
+    "Ik roer met de lepel zacht."
+   ]
+  },
+  {
+   "word": "boek",
+   "meaning": "Iets met bladzijden om in te lezen.",
+   "examples": [
+    "In het boek staat een plaatje.",
+    "Ik lees een boek voor het slapen.",
+    "Het boek ligt in mijn tas."
+   ]
+  },
+  {
+   "word": "pen",
+   "meaning": "Een ding waarmee je op papier schrijft.",
+   "examples": [
+    "Met de pen schrijf ik mijn naam.",
+    "De pen ligt op tafel.",
+    "Ik zoek een pen in mijn la."
+   ]
+  },
+  {
+   "word": "school",
+   "meaning": "Een plek waar kinderen leren en spelen.",
+   "examples": [
+    "Na het ontbijt ga ik naar school.",
+    "Bij de school staat een fiets.",
+    "In de school hangt een klok."
+   ]
+  },
+  {
+   "word": "fiets",
+   "meaning": "Een ding met twee wielen waarop je trapt.",
+   "examples": [
+    "Mijn fiets staat in de schuur.",
+    "Ik ga met de fiets naar school.",
+    "Op de fiets zit een bel."
+   ]
+  },
+  {
+   "word": "bal",
+   "meaning": "Rond speelgoed om mee te gooien of te rollen.",
+   "examples": [
+    "De bal rolt over het gras.",
+    "Ik gooi de bal naar jou.",
+    "Onder de kast ligt een bal."
+   ]
+  },
+  {
+   "word": "pop",
+   "meaning": "Speelgoed dat lijkt op een kind of mens.",
+   "examples": [
+    "De pop zit op het bed.",
+    "Sara kamt de pop rustig.",
+    "In de tas ligt een pop."
+   ]
+  },
+  {
+   "word": "rood",
+   "meaning": "Dat is de kleur van veel aardbeien en rozen.",
+   "examples": [
+    "De appel is rood en rond.",
+    "Mijn trui is rood vandaag.",
+    "De tomaat is rood van buiten."
+   ]
+  },
+  {
+   "word": "hand",
+   "meaning": "Dit deel aan je arm heeft vingers.",
+   "examples": [
+    "Op mijn hand zit verf.",
+    "Ik was mijn hand met water.",
+    "In je hand past een steen."
+   ]
+  },
+  {
+   "word": "neus",
+   "meaning": "Daarmee ruik je en haal je adem.",
+   "examples": [
+    "Op mijn neus zit een sproet.",
+    "Met je neus ruik je soep.",
+    "Mijn neus is koud buiten."
+   ]
+  },
+  {
+   "word": "mama",
+   "meaning": "Je moeder noem je vaak zo.",
+   "examples": [
+    "Mijn mama leest een boek.",
+    "In de keuken staat mama al.",
+    "Ik geef mama een tekening."
+   ]
+  },
+  {
+   "word": "opa",
+   "meaning": "De vader van je vader of moeder.",
+   "examples": [
+    "Mijn opa fietst heel graag.",
+    "Bij opa drink ik melk.",
+    "Voor het slapen leest opa een verhaal."
+   ]
+  },
+  {
+   "word": "blij",
+   "meaning": "Zo voel je je als iets fijn is.",
+   "examples": [
+    "Ik ben blij met mijn tekening.",
+    "Zij kijkt blij naar de taart.",
+    "We zijn blij op het plein."
+   ]
+  },
+  {
+   "word": "boos",
+   "meaning": "Zo voel je je als iets niet gaat zoals jij wilt.",
+   "examples": [
+    "Hij kijkt boos naar de vloer.",
+    "Ik ben boos om het wachten.",
+    "De juf blijft rustig als ik boos ben."
+   ]
+  },
+  {
+   "word": "lopen",
+   "meaning": "Stap voor stap vooruitgaan met je benen.",
+   "examples": [
+    "Wij gaan lopen naar het park.",
+    "Ik kan lopen zonder hulp.",
+    "Na de bel gaan we lopen naar buiten."
+   ]
+  },
+  {
+   "word": "slapen",
+   "meaning": "Met je ogen dicht rusten in bed.",
+   "examples": [
+    "Na het verhaal ga ik slapen in bed.",
+    "De beer wil slapen in het bed.",
+    "Baby gaat slapen na de fles."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "veerkrachtig",
+   "meaning": "mentaal sterk na tegenslag",
+   "examples": [
+    "Na kritiek blijft zij veerkrachtig in de klas.",
+    "Een veerkrachtig team leert snel van fouten.",
+    "Door rust te nemen bleef hij veerkrachtig op drukke dagen."
+   ]
+  },
+  {
+   "word": "nauwkeurig",
+   "meaning": "met veel aandacht voor details en weinig fouten",
+   "examples": [
+    "De leerling werkt nauwkeurig aan elke oefening.",
+    "Bij dat vak is nauwkeurig lezen erg belangrijk.",
+    "Zij blijft nauwkeurig ook onder tijdsdruk."
+   ]
+  },
+  {
+   "word": "oprecht",
+   "meaning": "eerlijk en zonder verborgen bedoelingen",
+   "examples": [
+    "Zijn excuus klonk oprecht voor de hele groep.",
+    "Ik waardeer een oprecht antwoord altijd meer.",
+    "Zij bleef oprecht tijdens het gesprek."
+   ]
+  },
+  {
+   "word": "bescheiden",
+   "meaning": "niet geneigd zichzelf belangrijker te maken",
+   "examples": [
+    "Ondanks succes blijft hij bescheiden in de klas.",
+    "Zij reageerde bescheiden op het compliment.",
+    "Een bescheiden houding maakt samenwerking vaak makkelijker."
+   ]
+  },
+  {
+   "word": "zelfstandig",
+   "meaning": "in staat om zonder hulp te handelen",
+   "examples": [
+    "Vanaf morgen werkt zij zelfstandig aan het project.",
+    "Hij werd snel zelfstandig bij lastige opdrachten.",
+    "Een zelfstandig kind plant vaak eerder vooruit."
+   ]
+  },
+  {
+   "word": "degelijk",
+   "meaning": "van goede kwaliteit en betrouwbaar",
+   "examples": [
+    "Die tas voelt degelijk in dagelijks gebruik.",
+    "We kozen een degelijk plan voor het werkstuk.",
+    "Het verslag is degelijk en helder geschreven."
+   ]
+  },
+  {
+   "word": "bedachtzaam",
+   "meaning": "rustig en zorgvuldig in oordeel of gedrag",
+   "examples": [
+    "Hij antwoordde bedachtzaam op elke vraag.",
+    "Een bedachtzaam leider luistert eerst goed.",
+    "Zij bleef bedachtzaam tijdens de bespreking."
+   ]
+  },
+  {
+   "word": "toewijding",
+   "meaning": "volhardende inzet voor een taak of doel",
+   "examples": [
+    "Hun toewijding valt elke dag op.",
+    "Met toewijding leer je sneller bij.",
+    "De coach prees haar toewijding aan het team."
+   ]
+  },
+  {
+   "word": "inzicht",
+   "meaning": "helder begrip van een situatie of onderwerp",
+   "examples": [
+    "Door dat boek kreeg ik meer inzicht in taal.",
+    "Zijn inzicht helpt bij moeilijke keuzes.",
+    "Met oefening groeit inzicht vaak vanzelf."
+   ]
+  },
+  {
+   "word": "samenhang",
+   "meaning": "logisch verband tussen onderdelen",
+   "examples": [
+    "In haar verhaal zit duidelijke samenhang tussen de scènes.",
+    "De docent legde de samenhang rustig uit.",
+    "Zonder samenhang wordt een tekst snel onduidelijk."
+   ]
+  },
+  {
+   "word": "vooruitgang",
+   "meaning": "beweging naar een beter resultaat",
+   "examples": [
+    "Na twee weken zagen we echte vooruitgang.",
+    "Kleine stappen geven vaak meer vooruitgang dan haast.",
+    "De trainer wees op vooruitgang in techniek."
+   ]
+  },
+  {
+   "word": "vermogen",
+   "meaning": "capaciteit om iets te kunnen",
+   "examples": [
+    "Zijn vermogen om te onthouden is opvallend groot.",
+    "Met oefening groeit vermogen tot concentratie.",
+    "Iedereen heeft vermogen om bij te leren."
+   ]
+  },
+  {
+   "word": "invloed",
+   "meaning": "kracht om iets of iemand te sturen",
+   "examples": [
+    "Muziek heeft invloed op mijn stemming.",
+    "De docent had veel invloed op haar keuze.",
+    "Sociale media hebben invloed op taalgebruik."
+   ]
+  },
+  {
+   "word": "voorwaarde",
+   "meaning": "eis waaraan eerst moet zijn voldaan",
+   "examples": [
+    "Rust is een belangrijke voorwaarde voor concentratie.",
+    "Als voorwaarde gold een nette planning.",
+    "Duidelijkheid blijft een voorwaarde voor goed overleg."
+   ]
+  },
+  {
+   "word": "eigenschap",
+   "meaning": "kenmerk dat iemand of iets typeert",
+   "examples": [
+    "Geduld is een nuttige eigenschap bij leren.",
+    "Die eigenschap zie je ook bij haar broer.",
+    "Betrouwbaarheid blijft een gewaardeerde eigenschap op school."
+   ]
+  },
+  {
+   "word": "behoefte",
+   "meaning": "gevoel dat iets nodig is",
+   "examples": [
+    "Na die les had ik behoefte aan stilte.",
+    "Veel lezers hebben behoefte aan heldere uitleg.",
+    "Bij stress groeit soms behoefte aan structuur."
+   ]
+  },
+  {
+   "word": "gelegenheid",
+   "meaning": "geschikt moment om iets te doen",
+   "examples": [
+    "Tijdens de pauze kreeg ik gelegenheid voor een vraag.",
+    "Zij zag geen gelegenheid om te reageren.",
+    "Bij die workshop is er gelegenheid tot oefenen."
+   ]
+  },
+  {
+   "word": "omgeving",
+   "meaning": "gebied of sfeer rond iemand of iets",
+   "examples": [
+    "Een rustige omgeving helpt bij huiswerk.",
+    "In die omgeving leer ik sneller.",
+    "De bibliotheek biedt een fijne omgeving voor lezen."
+   ]
+  },
+  {
+   "word": "aanpak",
+   "meaning": "manier waarop iets wordt uitgevoerd",
+   "examples": [
+    "Zijn aanpak werkt goed bij lastige taken.",
+    "We bespraken een andere aanpak voor het probleem.",
+    "Met een rustige aanpak kom je vaak verder."
+   ]
+  },
+  {
+   "word": "overwegen",
+   "meaning": "goed nadenken over een keuze",
+   "examples": [
+    "We moeten overwegen wat nu het slimst is.",
+    "Zij wil overwegen of die cursus past.",
+    "Voor je beslist kun je overwegen wat nodig is."
+   ]
+  },
+  {
+   "word": "benaderen",
+   "meaning": "naar iemand of iets toe gaan",
+   "examples": [
+    "Je kunt de docent rustig benaderen na de les.",
+    "Wij willen het onderwerp stap voor stap benaderen.",
+    "Zij durfde de nieuwe groep snel te benaderen."
+   ]
+  },
+  {
+   "word": "vermijden",
+   "meaning": "uit de weg gaan",
+   "examples": [
+    "Probeer haast bij deze opdracht te vermijden.",
+    "Hij wil drukte in de ochtend vermijden.",
+    "We konden misverstanden met duidelijke afspraken vermijden."
+   ]
+  },
+  {
+   "word": "benadrukken",
+   "meaning": "extra aandacht geven aan een punt",
+   "examples": [
+    "De spreker wilde benadrukken hoe belangrijk rust is.",
+    "In het verslag moet je de kern benadrukken.",
+    "Zij bleef benadrukken dat oefening helpt."
+   ]
+  },
+  {
+   "word": "beschikken",
+   "meaning": "hebben of kunnen gebruiken",
+   "examples": [
+    "Veel leerlingen beschikken over genoeg talent.",
+    "Wij beschikken nu over meer tijd.",
+    "Een team kan beschikken over sterke ideeën."
+   ]
+  },
+  {
+   "word": "behouden",
+   "meaning": "niet kwijtraken of laten verdwijnen",
+   "examples": [
+    "Het is lastig om focus te behouden tijdens lawaai.",
+    "Zij wil haar eigen stijl behouden.",
+    "Met herhaling kun je kennis langer behouden."
+   ]
+  },
+  {
+   "word": "vaststellen",
+   "meaning": "met zekerheid bepalen",
+   "examples": [
+    "De docent kon vaststellen dat iedereen meedeed.",
+    "We moeten eerst vaststellen wat ontbreekt.",
+    "Daarna kun je vaststellen welke stap volgt."
+   ]
+  },
+  {
+   "word": "streven",
+   "meaning": "gericht proberen iets te bereiken",
+   "examples": [
+    "Veel leerlingen streven naar meer zelfstandigheid.",
+    "Wij blijven streven naar duidelijke teksten.",
+    "Zij wil streven naar rust in haar planning."
+   ]
+  },
+  {
+   "word": "vermoeden",
+   "meaning": "denken dat iets waarschijnlijk waar is",
+   "examples": [
+    "Ik begin te vermoeden dat hij gelijk heeft.",
+    "Zij kon vermoeden wat de uitkomst werd.",
+    "We mogen vermoeden dat oefening helpt."
+   ]
+  },
+  {
+   "word": "erkennen",
+   "meaning": "toegeven dat iets waar of geldig is",
+   "examples": [
+    "Hij moest erkennen dat de planning beter kon.",
+    "Soms is het lastig om een fout te erkennen.",
+    "Wij kunnen erkennen hoe veel zij leerde."
+   ]
+  },
+  {
+   "word": "vergelijken",
+   "meaning": "naast elkaar leggen om verschillen te zien",
+   "examples": [
+    "Je kunt twee teksten goed vergelijken op stijl.",
+    "Wij willen eerst de opties vergelijken.",
+    "Zij leerde cijfers vergelijken zonder haast."
+   ]
+  },
+  {
+   "word": "rechtvaardigen",
+   "meaning": "aannemelijk maken dat iets terecht is",
+   "examples": [
+    "Het is lastig om die keuze te rechtvaardigen.",
+    "Kun je rechtvaardigen waarom dit plan beter is.",
+    "Zij moest rechtvaardigen dat extra tijd nodig was."
+   ]
+  },
+  {
+   "word": "ontwikkelen",
+   "meaning": "geleidelijk verder vormen of verbeteren",
+   "examples": [
+    "Met lezen kun je een brede woordenschat ontwikkelen.",
+    "Zij wil een vaste routine ontwikkelen.",
+    "Kinderen kunnen vroeg verantwoordelijkheid ontwikkelen."
+   ]
+  },
+  {
+   "word": "aanpassen",
+   "meaning": "veranderen zodat het beter past",
+   "examples": [
+    "We moeten het schema aanpassen aan de groep.",
+    "Zij kan haar toon snel aanpassen.",
+    "Soms moet je een plan aanpassen na feedback."
+   ]
+  },
+  {
+   "word": "bevorderen",
+   "meaning": "helpen vooruit te gaan",
+   "examples": [
+    "Rust kan concentratie sterk bevorderen.",
+    "Goede voorbeelden bevorderen snel begrip.",
+    "Een heldere structuur kan samenwerking bevorderen."
+   ]
+  },
+  {
+   "word": "ondersteunen",
+   "meaning": "hulp geven aan iemand of iets",
+   "examples": [
+    "Vrienden kunnen elkaar ondersteunen bij huiswerk.",
+    "Grafieken ondersteunen vaak een uitleg.",
+    "Wij willen het nieuwe plan ondersteunen."
+   ]
+  },
+  {
+   "word": "signaleren",
+   "meaning": "opmerken en melden",
+   "examples": [
+    "De mentor kon vroeg signaleren waar hulp nodig was.",
+    "Ouders leren vaak snel signaleren wat speelt.",
+    "Je moet signaleren wanneer aandacht verslapt."
+   ]
+  },
+  {
+   "word": "verduidelijken",
+   "meaning": "duidelijker maken met extra uitleg",
+   "examples": [
+    "De docent kon de regel goed verduidelijken.",
+    "Een schema kan de inhoud verduidelijken.",
+    "Wil je verduidelijken waarom dit voorbeeld past."
+   ]
+  },
+  {
+   "word": "onderscheiden",
+   "meaning": "het verschil kunnen zien",
+   "examples": [
+    "Jonge lezers leren feiten en meningen onderscheiden.",
+    "Je kunt kleuren soms lastig onderscheiden.",
+    "Wij moeten hoofdzaak en detail onderscheiden."
+   ]
+  },
+  {
+   "word": "herstellen",
+   "meaning": "weer in goede staat brengen",
+   "examples": [
+    "Na een pauze kon hij zijn focus herstellen.",
+    "We willen het vertrouwen stap voor stap herstellen.",
+    "Met oefening kun je een fout patroon herstellen."
+   ]
+  },
+  {
+   "word": "waarborgen",
+   "meaning": "ervoor zorgen dat iets zeker blijft",
+   "examples": [
+    "Duidelijke regels kunnen rust waarborgen in de klas.",
+    "Wij willen kwaliteit waarborgen bij elke tekst.",
+    "Goede afspraken helpen om eerlijkheid te waarborgen."
+   ]
+  }
+ ]
+}

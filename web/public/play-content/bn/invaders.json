@@ -1,0 +1,920 @@
+{
+ "lang": "bn",
+ "no": [
+  [
+   "পা",
+   "জুতো"
+  ],
+  [
+   "মাথা",
+   "টুপি"
+  ],
+  [
+   "মুখ",
+   "চোখ:eye"
+  ],
+  [
+   "মুখ",
+   "কান:ear"
+  ],
+  [
+   "মুখ",
+   "দাঁত:tooth"
+  ],
+  [
+   "মুখ",
+   "পাশ:side"
+  ],
+  [
+   "পাতা",
+   "ডাল:branch"
+  ],
+  [
+   "ডাল",
+   "পাতা:leaf"
+  ],
+  [
+   "খাতা",
+   "পাতা:page"
+  ],
+  [
+   "খাতা",
+   "নোট:short-note"
+  ],
+  [
+   "খাতা",
+   "স্কুল"
+  ],
+  [
+   "লাইন",
+   "ট্রেন"
+  ],
+  [
+   "জামা",
+   "জুতো"
+  ],
+  [
+   "জামা",
+   "টুপি"
+  ],
+  [
+   "জামা",
+   "হার:necklace"
+  ],
+  [
+   "হার",
+   "জামা:clothing"
+  ],
+  [
+   "তার",
+   "পাখা:fan"
+  ],
+  [
+   "পাখা",
+   "তার:wire"
+  ],
+  [
+   "গোল",
+   "কাপ:tournament"
+  ],
+  [
+   "জাল",
+   "গোল:goal"
+  ],
+  [
+   "তারা",
+   "মেঘ"
+  ],
+  [
+   "ঘণ্টা",
+   "স্কুল"
+  ],
+  [
+   "ঠেলা",
+   "চালক"
+  ],
+  [
+   "কাপ",
+   "দুধ"
+  ],
+  [
+   "পাশ",
+   "স্কুল"
+  ]
+ ],
+ "words": [
+  {
+   "w": "পাতা",
+   "n": "পাতা",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "গাছের সবুজ অংশ",
+     "b": "a green leaf on a twig"
+    },
+    {
+     "id": "page",
+     "g": "বইয়ের একখানা দিক",
+     "b": "an open book showing one page"
+    }
+   ]
+  },
+  {
+   "w": "মুখ",
+   "n": "মুখ",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "চোখ নাক ঠোঁটের জায়গা",
+     "b": "a child's face from the front"
+    },
+    {
+     "id": "opening",
+     "g": "যেখান দিয়ে কিছু ঢোকে",
+     "b": "the mouth of a jar"
+    },
+    {
+     "id": "front",
+     "g": "সামনের দিক",
+     "b": "the front side of a house"
+    }
+   ]
+  },
+  {
+   "w": "চোখ",
+   "n": "চোখ",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "দেখার অঙ্গ",
+     "b": "a large human eye"
+    },
+    {
+     "id": "needle-hole",
+     "g": "সুতো ঢোকার ছোট ফাঁক",
+     "b": "the eye of a sewing needle"
+    }
+   ]
+  },
+  {
+   "w": "কান",
+   "n": "কান",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "শোনার অঙ্গ",
+     "b": "a human ear"
+    },
+    {
+     "id": "handle",
+     "g": "ধরার জন্য পাশের লুপ",
+     "b": "a cup with a side handle"
+    }
+   ]
+  },
+  {
+   "w": "দাঁত",
+   "n": "দাঁত",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "চিবোনোর সাদা শক্ত অংশ",
+     "b": "a smiling mouth showing teeth"
+    },
+    {
+     "id": "comb-tooth",
+     "g": "চিরুনির সরু খাড়া অংশ",
+     "b": "the teeth of a comb"
+    }
+   ]
+  },
+  {
+   "w": "পা",
+   "n": "পা",
+   "t": "body",
+   "s": [
+    {
+     "id": "foot",
+     "g": "হাঁটার নিচের অঙ্গ",
+     "b": "a child's foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "আসবাব ধরে রাখা খুঁটি",
+     "b": "the leg of a table"
+    }
+   ]
+  },
+  {
+   "w": "মাথা",
+   "n": "মাথা",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "চুল থাকা ওপরের অংশ",
+     "b": "a child's head with hair"
+    },
+    {
+     "id": "top",
+     "g": "সবচেয়ে ওপরের দিক",
+     "b": "the top of a hill"
+    }
+   ]
+  },
+  {
+   "w": "ডাল",
+   "n": "ডাল",
+   "t": "nature",
+   "s": [
+    {
+     "id": "branch",
+     "g": "গাছ থেকে বেরোনো অংশ",
+     "b": "a tree branch with leaves"
+    },
+    {
+     "id": "lentils",
+     "g": "ভাতের সাথে খাওয়া ঝোল",
+     "b": "a bowl of lentil soup"
+    }
+   ]
+  },
+  {
+   "w": "চাল",
+   "n": "চাল",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "ধান ছাড়ানো সাদা দানা",
+     "b": "a pile of uncooked white rice"
+    },
+    {
+     "id": "move",
+     "g": "খেলার একবারের কৌশল"
+    },
+    {
+     "id": "roof",
+     "g": "ঘরের ওপরের ঢালু ঢাকনা",
+     "b": "a simple sloping house roof"
+    }
+   ]
+  },
+  {
+   "w": "ফল",
+   "n": "ফল",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "গাছে ধরা খাওয়ার জিনিস",
+     "b": "mixed fruits in a basket"
+    },
+    {
+     "id": "result",
+     "g": "কাজের পরে যা মেলে"
+    }
+   ]
+  },
+  {
+   "w": "রং",
+   "n": "রং",
+   "t": "play",
+   "s": [
+    {
+     "id": "color",
+     "g": "কিছুর দেখার বর্ণ",
+     "b": "several bright paint colors"
+    },
+    {
+     "id": "paint",
+     "g": "ছবি বা দেয়ালে মাখা বস্তু",
+     "b": "a paintbrush with colorful paint"
+    }
+   ]
+  },
+  {
+   "w": "পাশ",
+   "n": "পাশ",
+   "t": "school",
+   "s": [
+    {
+     "id": "side",
+     "g": "ডান বা বাম দিক",
+     "b": "the left and right sides of a box"
+    },
+    {
+     "id": "pass",
+     "g": "পরের ক্লাসে ওঠার সাফল্য"
+    }
+   ]
+  },
+  {
+   "w": "তার",
+   "n": "তার",
+   "t": "home",
+   "s": [
+    {
+     "id": "belonging",
+     "g": "ওই জনের বা ওটার"
+    },
+    {
+     "id": "wire",
+     "g": "বিদ্যুৎ যাওয়ার লম্বা ধাতু",
+     "b": "an electric wire"
+    },
+    {
+     "id": "string",
+     "g": "বাদ্যযন্ত্রের টান টান সুতো",
+     "b": "strings on a guitar"
+    }
+   ]
+  },
+  {
+   "w": "লাইন",
+   "n": "লাইন",
+   "t": "school",
+   "s": [
+    {
+     "id": "drawn-line",
+     "g": "সোজা টানা দাগ",
+     "b": "a straight line drawn on paper"
+    },
+    {
+     "id": "queue",
+     "g": "একটার পেছনে আরেকটা দাঁড়ানো",
+     "b": "children standing in a queue"
+    },
+    {
+     "id": "rail-track",
+     "g": "ট্রেন চলার লোহার পথ",
+     "b": "railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "কাজ",
+   "n": "কাজ",
+   "t": "actions",
+   "s": [
+    {
+     "id": "task",
+     "g": "করতে হয় এমন ব্যাপার"
+    },
+    {
+     "id": "use",
+     "g": "উপকারে লাগার গুণ"
+    }
+   ]
+  },
+  {
+   "w": "তারা",
+   "n": "তারা",
+   "t": "nature",
+   "s": [
+    {
+     "id": "stars",
+     "g": "রাতে আকাশে জ্বলা বিন্দু",
+     "b": "stars shining in the night sky"
+    },
+    {
+     "id": "they",
+     "g": "ওই কয়েক জন"
+    }
+   ]
+  },
+  {
+   "w": "জামা",
+   "n": "জামা",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing",
+     "g": "গায়ে পরার পোশাক",
+     "b": "a child's shirt"
+    },
+    {
+     "id": "cover",
+     "g": "বাইরে পরানো খোল",
+     "b": "a pillow with its cover"
+    }
+   ]
+  },
+  {
+   "w": "হার",
+   "n": "হার",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "necklace",
+     "g": "গলায় পরার গয়না",
+     "b": "a simple necklace"
+    },
+    {
+     "id": "defeat",
+     "g": "জেতা না হওয়া"
+    }
+   ]
+  },
+  {
+   "w": "খাতা",
+   "n": "খাতা",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "লেখার জন্য পাতাওয়ালা জিনিস",
+     "b": "a school notebook"
+    },
+    {
+     "id": "ledger",
+     "g": "হিসাব রাখার বই",
+     "b": "an account ledger book"
+    }
+   ]
+  },
+  {
+   "w": "ঘণ্টা",
+   "n": "ঘণ্টা",
+   "t": "school",
+   "s": [
+    {
+     "id": "bell",
+     "g": "বাজলে টুং টাং করে",
+     "b": "a hanging school bell"
+    },
+    {
+     "id": "hour",
+     "g": "ষাট মিনিট সময়",
+     "b": "a clock showing one hour"
+    }
+   ]
+  },
+  {
+   "w": "গোল",
+   "n": "গোল",
+   "t": "play",
+   "s": [
+    {
+     "id": "goal",
+     "g": "বল জালে ঢোকা",
+     "b": "a football entering the goal net"
+    },
+    {
+     "id": "mess",
+     "g": "সব গুলিয়ে যাওয়া অবস্থা"
+    }
+   ]
+  },
+  {
+   "w": "জাল",
+   "n": "জাল",
+   "t": "home",
+   "s": [
+    {
+     "id": "net",
+     "g": "অনেক ফাঁকওয়ালা বোনা বস্তু",
+     "b": "a fishing net"
+    },
+    {
+     "id": "fake",
+     "g": "আসল নয় এমন"
+    }
+   ]
+  },
+  {
+   "w": "ঠেলা",
+   "n": "ঠেলা",
+   "t": "transport",
+   "s": [
+    {
+     "id": "push",
+     "g": "হাতে ধাক্কা দিয়ে সরানো",
+     "b": "a child pushing a box"
+    },
+    {
+     "id": "handcart",
+     "g": "হাতে চালানো ছোট গাড়ি",
+     "b": "a street handcart"
+    }
+   ]
+  },
+  {
+   "w": "পাখা",
+   "n": "পাখা",
+   "t": "home",
+   "s": [
+    {
+     "id": "fan",
+     "g": "হাওয়া করার ঘোরা জিনিস",
+     "b": "a ceiling fan"
+    },
+    {
+     "id": "wing",
+     "g": "পাখির উড়ার ডানা",
+     "b": "a bird spreading its wings"
+    }
+   ]
+  },
+  {
+   "w": "নোট",
+   "n": "নোট",
+   "t": "school",
+   "s": [
+    {
+     "id": "money-note",
+     "g": "টাকার কাগজ",
+     "b": "a paper banknote"
+    },
+    {
+     "id": "short-note",
+     "g": "মনে রাখার ছোট লেখা",
+     "b": "a small reminder note"
+    }
+   ]
+  },
+  {
+   "w": "কাপ",
+   "n": "কাপ",
+   "t": "home",
+   "s": [
+    {
+     "id": "cup-vessel",
+     "g": "চা খাওয়ার ছোট পাত্র",
+     "b": "a teacup"
+    },
+    {
+     "id": "trophy",
+     "g": "জেতার পুরস্কারের পাত্র",
+     "b": "a gold trophy cup"
+    },
+    {
+     "id": "tournament",
+     "g": "দল নিয়ে খেলার বড় আসর"
+    }
+   ]
+  },
+  {
+   "w": "বিড়াল",
+   "n": "বিড়াল",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "গোঁফওয়ালা পোষা প্রাণী",
+     "b": "a small pet cat"
+    }
+   ]
+  },
+  {
+   "w": "কুকুর",
+   "n": "কুকুর",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "লেজ নাড়া পোষা প্রাণী",
+     "b": "a friendly pet dog"
+    }
+   ]
+  },
+  {
+   "w": "গরু",
+   "n": "গরু",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "দুধ দেয় এমন বড় প্রাণী",
+     "b": "a brown cow"
+    }
+   ]
+  },
+  {
+   "w": "দিদি",
+   "n": "দিদি",
+   "t": "family",
+   "s": [
+    {
+     "id": "elder-sister",
+     "g": "তোমার চেয়ে বড় বোন",
+     "b": "an older sister smiling"
+    }
+   ]
+  },
+  {
+   "w": "কাকা",
+   "n": "কাকা",
+   "t": "family",
+   "s": [
+    {
+     "id": "uncle",
+     "g": "বাবার ভাই",
+     "b": "a father's brother waving"
+    }
+   ]
+  },
+  {
+   "w": "পিসি",
+   "n": "পিসি",
+   "t": "family",
+   "s": [
+    {
+     "id": "aunt",
+     "g": "বাবার বোন",
+     "b": "a father's sister smiling"
+    }
+   ]
+  },
+  {
+   "w": "জুতো",
+   "n": "জুতো",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "পায়ে পরার জিনিস",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "টুপি",
+   "n": "টুপি",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "cap",
+     "g": "মাথায় পরার ঢাকা",
+     "b": "a colorful cap"
+    }
+   ]
+  },
+  {
+   "w": "নদী",
+   "n": "নদী",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "বয়ে চলা জলধারা",
+     "b": "a blue river flowing"
+    }
+   ]
+  },
+  {
+   "w": "মেঘ",
+   "n": "মেঘ",
+   "t": "nature",
+   "s": [
+    {
+     "id": "cloud",
+     "g": "আকাশে ভাসা সাদা দলা",
+     "b": "white clouds in the sky"
+    }
+   ]
+  },
+  {
+   "w": "বন্ধু",
+   "n": "বন্ধু",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "যার সাথে মিলে খেলি",
+     "b": "two children playing together"
+    }
+   ]
+  },
+  {
+   "w": "শিক্ষক",
+   "n": "শিক্ষক",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "যিনি পড়া শেখান",
+     "b": "a teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "চালক",
+   "n": "চালক",
+   "t": "people",
+   "s": [
+    {
+     "id": "driver",
+     "g": "যিনি গাড়ি চালান",
+     "b": "a driver in a bus seat"
+    }
+   ]
+  },
+  {
+   "w": "দুধ",
+   "n": "দুধ",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "সাদা পানীয় খাবার",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "রুটি",
+   "n": "রুটি",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "আটা সেঁকা গোল খাবার",
+     "b": "a round flatbread"
+    }
+   ]
+  },
+  {
+   "w": "দৌড়",
+   "n": "দৌড়",
+   "t": "actions",
+   "s": [
+    {
+     "id": "running",
+     "g": "খুব তাড়াতাড়ি ছোটা",
+     "b": "a child running fast"
+    }
+   ]
+  },
+  {
+   "w": "লাফ",
+   "n": "লাফ",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "পা তুলে ওপরে ওঠা",
+     "b": "a child jumping up"
+    }
+   ]
+  },
+  {
+   "w": "ঘুম",
+   "n": "ঘুম",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "চোখ বন্ধ রেখে বিশ্রাম",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "ট্রেন",
+   "n": "ট্রেন",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "লাইন ধরে চলা বড় গাড়ি",
+     "b": "a long train on tracks"
+    }
+   ]
+  },
+  {
+   "w": "নৌকা",
+   "n": "নৌকা",
+   "t": "transport",
+   "s": [
+    {
+     "id": "boat",
+     "g": "জলে চলা ছোট যান",
+     "b": "a small boat on water"
+    }
+   ]
+  },
+  {
+   "w": "খুশি",
+   "n": "খুশি",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "মনে আনন্দ থাকা"
+    }
+   ]
+  },
+  {
+   "w": "রাগ",
+   "n": "রাগ",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "মনে গরম ভাব"
+    }
+   ]
+  },
+  {
+   "w": "ভয়",
+   "n": "ভয়",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "মনে কাঁপুনি ধরা"
+    }
+   ]
+  },
+  {
+   "w": "বড়",
+   "n": "বড়",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "অনেকটা জায়গা নেয়",
+     "b": "a big ball next to a small one"
+    }
+   ]
+  },
+  {
+   "w": "ছোট",
+   "n": "ছোট",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "খুব অল্প জায়গা নেয়",
+     "b": "a small ball next to a big one"
+    }
+   ]
+  },
+  {
+   "w": "লম্বা",
+   "n": "লম্বা",
+   "t": "size",
+   "s": [
+    {
+     "id": "tall-long",
+     "g": "উপর নিচে অনেক দূর",
+     "b": "a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "স্কুল",
+   "n": "স্কুল",
+   "t": "places",
+   "s": [
+    {
+     "id": "school-place",
+     "g": "যেখানে পড়তে যায়",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "পার্ক",
+   "n": "পার্ক",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "খোলা জায়গার বাগান",
+     "b": "a park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "বাজার",
+   "n": "বাজার",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "কেনাবেচার অনেক দোকান",
+     "b": "a busy market with stalls"
+    }
+   ]
+  },
+  {
+   "w": "খেলনা",
+   "n": "খেলনা",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy",
+     "g": "খেলার ছোট জিনিস",
+     "b": "a small toy car"
+    }
+   ]
+  }
+ ]
+}

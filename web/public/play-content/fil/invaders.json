@@ -1,0 +1,947 @@
+{
+ "lang": "fil",
+ "no": [
+  [
+   "aso",
+   "pusa"
+  ],
+  [
+   "pusa",
+   "aso"
+  ],
+  [
+   "nanay",
+   "tatay"
+  ],
+  [
+   "tatay",
+   "nanay"
+  ],
+  [
+   "paa",
+   "binti:lower-leg"
+  ],
+  [
+   "binti",
+   "paa:foot"
+  ],
+  [
+   "araw",
+   "sikat:sunray"
+  ],
+  [
+   "sikat",
+   "araw:sun"
+  ],
+  [
+   "araw",
+   "gabi:night"
+  ],
+  [
+   "gabi",
+   "araw:day"
+  ],
+  [
+   "puno",
+   "dahon:leaf"
+  ],
+  [
+   "dahon",
+   "puno:tree"
+  ],
+  [
+   "ilaw",
+   "araw:sun"
+  ],
+  [
+   "papel",
+   "dahon:page"
+  ],
+  [
+   "dahon",
+   "papel:paper"
+  ],
+  [
+   "papel",
+   "aklat"
+  ],
+  [
+   "aklat",
+   "papel:paper"
+  ],
+  [
+   "linya",
+   "pila"
+  ],
+  [
+   "pila",
+   "linya"
+  ],
+  [
+   "saya",
+   "damit"
+  ],
+  [
+   "damit",
+   "saya:skirt"
+  ],
+  [
+   "itlog",
+   "bola"
+  ],
+  [
+   "bola",
+   "itlog:egg"
+  ],
+  [
+   "takbo",
+   "lundag"
+  ],
+  [
+   "lundag",
+   "takbo"
+  ],
+  [
+   "takot",
+   "lungkot"
+  ],
+  [
+   "lungkot",
+   "takot"
+  ],
+  [
+   "bahay",
+   "piso:floor-level"
+  ],
+  [
+   "piso",
+   "bahay"
+  ],
+  [
+   "jeep",
+   "tren"
+  ],
+  [
+   "tren",
+   "jeep"
+  ]
+ ],
+ "words": [
+  {
+   "w": "aso",
+   "n": "aso",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "alaga na tumatahol",
+     "b": "a brown dog sitting"
+    }
+   ]
+  },
+  {
+   "w": "pusa",
+   "n": "pusa",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "alaga na humuhuni",
+     "b": "a cat sitting with its tail curled"
+    }
+   ]
+  },
+  {
+   "w": "ibon",
+   "n": "ibon",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "hayop na may pakpak",
+     "b": "a small bird on a branch"
+    }
+   ]
+  },
+  {
+   "w": "nanay",
+   "n": "nanay",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "ina sa tahanan",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "tatay",
+   "n": "tatay",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "ama sa tahanan",
+     "b": "a father waving"
+    }
+   ]
+  },
+  {
+   "w": "kuya",
+   "n": "kuya",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-brother",
+     "g": "nakatatandang kapatid na lalaki",
+     "b": "an older brother smiling"
+    }
+   ]
+  },
+  {
+   "w": "mata",
+   "n": "mata",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "ginagamit sa pagtingin",
+     "b": "two child's eyes on a face"
+    },
+    {
+     "id": "needle-hole",
+     "g": "butas ng karayom",
+     "b": "close-up of a needle with its tiny hole"
+    },
+    {
+     "id": "pineapple-eye",
+     "g": "munting tuldok sa pinya",
+     "b": "a pineapple with visible eyes"
+    }
+   ]
+  },
+  {
+   "w": "paa",
+   "n": "paa",
+   "t": "body",
+   "s": [
+    {
+     "id": "foot",
+     "g": "bahagi sa dulo ng binti",
+     "b": "two feet of a child standing"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "suporta ng mesa o silya",
+     "b": "a table leg"
+    },
+    {
+     "id": "mountain-foot",
+     "g": "ibaba ng bundok",
+     "b": "the base of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "ulo",
+   "n": "ulo",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "bahagi sa itaas ng leeg",
+     "b": "a child's head"
+    },
+    {
+     "id": "leader",
+     "g": "namumuno sa pangkat"
+    },
+    {
+     "id": "line-front",
+     "g": "pinakaunahan ng pila",
+     "b": "children lined up with one child at the front"
+    }
+   ]
+  },
+  {
+   "w": "kamay",
+   "n": "kamay",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "ginagamit sa paghawak",
+     "b": "an open hand"
+    },
+    {
+     "id": "clock-hand",
+     "g": "panturo sa orasan",
+     "b": "clock hands pointing to numbers"
+    }
+   ]
+  },
+  {
+   "w": "bibig",
+   "n": "bibig",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "dinaraanan ng pagkain",
+     "b": "a smiling mouth"
+    },
+    {
+     "id": "river-mouth",
+     "g": "bukana ng ilog",
+     "b": "a river opening into the sea"
+    },
+    {
+     "id": "bag-opening",
+     "g": "bukas na gilid ng supot",
+     "b": "an open bag opening"
+    }
+   ]
+  },
+  {
+   "w": "puso",
+   "n": "puso",
+   "t": "body",
+   "s": [
+    {
+     "id": "heart-organ",
+     "g": "bahagi sa loob ng dibdib",
+     "b": "a simple heart organ drawing"
+    },
+    {
+     "id": "heart-shape",
+     "g": "hugis na may tuktok at tulis",
+     "b": "a red heart shape"
+    }
+   ]
+  },
+  {
+   "w": "binti",
+   "n": "binti",
+   "t": "body",
+   "s": [
+    {
+     "id": "lower-leg",
+     "g": "bahagi sa ibaba ng tuhod",
+     "b": "a child's lower leg"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "mahabang suporta ng upuan",
+     "b": "a chair leg"
+    }
+   ]
+  },
+  {
+   "w": "damit",
+   "n": "damit",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing",
+     "g": "isinusuot sa katawan",
+     "b": "a shirt and shorts"
+    }
+   ]
+  },
+  {
+   "w": "sapatos",
+   "n": "sapatos",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "isinusuot sa paa",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "sombrero",
+   "n": "sombrero",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "panakip sa ulo",
+     "b": "a sun hat"
+    }
+   ]
+  },
+  {
+   "w": "dahon",
+   "n": "dahon",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "luntiang bahagi ng halaman",
+     "b": "a green leaf"
+    },
+    {
+     "id": "page",
+     "g": "isang pahina ng kuwaderno",
+     "b": "one notebook page"
+    },
+    {
+     "id": "fan-blade",
+     "g": "pakpak ng bentilador",
+     "b": "fan blades on an electric fan"
+    }
+   ]
+  },
+  {
+   "w": "araw",
+   "n": "araw",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "maliwanag na nasa langit",
+     "b": "the bright sun in the sky"
+    },
+    {
+     "id": "day",
+     "g": "panahon mula umaga hanggang gabi"
+    }
+   ]
+  },
+  {
+   "w": "buwan",
+   "n": "buwan",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "umiilaw sa langit sa gabi",
+     "b": "a round moon at night"
+    },
+    {
+     "id": "month",
+     "g": "apat na linggo halos",
+     "b": "a calendar page for one month"
+    }
+   ]
+  },
+  {
+   "w": "puno",
+   "n": "puno",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "mataas na halaman na may kahoy",
+     "b": "a tall green tree"
+    },
+    {
+     "id": "full",
+     "g": "wala nang puwang sa loob"
+    }
+   ]
+  },
+  {
+   "w": "sikat",
+   "n": "sikat",
+   "t": "nature",
+   "s": [
+    {
+     "id": "famous",
+     "g": "kilala ng maraming tao"
+    },
+    {
+     "id": "sunray",
+     "g": "sinag ng araw",
+     "b": "sun rays shining down"
+    }
+   ]
+  },
+  {
+   "w": "bata",
+   "n": "bata",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "taong musmos pa",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "guro",
+   "n": "guro",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "taong nagtuturo sa klase",
+     "b": "a teacher in a classroom"
+    }
+   ]
+  },
+  {
+   "w": "kaibigan",
+   "n": "kaibigan",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "taong kalaro at kasundo",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "ilaw",
+   "n": "ilaw",
+   "t": "home",
+   "s": [
+    {
+     "id": "lamp",
+     "g": "bagay na nagbibigay liwanag",
+     "b": "a glowing lamp"
+    },
+    {
+     "id": "light",
+     "g": "liwanag sa buong paligid",
+     "b": "light shining around a room"
+    }
+   ]
+  },
+  {
+   "w": "salamin",
+   "n": "salamin",
+   "t": "home",
+   "s": [
+    {
+     "id": "mirror",
+     "g": "pinagkikitaan ng mukha",
+     "b": "a mirror showing a child's face"
+    },
+    {
+     "id": "eyeglasses",
+     "g": "isinusuot para luminaw",
+     "b": "a pair of eyeglasses"
+    },
+    {
+     "id": "glass-pane",
+     "g": "matigas at malinaw na bintana",
+     "b": "a clear glass window pane"
+    }
+   ]
+  },
+  {
+   "w": "pako",
+   "n": "pako",
+   "t": "home",
+   "s": [
+    {
+     "id": "nail",
+     "g": "bakal na ipinupukpok",
+     "b": "a metal nail"
+    },
+    {
+     "id": "fern",
+     "g": "halamang kulot ang dahon",
+     "b": "a green fern plant"
+    }
+   ]
+  },
+  {
+   "w": "piso",
+   "n": "piso",
+   "t": "home",
+   "s": [
+    {
+     "id": "coin",
+     "g": "baryang isang yunit",
+     "b": "a one-peso coin"
+    },
+    {
+     "id": "floor-level",
+     "g": "palapag ng gusali",
+     "b": "the first floor of a building"
+    }
+   ]
+  },
+  {
+   "w": "pila",
+   "n": "pila",
+   "t": "home",
+   "s": [
+    {
+     "id": "queue",
+     "g": "sunod-sunod na naghihintay",
+     "b": "children waiting in a line"
+    },
+    {
+     "id": "battery",
+     "g": "pinagkukunan ng lakas ng laruan",
+     "b": "two batteries beside a toy"
+    },
+    {
+     "id": "row",
+     "g": "hanay ng magkakatabi",
+     "b": "a row of chairs"
+    }
+   ]
+  },
+  {
+   "w": "gabi",
+   "n": "gabi",
+   "t": "food",
+   "s": [
+    {
+     "id": "night",
+     "g": "madilim na bahagi ng araw",
+     "b": "a night sky with stars"
+    },
+    {
+     "id": "taro",
+     "g": "ugat na puwedeng kainin",
+     "b": "purple taro roots"
+    }
+   ]
+  },
+  {
+   "w": "itlog",
+   "n": "itlog",
+   "t": "food",
+   "s": [
+    {
+     "id": "egg",
+     "g": "bilog na iniluluto",
+     "b": "a cooked egg and a raw egg"
+    },
+    {
+     "id": "zero-score",
+     "g": "walang puntos sa laro",
+     "b": "a scoreboard showing 0"
+    }
+   ]
+  },
+  {
+   "w": "tuyo",
+   "n": "tuyo",
+   "t": "food",
+   "s": [
+    {
+     "id": "dry",
+     "g": "walang basa"
+    }
+   ]
+  },
+  {
+   "w": "kanin",
+   "n": "kanin",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "lutong butil ng palay",
+     "b": "a bowl of rice"
+    }
+   ]
+  },
+  {
+   "w": "bato",
+   "n": "bato",
+   "t": "actions",
+   "s": [
+    {
+     "id": "stone",
+     "g": "matigas na piraso ng lupa",
+     "b": "a gray stone"
+    },
+    {
+     "id": "throw",
+     "g": "paghagis ng bagay",
+     "b": "a child tossing a ball"
+    }
+   ]
+  },
+  {
+   "w": "takbo",
+   "n": "takbo",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "mabilis na paggalaw ng paa",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "lundag",
+   "n": "lundag",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump",
+     "g": "pag-angat gamit ang paa",
+     "b": "a child jumping"
+    }
+   ]
+  },
+  {
+   "w": "bisikleta",
+   "n": "bisikleta",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "sasakyang may dalawang gulong",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "jeep",
+   "n": "jeep",
+   "t": "transport",
+   "s": [
+    {
+     "id": "jeepney",
+     "g": "makulay na sasakyan sa kalsada",
+     "b": "a colorful jeepney"
+    }
+   ]
+  },
+  {
+   "w": "tren",
+   "n": "tren",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "mahabang sasakyan sa riles",
+     "b": "a train on tracks"
+    }
+   ]
+  },
+  {
+   "w": "papel",
+   "n": "papel",
+   "t": "school",
+   "s": [
+    {
+     "id": "paper",
+     "g": "ginagamit sa sulat at guhit",
+     "b": "a sheet of paper with a drawing"
+    },
+    {
+     "id": "role",
+     "g": "ginagampanan sa dula",
+     "b": "a child acting on stage"
+    }
+   ]
+  },
+  {
+   "w": "linya",
+   "n": "linya",
+   "t": "school",
+   "s": [
+    {
+     "id": "stroke",
+     "g": "tuwid na guhit",
+     "b": "a straight line"
+    },
+    {
+     "id": "script-line",
+     "g": "sasabihin ng tauhan",
+     "b": "a child speaking in a play"
+    },
+    {
+     "id": "route",
+     "g": "daan ng jeep o bus",
+     "b": "a jeep route on a simple map"
+    }
+   ]
+  },
+  {
+   "w": "lapis",
+   "n": "lapis",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "pang-sulat na may tingga",
+     "b": "a pencil"
+    }
+   ]
+  },
+  {
+   "w": "aklat",
+   "n": "aklat",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "maraming pahina na binabasa",
+     "b": "a book"
+    }
+   ]
+  },
+  {
+   "w": "saya",
+   "n": "saya",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happiness",
+     "g": "pakiramdam kapag natuwa"
+    },
+    {
+     "id": "skirt",
+     "g": "damit na palawit sa baywang",
+     "b": "a colorful skirt"
+    }
+   ]
+  },
+  {
+   "w": "takot",
+   "n": "takot",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "pakiramdam na may pangamba"
+    }
+   ]
+  },
+  {
+   "w": "lungkot",
+   "n": "lungkot",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sadness",
+     "g": "pakiramdam na mabigat ang loob"
+    }
+   ]
+  },
+  {
+   "w": "malaki",
+   "n": "malaki",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "maraming espasyong sakop"
+    }
+   ]
+  },
+  {
+   "w": "maliit",
+   "n": "maliit",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "kaunting espasyong sakop"
+    }
+   ]
+  },
+  {
+   "w": "mahaba",
+   "n": "mahaba",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "malayo ang pagitan ng dulo"
+    }
+   ]
+  },
+  {
+   "w": "bahay",
+   "n": "bahay",
+   "t": "places",
+   "s": [
+    {
+     "id": "house",
+     "g": "tirahan ng mag-anak",
+     "b": "a simple house"
+    }
+   ]
+  },
+  {
+   "w": "parke",
+   "n": "parke",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "pook na may halaman at laruan",
+     "b": "a park with trees and swings"
+    }
+   ]
+  },
+  {
+   "w": "palengke",
+   "n": "palengke",
+   "t": "places",
+   "s": [
+    {
+     "id": "market",
+     "g": "pook ng bilihan ng gulay",
+     "b": "a market with vegetables"
+    }
+   ]
+  },
+  {
+   "w": "dagat",
+   "n": "dagat",
+   "t": "places",
+   "s": [
+    {
+     "id": "sea",
+     "g": "malawak na maalat na tubig",
+     "b": "the sea by the shore"
+    }
+   ]
+  },
+  {
+   "w": "bola",
+   "n": "bola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "laruan na pabilog",
+     "b": "a red ball"
+    }
+   ]
+  },
+  {
+   "w": "manika",
+   "n": "manika",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "laruang mukhang tao",
+     "b": "a doll"
+    }
+   ]
+  },
+  {
+   "w": "palaisipan",
+   "n": "palaisipan",
+   "t": "play",
+   "s": [
+    {
+     "id": "puzzle",
+     "g": "larong may tanong at sagot",
+     "b": "a simple puzzle card"
+    }
+   ]
+  }
+ ]
+}

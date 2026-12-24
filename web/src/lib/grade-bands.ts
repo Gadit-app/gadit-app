@@ -15,6 +15,7 @@
  */
 
 import bandNames from "./grade-bands-langs.json";
+import bandTexts from "./grade-bands-copy-langs.json";
 export const BANDS = ["pre1", "g12", "g34", "g56", "mid", "high"] as const;
 export type Band = (typeof BANDS)[number];
 export const isBand = (v: unknown): v is Band => typeof v === "string" && (BANDS as readonly string[]).includes(v);
@@ -198,14 +199,24 @@ const COPY: Record<string, BandCopy> = {
     levelHint: "Можно выбрать уровень, который отличается от класса. Ребёнок видит только «Мои игры», без названия класса",
   },
 };
-/** The six band names in the other languages (grade-bands-langs.json, 2026-11-29); the rest of the texts stay English there until translated. */
+/** The six band names in the other languages (grade-bands-langs.json, 2026-11-29), and since
+ *  2026-12-24 the rest of the texts too (grade-bands-copy-langs.json, scripts/games-copy-langs.mjs:
+ *  {b} is a band name, {n} a grade number). A text still missing stays English. */
+type BandTextRow = Partial<Record<Exclude<keyof BandCopy, "bands">, string>>;
 const built: Record<string, BandCopy> = {};
 export function bandCopy(lang: string): BandCopy {
   if (COPY[lang]) return COPY[lang];
   if (built[lang]) return built[lang];
   const row = (bandNames as unknown as Record<string, string[]>)[lang];
   const order = (bandNames as unknown as { _order: Band[] })._order;
-  if (!Array.isArray(row) || row.length !== order.length) return COPY.en;
-  return (built[lang] = { ...COPY.en, bands: Object.fromEntries(order.map((b, i) => [b, row[i]])) as Record<Band, string> });
+  const tx = (bandTexts as unknown as Record<string, BandTextRow>)[lang] ?? {};
+  const { fits, grade, ...plain } = tx;
+  return (built[lang] = {
+    ...COPY.en,
+    ...plain,
+    ...(fits ? { fits: (b: string) => fits.replace("{b}", () => b) } : {}),
+    ...(grade ? { grade: (n: number) => grade.replace("{n}", String(n)) } : {}),
+    bands: Array.isArray(row) && row.length === order.length ? (Object.fromEntries(order.map((b, i) => [b, row[i]])) as Record<Band, string>) : COPY.en.bands,
+  });
 }
 export const gradeName = (lang: string, grade: number): string => (grade <= 0 ? bandCopy(lang).notYet : bandCopy(lang).grade(grade));

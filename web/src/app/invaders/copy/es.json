@@ -1,0 +1,44 @@
+{
+ "invaders": {
+  "title": "Palabras Coladas",
+  "sub": "Caen palabras disfrazadas del cielo. Atrapa solo las definiciones de verdad.",
+  "start": "Empezar",
+  "loading": "Cargando palabras",
+  "notOpen": "Este juego aún se está construyendo. Por ahora solo lo prueba un grupo pequeño.",
+  "noWords": "Todavía no hay palabras para este juego.",
+  "yourWord": "Palabra {i} de {n}",
+  "goal": {
+   "one": "Atrapa {n} definición correcta y cuidado con las impostoras",
+   "many": "Atrapa las {n} definiciones correctas y cuidado con las impostoras",
+   "other": "Atrapa las {n} definiciones correctas y cuidado con las impostoras"
+  },
+  "go": "¡Vamos!",
+  "tip": "Atrapa las definiciones de {w}",
+  "impostor": "¡Impostora! Esa es la palabra {w}",
+  "allFound": "¡Atrapaste todas las definiciones!",
+  "someFound": {
+   "one": "Atrapaste {k} de {n} definición correcta",
+   "many": "Atrapaste {k} de {n} definiciones correctas",
+   "other": "Atrapaste {k} de {n} definiciones correctas"
+  },
+  "missed": "Volveremos a verla",
+  "knownNow": "Ahora ya la conoces",
+  "next": "Siguiente palabra",
+  "more": "Más palabras",
+  "back": "Volver a juegos",
+  "hear": "Escucha la palabra",
+  "roundDone": "¡Ronda completa!",
+  "newToday": {
+   "one": "Hoy conociste {n} definición nueva",
+   "many": "Hoy conociste {n} definiciones nuevas",
+   "other": "Hoy conociste {n} definiciones nuevas"
+  },
+  "newTodayNone": "Hoy practicaste definiciones que ya conocías",
+  "speed": "Velocidad",
+  "speedName": {
+   "slow": "Lenta",
+   "mid": "Media",
+   "fast": "Rápida"
+  }
+ }
+}

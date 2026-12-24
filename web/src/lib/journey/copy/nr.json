@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Amakhadi wami",
+  "count": {
+   "one": "Ule {n} kela {of} yamagama eqoqweni lakho",
+   "other": "Ule {n} kela {of} yamagama eqoqweni lakho"
+  },
+  "signIn": "Ngena ukuze ubone amakhadi wakho",
+  "loading": "Kuvulwa amakhadi wakho",
+  "failed": "Amakhadi wakho akakavuleki",
+  "retry": "Linga godu",
+  "todayTitle": "Amakhadi wanamhlanje",
+  "todayCount": {
+   "one": "{n} ikhadi likulindile",
+   "other": "{n} amakhadi akulindile"
+  },
+  "start": "Qala",
+  "doneToday": "Kuphelile kwanamhlanje. Amakhadi alandelako alinda kusasa",
+  "fewWords": "Amakhadi avuleka nawunamagama amathathu",
+  "noWords": "Igama ngalinye olikhangelako kuGadit liba likhadi lapha",
+  "whichMeaning": "Igama litjho ukuthini?",
+  "whichWord": "Ngiliphi igama elifanele incazelo?",
+  "whichOdd": "Ngiliphi igama elingangeni lapha?",
+  "whichSense": "Isentensi le iyazwakala na?",
+  "senseYes": "Iyazwakala",
+  "senseNo": "Ayizwakali",
+  "whichBuild": "Yakha igama elifanele incazelo",
+  "hear": "Lalela",
+  "lesson": "Yele elilungile",
+  "next": "Ikhadi elilandelako",
+  "finish": "Buyela emakhadini wami",
+  "of": "{n} kela {of}",
+  "star": "Inkanyezi {n} kela {of}",
+  "known": "Igama liseqoqweni lakho",
+  "kept": "Ulukhumbulile",
+  "again": "Ikhadi lizabuya kusasa. Akulahlekanga lutho",
+  "practice": "Zilolonge",
+  "frameUp": "Ihlaka elitjha: {f}",
+  "frames": {
+   "plain": "Ejayelekile",
+   "silver": "Isiliva",
+   "gold": "Igolide",
+   "rainbow": "Uthingo",
+   "diamond": "Idayimani"
+  },
+  "sections": {
+   "index": "Eqoqweni",
+   "started": "Esendleleni eya eqoqweni",
+   "fresh": "Amakhadi avaliwe"
+  },
+  "opensTomorrow": "Kuvuleka kusasa",
+  "ready": "Kulungele ukuvulwa",
+  "found": "Kutholwe ngo {d}",
+  "back": "Buyela emuva",
+  "worth": "Kulingana le-{n} Wordies",
+  "top": "Ihlaka eliphakeme khulu: Idayimani",
+  "demo": "Amakhadi wesibonelo, ngendlela abonakala ngayo ngemva kweenyanga ezimbalwa",
+  "run": "Gijimela enqabeni",
+  "plain": "Imibuzo efanako, ngaphandle kwe-3D kudivayisi ehamba kancani",
+  "plainMain": "Qala amakhadi",
+  "fortSmall": "Namkha gijimela enqabeni nge-3D",
+  "backGames": "Buyela emidlalweni",
+  "waitIn": {
+   "one": "{n} ikhadi likulindile enqabeni",
+   "other": "{n} amakhadi akulindile enqabeni"
+  },
+  "shop": "Isitolo",
+  "map": "Imephu yami",
+  "fortN": "Inqaba {n}",
+  "close": "Vala"
+ },
+ "run": {
+  "title": "Indlela eya enqabeni",
+  "demo": "Lomdlalo wesibonelo. Abanye abagijimako zizibalo zesibonelo, akusibantwana bangempela",
+  "holds": {
+   "one": "{name} ugcine {n} igama enqabeni",
+   "other": "{name} ugcine {n} amagama enqabeni"
+  },
+  "goFree": "Gijimela enqabeni uwakhulule",
+  "how": "Yisa umgijimi ngesinceleni nangesidleni, yeqa amabhulogo, ubuthe izinhlansi",
+  "go": "Gijima",
+  "sparks": "Izinhlansi",
+  "place": "Indawo {p} kela {of}",
+  "left": "Ngesinceleni",
+  "right": "Ngesidleni",
+  "jump": "Yeqa",
+  "exit": "Phuma",
+  "hintTouch": "Swayipha ngesinceleni nangesidleni ukuze uhambe, phezulu ukuze weqe",
+  "hintMouse": "Hambisa imawusi ngesinceleni nangesidleni, uklikhe ukuze weqe",
+  "arrived": "Ufike enqabeni ka{name}",
+  "second": "Linga godu ngelama elisekhejini",
+  "newToday": "Amagama amatjha alinde enqabeni namhlanje",
+  "freed": "Igama likhululiwe",
+  "held": "{name} usalibambile igama leli. Likulindile kusasa, akulahlekanga lutho",
+  "nextWord": "Igama elilandelako",
+  "openGate": "Vula inqaba",
+  "opened": "Inqaba ivuliwe",
+  "freedCount": {
+   "one": "Ukhulule {n} kela {of} igama",
+   "other": "Ukhulule {n} kela {of} amagama"
+  },
+  "nextFort": "Eya enqabeni elandelako",
+  "backIndex": "Buyela emakhadini wami",
+  "stillHolds": {
+   "one": "{name} usagcine {n} igama",
+   "other": "{name} usagcine {n} amagama"
+  },
+  "waitTomorrow": "Akulinde kusasa enqabeni le, akulahlekanga lutho",
+  "alsoNow": "Nje bagijimela enqabeni zabo: {names}",
+  "earlierToday": "Namhlanje kusenesikhathi bagijime lapha: {names}",
+  "worldToday": {
+   "one": "Namhlanje abantwana bakhulule {n} igama ndawonye",
+   "other": "Namhlanje abantwana bakhulule {n} amagama ndawonye"
+  },
+  "tomorrow": "Isilo esitjha silinde enqabeni elandelako",
+  "pickRoad": "Uzathatha yiphi indlela ukuya kiso?",
+  "picked": "Ukhethe: {name}",
+  "roads": [
+   "Indlela yehlathini",
+   "Indlela yedubeni",
+   "Indlela yeqhweni"
+  ],
+  "ownWord": "Wena walikhangela igama leli",
+  "listWord": "Igama elivela kuluhlu lwakho",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Imephu yami",
+  "noneToday": "Amagama wanamhlanje asekhululiwe. Inqaba elandelako ivuleka kusasa",
+  "fewWords": "Inqaba yokuthoma ivuleka nawunamagama amathathu",
+  "signIn": "Ngena ukuze ugijimele enqabeni",
+  "loading": "Indlela iyalungiswa",
+  "failed": "Indlela ayikavuleki",
+  "monsters": [
+   "Mdledle",
+   "Nororo",
+   "Gxumagxuma"
+  ],
+  "sample": "Umgijimi wesibonelo"
+ },
+ "map": {
+  "trees": {
+   "one": "Igama {n} eqoqweni lakho lihlanyele umuthi {n} emhlabeni wakho",
+   "other": "Amagama {n} eqoqweni lakho ahlanyele imithi {n} emhlabeni wakho"
+  },
+  "none": "Igama ngalinye olaziko lizahlanyela umuthi emhlabeni wakho",
+  "here": "Ulapha",
+  "opened": "Kuvuliwe",
+  "locked": "Kukiyiwe",
+  "friend": "{name} usengumngani wakho",
+  "waits": "{name} ukulindile",
+  "later": "Phambili endleleni",
+  "treesHere": {
+   "one": "{n} umuthi uhlanyelwe lapha",
+   "other": "{n} imithi ihlanyelwe lapha"
+  },
+  "signIn": "Ngena ukuze ubone imephu yakho",
+  "loading": "Imephu iyavulwa",
+  "failed": "Imephu ayikavuleki"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Ijezi",
+   "hat": "Isigqoko",
+   "back": "Emhlana",
+   "pet": "Umngani"
+  },
+  "free": "Mahala",
+  "mine": "Ngeyakho",
+  "wearing": "Kugqokwe nje",
+  "buy": "Thenga nge {n} Wordies",
+  "short": {
+   "one": "Usadinga {n} Wordies",
+   "other": "Usadinga {n} Wordies"
+  },
+  "how": "Uthola Wordies ngalo lonke igama olaziko. Othengako kuhlala kungokwakho",
+  "signIn": "Ngena ukuze ungene esitolo",
+  "loading": "Kuvulwa isitolo",
+  "failed": "Isitolo asikavuleki",
+  "bought": "Kuthengiwe! Sokungokwakho unomphela",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Nawunegama {n}",
+   "other": "Nawunamagama {n}"
+  },
+  "earnMore": {
+   "one": "Kusadingeka igama {n} eqoqweni lakho bese kuba ngokwakho. Leli alithengiswa",
+   "other": "Kusadingeka amagama {n} eqoqweni lakho bese kuba ngokwakho. Leli alithengiswa"
+  }
+ },
+ "items": {
+  "shirt-teal": "Thiili",
+  "shirt-red": "Bomvu",
+  "shirt-blue": "Bhlowu",
+  "shirt-green": "Luhlaza",
+  "shirt-purple": "Phapuli",
+  "shirt-pink": "Phinki",
+  "shirt-orange": "Orentji",
+  "shirt-black": "Mnyama",
+  "shirt-white": "Mhlophe",
+  "shirt-gold": "Golide",
+  "shirt-silver": "Siliva",
+  "shirt-ice": "Dayimani",
+  "hat-cap": "Ikhepisi",
+  "hat-party": "Isigqoko somnyanya",
+  "hat-ears": "Iindlebe zomvundla",
+  "hat-wizard": "Isigqoko somlingo",
+  "hat-helmet": "Ihelimedi leqhawe",
+  "hat-flower": "Umqhele weembali",
+  "hat-chef": "Isigqoko sompheki",
+  "hat-pirate": "Isigqoko somphangi waselwandle",
+  "hat-top": "Isigqoko eside",
+  "hat-crown": "Umqhele",
+  "hat-astro": "Ihelimedi lesikhala",
+  "hat-star": "Ikhepisi lenkanyezi",
+  "hat-diamond": "Umqhele wedayimani",
+  "back-pack": "Isikhwama somhlana",
+  "back-cape": "Ikhepu",
+  "back-shield": "Isihlangu",
+  "back-wings": "Amaphiko",
+  "back-balloon": "Ibhaluni",
+  "back-guitar": "Ikhithara",
+  "back-sword": "Ikrele lesigodo",
+  "back-jet": "Ijekphekhi",
+  "back-butterfly": "Amaphiko wevemvane",
+  "back-phoenix": "Amaphiko womlilo",
+  "back-starcape": "Ikhepu leenkwenkwezi",
+  "pet-none": "Akunamngani",
+  "pet-chick": "Itshontsho",
+  "pet-dog": "Injana",
+  "pet-cat": "Izinyane lekati",
+  "pet-robot": "Irobhothi",
+  "pet-bunny": "Umvundlana",
+  "pet-fox": "Impungutjhana",
+  "pet-dragon": "Udrakoni omncani",
+  "pet-unicorn": "Iyunikhoni",
+  "pet-golddragon": "Udrakoni wegolide",
+  "pet-owl": "Isikhova esihlakaniphile"
+ }
+}

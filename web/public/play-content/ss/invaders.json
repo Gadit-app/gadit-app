@@ -1,0 +1,980 @@
+{
+ "lang": "ss",
+ "no": [
+  [
+   "lilanga",
+   "inyanga"
+  ],
+  [
+   "inyanga",
+   "lilanga"
+  ],
+  [
+   "lilanga",
+   "lifu"
+  ],
+  [
+   "umlomo",
+   "umnyango"
+  ],
+  [
+   "umnyango",
+   "umlomo:opening"
+  ],
+  [
+   "sandla",
+   "umkhono"
+  ],
+  [
+   "umkhono",
+   "sandla"
+  ],
+  [
+   "sandla",
+   "umlenze"
+  ],
+  [
+   "limi",
+   "ligama"
+  ],
+  [
+   "umlenze",
+   "ibhulukwe"
+  ],
+  [
+   "ibhulukwe",
+   "umlenze:trouser-leg"
+  ],
+  [
+   "sihlalo",
+   "litafula"
+  ],
+  [
+   "litafula",
+   "sihlalo:chair"
+  ],
+  [
+   "ligama",
+   "bita:name"
+  ],
+  [
+   "bita",
+   "ligama"
+  ],
+  [
+   "khwela",
+   "imoto"
+  ],
+  [
+   "imoto",
+   "khwela:ride"
+  ],
+  [
+   "khwela",
+   "libhasi"
+  ],
+  [
+   "libhasi",
+   "khwela:ride"
+  ],
+  [
+   "khwela",
+   "libhayisikili"
+  ],
+  [
+   "libhayisikili",
+   "khwela:ride"
+  ],
+  [
+   "funda",
+   "likhasi:page"
+  ],
+  [
+   "funda",
+   "ligama:word"
+  ],
+  [
+   "phaka",
+   "sinkhwa"
+  ],
+  [
+   "phaka",
+   "liphalishi"
+  ],
+  [
+   "phosa",
+   "ibhola"
+  ],
+  [
+   "ibhola",
+   "phosa:throw"
+  ],
+  [
+   "khulu",
+   "ncane"
+  ],
+  [
+   "ncane",
+   "khulu"
+  ],
+  [
+   "gogo",
+   "make"
+  ],
+  [
+   "make",
+   "gogo:grandmother"
+  ],
+  [
+   "bhuti",
+   "sisi"
+  ],
+  [
+   "sisi",
+   "bhuti"
+  ],
+  [
+   "emanti",
+   "umfula"
+  ],
+  [
+   "umfula",
+   "emanti"
+  ],
+  [
+   "makhelwane",
+   "indlu"
+  ],
+  [
+   "indlu",
+   "makhelwane"
+  ],
+  [
+   "unodoli",
+   "umntfwana"
+  ],
+  [
+   "umntfwana",
+   "unodoli"
+  ]
+ ],
+ "words": [
+  {
+   "w": "lilanga",
+   "n": "lilanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sun",
+     "g": "inkhanyeti lenika kukhanya",
+     "b": "a bright yellow sun in the sky"
+    },
+    {
+     "id": "day",
+     "g": "sikhatsi sekusa kuya ebusuku",
+     "b": "a daytime sky over houses"
+    }
+   ]
+  },
+  {
+   "w": "inyanga",
+   "n": "inyanga",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "lokumhlophe esibhakabhakeni ebusuku",
+     "b": "a white moon in a dark sky"
+    },
+    {
+     "id": "month",
+     "g": "emalanga lacishe abe ngemashumi lamatsatfu",
+     "b": "a calendar page with one month"
+    }
+   ]
+  },
+  {
+   "w": "inhloko",
+   "n": "inhloko",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "incenye yetulu yemtimba",
+     "b": "a child's head"
+    },
+    {
+     "id": "leader",
+     "g": "umuntfu lohola labanye",
+     "b": "a child leading a line of children"
+    },
+    {
+     "id": "top",
+     "g": "indzawo lesetulu kwentfo",
+     "b": "the top of a box"
+    }
+   ]
+  },
+  {
+   "w": "umlomo",
+   "n": "umlomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "lapho kudla kungena khona",
+     "b": "a smiling mouth on a face"
+    },
+    {
+     "id": "opening",
+     "g": "sikhala sekungena noma kuphuma",
+     "b": "the opening of a bag"
+    }
+   ]
+  },
+  {
+   "w": "sandla",
+   "n": "sandla",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "sitho sekubamba tintfo",
+     "b": "an open hand"
+    },
+    {
+     "id": "side",
+     "g": "ingcenye yangesekudla noma yangesencele"
+    },
+    {
+     "id": "help",
+     "g": "lusito lolunikwa lomunye"
+    }
+   ]
+  },
+  {
+   "w": "likhasi",
+   "n": "likhasi",
+   "t": "school",
+   "s": [
+    {
+     "id": "page",
+     "g": "licembe lencwadzi",
+     "b": "an open book page"
+    },
+    {
+     "id": "leaf",
+     "g": "incenye yesihlahla leluhlata",
+     "b": "a green leaf on a tree"
+    }
+   ]
+  },
+  {
+   "w": "limi",
+   "n": "limi",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "sitho lesisemlonyeni",
+     "b": "a tongue in an open mouth"
+    },
+    {
+     "id": "language",
+     "g": "indlela bantfu labakhuluma ngayo"
+    }
+   ]
+  },
+  {
+   "w": "umkhono",
+   "n": "umkhono",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sleeve",
+     "g": "incenye yelijazi yesandla",
+     "b": "a shirt sleeve"
+    },
+    {
+     "id": "arm",
+     "g": "sitho lesisuka ehlombe",
+     "b": "an arm from shoulder to hand"
+    }
+   ]
+  },
+  {
+   "w": "umlenze",
+   "n": "umlenze",
+   "t": "body",
+   "s": [
+    {
+     "id": "leg",
+     "g": "sitho sekuhamba ngemhlaba",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "lokusekela litafula noma sihlalo",
+     "b": "a table leg"
+    },
+    {
+     "id": "trouser-leg",
+     "g": "incenye yebhulukwe yinye phansi",
+     "b": "one leg of a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "sihlalo",
+   "n": "sihlalo",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "intfo yekuhlala etulu",
+     "b": "a wooden chair"
+    },
+    {
+     "id": "seat",
+     "g": "indzawo yekuhlala emotweni",
+     "b": "a seat inside a bus"
+    }
+   ]
+  },
+  {
+   "w": "ligama",
+   "n": "ligama",
+   "t": "school",
+   "s": [
+    {
+     "id": "name",
+     "g": "kubitwa ngaloko"
+    },
+    {
+     "id": "word",
+     "g": "sicucu sekukhuluma lesinemcondvo"
+    }
+   ]
+  },
+  {
+   "w": "khala",
+   "n": "khala",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "cry",
+     "g": "kuphuma tinyembeti emehlweni",
+     "b": "a child crying tears"
+    },
+    {
+     "id": "sound",
+     "g": "kwenta umsindvo lomkhulu",
+     "b": "a ringing phone"
+    }
+   ]
+  },
+  {
+   "w": "bita",
+   "n": "bita",
+   "t": "actions",
+   "s": [
+    {
+     "id": "call",
+     "g": "sho kutsi ete kuwe"
+    },
+    {
+     "id": "name",
+     "g": "yenta kutsi ibe neligama"
+    },
+    {
+     "id": "cost",
+     "g": "dzinga imali lenje"
+    }
+   ]
+  },
+  {
+   "w": "khwela",
+   "n": "khwela",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ride",
+     "g": "hlala etikwemoto ihambe",
+     "b": "a child riding on a bus"
+    },
+    {
+     "id": "climb",
+     "g": "ya etulu ngetinyawo",
+     "b": "a child climbing a tree"
+    }
+   ]
+  },
+  {
+   "w": "funda",
+   "n": "funda",
+   "t": "school",
+   "s": [
+    {
+     "id": "read",
+     "g": "buka tinhlavu utfola umlayeto",
+     "b": "a child reading a book"
+    },
+    {
+     "id": "learn",
+     "g": "tfola lwati lolusha"
+    }
+   ]
+  },
+  {
+   "w": "phaka",
+   "n": "phaka",
+   "t": "food",
+   "s": [
+    {
+     "id": "serve-food",
+     "g": "nika bantfu kudla etafileni",
+     "b": "hands serving food at a table"
+    },
+    {
+     "id": "lift-up",
+     "g": "susa intfo uyibeke etulu",
+     "b": "hands lifting a box up"
+    }
+   ]
+  },
+  {
+   "w": "phosa",
+   "n": "phosa",
+   "t": "play",
+   "s": [
+    {
+     "id": "throw",
+     "g": "jikijela intfo ikhambe",
+     "b": "a child throwing a ball"
+    },
+    {
+     "id": "miss",
+     "g": "kungafiki lapho kuhlosiwe"
+    }
+   ]
+  },
+  {
+   "w": "phindza",
+   "n": "phindza",
+   "t": "actions",
+   "s": [
+    {
+     "id": "return",
+     "g": "buya lapho uvele khona"
+    },
+    {
+     "id": "repeat",
+     "g": "yenta futsi loko"
+    }
+   ]
+  },
+  {
+   "w": "khulu",
+   "n": "khulu",
+   "t": "size",
+   "s": [
+    {
+     "id": "old",
+     "g": "leneminyaka leminengi"
+    },
+    {
+     "id": "important",
+     "g": "leyibalulekile kubantfu"
+    }
+   ]
+  },
+  {
+   "w": "ncane",
+   "n": "ncane",
+   "t": "size",
+   "s": [
+    {
+     "id": "young",
+     "g": "loseneminyaka lembalwa"
+    },
+    {
+     "id": "few",
+     "g": "lokungekuningi ngenani"
+    }
+   ]
+  },
+  {
+   "w": "phansi",
+   "n": "phansi",
+   "t": "places",
+   "s": [
+    {
+     "id": "floor",
+     "g": "indzawo yekuhamba endlini",
+     "b": "a room floor"
+    },
+    {
+     "id": "down",
+     "g": "indzawo lesezansi"
+    }
+   ]
+  },
+  {
+   "w": "gogo",
+   "n": "gogo",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "make wababe noma wamake",
+     "b": "a grandmother with a child"
+    },
+    {
+     "id": "old-woman",
+     "g": "wesifazane lomdzala kakhulu",
+     "b": "an old woman walking with a stick"
+    }
+   ]
+  },
+  {
+   "w": "bhuti",
+   "n": "bhuti",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-brother",
+     "g": "umnakenu wesilisa lomdzala",
+     "b": "an older brother with a younger child"
+    },
+    {
+     "id": "older-boy-address",
+     "g": "kubita umfana lomdzala ngenhlonipho"
+    }
+   ]
+  },
+  {
+   "w": "sisi",
+   "n": "sisi",
+   "t": "family",
+   "s": [
+    {
+     "id": "older-sister",
+     "g": "umnakenu wesifazane lomdzala",
+     "b": "an older sister with a younger child"
+    },
+    {
+     "id": "older-girl-address",
+     "g": "kubita wesifazane ngenhlonipho"
+    }
+   ]
+  },
+  {
+   "w": "inja",
+   "n": "inja",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "silwane lesikhonkhotako",
+     "b": "a brown dog"
+    }
+   ]
+  },
+  {
+   "w": "ikati",
+   "n": "ikati",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "silwane lesitsandza kubamba emagundvwane",
+     "b": "a cat sitting on a wall"
+    }
+   ]
+  },
+  {
+   "w": "inyoni",
+   "n": "inyoni",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "silwane lesinemaphiko",
+     "b": "a small bird on a branch"
+    }
+   ]
+  },
+  {
+   "w": "inhlanti",
+   "n": "inhlanti",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fish",
+     "g": "silwane lesibhukusha emantini",
+     "b": "a fish swimming in water"
+    }
+   ]
+  },
+  {
+   "w": "make",
+   "n": "make",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "umfati lokubeletako",
+     "b": "a mother with her child"
+    }
+   ]
+  },
+  {
+   "w": "babe",
+   "n": "babe",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "indvodza leyingumzali",
+     "b": "a father with his child"
+    }
+   ]
+  },
+  {
+   "w": "umntfwana",
+   "n": "umntfwana",
+   "t": "family",
+   "s": [
+    {
+     "id": "child",
+     "g": "umuntfu lomncane ngeminyaka",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "sigcoko",
+   "n": "sigcoko",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "ligcokwa etinweleni",
+     "b": "a sun hat"
+    }
+   ]
+  },
+  {
+   "w": "sicatfulo",
+   "n": "sicatfulo",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "sigcokwa enyaweni",
+     "b": "one shoe"
+    }
+   ]
+  },
+  {
+   "w": "ibhulukwe",
+   "n": "ibhulukwe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "ingubo yemilenze lemibili",
+     "b": "a pair of trousers"
+    }
+   ]
+  },
+  {
+   "w": "emanti",
+   "n": "emanti",
+   "t": "nature",
+   "s": [
+    {
+     "id": "water",
+     "g": "lokugeleza emfuleni",
+     "b": "clear water in a cup"
+    }
+   ]
+  },
+  {
+   "w": "lifu",
+   "n": "lifu",
+   "t": "nature",
+   "s": [
+    {
+     "id": "cloud",
+     "g": "lokumhlophe noma lokumnyama esibhakabhakeni",
+     "b": "a fluffy cloud"
+    }
+   ]
+  },
+  {
+   "w": "umfula",
+   "n": "umfula",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "emanti lamakhulu lagelezako",
+     "b": "a river between green banks"
+    }
+   ]
+  },
+  {
+   "w": "thisha",
+   "n": "thisha",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "umuntfu lofundzisa bantfwana",
+     "b": "a teacher in front of a class"
+    }
+   ]
+  },
+  {
+   "w": "umngani",
+   "n": "umngani",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "umuntfu lodlala nawe kahle",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "makhelwane",
+   "n": "makhelwane",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbour",
+     "g": "umuntfu lohlala edvute nawe",
+     "b": "a neighbour standing by a house"
+    }
+   ]
+  },
+  {
+   "w": "indlu",
+   "n": "indlu",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "lapho umndeni uhlala khona",
+     "b": "a small house"
+    }
+   ]
+  },
+  {
+   "w": "umnyango",
+   "n": "umnyango",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "kuvulwa kuphunywe ngawo",
+     "b": "an open door"
+    }
+   ]
+  },
+  {
+   "w": "litafula",
+   "n": "litafula",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "kubekwa kudla noma tintfo kulo",
+     "b": "a table with cups on it"
+    }
+   ]
+  },
+  {
+   "w": "sinkhwa",
+   "n": "sinkhwa",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "kudla lokuvame kusikwa ticephu",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "liqanda",
+   "n": "liqanda",
+   "t": "food",
+   "s": [
+    {
+     "id": "egg",
+     "g": "livela enkhukhweni",
+     "b": "an egg"
+    }
+   ]
+  },
+  {
+   "w": "liphalishi",
+   "n": "liphalishi",
+   "t": "food",
+   "s": [
+    {
+     "id": "porridge",
+     "g": "kudla lokutfambile kwesipunu",
+     "b": "a bowl of porridge"
+    }
+   ]
+  },
+  {
+   "w": "gijima",
+   "n": "gijima",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "hamba ngekushesha ngetinyawo",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "geza",
+   "n": "geza",
+   "t": "actions",
+   "s": [
+    {
+     "id": "wash",
+     "g": "hlanta umtimba ngemanti",
+     "b": "a child washing hands"
+    }
+   ]
+  },
+  {
+   "w": "imoto",
+   "n": "imoto",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "ihamba ngemgwaco ngemavili",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "libhasi",
+   "n": "libhasi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "imoto lenkhulu yetihambi",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "libhayisikili",
+   "n": "libhayisikili",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "lihamba ngemavili lamabili",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "jabula",
+   "n": "jabula",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "va mnandzi enhlitiyweni",
+     "b": "a happy smiling child"
+    }
+   ]
+  },
+  {
+   "w": "dzinwa",
+   "n": "dzinwa",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "tired",
+     "g": "va sengatsi ufuna kuphumula",
+     "b": "a tired child sitting down"
+    }
+   ]
+  },
+  {
+   "w": "budze",
+   "n": "budze",
+   "t": "size",
+   "s": [
+    {
+     "id": "length",
+     "g": "buma bentfo kusuka ekucaleni kuyekugcina",
+     "b": "a long rope beside a short rope"
+    }
+   ]
+  },
+  {
+   "w": "sitolo",
+   "n": "sitolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "lapho kutsengwa khona tintfo",
+     "b": "a small shop"
+    }
+   ]
+  },
+  {
+   "w": "sipaki",
+   "n": "sipaki",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "indzawo lenetjani yekuphumula",
+     "b": "a green park with trees"
+    }
+   ]
+  },
+  {
+   "w": "ibhola",
+   "n": "ibhola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "intfo leyindingilizi yekudlala",
+     "b": "a red ball"
+    }
+   ]
+  },
+  {
+   "w": "unodoli",
+   "n": "unodoli",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "sidlalo lesifana nemntfwana",
+     "b": "a doll with clothes"
+    }
+   ]
+  }
+ ]
+}

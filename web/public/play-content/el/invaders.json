@@ -1,0 +1,855 @@
+{
+ "lang": "el",
+ "no": [
+  [
+   "τρέχω",
+   "πράξη:deed"
+  ],
+  [
+   "γελώ",
+   "πράξη:deed"
+  ],
+  [
+   "ανοίγω",
+   "πράξη:deed"
+  ],
+  [
+   "καρδιά",
+   "μέση:middle"
+  ],
+  [
+   "μέση",
+   "καρδιά:center"
+  ]
+ ],
+ "words": [
+  {
+   "w": "αστέρι",
+   "n": "αστέρι",
+   "t": "nature",
+   "s": [
+    {
+     "id": "star-sky",
+     "g": "φωτεινό σώμα ψηλά τη νύχτα",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "πολύ γνωστός καλλιτέχνης",
+     "b": "a famous singer on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "σχήμα με πολλές μύτες",
+     "b": "a simple red star shape"
+    }
+   ]
+  },
+  {
+   "w": "ποντίκι",
+   "n": "ποντίκι",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "μικρό γκρι ζωάκι με ουρά",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer",
+     "g": "εργαλείο για κλικ στον υπολογιστή",
+     "b": "a computer mouse next to a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "μύτη",
+   "n": "μύτη",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "μέρος του προσώπου για μυρωδιές",
+     "b": "a child's face with a nose highlighted"
+    },
+    {
+     "id": "front-tip",
+     "g": "κοφτερή άκρη μπροστά",
+     "b": "the pointed front of a shoe"
+    }
+   ]
+  },
+  {
+   "w": "γλώσσα",
+   "n": "γλώσσα",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "όργανο στο στόμα",
+     "b": "an open mouth showing a tongue"
+    },
+    {
+     "id": "language",
+     "g": "τρόπος που μιλούν οι άνθρωποι"
+    },
+    {
+     "id": "shoe-tongue",
+     "g": "κομμάτι κάτω από τα κορδόνια",
+     "b": "the tongue of a sneaker under the laces"
+    }
+   ]
+  },
+  {
+   "w": "πόδι",
+   "n": "πόδι",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "μέλος για περπάτημα",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "στήριγμα τραπεζιού ή καρέκλας",
+     "b": "the leg of a wooden table"
+    }
+   ]
+  },
+  {
+   "w": "καρδιά",
+   "n": "καρδιά",
+   "t": "body",
+   "s": [
+    {
+     "id": "organ",
+     "g": "όργανο που χτυπά στο στήθος",
+     "b": "a simple heart organ inside a chest outline"
+    },
+    {
+     "id": "shape",
+     "g": "σχήμα σαν δυο καμπύλες πάνω",
+     "b": "a red heart shape"
+    },
+    {
+     "id": "center",
+     "g": "το πιο μέσα μέρος"
+    }
+   ]
+  },
+  {
+   "w": "φύλλο",
+   "n": "φύλλο",
+   "t": "nature",
+   "s": [
+    {
+     "id": "plant-leaf",
+     "g": "πράσινο κομμάτι φυτού",
+     "b": "a green leaf on a branch"
+    },
+    {
+     "id": "paper-sheet",
+     "g": "λεπτό κομμάτι χαρτιού",
+     "b": "a blank white sheet of paper"
+    },
+    {
+     "id": "pastry-sheet",
+     "g": "πολύ λεπτή ζύμη",
+     "b": "a thin sheet of dough on a table"
+    }
+   ]
+  },
+  {
+   "w": "μπάλα",
+   "n": "μπάλα",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy-ball",
+     "g": "στρογγυλό παιχνίδι που κυλά",
+     "b": "a colorful ball rolling on the ground"
+    },
+    {
+     "id": "ice-cream-scoop",
+     "g": "στρογγυλή ποσότητα παγωτού",
+     "b": "one scoop of ice cream in a bowl"
+    }
+   ]
+  },
+  {
+   "w": "φόρμα",
+   "n": "φόρμα",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "tracksuit",
+     "g": "άνετο αθλητικό ρούχο",
+     "b": "a child wearing a tracksuit"
+    },
+    {
+     "id": "form-paper",
+     "g": "χαρτί με κενά για στοιχεία",
+     "b": "a form with blank boxes to fill in"
+    },
+    {
+     "id": "cake-pan",
+     "g": "σκεύος όπου ψήνεται γλυκό",
+     "b": "a cake pan on a kitchen counter"
+    }
+   ]
+  },
+  {
+   "w": "πλάτη",
+   "n": "πλάτη",
+   "t": "body",
+   "s": [
+    {
+     "id": "back-body",
+     "g": "πίσω μέρος του κορμιού",
+     "b": "the back of a standing child"
+    },
+    {
+     "id": "chair-back",
+     "g": "όρθιο μέρος καρέκλας",
+     "b": "the backrest of a chair"
+    }
+   ]
+  },
+  {
+   "w": "μάτι",
+   "n": "μάτι",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "όργανο για να βλέπουμε",
+     "b": "a big open eye"
+    },
+    {
+     "id": "stove-ring",
+     "g": "κύκλος που ζεσταίνει κατσαρόλα",
+     "b": "a glowing stove ring under a pot"
+    }
+   ]
+  },
+  {
+   "w": "ουρά",
+   "n": "ουρά",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal-tail",
+     "g": "μακρύ μέρος πίσω από ζώο",
+     "b": "a cat with its tail raised"
+    },
+    {
+     "id": "queue",
+     "g": "σειρά ανθρώπων που περιμένουν",
+     "b": "children standing one behind another in a line"
+    }
+   ]
+  },
+  {
+   "w": "κανάλι",
+   "n": "κανάλι",
+   "t": "places",
+   "s": [
+    {
+     "id": "waterway",
+     "g": "στενό πέρασμα με νερό",
+     "b": "a narrow canal with water and boats"
+    },
+    {
+     "id": "tv-channel",
+     "g": "σταθμός που δείχνει εκπομπές",
+     "b": "a television screen showing a channel logo"
+    }
+   ]
+  },
+  {
+   "w": "τάξη",
+   "n": "τάξη",
+   "t": "school",
+   "s": [
+    {
+     "id": "school-class",
+     "g": "παιδιά με τον ίδιο δάσκαλο",
+     "b": "a group of children with one teacher in a classroom"
+    },
+    {
+     "id": "order",
+     "g": "όλα στη σωστή τους θέση",
+     "b": "a tidy room with toys put away"
+    }
+   ]
+  },
+  {
+   "w": "γράμμα",
+   "n": "γράμμα",
+   "t": "school",
+   "s": [
+    {
+     "id": "alphabet-letter",
+     "g": "σημάδι της αλφαβήτας",
+     "b": "a large Greek letter on a card"
+    },
+    {
+     "id": "mail-letter",
+     "g": "χαρτί που στέλνουμε σε κάποιον",
+     "b": "an envelope with a letter coming out"
+    }
+   ]
+  },
+  {
+   "w": "πράξη",
+   "n": "πράξη",
+   "t": "actions",
+   "s": [
+    {
+     "id": "deed",
+     "g": "κάτι που κάνεις"
+    },
+    {
+     "id": "math-operation",
+     "g": "λογαριασμός με αριθμούς",
+     "b": "2 + 3 = 5 written on a board"
+    },
+    {
+     "id": "theater-act",
+     "g": "μεγάλο μέρος παράστασης",
+     "b": "a stage scene with curtains open"
+    }
+   ]
+  },
+  {
+   "w": "τόνος",
+   "n": "τόνος",
+   "t": "school",
+   "s": [
+    {
+     "id": "tuna-fish",
+     "g": "μεγάλο ψάρι της θάλασσας",
+     "b": "a tuna swimming in the sea"
+    },
+    {
+     "id": "accent-mark",
+     "g": "μικρό σημαδάκι πάνω σε φωνήεν",
+     "b": "a Greek vowel with an accent mark above it"
+    },
+    {
+     "id": "voice-pitch",
+     "g": "ήχος ψηλός ή χαμηλός"
+    }
+   ]
+  },
+  {
+   "w": "καλάθι",
+   "n": "καλάθι",
+   "t": "play",
+   "s": [
+    {
+     "id": "basket",
+     "g": "πλεκτό δοχείο με χερούλι",
+     "b": "a woven basket with a handle"
+    },
+    {
+     "id": "basketball-score",
+     "g": "πόντος όταν μπαίνει στο στεφάνι",
+     "b": "a basketball going through the hoop"
+    }
+   ]
+  },
+  {
+   "w": "βάζο",
+   "n": "βάζο",
+   "t": "home",
+   "s": [
+    {
+     "id": "flower-vase",
+     "g": "δοχείο για λουλούδια",
+     "b": "a vase with colorful flowers"
+    },
+    {
+     "id": "jar",
+     "g": "γυάλινο δοχείο με καπάκι",
+     "b": "a glass jar with a lid"
+    }
+   ]
+  },
+  {
+   "w": "πάγκος",
+   "n": "πάγκος",
+   "t": "home",
+   "s": [
+    {
+     "id": "counter",
+     "g": "μακριά επιφάνεια για δουλειά",
+     "b": "a kitchen counter"
+    },
+    {
+     "id": "bench",
+     "g": "στενό κάθισμα χωρίς πλάτη",
+     "b": "a simple wooden bench"
+    }
+   ]
+  },
+  {
+   "w": "σκάλα",
+   "n": "σκάλα",
+   "t": "home",
+   "s": [
+    {
+     "id": "stairs",
+     "g": "βαθμίδες που σε πάνε ψηλά",
+     "b": "stairs inside a house"
+    },
+    {
+     "id": "ladder",
+     "g": "φορητή κατασκευή για ανέβασμα",
+     "b": "a ladder leaning against a wall"
+    },
+    {
+     "id": "music-scale",
+     "g": "σειρά νοτών στη μουσική",
+     "b": "music notes going up like a scale"
+    }
+   ]
+  },
+  {
+   "w": "μέση",
+   "n": "μέση",
+   "t": "size",
+   "s": [
+    {
+     "id": "waist",
+     "g": "σημείο ανάμεσα σε στήθος και πόδια",
+     "b": "a child with the waist area marked"
+    },
+    {
+     "id": "middle",
+     "g": "το κέντρο ενός πράγματος",
+     "b": "the middle of a long ribbon marked with a dot"
+    }
+   ]
+  },
+  {
+   "w": "πανί",
+   "n": "πανί",
+   "t": "home",
+   "s": [
+    {
+     "id": "cloth",
+     "g": "κομμάτι υφάσματος",
+     "b": "a folded cleaning cloth"
+    },
+    {
+     "id": "sail",
+     "g": "ύφασμα που πιάνει τον αέρα",
+     "b": "a white sail on a small boat"
+    }
+   ]
+  },
+  {
+   "w": "γραμμή",
+   "n": "γραμμή",
+   "t": "transport",
+   "s": [
+    {
+     "id": "line",
+     "g": "μακρύ ίσιο σημάδι",
+     "b": "a straight line drawn with a pencil"
+    },
+    {
+     "id": "route",
+     "g": "δρομολόγιο με ίδιο αριθμό",
+     "b": "a city bus route sign with a number"
+    }
+   ]
+  },
+  {
+   "w": "γάτα",
+   "n": "γάτα",
+   "t": "animals",
+   "s": [
+    {
+     "id": "main",
+     "g": "ζώο που νιαουρίζει",
+     "b": "a cat sitting and meowing"
+    }
+   ]
+  },
+  {
+   "w": "άλογο",
+   "n": "άλογο",
+   "t": "animals",
+   "s": [
+    {
+     "id": "main",
+     "g": "ζώο που τρέχει και χλιμιντρίζει",
+     "b": "a brown horse running"
+    }
+   ]
+  },
+  {
+   "w": "μητέρα",
+   "n": "μητέρα",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "η μαμά της οικογένειας",
+     "b": "a mother with her child"
+    }
+   ]
+  },
+  {
+   "w": "πατέρας",
+   "n": "πατέρας",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "ο μπαμπάς της οικογένειας",
+     "b": "a father with his child"
+    }
+   ]
+  },
+  {
+   "w": "αδελφός",
+   "n": "αδελφός",
+   "t": "family",
+   "s": [
+    {
+     "id": "main",
+     "g": "αγόρι με τους ίδιους γονείς",
+     "b": "two brothers standing together"
+    }
+   ]
+  },
+  {
+   "w": "καπέλο",
+   "n": "καπέλο",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "main",
+     "g": "ρούχο για το κεφάλι",
+     "b": "a sun hat"
+    }
+   ]
+  },
+  {
+   "w": "παπούτσι",
+   "n": "παπούτσι",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "main",
+     "g": "ρούχο για το κάτω μέρος του ποδιού",
+     "b": "a single shoe"
+    }
+   ]
+  },
+  {
+   "w": "βροχή",
+   "n": "βροχή",
+   "t": "nature",
+   "s": [
+    {
+     "id": "main",
+     "g": "νερό που πέφτει από σύννεφα",
+     "b": "rain falling from gray clouds"
+    }
+   ]
+  },
+  {
+   "w": "βουνό",
+   "n": "βουνό",
+   "t": "nature",
+   "s": [
+    {
+     "id": "main",
+     "g": "ψηλός τόπος με κορυφή",
+     "b": "a tall mountain with a peak"
+    }
+   ]
+  },
+  {
+   "w": "φίλος",
+   "n": "φίλος",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "παιδί που παίζεις μαζί του",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "δάσκαλος",
+   "n": "δάσκαλος",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "άνθρωπος που κάνει μάθημα",
+     "b": "a teacher at a classroom board"
+    }
+   ]
+  },
+  {
+   "w": "γιατρός",
+   "n": "γιατρός",
+   "t": "people",
+   "s": [
+    {
+     "id": "main",
+     "g": "άνθρωπος που φροντίζει το σώμα",
+     "b": "a doctor smiling with a stethoscope"
+    }
+   ]
+  },
+  {
+   "w": "ψωμί",
+   "n": "ψωμί",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "τροφή από αλεύρι",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "μήλο",
+   "n": "μήλο",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "τραγανό φρούτο με κουκούτσια",
+     "b": "a red apple cut in half"
+    }
+   ]
+  },
+  {
+   "w": "γάλα",
+   "n": "γάλα",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "άσπρο ρόφημα για το πρωί",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "τούρτα",
+   "n": "τούρτα",
+   "t": "food",
+   "s": [
+    {
+     "id": "main",
+     "g": "γλυκό με κεριά στη γιορτή",
+     "b": "a birthday cake with candles"
+    }
+   ]
+  },
+  {
+   "w": "τρέχω",
+   "n": "τρέχω",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "κινούμαι γρήγορα με τα πόδια",
+     "b": "a child running fast"
+    }
+   ]
+  },
+  {
+   "w": "γελώ",
+   "n": "γελώ",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "βγάζω ήχο από χαρά",
+     "b": "a laughing child"
+    }
+   ]
+  },
+  {
+   "w": "ανοίγω",
+   "n": "ανοίγω",
+   "t": "actions",
+   "s": [
+    {
+     "id": "main",
+     "g": "κάνω κάτι να μη μένει κλειστό",
+     "b": "a child opening a door"
+    }
+   ]
+  },
+  {
+   "w": "αυτοκίνητο",
+   "n": "αυτοκίνητο",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "όχημα με τέσσερις ρόδες",
+     "b": "a small family car"
+    }
+   ]
+  },
+  {
+   "w": "ποδήλατο",
+   "n": "ποδήλατο",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "όχημα με δύο ρόδες",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "λεωφορείο",
+   "n": "λεωφορείο",
+   "t": "transport",
+   "s": [
+    {
+     "id": "main",
+     "g": "μεγάλο όχημα για πολλούς",
+     "b": "a yellow city bus"
+    }
+   ]
+  },
+  {
+   "w": "τετράδιο",
+   "n": "τετράδιο",
+   "t": "school",
+   "s": [
+    {
+     "id": "main",
+     "g": "σελίδες δεμένες για γράψιμο",
+     "b": "an open notebook"
+    }
+   ]
+  },
+  {
+   "w": "χαρά",
+   "n": "χαρά",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "συναίσθημα όταν όλα πάνε ωραία",
+     "b": "a smiling child with open arms"
+    }
+   ]
+  },
+  {
+   "w": "λύπη",
+   "n": "λύπη",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "συναίσθημα όταν στενοχωριέσαι",
+     "b": "a sad child with tears"
+    }
+   ]
+  },
+  {
+   "w": "φόβος",
+   "n": "φόβος",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "main",
+     "g": "συναίσθημα όταν κάτι τρομάζει",
+     "b": "a scared child looking surprised"
+    }
+   ]
+  },
+  {
+   "w": "μικρός",
+   "n": "μικρός",
+   "t": "size",
+   "s": [
+    {
+     "id": "main",
+     "g": "με λίγο μέγεθος",
+     "b": "a small toy next to a bigger one"
+    }
+   ]
+  },
+  {
+   "w": "μεγάλος",
+   "n": "μεγάλος",
+   "t": "size",
+   "s": [
+    {
+     "id": "main",
+     "g": "με πολύ μέγεθος",
+     "b": "a big toy next to a smaller one"
+    }
+   ]
+  },
+  {
+   "w": "πάρκο",
+   "n": "πάρκο",
+   "t": "places",
+   "s": [
+    {
+     "id": "main",
+     "g": "μέρος με δέντρα και παγκάκια",
+     "b": "a park with trees and benches"
+    }
+   ]
+  },
+  {
+   "w": "σχολείο",
+   "n": "σχολείο",
+   "t": "places",
+   "s": [
+    {
+     "id": "main",
+     "g": "μέρος όπου μαθαίνουν τα παιδιά",
+     "b": "a school building with children outside"
+    }
+   ]
+  },
+  {
+   "w": "κούκλα",
+   "n": "κούκλα",
+   "t": "play",
+   "s": [
+    {
+     "id": "main",
+     "g": "παιχνίδι σαν μικρός άνθρωπος",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "παζλ",
+   "n": "παζλ",
+   "t": "play",
+   "s": [
+    {
+     "id": "main",
+     "g": "κομμάτια που φτιάχνουν εικόνα",
+     "b": "puzzle pieces forming a picture"
+    }
+   ]
+  }
+ ]
+}

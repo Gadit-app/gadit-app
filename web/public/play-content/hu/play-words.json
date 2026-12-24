@@ -1,0 +1,717 @@
+{
+ "kids": [
+  {
+   "word": "macska",
+   "meaning": "Kis háziállat, puha szőrrel és bajusszal.",
+   "examples": [
+    "A macska az ablakban ül.",
+    "A macska csendben figyel.",
+    "Este a macska dorombol."
+   ]
+  },
+  {
+   "word": "kutya",
+   "meaning": "Gyakori háziállat, amelyik ugat és hűséges.",
+   "examples": [
+    "A kutya gyorsan fut.",
+    "Az udvaron a kutya ugat.",
+    "A kutya a labdát nézi."
+   ]
+  },
+  {
+   "word": "alma",
+   "meaning": "Kerek gyümölcs, sokszor piros vagy zöld.",
+   "examples": [
+    "Az alma édes és ropogós.",
+    "Uzsonnára alma is jut.",
+    "A piacon alma is van."
+   ]
+  },
+  {
+   "word": "kenyér",
+   "meaning": "Puha belsejű étel, amit gyakran vajjal eszünk.",
+   "examples": [
+    "Reggel a kenyér friss.",
+    "A tányéron kenyér is van.",
+    "A boltban kenyér illatozik."
+   ]
+  },
+  {
+   "word": "tej",
+   "meaning": "Fehér ital, amit sok gyerek reggel iszik.",
+   "examples": [
+    "A tej fehér ital.",
+    "Reggel a tej a bögrében van.",
+    "A tej jól megy a kakaóhoz."
+   ]
+  },
+  {
+   "word": "anya",
+   "meaning": "A családban ő gondoskodik a gyerekéről.",
+   "examples": [
+    "Az anya mosolyog.",
+    "Ma az anya mesét olvas.",
+    "A parkban az anya integet."
+   ]
+  },
+  {
+   "word": "apa",
+   "meaning": "A családban ő is gondoskodik a gyerekéről.",
+   "examples": [
+    "Az apa biciklit tol.",
+    "Este az apa viccel.",
+    "Az apa almát szeletel."
+   ]
+  },
+  {
+   "word": "testvér",
+   "meaning": "A család másik gyereke.",
+   "examples": [
+    "A testvér velem rajzol.",
+    "A testvér hangosan nevet.",
+    "Otthon a testvér segít."
+   ]
+  },
+  {
+   "word": "kéz",
+   "meaning": "Ezzel fogunk, emelünk és integetünk.",
+   "examples": [
+    "A kéz tiszta legyen.",
+    "A kéz most integet.",
+    "A kéz fogja a ceruzát."
+   ]
+  },
+  {
+   "word": "szem",
+   "meaning": "Ezzel látjuk a világot.",
+   "examples": [
+    "A szem sok színt lát.",
+    "A szem reggel még álmos.",
+    "A szem a képre néz."
+   ]
+  },
+  {
+   "word": "fa",
+   "meaning": "Magas növény törzzsel és ágakkal.",
+   "examples": [
+    "A fa magas a kertben.",
+    "Tavasszal a fa zöld.",
+    "A madár a fa ágán ül."
+   ]
+  },
+  {
+   "word": "virág",
+   "meaning": "Színes növényrész, gyakran jó illattal.",
+   "examples": [
+    "A virág szépen nyílik.",
+    "A virág az ablakban áll.",
+    "A kertben virág illatozik."
+   ]
+  },
+  {
+   "word": "eső",
+   "meaning": "Víz cseppjei hullanak az égből.",
+   "examples": [
+    "Az eső kopog az ablakon.",
+    "Ma az eső csendesen esik.",
+    "Az udvaron eső után tócsa van."
+   ]
+  },
+  {
+   "word": "hó",
+   "meaning": "Fehér, hideg pelyhek esnek télen.",
+   "examples": [
+    "A hó fehér és hideg.",
+    "Télen a hó puhán hull.",
+    "A kertben hó ragyog."
+   ]
+  },
+  {
+   "word": "felhő",
+   "meaning": "Fehér vagy szürke pára az égen.",
+   "examples": [
+    "Az égen felhő úszik.",
+    "A nagy felhő eltakarja a napot.",
+    "Ma minden felhő lassan megy."
+   ]
+  },
+  {
+   "word": "iskola",
+   "meaning": "Olyan hely, ahol a gyerekek sok mindent tanulnak.",
+   "examples": [
+    "Reggel az iskola hamar megtelik.",
+    "Az iskola udvara tágas.",
+    "Az iskola előtt zebra van."
+   ]
+  },
+  {
+   "word": "könyv",
+   "meaning": "Lapos lapokból álló dolog, amiben mese vagy tudás van.",
+   "examples": [
+    "A könyv az asztalon fekszik.",
+    "Este a könyv érdekes.",
+    "A táskában könyv is lapul."
+   ]
+  },
+  {
+   "word": "ceruza",
+   "meaning": "Ezzel rajzolunk vagy betűket írunk.",
+   "examples": [
+    "A ceruza hegyes és sárga.",
+    "Ma a ceruza a padon maradt.",
+    "A rajzhoz ceruza kell."
+   ]
+  },
+  {
+   "word": "labda",
+   "meaning": "Kerek játék, amit gurítani és dobni lehet.",
+   "examples": [
+    "A labda messzire gurul.",
+    "Az udvaron labda pattog.",
+    "A piros labda az enyém."
+   ]
+  },
+  {
+   "word": "autó",
+   "meaning": "Kerekeken guruló jármű, ami embereket visz.",
+   "examples": [
+    "Az autó az úton halad.",
+    "A játék autó a polcon áll.",
+    "Az autó piros ma."
+   ]
+  },
+  {
+   "word": "piros",
+   "meaning": "Olyan szín, mint az eper.",
+   "examples": [
+    "Ez a labda piros ma.",
+    "A virág piros és szép.",
+    "A kabát piros marad."
+   ]
+  },
+  {
+   "word": "kék",
+   "meaning": "Olyan szín, mint a tiszta ég.",
+   "examples": [
+    "Az ég ma kék.",
+    "Ez a bögre kék belül.",
+    "A sál kék és puha."
+   ]
+  },
+  {
+   "word": "nagy",
+   "meaning": "Olyan, ami sok helyet foglal.",
+   "examples": [
+    "Az elefánt nagy állat.",
+    "Ez a doboz nagy nekem.",
+    "A fa nagy árnyékot ad."
+   ]
+  },
+  {
+   "word": "kicsi",
+   "meaning": "Olyan, ami kevés helyet foglal.",
+   "examples": [
+    "A hangya kicsi állat.",
+    "Ez a cipő kicsi már.",
+    "A kicsi labda eltűnt."
+   ]
+  },
+  {
+   "word": "vidám",
+   "meaning": "Olyan, amikor valaki örül és jókedvű.",
+   "examples": [
+    "Ma mindenki vidám az osztályban.",
+    "A dal vidám és könnyű.",
+    "A kutya vidám ma."
+   ]
+  },
+  {
+   "word": "szomorú",
+   "meaning": "Olyan, amikor valakinek nincs jókedve.",
+   "examples": [
+    "Most nem vagyok szomorú.",
+    "Ma a fiú szomorú kicsit.",
+    "A dal néha szomorú."
+   ]
+  },
+  {
+   "word": "futni",
+   "meaning": "Gyorsan haladni a lábunkkal.",
+   "examples": [
+    "Szeretek futni a pályán.",
+    "A kutya is tud futni gyorsan.",
+    "Versenyen jó futni együtt."
+   ]
+  },
+  {
+   "word": "ugrani",
+   "meaning": "Egy lendülettel elemelkedni a földről.",
+   "examples": [
+    "A béka szeret ugrani.",
+    "A gyerek tud ugrani magasra.",
+    "Játék közben jó ugrani."
+   ]
+  },
+  {
+   "word": "olvasni",
+   "meaning": "Betűkből szót és mondatot megérteni.",
+   "examples": [
+    "Este jó olvasni csendben.",
+    "Anyával szeretek olvasni együtt.",
+    "Megtanulunk olvasni az iskolában."
+   ]
+  },
+  {
+   "word": "írni",
+   "meaning": "Betűket tenni papírra vagy táblára.",
+   "examples": [
+    "Ma fogunk írni a füzetbe.",
+    "Szeretek szépen írni lassan.",
+    "A testvér szeret írni levelet."
+   ]
+  },
+  {
+   "word": "inni",
+   "meaning": "Italt a szánkba venni.",
+   "examples": [
+    "Nyáron fontos inni sok vizet.",
+    "Reggel szoktam inni tejet.",
+    "Jó inni hideg limonádét."
+   ]
+  },
+  {
+   "word": "hal",
+   "meaning": "Uszonnyal úszó állat a vízben.",
+   "examples": [
+    "A hal a vízben úszik.",
+    "Ez a hal ezüstszínű.",
+    "A könyvben hal is látszik."
+   ]
+  },
+  {
+   "word": "madár",
+   "meaning": "Tollas állat, sokszor tud repülni.",
+   "examples": [
+    "A madár az ágon ül.",
+    "Reggel a madár énekel.",
+    "A kis madár morzsát keres."
+   ]
+  },
+  {
+   "word": "sajt",
+   "meaning": "Tejből készült étel.",
+   "examples": [
+    "A sajt sárga és finom.",
+    "A szendvicsben sajt is van.",
+    "Reggel a sajt elfogyott."
+   ]
+  },
+  {
+   "word": "leves",
+   "meaning": "Kanállal evett folyékony étel.",
+   "examples": [
+    "A leves meleg és illatos.",
+    "Ebédre leves kerül az asztalra.",
+    "A leves a tányérban gőzölög."
+   ]
+  },
+  {
+   "word": "szék",
+   "meaning": "Erre ülünk az asztalnál.",
+   "examples": [
+    "A szék az asztal mellett áll.",
+    "A szék kicsit nyikorog.",
+    "A szék ma az ablaknál van."
+   ]
+  },
+  {
+   "word": "ágy",
+   "meaning": "Ezen pihenünk és alszunk.",
+   "examples": [
+    "Az ágy puha és meleg.",
+    "Este az ágy vár engem.",
+    "Az ágy mellett lámpa áll."
+   ]
+  },
+  {
+   "word": "ablak",
+   "meaning": "Üveg van benne, és ki lehet nézni rajta.",
+   "examples": [
+    "Az ablak tiszta és nagy.",
+    "Az ablak mellett virág nyílik.",
+    "Reggel az ablak nyitva van."
+   ]
+  },
+  {
+   "word": "kabát",
+   "meaning": "Ezt vesszük fel, ha kint hűvös van.",
+   "examples": [
+    "A kabát a fogason lóg.",
+    "Hidegben a kabát melegen tart.",
+    "Ma a kabát kék."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "mérlegelni",
+   "meaning": "Több lehetőséget gondosan összevetve dönteni.",
+   "examples": [
+    "Most érdemes mérlegelni minden lehetőséget.",
+    "Néha nehéz mérlegelni ilyen helyzetben.",
+    "Döntés előtt kell mérlegelni a következményeket."
+   ]
+  },
+  {
+   "word": "ösztönözni",
+   "meaning": "Cselekvésre vagy fejlődésre késztetni.",
+   "examples": [
+    "A jó példa tud ösztönözni másokat.",
+    "Fontos ösztönözni a kíváncsiságot.",
+    "Egy verseny is képes ösztönözni sok diákot."
+   ]
+  },
+  {
+   "word": "megbízható",
+   "meaning": "Akire vagy amire biztosan lehet számítani.",
+   "examples": [
+    "A forrás megbízható és könnyen ellenőrizhető.",
+    "Ő megbízható társ a közös munkában.",
+    "Egy megbízható adat sokat segít."
+   ]
+  },
+  {
+   "word": "alapos",
+   "meaning": "Részletekre is kiterjedő, gondos.",
+   "examples": [
+    "Az alapos jegyzet később hasznos.",
+    "A tanár alapos választ kért.",
+    "Ez alapos munka volt."
+   ]
+  },
+  {
+   "word": "rugalmas",
+   "meaning": "Könnyen alkalmazkodó a változásokhoz.",
+   "examples": [
+    "A szabály rugalmas és érthető.",
+    "Ő rugalmas ilyen helyzetekben.",
+    "Egy rugalmas terv sok gondot megelőz."
+   ]
+  },
+  {
+   "word": "kitartó",
+   "meaning": "Hosszú ideig fáradhatatlanul dolgozó.",
+   "examples": [
+    "A kitartó gyakorlás sokat számít.",
+    "Ő kitartó tanuló az osztályban.",
+    "A kitartó munka végül eredményt hoz."
+   ]
+  },
+  {
+   "word": "józan",
+   "meaning": "Higgadt és reális.",
+   "examples": [
+    "A józan vélemény most sokat ér.",
+    "Próbálj józan maradni a vitában.",
+    "Ez józan megközelítésnek tűnik."
+   ]
+  },
+  {
+   "word": "igényes",
+   "meaning": "Magas minőséget elváró vagy mutató.",
+   "examples": [
+    "Az igényes szöveg kellemes olvasmány.",
+    "Ő igényes a részletekre.",
+    "Egy igényes munka sok figyelmet kap."
+   ]
+  },
+  {
+   "word": "körültekintő",
+   "meaning": "Előre több szempontot figyelembe vevő.",
+   "examples": [
+    "A körültekintő döntés ritkán elhamarkodott.",
+    "Légy körültekintő új feladat előtt.",
+    "Ő körültekintő minden választásnál."
+   ]
+  },
+  {
+   "word": "hiteles",
+   "meaning": "Valósághű és megbízható.",
+   "examples": [
+    "A hiteles tájékoztatás mindenkit segít.",
+    "Ez hiteles beszámolónak látszik.",
+    "A szerző hiteles képet ad a helyzetről."
+   ]
+  },
+  {
+   "word": "önálló",
+   "meaning": "Más segítsége nélkül cselekvő.",
+   "examples": [
+    "Az önálló munka fejleszti a gondolkodást.",
+    "Ő már önálló döntéseket hoz.",
+    "Egy önálló ötlet sokat ér."
+   ]
+  },
+  {
+   "word": "következetes",
+   "meaning": "Elveihez és szabályaihoz hű.",
+   "examples": [
+    "A következetes gyakorlás biztos alapot ad.",
+    "Ő következetes a szabályok betartásában.",
+    "Egy következetes tanár kiszámítható."
+   ]
+  },
+  {
+   "word": "tudatos",
+   "meaning": "Világos céllal, figyelmesen végzett.",
+   "examples": [
+    "A tudatos tervezés időt takarít meg.",
+    "Légy tudatos az olvasásban is.",
+    "Ez tudatos döntés volt."
+   ]
+  },
+  {
+   "word": "szorgalom",
+   "meaning": "Kitartó és lelkiismeretes munkakedv.",
+   "examples": [
+    "A szorgalom sokszor többet ér, mint a gyorsaság.",
+    "Nála a szorgalom minden nap látszik.",
+    "A szorgalom jó eredményt hozhat."
+   ]
+  },
+  {
+   "word": "együttműködés",
+   "meaning": "Közös célért végzett összehangolt munka.",
+   "examples": [
+    "Az együttműködés gyorsabb megoldást hozott.",
+    "Jó együttműködés nélkül nehéz haladni.",
+    "Az osztályban fontos az együttműködés."
+   ]
+  },
+  {
+   "word": "fegyelem",
+   "meaning": "Szabályokhoz igazodó rendezett viselkedés.",
+   "examples": [
+    "A fegyelem nyugodt munkát teremt.",
+    "Itt a fegyelem minden feladatnál fontos.",
+    "A fegyelem nem zárja ki a kreativitást."
+   ]
+  },
+  {
+   "word": "belátás",
+   "meaning": "Értelmes megértés és józan felismerés.",
+   "examples": [
+    "Ehhez a döntéshez sok belátás kellett.",
+    "A belátás idővel gyakran erősödik.",
+    "Kevés szó is hozhat belátás eredményt."
+   ]
+  },
+  {
+   "word": "szándék",
+   "meaning": "Valaminek a tudatos akarása.",
+   "examples": [
+    "A szándék világos volt már az elején.",
+    "Jó szándék mellett könnyebb együtt dolgozni.",
+    "A szándék önmagában még nem elég."
+   ]
+  },
+  {
+   "word": "törekvés",
+   "meaning": "Cél elérésére irányuló erős igyekezet.",
+   "examples": [
+    "A törekvés lassan eredményt hozott.",
+    "Minden törekvés számít a fejlődésben.",
+    "Ez a törekvés dicséretes és hasznos."
+   ]
+  },
+  {
+   "word": "lendület",
+   "meaning": "Gyors előrehaladást segítő belső erő.",
+   "examples": [
+    "A csapat új lendület kapott reggelre.",
+    "A lendület sokáig kitartott.",
+    "Kell egy kis lendület a kezdéshez."
+   ]
+  },
+  {
+   "word": "szemlélet",
+   "meaning": "Valóság értelmezésének általános módja.",
+   "examples": [
+    "A nyitott szemlélet sok ajtót kinyit.",
+    "Ez a szemlélet ma is hasznos.",
+    "Más szemlélet más megoldást hozhat."
+   ]
+  },
+  {
+   "word": "kétely",
+   "meaning": "Bizonytalanság egy állítás vagy döntés felől.",
+   "examples": [
+    "Bennünk maradt némi kétely a válasz után.",
+    "A kétely néha óvatosságra int.",
+    "Kevés kétely után megszületett a döntés."
+   ]
+  },
+  {
+   "word": "háttér",
+   "meaning": "Valami mögötti környezet vagy előzmény.",
+   "examples": [
+    "A háttér ismerete sokat segít az olvasásban.",
+    "Tiszta háttér mellett jobban látszik a rajz.",
+    "A történet háttér nélkül nehezebben érthető."
+   ]
+  },
+  {
+   "word": "szempont",
+   "meaning": "Vizsgálat vagy döntés alapjául szolgáló nézőpont.",
+   "examples": [
+    "Ez fontos szempont a választásnál.",
+    "Minden szempont számít a végső döntésben.",
+    "Új szempont merült fel a megbeszélésen."
+   ]
+  },
+  {
+   "word": "keret",
+   "meaning": "Valaminek határt adó szerkezet vagy szabályrendszer.",
+   "examples": [
+    "A feladat világos keret között zajlott.",
+    "Ez a keret elég tág a munkához.",
+    "Kell egy stabil keret a tervhez."
+   ]
+  },
+  {
+   "word": "megalapozni",
+   "meaning": "Biztos érvekkel vagy adatokkal alátámasztani.",
+   "examples": [
+    "A véleményt érdemes megalapozni tényekkel.",
+    "Nehéz megalapozni egy gyors következtetést.",
+    "Sok adattal lehet megalapozni a javaslatot."
+   ]
+  },
+  {
+   "word": "pontosítani",
+   "meaning": "Részletek hozzáadásával világosabbá tenni.",
+   "examples": [
+    "Kérem pontosítani ezt a megjegyzést.",
+    "Most kell pontosítani a határidőt.",
+    "Jó lenne pontosítani néhány részletet."
+   ]
+  },
+  {
+   "word": "felmérni",
+   "meaning": "Állapotot vagy mértéket megvizsgálva megállapítani.",
+   "examples": [
+    "Előbb kell felmérni a lehetőségeket.",
+    "Nehéz felmérni minden következményt.",
+    "A tanár segített felmérni a helyzetet."
+   ]
+  },
+  {
+   "word": "igazolni",
+   "meaning": "Valaminek helyességét vagy valóságát bizonyítani.",
+   "examples": [
+    "A számok tudják igazolni az állítást.",
+    "Nehéz igazolni egy gyors benyomást.",
+    "Példákkal lehet igazolni a véleményt."
+   ]
+  },
+  {
+   "word": "hangsúlyozni",
+   "meaning": "Kiemelten fontosnak mutatni.",
+   "examples": [
+    "A tanár gyakran szokta hangsúlyozni a lényeget.",
+    "Érdemes hangsúlyozni a közös célt.",
+    "Most kell hangsúlyozni a pontosságot."
+   ]
+  },
+  {
+   "word": "elemezni",
+   "meaning": "Részeire bontva megvizsgálni.",
+   "examples": [
+    "Szeretek elemezni egy rövid novellát.",
+    "Most fogjuk elemezni a kapott adatokat.",
+    "Érdemes elemezni a visszatérő hibákat."
+   ]
+  },
+  {
+   "word": "jelezni",
+   "meaning": "Valamiről tudatni vagy figyelmeztetni.",
+   "examples": [
+    "Kérlek jelezni időben, ha kérdés van.",
+    "A térkép tud jelezni több útvonalat.",
+    "Jó lenne jelezni a változást előre."
+   ]
+  },
+  {
+   "word": "kezelni",
+   "meaning": "Irányítani vagy megfelelően használni.",
+   "examples": [
+    "Meg kell tanulni kezelni az új eszközt.",
+    "Ő jól tud kezelni bonyolult helyzeteket.",
+    "Néha nehéz kezelni ennyi információt."
+   ]
+  },
+  {
+   "word": "kiegészíteni",
+   "meaning": "Hiányzó részekkel teljesebbé tenni.",
+   "examples": [
+    "A választ érdemes kiegészíteni egy példával.",
+    "Most kell kiegészíteni a listát.",
+    "Lehet kiegészíteni a jegyzetet később is."
+   ]
+  },
+  {
+   "word": "alkalmazkodni",
+   "meaning": "Új körülményekhez igazodni.",
+   "examples": [
+    "Néha gyorsan kell alkalmazkodni a változáshoz.",
+    "Könnyebb alkalmazkodni világos szabályok mellett.",
+    "Meg lehet alkalmazkodni az új tempóhoz."
+   ]
+  },
+  {
+   "word": "megőrizni",
+   "meaning": "Változatlanul megtartani.",
+   "examples": [
+    "Fontos megőrizni a nyugalmat vita közben.",
+    "Nehéz megőrizni minden apró részletet.",
+    "Szeretnénk megőrizni ezt a jó szokást."
+   ]
+  },
+  {
+   "word": "finomítani",
+   "meaning": "Kisebb javításokkal jobbá tenni.",
+   "examples": [
+    "Lehet még finomítani a szöveg stílusát.",
+    "Érdemes finomítani a terv részleteit.",
+    "Később is tudunk finomítani a megoldáson."
+   ]
+  },
+  {
+   "word": "tisztázni",
+   "meaning": "Érthetővé tenni a bizonytalan részeket.",
+   "examples": [
+    "Először kell tisztázni a fogalmakat.",
+    "Jó lenne tisztázni ezt a félreértést.",
+    "Pár kérdéssel lehet tisztázni a helyzetet."
+   ]
+  },
+  {
+   "word": "támogatni",
+   "meaning": "Segítséggel előmozdítani valamit.",
+   "examples": [
+    "Fontos támogatni a jó ötleteket.",
+    "A tanár tud támogatni minden kezdőt.",
+    "Így lehet támogatni a közös munkát."
+   ]
+  },
+  {
+   "word": "árnyalt",
+   "meaning": "Több részletet és különbséget mutató.",
+   "examples": [
+    "Ez árnyalt válasz egy nehéz kérdésre.",
+    "A cikk árnyalt képet ad a témáról.",
+    "Egy árnyalt megközelítés sokat segít."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "kids": [
+  {
+   "word": "inja",
+   "meaning": "Silwane lesihlala nebantfu ekhaya.",
+   "examples": [
+    "Ngibona inja egcekeni.",
+    "Sipha inja emanti.",
+    "Leya inja iyadlala."
+   ]
+  },
+  {
+   "word": "likati",
+   "meaning": "Silwane lesitsandza kudlala futsi sibambe emagundvwane.",
+   "examples": [
+    "Ngiva likati limemeza.",
+    "Bantfwana babuka likati efasiteleni.",
+    "Make upha likati kudla."
+   ]
+  },
+  {
+   "word": "inyoni",
+   "meaning": "Silwane lesinemaphiko futsi siyandiza.",
+   "examples": [
+    "Ngibona inyoni esihlahleni.",
+    "Leya inyoni iyacula.",
+    "Sifuna inyoni lephephako."
+   ]
+  },
+  {
+   "word": "inhlanti",
+   "meaning": "Silwane lesiphila emantini.",
+   "examples": [
+    "Sibona inhlanti emfuleni.",
+    "Babe udvweba inhlanti ebhodini.",
+    "Ngifuna inhlanti encwadzini."
+   ]
+  },
+  {
+   "word": "inkhukhu",
+   "meaning": "Silwane sasekhaya lesitela emacandza.",
+   "examples": [
+    "Gogo londla inkhukhu ekuseni.",
+    "Sibona inkhukhu egcekeni.",
+    "Leya inkhukhu ihamba kancane."
+   ]
+  },
+  {
+   "word": "imbuti",
+   "meaning": "Silwane lesidla tjani futsi sinetimpondo.",
+   "examples": [
+    "Siva imbuti emadlelweni.",
+    "Babe ubopha imbuti esigodvweni.",
+    "Ngibona imbuti ngasemnyango."
+   ]
+  },
+  {
+   "word": "indlu",
+   "meaning": "Yindzawo lapho umndeni uhlala khona.",
+   "examples": [
+    "Lena indlu yethu.",
+    "Ngidvweba indlu ephepheni.",
+    "Sibuka indlu lenkhulu."
+   ]
+  },
+  {
+   "word": "umnyango",
+   "meaning": "Yincenye yendlu levulekako ivale.",
+   "examples": [
+    "Vala umnyango kahle.",
+    "Ngime edvute umnyango manje.",
+    "Babe ulungisa umnyango ekhaya."
+   ]
+  },
+  {
+   "word": "lifasitelo",
+   "meaning": "Yincenye yendlu leningena ngayo kukhanya nemoya.",
+   "examples": [
+    "Ngibuka lifasitelo lekamelo.",
+    "Make ugeza lifasitelo namuhla.",
+    "Leli lifasitelo likhanya kakhulu."
+   ]
+  },
+  {
+   "word": "sihlalo",
+   "meaning": "Yintfo lebekwa phansi umuntfu abe etulu kwayo.",
+   "examples": [
+    "Ngiletsa sihlalo etafuleni.",
+    "Gogo utsandza sihlalo lesithambile.",
+    "Sibona sihlalo ekoneni."
+   ]
+  },
+  {
+   "word": "litafula",
+   "meaning": "Yintfo lenebuso lobushelelezi lekubeka tintfo.",
+   "examples": [
+    "Sihlanza litafula ekuseni.",
+    "Kukhona litafula ekamelweni.",
+    "Babe wakha litafula lelisha."
+   ]
+  },
+  {
+   "word": "umbhede",
+   "meaning": "Yindzawo yekuphumula ebusuku.",
+   "examples": [
+    "Ngilungisa umbhede wami.",
+    "Make wendlala umbhede ekamelweni.",
+    "Ngibona umbhede lomncane."
+   ]
+  },
+  {
+   "word": "sinkhwa",
+   "meaning": "Kudla lokubhakwa ngempuphu.",
+   "examples": [
+    "Ngidla sinkhwa ekuseni.",
+    "Make usika sinkhwa ekhishini.",
+    "Sifaka sinkhwa esikhwameni."
+   ]
+  },
+  {
+   "word": "libisi",
+   "meaning": "Siphuzo lesimhlophe lesivela enkomeni.",
+   "examples": [
+    "Ngiphuza libisi ekuseni.",
+    "Make ufaka libisi enkomishini.",
+    "Sitsenga libisi esitolo."
+   ]
+  },
+  {
+   "word": "emanti",
+   "meaning": "Lokuselwa futsi lokugeza ngako.",
+   "examples": [
+    "Ngiphuza emanti abandzayo.",
+    "Sicela emanti ekilasini.",
+    "Make uletsa emanti etafuleni."
+   ]
+  },
+  {
+   "word": "make",
+   "meaning": "Umuntfu losikhulisa futsi asitsandze ekhaya.",
+   "examples": [
+    "Ngisita make namuhla.",
+    "Sihamba na make siye esitolo.",
+    "Ngibona make egcekeni."
+   ]
+  },
+  {
+   "word": "babe",
+   "meaning": "Indvodza lenakekela bantfwana ekhaya.",
+   "examples": [
+    "Ngibingelela babe ekuseni.",
+    "Sihamba na babe ngemoto.",
+    "Ngilindze babe ngaphandle."
+   ]
+  },
+  {
+   "word": "gogo",
+   "meaning": "Umake wababe noma wamake.",
+   "examples": [
+    "Sivakashela gogo namuhla.",
+    "Ngisita gogo ekhishini.",
+    "Siletsa gogo sihlalo."
+   ]
+  },
+  {
+   "word": "sandla",
+   "meaning": "Lincenye yemtimba lesibamba ngayo tintfo.",
+   "examples": [
+    "Geza sandla ngaphambi kwekudla.",
+    "Ngiphakamisa sandla ekilasini."
+   ]
+  },
+  {
+   "word": "liso",
+   "meaning": "Sincenye semtimba lesibona ngayo.",
+   "examples": [
+    "Ngivala liso linye.",
+    "Leluthuli lungena liso lami.",
+    "Make ubuka liso lami."
+   ]
+  },
+  {
+   "word": "indlebe",
+   "meaning": "Sincenye semtimba lesiva ngayo imisindvo.",
+   "examples": [
+    "Ngigeza indlebe yami.",
+    "Make uhlola indlebe yami.",
+    "Ngitsintsa indlebe kancane."
+   ]
+  },
+  {
+   "word": "umlomo",
+   "meaning": "Yindzawo lesidla futsi sikhulume ngayo.",
+   "examples": [
+    "Geza umlomo ngemanti.",
+    "Ngivula umlomo uma ngihlabela.",
+    "Lokudla kushisa umlomo wami."
+   ]
+  },
+  {
+   "word": "lunyawo",
+   "meaning": "Sincenye semtimba lesihamba ngayo phansi.",
+   "examples": [
+    "Ngigeza lunyawo lwami.",
+    "Sicathulo singena lunyawo kahle.",
+    "Ngiphakamisa lunyawo etulu."
+   ]
+  },
+  {
+   "word": "inhloko",
+   "meaning": "Yincenye lengenhla emtimbeni.",
+   "examples": [
+    "Ngitsintsa inhloko yami.",
+    "Sigcoko sivikela inhloko yami.",
+    "Imvula ishaya inhloko yami."
+   ]
+  },
+  {
+   "word": "lilanga",
+   "meaning": "Yintfo lekhanyisa emini esibhakabhakeni.",
+   "examples": [
+    "Namuhla lilanga likhanya kakhulu.",
+    "Sibuka lilanga ekuseni.",
+    "Leya nsimu ifuna lilanga linyenti."
+   ]
+  },
+  {
+   "word": "imvula",
+   "meaning": "Ngemanti lawa avela emafwini.",
+   "examples": [
+    "Siva imvula etikophahleni.",
+    "Namuhla imvula yehla kancane.",
+    "Siphatse ijakhethi ngoba imvula iyeza."
+   ]
+  },
+  {
+   "word": "lifu",
+   "meaning": "Yintfo lebhukuta esibhakabhakeni.",
+   "examples": [
+    "Ngibona lifu esibhakabhakeni.",
+    "Lelo lifu limhlophe.",
+    "Imoya uhambisa lifu kancane."
+   ]
+  },
+  {
+   "word": "umfula",
+   "meaning": "Ngemanti lamakhulu ahamba emhlabatsini.",
+   "examples": [
+    "Sibuka umfula edvute kwesikolwa.",
+    "Sihlala edvute umfula lomncane.",
+    "Kukhona umfula lomkhulu lapha."
+   ]
+  },
+  {
+   "word": "sihlahla",
+   "meaning": "Sitjalo lesinemtimba lomkhulu nemagala.",
+   "examples": [
+    "Sibona sihlahla egcekeni.",
+    "Leya sihlahla sinemacembe lamanyenti.",
+    "Make unisela sihlahla lesincane."
+   ]
+  },
+  {
+   "word": "imbali",
+   "meaning": "Yincenye yesitjalo lenuka kamnandzi futsi inhle.",
+   "examples": [
+    "Ngikha imbali engadzeni.",
+    "Leya imbali inuka kamnandzi.",
+    "Sibeka imbali emanzini."
+   ]
+  },
+  {
+   "word": "sikolwa",
+   "meaning": "Yindzawo lapho bantfwana bafundza khona.",
+   "examples": [
+    "Sihamba siye sikolwa ekuseni.",
+    "Bantfwana bafika sikolwa masinyane.",
+    "Ngitsandza sikolwa sami."
+   ]
+  },
+  {
+   "word": "incwadzi",
+   "meaning": "Yintfo lenemakhasi yekufundza.",
+   "examples": [
+    "Ngifundza incwadzi ekilasini.",
+    "Make utsenga incwadzi lensha.",
+    "Ngibeka incwadzi esikhwameni."
+   ]
+  },
+  {
+   "word": "ipensela",
+   "meaning": "Yintfo lesibhala ngayo ephepheni.",
+   "examples": [
+    "Nasi ipensela lami.",
+    "Ngitsenga ipensela lensha.",
+    "Uthisha uboleka ipensela namuhla."
+   ]
+  },
+  {
+   "word": "ibhola",
+   "meaning": "Yintfo leyindilinga yekudlala.",
+   "examples": [
+    "Sidlala nge ibhola ngaphandle.",
+    "Bafana bakhahlela ibhola egcekeni.",
+    "Ngibamba ibhola ngetandla."
+   ]
+  },
+  {
+   "word": "lidoli",
+   "meaning": "Lithoyizi lelifana nemuntfu lomncane.",
+   "examples": [
+    "Make ungitfengele lidoli lelincane.",
+    "Ngibeka lidoli embhedeni.",
+    "Sidlala nga lidoli endlini."
+   ]
+  },
+  {
+   "word": "injabulo",
+   "meaning": "Kuva kamnandzi enhlitiyweni.",
+   "examples": [
+    "Ngiva injabulo namuhla.",
+    "Ingoma iletsa injabulo endlini.",
+    "Bantfwana bagcwala injabulo ekudlaleni."
+   ]
+  },
+  {
+   "word": "lusizi",
+   "meaning": "Kuva kungabi mnandzi enhlitiyweni.",
+   "examples": [
+    "Ngiva lusizi uma umdlalo uphela.",
+    "Siyabona lusizi ebusweni bakhe.",
+    "Kuba khona lusizi ngalelolanga."
+   ]
+  },
+  {
+   "word": "hamba",
+   "meaning": "Suka endzaweni uye kulenye.",
+   "examples": [
+    "Make utsi hamba uyogeza.",
+    "Batsi hamba siye ekhaya.",
+    "Uthisha utsi hamba kahle emgceni."
+   ]
+  },
+  {
+   "word": "hlala",
+   "meaning": "Yima endzaweni yinye noma uphumule phansi.",
+   "examples": [
+    "Make utsi hlala lapha kancane.",
+    "Uthisha utsi hlala esihlalweni.",
+    "Batsi hlala uthule."
+   ]
+  },
+  {
+   "word": "luhlata",
+   "meaning": "Umbala wemacembe etihlahla.",
+   "examples": [
+    "Ngitsandza luhlata etihlahleni.",
+    "Umbala luhlata upholile emehlweni.",
+    "Sibona luhlata engadzeni."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "inhloso",
+   "meaning": "loko lofuna kukufinyelela ekugcineni",
+   "examples": [
+    "Yonkhe inhloso yeliklasi icacile namuhla.",
+    "Ngibhale inhloso ephepheni lami.",
+    "Bonkhe bayayati inhloso yalomsebenti."
+   ]
+  },
+  {
+   "word": "umgomo",
+   "meaning": "simiso noma inkhombandlela yekwenta tintfo",
+   "examples": [
+    "Lona umgomo wesikolo lotiwako.",
+    "Sivumelene kutsi umgomo munye uyasisita.",
+    "Wonkhe umgomo lomuhle uhola licembu kahle."
+   ]
+  },
+  {
+   "word": "ligalelo",
+   "meaning": "lusito lolwenezelwa ngumuntfu emsebentini",
+   "examples": [
+    "Lelo ligalelo lakho liyabonakala kulomsebenti.",
+    "Wonkhe umfundzi unikete ligalelo lakhe.",
+    "Ngisho ligalelo lelincane nalo liyabaluleka."
+   ]
+  },
+  {
+   "word": "bucotfo",
+   "meaning": "kwetsembeka nekukhuluma liciniso ngaso sonkhe sikhatsi",
+   "examples": [
+    "Siyati kutsi bucotfo buyakha kwetsembana.",
+    "Thisha udvumisa bucotfo kulesigaba.",
+    "Bantfu batsi bucotfo buhle emsebentini nasendlini."
+   ]
+  },
+  {
+   "word": "bucophelela",
+   "meaning": "kunaka yonkhe imininingwane ngaphambi kwekwenta",
+   "examples": [
+    "Lobu bucophelela buyancedza ekubhaleni.",
+    "Thisha ufuna bucophelela kuyo yonkhe imisebenti.",
+    "Ngaso sonkhe sikhatsi bucophelela buletsa umsebenti lohlobile."
+   ]
+  },
+  {
+   "word": "kutimisela",
+   "meaning": "kuma ucinile enhlosweni yakho",
+   "examples": [
+    "Yona kutimisela iyabonakala emizameni yakhe.",
+    "Bafundzi bafundza kutimisela nsuku tonkhe.",
+    "Ngaloku kutimisela kusita uma umsebenti mudze."
+   ]
+  },
+  {
+   "word": "kubeketela",
+   "meaning": "kuhlala uthulile futsi ucinile nobe kulibala",
+   "examples": [
+    "Yona kubeketela kuletsa imiphumela lemihle.",
+    "Kufundza kubeketela kuyasita esikolweni.",
+    "Loku kubeketela kwenta sifundze kahle."
+   ]
+  },
+  {
+   "word": "kucwaninga",
+   "meaning": "kubuka indzaba ujule ufuna lwati lolusha",
+   "examples": [
+    "Yona kucwaninga kuveta lwati lolusha.",
+    "Bafundzi batsandza kucwaninga ngendzaba lena.",
+    "Thisha ukhutsata kucwaninga njalo."
+   ]
+  },
+  {
+   "word": "kuhlatiya",
+   "meaning": "kubandlulula tincenye ukuze kuvele inchazelo",
+   "examples": [
+    "Yona kuhlatiya kusita ekutfoleni umcondvo.",
+    "Sifundza kuhlatiya umbhalo eklasini.",
+    "Kuhle kuhlatiya imininingwane kancane."
+   ]
+  },
+  {
+   "word": "kucaphela",
+   "meaning": "kunaka lokwentekako ngekushesha nangengcondvo",
+   "examples": [
+    "Yona kucaphela kusita ugweme emaphutsa.",
+    "Thisha utsi kucaphela kubalulekile.",
+    "Sifundza kucaphela uma sifundza."
+   ]
+  },
+  {
+   "word": "kuhlela",
+   "meaning": "kubeka lokutakwentiwa ngekulandzelana lokuhle",
+   "examples": [
+    "Yona kuhlela kusindzisa sikhatsi lesinyenti.",
+    "Sicala kuhlela ngaphambi kwemsebenti.",
+    "Kuhle kuhlela emalanga esontfo."
+   ]
+  },
+  {
+   "word": "kulungisa",
+   "meaning": "kwenta intfo ibe sesimeni lesifanele",
+   "examples": [
+    "Yona kulungisa emaphutsa kusifundzisa kakhulu.",
+    "Thisha usicela kulungisa umbhalo.",
+    "Ngesikhatsi lesifushane kulungisa itafula kulula."
+   ]
+  },
+  {
+   "word": "kuvumela",
+   "meaning": "kungavimbi umuntfu noma intfo",
+   "examples": [
+    "Yona kuvumela imibuto kusita bonkhe.",
+    "Thisha angatsandza kuvumela tinkhulumo letifishane.",
+    "Kwezinye timo kuvumela umbono lomusha kuhle."
+   ]
+  },
+  {
+   "word": "kuphikisa",
+   "meaning": "kubonisa kungavumelani nemcondvo lotsite",
+   "examples": [
+    "Yona kuphikisa ngekubeketelela kuyafundzisa.",
+    "Sifundza kuphikisa ngemavi lanemusa.",
+    "Ngaletinye tikhatsi kuphikisa kungaveta umbono lomusha."
+   ]
+  },
+  {
+   "word": "kugcizelela",
+   "meaning": "kubeka emavi etulu ukuze kubaluleke indzaba",
+   "examples": [
+    "Yona kugcizelela emaphuzu kusita balaleli.",
+    "Thisha utsandza kugcizelela lokubalulekile.",
+    "Kulomhlangano kugcizelela umgomo kwenta licembu liqondzane."
+   ]
+  },
+  {
+   "word": "kunciphisa",
+   "meaning": "kwenta buncane bunani noma lizinga",
+   "examples": [
+    "Yona kunciphisa umsindvo kusita ekufundzeni.",
+    "Sizama kunciphisa emaphutsa embhalweni.",
+    "Esikolweni kunciphisa sikhatsi sekulinda kuhle."
+   ]
+  },
+  {
+   "word": "kwandzisa",
+   "meaning": "kwenta bube bunengi bunani noma emandla",
+   "examples": [
+    "Yona kwandzisa lwati kuyinjongo yetfu.",
+    "Sifuna kwandzisa umtamo kancane.",
+    "Kulesifundo kwandzisa imitamo kuletsa inchubeko."
+   ]
+  },
+  {
+   "word": "kulinganisa",
+   "meaning": "kubeka tintfo eceleni ucale umehluko noma kufana",
+   "examples": [
+    "Yona kulinganisa imininingwane kusita kahle.",
+    "Thisha usifundzisa kulinganisa imibono.",
+    "Kulesivivinyo kulinganisa tinombolo kudzinga kucaphela."
+   ]
+  },
+  {
+   "word": "kuhlonipha",
+   "meaning": "kubonisa sitfunti nekuhlalisana kahle nebantfu",
+   "examples": [
+    "Yona kuhlonipha bantfu kubalulekile esikolweni.",
+    "Sifundza kuhlonipha umehluko wabanye.",
+    "Ngekhatsi kweliklasi kuhlonipha imithetho kwenta kube nekuthula."
+   ]
+  },
+  {
+   "word": "kusebentisa",
+   "meaning": "kwenta intfo ibe lusito emsebentini",
+   "examples": [
+    "Yona kusebentisa lulwimi kahle kuyasita.",
+    "Sifuna kusebentisa sikhatsi ngekuhlakanipha.",
+    "Ekufundziseni kusebentisa tibonelo kwenta kufundza kube lula."
+   ]
+  },
+  {
+   "word": "kutfutfukisa",
+   "meaning": "kwenta intfo ibe ngcono kakhulu",
+   "examples": [
+    "Yona kutfutfukisa emakhono kuthatha sikhatsi.",
+    "Sikolo sifuna kutfutfukisa kufundza.",
+    "Kulomnyaka kutfutfukisa indlela yekubhala kuhle."
+   ]
+  },
+  {
+   "word": "kubambisana",
+   "meaning": "kusebenta nebanye ngenhloso yinye",
+   "examples": [
+    "Yona kubambisana kwenta umsebenti ube lula.",
+    "Bafundzi bafundza kubambisana emacenjini.",
+    "Esifundvweni kubambisana kuletsa imiphumela lemihle."
+   ]
+  },
+  {
+   "word": "kuvisisa",
+   "meaning": "kubamba kahle lokushiwo noma lokufundvwako",
+   "examples": [
+    "Yona kuvisisa umbhalo kusita emibutweni.",
+    "Thisha ufuna kuvisisa lokujulile.",
+    "Kancane kancane kuvisisa kuyakhula."
+   ]
+  },
+  {
+   "word": "kucacisa",
+   "meaning": "kwenta indzaba ibonakale kahle engcondvweni",
+   "examples": [
+    "Yona kucacisa umbuto kusita bonkhe.",
+    "Thisha angenta kucacisa nakudzingeka.",
+    "Kulomsebenti kucacisa inhloso kwenta umsebenti uhambe."
+   ]
+  },
+  {
+   "word": "kuhlukanisa",
+   "meaning": "kubona umehluko emkhatsini wetintfo",
+   "examples": [
+    "Yona kuhlukanisa emaqiniso nemibono kubalulekile.",
+    "Sifundza kuhlukanisa imibala netinhlobo.",
+    "Kuhle kuhlukanisa imisebenti ngemacembu."
+   ]
+  },
+  {
+   "word": "kuchaza",
+   "meaning": "kwenta umyalezo uviseke kahle ngemavi",
+   "examples": [
+    "Yona kuchaza emavi lamasha kuyasita.",
+    "Thisha ucela kuchaza umcondvo wakho.",
+    "Ekilasini kuchaza kahle kwenta balaleli bavisise."
+   ]
+  },
+  {
+   "word": "kuphenya",
+   "meaning": "kufuna timphendvulo ngembuto lotsite",
+   "examples": [
+    "Yona kuphenya umbuto kusivulela indlela.",
+    "Bafundzi batama kuphenya imbangela.",
+    "Kulomsebenti kuphenya kudzinga sikhatsi nekuvisisa."
+   ]
+  },
+  {
+   "word": "kuvuselela",
+   "meaning": "kubuyisa umdlandla noma kusebenta kahle",
+   "examples": [
+    "Yona kuvuselela umdlandla kusita licembu.",
+    "Thisha ufuna kuvuselela intsandvo yekufundza.",
+    "Ngeliviki lelisha kuvuselela umoya wekufundza kuhle."
+   ]
+  },
+  {
+   "word": "kutinikela",
+   "meaning": "kubeka yonkhe imizamo yakho entfweni letsite",
+   "examples": [
+    "Loko kutinikela kubonakala emsebentini wakhe.",
+    "Bafundzi bafundza kutinikela etifundvweni.",
+    "Esikolweni kutinikela kuletsa inchubeko lesimeme."
+   ]
+  },
+  {
+   "word": "umbono",
+   "meaning": "lokucabangwa ngumuntfu ngendzaba letsite",
+   "examples": [
+    "Lona umbono wakho loyacaca namuhla.",
+    "Ngibhale umbono wami ephepheni.",
+    "Wonkhe umbono lomusha uvule ingcoco."
+   ]
+  },
+  {
+   "word": "sisekelo",
+   "meaning": "intfo lesekela lokunye kusukela ekucaleni",
+   "examples": [
+    "Leso sisekelo salokufundvwa simi kahle.",
+    "Lulwimi luyisona sisekelo sekufundza.",
+    "Sona sisekelo lesicinile senta umsebenti ume."
+   ]
+  },
+  {
+   "word": "lizinga",
+   "meaning": "silinganiso sebunjalo noma sebuchopho",
+   "examples": [
+    "Lelo lizinga lemsebenti wakhe liphakeme.",
+    "Thisha uhlola lizinga lekubhala.",
+    "Kulo mncintiswano lizinga lelifanele liyakhutsata."
+   ]
+  },
+  {
+   "word": "umcondvo",
+   "meaning": "licebo noma cabango losekhanda",
+   "examples": [
+    "Lona umcondvo wakhe lolula kuwuvisisa.",
+    "Nginetsekele umcondvo lomusha.",
+    "Ngeluhla umcondvo lomuhle ungakhula."
+   ]
+  },
+  {
+   "word": "umphumela",
+   "meaning": "lokuphuma ekwenteni noma ekutadisheni",
+   "examples": [
+    "Lona umphumela walomsebenti uyajabulisa.",
+    "Sibuke umphumela ngemuva kwekuhlola.",
+    "Wonkhe umphumela lomuhle ukhutsata bonkhe."
+   ]
+  },
+  {
+   "word": "sizatfu",
+   "meaning": "intfo leyenta kwenteke lokunye",
+   "examples": [
+    "Leso sizatfu salolushintjo sicacile.",
+    "Ngifuna sizatfu sekukhetsa kwakho.",
+    "Nasi sizatfu lesihle siyamukeleka."
+   ]
+  },
+  {
+   "word": "inselele",
+   "meaning": "intfo ledzinga emandla ekuyicedza",
+   "examples": [
+    "Lena inselele idzinga kubambisana.",
+    "Bafundzi babona inselele njengetfuba.",
+    "Yonkhe inselele yeliviki iyajabulisa."
+   ]
+  },
+  {
+   "word": "litfuba",
+   "meaning": "sikhatsi lesihle sekwenta intfo",
+   "examples": [
+    "Leli litfuba kufanele lisetjentiswe kahle.",
+    "Ngijabulele litfuba lekufundza lokusha.",
+    "Kulesimo litfuba livela kubalungiselele."
+   ]
+  },
+  {
+   "word": "inzuzo",
+   "meaning": "lokuhle lotfola emsebentini noma etingeni",
+   "examples": [
+    "Leyo inzuzo yekufundza ifika ngekukhula.",
+    "Sibona inzuzo yekusebentisana.",
+    "Kulendlela inzuzo iyabonakala."
+   ]
+  },
+  {
+   "word": "bumnene",
+   "meaning": "similo sekuthula nekuphatsa kahle",
+   "examples": [
+    "Lobu bumnene buyenta ingcoco ibe mnandzi.",
+    "Thisha utsandza bumnene enkulumeni.",
+    "Siyabona kutsi bumnene buhambisana nekuhlonipha."
+   ]
+  },
+  {
+   "word": "inhlakanipho",
+   "meaning": "kubona kahle indlela lefanele etindzabeni",
+   "examples": [
+    "Leyo inhlakanipho iyakhula ngekufundza.",
+    "Bafundzi bafuna inhlakanipho kubadzala.",
+    "Kulesimo inhlakanipho isita ekukhetseni kahle."
+   ]
+  }
+ ]
+}

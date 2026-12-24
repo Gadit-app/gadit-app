@@ -1,0 +1,715 @@
+{
+ "kids": [
+  {
+   "word": "chat",
+   "meaning": "Un petit animal à poils qui miaule souvent.",
+   "examples": [
+    "Le chat dort sur le tapis.",
+    "Je vois un chat dans le jardin.",
+    "Le chat boit dans son bol."
+   ]
+  },
+  {
+   "word": "chien",
+   "meaning": "Un animal qui vit souvent avec les humains et qui peut aboyer.",
+   "examples": [
+    "Le chien court dans la cour.",
+    "Un chien attend devant la porte.",
+    "Je caresse le chien doucement."
+   ]
+  },
+  {
+   "word": "lapin",
+   "meaning": "Un petit animal avec de longues oreilles.",
+   "examples": [
+    "Le lapin mange une carotte.",
+    "Un lapin saute dans l'herbe.",
+    "Je vois le lapin ce matin."
+   ]
+  },
+  {
+   "word": "poisson",
+   "meaning": "Un animal qui vit dans l'eau.",
+   "examples": [
+    "Le poisson nage dans l'eau.",
+    "Je regarde un poisson rouge.",
+    "Le poisson passe sous la feuille."
+   ]
+  },
+  {
+   "word": "maison",
+   "meaning": "Un lieu où une famille habite.",
+   "examples": [
+    "La maison est près de l'école.",
+    "Je dessine une maison avec un toit.",
+    "La maison a deux fenêtres."
+   ]
+  },
+  {
+   "word": "table",
+   "meaning": "Un meuble pour manger, écrire ou poser des choses.",
+   "examples": [
+    "Le livre est sur la table.",
+    "Nous mangeons à la table ce soir.",
+    "Je nettoie la table avec un chiffon."
+   ]
+  },
+  {
+   "word": "chaise",
+   "meaning": "Un siège pour une personne.",
+   "examples": [
+    "La chaise est près du bureau.",
+    "Je pose mon sac sur la chaise.",
+    "La poupée est assise sur la chaise."
+   ]
+  },
+  {
+   "word": "fenêtre",
+   "meaning": "Une ouverture avec du verre qui laisse entrer la lumière.",
+   "examples": [
+    "La fenêtre est ouverte ce matin.",
+    "Je regarde dehors par la fenêtre.",
+    "Un oiseau passe devant la fenêtre."
+   ]
+  },
+  {
+   "word": "porte",
+   "meaning": "La partie que l'on ouvre pour entrer ou sortir.",
+   "examples": [
+    "La porte est fermée maintenant.",
+    "Je pousse la porte doucement.",
+    "Le chat attend près de la porte."
+   ]
+  },
+  {
+   "word": "pomme",
+   "meaning": "Un fruit rond qui pousse sur un arbre.",
+   "examples": [
+    "Je mange une pomme au goûter.",
+    "La pomme est dans le panier.",
+    "Une pomme roule sur la table."
+   ]
+  },
+  {
+   "word": "pain",
+   "meaning": "Un aliment que l'on mange souvent au repas.",
+   "examples": [
+    "Je coupe le pain en petits morceaux.",
+    "Le pain est encore chaud.",
+    "Nous mangeons du pain avec la soupe."
+   ]
+  },
+  {
+   "word": "lait",
+   "meaning": "Une boisson blanche que beaucoup d'enfants boivent.",
+   "examples": [
+    "Je bois du lait le matin.",
+    "Le lait est dans le verre.",
+    "Maman achète du lait au magasin."
+   ]
+  },
+  {
+   "word": "maman",
+   "meaning": "La femme de la famille qui s'occupe de toi.",
+   "examples": [
+    "Ma maman lit une histoire.",
+    "Je donne un dessin à maman.",
+    "Maman prépare le repas."
+   ]
+  },
+  {
+   "word": "papa",
+   "meaning": "L'homme de la famille qui s'occupe de toi.",
+   "examples": [
+    "Mon papa rentre ce soir.",
+    "Je joue avec papa au ballon.",
+    "Papa ferme la fenêtre."
+   ]
+  },
+  {
+   "word": "frère",
+   "meaning": "Un garçon de la même famille que toi.",
+   "examples": [
+    "Mon frère range sa chambre.",
+    "Je partage le jeu avec mon frère.",
+    "Le frère de Léa rit fort."
+   ]
+  },
+  {
+   "word": "sœur",
+   "meaning": "Une fille de la même famille que toi.",
+   "examples": [
+    "Ma sœur chante dans la cuisine.",
+    "Je marche avec ma sœur.",
+    "La sœur de Tom dessine bien."
+   ]
+  },
+  {
+   "word": "main",
+   "meaning": "La partie du corps au bout du bras.",
+   "examples": [
+    "Je lave ma main avant de manger.",
+    "La main de Nina est froide.",
+    "Il lève la main en classe."
+   ]
+  },
+  {
+   "word": "nez",
+   "meaning": "La partie du visage qui sert à sentir et à respirer.",
+   "examples": [
+    "Mon nez est froid dehors.",
+    "Le clown a un nez rouge.",
+    "Je touche mon nez avec le doigt."
+   ]
+  },
+  {
+   "word": "ventre",
+   "meaning": "La partie du corps entre la poitrine et les jambes.",
+   "examples": [
+    "Le bébé dort sur le ventre.",
+    "Je pose le livre sur mon ventre.",
+    "Le chat montre son ventre."
+   ]
+  },
+  {
+   "word": "arbre",
+   "meaning": "Une grande plante avec un tronc et des branches.",
+   "examples": [
+    "Un arbre grandit dans la cour.",
+    "Je dessine un arbre vert."
+   ]
+  },
+  {
+   "word": "fleur",
+   "meaning": "La partie colorée d'une plante.",
+   "examples": [
+    "Une fleur pousse dans le jardin.",
+    "Je sens la fleur rose.",
+    "La fleur est dans un vase."
+   ]
+  },
+  {
+   "word": "soleil",
+   "meaning": "La grande boule brillante dans le ciel qui éclaire et réchauffe.",
+   "examples": [
+    "Le soleil brille ce matin.",
+    "Je ferme les yeux devant le soleil.",
+    "Le soleil chauffe la cour."
+   ]
+  },
+  {
+   "word": "pluie",
+   "meaning": "De l'eau qui tombe du ciel.",
+   "examples": [
+    "La pluie tombe sur le toit.",
+    "Je regarde la pluie par la fenêtre.",
+    "La pluie mouille le chemin."
+   ]
+  },
+  {
+   "word": "vent",
+   "meaning": "L'air qui bouge dehors.",
+   "examples": [
+    "Le vent fait danser les feuilles.",
+    "Je sens le vent sur mon visage.",
+    "Le vent pousse le cerf-volant."
+   ]
+  },
+  {
+   "word": "nuage",
+   "meaning": "Une forme blanche ou grise dans le ciel.",
+   "examples": [
+    "Un nuage cache le soleil.",
+    "Je vois un nuage très rond.",
+    "Le nuage passe lentement."
+   ]
+  },
+  {
+   "word": "livre",
+   "meaning": "Un objet avec des pages pour lire une histoire ou apprendre.",
+   "examples": [
+    "Je choisis un livre à la bibliothèque.",
+    "Le livre est sous le coussin.",
+    "Ce livre parle d'un ours."
+   ]
+  },
+  {
+   "word": "cahier",
+   "meaning": "Un petit carnet de feuilles pour écrire à l'école.",
+   "examples": [
+    "Mon cahier est dans le cartable.",
+    "J'écris mon prénom sur le cahier.",
+    "Le cahier reste sur le bureau."
+   ]
+  },
+  {
+   "word": "crayon",
+   "meaning": "Un objet pour dessiner ou écrire.",
+   "examples": [
+    "Je taille le crayon avant la classe.",
+    "Le crayon est jaune.",
+    "Mon crayon tombe par terre."
+   ]
+  },
+  {
+   "word": "ballon",
+   "meaning": "Un objet rond avec lequel on peut jouer.",
+   "examples": [
+    "Le ballon roule dans l'herbe.",
+    "Je lance le ballon à mon ami.",
+    "Le chien attrape le ballon."
+   ]
+  },
+  {
+   "word": "poupée",
+   "meaning": "Un jouet qui ressemble à une petite personne.",
+   "examples": [
+    "La poupée dort dans le lit.",
+    "Je coiffe la poupée avec soin.",
+    "La poupée a une robe bleue."
+   ]
+  },
+  {
+   "word": "rouge",
+   "meaning": "C'est la couleur de la tomate ou du coquelicot.",
+   "examples": [
+    "Le ballon est rouge aujourd'hui.",
+    "Je prends le feutre rouge maintenant.",
+    "Son pull rouge sèche au soleil."
+   ]
+  },
+  {
+   "word": "bleu",
+   "meaning": "C'est la couleur du ciel par beau temps.",
+   "examples": [
+    "Le cartable est bleu cette année.",
+    "Je choisis le papier bleu pour dessiner.",
+    "Son bonnet bleu est sur la chaise."
+   ]
+  },
+  {
+   "word": "grand",
+   "meaning": "Qui a une taille plus importante que la moyenne.",
+   "examples": [
+    "Le chien semble grand à côté du chat.",
+    "Mon frère est grand pour son âge.",
+    "Cet arbre grand donne beaucoup d'ombre."
+   ]
+  },
+  {
+   "word": "petit",
+   "meaning": "Qui a une taille moins importante que la moyenne.",
+   "examples": [
+    "Le bébé a un petit bonnet.",
+    "Ce sac paraît petit pour la classe.",
+    "Le chaton est petit et doux."
+   ]
+  },
+  {
+   "word": "courir",
+   "meaning": "Aller vite avec ses jambes.",
+   "examples": [
+    "J'aime courir dans la cour.",
+    "Nous allons courir après le goûter.",
+    "Le chien veut courir au parc."
+   ]
+  },
+  {
+   "word": "sauter",
+   "meaning": "Monter d'un coup avec ses jambes puis redescendre.",
+   "examples": [
+    "Je peux sauter par-dessus la ligne.",
+    "Le lapin aime sauter dans l'herbe.",
+    "Nous allons sauter ensemble."
+   ]
+  },
+  {
+   "word": "rire",
+   "meaning": "Faire des sons avec sa bouche quand quelque chose est drôle.",
+   "examples": [
+    "J'aime rire avec mes amis.",
+    "Le bébé commence à rire.",
+    "Nous pouvons rire pendant le jeu."
+   ]
+  },
+  {
+   "word": "content",
+   "meaning": "On se sent ainsi quand quelque chose fait plaisir.",
+   "examples": [
+    "Je suis content de mon dessin.",
+    "Tom est content ce matin.",
+    "Le chien semble content au parc."
+   ]
+  },
+  {
+   "word": "triste",
+   "meaning": "On se sent ainsi quand on a du chagrin.",
+   "examples": [
+    "Je suis triste quand la pluie tombe.",
+    "Léo paraît triste aujourd'hui.",
+    "Le petit ours est triste sans son doudou."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "saisir",
+   "meaning": "prendre ou comprendre rapidement",
+   "examples": [
+    "Il faut saisir le sens du texte rapidement.",
+    "Elle aime saisir les détails utiles.",
+    "On peut saisir cette chance aujourd'hui."
+   ]
+  },
+  {
+   "word": "préserver",
+   "meaning": "garder en bon état malgré les risques",
+   "examples": [
+    "Nous devons préserver ce calme pendant l'étude.",
+    "Il veut préserver ses notes pour demain.",
+    "Ce geste aide à préserver la couleur du tissu."
+   ]
+  },
+  {
+   "word": "favoriser",
+   "meaning": "rendre plus probable ou plus facile",
+   "examples": [
+    "Le silence peut favoriser la concentration.",
+    "Ce choix semble favoriser un bon rythme.",
+    "Un cadre clair va favoriser l'échange."
+   ]
+  },
+  {
+   "word": "distinguer",
+   "meaning": "reconnaître une différence entre plusieurs choses",
+   "examples": [
+    "Il faut distinguer le fait de l'opinion.",
+    "On apprend à distinguer les styles.",
+    "Peux tu distinguer ces deux nuances ?"
+   ]
+  },
+  {
+   "word": "souligner",
+   "meaning": "mettre en évidence un point important",
+   "examples": [
+    "Le professeur va souligner les idées essentielles.",
+    "Ce détail peut souligner ton effort.",
+    "Il faut souligner la clarté du plan."
+   ]
+  },
+  {
+   "word": "constater",
+   "meaning": "remarquer un fait avec certitude",
+   "examples": [
+    "On peut constater un vrai progrès.",
+    "Je viens de constater une nette amélioration.",
+    "Il faut constater les faits calmement."
+   ]
+  },
+  {
+   "word": "exiger",
+   "meaning": "demander avec fermeté",
+   "examples": [
+    "Ce travail peut exiger beaucoup d'attention.",
+    "Le règlement semble exiger une réponse écrite.",
+    "Il ne faut pas exiger la perfection."
+   ]
+  },
+  {
+   "word": "suggérer",
+   "meaning": "proposer de façon indirecte",
+   "examples": [
+    "Un regard peut suggérer une hésitation.",
+    "Je vais suggérer une autre méthode.",
+    "Ce titre semble suggérer un thème précis."
+   ]
+  },
+  {
+   "word": "adapter",
+   "meaning": "rendre convenable à une situation",
+   "examples": [
+    "Il faut adapter le ton au public.",
+    "On peut adapter ce plan facilement.",
+    "Elle sait adapter son rythme."
+   ]
+  },
+  {
+   "word": "maîtriser",
+   "meaning": "dominer un sujet ou une technique",
+   "examples": [
+    "Il faut maîtriser les bases avant tout.",
+    "Elle veut maîtriser ce logiciel rapidement.",
+    "On peut maîtriser cette méthode avec de l'entraînement."
+   ]
+  },
+  {
+   "word": "nuance",
+   "meaning": "différence légère entre des idées ou des couleurs",
+   "examples": [
+    "Une nuance change parfois tout le sens.",
+    "Il manque une nuance dans ton résumé.",
+    "Cette couleur ajoute une nuance délicate."
+   ]
+  },
+  {
+   "word": "enjeu",
+   "meaning": "élément important dont dépend un résultat",
+   "examples": [
+    "Cet enjeu mérite une vraie réflexion.",
+    "Chaque enjeu demande une stratégie claire.",
+    "Un enjeu bien compris guide l'action."
+   ]
+  },
+  {
+   "word": "cohérence",
+   "meaning": "accord logique entre les parties d'un ensemble",
+   "examples": [
+    "La cohérence du texte rassure le lecteur.",
+    "Cette cohérence rend l'ensemble plus fort.",
+    "Une cohérence visible facilite la lecture."
+   ]
+  },
+  {
+   "word": "démarche",
+   "meaning": "suite d'actions pour atteindre un but",
+   "examples": [
+    "Cette démarche demande du temps.",
+    "Une démarche claire rassure le groupe.",
+    "La démarche proposée reste facile à suivre."
+   ]
+  },
+  {
+   "word": "faculté",
+   "meaning": "pouvoir naturel de sentir, penser ou agir",
+   "examples": [
+    "Cette faculté se développe avec la pratique.",
+    "Sa faculté d'écoute aide l'équipe.",
+    "Une faculté solide ouvre des possibilités."
+   ]
+  },
+  {
+   "word": "intégrité",
+   "meaning": "honnêteté constante et respect des principes",
+   "examples": [
+    "Cette intégrité inspire confiance au groupe.",
+    "Une intégrité constante compte beaucoup ici.",
+    "On remarque son intégrité dans chaque choix."
+   ]
+  },
+  {
+   "word": "autonomie",
+   "meaning": "fait d'agir sans dépendre d'autrui",
+   "examples": [
+    "Cette autonomie facilite le travail quotidien.",
+    "Une autonomie réelle progresse avec l'habitude."
+   ]
+  },
+  {
+   "word": "prudence",
+   "meaning": "attention pour éviter les erreurs",
+   "examples": [
+    "La prudence reste utile dans ce passage.",
+    "Avec prudence on évite bien des erreurs.",
+    "Un peu de prudence suffit ici."
+   ]
+  },
+  {
+   "word": "ténacité",
+   "meaning": "persévérance face aux difficultés",
+   "examples": [
+    "Sa ténacité impressionne toute la classe.",
+    "La ténacité fait avancer les projets.",
+    "Avec ténacité on finit souvent par réussir."
+   ]
+  },
+  {
+   "word": "clarté",
+   "meaning": "qualité de ce qui est facile à comprendre",
+   "examples": [
+    "La clarté de ce plan plaît à tous.",
+    "Cette clarté aide beaucoup le lecteur.",
+    "Un effort de clarté change le résultat."
+   ]
+  },
+  {
+   "word": "aisance",
+   "meaning": "facilité naturelle dans une activité ou une situation",
+   "examples": [
+    "Son aisance à l'oral étonne le groupe.",
+    "Avec aisance elle explique les consignes.",
+    "Cette aisance vient avec la pratique."
+   ]
+  },
+  {
+   "word": "patience",
+   "meaning": "calme durable devant l'attente ou la lenteur",
+   "examples": [
+    "La patience aide à apprendre mieux.",
+    "Avec patience on comprend les nuances.",
+    "Sa patience rassure les autres."
+   ]
+  },
+  {
+   "word": "curiosité",
+   "meaning": "désir d'apprendre et de découvrir",
+   "examples": [
+    "La curiosité ouvre beaucoup de portes.",
+    "Sa curiosité nourrit ses lectures.",
+    "Avec curiosité on pose de meilleures questions."
+   ]
+  },
+  {
+   "word": "recul",
+   "meaning": "distance qui aide à mieux juger",
+   "examples": [
+    "Avec du recul tout paraît plus simple.",
+    "Ce recul aide à mieux juger.",
+    "Un peu de recul clarifie la situation."
+   ]
+  },
+  {
+   "word": "capacité",
+   "meaning": "possibilité de faire ou de contenir quelque chose",
+   "examples": [
+    "Sa capacité d'écoute est remarquable.",
+    "Cette capacité progresse avec l'habitude.",
+    "On admire sa capacité à organiser."
+   ]
+  },
+  {
+   "word": "mérite",
+   "meaning": "qualité qui justifie l'estime",
+   "examples": [
+    "Ce livre a le mérite d'être clair.",
+    "Son mérite apparaît dans le résultat.",
+    "Chaque effort a son mérite."
+   ]
+  },
+  {
+   "word": "équilibre",
+   "meaning": "état stable entre des forces ou des éléments",
+   "examples": [
+    "Un équilibre améliore la lecture.",
+    "Cet équilibre entre fond et forme plaît.",
+    "Un bon équilibre dépend de chacun."
+   ]
+  },
+  {
+   "word": "méticuleux",
+   "meaning": "très attentif aux détails",
+   "examples": [
+    "Il reste méticuleux même sous pression.",
+    "Un esprit méticuleux repère les écarts.",
+    "Son côté méticuleux rassure l'équipe."
+   ]
+  },
+  {
+   "word": "pertinent",
+   "meaning": "bien lié au sujet",
+   "examples": [
+    "Ce commentaire semble pertinent ici.",
+    "Un exemple pertinent éclaire le sujet.",
+    "Ton choix reste pertinent malgré le temps."
+   ]
+  },
+  {
+   "word": "lucide",
+   "meaning": "capable de voir les choses clairement",
+   "examples": [
+    "Elle paraît lucide face au problème.",
+    "Un regard lucide aide à décider.",
+    "Rester lucide demande du recul."
+   ]
+  },
+  {
+   "word": "vigilant",
+   "meaning": "attentif à ce qui peut arriver",
+   "examples": [
+    "Il faut rester vigilant pendant la relecture.",
+    "Un lecteur vigilant remarque l'erreur.",
+    "Chacun devient vigilant avec l'expérience."
+   ]
+  },
+  {
+   "word": "durable",
+   "meaning": "qui résiste longtemps et reste utile",
+   "examples": [
+    "Nous cherchons une solution durable.",
+    "Un progrès durable demande du temps.",
+    "Ce matériau reste durable après usage."
+   ]
+  },
+  {
+   "word": "plausible",
+   "meaning": "qui paraît vraisemblable",
+   "examples": [
+    "Cette explication paraît plausible aujourd'hui.",
+    "Un scénario plausible aide à prévoir.",
+    "Ton hypothèse semble plausible à ce stade."
+   ]
+  },
+  {
+   "word": "subtil",
+   "meaning": "fin et difficile à percevoir",
+   "examples": [
+    "Le message devient subtil avec cette image.",
+    "Un indice subtil change l'interprétation.",
+    "Son humour reste subtil et léger."
+   ]
+  },
+  {
+   "word": "serein",
+   "meaning": "calme et sans agitation",
+   "examples": [
+    "Il paraît serein avant l'exercice.",
+    "Un esprit serein apprend mieux.",
+    "Rester serein aide à répondre."
+   ]
+  },
+  {
+   "word": "assidu",
+   "meaning": "régulier et appliqué",
+   "examples": [
+    "Un lecteur assidu progresse vite.",
+    "Cet élève assidu note chaque détail.",
+    "Le stagiaire assidu inspire confiance."
+   ]
+  },
+  {
+   "word": "diligent",
+   "meaning": "rapide et soigneux dans l'action",
+   "examples": [
+    "Un assistant diligent répond sans tarder.",
+    "Ce voisin diligent range tout après usage.",
+    "Le secrétaire diligent retrouve vite le dossier."
+   ]
+  },
+  {
+   "word": "souple",
+   "meaning": "qui s'adapte facilement",
+   "examples": [
+    "Un plan souple s'adapte mieux.",
+    "Ce matériau reste souple au froid.",
+    "Son emploi du temps souple aide beaucoup."
+   ]
+  },
+  {
+   "word": "robuste",
+   "meaning": "solide et résistant",
+   "examples": [
+    "Un raisonnement robuste résiste aux objections.",
+    "Ce sac robuste dure longtemps.",
+    "Un modèle robuste supporte l'usage quotidien."
+   ]
+  },
+  {
+   "word": "discret",
+   "meaning": "réservé et peu visible",
+   "examples": [
+    "Un signal discret suffit ici.",
+    "Il reste discret pendant la réunion.",
+    "Ce détail discret change l'ensemble."
+   ]
+  }
+ ]
+}

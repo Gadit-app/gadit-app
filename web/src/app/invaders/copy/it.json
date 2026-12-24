@@ -1,0 +1,44 @@
+{
+ "invaders": {
+  "title": "Parole mascherate",
+  "sub": "Dal cielo cadono parole travestite. Prendi solo le vere definizioni della parola.",
+  "start": "Inizia",
+  "loading": "Carico le parole",
+  "notOpen": "Questo gioco è ancora in costruzione ed è aperto solo a chi lo prova.",
+  "noWords": "Per questo gioco non ci sono ancora parole.",
+  "yourWord": "Parola {i} di {n}",
+  "goal": {
+   "one": "Prendi {n} definizione giusta e attento agli impostori",
+   "many": "Prendi tutte e {n} le definizioni giuste e attento agli impostori",
+   "other": "Prendi tutte e {n} le definizioni giuste e attento agli impostori"
+  },
+  "go": "Vai",
+  "tip": "Prendi le definizioni di {w}",
+  "impostor": "Impostore! È la parola {w}",
+  "allFound": "Hai preso tutte le definizioni!",
+  "someFound": {
+   "one": "Hai preso {k} definizione su {n}",
+   "many": "Hai preso {k} definizioni su {n}",
+   "other": "Hai preso {k} definizioni su {n}"
+  },
+  "missed": "Ci torniamo dopo",
+  "knownNow": "Ora la conosci",
+  "next": "Parola dopo",
+  "more": "Altre parole",
+  "back": "Torna ai giochi",
+  "hear": "Ascolta la parola",
+  "roundDone": "Round finito!",
+  "newToday": {
+   "one": "Oggi hai incontrato {n} nuova definizione",
+   "many": "Oggi hai incontrato {n} nuove definizioni",
+   "other": "Oggi hai incontrato {n} nuove definizioni"
+  },
+  "newTodayNone": "Oggi hai ripassato definizioni che già conoscevi",
+  "speed": "Velocità",
+  "speedName": {
+   "slow": "Lenta",
+   "mid": "Media",
+   "fast": "Veloce"
+  }
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "gatto",
+   "meaning": "È un animale morbido che fa miao.",
+   "examples": [
+    "Il gatto dorme sul divano.",
+    "Vedo un gatto nero in giardino.",
+    "Il gatto guarda dalla finestra."
+   ]
+  },
+  {
+   "word": "cane",
+   "meaning": "È un animale che vive spesso con le persone.",
+   "examples": [
+    "Il cane corre nel prato.",
+    "Accarezzo il cane con calma.",
+    "Il cane aspetta vicino alla porta."
+   ]
+  },
+  {
+   "word": "uccello",
+   "meaning": "È un animale con le ali che vola nel cielo.",
+   "examples": [
+    "Un uccello canta sul ramo.",
+    "Vedo un uccello nel cielo.",
+    "Un uccello beve dal laghetto."
+   ]
+  },
+  {
+   "word": "pesce",
+   "meaning": "È un animale che nuota in acqua.",
+   "examples": [
+    "Il pesce nuota nella vasca.",
+    "Vedo un pesce arancione.",
+    "Il pesce apre la bocca."
+   ]
+  },
+  {
+   "word": "tavolo",
+   "meaning": "È un mobile con un piano per mangiare o lavorare.",
+   "examples": [
+    "Il tavolo è in cucina.",
+    "Metto il libro sul tavolo.",
+    "Sotto il tavolo c è la palla."
+   ]
+  },
+  {
+   "word": "sedia",
+   "meaning": "Serve per stare seduti.",
+   "examples": [
+    "La sedia è vicino al banco.",
+    "Mi siedo sulla sedia rossa.",
+    "Sposto la sedia piano piano."
+   ]
+  },
+  {
+   "word": "letto",
+   "meaning": "Serve per dormire la notte.",
+   "examples": [
+    "Il letto è morbido.",
+    "Mi sdraio sul letto dopo pranzo.",
+    "Il letto ha una coperta blu."
+   ]
+  },
+  {
+   "word": "porta",
+   "meaning": "Si apre per entrare o uscire da una stanza.",
+   "examples": [
+    "La porta è aperta.",
+    "Busso alla porta piano.",
+    "Chiudo la porta prima di uscire."
+   ]
+  },
+  {
+   "word": "finestra",
+   "meaning": "Da lì entra la luce nella stanza.",
+   "examples": [
+    "La finestra fa entrare la luce.",
+    "Guardo fuori dalla finestra.",
+    "Vicino alla finestra cresce una pianta."
+   ]
+  },
+  {
+   "word": "pane",
+   "meaning": "È un cibo fatto con farina e acqua.",
+   "examples": [
+    "Il pane è nel cestino.",
+    "Mangio il pane con la zuppa.",
+    "Taglio il pane a fette."
+   ]
+  },
+  {
+   "word": "mela",
+   "meaning": "È un frutto rotondo che cresce sugli alberi.",
+   "examples": [
+    "La mela è dolce.",
+    "Porto una mela a scuola.",
+    "Disegno una mela rossa."
+   ]
+  },
+  {
+   "word": "pasta",
+   "meaning": "È un cibo che si cuoce in acqua.",
+   "examples": [
+    "La pasta cuoce in pentola.",
+    "Mangio la pasta a pranzo.",
+    "La pasta è nel piatto."
+   ]
+  },
+  {
+   "word": "mamma",
+   "meaning": "È la donna che si prende cura di te in famiglia.",
+   "examples": [
+    "La mamma prepara la colazione.",
+    "Con mamma leggo un libro.",
+    "Abbraccio la mamma forte."
+   ]
+  },
+  {
+   "word": "papà",
+   "meaning": "È un uomo che si prende cura di te in famiglia.",
+   "examples": [
+    "Il papà apre la finestra.",
+    "Con papà gioco a palla.",
+    "Papà porta lo zaino."
+   ]
+  },
+  {
+   "word": "fratello",
+   "meaning": "È un bambino o ragazzo della tua stessa famiglia.",
+   "examples": [
+    "Il fratello ride forte.",
+    "Gioco con mio fratello in camera.",
+    "Il fratello disegna un drago."
+   ]
+  },
+  {
+   "word": "mano",
+   "meaning": "È la parte del corpo con le dita.",
+   "examples": [
+    "La mano è pulita.",
+    "Alzo la mano in classe.",
+    "Stringo la mano alla maestra."
+   ]
+  },
+  {
+   "word": "piede",
+   "meaning": "È la parte del corpo che sta nella scarpa.",
+   "examples": [
+    "Il piede entra nella scarpa.",
+    "Muovo il piede sotto il banco.",
+    "Il piede lascia un segno nella sabbia."
+   ]
+  },
+  {
+   "word": "naso",
+   "meaning": "Serve per sentire gli odori.",
+   "examples": [
+    "Il naso sente il profumo.",
+    "Ho il naso freddo al mattino.",
+    "Il naso è al centro del viso."
+   ]
+  },
+  {
+   "word": "occhio",
+   "meaning": "Serve per vedere.",
+   "examples": [
+    "Chiudo un occhio per gioco.",
+    "Nel disegno un occhio è blu.",
+    "Un occhio guarda la pagina."
+   ]
+  },
+  {
+   "word": "albero",
+   "meaning": "Ha tronco e rami e cresce nella terra.",
+   "examples": [
+    "L albero è alto.",
+    "Sotto l albero c è ombra.",
+    "Un albero cresce nel parco."
+   ]
+  },
+  {
+   "word": "fiore",
+   "meaning": "Ha petali colorati e spesso profuma.",
+   "examples": [
+    "Il fiore profuma tanto.",
+    "Disegno un fiore giallo.",
+    "Il fiore è nel vaso."
+   ]
+  },
+  {
+   "word": "montagna",
+   "meaning": "È una parte di terra molto alta.",
+   "examples": [
+    "La montagna è molto alta.",
+    "Vedo la montagna da lontano.",
+    "Sulla montagna c è neve."
+   ]
+  },
+  {
+   "word": "mare",
+   "meaning": "È una grande distesa di acqua salata.",
+   "examples": [
+    "Il mare è blu.",
+    "Ascolto il mare dalla spiaggia.",
+    "Nel mare galleggia una barca."
+   ]
+  },
+  {
+   "word": "pioggia",
+   "meaning": "Sono gocce di acqua che cadono dal cielo.",
+   "examples": [
+    "La pioggia bagna la strada.",
+    "Sento la pioggia sul tetto.",
+    "Dopo la pioggia esce il sole."
+   ]
+  },
+  {
+   "word": "neve",
+   "meaning": "Sono fiocchi bianchi che cadono quando fa molto freddo.",
+   "examples": [
+    "La neve cade piano.",
+    "Con la neve il giardino è bianco.",
+    "La neve copre la montagna."
+   ]
+  },
+  {
+   "word": "vento",
+   "meaning": "È aria che si muove.",
+   "examples": [
+    "Il vento muove le foglie.",
+    "Sento il vento sulla faccia.",
+    "Il vento spinge l aquilone."
+   ]
+  },
+  {
+   "word": "sole",
+   "meaning": "È la stella che illumina il giorno.",
+   "examples": [
+    "Il sole scalda la pelle.",
+    "Con il sole il cielo è chiaro.",
+    "Il sole entra dalla finestra."
+   ]
+  },
+  {
+   "word": "libro",
+   "meaning": "Ha pagine da leggere.",
+   "examples": [
+    "Il libro è sul banco.",
+    "Leggo un libro con figure.",
+    "Metto il libro nello zaino."
+   ]
+  },
+  {
+   "word": "penna",
+   "meaning": "Serve per scrivere con inchiostro.",
+   "examples": [
+    "La penna è blu.",
+    "Scrivo con la penna nuova.",
+    "La penna resta sul tavolo."
+   ]
+  },
+  {
+   "word": "quaderno",
+   "meaning": "Ha fogli per scrivere o disegnare.",
+   "examples": [
+    "Il quaderno ha righe dritte.",
+    "Apro il quaderno in classe.",
+    "Disegno nel quaderno verde."
+   ]
+  },
+  {
+   "word": "zaino",
+   "meaning": "Serve per portare le cose di scuola.",
+   "examples": [
+    "Lo zaino è pesante.",
+    "Metto la merenda nello zaino.",
+    "Appoggio lo zaino vicino alla sedia."
+   ]
+  },
+  {
+   "word": "palla",
+   "meaning": "Rotola e si lancia nei giochi.",
+   "examples": [
+    "La palla rotola veloce.",
+    "Lancio la palla al muro.",
+    "La palla è sotto il letto."
+   ]
+  },
+  {
+   "word": "correre",
+   "meaning": "Vuol dire andare molto veloce con le gambe.",
+   "examples": [
+    "Mi piace correre nel parco.",
+    "Possiamo correre fino al cancello.",
+    "Vedo il cane correre felice."
+   ]
+  },
+  {
+   "word": "saltare",
+   "meaning": "Vuol dire staccare i piedi da terra.",
+   "examples": [
+    "So saltare molto in alto.",
+    "Possiamo saltare sulla linea.",
+    "Mi piace saltare nelle pozzanghere."
+   ]
+  },
+  {
+   "word": "dormire",
+   "meaning": "Vuol dire riposare con gli occhi chiusi.",
+   "examples": [
+    "Voglio dormire ancora un poco.",
+    "Il gatto ama dormire sul letto.",
+    "Dopo pranzo posso dormire sul divano."
+   ]
+  },
+  {
+   "word": "ridere",
+   "meaning": "Vuol dire fare un suono quando qualcosa diverte.",
+   "examples": [
+    "Mi fa ridere quel cappello.",
+    "Sentire papà cantare mi fa ridere.",
+    "È bello ridere con gli amici."
+   ]
+  },
+  {
+   "word": "rosso",
+   "meaning": "È il colore della fragola matura.",
+   "examples": [
+    "Il fiore è rosso.",
+    "Ho un pennarello rosso nello zaino.",
+    "Il semaforo è rosso."
+   ]
+  },
+  {
+   "word": "blu",
+   "meaning": "È il colore del cielo sereno.",
+   "examples": [
+    "Il cielo è blu oggi.",
+    "Ho un quaderno blu.",
+    "Il mare sembra blu da lontano."
+   ]
+  },
+  {
+   "word": "felice",
+   "meaning": "Vuol dire essere molto contento.",
+   "examples": [
+    "Oggi sono felice a scuola.",
+    "Il cane torna felice dal parco.",
+    "Mi sento felice con gli amici."
+   ]
+  },
+  {
+   "word": "triste",
+   "meaning": "Vuol dire avere poca allegria.",
+   "examples": [
+    "Il bimbo è triste senza la palla.",
+    "Oggi sembro triste ma poi sorrido.",
+    "Il viso sembra triste nel disegno."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "affrontare",
+   "meaning": "Occuparsi di una situazione difficile con decisione.",
+   "examples": [
+    "Bisogna affrontare il compito con calma.",
+    "Lei sa affrontare ogni novità con ordine.",
+    "Per crescere aiuta affrontare una sfida alla volta."
+   ]
+  },
+  {
+   "word": "cogliere",
+   "meaning": "Capire o notare rapidamente un elemento importante.",
+   "examples": [
+    "Non tutti sanno cogliere i dettagli utili.",
+    "Bisogna cogliere il momento giusto.",
+    "Lei riesce a cogliere subito il senso."
+   ]
+  },
+  {
+   "word": "distinguere",
+   "meaning": "Riconoscere la differenza tra cose simili.",
+   "examples": [
+    "È utile distinguere i fatti dalle opinioni.",
+    "Sai distinguere i toni di voce.",
+    "Dobbiamo distinguere il necessario dal superfluo."
+   ]
+  },
+  {
+   "word": "elaborare",
+   "meaning": "Sviluppare con attenzione idee o dati.",
+   "examples": [
+    "Serve tempo per elaborare una buona risposta.",
+    "Il gruppo deve elaborare un piano semplice.",
+    "Mi aiuta elaborare le informazioni con calma."
+   ]
+  },
+  {
+   "word": "favorire",
+   "meaning": "Rendere più facile o probabile qualcosa.",
+   "examples": [
+    "Una routine chiara può favorire la concentrazione.",
+    "Questo metodo sembra favorire il dialogo.",
+    "Leggere molto può favorire il lessico."
+   ]
+  },
+  {
+   "word": "ipotizzare",
+   "meaning": "Supporre una possibilità sulla base di indizi.",
+   "examples": [
+    "Possiamo ipotizzare una soluzione diversa.",
+    "È presto per ipotizzare il risultato.",
+    "Conviene ipotizzare più scenari possibili."
+   ]
+  },
+  {
+   "word": "mediare",
+   "meaning": "Cercare un accordo tra posizioni diverse.",
+   "examples": [
+    "A volte serve mediare tra esigenze opposte.",
+    "Lei prova sempre a mediare con tatto.",
+    "È utile mediare prima di decidere."
+   ]
+  },
+  {
+   "word": "prevedere",
+   "meaning": "Immaginare prima ciò che può accadere.",
+   "examples": [
+    "Non è facile prevedere ogni effetto.",
+    "Il calendario aiuta a prevedere gli impegni.",
+    "Possiamo prevedere un margine di tempo."
+   ]
+  },
+  {
+   "word": "valorizzare",
+   "meaning": "Mettere in evidenza ciò che ha pregio.",
+   "examples": [
+    "Un buon insegnante sa valorizzare ogni talento.",
+    "La luce giusta può valorizzare i colori.",
+    "Conviene valorizzare le idee più chiare."
+   ]
+  },
+  {
+   "word": "verificare",
+   "meaning": "Controllare se qualcosa è corretto o vero.",
+   "examples": [
+    "Prima di inviare conviene verificare i dati.",
+    "Dobbiamo verificare ogni passaggio con cura.",
+    "Lei preferisce verificare tutto due volte."
+   ]
+  },
+  {
+   "word": "equilibrio",
+   "meaning": "Stato di stabilità tra elementi diversi.",
+   "examples": [
+    "Tra studio e riposo serve equilibrio ogni giorno.",
+    "Il testo trova equilibrio tra chiarezza e ritmo.",
+    "Con pazienza torna equilibrio nelle abitudini."
+   ]
+  },
+  {
+   "word": "autonomia",
+   "meaning": "Capacità di agire senza aiuto continuo.",
+   "examples": [
+    "La scuola incoraggia autonomia nello studio.",
+    "Con pratica cresce autonomia nelle scelte.",
+    "Quel progetto richiede autonomia e metodo."
+   ]
+  },
+  {
+   "word": "cautela",
+   "meaning": "Attenzione nel fare per evitare errori.",
+   "examples": [
+    "Con dati nuovi è meglio usare cautela sempre.",
+    "La cautela evita decisioni frettolose.",
+    "Parlare con cautela aiuta a capirsi meglio."
+   ]
+  },
+  {
+   "word": "lucidità",
+   "meaning": "Chiarezza mentale nel capire e giudicare.",
+   "examples": [
+    "Nel confronto serve lucidità e ascolto.",
+    "La sua lucidità emerge nei momenti difficili.",
+    "Con una pausa torna lucidità nel lavoro."
+   ]
+  },
+  {
+   "word": "rigore",
+   "meaning": "Severità ordinata nel metodo e nelle regole.",
+   "examples": [
+    "Nel laboratorio conta rigore in ogni fase.",
+    "Il testo mostra rigore e chiarezza.",
+    "Studiare con rigore porta risultati stabili."
+   ]
+  },
+  {
+   "word": "tatto",
+   "meaning": "Capacità di parlare con sensibilità e misura.",
+   "examples": [
+    "Per dare un consiglio serve tatto.",
+    "Lei usa tatto anche nelle critiche utili.",
+    "Un buon referente ascolta con tatto tutti."
+   ]
+  },
+  {
+   "word": "tenacia",
+   "meaning": "Forza nel continuare nonostante le difficoltà.",
+   "examples": [
+    "Con tenacia si migliora un poco alla volta.",
+    "La tenacia vale molto nello studio.",
+    "Quel risultato nasce da tenacia quotidiana."
+   ]
+  },
+  {
+   "word": "intuito",
+   "meaning": "Capacità di capire subito senza lunga analisi.",
+   "examples": [
+    "A volte basta intuito per scegliere bene.",
+    "Il suo intuito coglie i dettagli nascosti.",
+    "Con esperienza cresce intuito nelle decisioni."
+   ]
+  },
+  {
+   "word": "slancio",
+   "meaning": "Energia pronta che spinge ad agire.",
+   "examples": [
+    "Il gruppo riparte con slancio dopo la pausa.",
+    "Serve slancio per iniziare un progetto nuovo.",
+    "Lo sport dà slancio e disciplina."
+   ]
+  },
+  {
+   "word": "affidabilità",
+   "meaning": "Qualità di chi merita fiducia costante.",
+   "examples": [
+    "In squadra conta molto affidabilità reciproca.",
+    "Il prodotto convince per affidabilità e semplicità.",
+    "Cerchiamo affidabilità nei piccoli gesti."
+   ]
+  },
+  {
+   "word": "accurato",
+   "meaning": "Fatto con grande attenzione ai dettagli.",
+   "examples": [
+    "Il tuo riassunto appare accurato e chiaro.",
+    "Un lavoro accurato evita correzioni inutili.",
+    "Quel disegno sembra accurato in ogni parte."
+   ]
+  },
+  {
+   "word": "coerente",
+   "meaning": "In accordo logico con idee o comportamenti.",
+   "examples": [
+    "Il finale resta coerente con l'inizio.",
+    "Un argomento coerente convince più facilmente.",
+    "Il suo stile appare coerente e semplice."
+   ]
+  },
+  {
+   "word": "curioso",
+   "meaning": "Desideroso di sapere e capire di più.",
+   "examples": [
+    "Marco resta curioso davanti a ogni novità.",
+    "Uno sguardo curioso nota dettagli inattesi.",
+    "Essere curioso aiuta a imparare meglio."
+   ]
+  },
+  {
+   "word": "diligente",
+   "meaning": "Attento e costante nel proprio dovere.",
+   "examples": [
+    "Luca è diligente anche nei compiti lunghi.",
+    "Un alunno diligente controlla sempre il testo.",
+    "Chi resta diligente migliora con regolarità."
+   ]
+  },
+  {
+   "word": "efficace",
+   "meaning": "Capace di produrre il risultato voluto.",
+   "examples": [
+    "Un metodo efficace fa risparmiare tempo.",
+    "Il suo consiglio è efficace e pratico.",
+    "Serve un esempio efficace per spiegare bene."
+   ]
+  },
+  {
+   "word": "flessibile",
+   "meaning": "Capace di adattarsi a situazioni diverse.",
+   "examples": [
+    "Un piano flessibile funziona meglio nel tempo.",
+    "Lei ha un atteggiamento flessibile e sereno.",
+    "Restare flessibile aiuta nei cambiamenti."
+   ]
+  },
+  {
+   "word": "limpido",
+   "meaning": "Molto chiaro e facile da comprendere.",
+   "examples": [
+    "Il suo discorso è limpido e ordinato.",
+    "Uno stile limpido aiuta tutti a seguire.",
+    "Il ragionamento resta limpido fino alla fine."
+   ]
+  },
+  {
+   "word": "misurato",
+   "meaning": "Contenuto nei modi, senza eccessi.",
+   "examples": [
+    "Il commento resta misurato e rispettoso.",
+    "Un tono misurato evita malintesi inutili.",
+    "Anche sotto pressione rimane misurato e calmo."
+   ]
+  },
+  {
+   "word": "ponderato",
+   "meaning": "Valutato con calma prima di agire.",
+   "examples": [
+    "Il giudizio appare ponderato e convincente.",
+    "Serve un passo ponderato in questa fase.",
+    "Ha dato un parere ponderato e utile."
+   ]
+  },
+  {
+   "word": "prudente",
+   "meaning": "Attento ai rischi e alle conseguenze.",
+   "examples": [
+    "È prudente controllare prima di scegliere.",
+    "Un lettore prudente verifica le fonti.",
+    "Resta prudente anche nelle spese piccole."
+   ]
+  },
+  {
+   "word": "resiliente",
+   "meaning": "Capace di reagire bene alle difficoltà.",
+   "examples": [
+    "Dopo gli errori resta resiliente e attivo.",
+    "Un gruppo resiliente impara dai cambiamenti.",
+    "Essere resiliente aiuta nei percorsi lunghi."
+   ]
+  },
+  {
+   "word": "scrupoloso",
+   "meaning": "Molto attento a regole, dettagli e doveri.",
+   "examples": [
+    "È scrupoloso nel controllare ogni passaggio.",
+    "Un lavoro scrupoloso ispira fiducia subito.",
+    "Chi è scrupoloso nota anche i particolari minimi."
+   ]
+  },
+  {
+   "word": "versatile",
+   "meaning": "Capace di svolgere bene compiti diversi.",
+   "examples": [
+    "Questo strumento è versatile e facile da usare.",
+    "Una mente versatile collega idee lontane.",
+    "Lei resta versatile in ogni attività scolastica."
+   ]
+  },
+  {
+   "word": "vigile",
+   "meaning": "Attento e pronto a notare i cambiamenti.",
+   "examples": [
+    "Durante la prova resta vigile e concentrato.",
+    "Un osservatore vigile nota subito gli errori.",
+    "Meglio tenere un atteggiamento vigile in aula."
+   ]
+  },
+  {
+   "word": "concreto",
+   "meaning": "Rivolto ai fatti più che alle parole.",
+   "examples": [
+    "Serve un esempio concreto per capire meglio.",
+    "Il suo aiuto è concreto e immediato.",
+    "Un piano concreto dà sicurezza al gruppo."
+   ]
+  },
+  {
+   "word": "razionale",
+   "meaning": "Guidato dalla logica più che dall'impulso.",
+   "examples": [
+    "Il confronto richiede un approccio razionale e chiaro.",
+    "Davanti ai dubbi resta razionale e calmo.",
+    "Un criterio razionale semplifica la scelta."
+   ]
+  },
+  {
+   "word": "schietto",
+   "meaning": "Diretto e sincero nel modo di parlare.",
+   "examples": [
+    "Il suo tono è schietto ma gentile.",
+    "Un commento schietto può essere molto utile.",
+    "Preferisco un parere schietto e rispettoso."
+   ]
+  },
+  {
+   "word": "meticoloso",
+   "meaning": "Curato in ogni piccolo particolare.",
+   "examples": [
+    "Chi è meticoloso prepara tutto con anticipo.",
+    "Il controllo meticoloso riduce gli errori.",
+    "Un archivio meticoloso fa risparmiare tempo."
+   ]
+  },
+  {
+   "word": "intraprendenza",
+   "meaning": "Prontezza nel prendere iniziative utili.",
+   "examples": [
+    "La sua intraprendenza emerge nei lavori di gruppo.",
+    "Con intraprendenza si aprono nuove possibilità.",
+    "La scuola apprezza intraprendenza e responsabilità."
+   ]
+  },
+  {
+   "word": "costante",
+   "meaning": "Regolare nel tempo e senza interruzioni.",
+   "examples": [
+    "Un impegno costante porta progressi visibili.",
+    "Resta costante anche quando il compito è lungo.",
+    "Un ritmo costante aiuta la concentrazione."
+   ]
+  }
+ ]
+}

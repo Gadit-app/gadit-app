@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "じぶんのカード",
+  "count": {
+   "one": "コレクションのことば {of}このうち {n}こ",
+   "other": "コレクションのことば {of}このうち {n}こ"
+  },
+  "signIn": "ログインして カードをみよう",
+  "loading": "カードを ひらいてるよ",
+  "failed": "カードを よみこめなかった",
+  "retry": "もういちど",
+  "todayTitle": "きょうのカード",
+  "todayCount": {
+   "one": "カードが {n}まい まってる",
+   "other": "カードが {n}まい まってる"
+  },
+  "doneToday": "きょうはここまで。つぎは あした",
+  "fewWords": "ことばが3つあると カードがひらくよ",
+  "noWords": "Gaditで しらべたことばが ここでカードになるよ",
+  "whichMeaning": "このことばの いみはどれ？",
+  "whichWord": "このいみに あうことばはどれ？",
+  "whichOdd": "なかまはずれは どれ？",
+  "whichSense": "この文、いみがとおる？",
+  "senseYes": "とおる",
+  "senseNo": "とおらない",
+  "whichBuild": "このいみに あうことばを つくろう",
+  "hear": "きく",
+  "lesson": "これが せいかい",
+  "finish": "じぶんのカードへ",
+  "of": "{of}まい中 {n}まい",
+  "known": "このことばは コレクションいり",
+  "kept": "おぼえてたね",
+  "again": "このカードは あしたまた くるよ。へったものはないよ",
+  "practice": "れんしゅう",
+  "frameUp": "あたらしいフレーム: {f}",
+  "frames": {
+   "plain": "ふつう",
+   "silver": "ぎん",
+   "gold": "きん",
+   "rainbow": "にじ",
+   "diamond": "ダイヤ"
+  },
+  "sections": {
+   "index": "コレクション",
+   "started": "コレクションへ むかいちゅう",
+   "fresh": "まだとじたカード"
+  },
+  "opensTomorrow": "あしたひらく",
+  "ready": "ひらけるよ",
+  "found": "みつけた日 {d}",
+  "back": "もどる",
+  "worth": "{n} Wordies",
+  "top": "いちばん上のフレーム: ダイヤ",
+  "demo": "これはサンプルカード。すうかげつたつと こんな見た目になるよ",
+  "run": "とりでまで かけよう",
+  "plain": "おなじもんだいを 3Dなしであそぶ",
+  "plainMain": "カードをはじめる",
+  "fortSmall": "または 3Dで とりでまでかける",
+  "backGames": "ゲームにもどる",
+  "waitIn": {
+   "one": "とりでで カードが {n}まい まってる",
+   "other": "とりでで カードが {n}まい まってる"
+  },
+  "shop": "おみせ",
+  "map": "じぶんのマップ",
+  "fortN": "とりで {n}",
+  "close": "とじる",
+  "start": "スタート",
+  "next": "つぎのカード",
+  "star": "スター {n}/{of}"
+ },
+ "run": {
+  "title": "とりでまでの みち",
+  "demo": "サンプルゲームだよ。ほかのランナーは ほんとうの子ではなく サンプルのすがただよ",
+  "holds": {
+   "one": "{name}が とりでに ことばを {n}こ しまってる",
+   "other": "{name}が とりでに ことばを {n}こ しまってる"
+  },
+  "goFree": "とりでまで かけて ことばを たすけよう",
+  "how": "ランナーを みぎひだりにうごかして、ブロックをとびこえ、ひかりをあつめよう",
+  "go": "はしる",
+  "sparks": "ひかり",
+  "place": "{of}にん中 {p}い",
+  "left": "ひだり",
+  "right": "みぎ",
+  "jump": "ジャンプ",
+  "exit": "やめる",
+  "hintTouch": "みぎひだりにスワイプで いどう。うえにスワイプで ジャンプ",
+  "hintMouse": "マウスを みぎひだりにうごかして、クリックで ジャンプ",
+  "arrived": "{name}のとりでに ついた",
+  "second": "まだおりの中のことばに もういちど ちょうせん",
+  "newToday": "きょう とりでで まっている あたらしいことば",
+  "freed": "ことばを たすけた",
+  "held": "{name}が まだこのことばを もってる。あしたまた まってるよ。へったものはないよ",
+  "nextWord": "つぎのことば",
+  "openGate": "とりでを ひらく",
+  "opened": "とりでが ひらいた",
+  "freedCount": {
+   "one": "{of}このうち {n}このことばを たすけた",
+   "other": "{of}このうち {n}このことばを たすけた"
+  },
+  "nextFort": "つぎのとりでへ",
+  "backIndex": "じぶんのカードへ",
+  "stillHolds": {
+   "one": "{name}が まだことばを {n}こ もってる",
+   "other": "{name}が まだことばを {n}こ もってる"
+  },
+  "waitTomorrow": "このとりでで あしたまた まってるよ。へったものはないよ",
+  "alsoNow": "いま それぞれのとりでへ かけているよ: {names}",
+  "earlierToday": "きょう さっきここを はしったよ: {names}",
+  "worldToday": {
+   "one": "きょう みんなで {n}このことばを たすけた",
+   "other": "きょう みんなで {n}このことばを たすけた"
+  },
+  "tomorrow": "つぎのとりででは あたらしいモンスターが まってる",
+  "pickRoad": "どのみちで いく？",
+  "picked": "えらんだみち: {name}",
+  "roads": [
+   "もりのみち",
+   "さばくのみち",
+   "こおりのみち"
+  ],
+  "ownWord": "じぶんで しらべたことば",
+  "listWord": "リストのことば",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ じぶんのマップ",
+  "noneToday": "きょうのことばは みんな じゆうになったよ。つぎのとりでは あしたひらく",
+  "fewWords": "はじめのとりでは ことばが3つあると ひらくよ",
+  "signIn": "ログインして とりでまでかけよう",
+  "loading": "みちを じゅんびしてるよ",
+  "failed": "みちを よみこめなかった",
+  "monsters": [
+   "もぐもぐくん",
+   "ぐうぐうくん",
+   "ぴょんぴょんくん"
+  ],
+  "sample": "サンプルランナー"
+ },
+ "map": {
+  "trees": {
+   "one": "コレクションのことば {n}こで、せかいに木が {n}本 うわったよ",
+   "other": "コレクションのことば {n}こで、せかいに木が {n}本 うわったよ"
+  },
+  "none": "しっていることばが せかいに木を うえてくれるよ",
+  "here": "いまここ",
+  "opened": "ひらいた",
+  "locked": "まだ",
+  "friend": "{name}は もうともだち",
+  "waits": "{name}が まってる",
+  "later": "このさき",
+  "treesHere": {
+   "one": "ここに木が {n}本 うわった",
+   "other": "ここに木が {n}本 うわった"
+  },
+  "signIn": "ログインして マップをみよう",
+  "loading": "マップを ひろげてるよ",
+  "failed": "マップを よみこめなかった"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "シャツ",
+   "hat": "ぼうし",
+   "back": "せなか",
+   "pet": "おとも"
+  },
+  "free": "むりょう",
+  "mine": "もってる",
+  "wearing": "いまつけてる",
+  "buy": "{n} Wordiesで かう",
+  "short": {
+   "one": "あと {n} Wordies ひつよう",
+   "other": "あと {n} Wordies ひつよう"
+  },
+  "how": "しっていることば1つごとに Wordiesが もらえるよ。かったものは ずっとじぶんのもの",
+  "signIn": "ログインして おみせにいこう",
+  "loading": "おみせを ひらいてるよ",
+  "failed": "おみせを よみこめなかった",
+  "bought": "かったよ。ずっとじぶんのもの",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "ことばが {n}こで もらえる",
+   "other": "ことばが {n}こで もらえる"
+  },
+  "earnMore": {
+   "one": "コレクションのことばが あと {n}こで もらえるよ。これは まだ かえない",
+   "other": "コレクションのことばが あと {n}こで もらえるよ。これは まだ かえない"
+  }
+ },
+ "items": {
+  "shirt-teal": "青みどり",
+  "shirt-red": "あか",
+  "shirt-blue": "あお",
+  "shirt-green": "みどり",
+  "shirt-purple": "むらさき",
+  "shirt-pink": "ピンク",
+  "shirt-orange": "オレンジ",
+  "shirt-black": "くろ",
+  "shirt-white": "しろ",
+  "shirt-gold": "きん",
+  "shirt-silver": "ぎん",
+  "shirt-ice": "ダイヤ",
+  "hat-cap": "キャップ",
+  "hat-ears": "うさみみ",
+  "hat-wizard": "まほうつかいぼうし",
+  "hat-helmet": "きしのかぶと",
+  "hat-flower": "はなのかんむり",
+  "hat-chef": "コックぼう",
+  "hat-pirate": "かいぞくぼうし",
+  "hat-top": "シルクハット",
+  "hat-crown": "おうかん",
+  "hat-astro": "うちゅうヘルメット",
+  "hat-star": "ほしのキャップ",
+  "hat-diamond": "ダイヤのおうかん",
+  "back-pack": "リュック",
+  "back-cape": "マント",
+  "back-shield": "たて",
+  "back-wings": "つばさ",
+  "back-balloon": "ふうせん",
+  "back-sword": "木のけん",
+  "back-jet": "ジェットパック",
+  "back-butterfly": "ちょうのつばさ",
+  "back-phoenix": "ほのおのつばさ",
+  "back-starcape": "ほしのマント",
+  "pet-none": "おともなし",
+  "pet-chick": "ひよこ",
+  "pet-dog": "こいぬ",
+  "pet-cat": "こねこ",
+  "pet-robot": "ロボット",
+  "pet-bunny": "うさぎ",
+  "pet-fox": "こぎつね",
+  "pet-dragon": "ちびドラゴン",
+  "pet-golddragon": "きんのドラゴン",
+  "pet-owl": "ものしりフクロウ",
+  "hat-party": "パーティーぼうし",
+  "back-guitar": "ギター",
+  "pet-unicorn": "ユニコーン"
+ }
+}

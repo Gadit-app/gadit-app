@@ -1,0 +1,937 @@
+{
+ "lang": "nl",
+ "no": [
+  [
+   "boom",
+   "blad:leaf"
+  ],
+  [
+   "boom",
+   "kroon:treetop"
+  ],
+  [
+   "boom",
+   "wortel:plant-root"
+  ],
+  [
+   "bos",
+   "boom"
+  ],
+  [
+   "bos",
+   "pad:path"
+  ],
+  [
+   "bos",
+   "bloem"
+  ],
+  [
+   "blad",
+   "boom"
+  ],
+  [
+   "kroon",
+   "boom"
+  ],
+  [
+   "wortel",
+   "boom"
+  ],
+  [
+   "wortel",
+   "blad:leaf"
+  ],
+  [
+   "school",
+   "juf"
+  ],
+  [
+   "school",
+   "vak:subject"
+  ],
+  [
+   "vak",
+   "school:learning-place"
+  ],
+  [
+   "tafel",
+   "bank:seat"
+  ],
+  [
+   "tafel",
+   "poot:furniture-leg"
+  ],
+  [
+   "bank",
+   "tafel:furniture"
+  ],
+  [
+   "poot",
+   "tafel:furniture"
+  ],
+  [
+   "slot",
+   "raam:window"
+  ],
+  [
+   "raam",
+   "slot:lock"
+  ],
+  [
+   "band",
+   "fiets"
+  ],
+  [
+   "band",
+   "auto"
+  ],
+  [
+   "licht",
+   "peer:bulb"
+  ],
+  [
+   "peer",
+   "licht:bright"
+  ],
+  [
+   "pad",
+   "park"
+  ],
+  [
+   "park",
+   "pad:path"
+  ],
+  [
+   "kop",
+   "neus"
+  ]
+ ],
+ "words": [
+  {
+   "w": "bank",
+   "n": "bank",
+   "t": "home",
+   "s": [
+    {
+     "id": "seat",
+     "g": "lange zitplek voor meer mensen",
+     "b": "a wooden bench"
+    },
+    {
+     "id": "money-place",
+     "g": "gebouw voor geld en pasjes",
+     "b": "a bank building with an ATM"
+    },
+    {
+     "id": "sandbar",
+     "g": "hoge strook zand in zee",
+     "b": "a sandy bar in shallow sea"
+    }
+   ]
+  },
+  {
+   "w": "blad",
+   "n": "blad",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "groen deel aan een plant",
+     "b": "a green leaf on a stem"
+    },
+    {
+     "id": "page",
+     "g": "één pagina in een boek",
+     "b": "an open book showing one page"
+    }
+   ]
+  },
+  {
+   "w": "bos",
+   "n": "bos",
+   "t": "nature",
+   "s": [
+    {
+     "id": "forest",
+     "g": "plek met veel bomen",
+     "b": "a forest with many trees"
+    },
+    {
+     "id": "bouquet",
+     "g": "veel bloemen samen gebonden",
+     "b": "a tied bunch of flowers"
+    }
+   ]
+  },
+  {
+   "w": "das",
+   "n": "das",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "zwart-wit dier in het bos",
+     "b": "a black and white badger"
+    },
+    {
+     "id": "neckwear",
+     "g": "smalle doek voor om je hals",
+     "b": "a necktie around a shirt collar"
+    }
+   ]
+  },
+  {
+   "w": "blik",
+   "n": "blik",
+   "t": "home",
+   "s": [
+    {
+     "id": "can",
+     "g": "metalen bus voor eten",
+     "b": "a tin can of soup"
+    },
+    {
+     "id": "glance",
+     "g": "snelle kijk met je ogen",
+     "b": "a child looking sideways"
+    }
+   ]
+  },
+  {
+   "w": "hart",
+   "n": "hart",
+   "t": "body",
+   "s": [
+    {
+     "id": "organ",
+     "g": "deel in je borst dat pompt",
+     "b": "a red heart inside a chest outline"
+    },
+    {
+     "id": "shape",
+     "g": "rode vorm met twee boogjes",
+     "b": "a red heart symbol"
+    },
+    {
+     "id": "center",
+     "g": "midden van iets"
+    }
+   ]
+  },
+  {
+   "w": "kop",
+   "n": "kop",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "bovenste deel van een dier",
+     "b": "the head of a cow"
+    },
+    {
+     "id": "cup",
+     "g": "kleine beker voor thee",
+     "b": "a small cup with tea"
+    },
+    {
+     "id": "front",
+     "g": "voorkant van een trein",
+     "b": "the front of a train"
+    }
+   ]
+  },
+  {
+   "w": "kroon",
+   "n": "kroon",
+   "t": "people",
+   "s": [
+    {
+     "id": "crown",
+     "g": "gouden ring voor op je hoofd",
+     "b": "a golden crown"
+    },
+    {
+     "id": "treetop",
+     "g": "bovenste takken van een boom",
+     "b": "the top branches of a tree"
+    }
+   ]
+  },
+  {
+   "w": "licht",
+   "n": "licht",
+   "t": "size",
+   "s": [
+    {
+     "id": "bright",
+     "g": "niet donker",
+     "b": "a bright room with sunlight"
+    },
+    {
+     "id": "light-weight",
+     "g": "makkelijk op te tillen",
+     "b": "a child lifting a light box"
+    }
+   ]
+  },
+  {
+   "w": "muis",
+   "n": "muis",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "klein grijs dier met staart",
+     "b": "a small gray mouse"
+    },
+    {
+     "id": "computer",
+     "g": "ding om te klikken op scherm",
+     "b": "a computer mouse beside a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "noot",
+   "n": "noot",
+   "t": "food",
+   "s": [
+    {
+     "id": "nut",
+     "g": "hard hapje uit een dop",
+     "b": "a walnut without shell"
+    },
+    {
+     "id": "music-note",
+     "g": "teken voor een toon",
+     "b": "a black music note on lines"
+    }
+   ]
+  },
+  {
+   "w": "pad",
+   "n": "pad",
+   "t": "places",
+   "s": [
+    {
+     "id": "path",
+     "g": "smalle weg om te lopen",
+     "b": "a narrow path through grass"
+    },
+    {
+     "id": "toad",
+     "g": "bruin dier met bobbelige huid",
+     "b": "a brown toad"
+    }
+   ]
+  },
+  {
+   "w": "peer",
+   "n": "peer",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "zoete vrucht met smalle top",
+     "b": "a green pear"
+    },
+    {
+     "id": "bulb",
+     "g": "glazen lamp die licht geeft",
+     "b": "a glowing light bulb"
+    }
+   ]
+  },
+  {
+   "w": "poot",
+   "n": "poot",
+   "t": "body",
+   "s": [
+    {
+     "id": "animal-leg",
+     "g": "been van een dier",
+     "b": "a dog's leg"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "onderste steun van een tafel",
+     "b": "the leg of a table"
+    }
+   ]
+  },
+  {
+   "w": "raam",
+   "n": "raam",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "opening met glas in een muur",
+     "b": "a house window"
+    },
+    {
+     "id": "frame",
+     "g": "rand om een foto",
+     "b": "a picture frame"
+    }
+   ]
+  },
+  {
+   "w": "school",
+   "n": "school",
+   "t": "school",
+   "s": [
+    {
+     "id": "learning-place",
+     "g": "gebouw waar kinderen les krijgen",
+     "b": "a school building"
+    },
+    {
+     "id": "fish-group",
+     "g": "grote groep vissen samen",
+     "b": "a school of fish"
+    }
+   ]
+  },
+  {
+   "w": "slang",
+   "n": "slang",
+   "t": "animals",
+   "s": [
+    {
+     "id": "snake",
+     "g": "lang dier zonder poten",
+     "b": "a green snake"
+    },
+    {
+     "id": "hose",
+     "g": "lange buis voor water",
+     "b": "a garden hose spraying water"
+    }
+   ]
+  },
+  {
+   "w": "slot",
+   "n": "slot",
+   "t": "home",
+   "s": [
+    {
+     "id": "lock",
+     "g": "ding dat een deur dicht houdt",
+     "b": "a door lock with a key"
+    },
+    {
+     "id": "end",
+     "g": "het einde van iets"
+    }
+   ]
+  },
+  {
+   "w": "ster",
+   "n": "ster",
+   "t": "play",
+   "s": [
+    {
+     "id": "sky",
+     "g": "lichtpunt aan de nachtelijke hemel",
+     "b": "a star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "heel bekende zanger of speler",
+     "b": "a singer on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "vorm met punten",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "tafel",
+   "n": "tafel",
+   "t": "school",
+   "s": [
+    {
+     "id": "furniture",
+     "g": "meubel met een blad en poten",
+     "b": "a wooden table"
+    },
+    {
+     "id": "times-table",
+     "g": "rij keersommen van één getal"
+    }
+   ]
+  },
+  {
+   "w": "vak",
+   "n": "vak",
+   "t": "school",
+   "s": [
+    {
+     "id": "subject",
+     "g": "les over één onderwerp"
+    },
+    {
+     "id": "compartment",
+     "g": "apart stukje in een kast",
+     "b": "a shelf with separate compartments"
+    },
+    {
+     "id": "trade",
+     "g": "werk dat je goed kunt"
+    }
+   ]
+  },
+  {
+   "w": "wortel",
+   "n": "wortel",
+   "t": "food",
+   "s": [
+    {
+     "id": "carrot",
+     "g": "oranje groente uit de grond",
+     "b": "an orange carrot"
+    },
+    {
+     "id": "plant-root",
+     "g": "deel van een plant onderaan",
+     "b": "roots under a plant"
+    },
+    {
+     "id": "square-root",
+     "g": "getal dat keer zichzelf het antwoord geeft"
+    }
+   ]
+  },
+  {
+   "w": "hard",
+   "n": "hard",
+   "t": "actions",
+   "s": [
+    {
+     "id": "firm",
+     "g": "stevig en niet zacht",
+     "b": "a hand pressing a hard rock"
+    },
+    {
+     "id": "fast",
+     "g": "heel snel",
+     "b": "a child running fast"
+    },
+    {
+     "id": "loud",
+     "g": "met veel geluid",
+     "b": "a speaker with loud music"
+    }
+   ]
+  },
+  {
+   "w": "band",
+   "n": "band",
+   "t": "transport",
+   "s": [
+    {
+     "id": "tire",
+     "g": "rubber rond een wiel",
+     "b": "a bicycle tire"
+    },
+    {
+     "id": "strap",
+     "g": "strook om iets vast te maken",
+     "b": "a strap around a box"
+    },
+    {
+     "id": "music-group",
+     "g": "groep mensen die muziek speelt",
+     "b": "a music band on stage"
+    }
+   ]
+  },
+  {
+   "w": "hond",
+   "n": "hond",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "huisdier dat vaak blaft",
+     "b": "a barking dog"
+    }
+   ]
+  },
+  {
+   "w": "moeder",
+   "n": "moeder",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "vrouw met een kind",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "vader",
+   "n": "vader",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "man met een kind",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "broer",
+   "n": "broer",
+   "t": "family",
+   "s": [
+    {
+     "id": "brother",
+     "g": "jongen van dezelfde ouders",
+     "b": "a boy with his sibling"
+    }
+   ]
+  },
+  {
+   "w": "oma",
+   "n": "oma",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "moeder van je ouder",
+     "b": "an old grandmother"
+    }
+   ]
+  },
+  {
+   "w": "neus",
+   "n": "neus",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "deel om mee te ruiken",
+     "b": "a child's nose"
+    }
+   ]
+  },
+  {
+   "w": "broek",
+   "n": "broek",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "pants",
+     "g": "kleding voor je benen",
+     "b": "a pair of pants"
+    }
+   ]
+  },
+  {
+   "w": "trui",
+   "n": "trui",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sweater",
+     "g": "warm kledingstuk zonder rits",
+     "b": "a warm sweater"
+    }
+   ]
+  },
+  {
+   "w": "jurk",
+   "n": "jurk",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "dress",
+     "g": "kleding uit één stuk",
+     "b": "a dress"
+    }
+   ]
+  },
+  {
+   "w": "muts",
+   "n": "muts",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "warme bedekking voor je hoofd",
+     "b": "a winter hat"
+    }
+   ]
+  },
+  {
+   "w": "blij",
+   "n": "blij",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "met een vrolijk gevoel",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "boos",
+   "n": "boos",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "angry",
+     "g": "met een kwaai gevoel",
+     "b": "a frowning child"
+    }
+   ]
+  },
+  {
+   "w": "bang",
+   "n": "bang",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "afraid",
+     "g": "met schrik in jezelf",
+     "b": "a worried child"
+    }
+   ]
+  },
+  {
+   "w": "kind",
+   "n": "kind",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "jonge mens",
+     "b": "a young child"
+    }
+   ]
+  },
+  {
+   "w": "meisje",
+   "n": "meisje",
+   "t": "people",
+   "s": [
+    {
+     "id": "girl",
+     "g": "jong vrouwelijk kind",
+     "b": "a young girl"
+    }
+   ]
+  },
+  {
+   "w": "juf",
+   "n": "juf",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "vrouw die les geeft",
+     "b": "a woman teacher at a board"
+    }
+   ]
+  },
+  {
+   "w": "boom",
+   "n": "boom",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "hoge plant met stam",
+     "b": "a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "bloem",
+   "n": "bloem",
+   "t": "nature",
+   "s": [
+    {
+     "id": "flower",
+     "g": "gekleurde plant met blaadjes",
+     "b": "a colorful flower"
+    }
+   ]
+  },
+  {
+   "w": "lopen",
+   "n": "lopen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "walk",
+     "g": "stappen met je benen",
+     "b": "a child walking"
+    }
+   ]
+  },
+  {
+   "w": "lezen",
+   "n": "lezen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "woorden bekijken en begrijpen",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "slapen",
+   "n": "slapen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "rusten met je ogen dicht",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "fiets",
+   "n": "fiets",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "ding met twee wielen en trappers",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "trein",
+   "n": "trein",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "rij wagons op rails",
+     "b": "a train on rails"
+    }
+   ]
+  },
+  {
+   "w": "auto",
+   "n": "auto",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "voertuig met vier wielen",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "groot",
+   "n": "groot",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "niet klein",
+     "b": "a big box next to a small one"
+    }
+   ]
+  },
+  {
+   "w": "klein",
+   "n": "klein",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "niet groot",
+     "b": "a small toy car"
+    }
+   ]
+  },
+  {
+   "w": "lang",
+   "n": "lang",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "met veel lengte",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "groene plek in een stad",
+     "b": "a city park with trees"
+    }
+   ]
+  },
+  {
+   "w": "strand",
+   "n": "strand",
+   "t": "places",
+   "s": [
+    {
+     "id": "beach",
+     "g": "zand bij de zee",
+     "b": "a sandy beach"
+    }
+   ]
+  },
+  {
+   "w": "plein",
+   "n": "plein",
+   "t": "places",
+   "s": [
+    {
+     "id": "square",
+     "g": "open plek tussen gebouwen",
+     "b": "an open town square"
+    }
+   ]
+  },
+  {
+   "w": "jojo",
+   "n": "jojo",
+   "t": "play",
+   "s": [
+    {
+     "id": "yoyo",
+     "g": "speelgoed aan een touwtje",
+     "b": "a yo-yo on a string"
+    }
+   ]
+  },
+  {
+   "w": "springtouw",
+   "n": "springtouw",
+   "t": "play",
+   "s": [
+    {
+     "id": "jump-rope",
+     "g": "lang koord om mee te springen",
+     "b": "a child jumping rope"
+    }
+   ]
+  }
+ ]
+}

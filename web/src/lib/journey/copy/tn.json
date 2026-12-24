@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Dikarata tsa me",
+  "count": {
+   "one": "O na le lefoko {n} mo go {of} mo pokellong ya gago",
+   "other": "O na le mafoko a {n} mo go {of} mo pokellong ya gago"
+  },
+  "signIn": "Tsena gore o bone dikarata tsa gago",
+  "loading": "Re bula dikarata tsa gago",
+  "failed": "Dikarata tsa gago ga di a bula",
+  "retry": "Leka gape",
+  "todayTitle": "Dikarata tsa gompieno",
+  "todayCount": {
+   "one": "Karata {n} e go letetse",
+   "other": "Dikarata {n} di go letetse"
+  },
+  "start": "Simolola",
+  "doneToday": "O feditse gompieno. Dikarata tse di latelang di letetse kamoso",
+  "fewWords": "Dikarata di bulega fa o setse o na le mafoko a le mararo",
+  "noWords": "Lefoko lengwe le lengwe le o le batlang mo Gadit le nna karata fano",
+  "whichMeaning": "Lefoko le raya eng?",
+  "whichWord": "Ke lefoko lefe le le tshwanang le tlhaloso eno?",
+  "whichOdd": "Ke lefoko lefe le le sa tsamaelaneng le a mangwe?",
+  "whichSense": "A polelo eno e a utlwala?",
+  "senseYes": "Ee, e a utlwala",
+  "senseNo": "Nnyaa, ga e utlwale",
+  "whichBuild": "Bopa lefoko le le tshwanang le tlhaloso eno",
+  "hear": "Reetsa",
+  "lesson": "E ke yone e e siameng",
+  "next": "Karata e e latelang",
+  "finish": "Boela kwa dikarateng tsa me",
+  "of": "{n} mo go {of}",
+  "star": "Naledi {n} mo go {of}",
+  "known": "Lefoko le mo pokellong ya gago",
+  "kept": "O le gopotse",
+  "again": "Karata e boa kamoso. Ga go na sepe se se timetseng",
+  "practice": "Ikatise",
+  "frameUp": "Foreime e ntsha: {f}",
+  "frames": {
+   "plain": "Tlwaelo",
+   "silver": "Selefera",
+   "gold": "Gauta",
+   "rainbow": "Motshe wa pula",
+   "diamond": "Taemane"
+  },
+  "sections": {
+   "index": "Mo pokellong",
+   "started": "Mo tseleng ya go ya pokellong",
+   "fresh": "Dikarata tse di tswetsweng"
+  },
+  "opensTomorrow": "E bulega kamoso",
+  "ready": "E siametse go bulwa",
+  "found": "E bonwe ka {d}",
+  "back": "Morago",
+  "worth": "E na le boleng jwa {n} Wordies",
+  "top": "Foreime e e kwa godimo tsotlhe: Taemane",
+  "demo": "Dikarata tsa sekai, ka fa di lebegang ka teng morago ga dikgwedi di le mmalwa",
+  "run": "Tabogela qhobosheaneng",
+  "plain": "Dipotso tse di tshwanang, ntle le 3D (fa sesebediswa se le bonya)",
+  "plainMain": "Simolola dikarata",
+  "fortSmall": "Kgotsa tabogela qhobosheaneng ka 3D",
+  "backGames": "Boela kwa dipapading",
+  "waitIn": {
+   "one": "Karata {n} e go letetse mo qhobosheaneng",
+   "other": "Dikarata {n} di go letetse mo qhobosheaneng"
+  },
+  "shop": "Lebenkele",
+  "map": "Mmepe wa me",
+  "fortN": "Qhobosheane {n}",
+  "close": "Tswala"
+ },
+ "run": {
+  "title": "Tsela ya go ya qhobosheaneng",
+  "demo": "Papadi ya sekai. Batabogi ba bangwe ke batho ba sekai fela, e seng bana ba nnete",
+  "holds": {
+   "one": "{name} o tshwere lefoko {n} mo qhobosheaneng",
+   "other": "{name} o tshwere mafoko a {n} mo qhobosheaneng"
+  },
+  "goFree": "Tabogela qhobosheaneng mme o a golole",
+  "how": "Sutisa motabogi molema le moja, tlola diboloko mme o kokoanye diphatsimo",
+  "go": "Taboga",
+  "sparks": "Diphatsimo",
+  "place": "Boemo {p} mo go {of}",
+  "left": "Molema",
+  "right": "Moja",
+  "jump": "Tlola",
+  "exit": "Tswa",
+  "hintTouch": "Sutisetsa ka molema le moja gore o tsamaye, mme godimo gore o tlole",
+  "hintMouse": "Tsamaisa peba ka molema le moja, mme o tobetse gore o tlole",
+  "arrived": "O fitlhile kwa qhobosheaneng ya {name}",
+  "second": "Leka gape gangwe. Lefoko le sa ntse le le mo legageng",
+  "newToday": "Mafoko a masha a a go letetseng gompieno mo qhobosheaneng",
+  "freed": "Lefoko le golotswe",
+  "held": "{name} o sa ntse a tshwere lefoko leno. Le go letetse kamoso, mme ga go na sepe se se timetseng",
+  "nextWord": "Lefoko le le latelang",
+  "openGate": "Bula kgoro ya qhobosheane",
+  "opened": "Qhobosheane e butswe",
+  "freedCount": {
+   "one": "O golotse lefoko {n} mo go {of}",
+   "other": "O golotse mafoko a {n} mo go {of}"
+  },
+  "nextFort": "Kwa qhobosheaneng e e latelang",
+  "backIndex": "Boela kwa dikarateng tsa me",
+  "stillHolds": {
+   "one": "{name} o sa ntse a tshwere lefoko {n}",
+   "other": "{name} o sa ntse a tshwere mafoko a {n}"
+  },
+  "waitTomorrow": "A go letetse kamoso mo qhobosheaneng eno, mme ga go na sepe se se timetseng",
+  "alsoNow": "Le bone ba tabogela kwa qhobosheaneng ya bone jaanong: {names}",
+  "earlierToday": "Gompieno pele, bano ba tabogile fano: {names}",
+  "worldToday": {
+   "one": "Gompieno bana ba golotse lefoko {n} mmogo",
+   "other": "Gompieno bana ba golotse mafoko a {n} mmogo"
+  },
+  "tomorrow": "Sebopiwa se sesha se letetse mo qhobosheaneng e e latelang",
+  "pickRoad": "O tla tsaya tsela efe go ya kwa go sone?",
+  "picked": "O tlhophile: {name}",
+  "roads": [
+   "Tsela ya sekgwa",
+   "Tsela ya sekaka",
+   "Tsela ya leqhoa"
+  ],
+  "ownWord": "Lefoko leno o le batlile ka bowena",
+  "listWord": "Lefoko le le tswang mo lenaaneng la gago",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Mmepe wa me",
+  "noneToday": "Mafoko a gompieno a setse a golotswe. Qhobosheane e e latelang e bulega kamoso",
+  "fewWords": "Qhobosheane ya ntlha e bulega fa o setse o na le mafoko a le mararo",
+  "signIn": "Tsena gore o tabogele qhobosheaneng",
+  "loading": "Re baakanya tsela",
+  "failed": "Tsela ga e a bula",
+  "monsters": [
+   "Mometsa",
+   "Mokurutli",
+   "Motlolodi"
+  ],
+  "sample": "Motabogi wa sekai"
+ },
+ "map": {
+  "trees": {
+   "one": "Lefoko {n} mo pokellong ya gago le jadile setlhare {n} mo lefatsheng la gago",
+   "other": "Mafoko a {n} mo pokellong ya gago a jadile ditlhare {n} mo lefatsheng la gago"
+  },
+  "none": "Lefoko lengwe le lengwe le o le itseng le tla jala setlhare mo lefatsheng la gago",
+  "here": "O fano",
+  "opened": "E butswe",
+  "locked": "E tswetswe",
+  "friend": "{name} ke tsala ya gago jaanong",
+  "waits": "{name} o go letetse",
+  "later": "Kwa pele mo tseleng",
+  "treesHere": {
+   "one": "Setlhare {n} se jadilwe fano",
+   "other": "Ditlhare {n} di jadilwe fano"
+  },
+  "signIn": "Tsena gore o bone mmepe wa gago",
+  "loading": "Re phutholola mmepe",
+  "failed": "Mmepe ga o a bula"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Hempe",
+   "hat": "Katiba",
+   "back": "Mokwatla",
+   "pet": "Tsala"
+  },
+  "free": "Mahala",
+  "mine": "Ke ya gago",
+  "wearing": "E dirisiwa jaanong",
+  "buy": "Reka ka {n} Wordies",
+  "short": {
+   "one": "O tlhoka {n} Wordies gape",
+   "other": "O tlhoka {n} Wordies gape"
+  },
+  "how": "O bona Wordies ka lefoko lengwe le lengwe le o le itseng. Se o se rekang ke sa gago ka tsotlhe",
+  "signIn": "Tsena gore o tsene mo lebenkeleng",
+  "loading": "Re bula lebenkele",
+  "failed": "Lebenkele ga le a bula",
+  "bought": "O se rekile! Ke sa gago ka tsotlhe",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Fa palo ya mafoko a gago e le {n}",
+   "other": "Fa palo ya mafoko a gago e le {n}"
+  },
+  "earnMore": {
+   "one": "Fa o oketsa pokello ya gago ka lefoko {n}, e tla nna ya gago. Eno ga e rekisiwe",
+   "other": "Fa o oketsa pokello ya gago ka mafoko a {n}, e tla nna ya gago. Eno ga e rekisiwe"
+  }
+ },
+ "items": {
+  "shirt-teal": "Botala jwa lewatle",
+  "shirt-red": "Khibidu",
+  "shirt-blue": "Putsoa",
+  "shirt-green": "Tala",
+  "shirt-purple": "Perese",
+  "shirt-pink": "Pinki",
+  "shirt-orange": "Orentshe",
+  "shirt-black": "Ntsho",
+  "shirt-white": "Tshweu",
+  "shirt-gold": "Gauta",
+  "shirt-silver": "Selefera",
+  "shirt-ice": "Taemane",
+  "hat-cap": "Kepisi",
+  "hat-party": "Katiba ya moletlo",
+  "hat-ears": "Ditsebe tsa mmutla",
+  "hat-wizard": "Katiba ya maselamose",
+  "hat-helmet": "Helmete ya mogaka",
+  "hat-flower": "Serwalo sa dipalesa",
+  "hat-chef": "Katiba ya moapei",
+  "hat-pirate": "Katiba ya pirate",
+  "hat-top": "Katiba e telele",
+  "hat-crown": "Serwalo",
+  "hat-astro": "Helmete ya lefaufau",
+  "hat-star": "Kepisi ya naledi",
+  "hat-diamond": "Serwalo sa taemane",
+  "back-pack": "Mokotlana wa mokwatla",
+  "back-cape": "Kapa",
+  "back-shield": "Thebe",
+  "back-wings": "Diphuka",
+  "back-balloon": "Balune",
+  "back-guitar": "Katara",
+  "back-sword": "Tshhaka ya logong",
+  "back-jet": "Jetpack",
+  "back-butterfly": "Diphuka tsa serurubele",
+  "back-phoenix": "Diphuka tsa molelo",
+  "back-starcape": "Kapa ya dinaledi",
+  "pet-none": "Ga go tsala",
+  "pet-chick": "Kokwana",
+  "pet-dog": "Ntshanyana",
+  "pet-cat": "Katse e nnye",
+  "pet-robot": "Roboto",
+  "pet-bunny": "Mmutla",
+  "pet-fox": "Phokojwe e nnye",
+  "pet-dragon": "Drakone e nnye",
+  "pet-unicorn": "Unicorn",
+  "pet-golddragon": "Drakone ya gauta",
+  "pet-owl": "Morubisi yo botlhale"
+ }
+}

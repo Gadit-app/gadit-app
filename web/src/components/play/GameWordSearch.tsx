@@ -2,8 +2,9 @@
 
 /**
  * Word search, תפזורת (Gadi 2026-11-11; the idea started with Osher wanting
- * to do a crossword). The child's own practice words hidden in a grid, Hebrew
- * (read right to left) or English; a finger dragged along a word finds it.
+ * to do a crossword). The child's own practice words hidden in a grid, in any
+ * language written in letters (2026-12-24; Hebrew, Arabic and Persian read
+ * right to left); a finger dragged along a word finds it.
  * Kids Mode: a smaller grid, words only in reading directions. Grown-ups:
  * 10×10 with words also backwards and upwards. When the notebook has too few
  * single words, the bank of the UI language fills in, so the game always
@@ -14,15 +15,16 @@ import { inventedBy } from "@/lib/game-inventors";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
 import type { PlayWord } from "@/lib/play-engine";
-import { dirForLang, shuffle, wordLangOf } from "@/lib/play-engine";
-import { HEBREW_BANK } from "@/lib/learn/hebrew-bank";
+import { dirForLang, shuffle } from "@/lib/play-engine";
 import { ENGLISH_BANK } from "@/lib/learn/english-bank";
-import { gridLetters, lineBetween, makeWordSearch, matchLine, type Cell, type PlacedWord } from "@/lib/puzzles/word-search";
+import { RTL_GRID, gridLetters, lineBetween, makeWordSearch, matchLine, type Cell } from "@/lib/puzzles/word-search";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { QText } from "./QText";
-import { LEVEL_CSS, LevelChip, LevelChooser, usePuzzleLevel, type PuzzleLevel } from "./puzzle-levels";
+import { LEVEL_CSS, LevelChip, LevelChooser, gridLangFor, languageLetters, levelCopy, searchBank, searchBankFor, searchOwn, usePuzzleLevel, useStarterBank, type PuzzleLevel } from "./puzzle-levels";
+import { WaitText } from "@/components/WaitText";
+import { hasPuzzleText, pzFill, pzText } from "./puzzles-i18n";
 import { TTSButton } from "@/components/design/TTSButton";
 import { PrintButton, PrintSheet, usePrintOpen } from "./PrintSheet";
 
@@ -33,7 +35,19 @@ const COPY: Record<string, Copy> = {
   ar: { title: "البحث عن الكلمات", desc: "كلماتك مخفية في الشبكة. اسحب إصبعك على كلمة لتجدها", prompt: "اسحب إصبعك على كلمة تراها في الشبكة", found: (n, of) => `وجدت ${n} من ${of}`, hint: "تلميح", done: "وجدت كل الكلمات", wordsToFind: "الكلمات المخفية" },
   ru: { title: "Найди слово", desc: "Твои слова спрятаны в сетке. Проведи пальцем по слову, чтобы найти его", prompt: "Проведи пальцем по слову, которое заметил в сетке", found: (n, of) => `Найдено ${n} из ${of}`, hint: "Подсказка", done: "Ты нашёл все слова", wordsToFind: "Спрятанные слова" },
 };
-export const wordSearchCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+/** The other UI languages, from puzzles-i18n. */
+const MORE = new Map<string, Copy>();
+export const wordSearchCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  if (!hasPuzzleText(lang, "wsTitle")) return COPY.en;
+  let c = MORE.get(lang);
+  if (!c) {
+    const x = (k: Parameters<typeof pzText>[1]) => pzText(lang, k);
+    c = { title: x("wsTitle"), desc: x("wsDesc"), prompt: x("wsPrompt"), found: (n, of) => pzFill(x("wsFound"), n, of), hint: x("hint"), done: x("wsDone"), wordsToFind: x("wsWords") };
+    MORE.set(lang, c);
+  }
+  return c;
+};
 
 /**
  * The translation word search (תפזורת תרגום, 2026-12-14, from the scan of
@@ -60,30 +74,23 @@ function translationItems(ui: string, level: PuzzleLevel, maxLen: number, n: num
 
 type Item = { word: string; meaning: string; lang: string };
 
-/** Single words of one language from the pool (the language with the most), else the bank. */
-function pickItems(pool: PlayWord[], ui: string, maxLen: number, n: number, bankOnly: boolean): Item[] {
-  const groups = new Map<string, Item[]>();
-  for (const p of bankOnly ? [] : pool) {
-    const w = p.word.trim();
-    const l = wordLangOf(p);
-    if (!/^[\p{L}֑-ׇ]+$/u.test(w) || (l !== "he" && l !== "en")) continue;
-    if (gridLetters(w, l === "he").length < 3 || gridLetters(w, l === "he").length > maxLen) continue;
-    const g = groups.get(l) ?? [];
-    if (!g.some((x) => x.word.toLowerCase() === w.toLowerCase())) g.push({ word: w, meaning: p.meaning, lang: l });
-    groups.set(l, g);
-  }
+/**
+ * Single words of one language from the pool (the language with the most), else the bank of the
+ * UI language: the built-in Hebrew or English one, or the language's own starter words.
+ * `kids`: the starter words of the kids list only.
+ */
+function pickItems(pool: PlayWord[], ui: string, maxLen: number, n: number, bankOnly: boolean, kids: boolean): Item[] {
+  const groups = searchOwn(bankOnly ? [] : pool, maxLen);
   let best: Item[] = [];
   for (const [l, g] of groups) if (g.length > best.length || (g.length === best.length && l === ui)) best = g;
   if (best.length >= 5) return shuffle(best).slice(0, n);
-  // The bank of the UI language (English for every other UI), child-friendly words.
-  // When the child has a few words, the bank fills in in THEIR language (a grid holds one
-  // script), and never a word that is already there (found words are counted by their text).
-  const he = best.length ? best[0].lang === "he" : ui === "he";
+  // The bank of the UI language, child-friendly words. When the child has a few words, the bank
+  // fills in in THEIR language where this interface has a bank of it (a grid holds one script),
+  // else the UI language's; never a word that is already there (found words are counted by their text).
+  const of = searchBankFor(ui, best[0]?.lang);
+  if (best[0] && best[0].lang !== of) best = groups.get(of) ?? [];
   const have = new Set(best.map((x) => x.word.toLowerCase()));
-  const bank: Item[] = he
-    ? HEBREW_BANK.filter((x) => !/[\s-]/.test(x.w) && (!bankOnly || x.d <= 2)).map((x) => ({ word: x.w, meaning: "", lang: "he" }))
-    : ENGLISH_BANK.filter((x) => !/[\s'-]/.test(x.w) && (!bankOnly || x.d <= 2)).map((x) => ({ word: x.w, meaning: ui === "ar" ? x.ar : ui === "ru" ? x.ru : ui === "he" ? x.he : "", lang: "en" }));
-  const fits = bank.filter((x) => { const k = gridLetters(x.word, x.lang === "he").length; return k >= 3 && k <= maxLen && !have.has(x.word.toLowerCase()); });
+  const fits: Item[] = searchBank(ui, of, maxLen, bankOnly, kids).filter((x) => !have.has(x.word.toLowerCase())).map((x) => ({ word: x.word, meaning: x.clue, lang: x.lang }));
   return shuffle([...best, ...shuffle(fits).slice(0, n)]).slice(0, n);
 }
 
@@ -93,12 +100,14 @@ export function GameWordSearch(props: { pool: PlayWord[]; onExit: () => void; la
   const lv = usePuzzleLevel();
   const copy = props.translate ? transSearchCopy(props.lang) : wordSearchCopy(props.lang);
   if (!lv.level) return <LevelChooser title={copy.title} about={copy.desc} kind="search" suggested={lv.suggested} onPick={lv.choose} onExit={props.onExit} lang={props.lang} t={props.t} />;
-  return <WordSearchBoard key={lv.level} {...props} level={lv.level} onLevel={lv.reopen} />;
+  return <WordSearchBoard key={lv.level} {...props} level={lv.level} kids={lv.kids} onLevel={lv.reopen} />;
 }
 
-function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = false }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; onLevel: () => void; translate?: boolean }) {
+function WordSearchBoard({ pool, onExit, lang, t, level, kids, onLevel, translate = false }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; kids: boolean; onLevel: () => void; translate?: boolean }) {
   const c = translate ? transSearchCopy(lang) : wordSearchCopy(lang);
   const { nq } = useNiqqud();
+  // The starter words of the UI language (its bank) load first.
+  const ready = useStarterBank(lang);
   // easy: a small grid of short first words; medium: the kids grid; hard: the big grid, words backwards too
   const size = level === "easy" ? 6 : level === "medium" ? 8 : 10;
   const count = level === "easy" ? 4 : level === "medium" ? 6 : 8;
@@ -106,12 +115,14 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = fa
   // The pool as it was when the game opened: a notebook refresh mid-game must not redraw the grid.
   const [startPool] = useState(pool);
   const puzzle = useMemo(() => {
-    const items = translate ? translationItems(lang, level, level === "easy" ? 5 : size, count) : pickItems(startPool, lang, level === "easy" ? 4 : size, count, level === "easy");
-    const rtl = (items[0]?.lang ?? (lang === "he" ? "he" : "en")) === "he";
-    const ws = makeWordSearch(items.map((x) => x.word), size, { rtl, backwards: level === "hard" });
+    const items = !ready ? [] : translate ? translationItems(lang, level, level === "easy" ? 5 : size, count) : pickItems(startPool, lang, level === "easy" ? 4 : size, count, level === "easy", kids);
+    const wl = items[0]?.lang ?? gridLangFor(lang);
+    const rtl = RTL_GRID.has(wl);
+    // Fill letters: the built-in alphabet of Hebrew, English, Arabic, Persian; else the letters of the language's words.
+    const ws = makeWordSearch(items.map((x) => x.word), size, { rtl, backwards: level === "hard", lang: wl, alphabet: wl === "ar" || wl === "fa" ? undefined : languageLetters(wl) });
     const byWord = new Map(items.map((x) => [x.word, x]));
-    return { ...ws, rtl, items: ws.placed.map((p) => byWord.get(p.word)!).filter(Boolean) };
-  }, [startPool, lang, size, count, level, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+    return { ...ws, rtl, wl, items: ws.placed.map((p) => byWord.get(p.word)!).filter(Boolean) };
+  }, [ready, startPool, lang, size, count, level, kids, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const [found, setFound] = useState<Map<string, { ci: number; cells: Cell[] }>>(new Map()); // word → colour index, and the cells it was traced on
   const [path, setPath] = useState<Cell[]>([]);
   const [flash, setFlash] = useState<Item | null>(null);
@@ -121,7 +132,7 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = fa
   // The line under the finger, also kept outside React state: pointerup can
   // arrive before the last move has rendered.
   const pathRef = useRef<Cell[]>([]);
-  const wordLang = puzzle.rtl ? "he" : "en";
+  const wordLang = puzzle.wl;
   const printOpen = usePrintOpen(lang);
 
   // Geometry from the first and last cells (the grid has padding and gaps).
@@ -174,6 +185,16 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = fa
   useEffect(() => { if (!hintCell) return; const tm = setTimeout(() => setHintCell(null), 1800); return () => clearTimeout(tm); }, [hintCell]);
 
   const total = puzzle.placed.length;
+  if (!ready || total === 0) return (
+    <div className="wb-play-stage ws">
+      <style>{WS_CSS + LEVEL_CSS}</style>
+      <PlayHeader by={inventedBy("wordsearch", lang)} title={c.title} onExit={onExit} t={t} />
+      <div className="wb-play-question ws-q">
+        {ready && <LevelChip level={level} onChange={onLevel} lang={lang} />}
+        <div className="pz-wait" dir={dirForLang(lang)}>{ready ? t.notEnoughWords : <WaitText text={levelCopy(lang).building} live />}</div>
+      </div>
+    </div>
+  );
   if (total > 0 && found.size === total) {
     return (
       <GameResult
@@ -214,7 +235,7 @@ function WordSearchBoard({ pool, onExit, lang, t, level, onLevel, translate = fa
           {flash && (
             <>
               <b lang={wordLang} dir={dirForLang(wordLang)}>{nq(flash.word)}</b>
-              <TTSButton text={flash.word} audioLang={wordLang === "he" ? "he-IL" : "en-US"} ariaLabel={flash.word} className="wb-word-act-icon wb-play-speak" rate={0.85} />
+              <TTSButton text={flash.word} audioLang={wordLang === "he" ? "he-IL" : wordLang === "en" ? "en-US" : wordLang} ariaLabel={flash.word} className="wb-word-act-icon wb-play-speak" rate={0.85} />
               {flash.meaning && <span><QText text={nq(flash.meaning)} /></span>}
             </>
           )}

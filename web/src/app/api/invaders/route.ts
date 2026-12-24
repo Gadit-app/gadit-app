@@ -2,7 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { dayKeyOf } from "@/lib/journey/scheduler";
-import { INV_SETS, INV_VARIANTS } from "@/lib/invaders/content";
+import { INV_VARIANTS } from "@/lib/invaders/content";
+import { invSet } from "@/lib/invaders/sets";
 import { INV_SCENE, invPicKey, invSceneKey } from "@/lib/invaders/keys";
 import { applyRound, cleanSense, CLUES, type Clue, type SenseEvent, type WordState } from "@/lib/invaders/progress";
 import { baseOf } from "@/lib/invaders/rules";
@@ -15,8 +16,9 @@ import { cachedPickImages } from "@/lib/classroom-image";
 /**
  * The Invading Words (Gadi 2026-11-24). Testers and the admin only for now.
  *
- * GET  /api/invaders?lang=he
- *   The words, each meaning with its gloss and the URLs of its pictures
+ * GET  /api/invaders?lang=<UI language>
+ *   The words of that language (lib/invaders/sets.ts: Hebrew hand-made, every
+ *   other UI language its own file), each meaning with its gloss and the URLs of its pictures
  *   (only drawn pictures are listed), the impostor rules, and this profile's
  *   progress per meaning.
  * POST /api/invaders  { lang, w, ids, events:[{id, r:"caught"|"missed", c:"p1"|"p2"|"g"}], mistakes, tz }
@@ -132,7 +134,7 @@ export async function GET(req: NextRequest) {
   if ("error" in me) return NextResponse.json({ error: me.error }, { status: me.status });
   if (req.nextUrl.searchParams.get("door") === "niqqud") return NextResponse.json(await niqqudGet(me.uid, me.canJump));
   const lang = req.nextUrl.searchParams.get("lang") || "he";
-  const set = INV_SETS[lang];
+  const set = invSet(lang);
   if (!set) return NextResponse.json({ error: "no_words", words: [] }, { status: 200 });
 
   const db = getAdminDb();
@@ -180,7 +182,7 @@ export async function POST(req: NextRequest) {
   const b = (await req.json().catch(() => null)) as { door?: unknown; lang?: unknown; w?: unknown; ids?: unknown; events?: unknown; mistakes?: unknown; tz?: unknown } | null;
   if (b?.door === "niqqud") return niqqudPost(me.uid, me.canJump, b as Record<string, unknown>);
   const lang = typeof b?.lang === "string" ? b.lang : "";
-  const set = INV_SETS[lang];
+  const set = invSet(lang);
   const word = set?.words.find((x) => x.w === b?.w);
   if (!set || !word) return NextResponse.json({ error: "unknown_word" }, { status: 400 });
   const known = new Set(word.s.map((s) => s.id));
@@ -200,10 +202,21 @@ export async function POST(req: NextRequest) {
   if (!ids.length) return NextResponse.json({ error: "no_meanings" }, { status: 400 });
 
   const db = getAdminDb();
+  // How many clues each meaning can fall as: its gloss and each drawn picture. A meaning with no
+  // picture (every language but Hebrew until its pictures are drawn) is known after two days.
+  const clues: Record<string, number> = {};
+  const picKeys = word.s.filter((s) => s.b && ids.includes(s.id)).flatMap((s) => Array.from({ length: INV_VARIANTS }, (_, i) => ({ id: s.id, key: invPicKey(lang, baseOf(word), s.id, i + 1) })));
+  for (const id of ids) clues[id] = 1;
+  if (picKeys.length) {
+    try {
+      const snaps = await db.getAll(...picKeys.map((k) => db.collection("imageCache").doc(k.key)));
+      snaps.forEach((snap, i) => { if (typeof snap.get("url") === "string") clues[picKeys[i].id] += 1; });
+    } catch { for (const k of picKeys) clues[k.id] = 2; }
+  }
   const ref = progressOf(me.uid).doc(docId(lang, word.w));
   const out = await db.runTransaction(async (tx) => {
     const prev = readWord((await tx.get(ref)).data());
-    const r = applyRound(prev, ids, events, mistakes, today);
+    const r = applyRound(prev, ids, events, mistakes, today, clues);
     tx.set(ref, { lang, w: word.w, s: r.state.s, cleared: r.state.cleared, mistakes: r.state.mistakes, updated: new Date().toISOString() });
     if (r.wordies > 0) tx.set(db.collection("users").doc(me.uid).collection("journey").doc("state"), { bonus: FieldValue.increment(r.wordies) }, { merge: true });
     return r;

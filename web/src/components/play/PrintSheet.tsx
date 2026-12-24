@@ -16,11 +16,12 @@ import { createPortal } from "react-dom";
 import { QRCodeSVG } from "qrcode.react";
 import { useAuth } from "@/lib/auth-context";
 import { PREVIEW_LOCAL, WAVE1_OPEN } from "@/lib/preview-games";
+import { hasPuzzleText, pzText } from "./puzzles-i18n";
 
-/** Printing shows to testers until Gadi approves its wording, then on the Hebrew and English interfaces (its copy). */
+/** Printing shows to testers until Gadi approves its wording, then on every interface that has its copy (he and en, the rest from puzzles-i18n, 2026-12-24). */
 export function usePrintOpen(lang: string): boolean {
   const { tester } = useAuth();
-  return tester || PREVIEW_LOCAL || (WAVE1_OPEN && (lang === "he" || lang === "en"));
+  return tester || PREVIEW_LOCAL || (WAVE1_OPEN && (!!COPY[lang] || hasPuzzleText(lang, "print")));
 }
 
 type Copy = { print: string; name: string; date: string; scan: string; answers: string };
@@ -28,7 +29,11 @@ const COPY: Record<string, Copy> = {
   he: { print: "הדפסה", name: "שם", date: "תאריך", scan: "סורקים ומשחקים במסך", answers: "תשובות" },
   en: { print: "Print", name: "Name", date: "Date", scan: "Scan to play on a screen", answers: "Answers" },
 };
-export const printCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+export const printCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  if (!hasPuzzleText(lang, "print")) return COPY.en;
+  return { print: pzText(lang, "print"), name: pzText(lang, "name"), date: pzText(lang, "date"), scan: pzText(lang, "scan"), answers: pzText(lang, "answers") };
+};
 
 /** The print button, as quiet as the puzzles' hint button. */
 export function PrintButton({ lang }: { lang: string }) {

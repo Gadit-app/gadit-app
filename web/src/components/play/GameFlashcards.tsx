@@ -177,6 +177,8 @@ Object.assign(PICK_COPY, PICK_MORE);
 const PHOTO_INLINE: Record<string, Record<"photoBtn" | "photoReading" | "photoFail", string>> = {
   en: { photoBtn: "Photo from the workbook", photoReading: "Reading the page…", photoFail: "We couldn't read the photo. Try a sharper one, or type the words." },
   he: { photoBtn: "צילום מהחוברת", photoReading: "קוראים את הדף…", photoFail: "לא הצלחנו לקרוא את התמונה. נסו צילום חד יותר, או הקלידו את המילים." },
+  // The other 38 come from SPELL_T_EXTRA; Hungarian's lines are not there (2026-12-24).
+  hu: { photoBtn: "Fotó a munkafüzetből", photoReading: "Olvassuk az oldalt…", photoFail: "Nem sikerült beolvasni a fotót. Próbálj élesebbet, vagy írd be a szavakat." },
 };
 const photoT = (k: "photoBtn" | "photoReading" | "photoFail", lang: string) =>
   PHOTO_INLINE[lang]?.[k] ?? SPELL_T_EXTRA[lang]?.[k] ?? PHOTO_INLINE.en[k];

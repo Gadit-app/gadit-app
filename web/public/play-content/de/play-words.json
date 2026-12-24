@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "Hund",
+   "meaning": "Das ist ein Tier, das oft bei Menschen lebt.",
+   "examples": [
+    "Der Hund rennt über die Wiese.",
+    "Ich sehe den Hund im Garten.",
+    "Unser Hund schläft auf der Decke."
+   ]
+  },
+  {
+   "word": "Vogel",
+   "meaning": "Das ist ein Tier mit Federn und Flügeln.",
+   "examples": [
+    "Ein Vogel sitzt auf dem Zaun.",
+    "Der Vogel singt am Morgen.",
+    "Ich male einen Vogel im Heft."
+   ]
+  },
+  {
+   "word": "Fisch",
+   "meaning": "Das ist ein Tier, das im Wasser lebt.",
+   "examples": [
+    "Der Fisch schwimmt im Teich.",
+    "Wir sehen einen Fisch im Buch.",
+    "Ein Fisch hat Flossen und einen Schwanz."
+   ]
+  },
+  {
+   "word": "Haus",
+   "meaning": "Darin wohnen Menschen.",
+   "examples": [
+    "Das Haus hat eine rote Tür.",
+    "Vor dem Haus steht ein Baum.",
+    "Ich baue ein Haus aus Klötzen."
+   ]
+  },
+  {
+   "word": "Fenster",
+   "meaning": "Dadurch kommt Licht in ein Zimmer.",
+   "examples": [
+    "Das Fenster ist heute offen.",
+    "Am Fenster steht eine Pflanze.",
+    "Ich schaue durch das Fenster nach draußen."
+   ]
+  },
+  {
+   "word": "Tisch",
+   "meaning": "Darauf kann man essen, malen oder bauen.",
+   "examples": [
+    "Der Tisch steht in der Küche.",
+    "Auf dem Tisch liegt ein Buch.",
+    "Wir sitzen am Tisch und essen."
+   ]
+  },
+  {
+   "word": "Brot",
+   "meaning": "Das isst man oft zum Frühstück oder Abendessen.",
+   "examples": [
+    "Zum Frühstück esse ich Brot mit Butter.",
+    "Das Brot liegt auf dem Teller.",
+    "Wir kaufen frisches Brot im Laden."
+   ]
+  },
+  {
+   "word": "Apfel",
+   "meaning": "Das ist eine runde Frucht, die oft süß oder sauer ist.",
+   "examples": [
+    "Der Apfel ist grün und rund.",
+    "Ich nehme einen Apfel aus der Tasche.",
+    "Auf dem Tisch liegt ein Apfel."
+   ]
+  },
+  {
+   "word": "Milch",
+   "meaning": "Das ist ein weißes Getränk von Kühen.",
+   "examples": [
+    "Die Milch ist im Glas.",
+    "Zum Müsli trinke ich Milch am Morgen.",
+    "Warme Milch schmeckt vielen Kindern."
+   ]
+  },
+  {
+   "word": "Mutter",
+   "meaning": "Eine Frau, die ein Kind hat.",
+   "examples": [
+    "Meine Mutter liest mir vor.",
+    "Die Mutter kommt gleich nach Hause.",
+    "Ich male meine Mutter mit langen Haaren."
+   ]
+  },
+  {
+   "word": "Bruder",
+   "meaning": "Ein Junge oder Mann aus derselben Familie.",
+   "examples": [
+    "Mein Bruder baut einen Turm.",
+    "Der Bruder von Mia ist acht.",
+    "Ich spiele mit meinem Bruder im Hof."
+   ]
+  },
+  {
+   "word": "Hand",
+   "meaning": "Damit kann man greifen und winken.",
+   "examples": [
+    "Meine Hand ist ganz sauber.",
+    "Ich hebe die Hand im Unterricht.",
+    "In der Hand halte ich einen Stein."
+   ]
+  },
+  {
+   "word": "Auge",
+   "meaning": "Damit kann man sehen.",
+   "examples": [
+    "Mein Auge sieht den Mond.",
+    "Im Spiegel blinzelt ein Auge.",
+    "Ein Auge kann schnell tränen."
+   ]
+  },
+  {
+   "word": "Baum",
+   "meaning": "Eine große Pflanze mit Stamm und Ästen.",
+   "examples": [
+    "Der Baum steht hinter dem Haus.",
+    "Ein Vogel sitzt im Baum.",
+    "Im Herbst verliert der Baum Blätter."
+   ]
+  },
+  {
+   "word": "Blume",
+   "meaning": "Eine Pflanze mit bunten Blättern und oft gutem Duft.",
+   "examples": [
+    "Die Blume steht auf dem Fensterbrett.",
+    "Ich pflücke keine Blume im Park.",
+    "Im Garten wächst eine gelbe Blume."
+   ]
+  },
+  {
+   "word": "Regen",
+   "meaning": "Dabei fallen viele Tropfen aus den Wolken.",
+   "examples": [
+    "Der Regen klopft an das Fenster.",
+    "Bei Regen tragen wir Stiefel.",
+    "Nach dem Regen riecht die Luft frisch."
+   ]
+  },
+  {
+   "word": "Schnee",
+   "meaning": "Das sind weiße Flocken im Winter.",
+   "examples": [
+    "Der Schnee liegt auf dem Dach.",
+    "Im Schnee machen wir Spuren.",
+    "Leiser Schnee fällt vom Himmel."
+   ]
+  },
+  {
+   "word": "Schule",
+   "meaning": "Dort lernen Kinder in Klassen.",
+   "examples": [
+    "Die Schule beginnt um acht Uhr.",
+    "Vor der Schule warten viele Kinder.",
+    "In der Schule lernen wir zusammen."
+   ]
+  },
+  {
+   "word": "Heft",
+   "meaning": "Darin kann man schreiben und malen.",
+   "examples": [
+    "Mein Heft liegt im Ranzen.",
+    "Ich schreibe meinen Namen ins Heft.",
+    "Im Heft male ich einen Stern."
+   ]
+  },
+  {
+   "word": "Stift",
+   "meaning": "Damit kann man schreiben oder zeichnen.",
+   "examples": [
+    "Der Stift ist blau.",
+    "Ich finde meinen Stift unter dem Tisch.",
+    "Mit dem Stift schreibe ich ein Wort."
+   ]
+  },
+  {
+   "word": "Ball",
+   "meaning": "Ein rundes Spielzeug zum Werfen und Rollen.",
+   "examples": [
+    "Der Ball rollt zur Tür.",
+    "Ich werfe den Ball zu dir.",
+    "Unter dem Bett liegt ein Ball."
+   ]
+  },
+  {
+   "word": "Puppe",
+   "meaning": "Ein Spielzeug, das wie ein Mensch aussieht.",
+   "examples": [
+    "Die Puppe sitzt auf dem Sofa.",
+    "Meine Puppe hat ein gelbes Kleid.",
+    "Ich lege die Puppe ins Bett."
+   ]
+  },
+  {
+   "word": "Teddy",
+   "meaning": "Ein weiches Spielzeug, das oft wie ein Bär aussieht.",
+   "examples": [
+    "Der Teddy ist sehr weich.",
+    "Nachts liegt mein Teddy neben mir.",
+    "Ich nehme den Teddy mit ins Auto."
+   ]
+  },
+  {
+   "word": "Buch",
+   "meaning": "Darin stehen Geschichten oder Wissen.",
+   "examples": [
+    "Das Buch liegt auf dem Sofa.",
+    "Im Buch ist ein lustiges Bild.",
+    "Wir lesen das Buch zusammen."
+   ]
+  },
+  {
+   "word": "Sonne",
+   "meaning": "Sie macht den Tag hell und warm.",
+   "examples": [
+    "Die Sonne scheint durch das Fenster.",
+    "Am Himmel steht die Sonne hoch.",
+    "Die Sonne wärmt mein Gesicht."
+   ]
+  },
+  {
+   "word": "Wolke",
+   "meaning": "Sie ist oben am Himmel und sieht oft weich aus.",
+   "examples": [
+    "Eine Wolke zieht langsam vorbei.",
+    "Die Wolke ist grau und groß.",
+    "Hinter der Wolke kommt die Sonne hervor."
+   ]
+  },
+  {
+   "word": "Wasser",
+   "meaning": "Das braucht man zum Trinken und Waschen.",
+   "examples": [
+    "Das Wasser ist kalt.",
+    "Im Glas ist Wasser für dich.",
+    "Wir trinken Wasser nach dem Spielen."
+   ]
+  },
+  {
+   "word": "Bett",
+   "meaning": "Darin oder darauf schläft man nachts.",
+   "examples": [
+    "Mein Bett steht am Fenster.",
+    "Abends liege ich im Bett.",
+    "Auf dem Bett sitzt mein Teddy."
+   ]
+  },
+  {
+   "word": "Jacke",
+   "meaning": "Die zieht man an, wenn es kühl ist.",
+   "examples": [
+    "Die Jacke hängt an der Garderobe.",
+    "Ich ziehe meine Jacke vor dem Rausgehen an.",
+    "Unter der Jacke trage ich ein T-Shirt."
+   ]
+  },
+  {
+   "word": "Schuh",
+   "meaning": "Den trägt man am Fuß.",
+   "examples": [
+    "Ein Schuh steht vor der Tür.",
+    "Ich binde meinen Schuh allein.",
+    "Im Flur liegt nur ein Schuh."
+   ]
+  },
+  {
+   "word": "malen",
+   "meaning": "Mit Farben Bilder machen.",
+   "examples": [
+    "Wir wollen malen und singen.",
+    "Ich kann malen mit Kreide.",
+    "Heute dürfen wir malen im Hof."
+   ]
+  },
+  {
+   "word": "lesen",
+   "meaning": "Wörter und Sätze mit den Augen verstehen.",
+   "examples": [
+    "Ich will lesen und kuscheln.",
+    "Wir können lesen im Zelt.",
+    "Ich lerne lesen mit Oma."
+   ]
+  },
+  {
+   "word": "laufen",
+   "meaning": "Sich schnell mit den Beinen bewegen.",
+   "examples": [
+    "Wir wollen laufen bis zum Tor.",
+    "Im Park sehe ich Kinder laufen.",
+    "Kann dein Hund schon laufen draußen?"
+   ]
+  },
+  {
+   "word": "lachen",
+   "meaning": "Fröhliche Töne machen, wenn etwas lustig ist.",
+   "examples": [
+    "Wir müssen lachen über den Witz.",
+    "Ich höre die Kinder lachen im Hof.",
+    "Bei dem Spiel dürfen alle lachen zusammen."
+   ]
+  },
+  {
+   "word": "schlafen",
+   "meaning": "Mit geschlossenen Augen ruhen.",
+   "examples": [
+    "Ich möchte schlafen im Zelt.",
+    "Der Hund will schlafen unter dem Tisch.",
+    "Nach dem Bad kann das Baby schlafen bald."
+   ]
+  },
+  {
+   "word": "rot",
+   "meaning": "So ist die Farbe von Erdbeeren und vielen Feuerwehrautos.",
+   "examples": [
+    "Der Ball ist rot wie eine Kirsche.",
+    "Mein Pullover ist rot und weich.",
+    "Das Auto ist rot und klein."
+   ]
+  },
+  {
+   "word": "blau",
+   "meaning": "So ist oft der Himmel bei gutem Wetter.",
+   "examples": [
+    "Der Himmel ist blau über dem Feld.",
+    "Mein Rucksack ist blau und groß.",
+    "Das Meer auf dem Bild ist blau."
+   ]
+  },
+  {
+   "word": "grün",
+   "meaning": "So ist die Farbe von vielen Blättern und Gras.",
+   "examples": [
+    "Das Gras ist grün nach dem Regen.",
+    "Mein T-Shirt ist grün und neu.",
+    "Die Ampel ist grün für uns."
+   ]
+  },
+  {
+   "word": "froh",
+   "meaning": "So fühlt man sich, wenn man sich sehr freut.",
+   "examples": [
+    "Ich bin froh über das Geschenk.",
+    "Heute ist Lea froh und ruhig.",
+    "Viele Kinder sind froh heute."
+   ]
+  },
+  {
+   "word": "müde",
+   "meaning": "So fühlt man sich, wenn man schlafen möchte.",
+   "examples": [
+    "Am Abend bin ich müde und leise.",
+    "Der Hund ist müde nach dem Lauf.",
+    "Nach der Reise sind wir müde heute."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "abwägen",
+   "meaning": "Optionen genau vergleichen, bevor man entscheidet",
+   "examples": [
+    "Vor dem Start sollten wir abwägen gemeinsam.",
+    "Bei der Wahl musst du abwägen ruhig.",
+    "Er will erst abwägen und dann handeln."
+   ]
+  },
+  {
+   "word": "erfassen",
+   "meaning": "vollständig verstehen oder geordnet aufnehmen",
+   "examples": [
+    "Gute Leser können den Sinn erfassen schnell.",
+    "Nicht alle Zahlen lassen sich erfassen sofort.",
+    "Mit Übung kann man Zusammenhänge erfassen besser."
+   ]
+  },
+  {
+   "word": "fördern",
+   "meaning": "gezielt unterstützen und voranbringen",
+   "examples": [
+    "Solche Aufgaben fördern klares Denken.",
+    "Regelmäßige Pausen fördern gute Laune.",
+    "Freundliche Hinweise fördern das Lernen."
+   ]
+  },
+  {
+   "word": "gestalten",
+   "meaning": "bewusst formen oder planvoll entwickeln",
+   "examples": [
+    "Wir dürfen den Raum gestalten frei.",
+    "Farben gestalten den Eindruck stark.",
+    "Jede Gruppe kann Ergebnisse gestalten kreativ."
+   ]
+  },
+  {
+   "word": "meistern",
+   "meaning": "eine schwierige Aufgabe erfolgreich schaffen",
+   "examples": [
+    "Mit Ruhe kann man vieles meistern besser.",
+    "Sie will die Prüfung meistern ohne Hektik.",
+    "Auch Anfänger können das meistern Schritt für Schritt."
+   ]
+  },
+  {
+   "word": "vermeiden",
+   "meaning": "dafür sorgen, dass etwas nicht geschieht",
+   "examples": [
+    "Mit Checklisten kann man Fehler vermeiden leicht.",
+    "Wir wollen Stress vermeiden durch Planung.",
+    "Ein kurzer Blick kann Missverständnisse vermeiden oft."
+   ]
+  },
+  {
+   "word": "würdigen",
+   "meaning": "angemessen anerkennen und wertschätzen",
+   "examples": [
+    "Am Ende sollten wir Einsatz würdigen angemessen.",
+    "Man kann kleine Fortschritte würdigen bewusst.",
+    "Auch stille Hilfe sollte man würdigen fair."
+   ]
+  },
+  {
+   "word": "deuten",
+   "meaning": "einen Sinn erkennen und erklären",
+   "examples": [
+    "Viele Leser deuten das Ende anders.",
+    "Kinder deuten Zeichen oft kreativ.",
+    "Geübte Augen deuten Mimik recht sicher."
+   ]
+  },
+  {
+   "word": "sichern",
+   "meaning": "schützen oder verlässlich festhalten",
+   "examples": [
+    "Klare Regeln sichern faire Abläufe.",
+    "Notizen sichern wichtige Details.",
+    "Routinen sichern ruhige Tage."
+   ]
+  },
+  {
+   "word": "streben",
+   "meaning": "ein Ziel nachdrücklich verfolgen",
+   "examples": [
+    "Viele streben nach mehr Wissen.",
+    "Wir streben nach einer guten Lösung.",
+    "Manche streben früh nach Verantwortung."
+   ]
+  },
+  {
+   "word": "erörtern",
+   "meaning": "ein Thema gründlich besprechen",
+   "examples": [
+    "Im Kurs werden wir Beispiele erörtern gemeinsam.",
+    "Später lässt sich der Plan erörtern ruhig.",
+    "Vor der Entscheidung sollte man Alternativen erörtern offen."
+   ]
+  },
+  {
+   "word": "prägen",
+   "meaning": "dauerhaft beeinflussen und formen",
+   "examples": [
+    "Erfahrungen prägen den Blick auf Neues.",
+    "Gute Lehrer prägen ganze Jahrgänge positiv.",
+    "Auch kleine Rituale prägen den Alltag."
+   ]
+  },
+  {
+   "word": "belegen",
+   "meaning": "durch Fakten oder Beispiele nachweisen",
+   "examples": [
+    "Die Zahlen belegen den klaren Trend.",
+    "Mehrere Beispiele belegen seine Aussage.",
+    "Diese Daten belegen den Nutzen deutlich."
+   ]
+  },
+  {
+   "word": "ermöglichen",
+   "meaning": "dafür sorgen, dass etwas machbar wird",
+   "examples": [
+    "Kurze Wege ermöglichen schnelle Hilfe.",
+    "Digitale Karten ermöglichen gute Orientierung.",
+    "Klare Regeln ermöglichen entspanntes Arbeiten."
+   ]
+  },
+  {
+   "word": "bewältigen",
+   "meaning": "mit Anforderungen erfolgreich fertigwerden",
+   "examples": [
+    "Mit Plan lassen sich Aufgaben bewältigen leichter.",
+    "Gemeinsam kann man viel bewältigen im Alltag.",
+    "Er wird den Wechsel bewältigen ruhig."
+   ]
+  },
+  {
+   "word": "Anlass",
+   "meaning": "Grund für ein bestimmtes Handeln oder Gefühl",
+   "examples": [
+    "Ein kleiner Anlass genügt oft.",
+    "Ohne Anlass fragt niemand so genau.",
+    "Dieser Brief war der Anlass für das Gespräch."
+   ]
+  },
+  {
+   "word": "Aufwand",
+   "meaning": "Einsatz von Zeit, Kraft oder Mitteln",
+   "examples": [
+    "Der Aufwand bleibt diesmal überschaubar.",
+    "Ohne großen Aufwand klappt der Wechsel.",
+    "So viel Aufwand lohnt sich selten."
+   ]
+  },
+  {
+   "word": "Bedarf",
+   "meaning": "Menge von etwas, die benötigt wird",
+   "examples": [
+    "Unser Bedarf wächst im Winter.",
+    "Der Bedarf ist heute höher.",
+    "Je nach Gruppe variiert der Bedarf stark."
+   ]
+  },
+  {
+   "word": "Fortschritt",
+   "meaning": "spürbare positive Entwicklung",
+   "examples": [
+    "Kleiner Fortschritt motiviert viele.",
+    "Der Fortschritt ist deutlich sichtbar.",
+    "Mit Übung kommt der Fortschritt fast von selbst."
+   ]
+  },
+  {
+   "word": "Geduld",
+   "meaning": "ruhiges Ausharren trotz Verzögerung",
+   "examples": [
+    "Etwas Geduld hilft beim Lernen.",
+    "Ohne Geduld gelingt das selten.",
+    "Mehr Geduld bringt oft bessere Ergebnisse."
+   ]
+  },
+  {
+   "word": "Haltung",
+   "meaning": "innere Einstellung oder äußere Körperposition",
+   "examples": [
+    "Eine offene Haltung erleichtert Gespräche.",
+    "Seine Haltung bleibt freundlich und klar.",
+    "Mit dieser Haltung lernt man besser."
+   ]
+  },
+  {
+   "word": "Maßstab",
+   "meaning": "Grundlage zum Vergleichen und Beurteilen",
+   "examples": [
+    "Qualität bleibt unser Maßstab heute.",
+    "Der Maßstab wirkt für alle fair.",
+    "Im Test ist Genauigkeit der Maßstab."
+   ]
+  },
+  {
+   "word": "Anteil",
+   "meaning": "Beteiligung oder mitwirkender Beitrag",
+   "examples": [
+    "Sie hat großen Anteil am Ergebnis.",
+    "Sein Anteil bleibt dennoch wichtig.",
+    "Auch Zufall hat manchmal Anteil daran."
+   ]
+  },
+  {
+   "word": "Vielfalt",
+   "meaning": "große Verschiedenheit innerhalb einer Gruppe",
+   "examples": [
+    "Die Vielfalt macht das Regal spannend.",
+    "Große Vielfalt gefällt vielen Lesern.",
+    "Im Kurs schätzen wir Vielfalt sehr."
+   ]
+  },
+  {
+   "word": "Vertrauen",
+   "meaning": "feste Zuversicht in jemandes Verlässlichkeit",
+   "examples": [
+    "Vertrauen wächst durch klare Worte.",
+    "Ohne Vertrauen klappt Zusammenarbeit kaum.",
+    "Kleine Schritte stärken das Vertrauen spürbar."
+   ]
+  },
+  {
+   "word": "Einsicht",
+   "meaning": "klares Verstehen einer Lage",
+   "examples": [
+    "Späte Einsicht kann viel ändern.",
+    "Mit etwas Abstand kommt oft Einsicht.",
+    "Seine Einsicht half der Gruppe."
+   ]
+  },
+  {
+   "word": "Leistung",
+   "meaning": "besonders gutes Ergebnis einer Tätigkeit",
+   "examples": [
+    "Seine Leistung überrascht die Gruppe.",
+    "Die Leistung ist heute stark.",
+    "Mit Ruhe steigt oft die Leistung."
+   ]
+  },
+  {
+   "word": "Nutzen",
+   "meaning": "praktischer Wert oder Vorteil",
+   "examples": [
+    "Der Nutzen zeigt sich schnell.",
+    "Praktischer Nutzen überzeugt viele Leser.",
+    "Wir sehen den Nutzen sofort."
+   ]
+  },
+  {
+   "word": "Sorgfalt",
+   "meaning": "genaue und umsichtige Arbeitsweise",
+   "examples": [
+    "Mit Sorgfalt gelingt vieles besser.",
+    "Sorgfalt spart später Zeit.",
+    "Für solche Aufgaben braucht man Sorgfalt."
+   ]
+  },
+  {
+   "word": "Umfang",
+   "meaning": "gesamte Größe oder Ausdehnung",
+   "examples": [
+    "Der Umfang wirkt zuerst groß.",
+    "Dieser Umfang passt gut zum Kurs.",
+    "Trotz geringem Umfang ist der Text klar."
+   ]
+  },
+  {
+   "word": "präzise",
+   "meaning": "sehr genau und eindeutig",
+   "examples": [
+    "Die Angabe ist präzise genug.",
+    "Er antwortet präzise und ruhig.",
+    "So klingt der Hinweis präzise und klar."
+   ]
+  },
+  {
+   "word": "zuverlässig",
+   "meaning": "konstant ordentlich und vertrauenswürdig",
+   "examples": [
+    "Sie bleibt zuverlässig im Alltag.",
+    "Das System arbeitet zuverlässig seit Jahren.",
+    "Wer pünktlich plant, wirkt zuverlässig und ruhig."
+   ]
+  },
+  {
+   "word": "behutsam",
+   "meaning": "vorsichtig und rücksichtsvoll",
+   "examples": [
+    "Die Lehrerin erklärt behutsam und klar.",
+    "Er geht behutsam mit Kritik um.",
+    "Bitte öffne die Schachtel behutsam und langsam."
+   ]
+  },
+  {
+   "word": "solide",
+   "meaning": "stabil, verlässlich und ordentlich",
+   "examples": [
+    "Sein Wissen ist solide und breit.",
+    "Das Ergebnis wirkt solide und sauber.",
+    "Wir suchen eine solide Lösung für morgen."
+   ]
+  },
+  {
+   "word": "sachlich",
+   "meaning": "nüchtern, ruhig und ohne Übertreibung",
+   "examples": [
+    "Wir sprechen sachlich über Fehler.",
+    "Sein Ton bleibt sachlich und freundlich.",
+    "Auch bei Kritik sollte man sachlich bleiben."
+   ]
+  },
+  {
+   "word": "eigenständig",
+   "meaning": "selbstständig und aus eigener Initiative",
+   "examples": [
+    "Sie arbeitet eigenständig und ruhig.",
+    "Das Kind löst Aufgaben eigenständig und sicher.",
+    "Im Projekt denken viele schon eigenständig weiter."
+   ]
+  },
+  {
+   "word": "gründlich",
+   "meaning": "sehr genau und vollständig",
+   "examples": [
+    "Bitte lies gründlich und langsam.",
+    "Sie prüft gründlich vor dem Start.",
+    "Wer gründlich plant, spart oft Zeit."
+   ]
+  },
+  {
+   "word": "flexibel",
+   "meaning": "leicht an neue Umstände anpassbar",
+   "examples": [
+    "Der Plan bleibt flexibel bei Änderungen.",
+    "Gute Teams reagieren flexibel auf Neues.",
+    "Wer flexibel bleibt, findet oft Wege."
+   ]
+  },
+  {
+   "word": "wirksam",
+   "meaning": "mit deutlich spürbarem Ergebnis",
+   "examples": [
+    "Die Methode ist wirksam und einfach.",
+    "Kurze Pausen sind wirksam im Lernen.",
+    "Diese Regel bleibt wirksam auch morgen."
+   ]
+  },
+  {
+   "word": "belastbar",
+   "meaning": "auch bei Druck stabil und leistungsfähig",
+   "examples": [
+    "Das Team wirkt belastbar im Alltag.",
+    "Sie ist belastbar und aufmerksam.",
+    "Der Plan scheint belastbar und klar."
+   ]
+  }
+ ]
+}

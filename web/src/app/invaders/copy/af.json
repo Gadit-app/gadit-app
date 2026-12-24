@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Sluipwoorde",
+  "sub": "Woorde in vermomming val uit die lug. Vang net die regte betekenisse van die woord.",
+  "start": "Begin",
+  "loading": "Woorde laai",
+  "notOpen": "Hierdie speletjie word nog gebou en is net vir toetsers oop.",
+  "noWords": "Daar is nog geen woorde vir hierdie speletjie nie.",
+  "yourWord": "Woord {i} van {n}",
+  "goal": {
+   "one": "Vang al {n} betekenis en pasop vir die sluipwoorde",
+   "other": "Vang al {n} betekenisse en pasop vir die sluipwoorde"
+  },
+  "go": "Gaan",
+  "tip": "Vang die betekenisse van {w}",
+  "impostor": "Sluipwoord! Dit is die woord {w}",
+  "allFound": "Jy het elke betekenis gevang!",
+  "someFound": {
+   "one": "Jy het {k} van {n} betekenis gevang",
+   "other": "Jy het {k} van {n} betekenisse gevang"
+  },
+  "missed": "Ons kom weer hierna terug",
+  "knownNow": "Nou ken jy dit",
+  "next": "Volgende woord",
+  "more": "Nog woorde",
+  "back": "Terug na speletjies",
+  "hear": "Hoor die woord",
+  "roundDone": "Ronde klaar!",
+  "newToday": {
+   "one": "Vandag het jy {n} nuwe betekenis gekry",
+   "other": "Vandag het jy {n} nuwe betekenisse gekry"
+  },
+  "newTodayNone": "Vandag het jy betekenisse geoefen wat jy al geken het",
+  "speed": "Spoed",
+  "speedName": {
+   "slow": "Stadig",
+   "mid": "Middel",
+   "fast": "Vinnig"
+  }
+ }
+}

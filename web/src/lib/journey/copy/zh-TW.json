@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "我的卡片",
+  "count": {
+   "one": "你的收藏裡有 {n} / {of} 個單字",
+   "other": "你的收藏裡有 {n} / {of} 個單字"
+  },
+  "signIn": "登入後就能看卡片",
+  "loading": "正在打開你的卡片",
+  "failed": "卡片沒有載入成功",
+  "retry": "再試一次",
+  "todayTitle": "今天的卡片",
+  "todayCount": {
+   "one": "有 {n} 張卡片在等你",
+   "other": "有 {n} 張卡片在等你"
+  },
+  "start": "開始",
+  "doneToday": "今天完成了，下一批卡片明天等你",
+  "fewWords": "有三個單字後，卡片就會打開",
+  "noWords": "你在 Gadit 查過的每個單字，都會在這裡變成卡片",
+  "whichMeaning": "這個詞是什麼意思？",
+  "whichWord": "哪個詞符合這個解釋？",
+  "whichOdd": "哪個詞不屬於這一組？",
+  "whichSense": "這句話講得通嗎？",
+  "senseYes": "講得通",
+  "senseNo": "講不通",
+  "whichBuild": "拼出符合這個解釋的詞",
+  "hear": "聽一聽",
+  "lesson": "這個才對",
+  "next": "下一張卡片",
+  "finish": "回到我的卡片",
+  "of": "{n} / {of}",
+  "star": "第 {n} 顆星，共 {of} 顆",
+  "known": "這個詞進入你的收藏了",
+  "kept": "你記住了",
+  "again": "這張卡片明天會再回來，沒有少掉任何東西",
+  "practice": "練習",
+  "frameUp": "新邊框：{f}",
+  "frames": {
+   "plain": "普通",
+   "silver": "銀色",
+   "gold": "金色",
+   "rainbow": "彩虹",
+   "diamond": "鑽石"
+  },
+  "sections": {
+   "index": "已進收藏",
+   "started": "正在前往收藏",
+   "fresh": "還沒打開的卡片"
+  },
+  "opensTomorrow": "明天打開",
+  "ready": "可以打開",
+  "found": "在 {d} 找到",
+  "back": "返回",
+  "worth": "值 {n} 個 Wordies",
+  "top": "最高邊框：鑽石",
+  "demo": "這是示範卡片，像幾個月後會看到的樣子",
+  "run": "跑去城堡",
+  "plain": "一樣的題目，不用 3D（適合較慢的裝置）",
+  "plainMain": "開始卡片",
+  "fortSmall": "也可以用 3D 跑去城堡",
+  "backGames": "回到遊戲",
+  "waitIn": {
+   "one": "城堡裡有 {n} 張卡片在等你",
+   "other": "城堡裡有 {n} 張卡片在等你"
+  },
+  "shop": "商店",
+  "map": "我的地圖",
+  "fortN": "第 {n} 座城堡",
+  "close": "關閉"
+ },
+ "run": {
+  "title": "通往城堡的路",
+  "demo": "這是示範遊戲。其他跑者是示範角色，不是真實小朋友",
+  "holds": {
+   "one": "{name} 把 {n} 個單字關在城堡裡",
+   "other": "{name} 把 {n} 個單字關在城堡裡"
+  },
+  "goFree": "跑去城堡，把它們救出來",
+  "how": "左右移動跑者，跳過方塊，收集火花",
+  "go": "開跑",
+  "sparks": "火花",
+  "place": "第 {p} 名，共 {of} 名",
+  "left": "左",
+  "right": "右",
+  "jump": "跳",
+  "exit": "離開",
+  "hintTouch": "左右滑動來移動，往上滑來跳",
+  "hintMouse": "左右移動滑鼠，點一下就會跳",
+  "arrived": "你到了 {name} 的城堡",
+  "second": "再試一次，救出還在籠子裡的單字",
+  "newToday": "今天在城堡等你的新單字",
+  "freed": "這個詞自由了",
+  "held": "{name} 還把這個詞留著。它明天會再等你，沒有少掉任何東西",
+  "nextWord": "下一個單字",
+  "openGate": "打開城堡",
+  "opened": "城堡打開了",
+  "freedCount": {
+   "one": "你救出了 {n} / {of} 個單字",
+   "other": "你救出了 {n} / {of} 個單字"
+  },
+  "nextFort": "去下一座城堡",
+  "backIndex": "回到我的卡片",
+  "stillHolds": {
+   "one": "{name} 還留著 {n} 個單字",
+   "other": "{name} 還留著 {n} 個單字"
+  },
+  "waitTomorrow": "它們明天會在這座城堡等你，沒有少掉任何東西",
+  "alsoNow": "現在也正在跑向自己城堡的有：{names}",
+  "earlierToday": "今天稍早跑過這裡的有：{names}",
+  "worldToday": {
+   "one": "今天小朋友們一起救出了 {n} 個單字",
+   "other": "今天小朋友們一起救出了 {n} 個單字"
+  },
+  "tomorrow": "下一座城堡有新的怪獸在等你",
+  "pickRoad": "你要走哪條路去找它？",
+  "picked": "你選的是：{name}",
+  "roads": [
+   "森林小路",
+   "沙漠小路",
+   "冰雪小路"
+  ],
+  "ownWord": "這個詞是你自己查的",
+  "listWord": "這個詞來自你的清單",
+  "coinsN": "{n} 個 Wordies",
+  "map": "🗺️ 我的地圖",
+  "noneToday": "今天的單字都自由了。下一座城堡明天打開",
+  "fewWords": "有三個單字後，第一座城堡就會打開",
+  "signIn": "登入後就能跑去城堡",
+  "loading": "正在準備道路",
+  "failed": "道路沒有載入成功",
+  "monsters": [
+   "大嘴怪",
+   "呼呼怪",
+   "蹦蹦怪"
+  ],
+  "sample": "示範跑者"
+ },
+ "map": {
+  "trees": {
+   "one": "你的收藏裡有 {n} 個單字，所以你的世界種下了 {n} 棵樹",
+   "other": "你的收藏裡有 {n} 個單字，所以你的世界種下了 {n} 棵樹"
+  },
+  "none": "你會的每個單字，都會在你的世界種下一棵樹",
+  "here": "你在這裡",
+  "opened": "已打開",
+  "locked": "鎖住",
+  "friend": "{name} 現在是你的朋友了",
+  "waits": "{name} 在等你",
+  "later": "再往前一點",
+  "treesHere": {
+   "one": "這裡種下了 {n} 棵樹",
+   "other": "這裡種下了 {n} 棵樹"
+  },
+  "signIn": "登入後就能看地圖",
+  "loading": "正在攤開地圖",
+  "failed": "地圖沒有載入成功"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "上衣",
+   "hat": "帽子",
+   "back": "背上",
+   "pet": "夥伴"
+  },
+  "free": "免費",
+  "mine": "是你的",
+  "wearing": "現在穿著",
+  "buy": "用 {n} 個 Wordies 購買",
+  "short": {
+   "one": "還差 {n} 個 Wordies",
+   "other": "還差 {n} 個 Wordies"
+  },
+  "how": "你每認識一個單字，就能得到 Wordies。買到的東西會永遠是你的",
+  "signIn": "登入後就能進商店",
+  "loading": "正在打開商店",
+  "failed": "商店沒有載入成功",
+  "bought": "買好了！它會永遠是你的",
+  "price": "{n} 個 Wordies",
+  "earn": {
+   "one": "收藏裡有 {n} 個單字時，你就能拿到它",
+   "other": "收藏裡有 {n} 個單字時，你就能拿到它"
+  },
+  "earnMore": {
+   "one": "你的收藏再多 {n} 個單字，它就是你的。這個不能用買的",
+   "other": "你的收藏再多 {n} 個單字，它就是你的。這個不能用買的"
+  }
+ },
+ "items": {
+  "shirt-teal": "藍綠色",
+  "shirt-red": "紅色",
+  "shirt-blue": "藍色",
+  "shirt-green": "綠色",
+  "shirt-purple": "紫色",
+  "shirt-pink": "粉紅色",
+  "shirt-orange": "橘色",
+  "shirt-black": "黑色",
+  "shirt-white": "白色",
+  "shirt-gold": "金色",
+  "shirt-silver": "銀色",
+  "shirt-ice": "鑽石色",
+  "hat-cap": "鴨舌帽",
+  "hat-party": "派對帽",
+  "hat-ears": "兔耳朵",
+  "hat-wizard": "魔法帽",
+  "hat-helmet": "騎士頭盔",
+  "hat-flower": "花冠",
+  "hat-chef": "廚師帽",
+  "hat-pirate": "海盜帽",
+  "hat-top": "高禮帽",
+  "hat-crown": "皇冠",
+  "hat-astro": "太空頭盔",
+  "hat-star": "星星帽",
+  "hat-diamond": "鑽石皇冠",
+  "back-pack": "背包",
+  "back-cape": "披風",
+  "back-shield": "盾牌",
+  "back-wings": "翅膀",
+  "back-balloon": "氣球",
+  "back-guitar": "吉他",
+  "back-sword": "木劍",
+  "back-jet": "噴射背包",
+  "back-butterfly": "蝴蝶翅膀",
+  "back-phoenix": "火焰翅膀",
+  "back-starcape": "星星披風",
+  "pet-none": "不帶夥伴",
+  "pet-chick": "小雞",
+  "pet-dog": "小狗",
+  "pet-cat": "小貓",
+  "pet-robot": "機器人",
+  "pet-bunny": "小兔子",
+  "pet-fox": "小狐狸",
+  "pet-dragon": "小龍",
+  "pet-unicorn": "獨角獸",
+  "pet-golddragon": "黃金龍",
+  "pet-owl": "聰明貓頭鷹"
+ }
+}

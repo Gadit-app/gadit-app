@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "kat",
+   "meaning": "'n Klein dier met snorhare en 'n sagte pels.",
+   "examples": [
+    "Die kat slaap op die mat.",
+    "My kat drink water.",
+    "Ek sien 'n kat by die hek."
+   ]
+  },
+  {
+   "word": "hond",
+   "meaning": "'n Dier met vier pote wat baie mense as troeteldier hou.",
+   "examples": [
+    "Die hond hardloop in die tuin.",
+    "Ons hond wag by die deur.",
+    "Ek klop die hond sag."
+   ]
+  },
+  {
+   "word": "voël",
+   "meaning": "'n Dier met vere en vlerke wat dikwels kan vlieg.",
+   "examples": [
+    "Die voël sing in die boom.",
+    "Ek sien 'n voël by die dam.",
+    "Die voël pik aan brood."
+   ]
+  },
+  {
+   "word": "vis",
+   "meaning": "'n Dier wat in water leef en swem.",
+   "examples": [
+    "Die vis swem in die dam.",
+    "Ek sien 'n vis in die water.",
+    "Die vis maak klein borrels."
+   ]
+  },
+  {
+   "word": "boom",
+   "meaning": "'n Groot plant met 'n stam en takke.",
+   "examples": [
+    "Die boom gee skadu in die tuin.",
+    "Ons sit onder die boom.",
+    "Die voël rus in die boom."
+   ]
+  },
+  {
+   "word": "blom",
+   "meaning": "Die kleurige deel van 'n plant.",
+   "examples": [
+    "Die blom ruik baie lekker.",
+    "Ek pluk 'n blom vir my ma.",
+    "Die by land op die blom."
+   ]
+  },
+  {
+   "word": "gras",
+   "meaning": "Groen plantjies wat op die grond groei.",
+   "examples": [
+    "Die gras voel sag onder my voete.",
+    "Ons speel op die gras.",
+    "Die hond rol in die gras."
+   ]
+  },
+  {
+   "word": "son",
+   "meaning": "Die helder warm lig hoog in die lug oor die dag.",
+   "examples": [
+    "Die son skyn warm vandag.",
+    "Ons teken die son geel.",
+    "Die son sak agter die boom."
+   ]
+  },
+  {
+   "word": "maan",
+   "meaning": "Die ronde lig wat ons snags in die lug sien.",
+   "examples": [
+    "Die maan lyk rond vanaand.",
+    "Ek sien die maan deur die venster.",
+    "Die maan staan hoog bo die huis."
+   ]
+  },
+  {
+   "word": "wolk",
+   "meaning": "'n Sagte wit of grys ding wat hoog in die lug dryf.",
+   "examples": [
+    "Die wolk dryf stadig verby.",
+    "Een wolk lyk soos 'n skaap.",
+    "Die son gaan agter 'n wolk."
+   ]
+  },
+  {
+   "word": "reën",
+   "meaning": "Water wat uit die wolke val.",
+   "examples": [
+    "Die reën tik op die dak.",
+    "Na die reën speel ons buite.",
+    "Ek kyk na die reën by die venster."
+   ]
+  },
+  {
+   "word": "wind",
+   "meaning": "Lug wat beweeg en aan jou vel voel.",
+   "examples": [
+    "Die wind waai deur die bome.",
+    "My hoed vlieg in die wind.",
+    "Die wind voel koel vandag."
+   ]
+  },
+  {
+   "word": "huis",
+   "meaning": "Die plek waar mense woon en slaap.",
+   "examples": [
+    "Ons huis het 'n groen dak.",
+    "Ek hardloop na die huis.",
+    "Die kat slaap in die huis."
+   ]
+  },
+  {
+   "word": "tafel",
+   "meaning": "'n Meubel met 'n plat blad waarop dinge kan staan.",
+   "examples": [
+    "Die bord staan op die tafel.",
+    "Ons sit saam by die tafel.",
+    "Ek vee die tafel skoon."
+   ]
+  },
+  {
+   "word": "stoel",
+   "meaning": "'n Meubel waarop een mens kan sit.",
+   "examples": [
+    "My tas hang aan die stoel.",
+    "Pappa sit op die stoel.",
+    "Ek skuif die stoel nader."
+   ]
+  },
+  {
+   "word": "bed",
+   "meaning": "Die plek waarop jy lê en slaap.",
+   "examples": [
+    "My kombers lê op die bed.",
+    "Ek spring op die bed.",
+    "Die pop slaap in die bed."
+   ]
+  },
+  {
+   "word": "deur",
+   "meaning": "'n Ding wat oop en toe gaan by 'n ingang.",
+   "examples": [
+    "Die deur is vandag oop.",
+    "Ek staan by die deur.",
+    "Pappa verf die deur wit."
+   ]
+  },
+  {
+   "word": "venster",
+   "meaning": "Die glasopening in 'n muur waardeur jy kan kyk.",
+   "examples": [
+    "Ek kyk deur die venster.",
+    "Die voël sit by die venster.",
+    "Reën drup teen die venster."
+   ]
+  },
+  {
+   "word": "brood",
+   "meaning": "Kos wat van meel gemaak word en in skywe geëet word.",
+   "examples": [
+    "Ek eet brood met botter.",
+    "Mamma sny brood vir ons.",
+    "Die voël pik aan brood."
+   ]
+  },
+  {
+   "word": "melk",
+   "meaning": "'n Wit drank wat baie kinders drink.",
+   "examples": [
+    "Ek drink melk in die oggend.",
+    "Die beker het melk binne.",
+    "Ons koop melk by die winkel."
+   ]
+  },
+  {
+   "word": "appel",
+   "meaning": "'n Ronde vrug wat soet of suur kan wees.",
+   "examples": [
+    "Die appel rol van die tafel.",
+    "Ek eet 'n appel by pouse.",
+    "Die appel is rooi en blink."
+   ]
+  },
+  {
+   "word": "piesang",
+   "meaning": "'n Lang geel vrug met 'n sagte binnekant.",
+   "examples": [
+    "Die piesang lê in my kosblik.",
+    "Ek skil 'n piesang stadig.",
+    "Die aap hou van piesang."
+   ]
+  },
+  {
+   "word": "water",
+   "meaning": "'n Duidelike vloeistof wat ons drink en waarmee ons was.",
+   "examples": [
+    "Ek drink water na speeltyd.",
+    "Die water voel koud aan.",
+    "Ons gooi water op die plant."
+   ]
+  },
+  {
+   "word": "mamma",
+   "meaning": "Die vrou in 'n gesin wat vir kinders sorg.",
+   "examples": [
+    "My mamma lees vanaand.",
+    "Ek roep mamma uit die kombuis.",
+    "Ons ry saam met mamma."
+   ]
+  },
+  {
+   "word": "pappa",
+   "meaning": "Die man in 'n gesin wat vir kinders sorg.",
+   "examples": [
+    "My pappa maak ontbyt.",
+    "Ek stap saam met pappa.",
+    "Ons wag vir pappa buite."
+   ]
+  },
+  {
+   "word": "baba",
+   "meaning": "'n Baie klein kind wat nog nie groot is nie.",
+   "examples": [
+    "Die baba slaap rustig.",
+    "Ek hoor die baba giggel.",
+    "Mamma dra die baba saggies."
+   ]
+  },
+  {
+   "word": "hand",
+   "meaning": "Die deel aan jou arm met vingers.",
+   "examples": [
+    "Ek was my hand voor ete.",
+    "Die verf sit op my hand.",
+    "Hou my hand by die pad."
+   ]
+  },
+  {
+   "word": "voet",
+   "meaning": "Die deel aan jou been waarmee jy loop.",
+   "examples": [
+    "My voet trap in die sand.",
+    "Ek lig een voet op.",
+    "Die sok pas oor my voet."
+   ]
+  },
+  {
+   "word": "oog",
+   "meaning": "Die deel van jou gesig waarmee jy sien.",
+   "examples": [
+    "Daar is sand in my oog.",
+    "Ek knip een oog vinnig.",
+    "My oog kyk deur die gaatjie."
+   ]
+  },
+  {
+   "word": "neus",
+   "meaning": "Die deel van jou gesig waarmee jy ruik en asemhaal.",
+   "examples": [
+    "My neus ruik die sop.",
+    "Ek raak aan my neus.",
+    "Die vlieg sit op sy neus."
+   ]
+  },
+  {
+   "word": "skool",
+   "meaning": "Die plek waar kinders leer en werk.",
+   "examples": [
+    "Ons stap vroeg skool toe.",
+    "My skool het 'n groot hek.",
+    "Na skool eet ek brood."
+   ]
+  },
+  {
+   "word": "boek",
+   "meaning": "Bladsye met woorde en prente om te lees.",
+   "examples": [
+    "Ek lees 'n boek voor slaaptyd.",
+    "Die boek lê op my bed.",
+    "Die juffrou wys 'n boek vir ons."
+   ]
+  },
+  {
+   "word": "potlood",
+   "meaning": "Iets waarmee jy skryf en teken.",
+   "examples": [
+    "My potlood is skerp vandag.",
+    "Ek hou die potlood reg vas.",
+    "Die potlood lê langs die boek."
+   ]
+  },
+  {
+   "word": "tas",
+   "meaning": "'n Sak waarin jy jou goed dra.",
+   "examples": [
+    "My tas hang aan die haak.",
+    "Ek pak my tas vir skool.",
+    "Die tas is vol boeke."
+   ]
+  },
+  {
+   "word": "bal",
+   "meaning": "'n Ronde speelding waarmee jy kan gooi of skop.",
+   "examples": [
+    "Ek skop die bal ver.",
+    "Die hond jaag die bal.",
+    "Ons speel met 'n bal buite."
+   ]
+  },
+  {
+   "word": "pop",
+   "meaning": "'n Speelding wat soos 'n mens lyk.",
+   "examples": [
+    "Die pop het 'n blou rok.",
+    "Ek kam die pop se hare.",
+    "Die pop sit op die bed."
+   ]
+  },
+  {
+   "word": "rooi",
+   "meaning": "Die kleur van 'n ryp tamatie of 'n brandweerwa.",
+   "examples": [
+    "My hemp is rooi vandag.",
+    "Ek kies die rooi kryt.",
+    "Die appel lyk rooi in die son."
+   ]
+  },
+  {
+   "word": "blou",
+   "meaning": "Die kleur van 'n helder lug of diep see.",
+   "examples": [
+    "Die lug is blou vandag.",
+    "Ek wil die blou beker hê.",
+    "Die bal is blou en rond."
+   ]
+  },
+  {
+   "word": "spring",
+   "meaning": "Om met jou liggaam vinnig op en af te beweeg.",
+   "examples": [
+    "Ons spring oor die plas.",
+    "Die kinders spring op die gras.",
+    "Ek kan hoog spring vandag."
+   ]
+  },
+  {
+   "word": "lag",
+   "meaning": "Om 'n vrolike geluid te maak wanneer iets snaaks is.",
+   "examples": [
+    "Ons lag saam in die kar.",
+    "Die kinders lag by die grap.",
+    "Ek wil lag as pappa sing."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "veerkragtig",
+   "meaning": "sterk genoeg om ná teenslae weer goed te funksioneer",
+   "examples": [
+    "Ná foute bly sy veerkragtig en rustig.",
+    "Die groep lyk veerkragtig in moeilike tye.",
+    "Hy bly veerkragtig wanneer planne verander."
+   ]
+  },
+  {
+   "word": "noukeurig",
+   "meaning": "met groot sorg en aandag vir klein besonderhede",
+   "examples": [
+    "Sy werk is noukeurig en netjies.",
+    "Ons lees noukeurig voor ons antwoord.",
+    "Die verslag is noukeurig saamgestel."
+   ]
+  },
+  {
+   "word": "strewe",
+   "meaning": "doelgerig probeer om iets te bereik",
+   "examples": [
+    "Baie leerlinge strewe na beter begrip.",
+    "Ons kan strewe sonder om haastig te raak.",
+    "Hulle sal strewe na gehalte."
+   ]
+  },
+  {
+   "word": "bedagsaam",
+   "meaning": "versigtig en met aandag vir gevolge",
+   "examples": [
+    "Sy antwoord was bedagsaam en vriendelik.",
+    "Die leier bly bedagsaam en luister eers.",
+    "Julle keuse klink bedagsaam en wys."
+   ]
+  },
+  {
+   "word": "opreg",
+   "meaning": "eerlik en sonder voorgee",
+   "examples": [
+    "Haar glimlag voel opreg en warm.",
+    "Hy vra opreg na ander se idees.",
+    "Die verskoning klink opreg en eenvoudig."
+   ]
+  },
+  {
+   "word": "volhoubaar",
+   "meaning": "wat oor tyd kan voortgaan sonder groot uitputting",
+   "examples": [
+    "Die plan moet volhoubaar oor jare bly.",
+    "Ons soek volhoubaar oplossings vir watergebruik.",
+    "Hierdie roete is volhoubaar vir daaglikse gebruik."
+   ]
+  },
+  {
+   "word": "deurslaggewend",
+   "meaning": "van beslissende belang vir die uitkoms",
+   "examples": [
+    "Jou fokus kan deurslaggewend vir sukses wees.",
+    "Die laaste vraag was deurslaggewend in die toets.",
+    "Tydsberekening bly deurslaggewend by elke projek."
+   ]
+  },
+  {
+   "word": "uiteenlopend",
+   "meaning": "duidelik van mekaar verskillend",
+   "examples": [
+    "Die menings is uiteenlopend maar nuttig.",
+    "Ons lees uiteenlopend bronne oor dieselfde onderwerp.",
+    "Die klas het uiteenlopend belangstellings."
+   ]
+  },
+  {
+   "word": "betekenisvol",
+   "meaning": "met groot waarde of belang",
+   "examples": [
+    "Daardie gesprek was betekenisvol vir almal.",
+    "Ons wil betekenisvol werk in die gemeenskap doen.",
+    "Die raad voel betekenisvol en tydig."
+   ]
+  },
+  {
+   "word": "geleidelik",
+   "meaning": "stap vir stap oor tyd",
+   "examples": [
+    "Die verandering kom geleidelik oor maande.",
+    "Hulle raak geleidelik meer seker van die antwoord.",
+    "Die lig word geleidelik helderder."
+   ]
+  },
+  {
+   "word": "ingetoë",
+   "meaning": "kalm en sonder oordrywing",
+   "examples": [
+    "Sy styl is ingetoë maar sterk.",
+    "Die saal bly ingetoë en rustig.",
+    "Haar reaksie was ingetoë en beleefd."
+   ]
+  },
+  {
+   "word": "vasberade",
+   "meaning": "stevig besluit om vol te hou",
+   "examples": [
+    "Hy klink vasberade oor sy doel.",
+    "Ons span bly vasberade ondanks struikelblokke.",
+    "Sy stap vasberade na die verhoog."
+   ]
+  },
+  {
+   "word": "verantwoordelik",
+   "meaning": "bereid om vir dade rekenskap te gee",
+   "examples": [
+    "Elke lid moet verantwoordelik met toerusting werk.",
+    "Sy is verantwoordelik en betroubaar.",
+    "Daardie besluit was verantwoordelik en billik."
+   ]
+  },
+  {
+   "word": "billik",
+   "meaning": "regverdig en redelik teenoor almal",
+   "examples": [
+    "Die reël lyk billik vir almal.",
+    "Ons probeer billik oor foute oordeel.",
+    "Die bedrag voel billik en redelik."
+   ]
+  },
+  {
+   "word": "omvattend",
+   "meaning": "wat baie aspekte insluit",
+   "examples": [
+    "Die gids is omvattend en duidelik.",
+    "Ons wil 'n omvattend prentjie kry.",
+    "Haar antwoord was omvattend maar bondig."
+   ]
+  },
+  {
+   "word": "nuttig",
+   "meaning": "van praktiese waarde of gebruik",
+   "examples": [
+    "Hierdie wenk is nuttig vir eksamens.",
+    "Die kaart bly nuttig in 'n nuwe dorp.",
+    "Ons gesprek was nuttig en rustig."
+   ]
+  },
+  {
+   "word": "aansienlik",
+   "meaning": "redelik groot in mate of getal",
+   "examples": [
+    "Die wagtyd het aansienlik afgeneem.",
+    "Koste kan aansienlik verskil.",
+    "Die versameling het aansienlik gegroei."
+   ]
+  },
+  {
+   "word": "eenvoudig",
+   "meaning": "sonder onnodige moeite of kompleksiteit",
+   "examples": [
+    "Die uitleg is eenvoudig en helder.",
+    "Hou die antwoord eenvoudig en kort.",
+    "Hierdie stap lyk eenvoudig vir beginners."
+   ]
+  },
+  {
+   "word": "ingewikkeld",
+   "meaning": "moeilik om maklik te verstaan",
+   "examples": [
+    "Die vraag lyk ingewikkeld op die eerste lees.",
+    "Sy maak ingewikkeld idees verstaanbaar.",
+    "Die patroon raak ingewikkeld ná die middel."
+   ]
+  },
+  {
+   "word": "beginsel",
+   "meaning": "grondliggende reël of oortuiging",
+   "examples": [
+    "Eerlikheid bly 'n belangrike beginsel.",
+    "Die skool volg dieselfde beginsel in elke klas.",
+    "Ons stem oor die beginsel saam."
+   ]
+  },
+  {
+   "word": "insig",
+   "meaning": "diep begrip van 'n saak",
+   "examples": [
+    "Die artikel gee waardevolle insig.",
+    "Met tyd kry 'n mens insig in die tema.",
+    "Haar vraag toon skerp insig."
+   ]
+  },
+  {
+   "word": "vermoë",
+   "meaning": "kapasiteit om iets goed te doen",
+   "examples": [
+    "Oefening verbeter jou vermoë om te fokus.",
+    "Die toets meet jou vermoë om te redeneer.",
+    "Sy het die vermoë om kalm te bly."
+   ]
+  },
+  {
+   "word": "aanpassing",
+   "meaning": "verandering vir beter aansluiting by nuwe eise",
+   "examples": [
+    "Die nuwe rooster vra aanpassing van almal.",
+    "Met tyd kom aanpassing makliker.",
+    "Hierdie verandering verg aanpassing en geduld."
+   ]
+  },
+  {
+   "word": "benadering",
+   "meaning": "manier waarop iets hanteer word",
+   "examples": [
+    "Sy benadering is kalm en prakties.",
+    "'n Ander benadering kan beter werk.",
+    "Ons bespreek elke benadering in die klas."
+   ]
+  },
+  {
+   "word": "perspektief",
+   "meaning": "wyse waarop iemand na iets kyk",
+   "examples": [
+    "Reis gee nuwe perspektief op alledaagse dinge.",
+    "Jou perspektief help die groep dink.",
+    "Die skrywer bied vars perspektief."
+   ]
+  },
+  {
+   "word": "samehang",
+   "meaning": "logiese verband tussen dele",
+   "examples": [
+    "Die opstel het goeie samehang.",
+    "Ons soek samehang tussen die hoofidees.",
+    "Daar is min samehang in daardie paragraaf."
+   ]
+  },
+  {
+   "word": "teenstrydigheid",
+   "meaning": "botsing tussen stellings of feite",
+   "examples": [
+    "Ek sien 'n teenstrydigheid in die syfers.",
+    "Die verslag bevat geen teenstrydigheid nie.",
+    "Hulle vra oor die teenstrydigheid tussen die twee antwoorde."
+   ]
+  },
+  {
+   "word": "stabiliteit",
+   "meaning": "bestendige toestand sonder groot skommelinge",
+   "examples": [
+    "Die brug toon goeie stabiliteit in wind.",
+    "Ons waardeer stabiliteit in daaglikse roetines.",
+    "Met oefening kry jou stem meer stabiliteit."
+   ]
+  },
+  {
+   "word": "gehalte",
+   "meaning": "vlak van goedheid of standaard",
+   "examples": [
+    "Die winkel is trots op gehalte.",
+    "Goeie gehalte hou langer.",
+    "Ons let altyd op gehalte en netheid."
+   ]
+  },
+  {
+   "word": "ewewig",
+   "meaning": "gebalanseerde toestand tussen kragte of faktore",
+   "examples": [
+    "Die skildery het goeie ewewig en kleur.",
+    "Rustyd help met ewewig in 'n vol week.",
+    "Die sisteem bly in ewewig."
+   ]
+  },
+  {
+   "word": "gevolgtrekking",
+   "meaning": "slotgedagte wat uit feite gevorm word",
+   "examples": [
+    "Haar gevolgtrekking pas by die feite.",
+    "Moenie 'n gevolgtrekking te gou maak.",
+    "Die klas bespreek elke gevolgtrekking rustig."
+   ]
+  },
+  {
+   "word": "bewys",
+   "meaning": "iets wat 'n stelling steun",
+   "examples": [
+    "Ons soek bewys vir die bewering.",
+    "Daardie kaart dien as bewys van toegang.",
+    "Die navorser lewer sterk bewys."
+   ]
+  },
+  {
+   "word": "vooroordeel",
+   "meaning": "vaste mening sonder genoeg kennis",
+   "examples": [
+    "Goeie gesprek breek vooroordeel af.",
+    "Hy probeer sonder vooroordeel luister.",
+    "Die verhaal wys hoe vooroordeel oordeel kan skeef trek."
+   ]
+  },
+  {
+   "word": "waaksaam",
+   "meaning": "oplettend vir moontlike probleme",
+   "examples": [
+    "Bly waaksaam wanneer reëls verander.",
+    "Die redakteur is waaksaam vir foute.",
+    "Ons moet waaksaam en oplettend lees."
+   ]
+  },
+  {
+   "word": "onderskei",
+   "meaning": "as anders of besonders herken",
+   "examples": [
+    "Ons kan onderskei tussen feit en mening.",
+    "Sy leer vinnig om klanke te onderskei.",
+    "Die kleur help jou onderskei watter lyn eerste kom."
+   ]
+  },
+  {
+   "word": "bevorder",
+   "meaning": "help om vooruitgang moontlik te maak",
+   "examples": [
+    "Goeie lig kan fokus bevorder.",
+    "Hierdie program wil lees bevorder.",
+    "Oefening en rus bevorder konsentrasie."
+   ]
+  },
+  {
+   "word": "oorweeg",
+   "meaning": "dink sorgvuldig oor 'n keuse",
+   "examples": [
+    "Ons sal jou voorstel oorweeg.",
+    "Sy moet rustig oorweeg watter boek sy kies.",
+    "Kan julle oorweeg om vroeër te begin?"
+   ]
+  },
+  {
+   "word": "bevestig",
+   "meaning": "verklaar dat iets waar of seker is",
+   "examples": [
+    "Die data kan die vermoede bevestig.",
+    "Hy sal môre bevestig of hy kom.",
+    "Die onderwyser kan bevestig dat die werk klaar is."
+   ]
+  },
+  {
+   "word": "verduidelik",
+   "meaning": "maak 'n saak helder en verstaanbaar",
+   "examples": [
+    "Kan jy die reël verduidelik?",
+    "Sy probeer die grafiek verduidelik.",
+    "Die gids sal alles rustig verduidelik."
+   ]
+  },
+  {
+   "word": "handhaaf",
+   "meaning": "hou iets op dieselfde vlak of in stand",
+   "examples": [
+    "Ons moet orde handhaaf in die ry.",
+    "Sy kan gehalte handhaaf onder druk.",
+    "Die span wil dieselfde standaard handhaaf."
+   ]
+  }
+ ]
+}

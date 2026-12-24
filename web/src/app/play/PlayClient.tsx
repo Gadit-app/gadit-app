@@ -120,7 +120,8 @@ import { duelCopy } from "@/components/play/duel/duel-i18n";
 import { DUEL_GAMES, duelQuestionsFor } from "@/lib/duel-games";
 import type { DuelQuestion } from "@/lib/duel";
 import { TF_COPY } from "@/components/play/GameTrueFalse";
-import { ensurePlayContent } from "@/lib/play-content/remote";
+import { ensurePlayContent, ensurePlayWords } from "@/lib/play-content/remote";
+import { gridGameHidden } from "@/lib/puzzles/word-search";
 import { LessonPath, type Lesson } from "@/components/play/learn/LessonPath";
 
 // Single source of truth: shared LANGUAGES registry (never drifts behind new langs).
@@ -3579,12 +3580,51 @@ function LangSwitch() {
   );
 }
 
-/** Words by topic, per subjects language: the choice, the two labels, the two empty choices, the two age groups. */
-const TOPIC_SRC: Record<"he" | "en" | "de" | "ar", [string, string, string, string, string, string, string]> = {
-  he: ["מילים לפי נושא", "מקצוע", "נושא", "בוחרים מקצוע", "בוחרים נושא", "צעירים", "בוגרים"],
+/** Words by topic, per subjects language: the choice, the two labels, the two empty choices, the two age groups.
+ *  Every UI language (2026-12-24, scripts/games-copy-langs.mjs), ready for when /subjects opens in more of them
+ *  (subjectsLangFor decides; today he, en, de and ar). */
+const TOPIC_SRC: Record<string, [string, string, string, string, string, string, string]> = {
   en: ["Words by topic", "Subject", "Topic", "Pick a subject", "Pick a topic", "Younger", "Older"],
-  de: ["Wörter nach Thema", "Fach", "Thema", "Fach wählen", "Thema wählen", "Jüngere", "Ältere"],
+  he: ["מילים לפי נושא", "מקצוע", "נושא", "בוחרים מקצוע", "בוחרים נושא", "צעירים", "בוגרים"],
   ar: ["كلمات حسب الموضوع", "المادة", "الموضوع", "نختار مادة", "نختار موضوعًا", "الصغار", "الكبار"],
+  ru: ["Слова по темам", "Предмет", "Тема", "Выберите предмет", "Выберите тему", "Младшие классы", "Старшие классы"],
+  es: ["Palabras por tema", "Materia", "Tema", "Elige una materia", "Elige un tema", "Primeros grados", "Grados mayores"],
+  pt: ["Palavras por tema", "Matéria", "Tema", "Escolha uma matéria", "Escolha um tema", "Mais novos", "Mais velhos"],
+  fr: ["Mots par thème", "Matière", "Thème", "Choisis une matière", "Choisis un thème", "Plus jeunes", "Plus grands"],
+  de: ["Wörter nach Thema", "Fach", "Thema", "Fach wählen", "Thema wählen", "Jüngere", "Ältere"],
+  cs: ["Slova podle tématu", "Předmět", "Téma", "Vyber předmět", "Vyber téma", "Mladší", "Starší"],
+  sk: ["Slová podľa témy", "Predmet", "Téma", "Vyber predmet", "Vyber tému", "Mladšie ročníky", "Staršie ročníky"],
+  it: ["Parole per argomento", "Materia", "Argomento", "Scegli una materia", "Scegli un argomento", "Più piccoli", "Più grandi"],
+  ja: ["テーマごとの単語", "教科", "テーマ", "教科をえらぶ", "テーマをえらぶ", "低学年向け", "高学年向け"],
+  hi: ["विषय के हिसाब से शब्द", "विषय", "अध्याय", "कोई विषय चुनें", "कोई अध्याय चुनें", "छोटी कक्षाएँ", "बड़ी कक्षाएँ"],
+  am: ["ቃላት በርዕስ", "ትምህርት", "ርዕስ", "ትምህርት ምረጥ", "ርዕስ ምረጥ", "ታናሾች", "ትልልቆች"],
+  uk: ["Слова за темами", "Предмет", "Тема", "Виберіть предмет", "Виберіть тему", "Молодші класи", "Старші класи"],
+  tr: ["Konuya göre kelimeler", "Ders", "Konu", "Bir ders seç", "Bir konu seç", "Küçük sınıflar", "Büyük sınıflar"],
+  pl: ["Słowa według tematu", "Przedmiot", "Temat", "Wybierz przedmiot", "Wybierz temat", "Młodsze klasy", "Starsze klasy"],
+  fa: ["کلمه‌ها بر پایه موضوع", "درس", "موضوع", "یک درس را انتخاب کنید", "یک موضوع را انتخاب کنید", "کوچک‌ترها", "بزرگ‌ترها"],
+  id: ["Kata per topik", "Mata pelajaran", "Topik", "Pilih mata pelajaran", "Pilih topik", "Kelas kecil", "Kelas besar"],
+  nl: ["Woorden per onderwerp", "Vak", "Onderwerp", "Kies een vak", "Kies een onderwerp", "Onderbouw", "Bovenbouw"],
+  el: ["Λέξεις ανά θέμα", "Μάθημα", "Θέμα", "Διάλεξε μάθημα", "Διάλεξε θέμα", "Μικρότερες τάξεις", "Μεγαλύτερες τάξεις"],
+  zu: ["Amagama ngesihloko", "Isifundo", "Isihloko", "Khetha isifundo", "Khetha isihloko", "Amabanga aphansi", "Amabanga aphezulu"],
+  vi: ["Từ theo chủ đề", "Môn học", "Chủ đề", "Chọn môn học", "Chọn chủ đề", "Khối nhỏ", "Khối lớn"],
+  fil: ["Mga salita ayon sa paksa", "Asignatura", "Paksa", "Pumili ng asignatura", "Pumili ng paksa", "Mas mababang baitang", "Mas mataas na baitang"],
+  af: ["Woorde volgens onderwerp", "Vak", "Onderwerp", "Kies 'n vak", "Kies 'n onderwerp", "Jonger", "Ouer"],
+  sw: ["Maneno kwa mada", "Somo", "Mada", "Chagua somo", "Chagua mada", "Madarasa ya chini", "Madarasa ya juu"],
+  "zh-CN": ["按主题选单词", "学科", "主题", "选择学科", "选择主题", "低年级", "高年级"],
+  "zh-TW": ["主題單字", "科目", "主題", "選擇科目", "選擇主題", "低年級", "高年級"],
+  ko: ["주제별 단어", "과목", "주제", "과목을 골라요", "주제를 골라요", "저학년", "고학년"],
+  th: ["คำตามหัวข้อ", "วิชา", "หัวข้อ", "เลือกวิชา", "เลือกหัวข้อ", "เด็กเล็ก", "เด็กโต"],
+  bn: ["বিষয় অনুযায়ী শব্দ", "পাঠ্যবিষয়", "বিষয়", "একটা পাঠ্যবিষয় বেছে নাও", "একটা বিষয় বেছে নাও", "ছোটদের", "বড়দের"],
+  da: ["Ord efter emne", "Fag", "Emne", "Vælg et fag", "Vælg et emne", "Yngre klasser", "Ældre klasser"],
+  hu: ["Szavak témák szerint", "Tantárgy", "Téma", "Válassz tantárgyat", "Válassz témát", "Kisebbeknek", "Nagyobbaknak"],
+  xh: ["Amagama ngomxholo", "Isifundo", "Umxholo", "Khetha isifundo", "Khetha umxholo", "Abancinci", "Abakhulu"],
+  nso: ["Mantšu ka sehlogo", "Thuto", "Sehlogo", "Kgetha thuto", "Kgetha sehlogo", "Banyenyane", "Bagolo"],
+  tn: ["Mafoko ka setlhogo", "Thuto", "Setlhogo", "Tlhopha thuto", "Tlhopha setlhogo", "Ba bannye", "Ba bagolo"],
+  st: ["Mantswe ka sehlooho", "Thuto", "Sehlooho", "Kgetha thuto", "Kgetha sehlooho", "Tsa ba banyenyane", "Tsa ba baholo"],
+  ts: ["Marito hi tinhlokomhaka", "Dyondzo", "Nhlokomhaka", "Hlawula dyondzo", "Hlawula nhlokomhaka", "Lavatsongo", "Lavakulu"],
+  ss: ["Emagama ngetihloko", "Sifundvo", "Sihloko", "Khetsa sifundvo", "Khetsa sihloko", "Emabanga laphansi", "Emabanga lasetulu"],
+  ve: ["Maipfi nga ṱhoho", "Thero", "Ṱhoho", "Nangani thero", "Nangani ṱhoho", "Vhaṱuku", "Vhahulwane"],
+  nr: ["Amezwi ngesihloko", "Isifundo", "Isihloko", "Khetha isifundo", "Khetha isihloko", "Abancani", "Abakhulu"],
 };
 
 
@@ -4015,7 +4055,17 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   }, [pool, src, activeList, lang, levelWords]);
   const listMode = !!activeList && sourceNotebook.length >= MIN_WORDS_FOR_GAME.quiz;
 
+  // The starter words of the 39 languages beyond he/en load as a file; the
+  // pool waits for it, so a Russian child never sees the English words first
+  // (Gadi 2026-12-24).
+  const [wordsReady, setWordsReady] = useState(lang === "he" || lang === "en");
+  useEffect(() => {
+    let alive = true;
+    void ensurePlayWords(lang).then(() => { if (alive) setWordsReady(true); });
+    return () => { alive = false; };
+  }, [lang]);
   const effectivePool = useMemo(() => {
+    void wordsReady;
     const curated = getCuratedPlayPool(lang, kidsMode);
     const notebook = sourceNotebook;
     // A saved list plays on its own words only.
@@ -4026,7 +4076,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       if (!seen.has(c.word.trim().toLowerCase())) merged.push(c);
     }
     return merged;
-  }, [sourceNotebook, listMode, lang, kidsMode]);
+  }, [sourceNotebook, listMode, lang, kidsMode, wordsReady]);
 
   // "Words in": which language the notebook games use (Gadi 2026-10-09: a
   // Hebrew UI showed English rounds). The languages present in the pool
@@ -5094,7 +5144,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   useEffect(() => {
     if (stage.kind !== "playing") return;
     const g = games.find((x) => x.id === stage.game);
-    if (g && ((g.preview && !(tester || PREVIEW_LOCAL)) || (g.heOnly && lang !== "he"))) setStage({ kind: "menu" });
+    if (g && ((g.preview && !(tester || PREVIEW_LOCAL)) || (g.heOnly && lang !== "he") || gridGameHidden(g.id, lang))) setStage({ kind: "menu" });
   }, [stage, tester, lang]); // eslint-disable-line react-hooks/exhaustive-deps
 
 
@@ -5377,7 +5427,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!g.heOnly || lang === "he") && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
+            (g) => (!g.heOnly || lang === "he") && !gridGameHidden(g.id, lang) && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
           // On the class screen there is no "play with someone" (Gadi 2026-12-15): it is a parent
           // against a child at home, and it can match players online; the class plays together

@@ -33,6 +33,8 @@ import { getCatTitle, getSet } from "@/lib/dictation-sets";
 import { BuildTiles, Lesson, Say, PARTS_CSS } from "../parts";
 import { WaitText } from "@/components/WaitText";
 import { QText } from "@/components/play/QText";
+import { JourneyGate, journeyCopy } from "@/lib/journey/journey-i18n";
+import { useStarterWords } from "../demo-words";
 
 type Copy = {
   title: string; demo: string; holds: (name: string, n: number) => string; goFree: string; how: string; go: string;
@@ -84,11 +86,16 @@ const COPY: Record<string, Copy> = {
   },
 };
 
+/** The screen texts in `lang`: Hebrew and English inline, every other language from its file
+ *  (lib/journey/journey-i18n.ts; the question texts are those of the cards screen). */
+export const runCopy = (lang: string): Copy =>
+  COPY[lang] ?? journeyCopy(lang, "run", COPY.en, ["index"], { shopTile: "index.shop", mapTile: "index.map" }) ?? COPY.en;
+
 export const MONSTER_COLORS = ["#8b5cf6", "#f97316", "#14b8a6"];
 /** The names of the three monsters, in the language of the platform. */
-export const monsterNames = (lang: string): string[] => (COPY[lang] ?? COPY.en).monsters;
+export const monsterNames = (lang: string): string[] => runCopy(lang).monsters;
 /** The names of the three roads. */
-export const roadNames = (lang: string): string[] => (COPY[lang] ?? COPY.en).roads;
+export const roadNames = (lang: string): string[] => runCopy(lang).roads;
 
 /** A funny monster, never a scary one. Three shapes, one per fortress in turn. */
 export function Monster({ kind, sad, shadow }: { kind: number; sad: boolean; shadow?: boolean }) {
@@ -199,7 +206,13 @@ function TopicPick({ user, lang }: { user: { getIdToken: () => Promise<string> }
   );
 }
 
-export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {
+/** The page: the screen's language loads first (every UI language, Gadi 2026-12-24). */
+export function RunClient(props: { demo?: boolean; topic?: string }) {
+  const { lang } = useLang();
+  return <JourneyGate lang={lang}><RunScreen {...props} /></JourneyGate>;
+}
+
+function RunScreen({ demo: sample = false, topic = "" }: { demo?: boolean; topic?: string }) {
   // A topic run (Gadi 2026-11-29, words by topic) plays like the sample game:
   // its own words, and nothing of the journey is read or saved.
   const demo = sample || !!topic;
@@ -208,10 +221,11 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
   const forChild = familyRole === "kid" || kidsMode;
   const user = demo ? null : realUser;
   const { lang, dir } = useLang();
-  const c = COPY[lang] ?? COPY.en;
+  const c = runCopy(lang);
 
   const [realData, setData] = useState<Data | null>(null);
-  const demoSet = useMemo(() => demoData(lang), [lang]);
+  const own = useStarterWords(lang, sample);
+  const demoSet = useMemo(() => demoData(lang, own), [lang, own]);
   const [topicData, setTopicData] = useState<Data | null>(null);
   const [topicTitle, setTopicTitle] = useState("");
   // The topic's words join the child's own road once a fortress of the topic is freed (the council, 2026-11-29).
@@ -356,8 +370,8 @@ export function RunClient({ demo: sample = false, topic = "" }: { demo?: boolean
   }, [user, demo]);
   useEffect(() => { const id = window.setTimeout(() => { void seeOthers(); }, 0); return () => window.clearTimeout(id); }, [seeOthers]);
   const rivals = useMemo(
-    () => (sample ? [{ name: `${c.sample} 1`, shirt: 0xe11d48 }, { name: `${c.sample} 2`, shirt: 0x7c3aed }] : others.map((o) => ({ name: o.name, shirt: 0x7c3aed, look: o.look }))),
-    [sample, c.sample, others],
+    () => (sample ? [{ name: `${runCopy(lang).sample} 1`, shirt: 0xe11d48 }, { name: `${runCopy(lang).sample} 2`, shirt: 0x7c3aed }] : others.map((o) => ({ name: o.name, shirt: 0x7c3aed, look: o.look }))),
+    [sample, lang, others],
   );
 
   const begin = () => {

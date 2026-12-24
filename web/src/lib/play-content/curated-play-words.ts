@@ -642,20 +642,45 @@ const CURATED_KIDS_HE: PlayWord[] = [
 
 // ─── Public API ────────────────────────────────────────────────
 
+// ─── The other 39 UI languages (Gadi 2026-12-24) ───────────────
+// Native starter words per language ship as
+// /play-content/<lang>/play-words.json (scripts/play-words-build.mjs) and
+// are registered here by remote.ts ensurePlayWords(). A Russian child with
+// an empty notebook used to get the ENGLISH pool; now the pool is Russian.
+type RemoteEntry = { word: string; meaning: string; examples: string[] };
+const REMOTE = new Map<string, { kids: PlayWord[]; adult: PlayWord[] }>();
+/** Languages whose file was asked for and did not arrive: English stays the last resort. */
+const MISSING = new Set<string>();
+
+function toPlayWords(lang: string, rows: RemoteEntry[] | undefined): PlayWord[] {
+  return (rows ?? [])
+    .filter((r) => r && typeof r.word === "string" && typeof r.meaning === "string")
+    .map((r) => ({ word: r.word, language: lang, meaning: r.meaning, examples: Array.isArray(r.examples) ? r.examples : [], uiLang: lang }));
+}
+
+export function registerCuratedPlayWords(lang: string, f: { kids?: RemoteEntry[]; adult?: RemoteEntry[] } | null): void {
+  if (!f) { MISSING.add(lang); return; }
+  REMOTE.set(lang, { kids: toPlayWords(lang, f.kids), adult: toPlayWords(lang, f.adult) });
+}
+
 /** Get the curated fallback pool for a UI language. When kids is true
- *  we return the age-6-12 pool; otherwise the adult pool. Any UI
- *  language other than Hebrew or English falls back to English so
- *  every user sees a valid game rather than an empty state. */
+ *  we return the age-6-12 pool; otherwise the adult pool. Hebrew and
+ *  English are built in; the other languages use their own file once it
+ *  has loaded (empty while it loads, so no English flashes by), and
+ *  English only when that file is missing. */
 export function getCuratedPlayPool(
   uiLang: string,
   kids: boolean = false,
 ): PlayWord[] {
-  if (kids) {
-    if (uiLang === "he") return CURATED_KIDS_HE;
-    return CURATED_KIDS_EN;
+  if (uiLang === "he") return kids ? CURATED_KIDS_HE : CURATED_ADULT_HE;
+  if (uiLang === "en") return kids ? CURATED_KIDS_EN : CURATED_ADULT_EN;
+  const own = REMOTE.get(uiLang);
+  if (own) {
+    const pool = kids ? own.kids : own.adult;
+    if (pool.length) return pool;
   }
-  if (uiLang === "he") return CURATED_ADULT_HE;
-  return CURATED_ADULT_EN;
+  if (MISSING.has(uiLang)) return kids ? CURATED_KIDS_EN : CURATED_ADULT_EN;
+  return [];
 }
 
 /** How many words the curated pool guarantees per lang+variant. Used

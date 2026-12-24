@@ -4,7 +4,9 @@
  *
  * Coordinates are in READING order: `col` grows along the direction the
  * language reads (for Hebrew, towards the left), so the layout does not care
- * about the script; the renderer flips the grid for right-to-left.
+ * about the script; the renderer flips the grid for right-to-left. `lang`
+ * is the words' language (lib/puzzles/word-search gridLetters: one letter as
+ * the eye sees it per cell); without it, rtl means Hebrew and ltr English.
  *
  * The layout is greedy with restarts: the longest word goes first, every
  * next word is tried at every crossing with a letter already on the grid,
@@ -23,7 +25,7 @@ type Placed = { word: string; letters: string[]; row: number; col: number; dir: 
 const SPAN = 40; // working canvas; the result is cropped
 const rnd = (n: number) => Math.floor(Math.random() * n);
 
-function layout(words: { word: string; letters: string[] }[]): Placed[] {
+function layout(words: { word: string; letters: string[] }[], max = Infinity): Placed[] {
   const g = new Map<string, string>(); // "r,c" → letter
   const at = (r: number, c: number) => g.get(`${r},${c}`);
   const placed: Placed[] = [];
@@ -55,6 +57,7 @@ function layout(words: { word: string; letters: string[] }[]): Placed[] {
   const first = words[0];
   put({ word: first.word, letters: first.letters, row: SPAN >> 1, col: (SPAN >> 1) - (first.letters.length >> 1), dir: "across" });
   for (const w of words.slice(1)) {
+    if (placed.length >= max) break;
     let best: { p: Placed; score: number } | null = null;
     for (const p of placed) {
       const dir: Dir = p.dir === "across" ? "down" : "across";
@@ -79,10 +82,12 @@ function layout(words: { word: string; letters: string[] }[]): Placed[] {
 /**
  * The best crossword for `words` (plain strings): as many of them as cross
  * into one connected grid, cropped and numbered. Words that could not be
- * crossed in are left out; `maxSide` caps the grid's width and height.
+ * crossed in are left out; `maxSide` caps the grid's width and height, `max`
+ * the number of words (given more words than that, it keeps those that cross).
  */
-export function makeCrossword(words: string[], opts: { rtl: boolean; maxSide: number; attempts?: number }): Crossword {
-  const items = words.map((w) => ({ word: w, letters: gridLetters(w, opts.rtl) })).filter((x) => x.letters.length >= 2 && x.letters.length <= opts.maxSide);
+export function makeCrossword(words: string[], opts: { rtl: boolean; maxSide: number; attempts?: number; lang?: string; max?: number }): Crossword {
+  const lang = opts.lang ?? opts.rtl;
+  const items = words.map((w) => ({ word: w, letters: gridLetters(w, lang) })).filter((x) => x.letters.length >= 2 && x.letters.length <= opts.maxSide);
   if (!items.length) return { rows: 0, cols: 0, cells: [], entries: [] };
   let bestPlaced: Placed[] = [];
   let bestArea = Infinity;
@@ -91,7 +96,7 @@ export function makeCrossword(words: string[], opts: { rtl: boolean; maxSide: nu
     // longest first, the rest shuffled a little differently each time
     const sorted = items.slice().sort((x, y) => y.letters.length - x.letters.length + (rnd(3) - 1));
     // words that would push the box past the cap are dropped from this attempt
-    const placed = trimTo(layout(sorted), opts.maxSide);
+    const placed = trimTo(layout(sorted, opts.max), opts.maxSide);
     const box = bounds(placed);
     const area = box.h * box.w;
     if (placed.length > bestPlaced.length || (placed.length === bestPlaced.length && area < bestArea)) { bestPlaced = placed; bestArea = area; }

@@ -17,6 +17,7 @@ import { registerTimeTravelerRounds } from "./time-traveler";
 import { registerTwinTrapRounds } from "./twin-trap";
 import { registerWordPassportRounds, registerPassportLabels } from "./word-passport";
 import { registerFalseFriendsRounds } from "./false-friends";
+import { registerCuratedPlayWords } from "./curated-play-words";
 
 const BUILT_IN = new Set(["en", "he", "ar", "ru"]);
 
@@ -36,6 +37,24 @@ const REGISTER: Record<string, (lang: string, f: { rounds: any[]; kids?: any[]; 
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
 const loaded = new Map<string, Promise<void>>();
+const wordsLoaded = new Map<string, Promise<void>>();
+
+/** Load the native starter words of the notebook games for `lang` (every
+ *  UI language but he/en, ar and ru included), once per visit. */
+export function ensurePlayWords(lang: string): Promise<void> {
+  if (lang === "he" || lang === "en") return Promise.resolve();
+  let p = wordsLoaded.get(lang);
+  if (!p) {
+    p = (async () => {
+      try {
+        const res = await fetch(`/play-content/${lang}/play-words.json`);
+        registerCuratedPlayWords(lang, res.ok ? await res.json() : null);
+      } catch { registerCuratedPlayWords(lang, null); }
+    })();
+    wordsLoaded.set(lang, p);
+  }
+  return p;
+}
 
 /** Load and register every game's content for `lang` (once per visit). A
  *  missing file leaves that game on English content. */

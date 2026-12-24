@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Snikord",
+  "sub": "Ord i forklædning sniger sig ned fra himlen. Fang kun de rigtige forklaringer på ordet.",
+  "start": "Start",
+  "loading": "Henter ord",
+  "notOpen": "Dette spil er stadig ved at blive bygget og er kun åbent for testere.",
+  "noWords": "Der er ingen ord til dette spil endnu.",
+  "yourWord": "Ord {i} af {n}",
+  "goal": {
+   "one": "Fang {n} rigtig forklaring, og pas på snydeord",
+   "other": "Fang alle {n} rigtige forklaringer, og pas på snydeord"
+  },
+  "go": "Spil",
+  "tip": "Fang forklaringerne til {w}",
+  "impostor": "Snydeord! Det er ordet {w}",
+  "allFound": "Du fangede alle forklaringerne!",
+  "someFound": {
+   "one": "Du fangede {k} af {n} forklaring",
+   "other": "Du fangede {k} af {n} forklaringer"
+  },
+  "missed": "Vi tager det igen senere",
+  "knownNow": "Nu kan du det",
+  "next": "Næste ord",
+  "more": "Flere ord",
+  "back": "Tilbage til spil",
+  "hear": "Hør ordet",
+  "roundDone": "Runden er færdig!",
+  "newToday": {
+   "one": "I dag mødte du {n} ny forklaring",
+   "other": "I dag mødte du {n} nye forklaringer"
+  },
+  "newTodayNone": "I dag øvede du forklaringer, som du allerede kendte",
+  "speed": "Fart",
+  "speedName": {
+   "slow": "Langsom",
+   "mid": "Mellem",
+   "fast": "Hurtig"
+  }
+ }
+}

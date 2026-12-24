@@ -1,0 +1,907 @@
+{
+ "lang": "ts",
+ "no": [
+  [
+   "tafula",
+   "nenge:furniture-leg"
+  ],
+  [
+   "xitulu",
+   "nenge:furniture-leg"
+  ],
+  [
+   "xitulu",
+   "tshama:sit"
+  ],
+  [
+   "kaya",
+   "tshama:live"
+  ],
+  [
+   "movha",
+   "famba:travel"
+  ],
+  [
+   "bazi",
+   "famba:travel"
+  ],
+  [
+   "baesekele",
+   "famba:travel"
+  ],
+  [
+   "movha",
+   "famba:work-run"
+  ],
+  [
+   "bazi",
+   "movha"
+  ],
+  [
+   "buku",
+   "hlaya:read"
+  ],
+  [
+   "buku",
+   "letere:alphabet-letter"
+  ],
+  [
+   "bola",
+   "tlanga:play"
+  ],
+  [
+   "xipopi",
+   "tlanga:play"
+  ],
+  [
+   "mati",
+   "tiva:lake"
+  ],
+  [
+   "tiva",
+   "mati"
+  ],
+  [
+   "n'weti",
+   "nkarhi:time"
+  ],
+  [
+   "xicapatu",
+   "sokisi"
+  ],
+  [
+   "sokisi",
+   "xicapatu"
+  ],
+  [
+   "makwerhu",
+   "munghana"
+  ],
+  [
+   "munghana",
+   "makwerhu"
+  ],
+  [
+   "tafula",
+   "nhloko:top-part"
+  ],
+  [
+   "nomo",
+   "vula:open"
+  ],
+  [
+   "xinkwa",
+   "vuswa"
+  ],
+  [
+   "vuswa",
+   "xinkwa"
+  ]
+ ],
+ "words": [
+  {
+   "w": "mbyana",
+   "n": "mbyana",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "xiharhi lexi rilaka vau",
+     "b": "a small dog standing on grass"
+    }
+   ]
+  },
+  {
+   "w": "homu",
+   "n": "homu",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cow",
+     "g": "xifuwo lexi nyikaka masi",
+     "b": "a black and white cow"
+    }
+   ]
+  },
+  {
+   "w": "huku",
+   "n": "huku",
+   "t": "animals",
+   "s": [
+    {
+     "id": "chicken",
+     "g": "xinyenyana xa le kaya",
+     "b": "a chicken with small chicks"
+    }
+   ]
+  },
+  {
+   "w": "mana",
+   "n": "mana",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "wansati la ku veleke",
+     "b": "a mother smiling at a child"
+    }
+   ]
+  },
+  {
+   "w": "tatana",
+   "n": "tatana",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "wanuna la ku veleke",
+     "b": "a father waving"
+    }
+   ]
+  },
+  {
+   "w": "makwerhu",
+   "n": "makwerhu",
+   "t": "family",
+   "s": [
+    {
+     "id": "sibling",
+     "g": "n'wana wa vatswari vamun'we",
+     "b": "two children from one family"
+    }
+   ]
+  },
+  {
+   "w": "nomo",
+   "n": "nomo",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "ndhawu yo dya ni ku vulavula",
+     "b": "a child's mouth open while speaking"
+    },
+    {
+     "id": "opening",
+     "g": "mbhovo ya le henhla",
+     "b": "the open top of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "nenge",
+   "n": "nenge",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "xirho xo famba",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "xiphemu lexi tlakusaka tafula",
+     "b": "a table leg"
+    }
+   ]
+  },
+  {
+   "w": "nhloko",
+   "n": "nhloko",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "xiphemu xa le henhla ka miri",
+     "b": "a child's head"
+    },
+    {
+     "id": "leader",
+     "g": "munhu wo rhangela van'wana",
+     "b": "a teacher standing in front of a group"
+    },
+    {
+     "id": "top-part",
+     "g": "xiphemu xo sungula xa nchumu",
+     "b": "the top of a tall tree"
+    }
+   ]
+  },
+  {
+   "w": "rihlo",
+   "n": "rihlo",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "xirho xo vona",
+     "b": "a close-up of one eye"
+    },
+    {
+     "id": "needle-eye",
+     "g": "mbhovo ya naliti",
+     "b": "the small hole in a sewing needle"
+    }
+   ]
+  },
+  {
+   "w": "voko",
+   "n": "voko",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "xirho xo khoma swilo",
+     "b": "an open hand"
+    },
+    {
+     "id": "handle",
+     "g": "xiphemu xo khomela nchumu",
+     "b": "the handle of a pot"
+    }
+   ]
+  },
+  {
+   "w": "hembe",
+   "n": "hembe",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "xambalo xa le henhla",
+     "b": "a blue shirt"
+    }
+   ]
+  },
+  {
+   "w": "xicapatu",
+   "n": "xicapatu",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "lexi ambariwaka enengeni",
+     "b": "one shoe"
+    }
+   ]
+  },
+  {
+   "w": "sokisi",
+   "n": "sokisi",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sock",
+     "g": "xambalo xa le ndzeni ka xicapatu",
+     "b": "a pair of socks"
+    }
+   ]
+  },
+  {
+   "w": "n'weti",
+   "n": "n'weti",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "nchumu wo vangama vusiku",
+     "b": "a bright moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "masiku lama nga 28 ku fika 31"
+    }
+   ]
+  },
+  {
+   "w": "tiva",
+   "n": "tiva",
+   "t": "nature",
+   "s": [
+    {
+     "id": "know",
+     "g": "ku va ni vutivi"
+    },
+    {
+     "id": "lake",
+     "g": "mati yo tshama endhawini",
+     "b": "a blue lake with grass around it"
+    }
+   ]
+  },
+  {
+   "w": "murhi",
+   "n": "murhi",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "xilo lexi kulaka emisaveni",
+     "b": "a green tree"
+    },
+    {
+     "id": "medicine",
+     "g": "xilo xo pfuna miri",
+     "b": "a spoon with medicine syrup"
+    }
+   ]
+  },
+  {
+   "w": "mati",
+   "n": "mati",
+   "t": "nature",
+   "s": [
+    {
+     "id": "water",
+     "g": "nchumu wo tenga wo nweka",
+     "b": "a glass of clear water"
+    }
+   ]
+  },
+  {
+   "w": "n'wana",
+   "n": "n'wana",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "munhu lontsongo",
+     "b": "a smiling child"
+    }
+   ]
+  },
+  {
+   "w": "mudyondzisi",
+   "n": "mudyondzisi",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "munhu la dyondzisaka",
+     "b": "a teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "munghana",
+   "n": "munghana",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "munhu loyi mi tlangaka na yena",
+     "b": "two friends holding hands"
+    }
+   ]
+  },
+  {
+   "w": "xitulu",
+   "n": "xitulu",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "lexi tshamiwaka ehenhla",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "tafula",
+   "n": "tafula",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "ndhawu yo vekela swilo",
+     "b": "a table with a book on it"
+    }
+   ]
+  },
+  {
+   "w": "mubedo",
+   "n": "mubedo",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "ndhawu yo etlela",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "xinkwa",
+   "n": "xinkwa",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "swakudya leswi bakiweke hi mapa",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "vuswa",
+   "n": "vuswa",
+   "t": "food",
+   "s": [
+    {
+     "id": "pap",
+     "g": "mapa lama swekiweke ma tiya",
+     "b": "a bowl of pap"
+    }
+   ]
+  },
+  {
+   "w": "apula",
+   "n": "apula",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "mihandzu yo rhendzeleka",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "hlaya",
+   "n": "hlaya",
+   "t": "school",
+   "s": [
+    {
+     "id": "read",
+     "g": "ku languta marito ebukwini",
+     "b": "a child reading a book"
+    },
+    {
+     "id": "count",
+     "g": "ku tiva ntsengo wa swilo",
+     "b": "a child counting blocks"
+    }
+   ]
+  },
+  {
+   "w": "letere",
+   "n": "letere",
+   "t": "school",
+   "s": [
+    {
+     "id": "alphabet-letter",
+     "g": "xin'wana xa a b c",
+     "b": "the letter A on a card"
+    },
+    {
+     "id": "mail-letter",
+     "g": "papila ro rhumiwa",
+     "b": "an envelope with a stamp"
+    }
+   ]
+  },
+  {
+   "w": "buku",
+   "n": "buku",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "xilo xo hlayela ni ku tsala",
+     "b": "a closed school book"
+    }
+   ]
+  },
+  {
+   "w": "mbilu",
+   "n": "mbilu",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "heart",
+     "g": "xirho lexi fambisaka ngati"
+    },
+    {
+     "id": "courage",
+     "g": "matimba ya ku nga chavi"
+    }
+   ]
+  },
+  {
+   "w": "rila",
+   "n": "rila",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "cry",
+     "g": "ku humesa mihloti",
+     "b": "a child crying"
+    },
+    {
+     "id": "ring",
+     "g": "ku humesa mpfumawulo wa riqingho",
+     "b": "a ringing phone"
+    }
+   ]
+  },
+  {
+   "w": "twa",
+   "n": "twa",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "hear",
+     "g": "ku yingisa hi tindleve",
+     "b": "a child listening carefully"
+    },
+    {
+     "id": "feel",
+     "g": "ku tiva hi miri"
+    }
+   ]
+  },
+  {
+   "w": "tika",
+   "n": "tika",
+   "t": "size",
+   "s": [
+    {
+     "id": "heavy",
+     "g": "ku lava matimba yo tala",
+     "b": "a child trying to lift a heavy box"
+    },
+    {
+     "id": "difficult",
+     "g": "ku karhata ku endla"
+    }
+   ]
+  },
+  {
+   "w": "kulu",
+   "n": "kulu",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "ku tlula swin'wana hi mpimo",
+     "b": "a big ball beside a small ball"
+    }
+   ]
+  },
+  {
+   "w": "ntsongo",
+   "n": "ntsongo",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "ku va ehansi hi mpimo",
+     "b": "a small ball beside a big ball"
+    }
+   ]
+  },
+  {
+   "w": "ndzhaku",
+   "n": "ndzhaku",
+   "t": "places",
+   "s": [
+    {
+     "id": "back",
+     "g": "tlhelo ra le nyuma ka miri",
+     "b": "a child's back viewed from behind"
+    },
+    {
+     "id": "behind",
+     "g": "endhawini ya le nyuma",
+     "b": "a cat behind a box"
+    },
+    {
+     "id": "later",
+     "g": "loko ku hundzile nyana"
+    }
+   ]
+  },
+  {
+   "w": "kaya",
+   "n": "kaya",
+   "t": "places",
+   "s": [
+    {
+     "id": "home-place",
+     "g": "ndhawu leyi u tshamaka eka yona",
+     "b": "a family home"
+    }
+   ]
+  },
+  {
+   "w": "xitolo",
+   "n": "xitolo",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "ndhawu yo xava swilo",
+     "b": "a small shop with fruit outside"
+    }
+   ]
+  },
+  {
+   "w": "tlanga",
+   "n": "tlanga",
+   "t": "play",
+   "s": [
+    {
+     "id": "play",
+     "g": "ku endla ntlangu",
+     "b": "children playing together"
+    },
+    {
+     "id": "joke",
+     "g": "ku vula hi ku hleka"
+    }
+   ]
+  },
+  {
+   "w": "bola",
+   "n": "bola",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "xilo xo tlanga hi xona",
+     "b": "a round ball"
+    }
+   ]
+  },
+  {
+   "w": "xipopi",
+   "n": "xipopi",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "xitoyi lexi fanaka ni n'wana",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "vula",
+   "n": "vula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "open",
+     "g": "ku susa leswi pfalekeke",
+     "b": "a child opening a door"
+    },
+    {
+     "id": "say",
+     "g": "ku humesa marito"
+    }
+   ]
+  },
+  {
+   "w": "tshama",
+   "n": "tshama",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sit",
+     "g": "ku va ehansi eswitulwini",
+     "b": "a child sitting on a chair"
+    },
+    {
+     "id": "live",
+     "g": "ku aka eka ndhawu"
+    },
+    {
+     "id": "stay",
+     "g": "ku sala kwalaho"
+    }
+   ]
+  },
+  {
+   "w": "yima",
+   "n": "yima",
+   "t": "actions",
+   "s": [
+    {
+     "id": "stand",
+     "g": "ku va hi milenge",
+     "b": "a child standing straight"
+    },
+    {
+     "id": "stop",
+     "g": "ku nga ha fambi",
+     "b": "a bicycle stopping"
+    }
+   ]
+  },
+  {
+   "w": "basa",
+   "n": "basa",
+   "t": "actions",
+   "s": [
+    {
+     "id": "white",
+     "g": "muhlovo wa papa",
+     "b": "a white piece of paper"
+    },
+    {
+     "id": "clean",
+     "g": "ku kala thyaka",
+     "b": "clean hands"
+    }
+   ]
+  },
+  {
+   "w": "nkarhi",
+   "n": "nkarhi",
+   "t": "actions",
+   "s": [
+    {
+     "id": "time",
+     "g": "loko swilo swi endleka"
+    },
+    {
+     "id": "turn",
+     "g": "xiyimo xa wena xo landzela"
+    },
+    {
+     "id": "season",
+     "g": "muxaka wa maxelo ya lembe",
+     "b": "different weather across the year"
+    }
+   ]
+  },
+  {
+   "w": "lava",
+   "n": "lava",
+   "t": "actions",
+   "s": [
+    {
+     "id": "want",
+     "g": "ku navelela nchumu"
+    },
+    {
+     "id": "search",
+     "g": "ku kamba ndhawu hinkwayo",
+     "b": "a child looking for a lost toy"
+    }
+   ]
+  },
+  {
+   "w": "tlula",
+   "n": "tlula",
+   "t": "actions",
+   "s": [
+    {
+     "id": "jump-over",
+     "g": "ku hundza hi le henhla hi mpfhuka",
+     "b": "a child jumping over a puddle"
+    },
+    {
+     "id": "skip",
+     "g": "ku siya xin'wana ungaxi endli"
+    },
+    {
+     "id": "exceed",
+     "g": "ku hundza mpimo"
+    }
+   ]
+  },
+  {
+   "w": "hlamba",
+   "n": "hlamba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "bathe",
+     "g": "ku basisa miri hi mati",
+     "b": "a child bathing"
+    },
+    {
+     "id": "wash",
+     "g": "ku hlantswa swiambalo",
+     "b": "washing clothes in water"
+    }
+   ]
+  },
+  {
+   "w": "rindza",
+   "n": "rindza",
+   "t": "actions",
+   "s": [
+    {
+     "id": "wait",
+     "g": "ku tshama u languterile",
+     "b": "a child waiting by a gate"
+    },
+    {
+     "id": "look-after",
+     "g": "ku hlayisa hi vukheta",
+     "b": "an older child caring for a baby"
+    }
+   ]
+  },
+  {
+   "w": "famba",
+   "n": "famba",
+   "t": "actions",
+   "s": [
+    {
+     "id": "walk-go",
+     "g": "ku ya hi milenge",
+     "b": "a child walking on a path"
+    },
+    {
+     "id": "travel",
+     "g": "ku ya ekule",
+     "b": "a bus going on a road"
+    },
+    {
+     "id": "work-run",
+     "g": "ku tirha kahle",
+     "b": "a clock with moving hands"
+    }
+   ]
+  },
+  {
+   "w": "movha",
+   "n": "movha",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "xifambo xa tinjhini",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "bazi",
+   "n": "bazi",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "xifambo lexikulu xa vanhu",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "baesekele",
+   "n": "baesekele",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "xifambo xa mavhilwa mambirhi",
+     "b": "a bicycle"
+    }
+   ]
+  }
+ ]
+}

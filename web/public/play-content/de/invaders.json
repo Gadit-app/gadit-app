@@ -1,0 +1,937 @@
+{
+ "lang": "de",
+ "no": [
+  [
+   "Kiwi",
+   "Birne:fruit"
+  ],
+  [
+   "Birne",
+   "Kiwi:fruit"
+  ],
+  [
+   "Scheibe",
+   "Brot"
+  ],
+  [
+   "Brot",
+   "Scheibe:slice"
+  ],
+  [
+   "Fenster",
+   "Scheibe:window-pane"
+  ],
+  [
+   "Scheibe",
+   "Fenster"
+  ],
+  [
+   "Erde",
+   "Feld:farmland"
+  ],
+  [
+   "Feld",
+   "Erde:soil"
+  ],
+  [
+   "Bus",
+   "Karte:ticket"
+  ],
+  [
+   "Zug",
+   "Karte:ticket"
+  ],
+  [
+   "Karte",
+   "Bus"
+  ],
+  [
+   "Karte",
+   "Zug"
+  ],
+  [
+   "Wolke",
+   "Regen"
+  ],
+  [
+   "Regen",
+   "Wolke"
+  ],
+  [
+   "Lampe",
+   "Birne:bulb"
+  ],
+  [
+   "Birne",
+   "Lampe"
+  ],
+  [
+   "Heft",
+   "Blatt:paper-sheet"
+  ],
+  [
+   "Blatt",
+   "Heft"
+  ],
+  [
+   "Brot",
+   "Rinde:crust"
+  ],
+  [
+   "Rinde",
+   "Brot"
+  ],
+  [
+   "Schloss",
+   "Tor:gate"
+  ],
+  [
+   "Tor",
+   "Schloss:lock"
+  ],
+  [
+   "Park",
+   "Bank:bench"
+  ],
+  [
+   "Bank",
+   "Park"
+  ],
+  [
+   "Mütze",
+   "Krone:crown"
+  ],
+  [
+   "Krone",
+   "Mütze"
+  ],
+  [
+   "Stimme",
+   "Ton:sound"
+  ],
+  [
+   "Ton",
+   "Stimme:voice"
+  ],
+  [
+   "Note",
+   "Ton:sound"
+  ],
+  [
+   "Ton",
+   "Note:music-note"
+  ]
+ ],
+ "words": [
+  {
+   "w": "Maus",
+   "n": "Maus",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "kleines graues Tier mit Schwanz",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer",
+     "g": "kleines Handgerät am Computer",
+     "b": "a computer mouse next to a keyboard"
+    }
+   ]
+  },
+  {
+   "w": "Kiwi",
+   "n": "Kiwi",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "braune Frucht mit grünem Inneren",
+     "b": "a sliced kiwi fruit with green inside"
+    },
+    {
+     "id": "bird",
+     "g": "brauner Vogel aus Neuseeland",
+     "b": "a small brown kiwi bird on the ground"
+    }
+   ]
+  },
+  {
+   "w": "Strauß",
+   "n": "Strauß",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bouquet",
+     "g": "gebundene Blumen für eine Vase",
+     "b": "a colorful bouquet of flowers tied together"
+    },
+    {
+     "id": "ostrich",
+     "g": "großer Laufvogel aus Afrika",
+     "b": "a tall ostrich with a long neck"
+    }
+   ]
+  },
+  {
+   "w": "Schlange",
+   "n": "Schlange",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "langes Tier ohne Beine",
+     "b": "a green snake on the grass"
+    },
+    {
+     "id": "queue",
+     "g": "Menschen hintereinander beim Warten",
+     "b": "children standing in a line"
+    }
+   ]
+  },
+  {
+   "w": "Schwester",
+   "n": "Schwester",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "Tochter deiner Eltern außer dir",
+     "b": "a girl standing next to her sibling"
+    }
+   ]
+  },
+  {
+   "w": "Bruder",
+   "n": "Bruder",
+   "t": "family",
+   "s": [
+    {
+     "id": "brother",
+     "g": "Sohn deiner Eltern außer dir",
+     "b": "a boy standing next to his sibling"
+    }
+   ]
+  },
+  {
+   "w": "Oma",
+   "n": "Oma",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "Mutter von Vater oder Mutter",
+     "b": "a smiling grandmother with gray hair"
+    }
+   ]
+  },
+  {
+   "w": "Hals",
+   "n": "Hals",
+   "t": "body",
+   "s": [
+    {
+     "id": "neck",
+     "g": "Teil zwischen Kopf und Schultern",
+     "b": "a child with the neck highlighted"
+    },
+    {
+     "id": "bottle-neck",
+     "g": "enger Teil einer Flasche",
+     "b": "the narrow neck of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "Nase",
+   "n": "Nase",
+   "t": "body",
+   "s": [
+    {
+     "id": "nose",
+     "g": "damit kannst du riechen",
+     "b": "a child's face with the nose highlighted"
+    }
+   ]
+  },
+  {
+   "w": "Bauch",
+   "n": "Bauch",
+   "t": "body",
+   "s": [
+    {
+     "id": "belly",
+     "g": "Körperteil mit dem Nabel",
+     "b": "a child with the belly highlighted"
+    }
+   ]
+  },
+  {
+   "w": "Socke",
+   "n": "Socke",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "sock",
+     "g": "weiches Stück Stoff am Fuß",
+     "b": "a pair of colorful socks"
+    }
+   ]
+  },
+  {
+   "w": "Mütze",
+   "n": "Mütze",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "cap",
+     "g": "warme Kleidung auf dem Kopf",
+     "b": "a knitted winter hat"
+    }
+   ]
+  },
+  {
+   "w": "Hose",
+   "n": "Hose",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "trousers",
+     "g": "Kleidung mit zwei Beinen",
+     "b": "a pair of blue trousers"
+    }
+   ]
+  },
+  {
+   "w": "Erde",
+   "n": "Erde",
+   "t": "nature",
+   "s": [
+    {
+     "id": "soil",
+     "g": "dunkler Boden für Blumen",
+     "b": "brown garden soil with a small plant"
+    },
+    {
+     "id": "planet",
+     "g": "der blaue Planet",
+     "b": "planet Earth seen from space"
+    }
+   ]
+  },
+  {
+   "w": "Blatt",
+   "n": "Blatt",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "grüner Teil einer Pflanze",
+     "b": "a green leaf on a stem"
+    },
+    {
+     "id": "paper-sheet",
+     "g": "ein dünnes Stück Papier",
+     "b": "a single white sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "Rinde",
+   "n": "Rinde",
+   "t": "nature",
+   "s": [
+    {
+     "id": "bark",
+     "g": "äußere Haut eines Baums",
+     "b": "tree bark on a trunk"
+    },
+    {
+     "id": "crust",
+     "g": "harte Außenkante von Brot",
+     "b": "the crust of a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "Stern",
+   "n": "Stern",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "leuchtender Punkt am Nachthimmel",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "berühmter Mensch aus Film oder Musik"
+    },
+    {
+     "id": "shape",
+     "g": "Form mit vielen Spitzen",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "Wolke",
+   "n": "Wolke",
+   "t": "nature",
+   "s": [
+    {
+     "id": "cloud",
+     "g": "helle oder graue Form am Himmel",
+     "b": "a fluffy gray cloud in the sky"
+    }
+   ]
+  },
+  {
+   "w": "Regen",
+   "n": "Regen",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "viele Tropfen von oben",
+     "b": "rain falling from the sky"
+    }
+   ]
+  },
+  {
+   "w": "Leiter",
+   "n": "Leiter",
+   "t": "people",
+   "s": [
+    {
+     "id": "ladder",
+     "g": "Gerüst mit Sprossen zum Steigen",
+     "b": "a wooden ladder leaning against a wall"
+    },
+    {
+     "id": "leader",
+     "g": "Person, die andere anführt"
+    }
+   ]
+  },
+  {
+   "w": "Stimme",
+   "n": "Stimme",
+   "t": "people",
+   "s": [
+    {
+     "id": "voice",
+     "g": "Klang beim Sprechen"
+    }
+   ]
+  },
+  {
+   "w": "Freund",
+   "n": "Freund",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "jemand zum Spielen und Reden",
+     "b": "two children smiling together"
+    }
+   ]
+  },
+  {
+   "w": "Lehrer",
+   "n": "Lehrer",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "Person vor einer Klasse",
+     "b": "a teacher standing by a chalkboard"
+    }
+   ]
+  },
+  {
+   "w": "Schloss",
+   "n": "Schloss",
+   "t": "home",
+   "s": [
+    {
+     "id": "castle",
+     "g": "großes Haus für Könige",
+     "b": "a fairy tale castle with towers"
+    },
+    {
+     "id": "lock",
+     "g": "Metallteil für Tür oder Kiste",
+     "b": "a metal door lock with a key"
+    }
+   ]
+  },
+  {
+   "w": "Decke",
+   "n": "Decke",
+   "t": "home",
+   "s": [
+    {
+     "id": "ceiling",
+     "g": "oberste Fläche im Zimmer",
+     "b": "a room with the ceiling highlighted"
+    }
+   ]
+  },
+  {
+   "w": "Becher",
+   "n": "Becher",
+   "t": "home",
+   "s": [
+    {
+     "id": "cup",
+     "g": "kleines Gefäß für Saft",
+     "b": "a cup filled with juice"
+    },
+    {
+     "id": "trophy",
+     "g": "Pokal aus Metall",
+     "b": "a shiny trophy cup"
+    }
+   ]
+  },
+  {
+   "w": "Lampe",
+   "n": "Lampe",
+   "t": "home",
+   "s": [
+    {
+     "id": "lamp",
+     "g": "macht Licht im Zimmer",
+     "b": "a glowing lamp on a table"
+    }
+   ]
+  },
+  {
+   "w": "Fenster",
+   "n": "Fenster",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "Öffnung mit Glas in der Wand",
+     "b": "a window with blue sky outside"
+    }
+   ]
+  },
+  {
+   "w": "Stock",
+   "n": "Stock",
+   "t": "home",
+   "s": [
+    {
+     "id": "floor",
+     "g": "Etage in einem Gebäude",
+     "b": "a house with one floor highlighted"
+    },
+    {
+     "id": "stick",
+     "g": "Stab aus Holz",
+     "b": "a straight wooden stick"
+    }
+   ]
+  },
+  {
+   "w": "Birne",
+   "n": "Birne",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "süße grüne oder gelbe Frucht",
+     "b": "a yellow pear with a leaf"
+    },
+    {
+     "id": "bulb",
+     "g": "Glasding, das Licht macht",
+     "b": "a glowing light bulb"
+    }
+   ]
+  },
+  {
+   "w": "Scheibe",
+   "n": "Scheibe",
+   "t": "food",
+   "s": [
+    {
+     "id": "slice",
+     "g": "dünn abgeschnittenes Stück Essen",
+     "b": "a slice of bread"
+    },
+    {
+     "id": "window-pane",
+     "g": "Glasstück in einem Fenster",
+     "b": "a single pane of glass in a window"
+    },
+    {
+     "id": "disc",
+     "g": "runder flacher Körper",
+     "b": "a flat round disc"
+    }
+   ]
+  },
+  {
+   "w": "Brot",
+   "n": "Brot",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "gebackenes Essen aus Teig",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "laufen",
+   "n": "laufen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "sich schnell zu Fuß bewegen",
+     "b": "a child running on a path"
+    }
+   ]
+  },
+  {
+   "w": "malen",
+   "n": "malen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "paint",
+     "g": "mit Farben ein Bild machen",
+     "b": "a child painting a picture with a brush"
+    }
+   ]
+  },
+  {
+   "w": "schlafen",
+   "n": "schlafen",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "mit geschlossenen Augen ruhen",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "Zug",
+   "n": "Zug",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "Fahrzeug auf Schienen",
+     "b": "a red train on tracks"
+    },
+    {
+     "id": "turn",
+     "g": "ein Schritt in einem Spiel"
+    },
+    {
+     "id": "draft",
+     "g": "kalte Luft im Zimmer"
+    }
+   ]
+  },
+  {
+   "w": "Bus",
+   "n": "Bus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "großes Fahrzeug für viele Leute",
+     "b": "a yellow bus with passengers"
+    }
+   ]
+  },
+  {
+   "w": "Fahrrad",
+   "n": "Fahrrad",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "Fahrzeug mit zwei Rädern",
+     "b": "a blue bicycle"
+    }
+   ]
+  },
+  {
+   "w": "Note",
+   "n": "Note",
+   "t": "school",
+   "s": [
+    {
+     "id": "grade",
+     "g": "Zahl für deine Schularbeit"
+    },
+    {
+     "id": "music-note",
+     "g": "Zeichen für einen Ton",
+     "b": "a black music note on a staff"
+    }
+   ]
+  },
+  {
+   "w": "Ton",
+   "n": "Ton",
+   "t": "school",
+   "s": [
+    {
+     "id": "sound",
+     "g": "ein einzelner Klang"
+    },
+    {
+     "id": "clay",
+     "g": "weiches Material zum Töpfern",
+     "b": "a lump of brown clay"
+    },
+    {
+     "id": "color-shade",
+     "g": "bestimmte Art einer Farbe"
+    }
+   ]
+  },
+  {
+   "w": "Satz",
+   "n": "Satz",
+   "t": "school",
+   "s": [
+    {
+     "id": "sentence",
+     "g": "Wörter mit Sinn und Punkt",
+     "b": "a short sentence written on paper"
+    },
+    {
+     "id": "jump",
+     "g": "großer Sprung in einem Ruck",
+     "b": "a child making a big jump forward"
+    },
+    {
+     "id": "set",
+     "g": "Teil bei Tennis oder Volleyball"
+    }
+   ]
+  },
+  {
+   "w": "Heft",
+   "n": "Heft",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "mehrere Blätter mit Umschlag",
+     "b": "a school notebook with lines"
+    }
+   ]
+  },
+  {
+   "w": "Freude",
+   "n": "Freude",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "Gefühl, wenn etwas schön ist"
+    }
+   ]
+  },
+  {
+   "w": "Angst",
+   "n": "Angst",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "Gefühl, wenn du dich sorgst"
+    }
+   ]
+  },
+  {
+   "w": "Mut",
+   "n": "Mut",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "courage",
+     "g": "Gefühl, wenn du dich traust"
+    }
+   ]
+  },
+  {
+   "w": "groß",
+   "n": "groß",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "höher oder breiter als anderes",
+     "b": "a big teddy bear next to a small one"
+    }
+   ]
+  },
+  {
+   "w": "klein",
+   "n": "klein",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "niedriger oder schmaler als anderes",
+     "b": "a small toy next to a bigger one"
+    }
+   ]
+  },
+  {
+   "w": "lang",
+   "n": "lang",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "weit von einem Ende zum anderen",
+     "b": "a long rope stretched out"
+    }
+   ]
+  },
+  {
+   "w": "Bank",
+   "n": "Bank",
+   "t": "places",
+   "s": [
+    {
+     "id": "bench",
+     "g": "Sitzplatz für mehrere nebeneinander",
+     "b": "a wooden bench in a park"
+    },
+    {
+     "id": "money-place",
+     "g": "Ort für Geld und Konto",
+     "b": "a bank building with a sign"
+    }
+   ]
+  },
+  {
+   "w": "Karte",
+   "n": "Karte",
+   "t": "places",
+   "s": [
+    {
+     "id": "map",
+     "g": "Zeichnung von Wegen und Orten",
+     "b": "a map with roads and a river"
+    },
+    {
+     "id": "playing-card",
+     "g": "rechteckiges Blatt für Spiele",
+     "b": "a playing card with hearts"
+    },
+    {
+     "id": "ticket",
+     "g": "Papier für Bus oder Kino",
+     "b": "a bus ticket in a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "Feld",
+   "n": "Feld",
+   "t": "places",
+   "s": [
+    {
+     "id": "farmland",
+     "g": "Acker draußen auf dem Land",
+     "b": "a green field in the countryside"
+    },
+    {
+     "id": "board-space",
+     "g": "ein Kästchen auf dem Spielbrett",
+     "b": "one square on a board game"
+    }
+   ]
+  },
+  {
+   "w": "Park",
+   "n": "Park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "grüne Anlage in der Stadt",
+     "b": "a city park with trees and a path"
+    }
+   ]
+  },
+  {
+   "w": "Tor",
+   "n": "Tor",
+   "t": "play",
+   "s": [
+    {
+     "id": "goal",
+     "g": "Punkt mit Ball im Netz",
+     "b": "a soccer ball in the goal net"
+    },
+    {
+     "id": "gate",
+     "g": "große Öffnung im Zaun",
+     "b": "a gate in a garden fence"
+    }
+   ]
+  },
+  {
+   "w": "Krone",
+   "n": "Krone",
+   "t": "play",
+   "s": [
+    {
+     "id": "crown",
+     "g": "Schmuck oben auf dem Kopf",
+     "b": "a golden crown with jewels"
+    },
+    {
+     "id": "treetop",
+     "g": "oberster Teil eines Baums",
+     "b": "the leafy top of a tree"
+    }
+   ]
+  },
+  {
+   "w": "Ball",
+   "n": "Ball",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "runde Sache zum Spielen",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "Puppe",
+   "n": "Puppe",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "Spielzeug wie ein kleines Kind",
+     "b": "a doll with a dress"
+    }
+   ]
+  }
+ ]
+}

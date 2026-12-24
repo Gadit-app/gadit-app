@@ -79,6 +79,12 @@ const nextConfig: NextConfig = {
   },
   outputFileTracingIncludes: {
     "/api/subjects": ["./src/lib/curriculum-catalog-de.json", "./src/lib/curriculum-sets-de.json"],
+    // The games in every UI language (2026-12-24): The Impostor Words' word sets
+    // (lib/invaders/sets.ts) and the journey's starter words (lib/journey/starter-words.ts),
+    // read from disk by these routes.
+    "/api/invaders": ["./public/play-content/*/invaders.json"],
+    "/api/admin/invaders-pics": ["./public/play-content/*/invaders.json"],
+    "/api/journey": ["./public/play-content/*/play-words.json"],
   },
   // The review addresses of the new landing pages became the real pages
   // (Gadi 2026-10-07): keep any shared review link working.

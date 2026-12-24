@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Emagama Lafake Buso",
+  "sub": "Emagama latifihlile awela avela esibhakabhakeni. Bamba kuphela tincazelo teliciniso taleligama.",
+  "start": "Cala",
+  "loading": "Silayisha emagama",
+  "notOpen": "Lomdlalo usakhiwa. Okwanyalo uvulekele kuphela labawuhlolako.",
+  "noWords": "Kute emagama alomdlalo nyalo.",
+  "yourWord": "Ligama {i} ku{n}",
+  "goal": {
+   "one": "Bamba incazelo yalo le{n} futsi caphela emagama lafake buso",
+   "other": "Bamba tonkhe tincazelo tato leti{n} futsi caphela emagama lafake buso"
+  },
+  "go": "Hamba",
+  "tip": "Bamba tincazelo te{w}",
+  "impostor": "Lifake buso! Lelo ligama ngu {w}",
+  "allFound": "Utibambile tonkhe tincazelo!",
+  "someFound": {
+   "one": "Ubambe incazelo le{k} ku{n}",
+   "other": "Ubambe tincazelo leti{k} ku{n}"
+  },
+  "missed": "Sitawubuyela kulo",
+  "knownNow": "Nyalo sewuliyati",
+  "next": "Ligama lelilandzelako",
+  "more": "Lamanye emagama",
+  "back": "Buyela emidlalweni",
+  "hear": "Lalela ligama",
+  "roundDone": "Umjikeleto uphelile!",
+  "newToday": {
+   "one": "Lamuhla uhlangane nencazelo lensha le{n}",
+   "other": "Lamuhla uhlangane netincazelo letinsha leti{n}"
+  },
+  "newTodayNone": "Lamuhla ucolisise tincazelo lobewusuvele utati",
+  "speed": "Sivinini",
+  "speedName": {
+   "slow": "Kancane",
+   "mid": "Emkhatsini",
+   "fast": "Shesha"
+  }
+ }
+}

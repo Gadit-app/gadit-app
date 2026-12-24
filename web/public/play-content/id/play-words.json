@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "kucing",
+   "meaning": "Hewan berbulu yang sering dipelihara di rumah.",
+   "examples": [
+    "Aku melihat kucing lucu.",
+    "Kakak memberi makan kucing itu.",
+    "Suara kucing terdengar pelan."
+   ]
+  },
+  {
+   "word": "burung",
+   "meaning": "Hewan bersayap yang banyak hidup di pohon.",
+   "examples": [
+    "Ada burung di pagar.",
+    "Aku menggambar burung kecil.",
+    "Suara burung terdengar pagi."
+   ]
+  },
+  {
+   "word": "ikan",
+   "meaning": "Hewan yang hidup di air dan berenang.",
+   "examples": [
+    "Ibu memasak ikan hari ini.",
+    "Aku melihat ikan di kolam.",
+    "Ekor ikan bergerak cepat."
+   ]
+  },
+  {
+   "word": "semut",
+   "meaning": "Hewan kecil yang sering berjalan berbaris.",
+   "examples": [
+    "Ada semut dekat gula.",
+    "Aku melihat semut di lantai.",
+    "Barisan semut sangat panjang."
+   ]
+  },
+  {
+   "word": "rumah",
+   "meaning": "Tempat orang tinggal dan beristirahat.",
+   "examples": [
+    "Aku pulang ke rumah.",
+    "Atap rumah berwarna merah.",
+    "Di depan rumah ada pohon."
+   ]
+  },
+  {
+   "word": "meja",
+   "meaning": "Perabot dengan permukaan datar untuk menaruh barang.",
+   "examples": [
+    "Buku ada di meja.",
+    "Ayah membersihkan meja kayu.",
+    "Kami makan di meja besar."
+   ]
+  },
+  {
+   "word": "kursi",
+   "meaning": "Tempat duduk yang punya kaki dan sandaran.",
+   "examples": [
+    "Aku duduk di kursi.",
+    "Adik memindah kursi kecil.",
+    "Bantal ada di kursi itu."
+   ]
+  },
+  {
+   "word": "pintu",
+   "meaning": "Bagian yang dibuka dan ditutup untuk masuk atau keluar.",
+   "examples": [
+    "Ayah membuka pintu perlahan.",
+    "Aku menutup pintu kelas.",
+    "Di samping pintu ada tas."
+   ]
+  },
+  {
+   "word": "nasi",
+   "meaning": "Makanan dari beras yang dimasak.",
+   "examples": [
+    "Aku makan nasi hangat.",
+    "Ibu menaruh nasi di piring.",
+    "Sendok jatuh ke nasi."
+   ]
+  },
+  {
+   "word": "roti",
+   "meaning": "Makanan lembut yang dibuat dari tepung.",
+   "examples": [
+    "Aku sarapan roti pagi ini.",
+    "Adik membawa roti cokelat.",
+    "Aroma roti sangat enak."
+   ]
+  },
+  {
+   "word": "susu",
+   "meaning": "Minuman putih yang sering diminum saat sarapan.",
+   "examples": [
+    "Aku minum susu hangat.",
+    "Gelas susu ada di meja.",
+    "Adik suka susu setiap pagi."
+   ]
+  },
+  {
+   "word": "ibu",
+   "meaning": "Perempuan yang merawat anak di keluarga.",
+   "examples": [
+    "Aku membantu ibu di dapur.",
+    "Tas ibu ada di kursi.",
+    "Pagi ini ibu tersenyum."
+   ]
+  },
+  {
+   "word": "ayah",
+   "meaning": "Laki laki yang merawat anak di keluarga.",
+   "examples": [
+    "Aku berjalan dengan ayah sore ini.",
+    "Sepatu ayah ada di rak.",
+    "Tadi ayah membaca buku."
+   ]
+  },
+  {
+   "word": "adik",
+   "meaning": "Anak yang lebih muda dalam keluarga.",
+   "examples": [
+    "Aku bermain dengan adik di rumah.",
+    "Baju adik berwarna biru.",
+    "Pagi ini adik bangun cepat."
+   ]
+  },
+  {
+   "word": "tangan",
+   "meaning": "Bagian tubuh untuk memegang dan menyentuh.",
+   "examples": [
+    "Aku mencuci tangan sebelum makan.",
+    "Pensil ada di tangan kakak.",
+    "Dua tangan bisa bertepuk."
+   ]
+  },
+  {
+   "word": "mata",
+   "meaning": "Bagian wajah untuk melihat.",
+   "examples": [
+    "Aku menutup mata sebentar.",
+    "Air masuk ke mata.",
+    "Warna mata kucing indah."
+   ]
+  },
+  {
+   "word": "rambut",
+   "meaning": "Helai halus yang tumbuh di kepala.",
+   "examples": [
+    "Ibu menyisir rambut adik.",
+    "Rambut boneka itu panjang.",
+    "Air menetes dari rambut basah."
+   ]
+  },
+  {
+   "word": "pohon",
+   "meaning": "Tumbuhan besar yang punya batang dan daun.",
+   "examples": [
+    "Ada pohon di halaman.",
+    "Burung hinggap di pohon itu.",
+    "Kami berteduh dekat pohon."
+   ]
+  },
+  {
+   "word": "bunga",
+   "meaning": "Bagian tumbuhan yang indah dan sering berwarna cerah.",
+   "examples": [
+    "Ibu menanam bunga di pot.",
+    "Gambar bunga ada di buku.",
+    "Aroma bunga terasa harum."
+   ]
+  },
+  {
+   "word": "awan",
+   "meaning": "Gumpalan putih atau abu abu yang terlihat di langit.",
+   "examples": [
+    "Ada awan putih di langit.",
+    "Bentuk awan mirip kapas.",
+    "Hari ini awan bergerak pelan."
+   ]
+  },
+  {
+   "word": "hujan",
+   "meaning": "Air yang turun dari langit.",
+   "examples": [
+    "Suara hujan terdengar lembut.",
+    "Kami melihat hujan dari jendela.",
+    "Setelah hujan jalan menjadi basah."
+   ]
+  },
+  {
+   "word": "angin",
+   "meaning": "Udara yang bergerak dan terasa di kulit.",
+   "examples": [
+    "Daun bergerak kena angin.",
+    "Pagi ini angin terasa sejuk.",
+    "Tirai bergerak karena angin."
+   ]
+  },
+  {
+   "word": "kelas",
+   "meaning": "Ruangan tempat murid belajar bersama.",
+   "examples": [
+    "Kami masuk ke kelas pagi tadi.",
+    "Meja ada di kelas itu.",
+    "Guru tersenyum di kelas."
+   ]
+  },
+  {
+   "word": "buku",
+   "meaning": "Kumpulan halaman untuk dibaca atau ditulis.",
+   "examples": [
+    "Aku membawa buku ke sekolah.",
+    "Sampul buku itu biru.",
+    "Di meja ada buku baru."
+   ]
+  },
+  {
+   "word": "pensil",
+   "meaning": "Alat untuk menulis atau menggambar.",
+   "examples": [
+    "Aku meraut pensil di pagi hari.",
+    "Kotak pensil ada di tas.",
+    "Adik meminjam pensil merah."
+   ]
+  },
+  {
+   "word": "tas",
+   "meaning": "Tempat membawa buku dan barang kecil.",
+   "examples": [
+    "Aku menaruh buku di tas.",
+    "Warna tas itu kuning.",
+    "Ibu membeli tas baru."
+   ]
+  },
+  {
+   "word": "bola",
+   "meaning": "Benda bulat untuk permainan.",
+   "examples": [
+    "Aku menendang bola di halaman.",
+    "Anak itu mengejar bola merah.",
+    "Bola itu masuk ke keranjang."
+   ]
+  },
+  {
+   "word": "boneka",
+   "meaning": "Mainan berbentuk orang atau hewan.",
+   "examples": [
+    "Adik memeluk boneka saat tidur.",
+    "Mata boneka itu besar.",
+    "Aku menaruh boneka di kursi."
+   ]
+  },
+  {
+   "word": "merah",
+   "meaning": "Warna seperti buah tomat matang.",
+   "examples": [
+    "Baju aku merah hari ini.",
+    "Pensil merah ada di meja.",
+    "Balon itu merah sekali."
+   ]
+  },
+  {
+   "word": "biru",
+   "meaning": "Warna seperti langit cerah.",
+   "examples": [
+    "Tas baru adik biru.",
+    "Aku memilih krayon biru.",
+    "Topi itu biru tua."
+   ]
+  },
+  {
+   "word": "kuning",
+   "meaning": "Warna seperti pisang matang.",
+   "examples": [
+    "Daun itu kuning hari ini.",
+    "Aku memakai baju kuning.",
+    "Mobil mainan itu kuning."
+   ]
+  },
+  {
+   "word": "lari",
+   "meaning": "Bergerak cepat dengan kaki.",
+   "examples": [
+    "Aku suka lari di lapangan.",
+    "Anak kecil lari ke taman.",
+    "Saat hujan reda kami lari pulang."
+   ]
+  },
+  {
+   "word": "duduk",
+   "meaning": "Berada di atas kursi atau lantai dengan badan tegak.",
+   "examples": [
+    "Aku duduk dekat jendela.",
+    "Adik duduk di karpet.",
+    "Kami duduk sambil membaca."
+   ]
+  },
+  {
+   "word": "tidur",
+   "meaning": "Memejamkan mata untuk beristirahat.",
+   "examples": [
+    "Adik tidur siang sebentar.",
+    "Kucing itu tidur di sofa.",
+    "Aku mau tidur lebih awal."
+   ]
+  },
+  {
+   "word": "mandi",
+   "meaning": "Membersihkan badan dengan air.",
+   "examples": [
+    "Aku mandi sebelum sekolah.",
+    "Adik mandi dengan air hangat.",
+    "Setelah bermain aku mandi."
+   ]
+  },
+  {
+   "word": "senang",
+   "meaning": "Hati terasa ringan dan gembira.",
+   "examples": [
+    "Aku senang mendapat gambar baru.",
+    "Adik senang bermain bola.",
+    "Ibu senang melihat kamar rapi."
+   ]
+  },
+  {
+   "word": "takut",
+   "meaning": "Merasa tidak berani saat ada hal yang membuat cemas.",
+   "examples": [
+    "Aku takut saat lampu mati.",
+    "Adik takut pada suara keras.",
+    "Jangan takut mencoba lagi."
+   ]
+  },
+  {
+   "word": "panas",
+   "meaning": "Terasa sangat hangat pada kulit.",
+   "examples": [
+    "Siang ini panas sekali.",
+    "Sup itu panas jadi tunggu dulu.",
+    "Setelah lari badan terasa panas."
+   ]
+  },
+  {
+   "word": "dingin",
+   "meaning": "Terasa sejuk dan tidak hangat.",
+   "examples": [
+    "Air ini dingin sekali.",
+    "Pagi hari dingin di halaman.",
+    "Es membuat jus jadi dingin."
+   ]
+  },
+  {
+   "word": "bersih",
+   "meaning": "Tidak kotor dan enak dilihat.",
+   "examples": [
+    "Kelas kami bersih hari ini.",
+    "Tangan harus bersih sebelum makan.",
+    "Baju putih itu bersih sekali."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "cermat",
+   "meaning": "teliti dan hati-hati dalam bekerja atau menilai",
+   "examples": [
+    "Dia cermat saat memeriksa angka.",
+    "Pembaca cermat mudah menemukan rincian penting.",
+    "Sikap cermat membuat laporan lebih rapi."
+   ]
+  },
+  {
+   "word": "tangguh",
+   "meaning": "kuat menghadapi kesulitan dan tetap mampu bertahan",
+   "examples": [
+    "Tim itu tangguh menghadapi jadwal padat.",
+    "Ia tetap tangguh saat tugas menumpuk.",
+    "Wataknya tangguh dan tidak mudah menyerah."
+   ]
+  },
+  {
+   "word": "tekun",
+   "meaning": "rajin dan terus berusaha tanpa mudah bosan",
+   "examples": [
+    "Siswa tekun biasanya cepat berkembang.",
+    "Ia tekun berlatih setiap sore.",
+    "Sikap tekun membantu mencapai target."
+   ]
+  },
+  {
+   "word": "santun",
+   "meaning": "halus dan sopan dalam tutur serta perilaku",
+   "examples": [
+    "Ucapannya santun kepada semua orang.",
+    "Anak itu santun saat bertanya.",
+    "Diskusi terasa nyaman karena semua santun."
+   ]
+  },
+  {
+   "word": "jujur",
+   "meaning": "sesuai kenyataan, tidak dibuat-buat atau menipu",
+   "examples": [
+    "Jawaban jujur lebih dihargai guru.",
+    "Ia jujur tentang kesalahannya.",
+    "Sikap jujur membangun kepercayaan."
+   ]
+  },
+  {
+   "word": "luwes",
+   "meaning": "mudah menyesuaikan diri dan tidak kaku",
+   "examples": [
+    "Pembicara itu luwes menjawab pertanyaan.",
+    "Gayanya luwes namun tetap sopan.",
+    "Ia luwes bergaul dengan teman baru."
+   ]
+  },
+  {
+   "word": "mantap",
+   "meaning": "kuat, yakin, dan tidak mudah goyah",
+   "examples": [
+    "Langkahnya mantap menuju ruang ujian.",
+    "Rencananya mantap setelah dibahas bersama.",
+    "Suaranya mantap saat presentasi."
+   ]
+  },
+  {
+   "word": "sigap",
+   "meaning": "cepat bertindak dan siap menghadapi keadaan",
+   "examples": [
+    "Petugas sigap membantu pengunjung.",
+    "Ia sigap menangkap inti masalah.",
+    "Tim sigap menata ruangan sebelum acara."
+   ]
+  },
+  {
+   "word": "mutakhir",
+   "meaning": "paling baru sesuai perkembangan terakhir",
+   "examples": [
+    "Data mutakhir diperlukan untuk analisis.",
+    "Mereka mencari informasi mutakhir setiap pagi.",
+    "Laporan mutakhir memudahkan keputusan."
+   ]
+  },
+  {
+   "word": "selaras",
+   "meaning": "sesuai dan sejalan satu sama lain",
+   "examples": [
+    "Warna itu selaras dengan tema ruangan.",
+    "Pendapat mereka selaras dalam rapat.",
+    "Tujuan pribadi harus selaras dengan aturan."
+   ]
+  },
+  {
+   "word": "mutu",
+   "meaning": "tingkat baik buruknya suatu hal",
+   "examples": [
+    "Sekolah itu menjaga mutu pengajaran.",
+    "Kami membahas mutu layanan setiap bulan.",
+    "Pembaca menilai mutu tulisan dari ketelitian."
+   ]
+  },
+  {
+   "word": "dampak",
+   "meaning": "pengaruh yang timbul akibat suatu hal",
+   "examples": [
+    "Perubahan kecil bisa memberi dampak besar.",
+    "Guru menjelaskan dampak kebiasaan membaca.",
+    "Kami menimbang dampak sebelum memilih."
+   ]
+  },
+  {
+   "word": "gagasan",
+   "meaning": "hasil pemikiran yang dapat dikembangkan",
+   "examples": [
+    "Ia menyampaikan gagasan dengan jelas.",
+    "Gagasan baru sering muncul saat diskusi.",
+    "Kami mencatat setiap gagasan menarik."
+   ]
+  },
+  {
+   "word": "peluang",
+   "meaning": "kesempatan baik untuk melakukan sesuatu",
+   "examples": [
+    "Kursus itu membuka peluang kerja.",
+    "Ia melihat peluang di bidang desain.",
+    "Peluang belajar ada di mana saja."
+   ]
+  },
+  {
+   "word": "tantangan",
+   "meaning": "hal sulit yang mendorong kemampuan",
+   "examples": [
+    "Soal itu menjadi tantangan yang seru.",
+    "Ia menyukai tantangan yang masuk akal.",
+    "Tantangan baru membuat tim berkembang."
+   ]
+  },
+  {
+   "word": "tujuan",
+   "meaning": "sasaran yang ingin dicapai",
+   "examples": [
+    "Kami menetapkan tujuan sebelum bekerja.",
+    "Tujuan utama rapat sudah jelas.",
+    "Belajar terasa ringan jika tujuan pasti."
+   ]
+  },
+  {
+   "word": "manfaat",
+   "meaning": "kegunaan yang memberi kebaikan",
+   "examples": [
+    "Membaca rutin memberi manfaat besar.",
+    "Ia menjelaskan manfaat latihan singkat.",
+    "Kami mencari manfaat dari setiap kegiatan."
+   ]
+  },
+  {
+   "word": "risiko",
+   "meaning": "kemungkinan akibat kurang menguntungkan",
+   "examples": [
+    "Setiap keputusan memiliki risiko tertentu.",
+    "Guru membahas risiko menunda tugas.",
+    "Mereka memahami risiko sebelum mencoba."
+   ]
+  },
+  {
+   "word": "bukti",
+   "meaning": "sesuatu yang menunjukkan kebenaran",
+   "examples": [
+    "Foto itu menjadi bukti sederhana.",
+    "Kami mencari bukti sebelum menyimpulkan.",
+    "Bukti kuat membuat argumen meyakinkan."
+   ]
+  },
+  {
+   "word": "wacana",
+   "meaning": "pembahasan atau gagasan yang sedang dibicarakan",
+   "examples": [
+    "Wacana itu muncul dalam forum sekolah.",
+    "Banyak orang tertarik pada wacana baru.",
+    "Kami mengikuti wacana tentang literasi."
+   ]
+  },
+  {
+   "word": "kapasitas",
+   "meaning": "kemampuan atau daya tampung",
+   "examples": [
+    "Aula itu memiliki kapasitas besar.",
+    "Ia bekerja sesuai kapasitas tim.",
+    "Kapasitas penyimpanan ponsel cepat penuh."
+   ]
+  },
+  {
+   "word": "akses",
+   "meaning": "jalan atau kesempatan untuk memperoleh sesuatu",
+   "examples": [
+    "Perpustakaan memberi akses ke banyak buku.",
+    "Jalan baru memperbaiki akses ke taman.",
+    "Akses informasi kini makin mudah."
+   ]
+  },
+  {
+   "word": "menilai",
+   "meaning": "memberi pertimbangan tentang kualitas atau keadaan",
+   "examples": [
+    "Guru menilai tulisan itu jelas.",
+    "Kami menilai hasil kerja bersama.",
+    "Pembaca menilai isi sebelum gaya."
+   ]
+  },
+  {
+   "word": "menelaah",
+   "meaning": "mempelajari dengan cermat untuk memahami",
+   "examples": [
+    "Tim menelaah data sebelum rapat.",
+    "Ia menelaah aturan dengan saksama.",
+    "Kami menelaah contoh agar paham."
+   ]
+  },
+  {
+   "word": "mengamati",
+   "meaning": "melihat dengan saksama untuk mengetahui",
+   "examples": [
+    "Anak itu mengamati semut di halaman.",
+    "Kami mengamati perubahan setiap minggu.",
+    "Peneliti mengamati pola dari jauh."
+   ]
+  },
+  {
+   "word": "menyusun",
+   "meaning": "menata bagian-bagian menjadi urutan yang baik",
+   "examples": [
+    "Mereka menyusun jadwal untuk pekan depan.",
+    "Ia menyusun buku berdasarkan tema.",
+    "Kami menyusun argumen secara runtut."
+   ]
+  },
+  {
+   "word": "merancang",
+   "meaning": "membuat rencana sebelum pelaksanaan",
+   "examples": [
+    "Tim merancang kegiatan akhir bulan.",
+    "Ia merancang poster yang sederhana.",
+    "Kami merancang langkah sebelum mulai."
+   ]
+  },
+  {
+   "word": "mengelola",
+   "meaning": "mengatur dan menjalankan dengan baik",
+   "examples": [
+    "Mereka mengelola waktu dengan baik.",
+    "Sekolah mengelola arsip secara digital.",
+    "Ia belajar mengelola uang saku."
+   ]
+  },
+  {
+   "word": "menempuh",
+   "meaning": "melalui atau menjalani untuk mencapai tujuan",
+   "examples": [
+    "Ia menempuh jalan kecil ke kelas.",
+    "Banyak siswa menempuh kursus tambahan.",
+    "Kami menempuh proses yang cukup panjang."
+   ]
+  },
+  {
+   "word": "memupuk",
+   "meaning": "menumbuhkan dan memperkuat secara bertahap",
+   "examples": [
+    "Orang tua memupuk kebiasaan membaca.",
+    "Sekolah memupuk rasa ingin tahu.",
+    "Kami memupuk kerja sama sejak awal."
+   ]
+  },
+  {
+   "word": "menekan",
+   "meaning": "membuat menjadi lebih rendah atau berkurang",
+   "examples": [
+    "Langkah itu bisa menekan biaya cetak.",
+    "Kami berusaha menekan waktu tunggu.",
+    "Kebiasaan rapi membantu menekan kekacauan."
+   ]
+  },
+  {
+   "word": "memicu",
+   "meaning": "menyebabkan sesuatu mulai terjadi",
+   "examples": [
+    "Pertanyaan sederhana dapat memicu diskusi.",
+    "Cuaca cerah memicu semangat berlatih.",
+    "Buku itu memicu rasa ingin tahu."
+   ]
+  },
+  {
+   "word": "mencakup",
+   "meaning": "meliputi beberapa bagian dalam satu lingkup",
+   "examples": [
+    "Materi ujian mencakup tiga bab.",
+    "Layanan itu mencakup konsultasi dasar.",
+    "Aturan baru mencakup semua peserta."
+   ]
+  },
+  {
+   "word": "menyoroti",
+   "meaning": "memberi perhatian khusus pada sesuatu",
+   "examples": [
+    "Artikel itu menyoroti perubahan kebiasaan belajar.",
+    "Guru menyoroti bagian yang kurang jelas.",
+    "Laporan itu menyoroti kebutuhan siswa."
+   ]
+  },
+  {
+   "word": "menuntut",
+   "meaning": "memerlukan sesuatu sebagai syarat penting",
+   "examples": [
+    "Tugas ini menuntut ketelitian tinggi.",
+    "Peran itu menuntut kerja sama.",
+    "Bidang desain menuntut ide segar."
+   ]
+  },
+  {
+   "word": "mencerminkan",
+   "meaning": "menunjukkan keadaan atau sifat yang serupa",
+   "examples": [
+    "Sikapnya mencerminkan rasa tanggung jawab.",
+    "Data itu mencerminkan perubahan minat.",
+    "Pilihan kata mencerminkan tingkat pemahaman."
+   ]
+  },
+  {
+   "word": "memadai",
+   "meaning": "cukup untuk memenuhi kebutuhan",
+   "examples": [
+    "Ruangan itu memadai untuk diskusi kecil.",
+    "Bekal kami memadai sampai sore.",
+    "Penjelasannya memadai bagi pemula."
+   ]
+  },
+  {
+   "word": "efisien",
+   "meaning": "hemat waktu, tenaga, atau biaya",
+   "examples": [
+    "Cara itu efisien untuk kerja harian.",
+    "Tim efisien saat berbagi tugas.",
+    "Rute ini efisien pada jam pagi."
+   ]
+  },
+  {
+   "word": "relevan",
+   "meaning": "berhubungan erat dengan pokok pembahasan",
+   "examples": [
+    "Contoh itu relevan dengan topik utama.",
+    "Data lama tidak selalu relevan kini.",
+    "Pertanyaanmu sangat relevan untuk diskusi."
+   ]
+  },
+  {
+   "word": "konsisten",
+   "meaning": "tetap sesuai dengan pendirian atau pola",
+   "examples": [
+    "Ia konsisten datang tepat waktu.",
+    "Gaya tulisannya konsisten dari awal.",
+    "Hasil baik perlu usaha konsisten."
+   ]
+  }
+ ]
+}

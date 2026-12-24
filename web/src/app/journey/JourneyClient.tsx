@@ -23,6 +23,8 @@ import { useLang } from "@/lib/lang-context";
 import { sfx } from "@/lib/game-sfx";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { QText } from "@/components/play/QText";
+import { JourneyGate, journeyCopy } from "@/lib/journey/journey-i18n";
+import { useStarterWords } from "./demo-words";
 
 type Frame = "plain" | "silver" | "gold" | "rainbow" | "diamond";
 const FRAMES: Frame[] = ["plain", "silver", "gold", "rainbow", "diamond"];
@@ -111,8 +113,11 @@ function scriptOf(text: string): string {
 export function maskedMeaning(card: { word: string; meaning: string }): string {
   const w = card.word.trim();
   const text = promptMeaning(card.meaning);
-  if (w.length < 2) return text;
   const esc = w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // Scripts written without spaces (Chinese, Japanese, Thai): a word has no letter
+  // edges to find, so it is hidden wherever it appears (a one-character word too).
+  if (/^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}]+$/u.test(w)) return text.replace(new RegExp(esc, "gu"), "____");
+  if (w.length < 2) return text;
   const he = /[א-ת]/.test(w);
   // A letter of the word's own script, for the edges of the word.
   const L = he ? "\\u05D0-\\u05EA" : "\\p{L}";
@@ -209,7 +214,8 @@ const DEMO_EN: Array<[string, string]> = [
   ["adventure", "Something new and exciting that happens to us"], ["trail", "A narrow path that people walk on"], ["footprints", "The marks that stay on the ground after someone walks there"], ["cave", "A large hole inside a mountain or under the ground"],
   ["treasure", "Precious things that are kept in a hidden place"], ["lighthouse", "A tower with a light that shows ships the way"], ["cliff", "A high and steep rock"], ["oasis", "A green place with water in the middle of the desert"],
 ];
-export function demoData(lang = "he"): Data {
+/** `own`: the sample words in the screen's language when it is neither Hebrew nor English (the starter words, demo-words.ts). */
+export function demoData(lang = "he", own?: Array<[string, string]> | null): Data {
   const HE: Array<[string, string, number, Frame | null]> = [
     ["שורש", "החלק של הצמח שנמצא באדמה ושותה ממנה מים", 3, "diamond"], ["מסע", "דרך ארוכה שעוברים ממקום למקום", 3, "rainbow"],
     ["אומץ", "הכוח לעשות דבר גם כשמפחדים", 3, "gold"], ["מפה", "ציור של מקום שמראה איפה כל דבר נמצא", 3, "gold"],
@@ -218,10 +224,11 @@ export function demoData(lang = "he"): Data {
     ["הרפתקה", "משהו מרגש וחדש שקורה לנו", 2, null], ["שביל", "דרך צרה שהולכים בה ברגל", 2, null], ["עקבות", "הסימנים שנשארים על האדמה אחרי שהולכים", 1, null], ["מערה", "חלל גדול בתוך הר או סלע", 1, null],
     ["אוצר", "דברים יקרים ששמורים במקום נסתר", 0, null], ["מגדלור", "מגדל עם אור שמראה לספינות את הדרך", 0, null], ["צוק", "סלע גבוה ותלול", 0, null], ["נווה", "מקום ירוק עם מים באמצע המדבר", 0, null],
   ];
-  const W = lang === "he" ? HE : HE.map(([, , stars, frame], i) => [DEMO_EN[i % DEMO_EN.length][0], DEMO_EN[i % DEMO_EN.length][1], stars, frame] as [string, string, number, Frame | null]);
+  const words = lang !== "he" && lang !== "en" && own && own.length >= HE.length ? own : DEMO_EN;
+  const W = lang === "he" ? HE : HE.map(([, , stars, frame], i) => [words[i % words.length][0], words[i % words.length][1], stars, frame] as [string, string, number, Frame | null]);
   const today = "2026-11-14";
   const cards: CardView[] = W.map(([word, meaning, stars, frame], i) => ({
-    id: "demo" + i, word, language: lang === "he" ? "Hebrew" : "English", meaning, foundDay: "2026-0" + (1 + (i % 9)) + "-1" + (i % 9),
+    id: "demo" + i, word, language: lang === "he" ? "Hebrew" : words === DEMO_EN ? "English" : lang, meaning, foundDay: "2026-0" + (1 + (i % 9)) + "-1" + (i % 9),
     stars, known: !!frame, frame: frame ?? "plain", dueDay: i % 3 === 0 || !frame ? today : "2027-01-01", due: (i % 3 === 0 || !frame) && i !== 17,
   }));
   const frameCoins: Record<Frame, number> = { plain: 10, silver: 30, gold: 70, rainbow: 150, diamond: 310 };
@@ -241,15 +248,25 @@ export function demoResult(q: Question, right: boolean): Result {
   return { correct: true, event: stars >= 3 ? "known" : "star", frameUp: null, card: { ...card, stars, known: stars >= 3 }, coinsUp: stars >= 3 ? 10 : 0 };
 }
 
-export function JourneyClient({ demo = false }: { demo?: boolean }) {
+/** The screen texts in `lang`: Hebrew and English inline, every other language from its file (lib/journey/journey-i18n.ts). */
+export const indexCopy = (lang: string): Copy => COPY[lang] ?? journeyCopy(lang, "index", COPY.en) ?? COPY.en;
+
+/** The page: the screen's language loads first (every UI language, Gadi 2026-12-24). */
+export function JourneyClient(props: { demo?: boolean }) {
+  const { lang } = useLang();
+  return <JourneyGate lang={lang}><JourneyIndex {...props} /></JourneyGate>;
+}
+
+function JourneyIndex({ demo = false }: { demo?: boolean }) {
   const { user: realUser, loading: authLoading, familyRole } = useAuth();
   const [kidsMode] = useKidsMode();
   const forChild = familyRole === "kid" || kidsMode;
   const user = demo ? null : realUser;
   const { lang, dir } = useLang();
-  const c = COPY[lang] ?? COPY.en;
+  const c = indexCopy(lang);
   const [realData, setData] = useState<Data | null>(null);
-  const demoSet = useMemo(() => demoData(lang), [lang]);
+  const own = useStarterWords(lang, demo);
+  const demoSet = useMemo(() => demoData(lang, own), [lang, own]);
   const data = demo ? demoSet : realData;
   const [state, setState] = useState<"loading" | "ready" | "failed">(demo ? "ready" : "loading");
   const [queue, setQueue] = useState<Question[] | null>(null);

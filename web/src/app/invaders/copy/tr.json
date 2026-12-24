@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Kılıkçı Kelimeler",
+  "sub": "Kılık değiştirmiş kelimeler gökten iniyor. Yalnız bu kelimenin gerçek anlamlarını yakala.",
+  "start": "Başla",
+  "loading": "Kelimeler yükleniyor",
+  "notOpen": "Bu oyun hâlâ yapılıyor. Şimdilik yalnız test edenlere açık.",
+  "noWords": "Bu oyun için henüz kelime yok.",
+  "yourWord": "{n} kelimeden {i}.",
+  "goal": {
+   "one": "{n} anlamın hepsini yakala, kılıkçılara dikkat et",
+   "other": "{n} anlamın hepsini yakala, kılıkçılara dikkat et"
+  },
+  "go": "Haydi",
+  "tip": "{w} kelimesinin anlamlarını yakala",
+  "impostor": "Kılıkçı! Bu, {w} kelimesi",
+  "allFound": "Bütün anlamları yakaladın!",
+  "someFound": {
+   "one": "{n} anlamdan {k} tanesini yakaladın",
+   "other": "{n} anlamdan {k} tanesini yakaladın"
+  },
+  "missed": "Buna sonra yine döneriz",
+  "knownNow": "Artık bunu biliyorsun",
+  "next": "Sıradaki kelime",
+  "more": "Daha fazla kelime",
+  "back": "Oyunlara dön",
+  "hear": "Kelimeyi dinle",
+  "roundDone": "Tur bitti!",
+  "newToday": {
+   "one": "Bugün {n} yeni anlamla tanıştın",
+   "other": "Bugün {n} yeni anlamla tanıştın"
+  },
+  "newTodayNone": "Bugün zaten bildiğin anlamları çalıştın",
+  "speed": "Hız",
+  "speedName": {
+   "slow": "Yavaş",
+   "mid": "Orta",
+   "fast": "Hızlı"
+  }
+ }
+}

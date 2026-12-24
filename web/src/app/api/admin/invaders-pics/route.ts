@@ -5,7 +5,8 @@ import { getAdminDb, getDefaultBucket } from "@/lib/firebase-admin";
 import { logAiUsage, IMAGE_MODEL, IMAGE_COST } from "@/lib/ai-cost";
 import { adminBudgetExceeded } from "@/lib/ai-budget";
 import { kidsBriefImage, kidsSceneImage } from "@/lib/classroom-image";
-import { INV_SETS, INV_VARIANTS } from "@/lib/invaders/content";
+import { INV_VARIANTS } from "@/lib/invaders/content";
+import { invSet } from "@/lib/invaders/sets";
 import { INV_SCENE, invPicKey, invSceneKey, variantBrief } from "@/lib/invaders/keys";
 import { baseOf } from "@/lib/invaders/rules";
 
@@ -31,7 +32,7 @@ export const maxDuration = 300;
 type Task = { w: string; id: string; v: number; brief: string; key: string };
 
 function tasksOf(lang: string, only?: Set<string>): Task[] {
-  const set = INV_SETS[lang];
+  const set = invSet(lang);
   if (!set) return [];
   const out: Task[] = [];
   for (const word of set.words) {
@@ -91,7 +92,7 @@ export async function POST(req: NextRequest) {
     // { redraw: ["word:id:variant", ...] }: draw these again although they exist (a picture that came out wrong)
     if (Array.isArray(b.redraw)) redraw = new Set(b.redraw.filter((x): x is string => typeof x === "string").slice(0, 20));
   } catch { /* defaults */ }
-  if (!INV_SETS[lang]) return NextResponse.json({ error: "unknown_lang" }, { status: 400 });
+  if (!invSet(lang)) return NextResponse.json({ error: "unknown_lang" }, { status: 400 });
 
   // { scene: true }: the game's own art (the sky, the unmasked impostor), once.
   if (scene) {

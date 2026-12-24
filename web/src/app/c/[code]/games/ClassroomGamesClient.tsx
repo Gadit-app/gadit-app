@@ -20,6 +20,7 @@ import Link from "next/link";
 import { useLang } from "@/lib/lang-context";
 import { useHref } from "@/lib/href";
 import { BackLink } from "@/components/BackLink";
+import { ensurePlayContent } from "@/lib/play-content/remote";
 import type { PlayT } from "@/components/play/GameQuiz";
 import { GameTwinTrap } from "@/components/play/GameTwinTrap";
 import { GameTimeTraveler } from "@/components/play/GameTimeTraveler";
@@ -1150,6 +1151,15 @@ export function ClassroomGamesClient({ code }: { code: string }) {
   const [skin, setSkin] = useState<string | null>(null);
   useEffect(() => { setSkin(readStashedSkin(code)); }, [code]);
   const skinVars = skinStyleVars(skin);
+  // The 37 languages beyond he/en/ar/ru keep their rounds in files; a game
+  // starts only after they load, or a class in Greek played English rounds
+  // (2026-12-24).
+  const [contentReady, setContentReady] = useState(["en", "he", "ar", "ru"].includes(lang));
+  useEffect(() => {
+    let alive = true;
+    void ensurePlayContent(lang).then(() => { if (alive) setContentReady(true); });
+    return () => { alive = false; };
+  }, [lang]);
 
   // When the player exits a game, return to the games hub. Same UX as
   // /play but without the streak update side-effect.
@@ -1215,6 +1225,8 @@ export function ClassroomGamesClient({ code }: { code: string }) {
               <button
                 type="button"
                 onClick={() => setActive(g.id)}
+                disabled={!contentReady}
+                aria-busy={!contentReady}
                 className={`wb-play-card wb-play-card-${g.accent}`}
               >
                 <span className="wb-play-card-icon">{g.icon}</span>

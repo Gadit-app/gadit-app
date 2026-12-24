@@ -1,0 +1,47 @@
+{
+ "invaders": {
+  "title": "Slova v převleku",
+  "sub": "Z nebe padají definice v převleku. Chytej jen ty pravé ke slovu.",
+  "start": "Start",
+  "loading": "Načítají se slova",
+  "notOpen": "Tahle hra se ještě staví a je zatím jen pro testování.",
+  "noWords": "Pro tuhle hru tu zatím nejsou žádná slova.",
+  "yourWord": "Slovo {i} z {n}",
+  "goal": {
+   "one": "Chyť to, co k tomu slovu opravdu patří. Je toho {n}. Pozor na vetřelce.",
+   "few": "Chyť to, co k tomu slovu opravdu patří. Je toho {n}. Pozor na vetřelce.",
+   "many": "Chyť to, co k tomu slovu opravdu patří. Je toho {n}. Pozor na vetřelce.",
+   "other": "Chyť to, co k tomu slovu opravdu patří. Je toho {n}. Pozor na vetřelce."
+  },
+  "go": "Start",
+  "tip": "Chytej definice slova {w}",
+  "impostor": "Vetřelec! To je slovo {w}",
+  "allFound": "Máš všechny definice!",
+  "someFound": {
+   "one": "Podařilo se chytit {k} z {n} definic",
+   "few": "Podařilo se chytit {k} z {n} definic",
+   "many": "Podařilo se chytit {k} z {n} definic",
+   "other": "Podařilo se chytit {k} z {n} definic"
+  },
+  "missed": "Vrátíme se k tomu",
+  "knownNow": "Teď už to slovo znáš",
+  "next": "Další slovo",
+  "more": "Další slova",
+  "back": "Zpět na hry",
+  "hear": "Poslechni si slovo",
+  "roundDone": "Kolo hotovo!",
+  "newToday": {
+   "one": "Dnes přibyla {n} nová definice",
+   "few": "Dnes přibyly {n} nové definice",
+   "many": "Dnes přibylo {n} nových definic",
+   "other": "Dnes přibylo {n} nových definic"
+  },
+  "newTodayNone": "Dnes sis procvičil definice, které už znáš",
+  "speed": "Rychlost",
+  "speedName": {
+   "slow": "Pomalá",
+   "mid": "Střední",
+   "fast": "Rychlá"
+  }
+ }
+}

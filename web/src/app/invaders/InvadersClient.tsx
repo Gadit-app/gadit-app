@@ -46,7 +46,7 @@ import type { Band } from "@/lib/grade-bands";
 import { baseOf, blockedFor, isBlocked, plainHe } from "@/lib/invaders/rules";
 import type { Clue, SenseEvent, WordState } from "@/lib/invaders/progress";
 import { NiqqudProvider, NiqqudToggle, useNiqqud } from "@/lib/niqqud-display";
-import { invCopy, type InvCopy } from "./inv-i18n";
+import { invCopy, InvGate, type InvCopy } from "./inv-i18n";
 import { FallStage, type Drop } from "./FallStage";
 import { NiqqudDoor, type NqData } from "./NiqqudDoor";
 import { nqCopy } from "./nq-i18n";
@@ -69,8 +69,16 @@ const shownWord = (w: ApiWord, niqqud: boolean) => (niqqud ? w.n ?? w.w : plainH
 /** What is spoken: always the vowelled form, so לָחַם is never read as לֶחֶם. */
 const spokenWord = (w: ApiWord) => w.n ?? w.w;
 
+/** The words are in the screen's language (Gadi 2026-12-24: every game in every language). */
+const RTL = new Set(["he", "ar", "fa"]);
+/** The word's voice: Hebrew in our own voice (always the vowelled form), every other language by its own. */
+const voiceOf = (lang: string) => (lang === "he" ? { audioLang: "he-IL", useOpenAI: true } : { audioLang: lang, useOpenAI: false });
+
 type Mode = "pics" | "mixed" | "words";
 const modeOf = (b: Band | null): Mode => (b === "pre1" || b === "g12" ? "pics" : b === "g34" || !b ? "mixed" : "words");
+/** A set with no picture drawn yet (every language but Hebrew for now) plays its glosses even for the youngest. */
+const modeFor = (base: Mode, d: ApiData | null): Mode =>
+  base === "pics" && d && !d.words.some((w) => w.s.some((s) => s.pics.length)) ? "mixed" : base;
 /** Seconds from the top of the sky to the meadow at medium speed, before the pace. */
 const FALL_S: Record<Mode, number> = { pics: 8, mixed: 6.8, words: 5.8 };
 
@@ -193,12 +201,12 @@ function CardGloss({ g, size }: { g: string; size: number }) {
 }
 function CardWord({ word }: { word: Parameters<typeof shownWord>[0] }) {
   const { on, available } = useNiqqud();
-  return <b dir="rtl">{shownWord(word, available && on)}</b>;
+  return <b dir="auto">{shownWord(word, available && on)}</b>;
 }
 
 /** The words door on the shared falling engine (FallStage): what falls, what a catch means, when the word ends. */
-function Sky({ plan, decoys, mode, speed, avatar, imp, c, onDone, onExit }: {
-  plan: Plan; decoys: Decoy[]; mode: Mode; speed: Speed; avatar: string; imp: string | null; c: InvCopy;
+function Sky({ plan, decoys, mode, speed, avatar, imp, c, lang, onDone, onExit }: {
+  plan: Plan; decoys: Decoy[]; mode: Mode; speed: Speed; avatar: string; imp: string | null; c: InvCopy; lang: string;
   onDone: (r: WordResult) => void; onExit: () => void;
 }) {
   const { on: nqOn, available: nqAvail, nq } = useNiqqud();
@@ -344,8 +352,8 @@ function Sky({ plan, decoys, mode, speed, avatar, imp, c, onDone, onExit }: {
         <SfxToggle className="iv-round" />
         <span className="iv-nq"><NiqqudToggle /></span>
       </div>
-      <div className="iv-word" dir="rtl">
-        <span className="iv-say"><TTSButton text={spokenWord(plan.word)} audioLang="he-IL" ariaLabel={c.hear} className="iv-tts" rate={0.85} useOpenAI /></span>
+      <div className="iv-word" dir={RTL.has(lang) ? "rtl" : "ltr"}>
+        <span className="iv-say"><TTSButton text={spokenWord(plan.word)} {...voiceOf(lang)} ariaLabel={c.hear} className="iv-tts" rate={0.85} /></span>
         <strong>{shownWord(plan.word, niqqud)}</strong>
         <span className="iv-slots">
           {plan.senses.map((p) => {
@@ -385,13 +393,16 @@ function Sky({ plan, decoys, mode, speed, avatar, imp, c, onDone, onExit }: {
 
 /* ---------- the page ---------- */
 /** `demo`: words given straight to the page (a local check of the screen), no sign-in and nothing saved;
- *  `nqDemo` the same for the niqqud door. The words are Hebrew on every screen, so niqqud is always
- *  offered (lib/niqqud-display). */
+ *  `nqDemo` the same for the niqqud door. The words are in the screen's language; niqqud is offered
+ *  on the Hebrew screen only (lib/niqqud-display), and so is the niqqud door. */
 export function InvadersClient({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData } = {}) {
+  const { lang } = useLang();
   return (
-    <NiqqudProvider available lang="he">
-      <InvadersGame demo={demo} nqDemo={nqDemo} />
-    </NiqqudProvider>
+    <InvGate lang={lang}>
+      <NiqqudProvider available={lang === "he"} lang="he">
+        <InvadersGame demo={demo} nqDemo={nqDemo} />
+      </NiqqudProvider>
+    </InvGate>
   );
 }
 
@@ -405,7 +416,7 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
   /** The niqqud door is open (Gadi 2026-11-25): the same sky, avatar and speed. */
   const [nqOpen, setNqOpen] = useState(false);
   const dir = lang === "he" || lang === "ar" || lang === "fa" ? "rtl" : "ltr";
-  const mode = modeOf(memberBand);
+  const baseMode = modeOf(memberBand);
   const { on: nqOn, available: nqAvail, nq } = useNiqqud();
   const niqqud = nqAvail && nqOn;
 
@@ -417,11 +428,12 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
   const [speed, setSpeed] = useState<Speed>("mid");
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the saved choice is read once the profile is known
-    setSpeed(readSpeed(user?.uid, mode));
-  }, [user?.uid, mode]);
+    setSpeed(readSpeed(user?.uid, baseMode));
+  }, [user?.uid, baseMode]);
   const chooseSpeed = (s: Speed) => { setSpeed(s); writeSpeed(user?.uid, s); };
 
   const [data, setData] = useState<ApiData | null>(null);
+  const mode = modeFor(baseMode, data);
   const [error, setError] = useState<"not_open" | "failed" | null>(null);
   const [queue, setQueue] = useState<ApiWord[]>([]);
   const [idx, setIdx] = useState(0);
@@ -434,26 +446,29 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
   const introSay = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
-    if (!demo && (loading || !user || !planReady || lang !== "he")) return;
+    if (!demo && (loading || !user || !planReady)) return;
     let alive = true;
     (async () => {
-      if (demo) { setData(demo); setQueue(orderWords(demo, mode)); setIdx(0); return; }
+      if (demo) { setData(demo); setQueue(orderWords(demo, modeFor(baseMode, demo))); setIdx(0); return; }
       if (!user) return;
       try {
         const token = await user.getIdToken();
-        const r = await fetch(`/api/invaders?lang=${lang}`, { headers: { Authorization: `Bearer ${token}` } });
+        // The words of the screen's language (every UI language has its own set, Gadi 2026-12-24).
+        const r = await fetch(`/api/invaders?lang=${encodeURIComponent(lang)}`, { headers: { Authorization: `Bearer ${token}` } });
         if (!alive) return;
         if (r.status === 403) { setError("not_open"); return; }
         if (!r.ok) { setError("failed"); return; }
-        const d = (await r.json()) as ApiData;
+        const got = (await r.json()) as Partial<ApiData>;
         if (!alive) return;
+        // A language with no set yet answers with no words at all.
+        const d: ApiData = { lang: got.lang ?? lang, scene: got.scene ?? {}, no: got.no ?? [], words: got.words ?? [], progress: got.progress ?? {} };
         setData(d);
-        setQueue(orderWords(d, mode));
+        setQueue(orderWords(d, modeFor(baseMode, d)));
         setIdx(0);
       } catch { if (alive) setError("failed"); }
     })();
     return () => { alive = false; };
-  }, [demo, loading, user, planReady, lang, mode]);
+  }, [demo, loading, user, planReady, lang, baseMode]);
 
   const word = queue[idx] ?? null;
   const avatar = avatarUrl(avatarId) ?? avatarPhotoUrl ?? "/avatars/look-hoodie-1.webp";
@@ -538,7 +553,7 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
       <style>{CSS}</style>
 
       {plan && phase === "play" ? (
-        <Sky key={`${round}:${idx}:${plan.word.w}`} plan={plan} decoys={decoys} mode={mode} speed={speed} avatar={avatar} imp={data?.scene.imp ?? null} c={c} onDone={finish} onExit={toDoor} />
+        <Sky key={`${round}:${idx}:${plan.word.w}`} plan={plan} decoys={decoys} mode={mode} speed={speed} avatar={avatar} imp={data?.scene.imp ?? null} c={c} lang={lang} onDone={finish} onExit={toDoor} />
       ) : null}
 
       {plan && phase === "intro" ? (
@@ -546,8 +561,8 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
           <button type="button" className="iv-round iv-x" onClick={toDoor} aria-label={c.back}>✕</button>
           <div className="iv-card-big">
             <span className="iv-label">{c.yourWord((done % ROUND) + 1, ROUND)}</span>
-            <strong className="iv-big-word" dir="rtl">{shownWord(plan.word, niqqud)}</strong>
-            <span ref={introSay}><TTSButton text={spokenWord(plan.word)} audioLang="he-IL" ariaLabel={c.hear} className="iv-tts" rate={0.85} useOpenAI /></span>
+            <strong className="iv-big-word" dir="auto">{shownWord(plan.word, niqqud)}</strong>
+            <span ref={introSay}><TTSButton text={spokenWord(plan.word)} {...voiceOf(lang)} ariaLabel={c.hear} className="iv-tts" rate={0.85} /></span>
             <NiqqudToggle />
             <p className="iv-goal">{c.goal(plan.senses.length)}</p>
             <button type="button" className="iv-btn" onClick={() => { sfx.whoosh(); setPhase("play"); }}>{c.go}</button>
@@ -559,7 +574,7 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
         <div className="iv-wrap" dir={dir}>
           <button type="button" className="iv-round iv-x" onClick={toDoor} aria-label={c.back}>✕</button>
           <div className="iv-card-big">
-            <strong className="iv-big-word is-small" dir="rtl">{shownWord(plan.word, niqqud)}</strong>
+            <strong className="iv-big-word is-small" dir="auto">{shownWord(plan.word, niqqud)}</strong>
             <span className="iv-title">{result.caught.length === plan.senses.length ? c.allFound : c.someFound(result.caught.length, plan.senses.length)}</span>
             <ul className="iv-senses">
               {plan.senses.map((p) => {
@@ -599,11 +614,11 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
         </div>
       ) : null}
 
-      {phase === "door" && nqOpen ? (
+      {phase === "door" && nqOpen && lang === "he" ? (
         <NiqqudDoor fallS={FALL_S.pics * SPEED_X[speed]} avatar={avatar} imp={data?.scene.imp ?? null} lang={lang} demo={nqDemo} onBack={() => { sfx.whoosh(); setNqOpen(false); }} />
       ) : null}
 
-      {phase === "door" && !nqOpen ? (
+      {phase === "door" && !(nqOpen && lang === "he") ? (
         <div className="iv-wrap is-door" dir={dir}>
           <div className="iv-card-big">
             {data?.scene.imp ? (
@@ -620,10 +635,14 @@ function InvadersGame({ demo, nqDemo }: { demo?: ApiData; nqDemo?: NqData }) {
               ))}
             </div>
             <NiqqudToggle />
-            {lang !== "he" && !demo ? <p className="iv-note">{c.otherLang}</p>
-              : error === "not_open" ? <p className="iv-note">{c.notOpen}</p>
+            {error === "not_open" ? <p className="iv-note">{c.notOpen}</p>
               : error === "failed" || (data && !queue.length) ? <p className="iv-note">{c.noWords}</p>
-              : (
+              // The niqqud door is Hebrew by nature: on every other screen the game is the words alone.
+              : lang !== "he" ? (
+                <button type="button" className="iv-btn" disabled={!word} onClick={() => { sfx.whoosh(); openWord(idx); }}>
+                  {word ? c.start : <WaitText text={c.loading} />}
+                </button>
+              ) : (
                 <div className="iv-doors">
                   <button type="button" className="iv-door" disabled={!word} onClick={() => { sfx.whoosh(); openWord(idx); }}>
                     <b>{nc.doorWords}</b>
@@ -701,6 +720,7 @@ const CSS = `
 .iv-nq{display:inline-flex;align-items:center;background:#fffe;border-radius:999px;box-shadow:0 2px 8px #0003}
 .iv-btn{border:0;border-radius:999px;background:#7c3aed;color:#fff;font:inherit;font-weight:900;font-size:19px;padding:12px 30px;cursor:pointer;box-shadow:0 6px 16px #7c3aed55}
 .iv-btn.is-ghost{background:#eef2f6;color:#14202b;box-shadow:none}
+.iv-btn:disabled{opacity:.6;cursor:default}
 .iv-link{border:0;background:none;font:inherit;color:#5f6b73;font-weight:700;cursor:pointer;text-decoration:underline}
 .iv-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .iv-doors{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}

@@ -1,0 +1,891 @@
+{
+ "lang": "pl",
+ "no": [
+  [
+   "zamek",
+   "klucz:key"
+  ],
+  [
+   "klucz",
+   "zamek:lock"
+  ],
+  [
+   "gwiazda",
+   "figura:shape"
+  ],
+  [
+   "figura",
+   "gwiazda:shape"
+  ],
+  [
+   "zebra",
+   "pas:stripe"
+  ],
+  [
+   "pas",
+   "zebra:crossing"
+  ],
+  [
+   "łapa",
+   "ręka"
+  ],
+  [
+   "czapka",
+   "korona:crown"
+  ],
+  [
+   "piłka",
+   "rakieta:racket"
+  ],
+  [
+   "książka",
+   "blok:pad"
+  ],
+  [
+   "park",
+   "pole:field"
+  ],
+  [
+   "znaczek",
+   "numer:number"
+  ],
+  [
+   "numer",
+   "znaczek:symbol"
+  ],
+  [
+   "zamek",
+   "blok:building"
+  ]
+ ],
+ "words": [
+  {
+   "w": "zamek",
+   "n": "zamek",
+   "t": "places",
+   "s": [
+    {
+     "id": "castle",
+     "g": "duży pałac z wieżami",
+     "b": "a stone castle with towers"
+    },
+    {
+     "id": "zipper",
+     "g": "ząbki do zapinania ubrania",
+     "b": "a zipper on a blue jacket"
+    },
+    {
+     "id": "lock",
+     "g": "część drzwi na klucz",
+     "b": "a door lock with a keyhole"
+    }
+   ]
+  },
+  {
+   "w": "mysz",
+   "n": "mysz",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "mały gryzoń z długim ogonem",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer",
+     "g": "urządzenie do klikania przy komputerze",
+     "b": "a computer mouse beside a laptop"
+    }
+   ]
+  },
+  {
+   "w": "pilot",
+   "n": "pilot",
+   "t": "people",
+   "s": [
+    {
+     "id": "remote",
+     "g": "steruje telewizorem z kanapy",
+     "b": "a TV remote in a child's hand"
+    },
+    {
+     "id": "aviator",
+     "g": "prowadzi samolot w powietrzu",
+     "b": "an airplane pilot in a cockpit"
+    }
+   ]
+  },
+  {
+   "w": "klucz",
+   "n": "klucz",
+   "t": "home",
+   "s": [
+    {
+     "id": "key",
+     "g": "otwiera kłódkę albo drzwi",
+     "b": "a metal key"
+    },
+    {
+     "id": "wrench",
+     "g": "narzędzie do odkręcania śrub",
+     "b": "a wrench turning a bolt"
+    },
+    {
+     "id": "clef",
+     "g": "znak stawiany przy nutach",
+     "b": "a treble clef on music lines"
+    },
+    {
+     "id": "flock",
+     "g": "ptaki lecące w dwa szeregi",
+     "b": "birds flying in two lines in the sky"
+    }
+   ]
+  },
+  {
+   "w": "noga",
+   "n": "noga",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-leg",
+     "g": "część ciała do chodzenia",
+     "b": "a child's leg and foot"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "podpiera stół albo krzesło",
+     "b": "a wooden table leg"
+    }
+   ]
+  },
+  {
+   "w": "język",
+   "n": "język",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "miękka część w ustach",
+     "b": "a child sticking out a tongue"
+    },
+    {
+     "id": "language",
+     "g": "mowa ludzi w kraju"
+    }
+   ]
+  },
+  {
+   "w": "zebra",
+   "n": "zebra",
+   "t": "transport",
+   "s": [
+    {
+     "id": "animal",
+     "g": "pasiasty koń z Afryki",
+     "b": "a zebra on grass"
+    },
+    {
+     "id": "crossing",
+     "g": "pasy dla pieszych",
+     "b": "a black and white pedestrian crossing"
+    }
+   ]
+  },
+  {
+   "w": "gwiazda",
+   "n": "gwiazda",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "świeci na nocnym niebie",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "famous",
+     "g": "bardzo znana osoba"
+    },
+    {
+     "id": "shape",
+     "g": "kształt z ostrymi ramionami",
+     "b": "a yellow five-point star shape"
+    }
+   ]
+  },
+  {
+   "w": "rakieta",
+   "n": "rakieta",
+   "t": "play",
+   "s": [
+    {
+     "id": "space",
+     "g": "leci wysoko w kosmos",
+     "b": "a rocket flying into space"
+    },
+    {
+     "id": "racket",
+     "g": "sprzęt do odbijania piłki",
+     "b": "a tennis racket"
+    }
+   ]
+  },
+  {
+   "w": "para",
+   "n": "para",
+   "t": "nature",
+   "s": [
+    {
+     "id": "steam",
+     "g": "biały obłok nad czajnikiem",
+     "b": "steam rising from a kettle"
+    },
+    {
+     "id": "pair",
+     "g": "dwie rzeczy do kompletu",
+     "b": "two matching socks"
+    }
+   ]
+  },
+  {
+   "w": "pączek",
+   "n": "pączek",
+   "t": "food",
+   "s": [
+    {
+     "id": "doughnut",
+     "g": "słodkie ciasto z nadzieniem",
+     "b": "a jam doughnut"
+    },
+    {
+     "id": "bud",
+     "g": "mała kulka na gałązce",
+     "b": "a tree branch with a bud"
+    }
+   ]
+  },
+  {
+   "w": "korona",
+   "n": "korona",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "crown",
+     "g": "ozdoba na głowie króla",
+     "b": "a golden crown"
+    },
+    {
+     "id": "tree-top",
+     "g": "gałęzie i liście u góry",
+     "b": "the leafy top of a tree"
+    }
+   ]
+  },
+  {
+   "w": "róg",
+   "n": "róg",
+   "t": "home",
+   "s": [
+    {
+     "id": "corner",
+     "g": "miejsce spotkania dwóch ścian",
+     "b": "the inside corner of a room"
+    },
+    {
+     "id": "horn",
+     "g": "twardy szpic na głowie zwierzęcia",
+     "b": "an animal horn on a goat's head"
+    }
+   ]
+  },
+  {
+   "w": "łapa",
+   "n": "łapa",
+   "t": "body",
+   "s": [
+    {
+     "id": "paw",
+     "g": "stopa zwierzęcia z pazurami",
+     "b": "a cat paw"
+    },
+    {
+     "id": "hand",
+     "g": "ręka powiedziana żartobliwie",
+     "b": "a child holding up a hand"
+    }
+   ]
+  },
+  {
+   "w": "pasta",
+   "n": "pasta",
+   "t": "food",
+   "s": [
+    {
+     "id": "toothpaste",
+     "g": "do mycia zębów",
+     "b": "toothpaste on a toothbrush"
+    },
+    {
+     "id": "spread",
+     "g": "smarowidło na kanapkę",
+     "b": "a sandwich spread on bread"
+    },
+    {
+     "id": "shoe-polish",
+     "g": "do czyszczenia butów",
+     "b": "shoe polish and a shoe"
+    }
+   ]
+  },
+  {
+   "w": "znaczek",
+   "n": "znaczek",
+   "t": "school",
+   "s": [
+    {
+     "id": "stamp",
+     "g": "mały obrazek na kopercie",
+     "b": "a postage stamp on an envelope"
+    },
+    {
+     "id": "symbol",
+     "g": "ikonka albo prosty symbol",
+     "b": "a small star icon on a screen"
+    }
+   ]
+  },
+  {
+   "w": "numer",
+   "n": "numer",
+   "t": "school",
+   "s": [
+    {
+     "id": "number",
+     "g": "cyfra albo ich kilka",
+     "b": "the number 27 on a card"
+    },
+    {
+     "id": "act",
+     "g": "krótki występ na scenie",
+     "b": "a child singing on a stage"
+    },
+    {
+     "id": "prank",
+     "g": "niewinny psikus dla śmiechu"
+    }
+   ]
+  },
+  {
+   "w": "figura",
+   "n": "figura",
+   "t": "school",
+   "s": [
+    {
+     "id": "shape",
+     "g": "kształt z linii",
+     "b": "a simple triangle shape"
+    },
+    {
+     "id": "chess-piece",
+     "g": "bierka do gry w szachy",
+     "b": "a chess piece on a board"
+    }
+   ]
+  },
+  {
+   "w": "pole",
+   "n": "pole",
+   "t": "places",
+   "s": [
+    {
+     "id": "field",
+     "g": "ziemia, gdzie coś rośnie",
+     "b": "a farm field with plants"
+    },
+    {
+     "id": "board-space",
+     "g": "jedno miejsce na planszy",
+     "b": "one square on a board game"
+    },
+    {
+     "id": "form-space",
+     "g": "puste miejsce do wpisania",
+     "b": "an empty box to write in"
+    }
+   ]
+  },
+  {
+   "w": "ząb",
+   "n": "ząb",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "twarda część w buzi",
+     "b": "a child's tooth"
+    },
+    {
+     "id": "comb-tooth",
+     "g": "jeden szpic grzebienia",
+     "b": "one tooth of a comb"
+    }
+   ]
+  },
+  {
+   "w": "pas",
+   "n": "pas",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "belt",
+     "g": "trzyma spodnie przy brzuchu",
+     "b": "a belt on trousers"
+    },
+    {
+     "id": "lane",
+     "g": "część jezdni dla aut",
+     "b": "one lane on a road"
+    },
+    {
+     "id": "stripe",
+     "g": "długi wąski ślad koloru",
+     "b": "a long colored stripe"
+    }
+   ]
+  },
+  {
+   "w": "blok",
+   "n": "blok",
+   "t": "school",
+   "s": [
+    {
+     "id": "building",
+     "g": "wysoki dom z mieszkaniami",
+     "b": "a tall apartment block"
+    },
+    {
+     "id": "pad",
+     "g": "zszyte kartki do rysowania",
+     "b": "a drawing pad with blank pages"
+    }
+   ]
+  },
+  {
+   "w": "bąk",
+   "n": "bąk",
+   "t": "play",
+   "s": [
+    {
+     "id": "insect",
+     "g": "gruby owad, co głośno brzęczy",
+     "b": "a bumblebee-like insect flying"
+    },
+    {
+     "id": "top",
+     "g": "zabawka, która się kręci",
+     "b": "a spinning top toy"
+    }
+   ]
+  },
+  {
+   "w": "klatka",
+   "n": "klatka",
+   "t": "home",
+   "s": [
+    {
+     "id": "cage",
+     "g": "dom dla ptaka lub chomika",
+     "b": "a hamster cage"
+    },
+    {
+     "id": "ribcage",
+     "g": "kości chroniące serce w środku"
+    }
+   ]
+  },
+  {
+   "w": "pies",
+   "n": "pies",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "domowe zwierzę, co szczeka",
+     "b": "a brown dog"
+    }
+   ]
+  },
+  {
+   "w": "kot",
+   "n": "kot",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "mruczące zwierzę domowe",
+     "b": "a gray cat"
+    }
+   ]
+  },
+  {
+   "w": "ryba",
+   "n": "ryba",
+   "t": "animals",
+   "s": [
+    {
+     "id": "fish",
+     "g": "zwierzę pływające w wodzie",
+     "b": "a fish in water"
+    }
+   ]
+  },
+  {
+   "w": "mama",
+   "n": "mama",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "kobieta, która ma dziecko",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "tata",
+   "n": "tata",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "mężczyzna, który ma dziecko",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "babcia",
+   "n": "babcia",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "mama mamy albo taty",
+     "b": "a smiling grandmother"
+    }
+   ]
+  },
+  {
+   "w": "ręka",
+   "n": "ręka",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "część ciała do chwytania",
+     "b": "a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "czapka",
+   "n": "czapka",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "miękkie nakrycie głowy",
+     "b": "a winter hat"
+    }
+   ]
+  },
+  {
+   "w": "deszcz",
+   "n": "deszcz",
+   "t": "nature",
+   "s": [
+    {
+     "id": "rain",
+     "g": "krople wody spadające z chmur",
+     "b": "rain falling from clouds"
+    }
+   ]
+  },
+  {
+   "w": "chłopiec",
+   "n": "chłopiec",
+   "t": "people",
+   "s": [
+    {
+     "id": "boy",
+     "g": "mały pan",
+     "b": "a young boy"
+    }
+   ]
+  },
+  {
+   "w": "dziewczynka",
+   "n": "dziewczynka",
+   "t": "people",
+   "s": [
+    {
+     "id": "girl",
+     "g": "mała pani",
+     "b": "a young girl"
+    }
+   ]
+  },
+  {
+   "w": "okno",
+   "n": "okno",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "szklany otwór w ścianie",
+     "b": "a window in a wall"
+    }
+   ]
+  },
+  {
+   "w": "łóżko",
+   "n": "łóżko",
+   "t": "home",
+   "s": [
+    {
+     "id": "bed",
+     "g": "mebel do nocnego odpoczynku",
+     "b": "a bed with a pillow"
+    }
+   ]
+  },
+  {
+   "w": "jabłko",
+   "n": "jabłko",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "często czerwony lub zielony owoc",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "chleb",
+   "n": "chleb",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "bochenek z mąki",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "mleko",
+   "n": "mleko",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "biały napój od krowy",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "biec",
+   "n": "biec",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "poruszać się bardzo szybko",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "czytać",
+   "n": "czytać",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "poznawać słowa z tekstu",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "spać",
+   "n": "spać",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleep",
+     "g": "odpoczywać z zamkniętymi oczami",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "autobus",
+   "n": "autobus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "duży pojazd dla wielu ludzi",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "rower",
+   "n": "rower",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "pojazd z dwoma kołami",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "książka",
+   "n": "książka",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "wiele kartek do czytania",
+     "b": "an open book"
+    }
+   ]
+  },
+  {
+   "w": "kredka",
+   "n": "kredka",
+   "t": "school",
+   "s": [
+    {
+     "id": "crayon",
+     "g": "kolorowy patyczek do rysowania",
+     "b": "a red crayon"
+    }
+   ]
+  },
+  {
+   "w": "radość",
+   "n": "radość",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "miłe uczucie po czymś dobrym",
+     "b": "a smiling happy child"
+    }
+   ]
+  },
+  {
+   "w": "strach",
+   "n": "strach",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "uczucie, gdy chce się schować",
+     "b": "a child hiding behind a chair"
+    }
+   ]
+  },
+  {
+   "w": "złość",
+   "n": "złość",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "uczucie, gdy wszystko denerwuje",
+     "b": "an annoyed child with crossed arms"
+    }
+   ]
+  },
+  {
+   "w": "mały",
+   "n": "mały",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "niewielki rozmiarem",
+     "b": "a small box beside a big box"
+    }
+   ]
+  },
+  {
+   "w": "duży",
+   "n": "duży",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "jest spory rozmiarem",
+     "b": "a big box beside a small box"
+    }
+   ]
+  },
+  {
+   "w": "długi",
+   "n": "długi",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "ciągnie się daleko",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "miejsce z drzewami i alejkami",
+     "b": "a park with trees and paths"
+    }
+   ]
+  },
+  {
+   "w": "piłka",
+   "n": "piłka",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "okrągła rzecz do gry",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "lalka",
+   "n": "lalka",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "zabawka podobna do człowieka",
+     "b": "a doll"
+    }
+   ]
+  }
+ ]
+}

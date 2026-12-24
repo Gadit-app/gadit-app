@@ -5,7 +5,9 @@ import { GaditIcon, type GaditIconName } from "@/components/design/GaditIcon";
 import { useEffect, useRef, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { buildQuizQuestions, type PlayWord } from "@/lib/play-engine";
-import { DUEL_ROUNDS, topicQuestions, type DuelQuestion } from "@/lib/duel";
+import { DUEL_ROUNDS, type DuelQuestion } from "@/lib/duel";
+import { nativeTopicQuestions } from "@/lib/duel-topics";
+import { useKidsMode } from "@/lib/use-kids-mode";
 import { duelCopy } from "./duel-i18n";
 import { DUEL_CSS } from "./duel-css";
 import { DuelGame } from "./DuelGame";
@@ -38,7 +40,10 @@ export function DuelHub({ pool, lang, dir, onExit, initialCode, preset, games }:
   /** The games that can be duelled, offered in the "which words" step. */
   games?: Array<{ id: string; title: string; cover: string; build: () => DuelQuestion[] | null }>;
 }) {
-  const { user } = useAuth();
+  const { user, familyRole } = useAuth();
+  const [kidsMode] = useKidsMode();
+  // The topic words: the kids list for a child (as the games of /play choose it).
+  const kids = kidsMode || familyRole === "kid";
   const t = duelCopy(lang);
   const [screen, setScreen] = useState<Screen>(initialCode ? { kind: "game", code: initialCode } : { kind: "menu" });
   const [msg, setMsg] = useState("");
@@ -46,7 +51,6 @@ export function DuelHub({ pool, lang, dir, onExit, initialCode, preset, games }:
   const [code, setCode] = useState("");
   const searchRef = useRef<{ stop: boolean }>({ stop: false });
   const bucketRef = useRef("");
-  const canTopics = lang === "he" || lang === "en";
 
   const ownQuestions = (): DuelQuestion[] | null => {
     if (pool.length < 4) return null;
@@ -74,13 +78,14 @@ export function DuelHub({ pool, lang, dir, onExit, initialCode, preset, games }:
 
   const startWith = async (mode: Mode, source: "own" | "topic" | "preset", given?: DuelQuestion[] | null) => {
     setMsg("");
-    const questions = given !== undefined ? given : source === "preset" ? preset?.questions ?? null : source === "own" ? ownQuestions() : topicQuestions();
+    // Topic questions are in the interface language, word and definition both (Gadi 2026-12-24).
+    const questions = given !== undefined ? given : source === "preset" ? preset?.questions ?? null : source === "own" ? ownQuestions() : await nativeTopicQuestions(lang, kids);
     if (!questions) { setMsg(t.notEnough); return; }
     if (mode === "local") { setScreen({ kind: "local", questions }); return; }
     setBusy(true);
     try {
       if (mode === "invite") {
-        const j = await api({ action: "create", ...(source === "topic" ? { topic: "all" } : { questions }) });
+        const j = await api({ action: "create", questions });
         setScreen({ kind: "game", code: String(j.code) });
       } else {
         const j = await api({ action: "ghost", bot: true, questions });
@@ -92,7 +97,10 @@ export function DuelHub({ pool, lang, dir, onExit, initialCode, preset, games }:
   const playGhost = async (bot: boolean) => {
     setBusy(true); setMsg("");
     try {
-      const j = await api({ action: "ghost", bot });
+      // Word Bot plays the topic words of the interface language; a recorded
+      // game (after an online search) keeps the server's questions.
+      const questions = bot ? await nativeTopicQuestions(lang, kids) : null;
+      const j = await api({ action: "ghost", bot, ...(questions ? { questions } : {}) });
       setScreen({ kind: "game", code: String(j.code), again: () => void playGhost(bot) });
     } catch (e) { setMsg(errText(e)); setScreen({ kind: "menu" }); } finally { setBusy(false); }
   };
@@ -193,7 +201,7 @@ export function DuelHub({ pool, lang, dir, onExit, initialCode, preset, games }:
           <h2 className="duel-h">{t.sourceTitle}</h2>
           <div className="duel-modes">
             <ModeCard icon="notebook" title={t.srcOwn} desc={t.srcOwnDesc} disabled={busy} onClick={() => void startWith(screen.mode, "own")} />
-            {canTopics && <ModeCard icon="topics" title={t.srcTopic} desc={t.srcTopicDesc} disabled={busy} onClick={() => void startWith(screen.mode, "topic")} />}
+            <ModeCard icon="topics" title={t.srcTopic} desc={t.srcTopicDesc} disabled={busy} onClick={() => void startWith(screen.mode, "topic")} />
           </div>
           {games && games.length > 0 && (
             <>

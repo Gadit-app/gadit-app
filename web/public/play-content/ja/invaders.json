@@ -1,0 +1,895 @@
+{
+ "lang": "ja",
+ "no": [
+  [
+   "口",
+   "歯:tooth"
+  ],
+  [
+   "頭",
+   "耳:ear"
+  ],
+  [
+   "頭",
+   "口:mouth"
+  ],
+  [
+   "家",
+   "窓"
+  ],
+  [
+   "家",
+   "机"
+  ],
+  [
+   "家",
+   "椅子"
+  ],
+  [
+   "パン",
+   "耳:bread-crust"
+  ],
+  [
+   "りんご",
+   "皮:fruit-peel"
+  ],
+  [
+   "電車",
+   "線:railway-line"
+  ],
+  [
+   "店",
+   "お客さん:customer"
+  ],
+  [
+   "おかあさん",
+   "家:family"
+  ],
+  [
+   "おとうさん",
+   "家:family"
+  ],
+  [
+   "おばあさん",
+   "家:family"
+  ],
+  [
+   "きょうだい",
+   "家:family"
+  ],
+  [
+   "靴",
+   "靴下"
+  ],
+  [
+   "帽子",
+   "頭:head"
+  ],
+  [
+   "パン",
+   "ごはん:meal"
+  ],
+  [
+   "お客さん",
+   "友達"
+  ]
+ ],
+ "words": [
+  {
+   "w": "口",
+   "n": "口",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "食べたり話したりするところ",
+     "b": "a smiling child showing an open mouth"
+    },
+    {
+     "id": "opening",
+     "g": "びんやふくろのあいたところ",
+     "b": "the open top of a bottle"
+    }
+   ]
+  },
+  {
+   "w": "耳",
+   "n": "耳",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "音を聞くところ",
+     "b": "a child's ear"
+    },
+    {
+     "id": "cup-handle",
+     "g": "コップの横の持つところ",
+     "b": "a cup with a side handle"
+    },
+    {
+     "id": "bread-crust",
+     "g": "しょくパンのはしのぶぶん",
+     "b": "a slice of bread with brown crust edges"
+    }
+   ]
+  },
+  {
+   "w": "頭",
+   "n": "頭",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "首の上のぶぶん",
+     "b": "a child touching their head"
+    },
+    {
+     "id": "top",
+     "g": "いちばん上のところ",
+     "b": "the top of a tall tree"
+    },
+    {
+     "id": "brains",
+     "g": "考える力"
+    }
+   ]
+  },
+  {
+   "w": "腕",
+   "n": "腕",
+   "t": "body",
+   "s": [
+    {
+     "id": "arm",
+     "g": "手のつけねから先",
+     "b": "an arm from shoulder to hand"
+    },
+    {
+     "id": "skill",
+     "g": "じょうずにする力"
+    }
+   ]
+  },
+  {
+   "w": "皮",
+   "n": "皮",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-skin",
+     "g": "体をおおううすいもの",
+     "b": "skin on a child's hand"
+    },
+    {
+     "id": "fruit-peel",
+     "g": "くだものの外がわ",
+     "b": "an orange with peel partly removed"
+    },
+    {
+     "id": "leather",
+     "g": "くつやかばんのざいりょう",
+     "b": "a brown leather bag"
+    }
+   ]
+  },
+  {
+   "w": "月",
+   "n": "月",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "夜の空で光るまるいもの",
+     "b": "a bright moon in the night sky"
+    },
+    {
+     "id": "month",
+     "g": "三十日くらいの長さ"
+    }
+   ]
+  },
+  {
+   "w": "星",
+   "n": "星",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "夜空で小さく光るもの",
+     "b": "small stars in a dark night sky"
+    },
+    {
+     "id": "star-shape",
+     "g": "五つのとがりの形",
+     "b": "a yellow five-pointed star shape"
+    }
+   ]
+  },
+  {
+   "w": "線",
+   "n": "線",
+   "t": "school",
+   "s": [
+    {
+     "id": "drawn-line",
+     "g": "えんぴつで引いたすじ",
+     "b": "a straight pencil line on paper"
+    },
+    {
+     "id": "railway-line",
+     "g": "電車が走るみちすじ",
+     "b": "train tracks with a train"
+    }
+   ]
+  },
+  {
+   "w": "ごはん",
+   "n": "ごはん",
+   "t": "food",
+   "s": [
+    {
+     "id": "cooked-rice",
+     "g": "たいた白いお米",
+     "b": "a bowl of white rice"
+    },
+    {
+     "id": "meal",
+     "g": "一回ぶんの食事",
+     "b": "a plate with a simple meal"
+    }
+   ]
+  },
+  {
+   "w": "本",
+   "n": "本",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "字や絵を読むもの",
+     "b": "an open picture book"
+    },
+    {
+     "id": "long-counter",
+     "g": "細長いものを数えることば"
+    }
+   ]
+  },
+  {
+   "w": "夢",
+   "n": "夢",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sleep-dream",
+     "g": "ねているあいだに見るもの",
+     "b": "a child sleeping and dreaming of balloons"
+    },
+    {
+     "id": "future-dream",
+     "g": "大きくなってしたいこと"
+    }
+   ]
+  },
+  {
+   "w": "長い",
+   "n": "長い",
+   "t": "size",
+   "s": [
+    {
+     "id": "length-long",
+     "g": "はしからはしまでとおい",
+     "b": "a very long rope"
+    },
+    {
+     "id": "time-long",
+     "g": "おわるまで時間がかかる"
+    }
+   ]
+  },
+  {
+   "w": "高い",
+   "n": "高い",
+   "t": "size",
+   "s": [
+    {
+     "id": "high-up",
+     "g": "地面からずっと上",
+     "b": "a kite high in the sky"
+    },
+    {
+     "id": "expensive",
+     "g": "お金がたくさんいる"
+    },
+    {
+     "id": "high-pitch",
+     "g": "音が上のほうでひびく"
+    }
+   ]
+  },
+  {
+   "w": "薄い",
+   "n": "薄い",
+   "t": "size",
+   "s": [
+    {
+     "id": "thin",
+     "g": "あつみがすくない",
+     "b": "a very thin sheet of paper"
+    },
+    {
+     "id": "pale-color",
+     "g": "色がぼんやりしている",
+     "b": "a pale pink crayon mark"
+    },
+    {
+     "id": "weak-taste",
+     "g": "味がこくない"
+    }
+   ]
+  },
+  {
+   "w": "家",
+   "n": "家",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "人がすんでいるたてもの",
+     "b": "a small house with a roof"
+    },
+    {
+     "id": "family",
+     "g": "いっしょにくらす人たち",
+     "b": "a family standing together"
+    }
+   ]
+  },
+  {
+   "w": "道",
+   "n": "道",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road",
+     "g": "人や車が通るところ",
+     "b": "a road with people walking"
+    },
+    {
+     "id": "method",
+     "g": "うまくするためのやり方"
+    }
+   ]
+  },
+  {
+   "w": "お客さん",
+   "n": "お客さん",
+   "t": "people",
+   "s": [
+    {
+     "id": "visitor",
+     "g": "たずねて来た人",
+     "b": "a child arriving at a house as a guest"
+    },
+    {
+     "id": "customer",
+     "g": "お店で品物を買う人",
+     "b": "a shopper at a store counter"
+    }
+   ]
+  },
+  {
+   "w": "すそ",
+   "n": "すそ",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hem",
+     "g": "ふくの下のはし",
+     "b": "the bottom edge of a skirt"
+    },
+    {
+     "id": "mountain-foot",
+     "g": "山の下の広がるところ",
+     "b": "the wide land at the foot of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "歯",
+   "n": "歯",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "口の中でかむもの",
+     "b": "a smiling mouth showing teeth"
+    },
+    {
+     "id": "gear-tooth",
+     "g": "はぐるまの出っぱり",
+     "b": "a cogwheel with pointed teeth"
+    }
+   ]
+  },
+  {
+   "w": "掛ける",
+   "n": "掛ける",
+   "t": "actions",
+   "s": [
+    {
+     "id": "phone",
+     "g": "でんわで話す",
+     "b": "a child talking on a telephone"
+    },
+    {
+     "id": "wear-glasses",
+     "g": "めがねを目につける",
+     "b": "a child putting on glasses"
+    },
+    {
+     "id": "hang",
+     "g": "上からたらす",
+     "b": "a towel hanging from a hook"
+    }
+   ]
+  },
+  {
+   "w": "引く",
+   "n": "引く",
+   "t": "actions",
+   "s": [
+    {
+     "id": "pull",
+     "g": "手前へうごかす",
+     "b": "a child pulling a wagon"
+    },
+    {
+     "id": "subtract",
+     "g": "数をへらして計算する"
+    }
+   ]
+  },
+  {
+   "w": "乗る",
+   "n": "乗る",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ride-vehicle",
+     "g": "のりもので運ばれる",
+     "b": "a child riding a bus"
+    },
+    {
+     "id": "on-top",
+     "g": "上に体をのせる",
+     "b": "a child sitting on top of a box"
+    }
+   ]
+  },
+  {
+   "w": "入る",
+   "n": "入る",
+   "t": "actions",
+   "s": [
+    {
+     "id": "enter",
+     "g": "外から中へ行く",
+     "b": "a child going into a room"
+    },
+    {
+     "id": "fit",
+     "g": "中にきちんとおさまる",
+     "b": "a toy fitting inside a box"
+    },
+    {
+     "id": "switch-on",
+     "g": "きかいがうごきだす",
+     "b": "a lamp turning on"
+    }
+   ]
+  },
+  {
+   "w": "持つ",
+   "n": "持つ",
+   "t": "actions",
+   "s": [
+    {
+     "id": "hold",
+     "g": "手でささえる",
+     "b": "a child holding a bag"
+    },
+    {
+     "id": "own",
+     "g": "じぶんのものがある"
+    },
+    {
+     "id": "last",
+     "g": "そのままでつづく"
+    }
+   ]
+  },
+  {
+   "w": "ねこ",
+   "n": "ねこ",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "ひげのある小さなどうぶつ",
+     "b": "a small cat with whiskers"
+    }
+   ]
+  },
+  {
+   "w": "いぬ",
+   "n": "いぬ",
+   "t": "animals",
+   "s": [
+    {
+     "id": "dog",
+     "g": "よく人になつくどうぶつ",
+     "b": "a friendly dog wagging its tail"
+    }
+   ]
+  },
+  {
+   "w": "うさぎ",
+   "n": "うさぎ",
+   "t": "animals",
+   "s": [
+    {
+     "id": "rabbit",
+     "g": "耳が長くてぴょんととぶどうぶつ",
+     "b": "a rabbit with long ears jumping"
+    }
+   ]
+  },
+  {
+   "w": "とり",
+   "n": "とり",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "つばさで空をとぶどうぶつ",
+     "b": "a bird flying in the sky"
+    }
+   ]
+  },
+  {
+   "w": "おかあさん",
+   "n": "おかあさん",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "子どもを育てる女の人",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "おとうさん",
+   "n": "おとうさん",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "子どもを育てる男の人",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "おばあさん",
+   "n": "おばあさん",
+   "t": "family",
+   "s": [
+    {
+     "id": "grandmother",
+     "g": "おとうさんかおかあさんのおかあさん",
+     "b": "a smiling grandmother"
+    }
+   ]
+  },
+  {
+   "w": "きょうだい",
+   "n": "きょうだい",
+   "t": "family",
+   "s": [
+    {
+     "id": "siblings",
+     "g": "同じ親の子ども",
+     "b": "two siblings standing together"
+    }
+   ]
+  },
+  {
+   "w": "帽子",
+   "n": "帽子",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "頭にかぶるもの",
+     "b": "a red hat"
+    }
+   ]
+  },
+  {
+   "w": "靴",
+   "n": "靴",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "足にはいて外を歩くもの",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "靴下",
+   "n": "靴下",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "socks",
+     "g": "くつの下にはくぬの",
+     "b": "a pair of socks"
+    }
+   ]
+  },
+  {
+   "w": "川",
+   "n": "川",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "水がながれつづけるところ",
+     "b": "a river flowing between banks"
+    }
+   ]
+  },
+  {
+   "w": "友達",
+   "n": "友達",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "いっしょにあそぶなかま",
+     "b": "two children playing together"
+    }
+   ]
+  },
+  {
+   "w": "先生",
+   "n": "先生",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "学校などで教える人",
+     "b": "a teacher at a blackboard"
+    }
+   ]
+  },
+  {
+   "w": "窓",
+   "n": "窓",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "光や風を入れるところ",
+     "b": "an open window with sunlight"
+    }
+   ]
+  },
+  {
+   "w": "机",
+   "n": "机",
+   "t": "home",
+   "s": [
+    {
+     "id": "desk",
+     "g": "べんきょうで使う台",
+     "b": "a school desk with books"
+    }
+   ]
+  },
+  {
+   "w": "椅子",
+   "n": "椅子",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "すわるためのもの",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "りんご",
+   "n": "りんご",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "赤や青のまるいくだもの",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "パン",
+   "n": "パン",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "こむぎこで作る食べもの",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "電車",
+   "n": "電車",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "線路の上を走るのりもの",
+     "b": "a train on tracks"
+    }
+   ]
+  },
+  {
+   "w": "自転車",
+   "n": "自転車",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "ペダルをこいで進むのりもの",
+     "b": "a child riding a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "えんぴつ",
+   "n": "えんぴつ",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "字や絵を書くもの",
+     "b": "a yellow pencil"
+    }
+   ]
+  },
+  {
+   "w": "ノート",
+   "n": "ノート",
+   "t": "school",
+   "s": [
+    {
+     "id": "notebook",
+     "g": "書いたことをのこす帳面",
+     "b": "an open notebook"
+    }
+   ]
+  },
+  {
+   "w": "うれしい",
+   "n": "うれしい",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "いいことがあって心がはずむ"
+    }
+   ]
+  },
+  {
+   "w": "かなしい",
+   "n": "かなしい",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "いやなことで心がしずむ"
+    }
+   ]
+  },
+  {
+   "w": "たのしい",
+   "n": "たのしい",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fun",
+     "g": "していてわくわくする"
+    }
+   ]
+  },
+  {
+   "w": "公園",
+   "n": "公園",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "木やあそぶものがあるばしょ",
+     "b": "a park with trees and a slide"
+    }
+   ]
+  },
+  {
+   "w": "店",
+   "n": "店",
+   "t": "places",
+   "s": [
+    {
+     "id": "shop",
+     "g": "品物をならべて売るところ",
+     "b": "a small shop with goods on shelves"
+    }
+   ]
+  },
+  {
+   "w": "動物園",
+   "n": "動物園",
+   "t": "places",
+   "s": [
+    {
+     "id": "zoo",
+     "g": "いろいろなどうぶつを見るばしょ",
+     "b": "a zoo with animals and children"
+    }
+   ]
+  },
+  {
+   "w": "ボール",
+   "n": "ボール",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "丸くて投げたりけったりするもの",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "カード",
+   "n": "カード",
+   "t": "play",
+   "s": [
+    {
+     "id": "card",
+     "g": "字や絵がある小さなふだ",
+     "b": "a playing card with a picture"
+    }
+   ]
+  },
+  {
+   "w": "じゃんけん",
+   "n": "じゃんけん",
+   "t": "play",
+   "s": [
+    {
+     "id": "rock-paper-scissors",
+     "g": "手の形で勝ち負けを決めるあそび",
+     "b": "two children playing rock paper scissors"
+    }
+   ]
+  }
+ ]
+}

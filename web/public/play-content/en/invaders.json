@@ -1,0 +1,892 @@
+{
+ "lang": "en",
+ "no": [
+  [
+   "chair",
+   "arm:chair-side"
+  ],
+  [
+   "bed",
+   "spring:coil"
+  ],
+  [
+   "cap",
+   "seal:strip"
+  ],
+  [
+   "teacher",
+   "train:teach"
+  ],
+  [
+   "baby",
+   "little"
+  ],
+  [
+   "park",
+   "game"
+  ],
+  [
+   "beach",
+   "wave:water-shape"
+  ],
+  [
+   "car",
+   "park:leave-vehicle"
+  ],
+  [
+   "book",
+   "letter:alphabet-sign"
+  ],
+  [
+   "fan",
+   "star:famous-person"
+  ],
+  [
+   "orange",
+   "apple"
+  ],
+  [
+   "seal",
+   "cap:top-cover"
+  ],
+  [
+   "chair",
+   "table"
+  ],
+  [
+   "trip",
+   "park:leave-vehicle"
+  ]
+ ],
+ "words": [
+  {
+   "w": "bat",
+   "n": "bat",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "flying animal awake at night",
+     "b": "a small brown bat flying in the dark"
+    },
+    {
+     "id": "sports-tool",
+     "g": "stick for hitting a ball",
+     "b": "a wooden bat beside a ball"
+    }
+   ]
+  },
+  {
+   "w": "duck",
+   "n": "duck",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "water bird with a flat bill",
+     "b": "a duck swimming on a pond"
+    },
+    {
+     "id": "lower-head",
+     "g": "bend down very quickly",
+     "b": "a child bending low under something"
+    }
+   ]
+  },
+  {
+   "w": "seal",
+   "n": "seal",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "sea animal with flippers",
+     "b": "a gray seal on a rock"
+    },
+    {
+     "id": "close",
+     "g": "close something tightly",
+     "b": "two hands pressing a bag shut"
+    },
+    {
+     "id": "strip",
+     "g": "strip that keeps a lid closed",
+     "b": "a juice bottle with a safety strip"
+    }
+   ]
+  },
+  {
+   "w": "mother",
+   "n": "mother",
+   "t": "family",
+   "s": [
+    {
+     "id": "parent-female",
+     "g": "a female parent",
+     "b": "a mother holding a child's hand"
+    }
+   ]
+  },
+  {
+   "w": "father",
+   "n": "father",
+   "t": "family",
+   "s": [
+    {
+     "id": "parent-male",
+     "g": "a male parent",
+     "b": "a father standing with his child"
+    }
+   ]
+  },
+  {
+   "w": "sister",
+   "n": "sister",
+   "t": "family",
+   "s": [
+    {
+     "id": "girl-family",
+     "g": "a girl in your family",
+     "b": "two sisters smiling together"
+    }
+   ]
+  },
+  {
+   "w": "arm",
+   "n": "arm",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-part",
+     "g": "body part from shoulder to hand",
+     "b": "an arm with a hand at the end"
+    },
+    {
+     "id": "chair-side",
+     "g": "side part of a chair",
+     "b": "a chair with two arms"
+    }
+   ]
+  },
+  {
+   "w": "face",
+   "n": "face",
+   "t": "body",
+   "s": [
+    {
+     "id": "head-front",
+     "g": "front of a head",
+     "b": "a child's face from the front"
+    },
+    {
+     "id": "front-side",
+     "g": "front side of a thing",
+     "b": "the front face of a box"
+    },
+    {
+     "id": "turn-toward",
+     "g": "turn toward something",
+     "b": "a child facing a window"
+    }
+   ]
+  },
+  {
+   "w": "hand",
+   "n": "hand",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-part",
+     "g": "body part with fingers",
+     "b": "an open hand with five fingers"
+    }
+   ]
+  },
+  {
+   "w": "leg",
+   "n": "leg",
+   "t": "body",
+   "s": [
+    {
+     "id": "body-part",
+     "g": "body part used for walking",
+     "b": "two legs in shoes"
+    }
+   ]
+  },
+  {
+   "w": "coat",
+   "n": "coat",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "outerwear",
+     "g": "clothes worn over other clothes",
+     "b": "a warm coat on a hanger"
+    },
+    {
+     "id": "fur-layer",
+     "g": "fur covering on an animal",
+     "b": "a dog with a thick coat"
+    },
+    {
+     "id": "outer-layer",
+     "g": "outside layer on something",
+     "b": "a candy with a chocolate coat"
+    }
+   ]
+  },
+  {
+   "w": "cap",
+   "n": "cap",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "soft hat with a brim",
+     "b": "a blue cap with a brim"
+    },
+    {
+     "id": "top-cover",
+     "g": "small top cover",
+     "b": "a bottle with its cap on"
+    }
+   ]
+  },
+  {
+   "w": "ring",
+   "n": "ring",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "jewelry",
+     "g": "band worn on a finger",
+     "b": "a gold ring on a finger"
+    },
+    {
+     "id": "circle",
+     "g": "round shape like a circle",
+     "b": "a ring drawn on paper"
+    },
+    {
+     "id": "bell-sound",
+     "g": "clear sound from a bell or phone",
+     "b": "a phone making a ring sound"
+    }
+   ]
+  },
+  {
+   "w": "star",
+   "n": "star",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-object",
+     "g": "bright object seen at night",
+     "b": "a star in the dark sky"
+    },
+    {
+     "id": "famous-person",
+     "g": "very famous singer or actor",
+     "b": "a smiling star on a stage"
+    },
+    {
+     "id": "shape",
+     "g": "shape with pointed parts",
+     "b": "a yellow star shape"
+    }
+   ]
+  },
+  {
+   "w": "spring",
+   "n": "spring",
+   "t": "nature",
+   "s": [
+    {
+     "id": "season",
+     "g": "season after winter",
+     "b": "flowers blooming in spring"
+    },
+    {
+     "id": "coil",
+     "g": "bouncy metal coil",
+     "b": "a shiny metal spring"
+    },
+    {
+     "id": "jump",
+     "g": "jump up quickly",
+     "b": "a child springing into the air"
+    }
+   ]
+  },
+  {
+   "w": "bark",
+   "n": "bark",
+   "t": "nature",
+   "s": [
+    {
+     "id": "dog-sound",
+     "g": "short sound a dog makes",
+     "b": "a dog with its mouth open barking"
+    },
+    {
+     "id": "tree-covering",
+     "g": "outside covering of a tree",
+     "b": "close-up of rough tree bark"
+    }
+   ]
+  },
+  {
+   "w": "cloud",
+   "n": "cloud",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-shape",
+     "g": "white or gray shape in the sky",
+     "b": "a fluffy cloud in a blue sky"
+    }
+   ]
+  },
+  {
+   "w": "friend",
+   "n": "friend",
+   "t": "people",
+   "s": [
+    {
+     "id": "person-close",
+     "g": "person you like and trust",
+     "b": "two friends playing together"
+    }
+   ]
+  },
+  {
+   "w": "baby",
+   "n": "baby",
+   "t": "people",
+   "s": [
+    {
+     "id": "young-child",
+     "g": "very young child",
+     "b": "a baby sitting on a blanket"
+    }
+   ]
+  },
+  {
+   "w": "teacher",
+   "n": "teacher",
+   "t": "people",
+   "s": [
+    {
+     "id": "school-helper",
+     "g": "person who helps children learn",
+     "b": "a teacher at a classroom board"
+    }
+   ]
+  },
+  {
+   "w": "light",
+   "n": "light",
+   "t": "home",
+   "s": [
+    {
+     "id": "brightness",
+     "g": "brightness from sun or lamp",
+     "b": "light shining through a window"
+    },
+    {
+     "id": "lamp",
+     "g": "thing that shines in a room",
+     "b": "a lamp on a table"
+    },
+    {
+     "id": "not-heavy",
+     "g": "easy to lift",
+     "b": "a child lifting a light box"
+    }
+   ]
+  },
+  {
+   "w": "fan",
+   "n": "fan",
+   "t": "home",
+   "s": [
+    {
+     "id": "machine",
+     "g": "machine that moves air",
+     "b": "a fan blowing in a room"
+    },
+    {
+     "id": "admirer",
+     "g": "person who really likes something",
+     "b": "a child cheering for a team"
+    }
+   ]
+  },
+  {
+   "w": "table",
+   "n": "table",
+   "t": "home",
+   "s": [
+    {
+     "id": "furniture",
+     "g": "flat furniture with legs",
+     "b": "a table with four legs"
+    }
+   ]
+  },
+  {
+   "w": "chair",
+   "n": "chair",
+   "t": "home",
+   "s": [
+    {
+     "id": "seat",
+     "g": "seat for one person",
+     "b": "a wooden chair"
+    }
+   ]
+  },
+  {
+   "w": "bed",
+   "n": "bed",
+   "t": "home",
+   "s": [
+    {
+     "id": "sleep-place",
+     "g": "place for sleeping",
+     "b": "a bed with a pillow and blanket"
+    }
+   ]
+  },
+  {
+   "w": "orange",
+   "n": "orange",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "round citrus fruit",
+     "b": "an orange with one slice beside it"
+    },
+    {
+     "id": "color",
+     "g": "color between red and yellow",
+     "b": "a bright orange crayon mark"
+    }
+   ]
+  },
+  {
+   "w": "can",
+   "n": "can",
+   "t": "food",
+   "s": [
+    {
+     "id": "container",
+     "g": "metal container for food or drink",
+     "b": "a soup can with a label"
+    },
+    {
+     "id": "able",
+     "g": "be able to do it"
+    }
+   ]
+  },
+  {
+   "w": "bread",
+   "n": "bread",
+   "t": "food",
+   "s": [
+    {
+     "id": "baked-food",
+     "g": "baked food made from flour",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "milk",
+   "n": "milk",
+   "t": "food",
+   "s": [
+    {
+     "id": "drink",
+     "g": "white drink from cows",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "apple",
+   "n": "apple",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "round fruit with a core",
+     "b": "a red apple with a leaf"
+    }
+   ]
+  },
+  {
+   "w": "watch",
+   "n": "watch",
+   "t": "actions",
+   "s": [
+    {
+     "id": "timepiece",
+     "g": "thing that tells the time",
+     "b": "a watch on a wrist"
+    },
+    {
+     "id": "look-carefully",
+     "g": "look at something for a while",
+     "b": "a child watching birds"
+    }
+   ]
+  },
+  {
+   "w": "trip",
+   "n": "trip",
+   "t": "actions",
+   "s": [
+    {
+     "id": "journey",
+     "g": "short journey somewhere",
+     "b": "a family going on a trip"
+    },
+    {
+     "id": "stumble",
+     "g": "catch your foot and nearly fall",
+     "b": "a child tripping on a step"
+    }
+   ]
+  },
+  {
+   "w": "point",
+   "n": "point",
+   "t": "actions",
+   "s": [
+    {
+     "id": "tip",
+     "g": "sharp end of something",
+     "b": "the point of a pencil"
+    },
+    {
+     "id": "show",
+     "g": "show with a finger",
+     "b": "a child pointing at a map"
+    },
+    {
+     "id": "score",
+     "g": "one score in a game",
+     "b": "a scoreboard showing one point"
+    }
+   ]
+  },
+  {
+   "w": "wave",
+   "n": "wave",
+   "t": "actions",
+   "s": [
+    {
+     "id": "water-shape",
+     "g": "curved water moving to shore",
+     "b": "a blue wave by the beach"
+    },
+    {
+     "id": "hand-motion",
+     "g": "hand move for hello or goodbye",
+     "b": "a child waving a hand"
+    }
+   ]
+  },
+  {
+   "w": "train",
+   "n": "train",
+   "t": "transport",
+   "s": [
+    {
+     "id": "rail-vehicle",
+     "g": "long rail vehicle with many cars",
+     "b": "a train on tracks"
+    },
+    {
+     "id": "teach",
+     "g": "teach a skill by practice",
+     "b": "a coach training children to swim"
+    }
+   ]
+  },
+  {
+   "w": "bus",
+   "n": "bus",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road-vehicle",
+     "g": "road vehicle for many people",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "car",
+   "n": "car",
+   "t": "transport",
+   "s": [
+    {
+     "id": "road-vehicle",
+     "g": "road vehicle for a few people",
+     "b": "a small red car"
+    }
+   ]
+  },
+  {
+   "w": "bike",
+   "n": "bike",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ride-two-wheels",
+     "g": "two-wheeled thing you ride",
+     "b": "a child riding a bike"
+    }
+   ]
+  },
+  {
+   "w": "letter",
+   "n": "letter",
+   "t": "school",
+   "s": [
+    {
+     "id": "alphabet-sign",
+     "g": "one sign in the alphabet",
+     "b": "a big letter A"
+    },
+    {
+     "id": "written-message",
+     "g": "message sent on paper",
+     "b": "a letter inside an envelope"
+    }
+   ]
+  },
+  {
+   "w": "book",
+   "n": "book",
+   "t": "school",
+   "s": [
+    {
+     "id": "reading-pages",
+     "g": "pages joined for reading",
+     "b": "an open book"
+    }
+   ]
+  },
+  {
+   "w": "pen",
+   "n": "pen",
+   "t": "school",
+   "s": [
+    {
+     "id": "writing-tool",
+     "g": "tool for writing with ink",
+     "b": "a blue pen"
+    }
+   ]
+  },
+  {
+   "w": "bag",
+   "n": "bag",
+   "t": "school",
+   "s": [
+    {
+     "id": "carrier",
+     "g": "soft thing for carrying items",
+     "b": "a school bag with books"
+    }
+   ]
+  },
+  {
+   "w": "right",
+   "n": "right",
+   "t": "school",
+   "s": [
+    {
+     "id": "correct",
+     "g": "correct and not wrong"
+    },
+    {
+     "id": "side",
+     "g": "side opposite left",
+     "b": "a hand on the right side"
+    }
+   ]
+  },
+  {
+   "w": "kind",
+   "n": "kind",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "type",
+     "g": "a sort of something"
+    },
+    {
+     "id": "caring",
+     "g": "gentle and nice to others",
+     "b": "a child sharing toys kindly"
+    }
+   ]
+  },
+  {
+   "w": "happy",
+   "n": "happy",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joyful",
+     "g": "feeling full of joy",
+     "b": "a happy child smiling wide"
+    }
+   ]
+  },
+  {
+   "w": "sad",
+   "n": "sad",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "unhappy",
+     "g": "feeling unhappy",
+     "b": "a sad child with a frown"
+    }
+   ]
+  },
+  {
+   "w": "afraid",
+   "n": "afraid",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "scared",
+     "g": "feeling scared",
+     "b": "a child looking afraid in the dark"
+    }
+   ]
+  },
+  {
+   "w": "big",
+   "n": "big",
+   "t": "size",
+   "s": [
+    {
+     "id": "large",
+     "g": "large in size",
+     "b": "a big box beside a small one"
+    }
+   ]
+  },
+  {
+   "w": "little",
+   "n": "little",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "small in size",
+     "b": "a little mouse beside a shoe"
+    }
+   ]
+  },
+  {
+   "w": "tall",
+   "n": "tall",
+   "t": "size",
+   "s": [
+    {
+     "id": "high",
+     "g": "high with a long body",
+     "b": "a tall tree next to a child"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "green-place",
+     "g": "public green place to play",
+     "b": "children playing in a park"
+    },
+    {
+     "id": "leave-vehicle",
+     "g": "leave a vehicle in a spot",
+     "b": "a car parked by the road"
+    }
+   ]
+  },
+  {
+   "w": "beach",
+   "n": "beach",
+   "t": "places",
+   "s": [
+    {
+     "id": "sandy-place",
+     "g": "sandy place by the sea",
+     "b": "a beach with sand and water"
+    }
+   ]
+  },
+  {
+   "w": "shop",
+   "n": "shop",
+   "t": "places",
+   "s": [
+    {
+     "id": "buy-place",
+     "g": "place where people buy things",
+     "b": "a small shop with a sign"
+    }
+   ]
+  },
+  {
+   "w": "game",
+   "n": "game",
+   "t": "play",
+   "s": [
+    {
+     "id": "fun-rules",
+     "g": "activity with rules and fun",
+     "b": "children playing a board game"
+    }
+   ]
+  },
+  {
+   "w": "toy",
+   "n": "toy",
+   "t": "play",
+   "s": [
+    {
+     "id": "plaything",
+     "g": "thing made for children to play with",
+     "b": "a toy car and blocks"
+    }
+   ]
+  },
+  {
+   "w": "ball",
+   "n": "ball",
+   "t": "play",
+   "s": [
+    {
+     "id": "round-plaything",
+     "g": "round thing used in games",
+     "b": "a red ball on grass"
+    }
+   ]
+  }
+ ]
+}

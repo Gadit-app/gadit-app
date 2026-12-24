@@ -1,0 +1,1003 @@
+{
+ "lang": "id",
+ "no": [
+  [
+   "buah",
+   "apel:fruit"
+  ],
+  [
+   "apel",
+   "buah:fruit"
+  ],
+  [
+   "bulan",
+   "bintang:sky"
+  ],
+  [
+   "bintang",
+   "bulan:moon"
+  ],
+  [
+   "kaki",
+   "sepatu"
+  ],
+  [
+   "sepatu",
+   "kaki:body"
+  ],
+  [
+   "lengan",
+   "baju"
+  ],
+  [
+   "baju",
+   "lengan:sleeve"
+  ],
+  [
+   "rumah",
+   "halaman:yard"
+  ],
+  [
+   "halaman",
+   "rumah"
+  ],
+  [
+   "taman",
+   "halaman:yard"
+  ],
+  [
+   "halaman",
+   "taman"
+  ],
+  [
+   "jalan",
+   "mobil"
+  ],
+  [
+   "jalan",
+   "sepeda"
+  ],
+  [
+   "jalan",
+   "kereta"
+  ],
+  [
+   "mobil",
+   "jalan:road"
+  ],
+  [
+   "sepeda",
+   "jalan:road"
+  ],
+  [
+   "kereta",
+   "jalan:road"
+  ],
+  [
+   "kapal",
+   "layar:sail"
+  ],
+  [
+   "layar",
+   "kapal:ship"
+  ],
+  [
+   "akar",
+   "daun:leaf"
+  ],
+  [
+   "daun",
+   "akar:root"
+  ],
+  [
+   "bola",
+   "kartu"
+  ],
+  [
+   "kartu",
+   "bola:toy-ball"
+  ],
+  [
+   "tahu",
+   "nasi"
+  ],
+  [
+   "nasi",
+   "tahu:tofu"
+  ],
+  [
+   "jam",
+   "bulan:month"
+  ],
+  [
+   "bulan",
+   "jam:hour"
+  ],
+  [
+   "buku",
+   "kunci:answer-key"
+  ],
+  [
+   "kunci",
+   "buku:book"
+  ],
+  [
+   "adik",
+   "bayi"
+  ],
+  [
+   "bayi",
+   "adik"
+  ],
+  [
+   "kapal",
+   "sungai"
+  ],
+  [
+   "sungai",
+   "kapal:ship"
+  ],
+  [
+   "meja",
+   "kursi"
+  ],
+  [
+   "kursi",
+   "meja"
+  ],
+  [
+   "rumah",
+   "kunci:key"
+  ],
+  [
+   "kunci",
+   "rumah"
+  ],
+  [
+   "senang",
+   "bangga"
+  ],
+  [
+   "bangga",
+   "senang"
+  ],
+  [
+   "jalan",
+   "lari"
+  ],
+  [
+   "lari",
+   "jalan:walk"
+  ],
+  [
+   "buku",
+   "halaman:page"
+  ],
+  [
+   "halaman",
+   "buku:book"
+  ]
+ ],
+ "words": [
+  {
+   "w": "kaki",
+   "n": "kaki",
+   "t": "body",
+   "s": [
+    {
+     "id": "body",
+     "g": "anggota tubuh untuk berdiri",
+     "b": "a child's legs and feet"
+    },
+    {
+     "id": "furniture-leg",
+     "g": "penyangga meja atau kursi",
+     "b": "a table leg under a table"
+    },
+    {
+     "id": "mountain-foot",
+     "g": "bagian bawah gunung",
+     "b": "the base of a green mountain"
+    }
+   ]
+  },
+  {
+   "w": "mata",
+   "n": "mata",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "alat tubuh untuk melihat",
+     "b": "a child's eyes"
+    },
+    {
+     "id": "needle-hole",
+     "g": "lubang kecil pada jarum",
+     "b": "a sewing needle with a tiny hole"
+    },
+    {
+     "id": "spring-source",
+     "g": "sumber air dari tanah",
+     "b": "water coming out of the ground"
+    }
+   ]
+  },
+  {
+   "w": "kepala",
+   "n": "kepala",
+   "t": "body",
+   "s": [
+    {
+     "id": "body",
+     "g": "bagian tubuh di atas leher",
+     "b": "a child's head"
+    },
+    {
+     "id": "leader",
+     "g": "pemimpin sekolah atau kelompok",
+     "b": "a school principal in front of students"
+    },
+    {
+     "id": "top-part",
+     "g": "bagian paling atas",
+     "b": "the top of a hill"
+    }
+   ]
+  },
+  {
+   "w": "gigi",
+   "n": "gigi",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "bagian keras di dalam mulut",
+     "b": "teeth inside a smiling mouth"
+    },
+    {
+     "id": "comb-tooth",
+     "g": "bagian runcing pada sisir",
+     "b": "the teeth of a comb"
+    }
+   ]
+  },
+  {
+   "w": "lengan",
+   "n": "lengan",
+   "t": "body",
+   "s": [
+    {
+     "id": "arm",
+     "g": "bagian tubuh antara bahu dan tangan",
+     "b": "an arm from shoulder to hand"
+    },
+    {
+     "id": "sleeve",
+     "g": "bagian baju untuk tangan",
+     "b": "the sleeve of a shirt"
+    }
+   ]
+  },
+  {
+   "w": "bibir",
+   "n": "bibir",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth-lip",
+     "g": "bagian mulut yang lembut",
+     "b": "lips on a face"
+    },
+    {
+     "id": "rim",
+     "g": "tepi tipis suatu wadah",
+     "b": "the rim of a cup"
+    }
+   ]
+  },
+  {
+   "w": "bintang",
+   "n": "bintang",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky",
+     "g": "titik terang di langit malam",
+     "b": "bright stars in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "orang terkenal di film",
+     "b": "a smiling movie star on a poster"
+    },
+    {
+     "id": "shape",
+     "g": "bentuk bersudut lima",
+     "b": "a yellow five-point star shape"
+    }
+   ]
+  },
+  {
+   "w": "bulan",
+   "n": "bulan",
+   "t": "nature",
+   "s": [
+    {
+     "id": "moon",
+     "g": "benda bulat di langit malam",
+     "b": "a full moon at night"
+    },
+    {
+     "id": "month",
+     "g": "lama waktu sekitar tiga puluh hari"
+    }
+   ]
+  },
+  {
+   "w": "akar",
+   "n": "akar",
+   "t": "nature",
+   "s": [
+    {
+     "id": "root",
+     "g": "bagian tumbuhan di dalam tanah",
+     "b": "roots under a plant"
+    },
+    {
+     "id": "cause",
+     "g": "asal utama suatu masalah"
+    }
+   ]
+  },
+  {
+   "w": "daun",
+   "n": "daun",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "bagian tumbuhan yang tipis",
+     "b": "green leaves on a plant"
+    },
+    {
+     "id": "door-panel",
+     "g": "bagian pintu yang dibuka",
+     "b": "one door panel opening"
+    }
+   ]
+  },
+  {
+   "w": "kaca",
+   "n": "kaca",
+   "t": "home",
+   "s": [
+    {
+     "id": "glass-material",
+     "g": "benda bening yang mudah pecah",
+     "b": "a sheet of clear glass"
+    },
+    {
+     "id": "mirror",
+     "g": "alat untuk melihat wajah",
+     "b": "a wall mirror"
+    },
+    {
+     "id": "windowpane",
+     "g": "penutup lubang pada jendela",
+     "b": "glass in a window"
+    }
+   ]
+  },
+  {
+   "w": "jalan",
+   "n": "jalan",
+   "t": "actions",
+   "s": [
+    {
+     "id": "road",
+     "g": "tempat lewat orang dan kendaraan",
+     "b": "a road with people and cars"
+    },
+    {
+     "id": "walk",
+     "g": "bergerak melangkah dengan kaki",
+     "b": "a child walking"
+    },
+    {
+     "id": "way",
+     "g": "cara mencapai sesuatu"
+    }
+   ]
+  },
+  {
+   "w": "cabang",
+   "n": "cabang",
+   "t": "places",
+   "s": [
+    {
+     "id": "tree-branch",
+     "g": "bagian pohon ke arah samping",
+     "b": "a branch on a tree"
+    },
+    {
+     "id": "branch-office",
+     "g": "tempat lain milik usaha",
+     "b": "a second shop branch"
+    },
+    {
+     "id": "fork",
+     "g": "pilihan arah yang terbelah",
+     "b": "a road splitting into two ways"
+    }
+   ]
+  },
+  {
+   "w": "buah",
+   "n": "buah",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "bagian tumbuhan yang bisa dimakan",
+     "b": "different fruits in a basket"
+    },
+    {
+     "id": "classifier",
+     "g": "kata penyebut untuk benda"
+    }
+   ]
+  },
+  {
+   "w": "tahu",
+   "n": "tahu",
+   "t": "food",
+   "s": [
+    {
+     "id": "know",
+     "g": "mengerti sesuatu"
+    },
+    {
+     "id": "tofu",
+     "g": "makanan putih dari kedelai",
+     "b": "white tofu blocks"
+    }
+   ]
+  },
+  {
+   "w": "jam",
+   "n": "jam",
+   "t": "school",
+   "s": [
+    {
+     "id": "clock",
+     "g": "alat untuk melihat waktu",
+     "b": "a clock showing time"
+    },
+    {
+     "id": "hour",
+     "g": "waktu selama enam puluh menit"
+    }
+   ]
+  },
+  {
+   "w": "buku",
+   "n": "buku",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "kumpulan lembar untuk dibaca",
+     "b": "a book with pages"
+    },
+    {
+     "id": "knuckle",
+     "g": "sendi pada jari tangan",
+     "b": "knuckles on a hand"
+    }
+   ]
+  },
+  {
+   "w": "kunci",
+   "n": "kunci",
+   "t": "school",
+   "s": [
+    {
+     "id": "key",
+     "g": "alat untuk membuka gembok",
+     "b": "a key opening a padlock"
+    },
+    {
+     "id": "answer-key",
+     "g": "daftar jawaban soal",
+     "b": "a sheet with correct answers"
+    }
+   ]
+  },
+  {
+   "w": "apel",
+   "n": "apel",
+   "t": "school",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "buah bulat yang renyah",
+     "b": "a red apple"
+    },
+    {
+     "id": "assembly",
+     "g": "kumpul bersama sebelum kegiatan",
+     "b": "students lined up for assembly"
+    }
+   ]
+  },
+  {
+   "w": "bola",
+   "n": "bola",
+   "t": "play",
+   "s": [
+    {
+     "id": "toy-ball",
+     "g": "benda bulat untuk permainan",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "bulb",
+     "g": "bagian bulat pada lampu",
+     "b": "a round light bulb"
+    }
+   ]
+  },
+  {
+   "w": "halaman",
+   "n": "halaman",
+   "t": "places",
+   "s": [
+    {
+     "id": "yard",
+     "g": "tanah kosong di depan rumah",
+     "b": "a yard in front of a house"
+    },
+    {
+     "id": "page",
+     "g": "satu sisi lembar buku",
+     "b": "an open book page"
+    }
+   ]
+  },
+  {
+   "w": "rapat",
+   "n": "rapat",
+   "t": "actions",
+   "s": [
+    {
+     "id": "meeting",
+     "g": "kumpul untuk membahas sesuatu",
+     "b": "people sitting in a meeting"
+    },
+    {
+     "id": "tight",
+     "g": "sangat dekat tanpa celah"
+    }
+   ]
+  },
+  {
+   "w": "layar",
+   "n": "layar",
+   "t": "transport",
+   "s": [
+    {
+     "id": "screen",
+     "g": "permukaan alat penampil gambar",
+     "b": "a phone screen with icons"
+    },
+    {
+     "id": "sail",
+     "g": "kain besar penangkap angin",
+     "b": "a sail on a boat"
+    }
+   ]
+  },
+  {
+   "w": "kapal",
+   "n": "kapal",
+   "t": "transport",
+   "s": [
+    {
+     "id": "ship",
+     "g": "kendaraan besar di air",
+     "b": "a ship on the sea"
+    },
+    {
+     "id": "spacecraft",
+     "g": "kendaraan untuk pergi ke angkasa",
+     "b": "a spacecraft in space"
+    }
+   ]
+  },
+  {
+   "w": "kucing",
+   "n": "kucing",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "hewan berbulu yang suka mengeong",
+     "b": "a small cat"
+    }
+   ]
+  },
+  {
+   "w": "ayam",
+   "n": "ayam",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "unggas yang bertelur di kandang",
+     "b": "a chicken in a yard"
+    }
+   ]
+  },
+  {
+   "w": "ikan",
+   "n": "ikan",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "hewan air yang berenang",
+     "b": "a fish swimming in water"
+    }
+   ]
+  },
+  {
+   "w": "ibu",
+   "n": "ibu",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "orang tua perempuan",
+     "b": "a mother smiling"
+    }
+   ]
+  },
+  {
+   "w": "ayah",
+   "n": "ayah",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "orang tua laki-laki",
+     "b": "a father smiling"
+    }
+   ]
+  },
+  {
+   "w": "adik",
+   "n": "adik",
+   "t": "family",
+   "s": [
+    {
+     "id": "younger-sibling",
+     "g": "saudara yang lebih muda",
+     "b": "a younger sibling child"
+    }
+   ]
+  },
+  {
+   "w": "baju",
+   "n": "baju",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "pakaian untuk badan",
+     "b": "a child's shirt"
+    }
+   ]
+  },
+  {
+   "w": "celana",
+   "n": "celana",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "pants",
+     "g": "pakaian penutup dari pinggang ke kaki",
+     "b": "a pair of pants"
+    }
+   ]
+  },
+  {
+   "w": "sepatu",
+   "n": "sepatu",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoes",
+     "g": "alas kaki untuk melindungi telapak",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "guru",
+   "n": "guru",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "orang yang mengajar murid",
+     "b": "a teacher in class"
+    }
+   ]
+  },
+  {
+   "w": "teman",
+   "n": "teman",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "orang yang suka bersama kita",
+     "b": "two friends together"
+    }
+   ]
+  },
+  {
+   "w": "bayi",
+   "n": "bayi",
+   "t": "people",
+   "s": [
+    {
+     "id": "baby",
+     "g": "anak yang masih sangat kecil",
+     "b": "a baby crawling"
+    }
+   ]
+  },
+  {
+   "w": "petani",
+   "n": "petani",
+   "t": "people",
+   "s": [
+    {
+     "id": "farmer",
+     "g": "orang yang bekerja di sawah",
+     "b": "a farmer in a rice field"
+    }
+   ]
+  },
+  {
+   "w": "rumah",
+   "n": "rumah",
+   "t": "home",
+   "s": [
+    {
+     "id": "house",
+     "g": "tempat tinggal keluarga",
+     "b": "a family house"
+    }
+   ]
+  },
+  {
+   "w": "meja",
+   "n": "meja",
+   "t": "home",
+   "s": [
+    {
+     "id": "table",
+     "g": "perabot untuk menaruh barang",
+     "b": "a table with books"
+    }
+   ]
+  },
+  {
+   "w": "kursi",
+   "n": "kursi",
+   "t": "home",
+   "s": [
+    {
+     "id": "chair",
+     "g": "perabot untuk duduk",
+     "b": "a chair"
+    }
+   ]
+  },
+  {
+   "w": "nasi",
+   "n": "nasi",
+   "t": "food",
+   "s": [
+    {
+     "id": "rice",
+     "g": "makanan dari beras matang",
+     "b": "a plate of rice"
+    }
+   ]
+  },
+  {
+   "w": "roti",
+   "n": "roti",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "makanan lembut dari tepung",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "lari",
+   "n": "lari",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "bergerak sangat cepat dengan kaki",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "mobil",
+   "n": "mobil",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "kendaraan beroda empat",
+     "b": "a small car"
+    }
+   ]
+  },
+  {
+   "w": "sepeda",
+   "n": "sepeda",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bicycle",
+     "g": "kendaraan dua roda dikayuh",
+     "b": "a bicycle"
+    }
+   ]
+  },
+  {
+   "w": "kereta",
+   "n": "kereta",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "kendaraan panjang di rel",
+     "b": "a train on tracks"
+    }
+   ]
+  },
+  {
+   "w": "senang",
+   "n": "senang",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "happy",
+     "g": "hati terasa gembira",
+     "b": "a smiling happy child"
+    }
+   ]
+  },
+  {
+   "w": "sedih",
+   "n": "sedih",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "sad",
+     "g": "hati terasa tidak gembira",
+     "b": "a sad child face"
+    }
+   ]
+  },
+  {
+   "w": "bangga",
+   "n": "bangga",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "proud",
+     "g": "senang karena hasil baik",
+     "b": "a proud child showing a drawing"
+    }
+   ]
+  },
+  {
+   "w": "besar",
+   "n": "besar",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "berukuran lebih dari biasa",
+     "b": "a big box beside a small one"
+    }
+   ]
+  },
+  {
+   "w": "kecil",
+   "n": "kecil",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "berukuran kurang dari biasa",
+     "b": "a small box beside a big one"
+    }
+   ]
+  },
+  {
+   "w": "panjang",
+   "n": "panjang",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "jarak ujungnya jauh",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "taman",
+   "n": "taman",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "tempat banyak tanaman untuk bermain",
+     "b": "a park with trees and children"
+    }
+   ]
+  },
+  {
+   "w": "boneka",
+   "n": "boneka",
+   "t": "play",
+   "s": [
+    {
+     "id": "doll",
+     "g": "mainan berbentuk orang atau hewan",
+     "b": "a toy doll"
+    }
+   ]
+  },
+  {
+   "w": "kartu",
+   "n": "kartu",
+   "t": "play",
+   "s": [
+    {
+     "id": "card",
+     "g": "lembar kecil untuk bermain",
+     "b": "playing cards on a table"
+    }
+   ]
+  },
+  {
+   "w": "sungai",
+   "n": "sungai",
+   "t": "nature",
+   "s": [
+    {
+     "id": "river",
+     "g": "aliran air yang panjang",
+     "b": "a river flowing between banks"
+    }
+   ]
+  }
+ ]
+}

@@ -11,6 +11,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
+import IDEA_LANGS from "./game-idea-langs.json";
 
 const MAX_SECONDS = 90;
 
@@ -62,8 +63,19 @@ const COPY: Record<string, Copy> = {
   },
 };
 
+/** The other 37 interface languages (scripts/games-copy-langs.mjs, 2026-12-24): {n} is the number of seconds. */
+type CopyRow = Record<Exclude<keyof Copy, "seconds">, string> & { seconds: string };
+const ROWS = IDEA_LANGS as Record<string, CopyRow>;
+const built: Record<string, Copy> = {};
+function ideaCopy(lang: string): Copy {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= { ...r, seconds: (n) => r.seconds.replace("{n}", String(n)) });
+}
+
 export function GameIdea({ lang, dir, compact = false }: { lang: string; dir: "ltr" | "rtl"; /** a small chip with the question only */ compact?: boolean }) {
-  const c = COPY[lang] ?? COPY.en;
+  const c = ideaCopy(lang);
   const { user } = useAuth();
   const [open, setOpen] = useState(false);
   const [text, setText] = useState("");

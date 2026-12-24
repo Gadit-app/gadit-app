@@ -1,0 +1,875 @@
+{
+ "lang": "ar",
+ "no": [
+  [
+   "ورقة",
+   "صفحة:book-page"
+  ],
+  [
+   "ورقة",
+   "صفحة:sheet-side"
+  ],
+  [
+   "صفحة",
+   "ورقة:paper"
+  ],
+  [
+   "وجه",
+   "صفحة:sheet-side"
+  ],
+  [
+   "صفحة",
+   "وجه:side"
+  ],
+  [
+   "صف",
+   "فصل:classroom"
+  ],
+  [
+   "فصل",
+   "صف:grade"
+  ],
+  [
+   "باب",
+   "فصل:chapter"
+  ],
+  [
+   "فصل",
+   "باب:book-part"
+  ],
+  [
+   "فم",
+   "لسان:tongue"
+  ],
+  [
+   "لسان",
+   "فم:mouth"
+  ],
+  [
+   "حافلة",
+   "سيارة"
+  ],
+  [
+   "طويل",
+   "كبير"
+  ],
+  [
+   "كبير",
+   "طويل"
+  ],
+  [
+   "ورقة",
+   "صفحة"
+  ],
+  [
+   "صفحة",
+   "ورقة"
+  ]
+ ],
+ "words": [
+  {
+   "w": "جمل",
+   "n": "جمل",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "حيوان يعيش في الصحراء",
+     "b": "a camel walking in the desert"
+    },
+    {
+     "id": "sentence",
+     "g": "مجموعة كلمات مفيدة"
+    }
+   ]
+  },
+  {
+   "w": "قطة",
+   "n": "قطة",
+   "t": "animals",
+   "s": [
+    {
+     "id": "cat",
+     "g": "حيوان أليف يموء",
+     "b": "a small cat sitting"
+    }
+   ]
+  },
+  {
+   "w": "عصفور",
+   "n": "عصفور",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "طائر صغير يغرد",
+     "b": "a small bird on a branch"
+    }
+   ]
+  },
+  {
+   "w": "أم",
+   "n": "أم",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "امرأة لها أبناء",
+     "b": "a mother with two children"
+    }
+   ]
+  },
+  {
+   "w": "أخت",
+   "n": "أخت",
+   "t": "family",
+   "s": [
+    {
+     "id": "sister",
+     "g": "بنت تشاركك الأسرة",
+     "b": "two sisters together"
+    }
+   ]
+  },
+  {
+   "w": "عين",
+   "n": "عين",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "جزء نبصر به",
+     "b": "a close-up of one eye"
+    },
+    {
+     "id": "spring",
+     "g": "مكان يخرج منه ماء",
+     "b": "water coming out of the ground"
+    },
+    {
+     "id": "letter",
+     "g": "الحرف الثامن عشر"
+    }
+   ]
+  },
+  {
+   "w": "رأس",
+   "n": "رأس",
+   "t": "body",
+   "s": [
+    {
+     "id": "head",
+     "g": "أعلى جسم الإنسان",
+     "b": "a child's head"
+    },
+    {
+     "id": "top",
+     "g": "قمة شيء",
+     "b": "the top of a mountain"
+    }
+   ]
+  },
+  {
+   "w": "أذن",
+   "n": "أذن",
+   "t": "body",
+   "s": [
+    {
+     "id": "ear",
+     "g": "جزء نسمع به",
+     "b": "a close-up of one ear"
+    },
+    {
+     "id": "permission",
+     "g": "سماح بفعل شيء"
+    },
+    {
+     "id": "handle",
+     "g": "مقبض صغير في كوب",
+     "b": "a cup with a side handle"
+    }
+   ]
+  },
+  {
+   "w": "قلب",
+   "n": "قلب",
+   "t": "body",
+   "s": [
+    {
+     "id": "heart",
+     "g": "عضو يدق في الصدر",
+     "b": "a simple red heart organ diagram"
+    },
+    {
+     "id": "center",
+     "g": "وسط شيء",
+     "b": "the center of a circle marked with a dot"
+    }
+   ]
+  },
+  {
+   "w": "سن",
+   "n": "سن",
+   "t": "body",
+   "s": [
+    {
+     "id": "tooth",
+     "g": "جزء أبيض في الفم",
+     "b": "a smiling mouth showing teeth"
+    },
+    {
+     "id": "tip",
+     "g": "طرف حاد صغير",
+     "b": "a sharp pencil tip"
+    }
+   ]
+  },
+  {
+   "w": "وجه",
+   "n": "وجه",
+   "t": "body",
+   "s": [
+    {
+     "id": "face",
+     "g": "مقدم الرأس",
+     "b": "a smiling child's face"
+    },
+    {
+     "id": "side",
+     "g": "أحد جانبي ورقة",
+     "b": "one side of a sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "لسان",
+   "n": "لسان",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "عضو للكلام والذوق",
+     "b": "a child sticking out their tongue"
+    },
+    {
+     "id": "language",
+     "g": "طريقة قوم في الكلام"
+    },
+    {
+     "id": "shoe-part",
+     "g": "قطعة تحت رباط حذاء",
+     "b": "the tongue of a shoe under the laces"
+    }
+   ]
+  },
+  {
+   "w": "فم",
+   "n": "فم",
+   "t": "body",
+   "s": [
+    {
+     "id": "mouth",
+     "g": "فتحة الأكل والكلام",
+     "b": "a mouth opening to speak"
+    },
+    {
+     "id": "opening",
+     "g": "الجزء المفتوح من كيس",
+     "b": "an open bag seen from the top"
+    }
+   ]
+  },
+  {
+   "w": "قميص",
+   "n": "قميص",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shirt",
+     "g": "لباس له أكمام",
+     "b": "a blue shirt"
+    }
+   ]
+  },
+  {
+   "w": "حذاء",
+   "n": "حذاء",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "ما نلبسه في القدمين",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "قبعة",
+   "n": "قبعة",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "غطاء للرأس",
+     "b": "a red hat"
+    }
+   ]
+  },
+  {
+   "w": "فصل",
+   "n": "فصل",
+   "t": "nature",
+   "s": [
+    {
+     "id": "season",
+     "g": "جزء من السنة",
+     "b": "four seasonal scenes together"
+    },
+    {
+     "id": "chapter",
+     "g": "قسم من كتاب"
+    },
+    {
+     "id": "classroom",
+     "g": "غرفة فيها تلاميذ",
+     "b": "a classroom with desks and students"
+    }
+   ]
+  },
+  {
+   "w": "نجم",
+   "n": "نجم",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "جرم لامع في السماء",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "شخص مشهور جدا",
+     "b": "a famous singer on a stage"
+    }
+   ]
+  },
+  {
+   "w": "ورقة",
+   "n": "ورقة",
+   "t": "nature",
+   "s": [
+    {
+     "id": "paper",
+     "g": "قطعة بيضاء للكتابة",
+     "b": "a blank sheet of paper"
+    },
+    {
+     "id": "leaf",
+     "g": "جزء أخضر من شجرة",
+     "b": "a green leaf"
+    },
+    {
+     "id": "banknote",
+     "g": "مال مسطح عليه أرقام",
+     "b": "a paper banknote"
+    }
+   ]
+  },
+  {
+   "w": "شجرة",
+   "n": "شجرة",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "نبات له ساق كبير",
+     "b": "a green tree"
+    }
+   ]
+  },
+  {
+   "w": "رجل",
+   "n": "رجل",
+   "t": "people",
+   "s": [
+    {
+     "id": "man",
+     "g": "ذكر كبير",
+     "b": "an adult man standing"
+    },
+    {
+     "id": "leg",
+     "g": "جزء نمشي به",
+     "b": "a person's leg and foot"
+    },
+    {
+     "id": "table-leg",
+     "g": "قائمة تحت طاولة",
+     "b": "the leg of a table"
+    }
+   ]
+  },
+  {
+   "w": "طفل",
+   "n": "طفل",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "إنسان صغير",
+     "b": "a young child smiling"
+    }
+   ]
+  },
+  {
+   "w": "معلم",
+   "n": "معلم",
+   "t": "people",
+   "s": [
+    {
+     "id": "teacher",
+     "g": "شخص يشرح الدروس",
+     "b": "a teacher at a board"
+    }
+   ]
+  },
+  {
+   "w": "باب",
+   "n": "باب",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "لوح يفتح ويغلق",
+     "b": "a wooden door"
+    },
+    {
+     "id": "book-part",
+     "g": "جزء كبير يضم فصولا"
+    }
+   ]
+  },
+  {
+   "w": "نافذة",
+   "n": "نافذة",
+   "t": "home",
+   "s": [
+    {
+     "id": "window",
+     "g": "فتحة يدخل منها الضوء",
+     "b": "a window with sunlight"
+    }
+   ]
+  },
+  {
+   "w": "مطبخ",
+   "n": "مطبخ",
+   "t": "home",
+   "s": [
+    {
+     "id": "kitchen",
+     "g": "غرفة نصنع فيها الأكل",
+     "b": "a kitchen with a stove and sink"
+    }
+   ]
+  },
+  {
+   "w": "كأس",
+   "n": "كأس",
+   "t": "food",
+   "s": [
+    {
+     "id": "cup",
+     "g": "إناء نشرب منه",
+     "b": "a drinking cup"
+    },
+    {
+     "id": "trophy",
+     "g": "جائزة على شكل كوب",
+     "b": "a golden trophy cup"
+    }
+   ]
+  },
+  {
+   "w": "تفاح",
+   "n": "تفاح",
+   "t": "food",
+   "s": [
+    {
+     "id": "apple",
+     "g": "فاكهة مستديرة حلوة",
+     "b": "a red apple"
+    }
+   ]
+  },
+  {
+   "w": "خبز",
+   "n": "خبز",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "طعام من دقيق",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "قراءة",
+   "n": "قراءة",
+   "t": "actions",
+   "s": [
+    {
+     "id": "reading",
+     "g": "معرفة الكلام من كتاب",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "رسم",
+   "n": "رسم",
+   "t": "actions",
+   "s": [
+    {
+     "id": "drawing",
+     "g": "صنع صورة بالقلم",
+     "b": "a child drawing a picture"
+    }
+   ]
+  },
+  {
+   "w": "جري",
+   "n": "جري",
+   "t": "actions",
+   "s": [
+    {
+     "id": "running",
+     "g": "حركة سريعة بالقدمين",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "نوم",
+   "n": "نوم",
+   "t": "actions",
+   "s": [
+    {
+     "id": "sleeping",
+     "g": "حالة نغلق فيها العينين",
+     "b": "a child sleeping in bed"
+    }
+   ]
+  },
+  {
+   "w": "سيارة",
+   "n": "سيارة",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "مركبة تسير على الطريق",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "حافلة",
+   "n": "حافلة",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "مركبة كبيرة للركاب",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "قطار",
+   "n": "قطار",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "مركبات متصلة على سكة",
+     "b": "a train on rails"
+    }
+   ]
+  },
+  {
+   "w": "صف",
+   "n": "صف",
+   "t": "school",
+   "s": [
+    {
+     "id": "row",
+     "g": "خط من أشخاص",
+     "b": "children standing in a row"
+    },
+    {
+     "id": "grade",
+     "g": "مرحلة في المدرسة"
+    }
+   ]
+  },
+  {
+   "w": "حرف",
+   "n": "حرف",
+   "t": "school",
+   "s": [
+    {
+     "id": "alphabet-letter",
+     "g": "رمز من الهجاء",
+     "b": "an Arabic letter on a card"
+    },
+    {
+     "id": "edge",
+     "g": "طرف شيء",
+     "b": "the edge of a table"
+    }
+   ]
+  },
+  {
+   "w": "علم",
+   "n": "علم",
+   "t": "school",
+   "s": [
+    {
+     "id": "flag",
+     "g": "قطعة قماش لبلد",
+     "b": "a national flag on a pole"
+    },
+    {
+     "id": "science",
+     "g": "دراسة عن الطبيعة"
+    }
+   ]
+  },
+  {
+   "w": "صفحة",
+   "n": "صفحة",
+   "t": "school",
+   "s": [
+    {
+     "id": "book-page",
+     "g": "ورقة لها رقم",
+     "b": "a numbered book page"
+    },
+    {
+     "id": "sheet-side",
+     "g": "أحد وجهي شيء",
+     "b": "one side of a card"
+    }
+   ]
+  },
+  {
+   "w": "ساعة",
+   "n": "ساعة",
+   "t": "school",
+   "s": [
+    {
+     "id": "clock",
+     "g": "أداة لمعرفة الوقت",
+     "b": "a round wall clock"
+    },
+    {
+     "id": "hour",
+     "g": "ستون دقيقة"
+    }
+   ]
+  },
+  {
+   "w": "فرح",
+   "n": "فرح",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "شعور فيه سرور",
+     "b": "a smiling happy child"
+    }
+   ]
+  },
+  {
+   "w": "خوف",
+   "n": "خوف",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "شعور مع قلق",
+     "b": "a worried child"
+    }
+   ]
+  },
+  {
+   "w": "غضب",
+   "n": "غضب",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "شعور عند الانزعاج",
+     "b": "a child with an angry face"
+    }
+   ]
+  },
+  {
+   "w": "كبير",
+   "n": "كبير",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "أوسع أو أطول من غيره",
+     "b": "a big box next to a small box"
+    }
+   ]
+  },
+  {
+   "w": "صغير",
+   "n": "صغير",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "أقل حجما من غيره",
+     "b": "a small ball next to a big ball"
+    }
+   ]
+  },
+  {
+   "w": "طويل",
+   "n": "طويل",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "له امتداد كبير",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "مدرسة",
+   "n": "مدرسة",
+   "t": "places",
+   "s": [
+    {
+     "id": "school",
+     "g": "مكان نتعلم فيه",
+     "b": "a school building"
+    }
+   ]
+  },
+  {
+   "w": "حديقة",
+   "n": "حديقة",
+   "t": "places",
+   "s": [
+    {
+     "id": "garden",
+     "g": "مكان فيه أشجار وزهور",
+     "b": "a garden with flowers"
+    }
+   ]
+  },
+  {
+   "w": "بحر",
+   "n": "بحر",
+   "t": "places",
+   "s": [
+    {
+     "id": "sea",
+     "g": "ماء واسع مالح",
+     "b": "the sea with gentle waves"
+    }
+   ]
+  },
+  {
+   "w": "جناح",
+   "n": "جناح",
+   "t": "places",
+   "s": [
+    {
+     "id": "wing",
+     "g": "جزء يطير به طائر",
+     "b": "a bird wing"
+    },
+    {
+     "id": "building-section",
+     "g": "جزء من مبنى كبير",
+     "b": "one wing of a large building"
+    }
+   ]
+  },
+  {
+   "w": "كرة",
+   "n": "كرة",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "شيء مستدير نلعب به",
+     "b": "a colorful ball"
+    },
+    {
+     "id": "sphere",
+     "g": "شكل مستدير تماما",
+     "b": "a smooth sphere"
+    }
+   ]
+  },
+  {
+   "w": "حلقة",
+   "n": "حلقة",
+   "t": "play",
+   "s": [
+    {
+     "id": "ring",
+     "g": "دائرة صغيرة",
+     "b": "a simple ring shape"
+    },
+    {
+     "id": "episode",
+     "g": "جزء من مسلسل"
+    },
+    {
+     "id": "circle-group",
+     "g": "ناس يجلسون في دائرة",
+     "b": "children sitting in a circle"
+    }
+   ]
+  },
+  {
+   "w": "ملعب",
+   "n": "ملعب",
+   "t": "play",
+   "s": [
+    {
+     "id": "playground",
+     "g": "مكان للألعاب الرياضية",
+     "b": "a playground with goals"
+    }
+   ]
+  },
+  {
+   "w": "شبكة",
+   "n": "شبكة",
+   "t": "play",
+   "s": [
+    {
+     "id": "net",
+     "g": "خيوط فيها فتحات",
+     "b": "a sports net"
+    },
+    {
+     "id": "network",
+     "g": "أشياء مرتبطة معا"
+    }
+   ]
+  }
+ ]
+}

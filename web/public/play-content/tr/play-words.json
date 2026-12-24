@@ -1,0 +1,726 @@
+{
+ "kids": [
+  {
+   "word": "kedi",
+   "meaning": "Evde ya da sokakta yaşayan, miyavlayan küçük bir hayvandır.",
+   "examples": [
+    "Bu kedi çok uykucu.",
+    "Bahçede kedi var.",
+    "Ben kedi resmi çizdim."
+   ]
+  },
+  {
+   "word": "köpek",
+   "meaning": "Havlayan ve insanlarla yaşayabilen bir hayvandır.",
+   "examples": [
+    "Komşuda köpek var.",
+    "Bu köpek topu seviyor.",
+    "Parkta köpek koşuyor."
+   ]
+  },
+  {
+   "word": "kuş",
+   "meaning": "Kanatları olan ve uçabilen küçük bir hayvandır.",
+   "examples": [
+    "Ağaçta kuş ötüyor.",
+    "Sarı kuş pencereye geldi.",
+    "Ben kuş gördüm."
+   ]
+  },
+  {
+   "word": "balık",
+   "meaning": "Suda yaşayan ve yüzgeçleri olan bir hayvandır.",
+   "examples": [
+    "Denizde balık var.",
+    "Küçük balık suya daldı.",
+    "Resimde balık yüzüyor."
+   ]
+  },
+  {
+   "word": "ev",
+   "meaning": "İnsanların içinde yaşadığı yerdir.",
+   "examples": [
+    "Bizim ev yakın.",
+    "Bu ev çok sıcak.",
+    "Oyunda ev çizdik."
+   ]
+  },
+  {
+   "word": "kapı",
+   "meaning": "Bir yere girip çıkmayı sağlayan açılır bölümdür.",
+   "examples": [
+    "Bu kapı ağır.",
+    "Sınıfta kapı kapalı.",
+    "Ben kapı sesi duydum."
+   ]
+  },
+  {
+   "word": "masa",
+   "meaning": "Üstünde yemek yenilen ya da ders çalışılan eşyadır.",
+   "examples": [
+    "Mutfakta masa var.",
+    "Yuvarlak masa çok güzel.",
+    "Ben masa sildim."
+   ]
+  },
+  {
+   "word": "sandalye",
+   "meaning": "Üzerine oturulan eşyadır.",
+   "examples": [
+    "Boş sandalye burada.",
+    "Mavi sandalye sınıfta.",
+    "Ben sandalye taşıdım."
+   ]
+  },
+  {
+   "word": "ekmek",
+   "meaning": "Unla yapılan ve sık yenilen bir yiyecektir.",
+   "examples": [
+    "Sofrada ekmek var.",
+    "Taze ekmek çok güzel kokuyor.",
+    "Ben ekmek aldım."
+   ]
+  },
+  {
+   "word": "süt",
+   "meaning": "Beyaz renkli, içilen bir besindir.",
+   "examples": [
+    "Bardağımda süt var.",
+    "Sıcak süt içtim.",
+    "Kahvaltıda süt vardı."
+   ]
+  },
+  {
+   "word": "elma",
+   "meaning": "Dalında yetişen, yuvarlak bir meyvedir.",
+   "examples": [
+    "Sepette elma var.",
+    "Kırmızı elma tatlı.",
+    "Ben elma yedim."
+   ]
+  },
+  {
+   "word": "anne",
+   "meaning": "Bir çocuğu büyüten kadın aile üyesidir.",
+   "examples": [
+    "Resimde anne gülüyor.",
+    "Oyunda anne yemek yapıyor.",
+    "Burada anne ve çocuk var."
+   ]
+  },
+  {
+   "word": "baba",
+   "meaning": "Bir çocuğu büyüten erkek aile üyesidir.",
+   "examples": [
+    "Resimde baba kitap okuyor.",
+    "Oyunda baba arabayı sürüyor.",
+    "Burada baba ve çocuk var."
+   ]
+  },
+  {
+   "word": "kardeş",
+   "meaning": "Aynı anne ya da babadan olan çocuktur.",
+   "examples": [
+    "Evde kardeş uyuyor.",
+    "Benim bir kardeş var.",
+    "Resimde kardeş gülüyor."
+   ]
+  },
+  {
+   "word": "el",
+   "meaning": "Kolun ucundaki tutmaya yarayan bölümdür.",
+   "examples": [
+    "El temiz olmalı.",
+    "Resimde el açık.",
+    "Kuklanın el küçük."
+   ]
+  },
+  {
+   "word": "göz",
+   "meaning": "Görmeyi sağlayan organdır.",
+   "examples": [
+    "Oyuncakta göz var.",
+    "Resimde göz büyük.",
+    "Mavi göz dikkat çekiyor."
+   ]
+  },
+  {
+   "word": "saç",
+   "meaning": "Başın üstünde çıkan kılların tümüdür.",
+   "examples": [
+    "Uzun saç taradım.",
+    "Bebekte sarı saç var.",
+    "Resimde saç kıvırcık."
+   ]
+  },
+  {
+   "word": "ağaç",
+   "meaning": "Topraktan büyüyen, gövdesi olan büyük bitkidir.",
+   "examples": [
+    "Bahçede ağaç var.",
+    "Bu ağaç çok uzun.",
+    "Kuş ağaç üstünde."
+   ]
+  },
+  {
+   "word": "çiçek",
+   "meaning": "Renkli yaprakları olan güzel bir bitki bölümüdür.",
+   "examples": [
+    "Saksıda çiçek açtı.",
+    "Sarı çiçek masada.",
+    "Ben çiçek suladım."
+   ]
+  },
+  {
+   "word": "güneş",
+   "meaning": "Gündüz ortalığı aydınlatan gök cismidir.",
+   "examples": [
+    "Bugün güneş parlak.",
+    "Resimde güneş gülümsüyor.",
+    "Sabah güneş doğdu."
+   ]
+  },
+  {
+   "word": "yağmur",
+   "meaning": "Gökten su damlaları halinde düşen havadır.",
+   "examples": [
+    "Bugün yağmur var.",
+    "Camda yağmur sesi var.",
+    "İnce yağmur başladı."
+   ]
+  },
+  {
+   "word": "rüzgar",
+   "meaning": "Havanın esmesidir.",
+   "examples": [
+    "Bugün rüzgar güçlü.",
+    "Ağaçta rüzgar sesi var.",
+    "Serin rüzgar yüzüme geldi."
+   ]
+  },
+  {
+   "word": "bulut",
+   "meaning": "Gökyüzünde görülen beyaz ya da gri su kümesidir.",
+   "examples": [
+    "Gökte bulut var.",
+    "Büyük bulut güneşi örttü.",
+    "Ben bulut çizdim."
+   ]
+  },
+  {
+   "word": "okul",
+   "meaning": "Çocukların ders gördüğü yerdir.",
+   "examples": [
+    "Bizim okul yakın.",
+    "Resimde okul büyük.",
+    "Yarın okul var."
+   ]
+  },
+  {
+   "word": "kitap",
+   "meaning": "Sayfaları olan ve okunabilen nesnedir.",
+   "examples": [
+    "Masada kitap duruyor.",
+    "Bu kitap yeni.",
+    "Ben kitap seçtim."
+   ]
+  },
+  {
+   "word": "kalem",
+   "meaning": "Yazı yazmaya yarayan araçtır.",
+   "examples": [
+    "Siyah kalem burada.",
+    "Ben kalem arıyorum.",
+    "Kutuda kalem var."
+   ]
+  },
+  {
+   "word": "defter",
+   "meaning": "Yazı yazılan sayfalı eşyadır.",
+   "examples": [
+    "Mavi defter sıramda.",
+    "Ben defter açtım.",
+    "Çantada defter var."
+   ]
+  },
+  {
+   "word": "top",
+   "meaning": "Yuvarlak oyuncak ya da spor aracıdır.",
+   "examples": [
+    "Kırmızı top zıplıyor.",
+    "Ben top tuttum.",
+    "Bahçede top var."
+   ]
+  },
+  {
+   "word": "bebek",
+   "meaning": "Çok küçük çocuktur.",
+   "examples": [
+    "Arabada bebek uyuyor.",
+    "Küçük bebek gülüyor.",
+    "Resimde bebek var."
+   ]
+  },
+  {
+   "word": "kırmızı",
+   "meaning": "Ateş ya da çilek gibi bir renktir.",
+   "examples": [
+    "Bu kalem kırmızı.",
+    "Elma kırmızı görünüyor.",
+    "Ben kırmızı seçtim."
+   ]
+  },
+  {
+   "word": "mavi",
+   "meaning": "Gökyüzü gibi bir renktir.",
+   "examples": [
+    "Deniz mavi görünüyor.",
+    "Bu çanta mavi.",
+    "Ben mavi boyadım."
+   ]
+  },
+  {
+   "word": "büyük",
+   "meaning": "Boyu ya da ölçüsü fazla olandır.",
+   "examples": [
+    "Bu top büyük.",
+    "Sınıfta büyük pencere var.",
+    "Fil büyük bir hayvan."
+   ]
+  },
+  {
+   "word": "küçük",
+   "meaning": "Boyu ya da ölçüsü az olandır.",
+   "examples": [
+    "Bu kutu küçük.",
+    "Bahçede küçük taş var.",
+    "Kedi küçük görünüyor."
+   ]
+  },
+  {
+   "word": "koşmak",
+   "meaning": "Ayakları hızlı hızlı hareket ettirerek gitmektir.",
+   "examples": [
+    "Parkta koşmak çok eğlenceli.",
+    "Ben sabah koşmak isterim.",
+    "Oyunda koşmak var."
+   ]
+  },
+  {
+   "word": "zıplamak",
+   "meaning": "Ayakla yukarı doğru kısa atlayış yapmaktır.",
+   "examples": [
+    "Bahçede zıplamak eğlenceli.",
+    "Kurbağa gibi zıplamak zor değil.",
+    "Derste değil, dışarıda zıplamak olur."
+   ]
+  },
+  {
+   "word": "gülmek",
+   "meaning": "Mutlu olunca yüzle sesli sevinç göstermektir.",
+   "examples": [
+    "Birlikte gülmek güzel.",
+    "Şakaya gülmek normal.",
+    "Ben resme bakıp gülmek istedim."
+   ]
+  },
+  {
+   "word": "üzgün",
+   "meaning": "İçi biraz sıkılmış ve neşesi az olan durumdadır.",
+   "examples": [
+    "Kukla üzgün görünüyor.",
+    "Resimde çocuk üzgün.",
+    "Yağmurda tavşan üzgün duruyor."
+   ]
+  },
+  {
+   "word": "mutlu",
+   "meaning": "İçi sevinç dolu olan durumdadır.",
+   "examples": [
+    "Ben mutlu hissediyorum.",
+    "Resimde çocuk mutlu.",
+    "Kedi mutlu görünüyor."
+   ]
+  },
+  {
+   "word": "su",
+   "meaning": "İçilen, renksiz ve akıcı bir maddedir.",
+   "examples": [
+    "Bardağımda su var.",
+    "Temiz su içtim.",
+    "Masada su duruyor."
+   ]
+  },
+  {
+   "word": "pencere",
+   "meaning": "Duvar üzerindeki ışık ve hava giren açıklıktır.",
+   "examples": [
+    "Açık pencere serin.",
+    "Sınıfta pencere büyük.",
+    "Ben pencere kapattım."
+   ]
+  }
+ ],
+ "adult": [
+  {
+   "word": "dirençli",
+   "meaning": "Zorluklardan kolay etkilenmeyen.",
+   "examples": [
+    "Bu ekip dirençli ve düzenli görünüyor.",
+    "Uzun yolda dirençli olmak işimizi kolaylaştırır.",
+    "Bazı bitkiler dirençli yapılarıyla dikkat çeker."
+   ]
+  },
+  {
+   "word": "titiz",
+   "meaning": "Ayrıntılara çok dikkat eden.",
+   "examples": [
+    "Editör titiz ve sabırlı biri.",
+    "Bu işte titiz olmak güven verir.",
+    "Mimar titiz çalışmasıyla tanınır."
+   ]
+  },
+  {
+   "word": "girişim",
+   "meaning": "Yeni bir işi başlatma çabası.",
+   "examples": [
+    "Bu küçük girişim zamanla büyüdü.",
+    "Ortak bir girişim herkesi heyecanlandırdı.",
+    "Dikkatli bir girişim iyi sonuç verebilir."
+   ]
+  },
+  {
+   "word": "amaç",
+   "meaning": "Ulaşılmak istenen sonuç.",
+   "examples": [
+    "Bu çalışmanın amaç kısmı oldukça açık.",
+    "Ortak bir amaç ekibi bir arada tutar.",
+    "Küçük bir amaç bile düzen sağlayabilir."
+   ]
+  },
+  {
+   "word": "ilke",
+   "meaning": "Davranışı yönlendiren temel kural.",
+   "examples": [
+    "Bu kurum için ilke her şeyden önce gelir.",
+    "Sağlam bir ilke kararları kolaylaştırır.",
+    "Her tartışmada ilke bizi dengede tutar."
+   ]
+  },
+  {
+   "word": "tutarlı",
+   "meaning": "Birbiriyle uyumlu ve çelişmeyen.",
+   "examples": [
+    "Rapor tutarlı ve anlaşılır görünüyor.",
+    "Tutarlı bir anlatım okuru rahatlatır.",
+    "Bu açıklama tutarlı olduğu için ikna edici."
+   ]
+  },
+  {
+   "word": "kapsam",
+   "meaning": "İçerdiği alan veya konu bütünü.",
+   "examples": [
+    "Bu dersin kapsam bölümü oldukça geniş.",
+    "Yeni planın kapsam sınırları netleşti.",
+    "Projenin kapsam değişince takvim uzadı."
+   ]
+  },
+  {
+   "word": "yöntem",
+   "meaning": "Bir işi yapma biçimi.",
+   "examples": [
+    "Bu soruda yöntem sonucu doğrudan etkiler.",
+    "Eski yöntem bugün de işe yarıyor.",
+    "Uygun yöntem bulununca süreç hızlandı."
+   ]
+  },
+  {
+   "word": "süreç",
+   "meaning": "Zaman içinde ilerleyen aşamalar bütünü.",
+   "examples": [
+    "Uzun bir süreç sonunda sonuç geldi.",
+    "Bu süreç boyunca ekip sakin kaldı.",
+    "Her süreç kendi hızında ilerler."
+   ]
+  },
+  {
+   "word": "katkı",
+   "meaning": "Bir sonuca yararlı ekleme.",
+   "examples": [
+    "Bu yorum önemli bir katkı sağladı.",
+    "Küçük bir katkı bile fark yaratır.",
+    "Herkesin katkı sunması işi kolaylaştırdı."
+   ]
+  },
+  {
+   "word": "değerlendirmek",
+   "meaning": "Bir şeyin durumunu ölçerek yargıya varmak.",
+   "examples": [
+    "Kararı vermeden önce değerlendirmek gerekir.",
+    "Bazen veriyi değerlendirmek daha uzun sürer.",
+    "Seçenekleri değerlendirmek ekibe netlik sağlar."
+   ]
+  },
+  {
+   "word": "belirlemek",
+   "meaning": "Sınırını, niteliğini veya yönünü saptamak.",
+   "examples": [
+    "Hedefi belirlemek ilk adımdır.",
+    "Önceliği belirlemek zamanı daha iyi kullandırır.",
+    "Kuralları belirlemek işleri sadeleştirir."
+   ]
+  },
+  {
+   "word": "vurgulamak",
+   "meaning": "Önemini özellikle belirtmek.",
+   "examples": [
+    "Ana düşünceyi vurgulamak metni güçlendirir.",
+    "Sunumda farkı vurgulamak yararlı olur.",
+    "Bazen bir noktayı vurgulamak yeterlidir."
+   ]
+  },
+  {
+   "word": "sürdürmek",
+   "meaning": "Ara vermeden devam ettirmek.",
+   "examples": [
+    "Bu tempoyu sürdürmek herkes için kolay değil.",
+    "Düzeni sürdürmek küçük alışkanlıklarla başlar.",
+    "İlgiyi sürdürmek için örnekler gerekir."
+   ]
+  },
+  {
+   "word": "benimsemek",
+   "meaning": "Uygun bulup kabul etmek.",
+   "examples": [
+    "Yeni yaklaşımı benimsemek zaman alabilir.",
+    "Ortak bir kuralı benimsemek uyumu artırır.",
+    "Bazı ekipler değişimi çabuk benimsemek ister."
+   ]
+  },
+  {
+   "word": "geliştirmek",
+   "meaning": "Daha iyi duruma getirmek.",
+   "examples": [
+    "Beceriyi geliştirmek düzenli çalışma ister.",
+    "Bu araçları geliştirmek hepimize yarar sağlar.",
+    "Dili geliştirmek için iyi metinler gerekir."
+   ]
+  },
+  {
+   "word": "denge",
+   "meaning": "Karşıt güçlerin uyumlu durumu.",
+   "examples": [
+    "İş ile dinlenme arasında denge önemlidir.",
+    "Doğru denge bulununca ortam rahatlar.",
+    "Renklerde denge tasarımı güçlendirir."
+   ]
+  },
+  {
+   "word": "verimli",
+   "meaning": "Az kaynakla çok sonuç sağlayan.",
+   "examples": [
+    "Bu toplantı verimli ve kısa geçti.",
+    "Bence verimli bir plan günü rahatlatır.",
+    "Bu alan verimli kullanılırsa yer açılır."
+   ]
+  },
+  {
+   "word": "özgün",
+   "meaning": "Benzeri olmayan, kendine has.",
+   "examples": [
+    "Bu tasarım özgün ve sade görünüyor.",
+    "Gerçekten özgün bir fikir dikkat çeker.",
+    "Metin özgün olduğu için akılda kalıyor."
+   ]
+  },
+  {
+   "word": "geçerli",
+   "meaning": "Kabul edilen ve yürürlükte olan.",
+   "examples": [
+    "Bu belge geçerli olduğu sürece sorun yok.",
+    "Böylece geçerli bir neden herkesçe anlaşılır.",
+    "Kurallar geçerli kalınca düzen korunur."
+   ]
+  },
+  {
+   "word": "olasılık",
+   "meaning": "Bir durumun gerçekleşme ihtimali.",
+   "examples": [
+    "Bu durumda olasılık oldukça yüksek görünüyor.",
+    "Her olasılık dikkatle incelenmeli.",
+    "Düşük bir olasılık bile düşünülür."
+   ]
+  },
+  {
+   "word": "eğilim",
+   "meaning": "Bir yöne doğru doğal yönelme.",
+   "examples": [
+    "Son yıllarda bu konuda eğilim değişti.",
+    "Genel eğilim daha sade tasarımlardan yana.",
+    "İnsanlarda eğilim bazen yaşla değişir."
+   ]
+  },
+  {
+   "word": "kaynak",
+   "meaning": "Bir şeyin çıktığı yer; dayanak.",
+   "examples": [
+    "Bu bilgi için kaynak açıkça belirtilmiş.",
+    "Güvenilir kaynak aramak her zaman iyidir.",
+    "Yeni bir kaynak bulununca çalışma hızlandı."
+   ]
+  },
+  {
+   "word": "yaklaşım",
+   "meaning": "Bir konuya bakış ve ele alış biçimi.",
+   "examples": [
+    "Bu yaklaşım hem sade hem etkili.",
+    "Sakin bir yaklaşım tartışmayı kolaylaştırır.",
+    "Esnek yaklaşım değişen koşullarda işe yarar."
+   ]
+  },
+  {
+   "word": "seçenek",
+   "meaning": "Tercih edilebilecek olanaklardan her biri.",
+   "examples": [
+    "Bu listede her seçenek açıkça yazılmış.",
+    "Uygun seçenek bulununca karar kolaylaşır.",
+    "Bazen tek seçenek bile yeterli olur."
+   ]
+  },
+  {
+   "word": "gereksinim",
+   "meaning": "Karşılanması zorunlu ihtiyaç.",
+   "examples": [
+    "Bu proje için gereksinim listesi hazır.",
+    "Temel gereksinim karşılanınca iş hızlanır.",
+    "Her gereksinim baştan açık olmalı."
+   ]
+  },
+  {
+   "word": "ayrıntı",
+   "meaning": "Bütünün küçük ama önemli bölümü.",
+   "examples": [
+    "Bu raporda her ayrıntı dikkatle seçilmiş.",
+    "Küçük bir ayrıntı anlamı değiştirebilir.",
+    "Fazla ayrıntı bazen odağı dağıtır."
+   ]
+  },
+  {
+   "word": "nitelik",
+   "meaning": "Bir şeyi tanımlayan özellik.",
+   "examples": [
+    "Bu ürünün en güçlü nitelik sadeliktir.",
+    "Aranan nitelik burada açıkça belirtilmiş.",
+    "Sabır önemli bir nitelik sayılır."
+   ]
+  },
+  {
+   "word": "kararlı",
+   "meaning": "Amacından dönmeyen, kesin tavırlı.",
+   "examples": [
+    "Böyle kararlı bir tutum işleri hızlandırabilir.",
+    "Bu ekip kararlı ve dikkatli ilerliyor.",
+    "Sakin ama kararlı görünmek bazen güven verir."
+   ]
+  },
+  {
+   "word": "esnek",
+   "meaning": "Duruma göre kolayca uyarlanabilen.",
+   "examples": [
+    "Bu plan esnek olduğu için rahatlatıcı.",
+    "Oldukça esnek bir düzen değişimi kolaylaştırır.",
+    "Malzeme esnek ve dayanıklı görünüyor."
+   ]
+  },
+  {
+   "word": "duyarlı",
+   "meaning": "Çevresindeki etkilere dikkatle tepki veren.",
+   "examples": [
+    "Böyle duyarlı bir dil iletişimi güçlendirir.",
+    "Bu ekip duyarlı ve özenli çalışıyor.",
+    "Çocuklar duyarlı örneklerden çok şey öğrenir."
+   ]
+  },
+  {
+   "word": "yansıtmak",
+   "meaning": "Bir özelliği dışa açık biçimde göstermek.",
+   "examples": [
+    "Bu tablo huzuru yansıtmak için seçilmiş.",
+    "Duyguyu yansıtmak bazen tek bir renk ister.",
+    "Gerçeği yansıtmak her metin için önemlidir."
+   ]
+  },
+  {
+   "word": "varsaymak",
+   "meaning": "Kanıt olmadan doğru kabul etmek.",
+   "examples": [
+    "En baştan varsaymak bizi yanıltabilir.",
+    "Sonucu varsaymak yerine veriye bakmalıyız.",
+    "Niyeti varsaymak çoğu zaman doğru olmaz."
+   ]
+  },
+  {
+   "word": "anımsamak",
+   "meaning": "Daha önce yaşananı yeniden hatırlamak.",
+   "examples": [
+    "Eski bir sesi anımsamak gülümsetebilir.",
+    "İsmi anımsamak bazen birkaç saniye sürer.",
+    "O günü anımsamak hâlâ kolay."
+   ]
+  },
+  {
+   "word": "çözüm",
+   "meaning": "Sorunu gideren yol veya sonuç.",
+   "examples": [
+    "Bu sorun için çözüm aslında basit.",
+    "Hızlı çözüm her zaman en iyisi değildir.",
+    "Ortak çözüm bulunduğunda herkes rahatladı."
+   ]
+  },
+  {
+   "word": "aşama",
+   "meaning": "Bir gelişmenin basamaklarından her biri.",
+   "examples": [
+    "İlk aşama tamamlanınca güven arttı.",
+    "Her aşama ayrı dikkat ister.",
+    "Sonraki aşama için kısa bir mola verdik."
+   ]
+  },
+  {
+   "word": "ölçüt",
+   "meaning": "Karşılaştırmada esas alınan kural.",
+   "examples": [
+    "Seçimde en önemli ölçüt açıklıktı.",
+    "Ortak ölçüt olmayınca karar uzadı.",
+    "Bu ölçüt çoğu durumda işe yarar."
+   ]
+  },
+  {
+   "word": "kanıt",
+   "meaning": "Bir iddiayı doğrulayan belge veya bulgu.",
+   "examples": [
+    "Bu görüş için kanıt henüz sunulmadı.",
+    "Güçlü kanıt herkesi hızlıca ikna eder.",
+    "Ek bir kanıt tabloyu netleştirdi."
+   ]
+  },
+  {
+   "word": "sorumluluk",
+   "meaning": "Üstlenilen işin hesabını verme yükümlülüğü.",
+   "examples": [
+    "Bu görev büyük bir sorumluluk gerektirir.",
+    "Ortak sorumluluk ekip ruhunu güçlendirir.",
+    "Her öğrenci kendi sorumluluk alanını bilir."
+   ]
+  },
+  {
+   "word": "uyum",
+   "meaning": "Birlikte iyi ve düzenli çalışma durumu.",
+   "examples": [
+    "Renklerde uyum hemen göze çarpıyor.",
+    "İyi uyum çalışmayı keyifli kılar.",
+    "Ekip içinde uyum artınca hız da artar."
+   ]
+  }
+ ]
+}

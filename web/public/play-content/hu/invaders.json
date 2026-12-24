@@ -1,0 +1,893 @@
+{
+ "lang": "hu",
+ "no": [
+  [
+   "cipő",
+   "nyelv:shoe-part"
+  ],
+  [
+   "fa",
+   "levél:leaf"
+  ],
+  [
+   "könyv",
+   "lap:page"
+  ],
+  [
+   "erdő",
+   "fa"
+  ],
+  [
+   "ajtó",
+   "kapu"
+  ],
+  [
+   "kapu",
+   "ajtó"
+  ],
+  [
+   "gyerek",
+   "baba:baby"
+  ],
+  [
+   "baba",
+   "gyerek"
+  ],
+  [
+   "ceruza",
+   "toll:pen"
+  ],
+  [
+   "busz",
+   "autó"
+  ],
+  [
+   "labda",
+   "kör:shape"
+  ],
+  [
+   "szoba",
+   "ajtó"
+  ],
+  [
+   "tábla",
+   "mező:cell"
+  ],
+  [
+   "pad",
+   "könyv"
+  ],
+  [
+   "óra",
+   "jegy:grade"
+  ]
+ ],
+ "words": [
+  {
+   "w": "egér",
+   "n": "egér",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "kis rágcsáló hosszú farokkal",
+     "b": "a small gray mouse with a long tail"
+    },
+    {
+     "id": "computer-mouse",
+     "g": "kézben mozgatott gépes eszköz",
+     "b": "a computer mouse next to a laptop"
+    }
+   ]
+  },
+  {
+   "w": "zebra",
+   "n": "zebra",
+   "t": "animals",
+   "s": [
+    {
+     "id": "animal",
+     "g": "csíkos afrikai lóféle",
+     "b": "a black and white zebra on grass"
+    },
+    {
+     "id": "crosswalk",
+     "g": "fehér csíkos átkelőhely",
+     "b": "a pedestrian crosswalk with white stripes"
+    }
+   ]
+  },
+  {
+   "w": "nyelv",
+   "n": "nyelv",
+   "t": "body",
+   "s": [
+    {
+     "id": "tongue",
+     "g": "a szájban lévő izom",
+     "b": "a child's tongue in an open mouth"
+    },
+    {
+     "id": "language",
+     "g": "egy nép beszéde"
+    },
+    {
+     "id": "shoe-part",
+     "g": "cipőből kilógó puha rész",
+     "b": "the tongue of a sneaker sticking up"
+    }
+   ]
+  },
+  {
+   "w": "gomb",
+   "n": "gomb",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "clothing-button",
+     "g": "ruhára varrt kis korong",
+     "b": "a round button on a shirt"
+    },
+    {
+     "id": "mushroom",
+     "g": "erdőben növő kalapos növény",
+     "b": "a brown mushroom in the forest"
+    },
+    {
+     "id": "push-button",
+     "g": "amit megnyomunk bekapcsoláshoz",
+     "b": "a finger pressing a round button"
+    }
+   ]
+  },
+  {
+   "w": "körte",
+   "n": "körte",
+   "t": "food",
+   "s": [
+    {
+     "id": "fruit",
+     "g": "édes, lédús zöld gyümölcs",
+     "b": "a ripe green pear"
+    },
+    {
+     "id": "light-bulb",
+     "g": "üvegből készült fényadó",
+     "b": "a glowing light bulb"
+    }
+   ]
+  },
+  {
+   "w": "levél",
+   "n": "levél",
+   "t": "nature",
+   "s": [
+    {
+     "id": "leaf",
+     "g": "fa zöld része",
+     "b": "a single green leaf"
+    },
+    {
+     "id": "letter",
+     "g": "borítékban küldött üzenet",
+     "b": "an envelope with a letter inside"
+    }
+   ]
+  },
+  {
+   "w": "toll",
+   "n": "toll",
+   "t": "school",
+   "s": [
+    {
+     "id": "feather",
+     "g": "madár puha fedője",
+     "b": "a white feather"
+    },
+    {
+     "id": "pen",
+     "g": "íráshoz való eszköz",
+     "b": "a blue ink pen"
+    }
+   ]
+  },
+  {
+   "w": "szél",
+   "n": "szél",
+   "t": "nature",
+   "s": [
+    {
+     "id": "wind",
+     "g": "mozgó levegő odakint",
+     "b": "wind blowing a tree and leaves"
+    },
+    {
+     "id": "edge",
+     "g": "valaminek legkülső része",
+     "b": "the edge of a sheet of paper"
+    }
+   ]
+  },
+  {
+   "w": "pad",
+   "n": "pad",
+   "t": "school",
+   "s": [
+    {
+     "id": "bench",
+     "g": "ülésre való hosszú bútor",
+     "b": "a wooden bench in a park"
+    },
+    {
+     "id": "school-desk",
+     "g": "iskolában használt asztal",
+     "b": "a school desk in a classroom"
+    }
+   ]
+  },
+  {
+   "w": "baba",
+   "n": "baba",
+   "t": "family",
+   "s": [
+    {
+     "id": "baby",
+     "g": "nagyon kicsi embergyerek",
+     "b": "a smiling baby in a blanket"
+    },
+    {
+     "id": "doll",
+     "g": "ember formájú játék",
+     "b": "a doll with a dress"
+    }
+   ]
+  },
+  {
+   "w": "csillag",
+   "n": "csillag",
+   "t": "nature",
+   "s": [
+    {
+     "id": "sky-star",
+     "g": "éjjel látható égitest",
+     "b": "a bright star in the night sky"
+    },
+    {
+     "id": "celebrity",
+     "g": "nagyon híres ember"
+    },
+    {
+     "id": "star-shape",
+     "g": "ötágú fényes forma",
+     "b": "a yellow five-pointed star"
+    }
+   ]
+  },
+  {
+   "w": "tábla",
+   "n": "tábla",
+   "t": "school",
+   "s": [
+    {
+     "id": "board",
+     "g": "amire krétával írunk",
+     "b": "a classroom blackboard with chalk writing"
+    },
+    {
+     "id": "sign",
+     "g": "út melletti jelzőlap",
+     "b": "a road sign beside a street"
+    },
+    {
+     "id": "chocolate-bar",
+     "g": "nagy lap csokoládé",
+     "b": "a whole chocolate bar"
+    }
+   ]
+  },
+  {
+   "w": "lap",
+   "n": "lap",
+   "t": "school",
+   "s": [
+    {
+     "id": "page",
+     "g": "könyv egyik oldala",
+     "b": "an open book showing one page"
+    },
+    {
+     "id": "card",
+     "g": "kártya egy darabja",
+     "b": "a single playing card"
+    }
+   ]
+  },
+  {
+   "w": "kapu",
+   "n": "kapu",
+   "t": "places",
+   "s": [
+    {
+     "id": "gate",
+     "g": "kerítésen nyíló bejárat",
+     "b": "a gate in a garden fence"
+    },
+    {
+     "id": "goal",
+     "g": "ide kell berúgni",
+     "b": "a soccer goal on a field"
+    }
+   ]
+  },
+  {
+   "w": "villa",
+   "n": "villa",
+   "t": "home",
+   "s": [
+    {
+     "id": "fork",
+     "g": "evéshez használt szúróeszköz",
+     "b": "a metal fork on a table"
+    },
+    {
+     "id": "house",
+     "g": "nagy különálló lakóház",
+     "b": "a large villa with a garden"
+    }
+   ]
+  },
+  {
+   "w": "daru",
+   "n": "daru",
+   "t": "animals",
+   "s": [
+    {
+     "id": "bird",
+     "g": "hosszú lábú nagy madár",
+     "b": "a tall crane bird standing in grass"
+    },
+    {
+     "id": "machine",
+     "g": "terhet emelő magas gép",
+     "b": "a construction crane lifting a box"
+    }
+   ]
+  },
+  {
+   "w": "sor",
+   "n": "sor",
+   "t": "school",
+   "s": [
+    {
+     "id": "row",
+     "g": "egymás mellett álló dolgok",
+     "b": "a row of chairs"
+    },
+    {
+     "id": "queue",
+     "g": "várakozó emberek egymás mögött",
+     "b": "children standing in a line"
+    },
+    {
+     "id": "text-line",
+     "g": "írás egy vízszintes része",
+     "b": "one written line in a notebook"
+    }
+   ]
+  },
+  {
+   "w": "kör",
+   "n": "kör",
+   "t": "play",
+   "s": [
+    {
+     "id": "shape",
+     "g": "zárt, hajlott vonal",
+     "b": "a simple circle shape"
+    },
+    {
+     "id": "turn",
+     "g": "amikor egyszer mindenki jön",
+     "b": "children taking turns in a game"
+    },
+    {
+     "id": "group",
+     "g": "összetartozó emberek csoportja"
+    }
+   ]
+  },
+  {
+   "w": "mező",
+   "n": "mező",
+   "t": "places",
+   "s": [
+    {
+     "id": "field",
+     "g": "füves nyílt terület",
+     "b": "a wide grassy field"
+    },
+    {
+     "id": "cell",
+     "g": "táblajáték egy kis helye",
+     "b": "one square on a board game"
+    }
+   ]
+  },
+  {
+   "w": "csatorna",
+   "n": "csatorna",
+   "t": "places",
+   "s": [
+    {
+     "id": "water-channel",
+     "g": "víznek ásott hosszú árok",
+     "b": "a canal with water"
+    },
+    {
+     "id": "tv-channel",
+     "g": "tévében egy műsorhely",
+     "b": "a television showing channel numbers"
+    }
+   ]
+  },
+  {
+   "w": "óra",
+   "n": "óra",
+   "t": "school",
+   "s": [
+    {
+     "id": "clock",
+     "g": "mutatja a pontos időt",
+     "b": "a round wall clock"
+    },
+    {
+     "id": "lesson",
+     "g": "tanulással töltött idő",
+     "b": "children in a classroom during a lesson"
+    },
+    {
+     "id": "hour",
+     "g": "hatvan percből álló idő",
+     "b": "a clock face showing one hour"
+    }
+   ]
+  },
+  {
+   "w": "szem",
+   "n": "szem",
+   "t": "body",
+   "s": [
+    {
+     "id": "eye",
+     "g": "ezzel látunk",
+     "b": "a child's eye"
+    },
+    {
+     "id": "piece",
+     "g": "egy darab borsó például",
+     "b": "one pea"
+    }
+   ]
+  },
+  {
+   "w": "csiga",
+   "n": "csiga",
+   "t": "animals",
+   "s": [
+    {
+     "id": "snail",
+     "g": "házát cipelő puhatestű",
+     "b": "a snail with a shell"
+    },
+    {
+     "id": "pastry",
+     "g": "csavart alakú édes süti",
+     "b": "a cinnamon roll style pastry"
+    }
+   ]
+  },
+  {
+   "w": "jegy",
+   "n": "jegy",
+   "t": "school",
+   "s": [
+    {
+     "id": "ticket",
+     "g": "belépésre vagy utazásra való papír",
+     "b": "a small ticket in a child's hand"
+    },
+    {
+     "id": "grade",
+     "g": "tanártól kapott szám az iskolában",
+     "b": "a school paper with a big 5 on it"
+    },
+    {
+     "id": "mark",
+     "g": "kis nyom vagy jel valamin",
+     "b": "a small mark on a surface"
+    }
+   ]
+  },
+  {
+   "w": "anya",
+   "n": "anya",
+   "t": "family",
+   "s": [
+    {
+     "id": "mother",
+     "g": "gyereket nevelő nő",
+     "b": "a mother with a child"
+    }
+   ]
+  },
+  {
+   "w": "apa",
+   "n": "apa",
+   "t": "family",
+   "s": [
+    {
+     "id": "father",
+     "g": "gyereket nevelő férfi",
+     "b": "a father with a child"
+    }
+   ]
+  },
+  {
+   "w": "kéz",
+   "n": "kéz",
+   "t": "body",
+   "s": [
+    {
+     "id": "hand",
+     "g": "ezzel fogunk meg dolgokat",
+     "b": "an open hand"
+    }
+   ]
+  },
+  {
+   "w": "cipő",
+   "n": "cipő",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "shoe",
+     "g": "ezt vesszük a lábunkra",
+     "b": "a pair of shoes"
+    }
+   ]
+  },
+  {
+   "w": "sapka",
+   "n": "sapka",
+   "t": "clothes",
+   "s": [
+    {
+     "id": "hat",
+     "g": "fejre való puha ruhadarab",
+     "b": "a colorful cap"
+    }
+   ]
+  },
+  {
+   "w": "fa",
+   "n": "fa",
+   "t": "nature",
+   "s": [
+    {
+     "id": "tree",
+     "g": "törzses magas növény",
+     "b": "a green tree with a trunk"
+    }
+   ]
+  },
+  {
+   "w": "felhő",
+   "n": "felhő",
+   "t": "nature",
+   "s": [
+    {
+     "id": "cloud",
+     "g": "fehér vagy szürke az égen",
+     "b": "a fluffy cloud in the sky"
+    }
+   ]
+  },
+  {
+   "w": "gyerek",
+   "n": "gyerek",
+   "t": "people",
+   "s": [
+    {
+     "id": "child",
+     "g": "még nem felnőtt ember",
+     "b": "a happy child"
+    }
+   ]
+  },
+  {
+   "w": "barát",
+   "n": "barát",
+   "t": "people",
+   "s": [
+    {
+     "id": "friend",
+     "g": "kedves, közeli társ",
+     "b": "two good friends smiling"
+    }
+   ]
+  },
+  {
+   "w": "szomszéd",
+   "n": "szomszéd",
+   "t": "people",
+   "s": [
+    {
+     "id": "neighbor",
+     "g": "mellettünk lakó ember",
+     "b": "a neighbor waving from next door"
+    }
+   ]
+  },
+  {
+   "w": "szoba",
+   "n": "szoba",
+   "t": "home",
+   "s": [
+    {
+     "id": "room",
+     "g": "falakkal körülvett lakótér",
+     "b": "a cozy room with a bed and table"
+    }
+   ]
+  },
+  {
+   "w": "ajtó",
+   "n": "ajtó",
+   "t": "home",
+   "s": [
+    {
+     "id": "door",
+     "g": "ezen megyünk be",
+     "b": "a closed wooden door"
+    }
+   ]
+  },
+  {
+   "w": "kenyér",
+   "n": "kenyér",
+   "t": "food",
+   "s": [
+    {
+     "id": "bread",
+     "g": "szeletelhető sült tészta",
+     "b": "a loaf of bread"
+    }
+   ]
+  },
+  {
+   "w": "tej",
+   "n": "tej",
+   "t": "food",
+   "s": [
+    {
+     "id": "milk",
+     "g": "fehér ital pohárban",
+     "b": "a glass of milk"
+    }
+   ]
+  },
+  {
+   "w": "futni",
+   "n": "futni",
+   "t": "actions",
+   "s": [
+    {
+     "id": "run",
+     "g": "gyorsan menni lábbal",
+     "b": "a child running"
+    }
+   ]
+  },
+  {
+   "w": "olvasni",
+   "n": "olvasni",
+   "t": "actions",
+   "s": [
+    {
+     "id": "read",
+     "g": "betűkből mesét megérteni",
+     "b": "a child reading a book"
+    }
+   ]
+  },
+  {
+   "w": "rajzolni",
+   "n": "rajzolni",
+   "t": "actions",
+   "s": [
+    {
+     "id": "draw",
+     "g": "képet készíteni ceruzával",
+     "b": "a child drawing on paper"
+    }
+   ]
+  },
+  {
+   "w": "autó",
+   "n": "autó",
+   "t": "transport",
+   "s": [
+    {
+     "id": "car",
+     "g": "négykerekű közúti jármű",
+     "b": "a small car on a road"
+    }
+   ]
+  },
+  {
+   "w": "busz",
+   "n": "busz",
+   "t": "transport",
+   "s": [
+    {
+     "id": "bus",
+     "g": "sok embert vivő jármű",
+     "b": "a yellow bus"
+    }
+   ]
+  },
+  {
+   "w": "vonat",
+   "n": "vonat",
+   "t": "transport",
+   "s": [
+    {
+     "id": "train",
+     "g": "sínen haladó hosszú jármű",
+     "b": "a train on railway tracks"
+    }
+   ]
+  },
+  {
+   "w": "könyv",
+   "n": "könyv",
+   "t": "school",
+   "s": [
+    {
+     "id": "book",
+     "g": "lapokból összefűzött olvasnivaló",
+     "b": "a closed book"
+    }
+   ]
+  },
+  {
+   "w": "ceruza",
+   "n": "ceruza",
+   "t": "school",
+   "s": [
+    {
+     "id": "pencil",
+     "g": "fából készült rajzeszköz",
+     "b": "a sharpened pencil"
+    }
+   ]
+  },
+  {
+   "w": "öröm",
+   "n": "öröm",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "joy",
+     "g": "jókedvű boldog érzés"
+    }
+   ]
+  },
+  {
+   "w": "harag",
+   "n": "harag",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "anger",
+     "g": "mérges, bántott érzés"
+    }
+   ]
+  },
+  {
+   "w": "félelem",
+   "n": "félelem",
+   "t": "feelings",
+   "s": [
+    {
+     "id": "fear",
+     "g": "ijedt, szorongó érzés"
+    }
+   ]
+  },
+  {
+   "w": "nagy",
+   "n": "nagy",
+   "t": "size",
+   "s": [
+    {
+     "id": "big",
+     "g": "sok helyet foglal",
+     "b": "a big box next to a small one"
+    }
+   ]
+  },
+  {
+   "w": "kicsi",
+   "n": "kicsi",
+   "t": "size",
+   "s": [
+    {
+     "id": "small",
+     "g": "kevés helyet foglal",
+     "b": "a small box next to a big one"
+    }
+   ]
+  },
+  {
+   "w": "hosszú",
+   "n": "hosszú",
+   "t": "size",
+   "s": [
+    {
+     "id": "long",
+     "g": "messze ér egyik vége",
+     "b": "a long rope"
+    }
+   ]
+  },
+  {
+   "w": "park",
+   "n": "park",
+   "t": "places",
+   "s": [
+    {
+     "id": "park",
+     "g": "fás, füves városi hely",
+     "b": "a city park with trees and grass"
+    }
+   ]
+  },
+  {
+   "w": "erdő",
+   "n": "erdő",
+   "t": "places",
+   "s": [
+    {
+     "id": "forest",
+     "g": "sok fából álló terület",
+     "b": "a forest with many trees"
+    }
+   ]
+  },
+  {
+   "w": "labda",
+   "n": "labda",
+   "t": "play",
+   "s": [
+    {
+     "id": "ball",
+     "g": "guruló vagy pattogó játék",
+     "b": "a colorful ball"
+    }
+   ]
+  },
+  {
+   "w": "kirakó",
+   "n": "kirakó",
+   "t": "play",
+   "s": [
+    {
+     "id": "puzzle",
+     "g": "darabokból összeálló játék",
+     "b": "a jigsaw puzzle with pieces"
+    }
+   ]
+  }
+ ]
+}

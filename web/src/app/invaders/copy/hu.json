@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Álruhás szavak",
+  "sub": "Álruhás szavak esnek az égből. Csak a szó igazi jelentéseit kapd el.",
+  "start": "Kezdés",
+  "loading": "Töltődnek a szavak",
+  "notOpen": "Ez a játék még készül. Egyelőre csak tesztelőknek nyitott.",
+  "noWords": "Ehhez a játékhoz még nincsenek szavak.",
+  "yourWord": "Szó {i} / {n}",
+  "goal": {
+   "one": "Kapd el mind a {n} igazi jelentést, és vigyázz az álruhásokkal",
+   "other": "Kapd el mind a {n} igazi jelentést, és vigyázz az álruhásokkal"
+  },
+  "go": "Mehet",
+  "tip": "Kapd el {w} jelentéseit",
+  "impostor": "Álruhás! Ez a {w} szóhoz tartozik",
+  "allFound": "Megvan az összes jelentés!",
+  "someFound": {
+   "one": "Elkaptál {k} / {n} jelentést",
+   "other": "Elkaptál {k} / {n} jelentést"
+  },
+  "missed": "Erre még visszatérünk",
+  "knownNow": "Most már ezt is tudod",
+  "next": "Következő szó",
+  "more": "Még több szó",
+  "back": "Vissza a játékokhoz",
+  "hear": "Hallgasd meg a szót",
+  "roundDone": "Kész a kör!",
+  "newToday": {
+   "one": "Ma {n} új jelentéssel találkoztál",
+   "other": "Ma {n} új jelentéssel találkoztál"
+  },
+  "newTodayNone": "Ma már ismert jelentéseket gyakoroltál",
+  "speed": "Sebesség",
+  "speedName": {
+   "slow": "Lassú",
+   "mid": "Közepes",
+   "fast": "Gyors"
+  }
+ }
+}

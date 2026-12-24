@@ -17,12 +17,16 @@ export const GAME_INVENTORS: Record<string, { he: string; en: string }> = {
   jump: { he: "הודיה", en: "Hodaya" },
 };
 
+import BY_LANGS from "./game-inventors-langs.json";
+
 const BY: Record<string, (name: string) => string> = {
   he: (n) => `רעיון: ${n}`,
   en: (n) => `By ${n}`,
   ar: (n) => `فكرة ${n}`,
   ru: (n) => `Идея: ${n}`,
 };
+// The other 37 interface languages (scripts/games-copy-langs.mjs, 2026-12-24): "{n}" is the name.
+for (const [l, tpl] of Object.entries(BY_LANGS as Record<string, string>)) if (!BY[l]) BY[l] = (n) => tpl.replace("{n}", () => n);
 
 /** "By Dean" for a game card, or null when no child invented the game. */
 export function inventedBy(gameId: string, lang: string): string | null {

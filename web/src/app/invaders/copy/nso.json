@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Mantšu a go Itira",
+  "sub": "Mantšu a iphitilego a wela go tšwa legodimong. Swara fela ditlhaloso tša nnete tša lentšu.",
+  "start": "Thoma",
+  "loading": "Re laiša mantšu",
+  "notOpen": "Papadi ye e sa dutše e agwa gomme e buletšwe feela bao ba e lekago.",
+  "noWords": "Ga go na mantšu a papadi ye ga bjale.",
+  "yourWord": "Lentšu la {i} go {n}",
+  "goal": {
+   "one": "Swara {n} tlhaloso ya lona gomme o hlokomele mantšu a go itira",
+   "other": "Swara ditlhaloso ka moka tše {n} tša lona gomme o hlokomele mantšu a go itira"
+  },
+  "go": "Sepela",
+  "tip": "Swara ditlhaloso tša {w}",
+  "impostor": "Sa go itira! Leo ke lentšu la {w}",
+  "allFound": "O swere ditlhaloso ka moka!",
+  "someFound": {
+   "one": "O swere {k} go {n} tlhaloso",
+   "other": "O swere {k} go {n} ditlhaloso"
+  },
+  "missed": "Re tla boela go lona",
+  "knownNow": "Bjale o a le tseba",
+  "next": "Lentšu le latelago",
+  "more": "Mantšu a mangwe",
+  "back": "Morago dipapading",
+  "hear": "Kwa lentšu",
+  "roundDone": "Raunde e fedile!",
+  "newToday": {
+   "one": "Lehono o kopane le {n} tlhaloso e mpsha",
+   "other": "Lehono o kopane le ditlhaloso tše mpsha tše {n}"
+  },
+  "newTodayNone": "Lehono o itlwaeditše ditlhaloso tšeo o šetše o di tseba",
+  "speed": "Lebelo",
+  "speedName": {
+   "slow": "Butle",
+   "mid": "Magareng",
+   "fast": "Ka lebelo"
+  }
+ }
+}

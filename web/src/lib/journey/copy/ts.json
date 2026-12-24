@@ -1,0 +1,238 @@
+{
+ "index": {
+  "title": "Tikhadi ta mina",
+  "count": {
+   "one": "{n} eka {of} rito eka nhlengeletano ya wena",
+   "other": "{n} eka {of} marito eka nhlengeletano ya wena"
+  },
+  "signIn": "Nghena leswaku u vona tikhadi ta wena",
+  "loading": "Ku pfuriwa tikhadi ta wena",
+  "failed": "Tikhadi ta wena a ti pfulekanga",
+  "retry": "Ringeta nakambe",
+  "todayTitle": "Tikhadi ta namuntlha",
+  "todayCount": {
+   "one": "{n} khadi yi ku rindzile",
+   "other": "{n} tikhadi ti ku rindzile"
+  },
+  "start": "Sungula",
+  "doneToday": "Swi hele namuntlha. Tikhadi leti landzelaka ti rindza mundzuku",
+  "fewWords": "Tikhadi ti pfuleka loko u ri ni marito manharhu",
+  "noWords": "Rito rin'wana ni rin'wana leri u ri lavaka eka Gadit ri hundzuka khadi laha",
+  "whichMeaning": "Rito ri vula yini?",
+  "whichWord": "Hi rihi rito leri fambelanaka ni nhlamuselo leyi?",
+  "whichOdd": "Hi rihi rito leri nga fambelaniki ni man'wana?",
+  "whichSense": "Xivulwa lexi xa twala?",
+  "senseYes": "Xa twala",
+  "senseNo": "A xi twali",
+  "whichBuild": "Yaka rito leri fambelanaka ni nhlamuselo leyi",
+  "hear": "Yingisa",
+  "lesson": "Hi rona leri lulameke",
+  "next": "Khadi leri landzelaka",
+  "finish": "Tlhela eka tikhadi ta mina",
+  "of": "{n} eka {of}",
+  "star": "Nyeleti ya {n} eka {of}",
+  "known": "Rito ri le ka nhlengeletano ya wena",
+  "kept": "Wa ha ri tsundzuka",
+  "again": "Khadi ri tlhela mundzuku. A ku lahlekanga nchumu",
+  "practice": "Titolovete",
+  "frameUp": "Furemu leyintshwa: {f}",
+  "frames": {
+   "plain": "Nolova",
+   "silver": "Silivhere",
+   "gold": "Golidi",
+   "rainbow": "Nkwangulatilo",
+   "diamond": "Dayimani"
+  },
+  "sections": {
+   "index": "Eka nhlengeletano",
+   "started": "Ri le ndleleni ya nhlengeletano",
+   "fresh": "Tikhadi leti pfalekeke"
+  },
+  "opensTomorrow": "Ri pfuleka mundzuku",
+  "ready": "Ri lunghekile ku pfuleka",
+  "found": "Ri kumiwe hi {d}",
+  "back": "Tlhela",
+  "worth": "Ri ringana ni {n} Wordies",
+  "top": "Furemu ya le henhla ngopfu: Dayimani",
+  "demo": "Tikhadi ta xikombiso, hilaha ti langutekaka hakona endzhaku ka tin'hweti ti nga ri tingani",
+  "run": "Tsutsumela exihondzweni",
+  "plain": "Swivutiso leswi fanaka, handle ka 3D (eka xitirhisiwa lexi nonokaka)",
+  "plainMain": "Sungula tikhadi",
+  "fortSmall": "Kumbe tsutsumela exihondzweni hi 3D",
+  "backGames": "Tlhela eka mintlangu",
+  "waitIn": {
+   "one": "{n} khadi yi ku rindzile exihondzweni",
+   "other": "{n} tikhadi ti ku rindzile exihondzweni"
+  },
+  "shop": "Vhengele",
+  "map": "Mepe ya mina",
+  "fortN": "Xihondzo xa {n}",
+  "close": "Pfala"
+ },
+ "run": {
+  "title": "Ndlela yo ya exihondzweni",
+  "demo": "Lowu i ntlangu wa xikombiso. Vatsutsumi van'wana i swifaniso swa xikombiso, a hi vana va xiviri",
+  "holds": {
+   "one": "{name} u hlayisa {n} rito exihondzweni",
+   "other": "{name} u hlayisa {n} marito exihondzweni"
+  },
+  "goFree": "Tsutsumela exihondzweni u ya ma ntshunxa",
+  "how": "Fambisa mutsutsumi eximatsini ni exineneni, tlula swibokisana u tlhela u hlengeleta tinhlantsi",
+  "go": "Tsutsuma",
+  "sparks": "Tinhlantsi",
+  "place": "Ndhawu ya {p} eka {of}",
+  "left": "Eximatsini",
+  "right": "Exineneni",
+  "jump": "Tlula",
+  "exit": "Humela ehandle",
+  "hintTouch": "Huhuta eximatsini ni exineneni leswaku u famba, kutani ehenhla leswaku u tlula",
+  "hintMouse": "Fambisa mausu eximatsini ni exineneni, kutani u klika leswaku u tlula",
+  "arrived": "U fike exihondzweni xa {name}",
+  "second": "Ringeta nakambe eka rito leri ha ri nga kona ekhejini ya rona",
+  "newToday": "Marito lamantshwa lama ku rindzeleke exihondzweni namuntlha",
+  "freed": "Rito ri ntshunxekile",
+  "held": "{name} wa ha hlayisa rito leri. Ri ku rindza mundzuku, naswona a ku lahlekanga nchumu",
+  "nextWord": "Rito leri landzelaka",
+  "openGate": "Pfula xihondzo",
+  "opened": "Xihondzo xi pfulekile",
+  "freedCount": {
+   "one": "U ntshunxe {n} eka {of} rito",
+   "other": "U ntshunxe {n} eka {of} marito"
+  },
+  "nextFort": "Eka xihondzo lexi landzelaka",
+  "backIndex": "Tlhela eka tikhadi ta mina",
+  "stillHolds": {
+   "one": "{name} wa ha hlayisa {n} rito",
+   "other": "{name} wa ha hlayisa {n} marito"
+  },
+  "waitTomorrow": "Ma ku rindza mundzuku exihondzweni lexi, naswona a ku lahlekanga nchumu",
+  "alsoNow": "Lava na vona va tsutsumela exihondzweni xa vona sweswi: {names}",
+  "earlierToday": "Namuntlha eku sunguleni ku tsutsume lava laha: {names}",
+  "worldToday": {
+   "one": "Namuntlha vana va ntshunxe {n} rito hinkwavo",
+   "other": "Namuntlha vana va ntshunxe {n} marito hinkwavo"
+  },
+  "tomorrow": "Munghana lontshwa u rindzile exihondzweni lexi landzelaka",
+  "pickRoad": "U ta teka ndlela yihi u ya eka xona?",
+  "picked": "U hlawurile: {name}",
+  "roads": [
+   "Ndlela ya khwati",
+   "Ndlela ya mananga",
+   "Ndlela ya ayisi"
+  ],
+  "ownWord": "U tilavile rito leri",
+  "listWord": "Rito ro huma eka nxaxamelo wa wena",
+  "coinsN": "{n} Wordies",
+  "map": "🗺️ Mepe ya mina",
+  "noneToday": "Marito ya namuntlha se ma ntshunxekile. Xihondzo lexi landzelaka xi pfuleka mundzuku",
+  "fewWords": "Xihondzo xo sungula xi pfuleka loko u ri ni marito manharhu",
+  "signIn": "Nghena leswaku u tsutsumela exihondzweni",
+  "loading": "Ku lulamisiwa ndlela",
+  "failed": "Ndlela a yi pfulekanga",
+  "monsters": [
+   "Dyondyo",
+   "Kokorho",
+   "Tlulatlula"
+  ],
+  "sample": "Mutsutsumi wa xikombiso"
+ },
+ "map": {
+  "trees": {
+   "one": "{n} rito eka nhlengeletano ya wena ri byale murhi wa {n} emisaveni ya wena",
+   "other": "{n} marito eka nhlengeletano ya wena ma byale mirhi ya {n} emisaveni ya wena"
+  },
+  "none": "Rito rin'wana ni rin'wana leri u ri tivaka ri ta byala murhi emisaveni ya wena",
+  "here": "U kona laha",
+  "opened": "Pfulekile",
+  "locked": "Pfariwile",
+  "friend": "{name} i munghana wa wena sweswi",
+  "waits": "{name} wa ku rindza",
+  "later": "Emahlweni endleleni",
+  "treesHere": {
+   "one": "{n} murhi wu byariwe laha",
+   "other": "{n} mirhi yi byariwe laha"
+  },
+  "signIn": "Nghena leswaku u vona mepe ya wena",
+  "loading": "Ku phuthunuriwa mepe",
+  "failed": "Mepe a wu pfulekanga"
+ },
+ "shop": {
+  "slots": {
+   "shirt": "Xikipa",
+   "hat": "Xigqoko",
+   "back": "Emhlaneni",
+   "pet": "Munghana"
+  },
+  "free": "Mahala",
+  "mine": "Swa mina",
+  "wearing": "Swi tirhisiwa sweswi",
+  "buy": "Xava hi {n} Wordies",
+  "short": {
+   "one": "Ka ha laveka {n} Wordies",
+   "other": "Ka ha laveka {n} Wordies"
+  },
+  "how": "U kuma Wordies hi rito rin'wana ni rin'wana leri u ri tivaka. Leswi u swi xavisaka i swa wena hilaha ku nga heriki",
+  "signIn": "Nghena leswaku u nghena evhengeleni",
+  "loading": "Ku pfuriwa vhengele",
+  "failed": "Vhengele a ri pfulekanga",
+  "bought": "Swi xaviwile! I swa wena hilaha ku nga heriki",
+  "price": "{n} Wordies",
+  "earn": {
+   "one": "Loko nhlengeletano ya wena yi fika eka {n} rito",
+   "other": "Loko nhlengeletano ya wena yi fika eka {n} marito"
+  },
+  "earnMore": {
+   "one": "{n} rito rin'wana eka nhlengeletano ya wena kutani i swa wena. Leswi a swi xavisiwi",
+   "other": "{n} marito man'wana eka nhlengeletano ya wena kutani i swa wena. Leswi a swi xavisiwi"
+  }
+ },
+ "items": {
+  "shirt-teal": "Wasi wa rihlaza",
+  "shirt-red": "Tshwuka",
+  "shirt-blue": "Wasi",
+  "shirt-green": "Rihlaza",
+  "shirt-purple": "Pherpele",
+  "shirt-pink": "Pinki",
+  "shirt-orange": "Orenji",
+  "shirt-black": "Ntima",
+  "shirt-white": "Basa",
+  "shirt-gold": "Golidi",
+  "shirt-silver": "Silivhere",
+  "shirt-ice": "Dayimani",
+  "hat-cap": "Khepisi",
+  "hat-party": "Xigqoko xa nkhuvo",
+  "hat-ears": "Tindleve ta rabiti",
+  "hat-wizard": "Xigqoko xa masalamusi",
+  "hat-helmet": "Helimete ya nhenha",
+  "hat-flower": "Harhi ya swiluva",
+  "hat-chef": "Xigqoko xa muapheki",
+  "hat-pirate": "Xigqoko xa pirata",
+  "hat-top": "Xigqoko xo leha",
+  "hat-crown": "Harhi",
+  "hat-astro": "Helimete ya le xibakabakeni",
+  "hat-star": "Khepisi ya nyeleti",
+  "hat-diamond": "Harhi ya dayimani",
+  "back-pack": "Mokotla wa le nhlaneni",
+  "back-cape": "Khepi",
+  "back-shield": "Xitlhangu",
+  "back-wings": "Tipapa",
+  "back-balloon": "Baluni",
+  "back-guitar": "Githara",
+  "back-sword": "Banga ra mapulangu",
+  "back-jet": "Pakani ya jeti",
+  "back-butterfly": "Tipapa ta xipapilana",
+  "back-phoenix": "Tipapa ta ndzilo",
+  "back-starcape": "Khepi ya tinyeleti",
+  "pet-none": "Ku hava munghana",
+  "pet-chick": "Xikukwana",
+  "pet-dog": "Mbyanyana",
+  "pet-cat": "Xinyanyana",
+  "pet-robot": "Roboto",
+  "pet-bunny": "Rabiti",
+  "pet-fox": "Phungunyana",
+  "pet-dragon": "Dragonyana",
+  "pet-unicorn": "Unikoni",
+  "pet-golddragon": "Dragon ya golidi",
+  "pet-owl": "Xinkovulo xo tlhariha"
+ }
+}

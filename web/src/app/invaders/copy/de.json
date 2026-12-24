@@ -1,0 +1,41 @@
+{
+ "invaders": {
+  "title": "Tarnwörter",
+  "sub": "Verkleidete Wörter fallen vom Himmel. Fang nur die echten Bedeutungen des Worts.",
+  "start": "Start",
+  "loading": "Wörter werden geladen",
+  "notOpen": "Dieses Spiel wird noch gebaut und ist nur für Tester offen.",
+  "noWords": "Für dieses Spiel gibt es noch keine Wörter.",
+  "yourWord": "Wort {i} von {n}",
+  "goal": {
+   "one": "Fang {n} richtige Bedeutung und achte auf Tarnwörter",
+   "other": "Fang alle {n} richtigen Bedeutungen und achte auf Tarnwörter"
+  },
+  "go": "Los",
+  "tip": "Fang die Bedeutungen von {w}",
+  "impostor": "Tarnwort! Das ist das Wort {w}",
+  "allFound": "Du hast alle Bedeutungen gefangen!",
+  "someFound": {
+   "one": "Du hast {k} von {n} Bedeutungen gefangen",
+   "other": "Du hast {k} von {n} Bedeutungen gefangen"
+  },
+  "missed": "Dazu kommen wir nochmal",
+  "knownNow": "Jetzt kennst du es",
+  "next": "Nächstes Wort",
+  "more": "Mehr Wörter",
+  "back": "Zurück zu den Spielen",
+  "hear": "Wort anhören",
+  "roundDone": "Runde geschafft!",
+  "newToday": {
+   "one": "Heute ist dir {n} neue Bedeutung begegnet",
+   "other": "Heute ist dir {n} neue Bedeutungen begegnet"
+  },
+  "newTodayNone": "Heute hast du Bedeutungen geübt, die du schon kennst",
+  "speed": "Tempo",
+  "speedName": {
+   "slow": "Langsam",
+   "mid": "Mittel",
+   "fast": "Schnell"
+  }
+ }
+}

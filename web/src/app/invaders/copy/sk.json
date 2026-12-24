@@ -1,0 +1,47 @@
+{
+ "invaders": {
+  "title": "Slová v prestrojení",
+  "sub": "Z neba padajú slová v prestrojení. Chytaj len pravé vysvetlenia slova.",
+  "start": "Začať",
+  "loading": "Načítavam slová",
+  "notOpen": "Táto hra sa ešte stavia a zatiaľ je otvorená len pre testerov.",
+  "noWords": "Pre túto hru tu ešte nie sú žiadne slová.",
+  "yourWord": "Slovo {i} z {n}",
+  "goal": {
+   "one": "Chyť jeho {n} vysvetlenie a dávaj pozor na votrelcov",
+   "few": "Chyť všetky {n} jeho vysvetlenia a dávaj pozor na votrelcov",
+   "many": "Chyť všetkých {n} jeho vysvetlení a dávaj pozor na votrelcov",
+   "other": "Chyť všetkých {n} jeho vysvetlenia a dávaj pozor na votrelcov"
+  },
+  "go": "Poď",
+  "tip": "Chytaj vysvetlenia slova {w}",
+  "impostor": "Votrelec! To je slovo {w}",
+  "allFound": "Máš všetky vysvetlenia!",
+  "someFound": {
+   "one": "Chytených je {k} z {n} vysvetlení",
+   "few": "Chytených je {k} z {n} vysvetlení",
+   "many": "Chytených je {k} z {n} vysvetlení",
+   "other": "Chytených je {k} z {n} vysvetlení"
+  },
+  "missed": "Vrátime sa k nemu",
+  "knownNow": "Teraz ho už poznáš",
+  "next": "Ďalšie slovo",
+  "more": "Ďalšie slová",
+  "back": "Späť na hry",
+  "hear": "Vypočuj si slovo",
+  "roundDone": "Kolo je hotové!",
+  "newToday": {
+   "one": "Dnes pribudlo {n} nové vysvetlenie",
+   "few": "Dnes pribudli {n} nové vysvetlenia",
+   "many": "Dnes pribudlo {n} nových vysvetlení",
+   "other": "Dnes pribudlo {n} nového vysvetlenia"
+  },
+  "newTodayNone": "Dnes to boli len vysvetlenia, ktoré už poznáš",
+  "speed": "Rýchlosť",
+  "speedName": {
+   "slow": "Pomalá",
+   "mid": "Stredná",
+   "fast": "Rýchla"
+  }
+ }
+}
