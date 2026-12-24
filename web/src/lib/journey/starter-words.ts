@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { LevelWord } from "./level-words";
+import { gradeWords } from "./grade-words";
+import { bandOfGrade } from "@/lib/grade-bands";
 
 /**
  * Words of the fortress for a screen language with no school grade words yet
@@ -42,13 +44,19 @@ export function hasStarterWords(ui: string): boolean {
 
 const key = (w: string) => w.normalize("NFC").trim().toLowerCase();
 
-/** The next `need` starter words the child has no card for yet. `grade` null: a grown-up or no grade set. */
+/**
+ * The next `need` words the child has no card for yet. `grade` null: a grown-up or no grade set.
+ * A child from 1st grade up gets the words of the grade first (lib/journey/grade-words.ts,
+ * Gadi 2026-12-24: "move the journey to the words of the grade"), the starter words after them.
+ */
 export function nextStarterWords(ui: string, grade: number | null, haveIds: Set<string>, haveWords: Iterable<string>, need: number): LevelWord[] {
   if (need <= 0 || !hasStarterWords(ui)) return [];
   const f = read(ui)!;
   const seen = new Set<string>();
   for (const w of haveWords) seen.add(key(w));
+  const band = grade !== null && grade >= 1 ? bandOfGrade(grade) : "pre1";
   const rows = [
+    ...(band !== "pre1" ? gradeWords(ui, grade!).map((e, n) => ({ word: e.word, meaning: e.meaning, id: `lvl-grade-${ui}-${band}-${n}` })) : []),
     ...f.kids.map((e, n) => ({ ...e, id: `lvl-start-${ui}-k${n}` })),
     ...(grade === null || grade >= 7 ? f.adult.map((e, n) => ({ ...e, id: `lvl-start-${ui}-a${n}` })) : []),
   ];

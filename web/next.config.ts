@@ -84,7 +84,7 @@ const nextConfig: NextConfig = {
     // read from disk by these routes.
     "/api/invaders": ["./public/play-content/*/invaders.json"],
     "/api/admin/invaders-pics": ["./public/play-content/*/invaders.json"],
-    "/api/journey": ["./public/play-content/*/play-words.json"],
+    "/api/journey": ["./public/play-content/*/play-words.json", "./public/play-content/*/level-words.json"],
     // The words of the grade in every UI language beyond he/en (lib/journey/grade-words.ts).
     "/api/play/level-words": ["./public/play-content/*/level-words.json"],
   },

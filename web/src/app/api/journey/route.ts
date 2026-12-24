@@ -235,9 +235,10 @@ export async function GET(req: NextRequest) {
       } catch (e) { console.warn("journey: level words not read", String(e)); }
     }
   }
-  // A screen language with no grade words yet (all but he/en, Gadi 2026-12-24): the
-  // native starter words of the games stand in for them (lib/journey/starter-words.ts),
-  // with the same rules, and never move a ladder (no lvlGrade).
+  // Every screen language beyond he/en (Gadi 2026-12-24): the words of the child's
+  // grade from that language's own file first, then the native starter words of the
+  // games (lib/journey/starter-words.ts), with the same rules; they never move a
+  // ladder (no lvlGrade).
   const starter = !lv && uiOk && hasStarterWords(ui);
   if (starter) {
     const need = Math.min(Math.max(DAILY_MAX - unopened(() => true), LEVEL_POOL - unopened(isLevel)), MAX_CARDS - cards.length);
