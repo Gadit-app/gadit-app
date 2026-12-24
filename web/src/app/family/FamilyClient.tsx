@@ -32,7 +32,7 @@ import { useHref } from "@/lib/href";
 import { BackLink } from "@/components/BackLink";
 import { DuelPermission } from "@/components/play/duel/DuelPermission";
 import { learnCopy } from "@/components/play/learn/learn-i18n";
-import { LANGUAGES } from "@/lib/i18n";
+import { LANGUAGES, formatDayMonth, formatHourMinute } from "@/lib/i18n";
 import { FriendRequests } from "./FriendRequests";
 import { FamilySetupChecklist } from "./FamilySetupChecklist";
 import { ageLabelFor } from "./add/FamilyAddClient";
@@ -3119,10 +3119,10 @@ function ActivityFeed({
     const now = new Date();
     const yd = new Date(now);
     yd.setDate(now.getDate() - 1);
-    const hm = d.toLocaleTimeString(lang, { hour: "2-digit", minute: "2-digit" });
+    const hm = formatHourMinute(d, lang);
     if (d.toDateString() === now.toDateString()) return `${t.today} ${hm}`;
     if (d.toDateString() === yd.toDateString()) return `${t.yesterday} ${hm}`;
-    return d.toLocaleDateString(lang, { day: "numeric", month: "short" });
+    return formatDayMonth(d, lang);
   }
 
   if (items === null || items.length === 0) {

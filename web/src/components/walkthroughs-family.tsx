@@ -8,7 +8,7 @@
  * streaks and the family leaderboard (KidsGameHeader, FamilyLeaderboard).
  */
 
-import type { Lang } from "@/lib/i18n";
+import { getLangDir, type Lang } from "@/lib/i18n";
 import { gt, gtf } from "@/lib/guide-i18n";
 import type { WalkStep } from "@/components/Walkthrough";
 import { menuItems, MENU } from "@/components/walkthroughs-start";
@@ -86,7 +86,7 @@ export function installSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "install.s3"),
-      tap: { x: lang === "he" ? "20%" : "80%", y: "91%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "20%" : "80%", y: "91%" },
       screen: (
         <Screen>
           <AppBar />
@@ -178,7 +178,7 @@ export function addChildSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "addchild.s2"),
-      tap: { x: lang === "he" ? "74%" : "26%", y: "42%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "74%" : "26%", y: "42%" },
       screen: (
         <Screen>
           <Title sub={gt(lang, "ui.pickRole")}>{gt(lang, "ui.whoJoining")}</Title>
@@ -407,7 +407,7 @@ export function alertsSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "alerts.s1"),
-      tap: { x: lang === "he" ? "18%" : "86%", y: "30%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "18%" : "86%", y: "30%" },
       screen: (
         <Screen>
           <Tabs items={familyTabs(lang)} active={2} />
@@ -480,7 +480,7 @@ export function homeworkSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "homework.s1"),
-      tap: { x: lang === "he" ? "80%" : "26%", y: "29%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "80%" : "26%", y: "29%" },
       screen: (
         <Screen>
           <AppBar kids={kids} kidsOn />
@@ -497,7 +497,7 @@ export function homeworkSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "homework.s2"),
-      tap: { x: lang === "he" ? "17%" : "83%", y: "51%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "17%" : "83%", y: "51%" },
       screen: (
         <Screen>
           <Field text={gt(lang, "demo.hwList")} multiline focused />
@@ -570,7 +570,7 @@ export function ranksSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "ranks.s1"),
-      tap: { x: lang === "he" ? "31%" : "72%", y: "6%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "31%" : "72%", y: "6%" },
       screen: (
         <Screen>
           <AppBar help rank="explorer" highlight="rank" />

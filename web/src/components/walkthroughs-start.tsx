@@ -9,7 +9,7 @@
  * and menu in WbShellChrome / ToolPage) with the shared walkthrough-ui pieces.
  */
 
-import type { Lang } from "@/lib/i18n";
+import { getLangDir, type Lang } from "@/lib/i18n";
 import { gt, gtA, gtf, isInApp } from "@/lib/guide-i18n";
 import { gadCopy } from "@/lib/gadit-button-copy";
 import type { WalkStep } from "@/components/Walkthrough";
@@ -128,7 +128,7 @@ export function searchSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "search.s3"),
-      tap: { x: lang === "he" ? "83%" : "17%", y: "35%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "83%" : "17%", y: "35%" },
       screen: (
         <Screen>
           <WordHead word={word} pos={gt(lang, "demo.pos")} />
@@ -155,7 +155,7 @@ export function listenSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "listen.s1"),
-      tap: { x: lang === "he" ? "72%" : "44%", y: "18%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "72%" : "44%", y: "18%" },
       screen: (
         <Screen>
           <SearchPill text={word} />
@@ -187,7 +187,7 @@ export function niqqudSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "niqqud.s1"),
-      tap: { x: lang === "he" ? "58%" : "47%", y: "15%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "58%" : "47%", y: "15%" },
       screen: (
         <Screen>
           <SearchPill text={he} />
@@ -228,7 +228,7 @@ export function saveSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "save.s2"),
-      tap: { x: lang === "he" ? "34%" : "66%", y: "21%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "34%" : "66%", y: "21%" },
       screen: (
         <Screen>
           <AppBar menuOpen />
@@ -352,7 +352,7 @@ export function wordPageSteps(lang: Lang): WalkStep[] {
     // the web text names the plans.
     ...(isInApp() ? [] : [{
       caption: gt(lang, "wordpage.s3"),
-      tap: { x: lang === "he" ? "64%" : "44%", y: "40%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "64%" : "44%", y: "40%" },
       screen: (
         <Screen>
           <WordHead word={word} pos={gt(lang, "demo.pos")} />
@@ -378,7 +378,7 @@ export function extrasSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gtf(lang, "extras.s1", { btn: gadCopy(lang).button }),
-      tap: { x: lang === "he" ? "76%" : "22%", y: "57%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "76%" : "22%", y: "57%" },
       screen: (
         <Screen>
           <OriginBlock lang={lang} />
@@ -409,7 +409,7 @@ export function kidsSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gtA(lang, "kids.s1"),
-      tap: { x: lang === "he" ? "62%" : "40%", y: "6%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "62%" : "40%", y: "6%" },
       screen: (
         <Screen>
           <AppBar kids={kids} />
@@ -441,7 +441,7 @@ export function kidsSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "kids.s4"),
-      tap: { x: lang === "he" ? "64%" : "34%", y: "25%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "64%" : "34%", y: "25%" },
       screen: (
         <Screen>
           <div style={{ textAlign: "center", fontSize: 20, fontWeight: 800, color: WT.ink, marginTop: 40 }}>{gt(lang, "ui.whoUsing")}</div>

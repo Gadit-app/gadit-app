@@ -4,7 +4,7 @@ import type { T } from "../SchoolsLandingClient";
 
 const t: T = {
     heroH1: "Každý žiak rozumie učivu.",
-    heroSub: "Každé ťažké slovo, v ktoromkoľvek zo 20 jazykov, hneď vysvetlené.",
+    heroSub: "Každé ťažké slovo, v ktoromkoľvek z viac ako 30 jazykov, hneď vysvetlené.",
     heroCta: "Začať 14-dňovú skúšobnú dobu",
     heroPriceChip: "Od $97 mesačne",
     heroTrust: "Samoobsluha. Zrušenie kedykoľvek.",
@@ -57,7 +57,7 @@ const t: T = {
       "Plný panel učiteľa",
       "Zoznam výberu mena žiaka",
       "Triedne kódy viazané na čas",
-      "Žiacke rozhranie v 20 jazykoch",
+      "Žiacke rozhranie vo viac ako 30 jazykoch",
       "14-dňová skúšobná doba",
       "Nácvik výslovnosti: počuť a vysloviť akékoľvek slovo",
     ],

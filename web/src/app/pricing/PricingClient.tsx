@@ -686,7 +686,7 @@ const COPY: Record<string, {
     pricing: "قیمت‌ها",
     search: "جستجو",
     features: "امکانات",
-    mo: "/mo", yr: "/yr",
+    mo: "/ماه", yr: "/سال",
     freeForever: "برای همیشه رایگان",
     tierBasic: {
       name: "Basic",

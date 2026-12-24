@@ -63,6 +63,61 @@ export function readingCheckCopy(lang: string): ReadingCheckStrings {
   return RC[lang] ?? RC.en;
 }
 
+/** The reading skill of a question (detail, main idea...), as the child sees it
+ *  on the question and in the summary, with the summary's two labels
+ *  ("understood well:", "worth practising:", colon included). Hebrew is the
+ *  approved wording of 2026-12-13; every language since 2026-12-24. */
+export type RcSkillKey = "detail" | "main" | "cause" | "sequence" | "who" | "opinion";
+export type ReadingSkillStrings = Record<RcSkillKey, string> & { strong: string; practise: string };
+
+const RC_SKILLS: Record<string, ReadingSkillStrings> = {
+  en: { detail: "A detail from the text", main: "The main idea", cause: "Cause and effect", sequence: "Order of events", who: "Who it's about", opinion: "Fact or opinion", strong: "You understood well:", practise: "Worth practicing:" },
+  he: { detail: "פרט מהטקסט", main: "הרעיון המרכזי", cause: "סיבה ותוצאה", sequence: "סדר האירועים", who: "על מי מדובר", opinion: "דעה או עובדה", strong: "הבנתם היטב:", practise: "כדאי לתרגל:" },
+  ar: { detail: "تفصيل من النص", main: "الفكرة الرئيسية", cause: "السبب والنتيجة", sequence: "ترتيب الأحداث", who: "عمّن يدور الحديث", opinion: "رأي أم حقيقة", strong: "فهمتم جيدًا:", practise: "تدرّبوا أكثر على:" },
+  ru: { detail: "Деталь из текста", main: "Главная мысль", cause: "Причина и следствие", sequence: "Порядок событий", who: "О ком идёт речь", opinion: "Мнение или факт", strong: "Вы хорошо поняли:", practise: "Стоит потренировать:" },
+  es: { detail: "Un detalle del texto", main: "La idea principal", cause: "Causa y efecto", sequence: "Orden de los hechos", who: "De quién se habla", opinion: "Hecho u opinión", strong: "Bien entendido:", practise: "Para practicar:" },
+  pt: { detail: "Um detalhe do texto", main: "A ideia principal", cause: "Causa e efeito", sequence: "Ordem dos acontecimentos", who: "De quem se fala", opinion: "Fato ou opinião", strong: "Bem compreendido:", practise: "Para praticar:" },
+  fr: { detail: "Un détail du texte", main: "L'idée principale", cause: "Cause et conséquence", sequence: "L'ordre des événements", who: "De qui on parle", opinion: "Fait ou opinion", strong: "Bien compris :", practise: "À travailler :" },
+  de: { detail: "Ein Detail aus dem Text", main: "Die Hauptaussage", cause: "Ursache und Wirkung", sequence: "Reihenfolge der Ereignisse", who: "Um wen es geht", opinion: "Meinung oder Tatsache", strong: "Gut verstanden:", practise: "Noch üben:" },
+  cs: { detail: "Podrobnost z textu", main: "Hlavní myšlenka", cause: "Příčina a následek", sequence: "Pořadí událostí", who: "O kom je řeč", opinion: "Názor, nebo fakt", strong: "Dobře jste pochopili:", practise: "Stojí za procvičení:" },
+  sk: { detail: "Podrobnosť z textu", main: "Hlavná myšlienka", cause: "Príčina a následok", sequence: "Poradie udalostí", who: "O kom je reč", opinion: "Názor, alebo fakt", strong: "Dobre ste pochopili:", practise: "Oplatí sa precvičiť:" },
+  it: { detail: "Un dettaglio del testo", main: "L'idea principale", cause: "Causa ed effetto", sequence: "L'ordine degli eventi", who: "Di chi si parla", opinion: "Opinione o fatto", strong: "Avete capito bene:", practise: "Da esercitare:" },
+  ja: { detail: "文章に書かれていること", main: "いちばん大事な内容", cause: "原因と結果", sequence: "出来事の順番", who: "だれのことか", opinion: "意見か事実か", strong: "よくわかったこと：", practise: "練習するとよいこと：" },
+  hi: { detail: "टेक्स्ट की एक बात", main: "मुख्य विचार", cause: "कारण और परिणाम", sequence: "घटनाओं का क्रम", who: "किसके बारे में बात है", opinion: "राय या तथ्य", strong: "आपने अच्छी तरह समझा:", practise: "और अभ्यास करें:" },
+  am: { detail: "ከጽሑፉ ዝርዝር", main: "ዋናው ሐሳብ", cause: "ምክንያትና ውጤት", sequence: "የሁኔታዎች ቅደም ተከተል", who: "ስለ ማን ነው", opinion: "አስተያየት ወይስ እውነታ", strong: "በደንብ የተረዳችሁት፦", practise: "ልትለማመዱት የሚገባ፦" },
+  uk: { detail: "Деталь із тексту", main: "Головна думка", cause: "Причина й наслідок", sequence: "Порядок подій", who: "Про кого йдеться", opinion: "Думка чи факт", strong: "Ви добре зрозуміли:", practise: "Варто потренувати:" },
+  tr: { detail: "Metinden bir ayrıntı", main: "Ana fikir", cause: "Neden ve sonuç", sequence: "Olayların sırası", who: "Kimden söz ediliyor", opinion: "Görüş mü, gerçek mi", strong: "İyi anladınız:", practise: "Çalışmaya değer:" },
+  pl: { detail: "Szczegół z tekstu", main: "Główna myśl", cause: "Przyczyna i skutek", sequence: "Kolejność wydarzeń", who: "O kim mowa", opinion: "Opinia czy fakt", strong: "Dobrze zrozumiane:", practise: "Warto poćwiczyć:" },
+  fa: { detail: "جزئیاتی از متن", main: "ایدهٔ اصلی", cause: "علت و معلول", sequence: "ترتیب رویدادها", who: "دربارهٔ چه کسی است", opinion: "نظر یا واقعیت", strong: "خوب فهمیدید:", practise: "خوب است تمرین کنید:" },
+  id: { detail: "Detail dari teks", main: "Gagasan utama", cause: "Sebab dan akibat", sequence: "Urutan peristiwa", who: "Siapa yang dibicarakan", opinion: "Opini atau fakta", strong: "Sudah dipahami dengan baik:", practise: "Perlu dilatih:" },
+  nl: { detail: "Een detail uit de tekst", main: "De hoofdgedachte", cause: "Oorzaak en gevolg", sequence: "Volgorde van gebeurtenissen", who: "Over wie het gaat", opinion: "Mening of feit", strong: "Goed begrepen:", practise: "Nog oefenen:" },
+  el: { detail: "Μια λεπτομέρεια από το κείμενο", main: "Η κεντρική ιδέα", cause: "Αιτία και αποτέλεσμα", sequence: "Η σειρά των γεγονότων", who: "Για ποιον γίνεται λόγος", opinion: "Γνώμη ή γεγονός", strong: "Καταλάβατε καλά:", practise: "Αξίζει εξάσκηση:" },
+  zu: { detail: "Imininingwane esembhalweni", main: "Umqondo omkhulu", cause: "Imbangela nomphumela", sequence: "Ukulandelana kwezehlakalo", who: "Okukhulunywa ngaye", opinion: "Umbono noma iqiniso", strong: "Nikuqonde kahle:", practise: "Kudinga ukuzijwayeza:" },
+  xh: { detail: "Iinkcukacha ezisesicatshulweni", main: "Umbono ophambili", cause: "Unobangela nesiphumo", sequence: "Ulandelelwano lweziganeko", who: "Ngubani othethwa ngaye", opinion: "Uluvo okanye inyani", strong: "Niqonde kakuhle:", practise: "Kufuneka niziqhelise:" },
+  nso: { detail: "Taba go tšwa sengwalweng", main: "Kgopolo ye kgolo", cause: "Lebaka le dipoelo", sequence: "Tatelano ya ditiragalo", who: "Go bolelwa ka mang", opinion: "Kgopolo goba therešo", strong: "Le kwešišitše gabotse:", practise: "Le swanetše go itlwaetša:" },
+  tn: { detail: "Ntlha go tswa mo mokwalong", main: "Kakanyo e kgolo", cause: "Lebaka le ditlamorago", sequence: "Tatelano ya ditiragalo", who: "Go buiwa ka mang", opinion: "Kakanyo kgotsa nnete", strong: "Lo tlhaloganye sentle:", practise: "Lo tshwanetse go itlwaetsa:" },
+  st: { detail: "Ntlha e tswang sengolweng", main: "Mohopolo o moholo", cause: "Sesosa le sephetho", sequence: "Tatellano ya diketsahalo", who: "Ho buuwa ka mang", opinion: "Maikutlo kapa nnete", strong: "Le utlwisisitse hantle:", practise: "Le lokela ho ikwetlisa:" },
+  ts: { detail: "Vuxokoxoko eka tsalwa", main: "Mianakanyo leyikulu", cause: "Xivangelo na vuyelo", sequence: "Ku landzelelana ka swiendlakalo", who: "Ku vulavuriwa hi mani", opinion: "Mavonelo kumbe ntiyiso", strong: "Mi twisisile kahle:", practise: "Mi fanele ku titoloveta:" },
+  ss: { detail: "Imininingwane lesembhalweni", main: "Umcondvo lomkhulu", cause: "Imbangela nemphumela", sequence: "Kulandzelana kwetehlakalo", who: "Kukhulunywa ngabani", opinion: "Umbono nobe liciniso", strong: "Nicondze kahle:", practise: "Kufanele nitijwayete:" },
+  ve: { detail: "Zwidodombedzwa zwa ṱhaluso", main: "Muhumbulo muhulwane", cause: "Tshiitisi na mvelelo", sequence: "Mutevhetsindo wa zwiitea", who: "Hu khou ambiwa nga nnyi", opinion: "Kuvhonele kana ngoho", strong: "No pfesesa zwavhuḓi:", practise: "Ni fanela u ḓigudisa:" },
+  nr: { detail: "Imininingwana esemtlolweni", main: "Umqondo omkhulu", cause: "Isizathu nomphumela", sequence: "Ukulandelana kwezehlakalo", who: "Kukhulunywa ngobani", opinion: "Umbono namkha iqiniso", strong: "Nizwisise kuhle:", practise: "Kufanele nizijwayeze:" },
+  vi: { detail: "Một chi tiết trong bài", main: "Ý chính", cause: "Nguyên nhân và kết quả", sequence: "Thứ tự sự việc", who: "Đang nói về ai", opinion: "Ý kiến hay sự thật", strong: "Các bạn đã hiểu tốt:", practise: "Nên luyện thêm:" },
+  fil: { detail: "Detalye mula sa teksto", main: "Pangunahing ideya", cause: "Sanhi at bunga", sequence: "Pagkakasunod-sunod ng mga pangyayari", who: "Kung sino ang tinutukoy", opinion: "Opinyon o katotohanan", strong: "Naintindihan ninyo nang mabuti:", practise: "Dapat pang sanayin:" },
+  af: { detail: "'n Besonderheid uit die teks", main: "Die hoofgedagte", cause: "Oorsaak en gevolg", sequence: "Volgorde van gebeure", who: "Oor wie dit gaan", opinion: "Mening of feit", strong: "Julle het goed verstaan:", practise: "Oefen nog:" },
+  sw: { detail: "Undani kutoka kwenye maandishi", main: "Wazo kuu", cause: "Chanzo na matokeo", sequence: "Mpangilio wa matukio", who: "Anayezungumziwa", opinion: "Maoni au ukweli", strong: "Mmeelewa vizuri:", practise: "Fanyeni mazoezi zaidi:" },
+  "zh-CN": { detail: "文中细节", main: "中心思想", cause: "因果关系", sequence: "事情的顺序", who: "说的是谁", opinion: "观点还是事实", strong: "你们掌握得好：", practise: "还需要练习：" },
+  "zh-TW": { detail: "文中細節", main: "主旨", cause: "因果關係", sequence: "事情的順序", who: "說的是誰", opinion: "意見還是事實", strong: "你們掌握得好：", practise: "還需要練習：" },
+  ko: { detail: "글 속 세부 내용", main: "중심 생각", cause: "원인과 결과", sequence: "사건의 순서", who: "누구에 대한 이야기인지", opinion: "의견인지 사실인지", strong: "잘 이해한 것:", practise: "더 연습할 것:" },
+  th: { detail: "รายละเอียดจากเนื้อเรื่อง", main: "ใจความสำคัญ", cause: "เหตุและผล", sequence: "ลำดับเหตุการณ์", who: "กำลังพูดถึงใคร", opinion: "ความคิดเห็นหรือข้อเท็จจริง", strong: "เข้าใจดีแล้ว:", practise: "ควรฝึกเพิ่ม:" },
+  bn: { detail: "লেখার একটি খুঁটিনাটি", main: "মূল ভাব", cause: "কারণ ও ফলাফল", sequence: "ঘটনার ক্রম", who: "কার কথা বলা হচ্ছে", opinion: "মতামত না তথ্য", strong: "ভালো বুঝেছেন:", practise: "আরও অনুশীলন দরকার:" },
+  da: { detail: "En detalje fra teksten", main: "Hovedbudskabet", cause: "Årsag og virkning", sequence: "Rækkefølgen af begivenheder", who: "Hvem det handler om", opinion: "Holdning eller fakta", strong: "I forstod godt:", practise: "Værd at øve:" },
+  hu: { detail: "Részlet a szövegből", main: "A fő gondolat", cause: "Ok és okozat", sequence: "Az események sorrendje", who: "Kiről van szó", opinion: "Vélemény vagy tény", strong: "Jól megértettétek:", practise: "Érdemes gyakorolni:" },
+};
+
+export function readingSkillCopy(lang: string): ReadingSkillStrings {
+  return RC_SKILLS[lang] ?? RC_SKILLS.en;
+}
+
 export function fillRc(tpl: string, vars: Record<string, string | number>): string {
   return tpl.replace(/\{(\w)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
 }

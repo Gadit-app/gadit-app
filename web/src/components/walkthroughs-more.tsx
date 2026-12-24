@@ -8,7 +8,7 @@
  */
 
 import type { ReactNode } from "react";
-import type { Lang } from "@/lib/i18n";
+import { getLangDir, type Lang } from "@/lib/i18n";
 import { gt, gtf } from "@/lib/guide-i18n";
 import type { WalkStep } from "@/components/Walkthrough";
 import {
@@ -58,7 +58,7 @@ export function accountSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "account.s1"),
-      tap: { x: lang === "he" ? "21%" : "79%", y: "5.5%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "21%" : "79%", y: "5.5%" },
       screen: (
         <Screen>
           <AppBar help highlight="avatar" />
@@ -113,7 +113,7 @@ export function cancelSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "cancel.s1"),
-      tap: { x: lang === "he" ? "70%" : "30%", y: "50%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "70%" : "30%", y: "50%" },
       screen: (
         <Modal title={gt(lang, "ui.cxTitle")} body={gt(lang, "ui.cxBody")} red={gt(lang, "ui.continue")} teal={gt(lang, "ui.cxKeep")}>
           <div style={{ fontSize: 12.5, fontWeight: 700, color: WT.ink }}>{gt(lang, "ui.cxWhy")}</div>
@@ -129,7 +129,7 @@ export function cancelSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "cancel.s2"),
-      tap: { x: lang === "he" ? "29%" : "70%", y: lang === "he" ? "57%" : "63%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "29%" : "70%", y: lang === "he" ? "57%" : "63%" },
       screen: <Modal title={gt(lang, "ui.pauseTitle")} body={gt(lang, "ui.pauseBody")} red={gt(lang, "ui.cxAnyway")} teal={gt(lang, "ui.pauseBtn")} />,
     },
     {

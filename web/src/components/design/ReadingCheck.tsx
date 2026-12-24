@@ -19,18 +19,14 @@ import Link from "next/link";
 import { useAuth } from "@/lib/auth-context";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { notifyActivity } from "@/lib/notify-activity-client";
-import { readingCheckCopy, fillRc } from "@/lib/reading-check-i18n";
+import { readingCheckCopy, readingSkillCopy, fillRc, type RcSkillKey } from "@/lib/reading-check-i18n";
 import { PREVIEW_LOCAL, WAVE3_OPEN } from "@/lib/preview-games";
 import { stripLookupDiacritics, tokenizeWords, wordKey } from "@/lib/tokenize-words";
 import { QText } from "@/components/play/QText";
 
 type CheckWord = { word: string; sentence: string; options: string[]; answer: number; explain: string };
-type RcSkill = "detail" | "main" | "cause" | "sequence" | "who" | "opinion";
+type RcSkill = RcSkillKey;
 type CheckQuestion = { q: string; options: string[]; answer: number; skill?: RcSkill };
-/** The reading skill of a question, as the child sees it (2026-12-13, wave 3: Hebrew first, waits for approval). */
-const SKILL_HE: Record<RcSkill, string> = {
-  detail: "פרט מהטקסט", main: "הרעיון המרכזי", cause: "סיבה ותוצאה", sequence: "סדר האירועים", who: "על מי מדובר", opinion: "דעה או עובדה",
-};
 type CheckData = { language: string; words: CheckWord[]; questions: CheckQuestion[] };
 
 type Props = {
@@ -99,8 +95,10 @@ export function ReadingCheck({ text, lang, dir, tapped, hard, meanings, fromHw, 
   const { user, tester } = useAuth();
   const [kids] = useKidsMode();
   const c = readingCheckCopy(lang);
-  // Questions by reading skill (2026-12-13, wave 3): Hebrew interface, testers until approved.
-  const skillsOn = lang === "he" && (tester || PREVIEW_LOCAL || WAVE3_OPEN);
+  // Questions by reading skill (2026-12-13, wave 3), in every interface language
+  // since 2026-12-24 (the skill names and summary labels: readingSkillCopy).
+  const sk = readingSkillCopy(lang);
+  const skillsOn = tester || PREVIEW_LOCAL || WAVE3_OPEN;
   const [qResults, setQResults] = useState<Array<{ skill?: RcSkill; ok: boolean }>>([]);
 
   const [phase, setPhase] = useState<"loading" | "error" | "limit" | "short" | "run" | "summary">("loading");
@@ -204,13 +202,14 @@ export function ReadingCheck({ text, lang, dir, tapped, hard, meanings, fromHw, 
           // By skill: a skill is strong when every question of it was right.
           const by = new Map<RcSkill, { ok: number; n: number }>();
           for (const r of qResults) if (r.skill) { const s = by.get(r.skill) ?? { ok: 0, n: 0 }; s.n++; if (r.ok) s.ok++; by.set(r.skill, s); }
-          const strong = [...by].filter(([, s]) => s.ok === s.n).map(([k]) => SKILL_HE[k]);
-          const practise = [...by].filter(([, s]) => s.ok < s.n).map(([k]) => SKILL_HE[k]);
+          const strong = [...by].filter(([, s]) => s.ok === s.n).map(([k]) => sk[k]);
+          const practise = [...by].filter(([, s]) => s.ok < s.n).map(([k]) => sk[k]);
           if (!strong.length && !practise.length) return null;
+          const sep = lang === "ja" || lang.startsWith("zh") ? "、" : lang === "ar" || lang === "fa" ? "، " : ", ";
           return (
             <div style={{ display: "grid", gap: 6, margin: "0 0 16px", fontSize: 15.5, color: "var(--ink,#20272E)" }}>
-              {strong.length > 0 && <div><b>הבנתם היטב:</b> {strong.join(", ")}</div>}
-              {practise.length > 0 && <div><b>כדאי לתרגל:</b> {practise.join(", ")}</div>}
+              {strong.length > 0 && <div><b>{sk.strong}</b> {strong.join(sep)}</div>}
+              {practise.length > 0 && <div><b>{sk.practise}</b> {practise.join(sep)}</div>}
             </div>
           );
         })()}
@@ -281,7 +280,7 @@ export function ReadingCheck({ text, lang, dir, tapped, hard, meanings, fromHw, 
       ) : (
         <>
           {skillsOn && (item as CheckQuestion).skill && (
-            <span style={{ display: "inline-block", marginBottom: 8, padding: "3px 10px", borderRadius: 999, background: "var(--paper,#F9FAFB)", border: "1px solid var(--hairline,#E5E7EB)", fontSize: 13, fontWeight: 700, color: "var(--teal-deep,#0E7490)" }}>{SKILL_HE[(item as CheckQuestion).skill as RcSkill]}</span>
+            <span style={{ display: "inline-block", marginBottom: 8, padding: "3px 10px", borderRadius: 999, background: "var(--paper,#F9FAFB)", border: "1px solid var(--hairline,#E5E7EB)", fontSize: 13, fontWeight: 700, color: "var(--teal-deep,#0E7490)" }}>{sk[(item as CheckQuestion).skill as RcSkill]}</span>
           )}
           <p style={{ margin: "0 0 14px", fontSize: kids ? 19 : 18, fontWeight: 800, color: "var(--ink,#20272E)", lineHeight: 1.35 }}><QText text={(item as CheckQuestion).q} /></p>
         </>

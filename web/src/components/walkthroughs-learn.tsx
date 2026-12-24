@@ -7,7 +7,7 @@
  * and Word Duel (play/duel/DuelHub, /duel/[code]).
  */
 
-import type { Lang } from "@/lib/i18n";
+import { getLangDir, type Lang } from "@/lib/i18n";
 import { gt, gtf } from "@/lib/guide-i18n";
 import type { WalkStep } from "@/components/Walkthrough";
 import { MenuOpen, MENU } from "@/components/walkthroughs-family";
@@ -55,7 +55,7 @@ export function readerSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "reader.s1"),
-      tap: { x: lang === "he" ? "83%" : "36%", y: lang === "he" ? "42%" : "38%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "83%" : "36%", y: lang === "he" ? "42%" : "38%" },
       screen: (
         <Screen>
           <AppBar help />
@@ -87,7 +87,7 @@ export function readerSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "reader.s3"),
-      tap: { x: lang === "he" ? "86%" : "20%", y: "20%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "86%" : "20%", y: "20%" },
       screen: (
         <Screen>
           <div style={{ fontSize: 11.5, color: WT.muted }}>{gt(lang, "ui.tapHint")}</div>
@@ -165,7 +165,7 @@ export function saySteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "say.s1"),
-      tap: { x: lang === "he" ? "79%" : "21%", y: "42%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "79%" : "21%", y: "42%" },
       screen: (
         <Screen>
           {top}
@@ -186,7 +186,7 @@ export function saySteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "say.s3"),
-      tap: { x: lang === "he" ? "72%" : "28%", y: "32%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "72%" : "28%", y: "32%" },
       screen: (
         <Screen>
           <Field text={gt(lang, "demo.saySentence")} mic />
@@ -211,7 +211,7 @@ export function practiceSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "practice.s1"),
-      tap: { x: lang === "he" ? "34%" : "66%", y: "28%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "34%" : "66%", y: "28%" },
       screen: <MenuOpen lang={lang} active={MENU.practice} />,
     },
     {
@@ -231,7 +231,7 @@ export function practiceSteps(lang: Lang): WalkStep[] {
     },
     {
       caption: gt(lang, "practice.s3"),
-      tap: { x: lang === "he" ? "80%" : "20%", y: "34%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "80%" : "20%", y: "34%" },
       screen: (
         <Screen>
           <H>{gt(lang, "ui.hwTest")}</H>
@@ -266,7 +266,7 @@ export function gamesSteps(lang: Lang): WalkStep[] {
   return [
     {
       caption: gt(lang, "games.s1"),
-      tap: { x: lang === "he" ? "34%" : "66%", y: "47%" },
+      tap: { x: getLangDir(lang) === "rtl" ? "34%" : "66%", y: "47%" },
       screen: <MenuOpen lang={lang} active={MENU.play} />,
     },
     {

@@ -220,7 +220,7 @@ export const DEFAULT_WELCOME_CONFIG: WelcomeConfig = {
   cs: {
     subject: "Jste v tom. Tady je váš partnerský odkaz Gadit 🤝",
     greeting: "Jsme rádi, že jste součástí Partnerského programu Gadit 🤝",
-    opening: "Tady je všechno, co potřebujete k rozjezdu. Gadit je chytrý slovník bezpečný pro děti ve 22 jazycích, s příklady, obrázky a osobním sešitem, který dítěti pomáhá slovům opravdu porozumět.",
+    opening: "Tady je všechno, co potřebujete k rozjezdu. Gadit je chytrý slovník bezpečný pro děti ve více než 30 jazycích, s příklady, obrázky a osobním sešitem, který dítěti pomáhá slovům opravdu porozumět.",
     noteUnderLink: "Každý, kdo se přes něj zaregistruje a zaplatí, se automaticky připíše vám. Odkaz nikdy neukazuje vaše jméno.",
     commissionLine: "Vaše provize: {pctY1} % z každé platby v prvním roce a {pctAfter} % poté po celou dobu, kdy rodina zůstane.",
     commissionExplain: "Například jedna rodina, která se připojí k plánu Family a zůstane rok, má pro vás hodnotu přes {year1}. A po celou dobu, kdy má tato rodina předplatné, vám my v Gaditu dál platíme provizi z jejího předplatného, měsíc po měsíci. Ne jednorázová výplata, ale příjem, který pokračuje.",
@@ -237,7 +237,7 @@ export const DEFAULT_WELCOME_CONFIG: WelcomeConfig = {
   sk: {
     subject: "Ste súčasťou. Tu je váš partnerský odkaz Gadit 🤝",
     greeting: "Sme radi, že ste v Partnerskom programe Gadit 🤝",
-    opening: "Tu je všetko, čo potrebujete na začiatok. Gadit je inteligentný slovník bezpečný pre deti v 22 jazykoch, s príkladmi, obrázkami a osobným zošitom, ktorý pomáha dieťaťu naozaj porozumieť slovám.",
+    opening: "Tu je všetko, čo potrebujete na začiatok. Gadit je inteligentný slovník bezpečný pre deti vo viac ako 30 jazykoch, s príkladmi, obrázkami a osobným zošitom, ktorý pomáha dieťaťu naozaj porozumieť slovám.",
     noteUnderLink: "Každý, kto sa cezeň zaregistruje a zaplatí, sa automaticky pripíše vám. Odkaz nikdy nezobrazuje vaše meno.",
     commissionLine: "Vaša provízia: {pctY1}% z každej platby v prvom roku a {pctAfter}% potom, kým rodina zostáva.",
     commissionExplain: "Napríklad jedna rodina, ktorá si predplatí plán Families a zostane rok, má pre vás hodnotu viac ako {year1}. A kým táto rodina zostáva predplatená, my v Gadit vám naďalej vyplácame províziu z jej predplatného, mesiac čo mesiac. Nie jednorazová výplata, ale príjem, ktorý pokračuje.",
@@ -373,7 +373,7 @@ export const DEFAULT_WELCOME_CONFIG: WelcomeConfig = {
   fa: {
     subject: "به جمع ما پیوستید. این هم لینک همکاری Gadit شما 🤝",
     greeting: "خوشحالیم که در برنامه همکاری Gadit هستید 🤝",
-    opening: "هر آنچه برای شروع لازم دارید اینجاست. Gadit یک فرهنگ لغت هوشمند و امن برای کودکان به ۲۲ زبان است، همراه با مثال‌ها، تصاویر و یک دفترچه شخصی که به کودک کمک می‌کند واژه‌ها را واقعاً بفهمد.",
+    opening: "هر آنچه برای شروع لازم دارید اینجاست. Gadit یک فرهنگ لغت هوشمند و امن برای کودکان به بیش از ۳۰ زبان است، همراه با مثال‌ها، تصاویر و یک دفترچه شخصی که به کودک کمک می‌کند واژه‌ها را واقعاً بفهمد.",
     noteUnderLink: "هر کسی که از طریق آن ثبت‌نام کند و پرداخت کند، به‌طور خودکار به نام شما ثبت می‌شود. این لینک هرگز نام شما را نشان نمی‌دهد.",
     commissionLine: "کمیسیون شما: {pctY1}% از هر پرداخت در سال اول، و پس از آن {pctAfter}% تا زمانی که خانواده با ما بماند.",
     commissionExplain: "برای مثال، یک خانواده که به طرح Family می‌پیوندد و یک سال می‌ماند، برای شما بیش از {year1} ارزش دارد. و تا زمانی که آن خانواده اشتراک خود را حفظ کند، ما در Gadit ماه به ماه کمیسیون اشتراکش را به شما پرداخت می‌کنیم. این یک پرداخت یک‌باره نیست، بلکه درآمدی است که ادامه دارد.",
@@ -424,7 +424,7 @@ export const DEFAULT_WELCOME_CONFIG: WelcomeConfig = {
   zu: {
     subject: "Ungenile. Nawu isixhumanisi sakho sozakwethu se-Gadit 🤝",
     greeting: "Siyajabula ukukubona Ohlelweni Lozakwethu lwe-Gadit 🤝",
-    opening: "Nakho konke okudingayo ukuze uqale. I-Gadit iyisichazamazwi esihlakaniphile, esiphephile ezinganeni ngezilimi ezingu-22, esinezibonelo, izithombe, kanye nencwadi yokubhalela eyakho eyodwa esiza ingane ukuthi iqonde amagama ngempela.",
+    opening: "Nakho konke okudingayo ukuze uqale. I-Gadit iyisichazamazwi esihlakaniphile, esiphephile ezinganeni ngezilimi ezingaphezu kuka-30, esinezibonelo, izithombe, kanye nencwadi yokubhalela eyakho eyodwa esiza ingane ukuthi iqonde amagama ngempela.",
     noteUnderLink: "Wonke umuntu obhalisayo futhi akhokhe ngaso ubalelwa kuwe ngokuzenzakalelayo. Isixhumanisi asilokothi sibonise igama lakho.",
     commissionLine: "Ikhomishani yakho: {pctY1}% yakho konke okukhokhwayo onyakeni wokuqala, {pctAfter}% ngemva kwalokho uma nje umndeni usalele.",
     commissionExplain: "Isibonelo, umndeni owodwa ojoyina uhlelo lwe-Family futhi uhlale unyaka ubiza ngaphezu kuka-{year1} kuwe. Futhi uma nje lowo mndeni uqhubeka nokubhalisa, thina e-Gadit siqhubeka nokukukhokhela ikhomishani ngokubhalisa kwawo, inyanga nenyanga. Akukhona ukukhokha kwakanye, kodwa imali engena eqhubekayo.",

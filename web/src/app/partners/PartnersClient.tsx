@@ -439,7 +439,7 @@ const COPY = {
     proofC: "Kukhokhwa nyanga zonke",
     whyTitle: "Kungani utusa i-Gadit",
     why: [
-      { t: "Umkhiqizo abazali abawuthandayo", d: "Isichazamazwi esiphephile ezinganeni ngezilimi ezingu-21, esinezibonelo, izithombe kanye nencwadi yokubhala yomuntu siqu. Kulula ukutusa into esiza ngempela." },
+      { t: "Umkhiqizo abazali abawuthandayo", d: "Isichazamazwi esiphephile ezinganeni ngezilimi ezingaphezu kuka-30, esinezibonelo, izithombe kanye nencwadi yokubhala yomuntu siqu. Kulula ukutusa into esiza ngempela." },
       { t: "Imali ebuyayo yangempela", d: "Akuyona inkokhelo eyodwa. Njalo ngenyanga ikhasimende elikhokhayo, uyazuza. Ikhasimende elihlala unyaka libaluleke kuwe unyaka ophelele." },
       { t: "Awunangozi", d: "Ukujoyina kumahhala, awekho amathagethi, awekho amaminimamu. Yabelana ngesixhumanisi, uzuze." },
     ],
@@ -1374,7 +1374,7 @@ const COPY = {
     proofC: "Vypláceno měsíčně",
     whyTitle: "Proč doporučovat Gadit",
     why: [
-      { t: "Produkt, který rodiče milují", d: "Bezpečný dětský slovník ve 14 jazycích, s příklady, obrázky a osobním sešitem. Snadno se doporučuje něco, co opravdu pomáhá." },
+      { t: "Produkt, který rodiče milují", d: "Bezpečný dětský slovník ve více než 30 jazycích, s příklady, obrázky a osobním sešitem. Snadno se doporučuje něco, co opravdu pomáhá." },
       { t: "Skutečný opakovaný příjem", d: "Není to jednorázová výplata. Každý měsíc, kdy zákazník platí, vyděláváte. Zákazník, který zůstane rok, vám má hodnotu celého roku." },
       { t: "Nulové riziko", d: "Připojení je zdarma, žádné cíle, žádná minima. Sdílejte odkaz a vydělávejte." },
     ],
@@ -1429,7 +1429,7 @@ const COPY = {
     proofC: "Vyplácané mesačne",
     whyTitle: "Prečo odporúčať Gadit",
     why: [
-      { t: "Produkt, ktorý rodičia milujú", d: "Bezpečný slovník pre deti v 20 jazykoch, s príkladmi, obrázkami a osobným zošitom. Ľahko sa odporúča niečo, čo naozaj pomáha." },
+      { t: "Produkt, ktorý rodičia milujú", d: "Bezpečný slovník pre deti vo viac ako 30 jazykoch, s príkladmi, obrázkami a osobným zošitom. Ľahko sa odporúča niečo, čo naozaj pomáha." },
       { t: "Skutočný opakovaný príjem", d: "Nie jednorazová výplata. Každý mesiac, keď zákazník platí, zarábaš. Zákazník, ktorý ostane rok, má pre teba hodnotu celého roka." },
       { t: "Nulové riziko", d: "Pridanie je zadarmo, žiadne ciele, žiadne minimá. Zdieľaj odkaz, zarábaj." },
     ],

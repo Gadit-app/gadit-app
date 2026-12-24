@@ -35,7 +35,7 @@ const t: Copy = {
     heroCta: "Začnite 14-dňovú skúšku zdarma",
     heroTrust: "Žiadny otvorený chat · Žiadne reklamy · Zrušenie jedným kliknutím",
     ownerCta: "Prejsť do rodinného priestoru",
-    stats: ["20 jazykov", "Obrázok ku každému významu", "Až 5 detí", "Zrušenie jedným kliknutím"],
+    stats: ["30+ jazykov", "Obrázok ku každému významu", "Až 5 detí", "Zrušenie jedným kliknutím"],
     demoKicker: "Výsledok",
     demoTitle: "Vaše dieťa rozumie každému slovu a jeho slovná zásoba rastie každý deň",
     painKicker: "Skutočný problém",
@@ -145,7 +145,7 @@ const t: Copy = {
       "Osobný zošit a šikovné precvičovanie pre každé dieťa",
       "Slovné hry a kvízy",
       "Až 5 detí so samostatnými profilmi",
-      "20 jazykov s plnou podporou",
+      "30+ jazykov s plnou podporou",
     ],
     priceKicker: "Cena",
     priceTitle: "Rodinný plán",
@@ -166,7 +166,7 @@ const t: Copy = {
     faq: [
       {
         q: "Čo s Gadit dostanem?",
-        a: "Každé slovo, ktoré si vaše dieťa vyhľadá, dostane jednu prehľadnú stránku: každý význam, vysvetlenie na detskej úrovni (Detský režim), tri skutočné príklady a obrázok ku každému významu. K tomu kontext (vložte vetu a dostanete správny význam), osobný zošit slov so šikovným precvičovaním, slovné hry a kvízy, prehľad pre rodičov, ktorý ukazuje, koľko sa každé dieťa naučilo, až 5 detí na samostatných profiloch, to všetko v 20 jazykoch, v uzavretom, bezpečnom priestore bez otvoreného chatu a bez reklám.",
+        a: "Každé slovo, ktoré si vaše dieťa vyhľadá, dostane jednu prehľadnú stránku: každý význam, vysvetlenie na detskej úrovni (Detský režim), tri skutočné príklady a obrázok ku každému významu. K tomu kontext (vložte vetu a dostanete správny význam), osobný zošit slov so šikovným precvičovaním, slovné hry a kvízy, prehľad pre rodičov, ktorý ukazuje, koľko sa každé dieťa naučilo, až 5 detí na samostatných profiloch, to všetko vo viac ako 30 jazykoch, v uzavretom, bezpečnom priestore bez otvoreného chatu a bez reklám.",
       },
       {
         q: "Prečo sa jednoducho neopýtať chatbota alebo Googlu?",
@@ -182,7 +182,7 @@ const t: Copy = {
       },
       {
         q: "Pomáha s angličtinou a inými jazykmi?",
-        a: "Veľmi. Dieťa si môže vyhľadať slovo v angličtine a dostať jednoduché vysvetlenie vo vlastnom jazyku, s obrázkom a príkladmi, presne ten pomocník, ktorý doma chýba. A funguje to v 20 jazykoch, takže dieťa môže dostať vysvetlenie aj v jazyku, ktorým hovoríte doma.",
+        a: "Veľmi. Dieťa si môže vyhľadať slovo v angličtine a dostať jednoduché vysvetlenie vo vlastnom jazyku, s obrázkom a príkladmi, presne ten pomocník, ktorý doma chýba. A funguje to vo viac ako 30 jazykoch, takže dieťa môže dostať vysvetlenie aj v jazyku, ktorým hovoríte doma.",
       },
       {
         q: "Koľko to stojí?",

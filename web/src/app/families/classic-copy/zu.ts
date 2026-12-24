@@ -35,7 +35,7 @@ const t: Copy = {
     heroCta: "Qala isikhathi sakho samahhala sezinsuku ezingu-14",
     heroTrust: "Akukho ingxoxo evulekile · Akukho zikhangiso · Khansela ngokuchofoza kanye",
     ownerCta: "Iya endaweni yakho yomndeni",
-    stats: ["Izilimi ezingu-21", "Isithombe encazelweni ngayinye", "Kuze kube izingane ezi-5", "Khansela ngokuchofoza kanye"],
+    stats: ["Izilimi ezingu-30+", "Isithombe encazelweni ngayinye", "Kuze kube izingane ezi-5", "Khansela ngokuchofoza kanye"],
     demoKicker: "Umphumela",
     demoTitle: "Ingane yakho iqonda wonke amagama, futhi ulwazi lwayo lwamagama lukhula nsuku zonke",
     painKicker: "Ubuhlungu bangempela",
@@ -145,7 +145,7 @@ const t: Copy = {
       "Incwadana siqu nokuzilolonga okuhlakaniphile kwengane ngayinye",
       "Imidlalo yamagama nemibuzo",
       "Kuze kube izingane ezi-5 ezinamaphrofayela ahlukene",
-      "Izilimi ezingu-21 ngokusekelwa okugcwele",
+      "Izilimi ezingu-30+ ngokusekelwa okugcwele",
     ],
     priceKicker: "Amanani",
     priceTitle: "Uhlelo lomndeni",
@@ -166,7 +166,7 @@ const t: Copy = {
     faq: [
       {
         q: "Ngithola ini nge-Gadit?",
-        a: "Igama ngalinye ingane yakho eliphenyayo lithola ikhasi elilodwa elihlanzekile: yonke incazelo, incazelo esezingeni lengane (Imodi Yezingane), izibonelo ezintathu zangempela, nesithombe sencazelo ngayinye. Ngaphezu kwalokho umongo (namathisela umusho uthole incazelo efanele), incwadana yamagama siqu enokuzilolonga okuhlakaniphile, imidlalo yamagama nemibuzo, ideshibhodi lomzali elikhombisa ukuthi ingane ngayinye ifunde kangakanani, kuze kube izingane ezi-5 kumaphrofayela ahlukene, konke ngezilimi ezingu-21, endaweni evaliwe, ephephile engenayo ingxoxo evulekile nezikhangiso.",
+        a: "Igama ngalinye ingane yakho eliphenyayo lithola ikhasi elilodwa elihlanzekile: yonke incazelo, incazelo esezingeni lengane (Imodi Yezingane), izibonelo ezintathu zangempela, nesithombe sencazelo ngayinye. Ngaphezu kwalokho umongo (namathisela umusho uthole incazelo efanele), incwadana yamagama siqu enokuzilolonga okuhlakaniphile, imidlalo yamagama nemibuzo, ideshibhodi lomzali elikhombisa ukuthi ingane ngayinye ifunde kangakanani, kuze kube izingane ezi-5 kumaphrofayela ahlukene, konke ngezilimi ezingaphezu kuka-30, endaweni evaliwe, ephephile engenayo ingxoxo evulekile nezikhangiso.",
       },
       {
         q: "Kungani ungabuzi nje i-chatbot noma u-Google?",
@@ -182,7 +182,7 @@ const t: Copy = {
       },
       {
         q: "Ingasiza yini ngesiNgisi nezinye izilimi?",
-        a: "Kakhulu impela. Ingane ingaphenya igama ngesiNgisi bese ithola incazelo elula ngolimi lwayo, nesithombe nezibonelo, umsizi kanye oshoda ekhaya. Futhi isebenza ngezilimi ezingu-21, ngakho ingane ingathola incazelo nangolimi olukhuluma ngalo ekhaya.",
+        a: "Kakhulu impela. Ingane ingaphenya igama ngesiNgisi bese ithola incazelo elula ngolimi lwayo, nesithombe nezibonelo, umsizi kanye oshoda ekhaya. Futhi isebenza ngezilimi ezingaphezu kuka-30, ngakho ingane ingathola incazelo nangolimi olukhuluma ngalo ekhaya.",
       },
       {
         q: "Kubiza malini?",

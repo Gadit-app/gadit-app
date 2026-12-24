@@ -1733,7 +1733,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
                   </div>
                 )}
                 {bandTopic && (
-                  <button type="button" className="wb-hw-back" onClick={() => setBandTopic(null)}>{dir === "rtl" ? "→" : "←"} {BAND_COPY[lang][bandShownKey]}</button>
+                  <button type="button" className="wb-hw-back" onClick={() => setBandTopic(null)}>{dir === "rtl" ? "→" : "←"} {BAND_COPY[lang]?.[bandShownKey] ?? ""}</button>
                 )}
                 {bandTopic && <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 10 }}>
                   {bandShown.filter((b) => b.topic === bandTopic).map((b) => (

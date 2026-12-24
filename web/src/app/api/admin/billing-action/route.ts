@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
+import { uiLangOf } from "@/lib/server-pages-i18n";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
 
@@ -74,17 +75,19 @@ export async function POST(req: NextRequest) {
     // e.g. a forgotten password). Stripe's hosted page, valid 23 hours. On
     // success /api/card-saved makes the new card the subscription's card and
     // pays any open invoice. Gadi 2026-11-09 (Ilanit).
-    //   {"action":"card_link","customer":"cus_..."}
+    //   {"action":"card_link","customer":"cus_...","lang":"he"}
+    // `lang` (optional, a UI language) is the language of the thank-you page.
     if (body.action === "card_link") {
       const customer = String(body.customer || "");
       if (!customer.startsWith("cus_")) return NextResponse.json({ error: "customer required" }, { status: 400 });
+      const lang = uiLangOf(typeof body.lang === "string" ? body.lang : null);
       const session = await stripe.checkout.sessions.create({
         mode: "setup",
         customer,
         payment_method_types: ["card"],
         expires_at: Math.floor(Date.now() / 1000) + 23 * 3600,
         metadata: { purpose: "card_update" },
-        success_url: "https://www.gadit.app/api/card-saved?session_id={CHECKOUT_SESSION_ID}",
+        success_url: `https://www.gadit.app/api/card-saved?session_id={CHECKOUT_SESSION_ID}${lang ? `&lang=${encodeURIComponent(lang)}` : ""}`,
         cancel_url: "https://www.gadit.app/",
       });
       return NextResponse.json({ ok: true, url: session.url, expiresAt: new Date(session.expires_at * 1000).toISOString() });

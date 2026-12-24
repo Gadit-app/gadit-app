@@ -35,7 +35,7 @@ const t: Copy = {
     heroCta: "Začněte 14denní zkušební verzi zdarma",
     heroTrust: "Žádný otevřený chat · Žádné reklamy · Zrušení jedním kliknutím",
     ownerCta: "Přejít do rodinného prostoru",
-    stats: ["20 jazyků", "Obrázek ke každému významu", "Až 5 dětí", "Zrušení jedním kliknutím"],
+    stats: ["30+ jazyků", "Obrázek ke každému významu", "Až 5 dětí", "Zrušení jedním kliknutím"],
     demoKicker: "Výsledek",
     demoTitle: "Vaše dítě rozumí každému slovu a jeho slovní zásoba roste každý den",
     painKicker: "Skutečná bolest",
@@ -145,7 +145,7 @@ const t: Copy = {
       "Osobní sešit a chytré procvičování pro každé dítě",
       "Slovní hry a kvízy",
       "Až 5 dětí se samostatnými profily",
-      "20 jazyků s plnou podporou",
+      "30+ jazyků s plnou podporou",
     ],
     priceKicker: "Ceník",
     priceTitle: "Plán Family",
@@ -166,7 +166,7 @@ const t: Copy = {
     faq: [
       {
         q: "Co s Gaditem získám?",
-        a: "Každé slovo, které si vaše dítě vyhledá, dostane jednu čistou stránku: každý význam, vysvětlení na dětské úrovni (Dětský režim), tři skutečné příklady a obrázek ke každému významu. K tomu kontext (vložte větu a získejte správný význam), osobní sešit slov s chytrým procvičováním, slovní hry a kvízy, rodičovský přehled ukazující, kolik se každé dítě naučilo, až 5 dětí na samostatných profilech, to vše ve 14 jazycích, v uzavřeném a bezpečném prostoru bez otevřeného chatu a bez reklam.",
+        a: "Každé slovo, které si vaše dítě vyhledá, dostane jednu čistou stránku: každý význam, vysvětlení na dětské úrovni (Dětský režim), tři skutečné příklady a obrázek ke každému významu. K tomu kontext (vložte větu a získejte správný význam), osobní sešit slov s chytrým procvičováním, slovní hry a kvízy, rodičovský přehled ukazující, kolik se každé dítě naučilo, až 5 dětí na samostatných profilech, to vše ve více než 30 jazycích, v uzavřeném a bezpečném prostoru bez otevřeného chatu a bez reklam.",
       },
       {
         q: "Proč se prostě nezeptat chatbota nebo Googlu?",
@@ -182,7 +182,7 @@ const t: Copy = {
       },
       {
         q: "Pomáhá s angličtinou a dalšími jazyky?",
-        a: "Velmi. Dítě si může vyhledat slovo v angličtině a dostat jednoduché vysvětlení ve svém vlastním jazyce, s obrázkem a příklady, přesně ten pomocník, který doma chybí. A funguje to ve 14 jazycích, takže dítě může dostat vysvětlení i v jazyce, kterým doma mluvíte.",
+        a: "Velmi. Dítě si může vyhledat slovo v angličtině a dostat jednoduché vysvětlení ve svém vlastním jazyce, s obrázkem a příklady, přesně ten pomocník, který doma chybí. A funguje to ve více než 30 jazycích, takže dítě může dostat vysvětlení i v jazyce, kterým doma mluvíte.",
       },
       {
         q: "Kolik to stojí?",

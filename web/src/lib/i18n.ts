@@ -86,8 +86,29 @@ const DISPLAY_CODE: Record<string, string> = { "zh-CN": "zh-Hans", "zh-TW": "zh-
  *  not (Chrome has no xh/nso/tn/st... data): the server would write "IsiXhosa" and
  *  the browser "isiXhosa", a hydration mismatch (React #418, 2026-10-16). For these
  *  viewers names always come from our own labels, the same on both sides. */
-const NO_BROWSER_NAMES = new Set(["xh", "nso", "tn", "st", "ts", "ss", "ve", "nr"]);
+const NO_BROWSER_NAMES = new Set(["xh", "nso", "tn", "st", "ts", "ss", "ve", "nr", "zu"]);
+/** Our own names, written in the viewer's language, used before Intl on both
+ *  server and browser (2026-12-24 language sweep). The South African languages
+ *  above have no browser data, so the word languages their pickers list
+ *  (notebook, games, word page) showed "English" and the Hebrew-script label;
+ *  zu also rendered "i-English" on the server and "English" in the browser
+ *  (React #418). Filipino: Chrome's CLDR names many languages in English
+ *  ("Hebrew"). Codes missing here fall back as before. */
+const OWN_NAMES: Record<string, Record<string, string>> = {
+  zu: { "@za": "iNingizimu Afrika", en: "isiNgisi", he: "isiHebheru", ar: "isi-Arabhu", af: "isi-Afrikaans", zu: "isiZulu", xh: "isiXhosa", nso: "isiPedi", tn: "isiTswana", st: "isiSuthu", ts: "isiTsonga", ss: "isiSwazi", ve: "isiVenda", nr: "isiNdebele" },
+  xh: { "@za": "uMzantsi Afrika", en: "isiNgesi", he: "isiHebhere", ar: "isiArabhu", af: "isiBhulu", zu: "isiZulu", xh: "isiXhosa", nso: "isiPedi", tn: "isiTswana", st: "isiSuthu", ts: "isiTsonga", ss: "isiSwati", ve: "isiVenda", nr: "isiNdebele" },
+  nso: { "@za": "Afrika Borwa", en: "Seisemane", he: "Seheberu", ar: "Searabia", af: "Seafrikanse", zu: "Sezulu", xh: "Sexhosa", nso: "Sepedi", tn: "Setswana", st: "Sesotho", ts: "Setsonga", ss: "Seswati", ve: "Sevenda", nr: "Sendebele" },
+  tn: { "@za": "Aforika Borwa", en: "Sekgoa", he: "Seheberu", ar: "Searabia", af: "Seaforikanse", zu: "Sezulu", xh: "Sexhosa", nso: "Sepedi", tn: "Setswana", st: "Sesotho", ts: "Setsonga", ss: "Seswati", ve: "Sevenda", nr: "Sendebele" },
+  st: { "@za": "Afrika Borwa", en: "Senyesemane", he: "Seheberu", ar: "Searabia", af: "Seafrikanse", zu: "Sezulu", xh: "Sexhosa", nso: "Sepedi", tn: "Setswana", st: "Sesotho", ts: "Setsonga", ss: "Seswati", ve: "Sevenda", nr: "Sendebele" },
+  ts: { "@za": "Afrika Dzonga", en: "Xinghezi", he: "Xiheveru", ar: "Xiarabu", af: "Xiafrikanse", zu: "Xizulu", xh: "Xixhosa", nso: "Xipedi", tn: "Xitswana", st: "Xisuthu", ts: "Xitsonga", ss: "Xiswati", ve: "Xivenda", nr: "Xindebele" },
+  ss: { "@za": "iNingizimu Afrika", en: "siNgisi", he: "siHebheru", ar: "si-Arabhu", af: "si-Afrikaans", zu: "siZulu", xh: "siXhosa", nso: "siPedi", tn: "siTswana", st: "siSuthu", ts: "siTsonga", ss: "siSwati", ve: "siVenda", nr: "siNdebele" },
+  ve: { "@za": "Afurika Tshipembe", en: "Tshiisimane", he: "Tshiheberu", ar: "Tshiarabu", af: "Tshiafrikanse", zu: "Tshizulu", xh: "Tshixhosa", nso: "Tshipedi", tn: "Tshitswana", st: "Tshisuthu", ts: "Tshitsonga", ss: "Tshiswazi", ve: "Tshivenḓa", nr: "Tshindevhele" },
+  nr: { "@za": "iSewula Afrika", en: "isiNgisi", he: "isiHebheru", ar: "isi-Arabhu", af: "isi-Afrikaans", zu: "isiZulu", xh: "isiXhosa", nso: "isiPedi", tn: "isiTswana", st: "isiSuthu", ts: "isiTsonga", ss: "isiSwati", ve: "isiVenda", nr: "isiNdebele" },
+  fil: { "@za": "Timog Aprika", he: "Hebreo", ar: "Arabe", de: "Aleman", fr: "Pranses", ru: "Ruso", ja: "Hapones", ko: "Koreano", pt: "Portuges", el: "Griyego", nl: "Olandes", tr: "Turko", pl: "Polako", vi: "Biyetnames", "zh-CN": "Pinasimpleng Tsino", "zh-TW": "Tradisyonal na Tsino" },
+};
 export function langNameIn(code: string, viewerLang: string): string {
+  const own = OWN_NAMES[viewerLang]?.[code];
+  if (own) return own;
   if (NO_BROWSER_NAMES.has(viewerLang)) {
     if (code.startsWith("@")) return code === "@za" ? "South Africa" : code.slice(1).toUpperCase();
     return LANGUAGES.find((l) => l.code === code)?.label ?? code;
@@ -116,6 +137,26 @@ export function langNameIn(code: string, viewerLang: string): string {
     /* Intl.DisplayNames unsupported — fall back to the native label. */
   }
   return native;
+}
+
+const pad2 = (n: number) => String(n).padStart(2, "0");
+/** "13 Dec" in the UI language. The browser has no date data for the South
+ *  African languages and writes the DEVICE's language instead ("13 בדצמ׳" on a
+ *  Hebrew phone, 2026-12-24 sweep), so for them a neutral numeric day/month
+ *  ("13/12", with the year when it is not this year), the same on server and
+ *  browser. */
+export function formatDayMonth(d: Date, lang: string): string {
+  if (NO_BROWSER_NAMES.has(lang)) {
+    const dm = `${pad2(d.getDate())}/${pad2(d.getMonth() + 1)}`;
+    return d.getFullYear() === new Date().getFullYear() ? dm : `${dm}/${d.getFullYear()}`;
+  }
+  return d.toLocaleDateString(lang, { day: "numeric", month: "short" });
+}
+/** "14:05" in the UI language; the 24-hour numeric form where the browser has
+ *  no data for it (see formatDayMonth). */
+export function formatHourMinute(d: Date, lang: string): string {
+  if (NO_BROWSER_NAMES.has(lang)) return `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+  return d.toLocaleTimeString(lang, { hour: "2-digit", minute: "2-digit" });
 }
 
 export function detectBrowserLang(): Lang {
