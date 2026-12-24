@@ -1,0 +1,261 @@
+{
+ "af": {
+  "title": "Woordketting",
+  "desc": "Elke woord begin met die letter waarmee die vorige woord geëindig het",
+  "ask": "Watter woord begin met die letter waarmee {w} eindig?",
+  "hear": "Luister na die woord",
+  "plain": "{w} eindig met {last}, en {next} begin met {last}"
+ },
+ "am": {
+  "title": "የቃላት ሰንሰለት",
+  "desc": "እያንዳንዱ ቃል የሚጀምረው ከእሱ በፊት ያለው ቃል ባለቀበት ፊደል ነው",
+  "ask": "{w} ባለቀበት ፊደል የሚጀምረው የትኛው ቃል ነው?",
+  "hear": "ቃሉን ስማ",
+  "plain": "{w} በ{last} ያልቃል፣ {next} ደግሞ በ{last} ይጀምራል"
+ },
+ "ar": {
+  "title": "سلسلة الكلمات",
+  "desc": "كل كلمة تبدأ بالحرف الذي انتهت به الكلمة التي قبلها",
+  "ask": "أي كلمة تبدأ بالحرف الذي تنتهي به كلمة {w}؟",
+  "hear": "اسمعوا الكلمة",
+  "plain": "كلمة {w} تنتهي بالحرف {last}، وكلمة {next} تبدأ بالحرف {last}"
+ },
+ "bn": {
+  "title": "শব্দের শিকল",
+  "desc": "প্রতিটি শব্দ শুরু হয় সেই বর্ণ দিয়ে, যে বর্ণে আগের শব্দটি শেষ হয়েছিল",
+  "ask": "{w} যে বর্ণে শেষ, সেই বর্ণ দিয়ে কোন শব্দ শুরু?",
+  "hear": "শব্দটি শোনো",
+  "plain": "{w} শেষ হয় {last} দিয়ে, আর {next} শুরু হয় {last} দিয়ে"
+ },
+ "cs": {
+  "title": "Slovní řetěz",
+  "desc": "Každé slovo začíná písmenem, kterým skončilo slovo před ním",
+  "ask": "Které slovo začíná písmenem, kterým končí slovo {w}?",
+  "hear": "Poslechni si slovo",
+  "plain": "{w} končí na {last} a {next} začíná na {last}"
+ },
+ "da": {
+  "title": "Ordkæde",
+  "desc": "Hvert ord begynder med det bogstav, som ordet før sluttede med",
+  "ask": "Hvilket ord begynder med det bogstav, som {w} slutter med?",
+  "hear": "Hør ordet",
+  "plain": "{w} slutter med {last}, og {next} begynder med {last}"
+ },
+ "de": {
+  "title": "Wortkette",
+  "desc": "Jedes Wort beginnt mit dem Buchstaben, mit dem das Wort davor endet",
+  "ask": "Welches Wort beginnt mit dem Buchstaben, mit dem {w} endet?",
+  "hear": "Hör dir das Wort an",
+  "plain": "{w} endet mit {last}, und {next} beginnt mit {last}"
+ },
+ "el": {
+  "title": "Αλυσίδα λέξεων",
+  "desc": "Κάθε λέξη αρχίζει με το γράμμα που τελείωσε η προηγούμενη",
+  "ask": "Ποια λέξη αρχίζει με το τελευταίο γράμμα της λέξης {w};",
+  "hear": "Άκου τη λέξη",
+  "plain": "Η λέξη {w} τελειώνει με {last} και η λέξη {next} αρχίζει με {last}"
+ },
+ "es": {
+  "title": "Cadena de palabras",
+  "desc": "Cada palabra empieza con la letra con la que terminó la anterior",
+  "ask": "¿Qué palabra empieza con la letra con la que termina {w}?",
+  "hear": "Escucha la palabra",
+  "plain": "{w} termina con {last} y {next} empieza con {last}"
+ },
+ "fa": {
+  "title": "زنجیرهٔ کلمه‌ها",
+  "desc": "هر کلمه با حرفی شروع می‌شود که کلمهٔ قبلی با آن تمام شده است",
+  "ask": "کدام کلمه با حرفی شروع می‌شود که {w} با آن تمام می‌شود؟",
+  "hear": "کلمه را بشنو",
+  "plain": "{w} با حرف {last} تمام می‌شود و {next} هم با حرف {last} شروع می‌شود"
+ },
+ "fil": {
+  "title": "Kadena ng salita",
+  "desc": "Ang bawat salita ay nagsisimula sa huling letra ng naunang salita",
+  "ask": "Aling salita ang nagsisimula sa huling letra ng {w}?",
+  "hear": "Pakinggan ang salita",
+  "plain": "Nagtatapos ang {w} sa {last}, at nagsisimula ang {next} sa {last}"
+ },
+ "fr": {
+  "title": "Chaîne de mots",
+  "desc": "Chaque mot commence par la dernière lettre du mot d'avant",
+  "ask": "Quel mot commence par la dernière lettre de {w} ?",
+  "hear": "Écoute le mot",
+  "plain": "{w} finit par {last}, et {next} commence par {last}"
+ },
+ "hi": {
+  "title": "शब्दों की कड़ी",
+  "desc": "हर शब्द उसी अक्षर से शुरू होता है जिस पर पिछला शब्द खत्म हुआ था",
+  "ask": "कौन सा शब्द उस अक्षर से शुरू होता है जिस पर {w} खत्म होता है?",
+  "hear": "शब्द सुनो",
+  "plain": "{w} {last} पर खत्म होता है, और {next} {last} से शुरू होता है"
+ },
+ "hu": {
+  "title": "Szólánc",
+  "desc": "Minden szó azzal a betűvel kezdődik, amelyikkel az előző véget ért",
+  "ask": "Melyik szó kezdődik azzal a betűvel, amelyikkel {w} végződik?",
+  "hear": "Hallgasd meg a szót",
+  "plain": "{w} utolsó betűje {last}, és {next} első betűje is {last}"
+ },
+ "id": {
+  "title": "Sambung Kata",
+  "desc": "Setiap kata dimulai dengan huruf terakhir kata sebelumnya",
+  "ask": "Kata mana yang dimulai dengan huruf terakhir {w}?",
+  "hear": "Dengarkan katanya",
+  "plain": "{w} berakhir dengan {last}, dan {next} dimulai dengan {last}"
+ },
+ "it": {
+  "title": "Catena di parole",
+  "desc": "Ogni parola comincia con l'ultima lettera della parola prima",
+  "ask": "Quale parola comincia con l'ultima lettera di {w}?",
+  "hear": "Ascolta la parola",
+  "plain": "{w} finisce con {last} e {next} comincia con {last}"
+ },
+ "ja": {
+  "title": "しりとり",
+  "desc": "まえのことばのさいごのもじで、つぎのことばがはじまるよ",
+  "ask": "「{w}」のさいごのもじではじまることばはどれ？",
+  "hear": "ことばをきく",
+  "plain": "{w}は「{last}」でおわって、{next}は「{last}」ではじまるよ"
+ },
+ "ko": {
+  "title": "끝말잇기",
+  "desc": "앞 낱말의 마지막 글자로 다음 낱말이 시작해요",
+  "ask": "{w}의 마지막 글자로 시작하는 낱말은 무엇일까요?",
+  "hear": "낱말 듣기",
+  "plain": "{w}의 마지막 글자는 {last}, {next}의 첫 글자도 {last}"
+ },
+ "nl": {
+  "title": "Woordketting",
+  "desc": "Elk woord begint met de letter waarop het woord ervoor eindigde",
+  "ask": "Welk woord begint met de letter waarop {w} eindigt?",
+  "hear": "Luister naar het woord",
+  "plain": "{w} eindigt op {last}, en {next} begint met {last}"
+ },
+ "nr": {
+  "title": "Amagama alandelanako",
+  "desc": "Igama ngalinye lithoma ngehlamvu yokugcina yegama elingaphambi kwalo",
+  "ask": "Ngiliphi igama elithoma ngehlamvu yokugcina yegama {w}?",
+  "hear": "Lalela igama",
+  "plain": "Igama {w} ligcina ngehlamvu {last}, begodu {next} lithoma ngehlamvu {last}"
+ },
+ "nso": {
+  "title": "Ketane ya mantšu",
+  "desc": "Lentšu le lengwe le le lengwe le thoma ka tlhaka ya mafelelo ya lentšu leo le tlago pele ga lona",
+  "ask": "Ke lentšu lefe leo le thomago ka tlhaka ya mafelelo ya {w}?",
+  "hear": "Theeletša lentšu",
+  "plain": "Lentšu {w} le felela ka {last}, gomme {next} le thoma ka {last}"
+ },
+ "pl": {
+  "title": "Łańcuch słów",
+  "desc": "Każde słowo zaczyna się na literę, na którą skończyło się słowo przed nim",
+  "ask": "Które słowo zaczyna się na literę, na którą kończy się {w}?",
+  "hear": "Posłuchaj słowa",
+  "plain": "{w} kończy się na {last}, a {next} zaczyna się na {last}"
+ },
+ "pt": {
+  "title": "Corrente de palavras",
+  "desc": "Cada palavra começa com a letra em que a anterior terminou",
+  "ask": "Qual palavra começa com a última letra de {w}?",
+  "hear": "Ouvir a palavra",
+  "plain": "{w} termina com {last} e {next} começa com {last}"
+ },
+ "ru": {
+  "title": "Цепочка слов",
+  "desc": "Каждое слово начинается на букву, которой закончилось предыдущее",
+  "ask": "Какое слово начинается на последнюю букву слова {w}?",
+  "hear": "Послушай слово",
+  "plain": "Слово {w} заканчивается на букву {last}, а слово {next} начинается на {last}"
+ },
+ "sk": {
+  "title": "Slovná reťaz",
+  "desc": "Každé slovo sa začína písmenom, ktorým sa skončilo slovo pred ním",
+  "ask": "Ktoré slovo sa začína písmenom, ktorým sa končí slovo {w}?",
+  "hear": "Vypočuj si slovo",
+  "plain": "{w} sa končí na {last} a {next} sa začína na {last}"
+ },
+ "ss": {
+  "title": "Luchungechunge lwemagama",
+  "desc": "Ligama ngalinye licala ngeluhlavu lwekugcina lweligama langaphambili",
+  "ask": "Nguliphi ligama lelicala ngeluhlavu lwekugcina lwa {w}?",
+  "hear": "Lalela ligama",
+  "plain": "Ligama {w} ligcina ngeluhlavu {last}, bese {next} licala ngeluhlavu {last}"
+ },
+ "st": {
+  "title": "Ketane ya mantswe",
+  "desc": "Lentswe ka leng le qala ka tlhaku ya ho qetela ya lentswe le le pele ho lona",
+  "ask": "Ke lentswe lefe le qalang ka tlhaku ya ho qetela ya {w}?",
+  "hear": "Mamela lentswe",
+  "plain": "Lentswe {w} le qetella ka {last}, mme {next} le qala ka {last}"
+ },
+ "sw": {
+  "title": "Mnyororo wa maneno",
+  "desc": "Kila neno linaanza kwa herufi ya mwisho ya neno lililotangulia",
+  "ask": "Neno lipi linaanza kwa herufi ya mwisho ya {w}?",
+  "hear": "Sikiliza neno",
+  "plain": "Neno {w} linaishia kwa {last}, na neno {next} linaanza kwa {last}"
+ },
+ "th": {
+  "title": "ต่อคำ",
+  "desc": "แต่ละคำขึ้นต้นด้วยตัวอักษรที่คำก่อนหน้าลงท้าย",
+  "ask": "คำไหนขึ้นต้นด้วยตัวอักษรตัวสุดท้ายของ {w}?",
+  "hear": "ฟังคำ",
+  "plain": "{w} ลงท้ายด้วย {last} และ {next} ขึ้นต้นด้วย {last}"
+ },
+ "tn": {
+  "title": "Keetane ya mafoko",
+  "desc": "Lefoko lengwe le lengwe le simolola ka tlhaka ya bofelo ya lefoko le le fa pele ga lone",
+  "ask": "Ke lefoko lefe le le simololang ka tlhaka ya bofelo ya {w}?",
+  "hear": "Reetsa lefoko",
+  "plain": "Lefoko {w} le felela ka {last}, mme {next} le simolola ka {last}"
+ },
+ "tr": {
+  "title": "Kelime zinciri",
+  "desc": "Her kelime, önceki kelimenin bittiği harfle başlar",
+  "ask": "{w} hangi harfle bitiyorsa, o harfle başlayan kelime hangisi?",
+  "hear": "Kelimeyi dinle",
+  "plain": "{w} kelimesi {last} harfiyle biter, {next} kelimesi de {last} harfiyle başlar"
+ },
+ "ts": {
+  "title": "Ketana ya marito",
+  "desc": "Rito rin'wana ni rin'wana ri sungula hi letere ro hetelela ra rito leri nga emahlweni ka rona",
+  "ask": "Hi rihi rito leri sungulaka hi letere ro hetelela ra {w}?",
+  "hear": "Yingisa rito",
+  "plain": "Rito {w} ri hela hi {last}, kutani {next} ri sungula hi {last}"
+ },
+ "uk": {
+  "title": "Ланцюжок слів",
+  "desc": "Кожне слово починається з літери, якою закінчилося попереднє",
+  "ask": "Яке слово починається з останньої літери слова {w}?",
+  "hear": "Послухай слово",
+  "plain": "Слово {w} закінчується на літеру {last}, а слово {next} починається з {last}"
+ },
+ "ve": {
+  "title": "Maipfi a ṱumanaho",
+  "desc": "Ipfi ḽiṅwe na ḽiṅwe ḽi thoma nga ḽeḓere ḽa u fhedza ḽa ipfi ḽe ḽa ḓa phanḓa haḽo",
+  "ask": "Ndi ipfi ḽifhio ḽi thomaho nga ḽeḓere ḽa u fhedza ḽa {w}?",
+  "hear": "Thetshelesa ipfi",
+  "plain": "Ipfi {w} ḽi fhedza nga {last}, nahone {next} ḽi thoma nga {last}"
+ },
+ "vi": {
+  "title": "Chuỗi từ",
+  "desc": "Mỗi từ bắt đầu bằng chữ cái cuối của từ đứng trước nó",
+  "ask": "Từ nào bắt đầu bằng chữ cái cuối của {w}?",
+  "hear": "Nghe từ",
+  "plain": "{w} kết thúc bằng {last}, và {next} bắt đầu bằng {last}"
+ },
+ "xh": {
+  "title": "Ikhonkco lamagama",
+  "desc": "Igama ngalinye liqala ngonobumba wokugqibela wegama elingaphambi kwalo",
+  "ask": "Leliphi igama eliqala ngonobumba wokugqibela wegama elithi {w}?",
+  "hear": "Phulaphula igama",
+  "plain": "Igama elithi {w} ligqiba ngonobumba {last}, kwaye elithi {next} liqala ngonobumba {last}"
+ },
+ "zu": {
+  "title": "Uchungechunge lwamagama",
+  "desc": "Igama ngalinye liqala ngohlamvu lokugcina lwegama elingaphambi kwalo",
+  "ask": "Yiliphi igama eliqala ngohlamvu lokugcina lwegama elithi {w}?",
+  "hear": "Lalela igama",
+  "plain": "Igama elithi {w} ligcina ngohlamvu {last}, kanti elithi {next} liqala ngohlamvu {last}"
+ }
+}

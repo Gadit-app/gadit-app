@@ -7,6 +7,10 @@
  * A session is 10 rounds, easy to hard: 3 "after", 3 "before", 2 "between",
  * then sorting 4 letters from first to last, and 4 more from last to first.
  * Only the 22 letters א to ת, no final forms. Pure functions, no React.
+ *
+ * Every other interface language (2026-12-25) plays the same session on its
+ * own alphabet (lib/play-content/alphabets.ts): abcRounds(rand, alphabet).
+ * Hebrew passes nothing and gets ABC, exactly as before.
  */
 
 /** The name of each letter as the voice is asked to say it, copied from
@@ -20,7 +24,6 @@ export const LETTER_NAMES: Record<string, string> = {
 
 /** The 22 letters in order, א first. */
 export const ABC = [..."אבגדהוזחטיכלמנסעפצקרשת"];
-const N = ABC.length;
 
 export type AbcPickKind = "after" | "before" | "between";
 export type AbcSortKind = "sortUp" | "sortDown";
@@ -48,7 +51,7 @@ export const letterName = (l: string): string => LETTER_NAMES[l] ?? l;
  * before X comes in first, and for "before" the letter after X: the child who
  * mixes up the two directions meets that choice.
  */
-function distractors(kind: AbcPickKind, askedIdx: number[], ans: number, rand: Rand): number[] {
+function distractors(kind: AbcPickKind, askedIdx: number[], ans: number, rand: Rand, N: number): number[] {
   const out: number[] = [];
   const bad = new Set([ans, ...askedIdx]);
   const mirror = kind === "after" ? askedIdx[0] - 1 : kind === "before" ? askedIdx[0] + 1 : -1;
@@ -62,7 +65,8 @@ function distractors(kind: AbcPickKind, askedIdx: number[], ans: number, rand: R
 }
 
 /** One attempt at a whole session; null when the letters ran out (the caller tries again). */
-function tryBuild(rand: Rand, strict: boolean): AbcRound[] | null {
+function tryBuild(rand: Rand, strict: boolean, ABC: string[]): AbcRound[] | null {
+  const N = ABC.length;
   // Letters a question has already named, and (strict) letters already an answer.
   const asked = new Set<number>();
   const taken = new Set<number>();
@@ -82,7 +86,7 @@ function tryBuild(rand: Rand, strict: boolean): AbcRound[] | null {
     const c = pick(cands, rand);
     c.askedIdx.forEach((i) => asked.add(i));
     taken.add(c.ans);
-    const options = shuffle([c.ans, ...distractors(kind, c.askedIdx, c.ans, rand)], rand).map((i) => ABC[i]);
+    const options = shuffle([c.ans, ...distractors(kind, c.askedIdx, c.ans, rand, N)], rand).map((i) => ABC[i]);
     picks.get(kind)!.push({ kind, asked: c.askedIdx.map((i) => ABC[i]), options, answer: ABC[c.ans] });
   }
 
@@ -123,9 +127,9 @@ function tryBuild(rand: Rand, strict: boolean): AbcRound[] | null {
  * and the sorts avoid the letters the questions named. Empty only if no
  * session could be built at all (never seen; the game then shows its result).
  */
-export function abcRounds(rand: Rand = Math.random): AbcRound[] {
-  for (let a = 0; a < 400; a++) { const s = tryBuild(rand, true); if (s) return s; }
-  for (let a = 0; a < 4000; a++) { const s = tryBuild(rand, false); if (s) return s; }
+export function abcRounds(rand: Rand = Math.random, alphabet: string[] = ABC): AbcRound[] {
+  for (let a = 0; a < 400; a++) { const s = tryBuild(rand, true, alphabet); if (s) return s; }
+  for (let a = 0; a < 4000; a++) { const s = tryBuild(rand, false, alphabet); if (s) return s; }
   return [];
 }
 

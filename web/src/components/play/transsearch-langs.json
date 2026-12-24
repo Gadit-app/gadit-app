@@ -1,0 +1,353 @@
+{
+ "af": {
+  "title": "Woordsoek in Engels",
+  "desc": "Die lys is in jou taal, die woorde in die rooster is in Engels",
+  "prompt": "Soek die Engelse woord in die rooster en sleep jou vinger daaroor",
+  "found": "Gevind {n} van {of}",
+  "hint": "Wenk",
+  "done": "Jy het al die Engelse woorde gekry",
+  "wordsToFind": "Soek in Engels"
+ },
+ "am": {
+  "title": "የትርጉም ቃላት ፍለጋ",
+  "desc": "ዝርዝሩ በአማርኛ ነው፣ በሰሌዳው ያሉት ቃላት ደግሞ በእንግሊዝኛ",
+  "prompt": "የእንግሊዝኛውን ቃል በሰሌዳው ውስጥ ፈልግና በላዩ ላይ ጣትህን አንሸራትት",
+  "found": "የተገኙ {n} ከ{of}",
+  "hint": "ፍንጭ",
+  "done": "ሁሉም የእንግሊዝኛ ቃላት ተገኝተዋል",
+  "wordsToFind": "በእንግሊዝኛ ፈልግ"
+ },
+ "ar": {
+  "title": "البحث عن الكلمات بالإنجليزية",
+  "desc": "القائمة بالعربية، والكلمات في الشبكة بالإنجليزية",
+  "prompt": "ابحثوا في الشبكة عن الكلمة بالإنجليزية، واسحبوا إصبعكم عليها",
+  "found": "وجدتم {n} من {of}",
+  "hint": "تلميح",
+  "done": "وجدتم كل الكلمات الإنجليزية",
+  "wordsToFind": "ابحثوا عنها بالإنجليزية"
+ },
+ "bn": {
+  "title": "অনুবাদের শব্দখোঁজা",
+  "desc": "তালিকা বাংলায়, ছকের শব্দগুলো ইংরেজিতে",
+  "prompt": "ছকে ইংরেজি শব্দটা খুঁজে তার ওপর আঙুল টেনে দাও",
+  "found": "পেয়েছ {of}টির মধ্যে {n}টি",
+  "hint": "ইঙ্গিত",
+  "done": "তুমি সব ইংরেজি শব্দ খুঁজে পেয়েছ",
+  "wordsToFind": "ইংরেজিতে খুঁজো"
+ },
+ "cs": {
+  "title": "Osmisměrka s překladem",
+  "desc": "Seznam je v tvém jazyce, slova v mřížce jsou anglicky",
+  "prompt": "Najdi anglické slovo v mřížce a přejeď po něm prstem",
+  "found": "Nalezeno {n} z {of}",
+  "hint": "Nápověda",
+  "done": "Už máš všechna anglická slova",
+  "wordsToFind": "Najdi anglicky"
+ },
+ "da": {
+  "title": "Ordsøgning på engelsk",
+  "desc": "Listen er på dit sprog, ordene i gitteret er på engelsk",
+  "prompt": "Find det engelske ord i gitteret, og træk fingeren hen over det",
+  "found": "Fundet {n} af {of}",
+  "hint": "Hint",
+  "done": "Du fandt alle de engelske ord",
+  "wordsToFind": "Find på engelsk"
+ },
+ "de": {
+  "title": "Wortsuche auf Englisch",
+  "desc": "Die Liste ist in deiner Sprache, die Wörter im Gitter sind auf Englisch",
+  "prompt": "Finde das englische Wort im Gitter und zieh mit dem Finger darüber",
+  "found": "Gefunden: {n} von {of}",
+  "hint": "Hinweis",
+  "done": "Du hast alle englischen Wörter gefunden",
+  "wordsToFind": "Finde auf Englisch"
+ },
+ "el": {
+  "title": "Κρυπτόλεξο μετάφρασης",
+  "desc": "Η λίστα στα ελληνικά, οι λέξεις στο πλέγμα στα αγγλικά",
+  "prompt": "Βρες την αγγλική λέξη στο πλέγμα και σύρε το δάχτυλό σου πάνω της",
+  "found": "Βρήκες {n} από {of}",
+  "hint": "Υπόδειξη",
+  "done": "Βρήκες όλες τις αγγλικές λέξεις",
+  "wordsToFind": "Βρες στα αγγλικά"
+ },
+ "es": {
+  "title": "Sopa de letras en inglés",
+  "desc": "La lista está en tu idioma y las palabras de la cuadrícula, en inglés",
+  "prompt": "Busca en la cuadrícula la palabra en inglés y desliza el dedo sobre ella",
+  "found": "Encontraste {n} de {of}",
+  "hint": "Pista",
+  "done": "Encontraste todas las palabras en inglés",
+  "wordsToFind": "Busca en inglés"
+ },
+ "fa": {
+  "title": "کلمه‌یابی با ترجمه",
+  "desc": "فهرست به فارسی، کلمه‌های جدول به انگلیسی",
+  "prompt": "کلمهٔ انگلیسی را در جدول پیدا کن و انگشتت را رویش بکش",
+  "found": "پیدا شده: {n} از {of}",
+  "hint": "راهنما",
+  "done": "همهٔ کلمه‌های انگلیسی را پیدا کردی",
+  "wordsToFind": "به انگلیسی پیدا کن"
+ },
+ "fil": {
+  "title": "Hanap-Salita sa Ingles",
+  "desc": "Nasa wika mo ang listahan, nasa Ingles ang mga salita sa grid",
+  "prompt": "Hanapin ang salitang Ingles sa grid at i-drag ang daliri mo rito",
+  "found": "Nahanap mo na ang {n} sa {of}",
+  "hint": "Pahiwatig",
+  "done": "Nahanap mo ang lahat ng salitang Ingles",
+  "wordsToFind": "Hanapin sa Ingles"
+ },
+ "fr": {
+  "title": "Mots mêlés en anglais",
+  "desc": "La liste est dans ta langue, les mots de la grille sont en anglais",
+  "prompt": "Trouve le mot anglais dans la grille et fais glisser ton doigt dessus",
+  "found": "Trouvés : {n} sur {of}",
+  "hint": "Indice",
+  "done": "Tu as trouvé tous les mots anglais",
+  "wordsToFind": "À trouver en anglais"
+ },
+ "hi": {
+  "title": "अनुवाद वाली शब्द खोज",
+  "desc": "सूची हिंदी में, ग्रिड में शब्द अंग्रेज़ी में",
+  "prompt": "ग्रिड में अंग्रेज़ी शब्द ढूँढ़ो और उस पर उंगली फेरो",
+  "found": "{of} में से {n} मिले",
+  "hint": "संकेत",
+  "done": "तुमने सारे अंग्रेज़ी शब्द ढूँढ़ लिए",
+  "wordsToFind": "अंग्रेज़ी में ढूँढ़ो"
+ },
+ "hu": {
+  "title": "Fordítós szókereső",
+  "desc": "A lista a te nyelveden van, a rácsban a szavak angolul",
+  "prompt": "Keresd meg az angol szót a rácsban, és húzd végig rajta az ujjad",
+  "found": "Megtalálva: {n} / {of}",
+  "hint": "Tipp",
+  "done": "Minden angol szót megtaláltál",
+  "wordsToFind": "Keresd angolul"
+ },
+ "id": {
+  "title": "Cari Kata Terjemahan",
+  "desc": "Daftarnya dalam bahasamu, kata di kotak dalam bahasa Inggris",
+  "prompt": "Cari kata bahasa Inggrisnya di kotak, lalu geser jarimu di atasnya",
+  "found": "Ketemu {n} dari {of}",
+  "hint": "Bantuan",
+  "done": "Kamu menemukan semua kata bahasa Inggris",
+  "wordsToFind": "Cari dalam bahasa Inggris"
+ },
+ "it": {
+  "title": "Parole nascoste in inglese",
+  "desc": "L'elenco è nella tua lingua, le parole nella griglia sono in inglese",
+  "prompt": "Trova la parola inglese nella griglia e passaci sopra il dito",
+  "found": "Hai trovato {n} di {of}",
+  "hint": "Aiuto",
+  "done": "Hai trovato tutte le parole inglesi",
+  "wordsToFind": "Da trovare in inglese"
+ },
+ "ja": {
+  "title": "えいごでことばさがし",
+  "desc": "リストはにほんご、ますのなかのことばはえいご",
+  "prompt": "ますのなかからえいごのことばをみつけて、ゆびでなぞろう",
+  "found": "{of}このうち{n}こみつけた",
+  "hint": "ヒント",
+  "done": "えいごのことばをぜんぶみつけたね",
+  "wordsToFind": "えいごでさがそう"
+ },
+ "ko": {
+  "title": "영어 낱말 찾기",
+  "desc": "목록은 한국어, 퍼즐판 속 단어는 영어예요",
+  "prompt": "퍼즐판에서 영어 단어를 찾아 손가락으로 쭉 그어 보세요",
+  "found": "{of}개 중 {n}개 찾았어요",
+  "hint": "힌트",
+  "done": "영어 단어를 모두 찾았어요",
+  "wordsToFind": "영어로 찾기"
+ },
+ "nl": {
+  "title": "Woordzoeker in het Engels",
+  "desc": "De lijst staat in jouw taal, de woorden in het raster in het Engels",
+  "prompt": "Zoek het Engelse woord in het raster en sleep er met je vinger overheen",
+  "found": "Gevonden: {n} van {of}",
+  "hint": "Hint",
+  "done": "Je hebt alle Engelse woorden gevonden",
+  "wordsToFind": "Zoek in het Engels"
+ },
+ "nr": {
+  "title": "Amasesho wamagama ngesiNgisi",
+  "desc": "Ufunda amagama ngelimi lakho, uwathola egridini ngesiNgisi",
+  "prompt": "Thola igama lesiNgisi egridini, bese uhudula umunwe wakho phezu kwalo",
+  "found": "Uthole {n} kwezi-{of}",
+  "hint": "Irhelebho",
+  "done": "Uthole woke amagama wesiNgisi",
+  "wordsToFind": "Thola ngesiNgisi"
+ },
+ "nso": {
+  "title": "Dipatlo tša mantšu ka Seisemane",
+  "desc": "Lelokelelo le ngwadilwe ka polelo ya gago, mantšu a ka keriting a ngwadilwe ka Seisemane",
+  "prompt": "Hwetša lentšu la Seisemane ka keriting, ke moka o goge monwana godimo ga lona",
+  "found": "O hweditše {n} go {of}",
+  "hint": "Thušo",
+  "done": "O hweditše mantšu ka moka a Seisemane",
+  "wordsToFind": "Nyaka ka Seisemane"
+ },
+ "pl": {
+  "title": "Wykreślanka z tłumaczeniem",
+  "desc": "Lista jest w twoim języku, a słowa w planszy po angielsku",
+  "prompt": "Znajdź angielskie słowo w planszy i przeciągnij po nim palcem",
+  "found": "Znalezione {n} z {of}",
+  "hint": "Podpowiedź",
+  "done": "Udało się znaleźć wszystkie angielskie słowa",
+  "wordsToFind": "Znajdź po angielsku"
+ },
+ "pt": {
+  "title": "Sopa de letras em inglês",
+  "desc": "A lista está na sua língua, e as palavras da grade estão em inglês",
+  "prompt": "Encontre na grade a palavra em inglês e arraste o dedo por cima dela",
+  "found": "Encontradas: {n} de {of}",
+  "hint": "Pista",
+  "done": "Você encontrou todas as palavras em inglês",
+  "wordsToFind": "Encontre em inglês"
+ },
+ "ru": {
+  "title": "Найди перевод",
+  "desc": "Список на русском, а слова в сетке на английском",
+  "prompt": "Найди в сетке английское слово и проведи по нему пальцем",
+  "found": "Найдено {n} из {of}",
+  "hint": "Подсказка",
+  "done": "Все английские слова найдены",
+  "wordsToFind": "Найди по-английски"
+ },
+ "sk": {
+  "title": "Osemsmerovka s prekladom",
+  "desc": "Zoznam je v tvojom jazyku, slová v mriežke sú po anglicky",
+  "prompt": "Nájdi anglické slovo v mriežke a potiahni po ňom prstom",
+  "found": "Nájdené {n} z {of}",
+  "hint": "Nápoveda",
+  "done": "Máš nájdené všetky anglické slová",
+  "wordsToFind": "Nájdi po anglicky"
+ },
+ "ss": {
+  "title": "Kusesha emagama ngesiNgisi",
+  "desc": "Luhlu lubhalwe ngelulwimi lwakho, emagama lasegridini abhalwe ngesiNgisi",
+  "prompt": "Tfola ligama lesiNgisi egridini, bese uhudvula umunwe wakho etikwalo",
+  "found": "Utfolile {n} ku-{of}",
+  "hint": "Lusito",
+  "done": "Utfolile onkhe emagama esiNgisi",
+  "wordsToFind": "Tfola ngesiNgisi"
+ },
+ "st": {
+  "title": "Dipatlo tsa mantswe ka Senyesemane",
+  "desc": "Lethathamo le ngotswe ka puo ya hao, mantswe a letlapeng a ngotswe ka Senyesemane",
+  "prompt": "Fumana lentswe la Senyesemane letlapeng, ebe o hula monwana wa hao hodima lona",
+  "found": "O fumane {n} ho {of}",
+  "hint": "Thuso",
+  "done": "O fumane mantswe ohle a Senyesemane",
+  "wordsToFind": "Fumana ka Senyesemane"
+ },
+ "sw": {
+  "title": "Tafuta Maneno ya Tafsiri",
+  "desc": "Orodha iko kwa lugha yako, maneno kwenye gridi yako kwa Kiingereza",
+  "prompt": "Tafuta neno la Kiingereza kwenye gridi na uburute kidole juu yake",
+  "found": "Umepata {n} kati ya {of}",
+  "hint": "Kidokezo",
+  "done": "Umepata maneno yote ya Kiingereza",
+  "wordsToFind": "Tafuta kwa Kiingereza"
+ },
+ "th": {
+  "title": "เกมหาคำแปล",
+  "desc": "รายการเป็นภาษาไทย คำในตารางเป็นภาษาอังกฤษ",
+  "prompt": "หาคำภาษาอังกฤษในตาราง แล้วลากนิ้วไปตามคำนั้น",
+  "found": "เจอแล้ว {n} จาก {of}",
+  "hint": "คำใบ้",
+  "done": "หาคำภาษาอังกฤษเจอครบทุกคำแล้ว",
+  "wordsToFind": "หาเป็นภาษาอังกฤษ"
+ },
+ "tn": {
+  "title": "Dipatlo tsa mafoko ka Seesimane",
+  "desc": "Lenaane le kwadilwe ka puo ya gago, mafoko a mo letlapeng a kwadilwe ka Seesimane",
+  "prompt": "Batla lefoko la Seesimane mo letlapeng, o bo o goga monwana mo godimo ga lone",
+  "found": "O bone {n} ya {of}",
+  "hint": "Thuso",
+  "done": "O bone mafoko otlhe a Seesimane",
+  "wordsToFind": "Batla ka Seesimane"
+ },
+ "tr": {
+  "title": "Çeviri kelime avı",
+  "desc": "Liste senin dilinde, ızgaradaki kelimeler İngilizce",
+  "prompt": "İngilizce kelimeyi ızgarada bul ve parmağını üstünde sürükle",
+  "found": "{of} kelimeden {n} buldun",
+  "hint": "İpucu",
+  "done": "Bütün İngilizce kelimeleri buldun",
+  "wordsToFind": "İngilizcesini bul"
+ },
+ "ts": {
+  "title": "Swilavamarito swa Xinghezi",
+  "desc": "Nxaxamelo yi tsariwile hi ririmi ra wena, marito ya le giridini ma tsariwile hi Xinghezi",
+  "prompt": "Kuma rito ra Xinghezi eka giridi, kutani u koka rintiho ra wena ehenhla ka rona",
+  "found": "U kume {n} eka {of}",
+  "hint": "Xitsundzuxo",
+  "done": "U kume marito hinkwawo ya Xinghezi",
+  "wordsToFind": "Kuma hi Xinghezi"
+ },
+ "uk": {
+  "title": "Філворд з перекладом",
+  "desc": "Список українською, а слова в сітці англійською",
+  "prompt": "Знайди в сітці англійське слово й проведи по ньому пальцем",
+  "found": "Знайдено {n} із {of}",
+  "hint": "Підказка",
+  "done": "Усі англійські слова знайдено",
+  "wordsToFind": "Знайди англійською"
+ },
+ "ve": {
+  "title": "U ṱoḓa maipfi nga Luisimane",
+  "desc": "Mutevhe wo ṅwalwa nga luambo lwau, maipfi a re giridini o ṅwalwa nga Luisimane",
+  "prompt": "Wana ipfi ḽa Luisimane giridini, u kokodze munwe wau kha ḽone",
+  "found": "Wo wana {n} kha {of}",
+  "hint": "Hinti",
+  "done": "Wo wana maipfi oṱhe a Luisimane",
+  "wordsToFind": "Wana nga Luisimane"
+ },
+ "vi": {
+  "title": "Tìm từ tiếng Anh",
+  "desc": "Danh sách bằng tiếng của em, các từ trong bảng bằng tiếng Anh",
+  "prompt": "Tìm từ tiếng Anh trong bảng và kéo ngón tay theo từ đó",
+  "found": "Đã tìm {n} / {of}",
+  "hint": "Gợi ý",
+  "done": "Em đã tìm hết các từ tiếng Anh",
+  "wordsToFind": "Tìm bằng tiếng Anh"
+ },
+ "xh": {
+  "title": "Izikhangelo zamagama ngesiNgesi",
+  "desc": "Uluhlu lubhalwe ngolwimi lwakho, amagama akwigridi abhalwe ngesiNgesi",
+  "prompt": "Fumana igama lesiNgesi kwigridi, uze utsale umnwe wakho phezu kwalo",
+  "found": "Ufumene {n} ku-{of}",
+  "hint": "Icebiso",
+  "done": "Ufumene onke amagama esiNgesi",
+  "wordsToFind": "Fumana ngesiNgesi"
+ },
+ "zh-CN": {
+  "title": "英语找单词",
+  "desc": "列表是中文，格子里的单词是英语",
+  "prompt": "在格子里找到这个英语单词，用手指沿着它划过去",
+  "found": "找到 {n} 个，共 {of} 个",
+  "hint": "提示",
+  "done": "所有英语单词都找到了",
+  "wordsToFind": "用英语找"
+ },
+ "zh-TW": {
+  "title": "英文找單字",
+  "desc": "清單是中文，格子裡的單字是英文",
+  "prompt": "在格子裡找到這個英文單字，用手指沿著它劃過去",
+  "found": "找到 {n} 個，共 {of} 個",
+  "hint": "提示",
+  "done": "所有英文單字都找到了",
+  "wordsToFind": "用英文找"
+ },
+ "zu": {
+  "title": "Izimfuno zamagama ngesiNgisi",
+  "desc": "Uhlu lubhalwe ngolimi lwakho, amagama akugridi abhalwe ngesiNgisi",
+  "prompt": "Thola igama lesiNgisi kugridi, bese uhudula umunwe phezu kwalo",
+  "found": "Uthole {n} ku-{of}",
+  "hint": "Usizo",
+  "done": "Uwatholile wonke amagama esiNgisi",
+  "wordsToFind": "Thola ngesiNgisi"
+ }
+}

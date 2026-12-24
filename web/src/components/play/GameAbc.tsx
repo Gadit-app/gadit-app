@@ -13,13 +13,23 @@
  * glows). The hint shows the whole alphabet with the asked letters lit; a
  * round scores only when solved at once and without the hint. The rounds
  * come from lib/play-content/abc.ts.
+ *
+ * Every other interface language with an alphabet (2026-12-25): its own
+ * letters in its own order (lib/play-content/alphabets.ts; Japanese plays the
+ * あいうえお order, Chinese has no game), its copy in abc-langs.json, and its
+ * own voice. A lone Latin, Cyrillic or Greek letter is not said on a tap
+ * there (the voice would read it as an English letter); the question and the
+ * line after the answer, which hold the letters, are.
  */
 import { useEffect, useMemo, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
+import { dirForLang } from "@/lib/play-engine";
 import { ABC, abcRounds, isPick, letterName, type AbcRound } from "@/lib/play-content/abc";
+import { LETTER_TILES_SPEAK, alphabetFor, spokenLetter } from "@/lib/play-content/alphabets";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
+import ABC_LANGS from "./abc-langs.json";
 
 type Copy = {
   title: string; desc: string; dir: "rtl" | "ltr";
@@ -72,7 +82,26 @@ const COPY: Record<string, Copy> = {
     orderDown: (list) => `From the end: ${list}`,
   },
 };
-export const abcCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+type Row = Record<"title" | "desc" | "after" | "before" | "between" | "sortUp" | "sortDown" | "hint" | "hear" | "alphabet" | "saidAfter" | "saidBefore" | "saidBetween" | "orderUp" | "orderDown", string>;
+const ROWS = ABC_LANGS as Record<string, Row>;
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{([a-z]+)\}/g, (m, k: string) => v[k] ?? m);
+const built: Record<string, Copy> = {};
+export const abcCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= {
+    title: r.title, desc: r.desc, dir: dirForLang(lang),
+    after: (x) => fill(r.after, { x }), before: (x) => fill(r.before, { x }), between: (x, y) => fill(r.between, { x, y }),
+    sortUp: r.sortUp, sortDown: r.sortDown, hint: r.hint, hear: r.hear, alphabet: r.alphabet,
+    saidAfter: (x, a) => fill(r.saidAfter, { x, a }), saidBefore: (x, a) => fill(r.saidBefore, { x, a }), saidBetween: (x, y, a) => fill(r.saidBetween, { x, y, a }),
+    orderUp: (list) => fill(r.orderUp, { list }), orderDown: (list) => fill(r.orderDown, { list }),
+  });
+};
+/** Alphabet order plays in `lang`: Hebrew, and every language with an alphabet and its own copy (not Chinese). */
+export const abcOpen = (lang: string): boolean => lang === "he" || (!!alphabetFor(lang) && (lang === "en" || !!ROWS[lang]));
+/** Two or three letters that are one letter (CH, DZS, NG): a smaller size on a tile. */
+const isLong = (l: string) => (l.match(/\p{Lu}/gu) ?? []).length >= 2;
 
 /** The question, with the letters as `name` gives them (the glyph on screen, the name aloud). */
 function askLine(c: Copy, r: AbcRound, name: (l: string) => string): string {
@@ -99,11 +128,17 @@ const roundLetters = (r: AbcRound): string[] => (isPick(r) ? [...r.asked, ...r.o
 
 export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = abcCopy(lang);
-  const speech = useSpeech();
+  // Hebrew exactly as before; another language: its alphabet, its voice, its letter names where it has them.
+  const he = lang === "he";
+  const abc = useMemo(() => (he ? ABC : alphabetFor(lang) ?? ABC), [he, lang]);
+  const name = useMemo(() => (he ? letterName : (l: string) => spokenLetter(lang, l)), [he, lang]);
+  const tilesSpeak = he || LETTER_TILES_SPEAK.has(lang);
+  const tx: { dir: "rtl" | "ltr"; lang: string } = he ? { dir: "rtl", lang: "he" } : { dir: c.dir, lang };
+  const speech = useSpeech(he ? "he" : lang, { inLang: !he });
   const say = speech.speak;
   const warm = speech.warm;
   const [seed, setSeed] = useState(0);
-  const rounds = useMemo(() => abcRounds(), [seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rounds = useMemo(() => (he ? abcRounds() : abcRounds(Math.random, abc)), [seed, he, abc]); // eslint-disable-line react-hooks/exhaustive-deps
   const [idx, setIdx] = useState(0);
   const [tries, setTries] = useState<string[]>([]); // a question: the wrong letters tapped
   const [placed, setPlaced] = useState<string[]>([]); // a sort: the letters in the row so far
@@ -114,16 +149,16 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
   const [score, setScore] = useState(0);
 
   const r: AbcRound | undefined = rounds[idx];
-  useEffect(() => { if (r) void say(askLine(c, r, letterName)); }, [r, say, c]);
+  useEffect(() => { if (r) void say(askLine(c, r, name)); }, [r, say, c, name]);
   // The round's letter names and its closing line, and the next question, are fetched ahead.
   useEffect(() => {
     const cur = rounds[idx];
     const nxt = rounds[idx + 1];
     const texts: string[] = [];
-    if (cur) texts.push(...roundLetters(cur).map(letterName), explainLine(c, cur, letterName));
-    if (nxt) texts.push(askLine(c, nxt, letterName));
+    if (cur) texts.push(...(tilesSpeak ? roundLetters(cur).map(name) : []), explainLine(c, cur, name));
+    if (nxt) texts.push(askLine(c, nxt, name));
     warm(texts);
-  }, [idx, rounds, warm, c]);
+  }, [idx, rounds, warm, c, name, tilesSpeak]);
 
   const reset = () => { setTries([]); setPlaced([]); setMisses(0); setShake(null); setHint(false); setSolved(false); };
   if (!r) {
@@ -138,10 +173,12 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
     );
   }
 
-  const sayName = (l: string) => void say(letterName(l));
+  const sayName = (l: string) => { if (tilesSpeak) void say(name(l)); };
   /** Says `a`, then `b` when `a` was heard to the end. */
   const sayThen = (a: string, b: string) => { void (async () => { if (await say(a)) await say(b); })(); };
-  const spokenExplain = explainLine(c, r, letterName);
+  /** The letter's name and then `b`; where a lone letter is not said, `b` alone. */
+  const sayLetterThen = (l: string, b: string) => { if (tilesSpeak) sayThen(name(l), b); else void say(b); };
+  const spokenExplain = explainLine(c, r, name);
 
   const choose = (l: string) => {
     if (!isPick(r)) return;
@@ -157,7 +194,7 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
     const next = [...tries, l];
     setTries(next);
     // After a second miss the answer glows and is said.
-    if (next.length >= 2) { setSolved(true); sayThen(letterName(l), spokenExplain); }
+    if (next.length >= 2) { setSolved(true); sayLetterThen(l, spokenExplain); }
     else sayName(l);
   };
 
@@ -171,7 +208,7 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
         sfx.correct();
         if (misses === 0 && !hint) setScore((s) => s + 1);
         setSolved(true);
-        sayThen(letterName(l), spokenExplain);
+        sayLetterThen(l, spokenExplain);
       } else {
         sfx.letter(row.length - 1);
         sayName(l);
@@ -196,26 +233,26 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
       <style>{AB_CSS}</style>
       <PlayHeader title={c.title} progress={`${idx + 1}/${rounds.length}`} score={score} onExit={() => { speech.stop(); onExit(); }} t={t} />
       <div className="wb-play-question">
-        <button type="button" className="ab-ask" dir={c.dir} onClick={() => void say(askLine(c, r, letterName))} title={c.hear}>
+        <button type="button" className="ab-ask" dir={c.dir} onClick={() => void say(askLine(c, r, name))} title={c.hear}>
           <span aria-hidden="true">🔊</span> <span>{askText}</span>
         </button>
         {isPick(r) ? (
           // The question as a picture: the asked letters with an empty place for the answer.
-          <div className="ab-row" dir="rtl" lang="he">
+          <div className="ab-row" {...tx}>
             {(r.kind === "after" ? [r.asked[0], "?"] : r.kind === "before" ? ["?", r.asked[0]] : [r.asked[0], "?", r.asked[1]]).map((l, i) =>
               l === "?" ? (
-                <span key={`gap${i}`} className={`ab-cell is-gap${solved ? " is-right" : ""}`}>{solved ? r.answer : "?"}</span>
+                <span key={`gap${i}`} className={`ab-cell is-gap${solved ? " is-right" : ""}${solved && !he && isLong(r.answer) ? " is-long" : ""}`}>{solved ? r.answer : "?"}</span>
               ) : (
-                <button key={l} type="button" className="ab-cell" onClick={() => sayName(l)}>{l}</button>
+                <button key={l} type="button" className={`ab-cell${!he && isLong(l) ? " is-long" : ""}`} onClick={() => sayName(l)}>{l}</button>
               ),
             )}
           </div>
         ) : (
-          <div className={`ab-slots${solved ? " is-done" : ""}`} dir="rtl" lang="he">
+          <div className={`ab-slots${solved ? " is-done" : ""}`} {...tx}>
             {r.answer.map((_, i) => {
               const l = placed[i];
               return l
-                ? <button key={i} type="button" className="ab-slot is-full" onClick={() => sayName(l)}>{l}</button>
+                ? <button key={i} type="button" className={`ab-slot is-full${!he && isLong(l) ? " is-long" : ""}`} onClick={() => sayName(l)}>{l}</button>
                 : <span key={i} className="ab-slot" aria-hidden="true" />;
             })}
           </div>
@@ -228,23 +265,30 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
         </div>
       )}
       {hint && (
-        <div className="ab-strip" dir="rtl" lang="he" role="group" aria-label={c.alphabet}>
-          {ABC.map((l) => (
-            <button key={l} type="button" className={lit.has(l) ? "is-on" : undefined} onClick={() => sayName(l)}>{l}</button>
+        <div
+          className={he ? "ab-strip" : "ab-strip is-wide"}
+          {...tx}
+          role="group"
+          aria-label={c.alphabet}
+          // Another alphabet: as many columns as make even rows of at most 12.
+          style={he ? undefined : { gridTemplateColumns: `repeat(${Math.ceil(abc.length / Math.ceil(abc.length / 12))}, minmax(0, 1fr))` }}
+        >
+          {abc.map((l) => (
+            <button key={l} type="button" className={[lit.has(l) ? "is-on" : "", !he && isLong(l) ? "is-long" : ""].filter(Boolean).join(" ") || undefined} onClick={() => sayName(l)}>{l}</button>
           ))}
         </div>
       )}
 
-      <div className="ab-tiles" dir="rtl" lang="he">
+      <div className="ab-tiles" {...tx}>
         {isPick(r)
           ? r.options.map((l) => {
-              const cls = `ab-tile${solved && l === r.answer ? " is-right" : ""}${tries.includes(l) ? " is-tried" : ""}${solved && l !== r.answer ? " is-dim" : ""}`;
+              const cls = `ab-tile${solved && l === r.answer ? " is-right" : ""}${tries.includes(l) ? " is-tried" : ""}${solved && l !== r.answer ? " is-dim" : ""}${!he && isLong(l) ? " is-long" : ""}`;
               return <button key={l} type="button" className={cls} onClick={() => choose(l)}>{l}</button>;
             })
           : r.letters.map((l) => {
               const shaking = shake?.l === l;
               const glow = !solved && misses >= 2 && l === r.answer[placed.length];
-              const cls = `ab-tile${placed.includes(l) ? " is-placed" : ""}${glow ? " is-glow" : ""}${shaking ? " is-shake" : ""}`;
+              const cls = `ab-tile${placed.includes(l) ? " is-placed" : ""}${glow ? " is-glow" : ""}${shaking ? " is-shake" : ""}${!he && isLong(l) ? " is-long" : ""}`;
               // A new key on each miss starts the wobble again.
               return <button key={shaking ? `${l}:${shake.n}` : l} type="button" className={cls} onClick={() => place(l)} tabIndex={placed.includes(l) ? -1 : undefined}>{l}</button>;
             })}
@@ -252,7 +296,7 @@ export function GameAbc({ onExit, lang, t }: { onExit: () => void; lang: string;
 
       {solved && (
         <>
-          <div className="wb-play-explain" dir="rtl" lang="he">{explainLine(c, r, glyph)}</div>
+          <div className="wb-play-explain" {...tx}>{explainLine(c, r, glyph)}</div>
           <button type="button" className="wb-play-next" onClick={next}>{idx + 1 >= rounds.length ? t.playFinish : t.playNext}</button>
         </>
       )}
@@ -285,5 +329,9 @@ const AB_CSS = `
 .ab-slots.is-done .ab-slot { border-color: #10B981; box-shadow: 0 0 0 4px #10B98133; }
 @keyframes ab-wobble { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @keyframes ab-pop { from { transform: scale(0.85); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
+/* Another alphabet (2026-12-25): up to 12 letters a row, and a letter of two or three (CH, DZS) a size smaller. */
+.ab-strip.is-wide button { font-size: 17px; }
+.ab-strip.is-wide button.is-long { font-size: 12px; }
+.ab-tile.is-long, .ab-slot.is-long, .ab-cell.is-long { font-size: 28px; }
 @media (prefers-reduced-motion: reduce) { .ab-tile, .ab-slot, .ab-cell { transition: none; animation: none !important; } }
 `;

@@ -19,18 +19,29 @@
  * that climbs one step each finished session. Audio is the app's Hebrew
  * voice (/api/tts, Gemini Aoede, cached per string) with Web Speech as the
  * free fallback.
+ *
+ * Every other interface language with a syllable split (2026-12-25): the
+ * picture words of its sound-games bank (public/play-content/<lang>/sounds.json,
+ * whose `sy` holds the syllables as said: kana in Japanese, blocks in Korean,
+ * characters in Chinese, written syllables in Vietnamese), the level by the
+ * number of syllables, the voice of that language (/api/tts told the
+ * language, so a lone syllable is not read as English), and its copy in
+ * syllables-langs.json. Persian has no split (short vowels are not written).
  */
 
 import { forDeviceVoice } from "@/lib/hebrew-speech";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { sfx } from "@/lib/game-sfx";
-import { shuffle } from "@/lib/play-engine";
+import { dirForLang, shuffle } from "@/lib/play-engine";
 import { HEBREW_BANK } from "@/lib/learn/hebrew-bank";
 import { readingLevel, syllabify } from "@/lib/hebrew-syllables";
 import lessonsHe from "@/lib/learn/lessons-he.json";
+import { hasSyllableBank, syllableItemsOf, type SyllableItem } from "@/lib/play-content/syllables";
+import { ensureSounds, hasSounds } from "@/lib/play-content/sounds-remote";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
+import SYL_LANGS from "./syllables-langs.json";
 
 const WORDS_PER_SESSION = 6;
 const LEVEL_KEY = "gadit-syllables-level";
@@ -79,9 +90,30 @@ const COPY: Record<string, Copy> = {
     step: (n, of) => `Слово ${n} из ${of}`, level: (n) => `Уровень ${n}`,
   },
 };
-export const syllablesCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+type Row = Record<"title" | "desc" | "listen" | "listenHint" | "build" | "buildHint" | "read" | "readHint" | "hear" | "heardMe" | "yesRead" | "again" | "next" | "finish" | "done" | "step" | "level", string>;
+const ROWS = SYL_LANGS as Record<string, Row>;
+const built: Record<string, Copy> = {};
+export const syllablesCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  return (built[lang] ??= {
+    title: r.title, desc: r.desc, listen: r.listen, listenHint: r.listenHint, build: r.build, buildHint: r.buildHint, read: r.read, readHint: r.readHint,
+    hear: r.hear, heardMe: r.heardMe, yesRead: r.yesRead, again: r.again, next: r.next, finish: r.finish, inSentence: "", done: r.done,
+    step: (n, of) => r.step.replace("{n}", String(n)).replace("{of}", String(of)), level: (n) => r.level.replace("{n}", String(n)),
+  });
+};
 
-type Item = { w: string; nq: string; en: string; syl: string[]; level: number; sentence?: string };
+type Item = SyllableItem;
+
+/** "Reading in syllables" plays in `lang`: Hebrew, and a language with its copy and enough split words (after ensureSounds). */
+export function hasSyllables(lang: string): boolean {
+  if (lang === "he") return true;
+  return !!(COPY[lang] || ROWS[lang]) && hasSounds(lang) && hasSyllableBank(lang);
+}
+/** How a syllable stone is written: the language and its direction. */
+type TextLang = { lang: string; dir: "rtl" | "ltr" };
+const HE_TEXT: TextLang = { lang: "he", dir: "rtl" };
 
 /**
  * A sentence for each word (Shirli 2026-11-12: a word said on its own is not
@@ -182,8 +214,11 @@ export const deviceHasVoice = (lang: string): boolean => {
  * the device's. Each string is fetched once per visit. Hebrew by default;
  * `lang` (2026-12-24, the sound games in every interface language) speaks
  * another language through the same /api/tts voice, with no Hebrew fixes.
+ * `inLang` (2026-12-25, lone syllables and letters beyond Hebrew) tells the
+ * voice the language, so "ma" or "kvě" is read in it and not as English.
  */
-export function useSpeech(lang: string = "he") {
+export function useSpeech(lang: string = "he", opts?: { inLang?: boolean }) {
+  const inLang = !!opts?.inLang && lang !== "he";
   const he = lang === "he";
   const { user } = useAuth();
   const cache = useRef(new Map<string, Promise<string | null>>());
@@ -199,7 +234,7 @@ export function useSpeech(lang: string = "he") {
         const res = await fetch("/api/tts", {
           method: "POST",
           headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
-          body: JSON.stringify({ text: he ? sayAs(text) : text, lang }),
+          body: JSON.stringify(inLang ? { text, lang, inLang: true } : { text: he ? sayAs(text) : text, lang }),
         });
         if (!res.ok) return null;
         return URL.createObjectURL(await res.blob());
@@ -210,7 +245,7 @@ export function useSpeech(lang: string = "he") {
     // visit: the next tap asks again.
     void p.then((u) => { if (!u && cache.current.get(text) === p) cache.current.delete(text); });
     return p;
-  }, [user, he, lang]);
+  }, [user, he, lang, inLang]);
 
   // The sound playing now: `cut` ends its wait at once (pause() never fires "ended",
   // so a cut sound used to hold the stones for the full 6 seconds).
@@ -273,9 +308,25 @@ export function useSpeech(lang: string = "he") {
 }
 
 export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
+  const he = lang === "he";
+  // Another language's bank loads as a file (the card waits for it; this covers a direct link).
+  const [ready, setReady] = useState(() => he || hasSyllables(lang));
+  useEffect(() => {
+    if (ready) return;
+    let alive = true;
+    void ensureSounds(lang).then((ok) => { if (!alive) return; if (ok && hasSyllables(lang)) setReady(true); else onExit(); });
+    return () => { alive = false; };
+  }, [lang, ready, onExit]);
+  if (!ready) return <div className="wb-play-stage"><PlayHeader title={syllablesCopy(lang).title} progress="" onExit={onExit} t={t} /></div>;
+  return <SyllablesGame onExit={onExit} lang={lang} t={t} />;
+}
+
+function SyllablesGame({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = syllablesCopy(lang);
   const { user } = useAuth();
-  const items = useMemo(() => bankItems(), []);
+  const he = lang === "he";
+  const tl: TextLang = he ? HE_TEXT : { lang, dir: dirForLang(lang) };
+  const items = useMemo(() => (he ? bankItems() : syllableItemsOf(lang)), [he, lang]);
   const [level, setLevel] = useState(() => readLevel(user?.uid));
   const [seed, setSeed] = useState(0);
   const session = useMemo(() => pickSession(items, level), [items, level, seed]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -283,7 +334,7 @@ export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: s
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [pics, setPics] = useState<Record<string, string>>({});
   const [done, setDone] = useState(false);
-  const speech = useSpeech();
+  const speech = useSpeech(he ? "he" : lang, { inLang: !he });
   const word = session[idx];
 
   // The pictures of the session's words (house style, already drawn).
@@ -351,9 +402,9 @@ export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: s
           {[1, 2, 3].map((n) => <span key={n} className={n < step ? "is-done" : n === step ? "is-on" : ""} />)}
         </div>
         <div className="wb-play-question-eyebrow">{step === 1 ? c.listenHint : step === 2 ? c.buildHint : c.readHint}</div>
-        {step === 1 && <StepListen key={`l${idx}`} word={word} pic={pic} c={c} fwd={fwd} speech={speech} onDone={() => setStep(2)} />}
-        {step === 2 && <StepBuild key={`b${idx}`} word={word} others={session} pic={pic} c={c} fwd={fwd} speech={speech} onDone={() => setStep(3)} />}
-        {step === 3 && <StepRead key={`r${idx}`} word={word} pic={pic} c={c} speech={speech} last={idx + 1 >= session.length} onAgain={() => { retries.current += 1; setStep(1); }} onDone={finishWord} />}
+        {step === 1 && <StepListen key={`l${idx}`} word={word} pic={pic} c={c} fwd={fwd} speech={speech} tl={tl} onDone={() => setStep(2)} />}
+        {step === 2 && <StepBuild key={`b${idx}`} word={word} others={session} pic={pic} c={c} fwd={fwd} speech={speech} tl={tl} onDone={() => setStep(3)} />}
+        {step === 3 && <StepRead key={`r${idx}`} word={word} pic={pic} c={c} speech={speech} tl={tl} last={idx + 1 >= session.length} onAgain={() => { retries.current += 1; setStep(1); }} onDone={finishWord} />}
       </div>
     </div>
   );
@@ -361,9 +412,9 @@ export function GameSyllables({ onExit, lang, t }: { onExit: () => void; lang: s
 
 type Speech = ReturnType<typeof useSpeech>;
 
-function Stone({ text, state, onTap, speaking }: { text: string; state: "idle" | "next" | "lit" | "dim"; onTap?: () => void; speaking: boolean }) {
+function Stone({ text, state, onTap, speaking, tl = HE_TEXT }: { text: string; state: "idle" | "next" | "lit" | "dim"; onTap?: () => void; speaking: boolean; tl?: TextLang }) {
   return (
-    <button type="button" className={`syl-stone is-${state}${speaking ? " is-speaking" : ""}`} onClick={onTap} disabled={!onTap} lang="he" dir="rtl">
+    <button type="button" className={`syl-stone is-${state}${speaking ? " is-speaking" : ""}`} onClick={onTap} disabled={!onTap} lang={tl.lang} dir={tl.dir}>
       {text}
     </button>
   );
@@ -387,7 +438,7 @@ function InSentence({ word, c, speech }: { word: Item; c: Copy; speech: Speech }
 }
 
 /** Step 1: tap the stones in order; each sounds; then the whole word and its picture. */
-function StepListen({ word, pic, c, fwd, speech, onDone }: { word: Item; pic?: string; c: Copy; fwd: string; speech: Speech; onDone: () => void }) {
+function StepListen({ word, pic, c, fwd, speech, tl, onDone }: { word: Item; pic?: string; c: Copy; fwd: string; speech: Speech; tl: TextLang; onDone: () => void }) {
   const [lit, setLit] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const busy = useRef(false);
@@ -413,16 +464,16 @@ function StepListen({ word, pic, c, fwd, speech, onDone }: { word: Item; pic?: s
   };
   return (
     <>
-      <div className="syl-stones" dir="rtl">
+      <div className="syl-stones" dir={tl.dir}>
         {word.syl.map((s, k) => (
-          <Stone key={k} text={s} speaking={speech.speaking === s} state={k < lit ? "lit" : k === lit ? "next" : "idle"} onTap={() => void tap(s, k)} />
+          <Stone key={k} text={s} tl={tl} speaking={speech.speaking === s} state={k < lit ? "lit" : k === lit ? "next" : "idle"} onTap={() => void tap(s, k)} />
         ))}
       </div>
       <div className="syl-reveal">
         <Picture pic={pic} nq={word.nq} shown={revealed} />
         {revealed && (
           <>
-            <div className="syl-word" lang="he" dir="rtl">{word.nq}</div>
+            <div className="syl-word" lang={tl.lang} dir={tl.dir}>{word.nq}</div>
             <InSentence word={word} c={c} speech={speech} />
             <div className="syl-row">
               <button type="button" className="syl-btn is-ghost" onClick={() => void speech.speak(word.nq)}>{c.hear}</button>
@@ -436,7 +487,7 @@ function StepListen({ word, pic, c, fwd, speech, onDone }: { word: Item; pic?: s
 }
 
 /** Step 2: hear the word, then pick each next syllable out of two. */
-function StepBuild({ word, others, pic, c, fwd, speech, onDone }: { word: Item; others: Item[]; pic?: string; c: Copy; fwd: string; speech: Speech; onDone: () => void }) {
+function StepBuild({ word, others, pic, c, fwd, speech, tl, onDone }: { word: Item; others: Item[]; pic?: string; c: Copy; fwd: string; speech: Speech; tl: TextLang; onDone: () => void }) {
   const [placed, setPlaced] = useState(0);
   const [complete, setComplete] = useState(false);
   const busy = useRef(false);
@@ -483,14 +534,14 @@ function StepBuild({ word, others, pic, c, fwd, speech, onDone }: { word: Item; 
       <div className="syl-row syl-row-top">
         <button type="button" className="syl-btn is-ghost" onClick={() => void speech.speak(word.nq)}>🔊 {c.hear}</button>
       </div>
-      <div className="syl-stones syl-built" dir="rtl">
+      <div className="syl-stones syl-built" dir={tl.dir}>
         {word.syl.map((s, k) => (
-          <Stone key={k} text={k < placed ? s : "…"} speaking={speech.speaking === s && k < placed} state={k < placed ? "lit" : k === placed ? "next" : "idle"} />
+          <Stone key={k} text={k < placed ? s : "…"} tl={tl} speaking={speech.speaking === s && k < placed} state={k < placed ? "lit" : k === placed ? "next" : "idle"} />
         ))}
       </div>
       {!complete && placed < word.syl.length && (
-        <div className="syl-stones syl-choices" dir="rtl">
-          {choices[placed].map((s) => <Stone key={s} text={s} speaking={speech.speaking === s} state="idle" onTap={() => void pick(s)} />)}
+        <div className="syl-stones syl-choices" dir={tl.dir}>
+          {choices[placed].map((s) => <Stone key={s} text={s} tl={tl} speaking={speech.speaking === s} state="idle" onTap={() => void pick(s)} />)}
         </div>
       )}
     </>
@@ -498,11 +549,11 @@ function StepBuild({ word, others, pic, c, fwd, speech, onDone }: { word: Item; 
 }
 
 /** Step 3: read it out loud, then hear it and decide. */
-function StepRead({ word, pic, c, speech, last, onAgain, onDone }: { word: Item; pic?: string; c: Copy; speech: Speech; last: boolean; onAgain: () => void; onDone: () => void }) {
+function StepRead({ word, pic, c, speech, tl, last, onAgain, onDone }: { word: Item; pic?: string; c: Copy; speech: Speech; tl: TextLang; last: boolean; onAgain: () => void; onDone: () => void }) {
   const [heard, setHeard] = useState(false);
   return (
     <>
-      <div className="syl-word syl-word-big" lang="he" dir="rtl">
+      <div className="syl-word syl-word-big" lang={tl.lang} dir={tl.dir}>
         {word.syl.map((s, k) => <span key={k} className="syl-part">{s}</span>)}
       </div>
       {!heard ? (

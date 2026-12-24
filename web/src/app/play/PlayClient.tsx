@@ -76,7 +76,7 @@ import { GameMeaningLens } from "@/components/play/GameMeaningLens";
 import { GameEtymologyArtist } from "@/components/play/GameEtymologyArtist";
 import { DuelHub } from "@/components/play/duel/DuelHub";
 import { GameJump, jumpCopy } from "@/components/play/GameJump";
-import { GameSyllables, syllablesCopy } from "@/components/play/GameSyllables";
+import { GameSyllables, hasSyllables, syllablesCopy } from "@/components/play/GameSyllables";
 import { GameScramble, GameHearBuild, HEARBUILD_DESC, HEARBUILD_TITLE, hearSentences, scrambleSentences } from "@/components/play/GameScramble";
 import { GameConnectives, connectivesCopy } from "@/components/play/GameConnectives";
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
@@ -85,17 +85,17 @@ import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/Gam
 import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, WAVE7_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN } from "@/lib/preview-games";
 import { NEWS_OPEN, isNewGame } from "@/lib/whats-new";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
-import { GameAbc, abcCopy } from "@/components/play/GameAbc";
+import { GameAbc, abcCopy, abcOpen } from "@/components/play/GameAbc";
 import { GameGuideWords, guideCopy } from "@/components/play/GameGuideWords";
 import { GameDagesh, dageshCopy } from "@/components/play/GameDagesh";
-import { GameEcho, echoCopy } from "@/components/play/GameEcho";
+import { GameEcho, echoCopy, echoOpen } from "@/components/play/GameEcho";
 import { GameNumSpan, numSpanCopy } from "@/components/play/GameNumSpan";
 import { GameNonsense, nonsenseCopy } from "@/components/play/GameNonsense";
 import { GameSnatch, snatchCopy } from "@/components/play/GameSnatch";
 import { GameFullSpell, fullSpellCopy } from "@/components/play/GameFullSpell";
 import { GameStoryOrder, storyOrderCopy } from "@/components/play/GameStoryOrder";
 import { GameGroups, groupsCopy } from "@/components/play/GameGroups";
-import { GameChain, chainCopy } from "@/components/play/GameChain";
+import { GameChain, chainCopy, chainOpen } from "@/components/play/GameChain";
 import { GameOddOne, oddOneCopy } from "@/components/play/GameOddOne";
 import { GameLadder, ladderCopy } from "@/components/play/GameLadder";
 import { ladderStages } from "@/lib/play-content/ladder";
@@ -108,7 +108,7 @@ import { GameLetterSounds, letterSoundsCopy } from "@/components/play/GameLetter
 import { GameLetterPairs, letterPairsCopy } from "@/components/play/GameLetterPairs";
 import { GameIdea } from "@/components/play/GameIdea";
 import { inventedBy, inventorName } from "@/lib/game-inventors";
-import { GameWordSearch, transSearchCopy, wordSearchCopy } from "@/components/play/GameWordSearch";
+import { GameWordSearch, transSearchCopy, transSearchOpen, wordSearchCopy } from "@/components/play/GameWordSearch";
 import { GameCrossword, crosswordCopy } from "@/components/play/GameCrossword";
 import { GameArrowword, arrowwordCopy } from "@/components/play/GameArrowword";
 import { worldCardCopy } from "@/lib/world/world-card-i18n";
@@ -122,6 +122,7 @@ import type { DuelQuestion } from "@/lib/duel";
 import { TF_COPY } from "@/components/play/GameTrueFalse";
 import { ensurePlayContent, ensurePlayWords } from "@/lib/play-content/remote";
 import { ensureSounds, hasSounds, hasOddOne, hasGuide } from "@/lib/play-content/sounds-remote";
+import { englishTLang, englishTopicSets, ensureEnglishT } from "@/lib/play-content/english-bank-remote";
 import { ensureGroups, hasGroups } from "@/lib/play-content/groups-remote";
 import { ensureStoryOrder, hasStoryOrder } from "@/lib/play-content/story-order-remote";
 import { hasRelations, hasConnectives, ensureRelations, ensureConnectives } from "@/lib/play-content/relations-remote";
@@ -3679,6 +3680,8 @@ const SCRAMBLE_DESC: Record<string, string> = {
 };
 
 /** Games with words of their own, which a picked topic cannot change: they wait until the player is back on "my words". */
+/** The games of the "letters" topic that are offered beyond Hebrew (sounds 2026-12-24; alphabet order, syllables and the sequence 2026-12-25). */
+const LETTER_GAMES_EVERYWHERE = new Set(["sounds", "abc", "syllables", "echo"]);
 const OFF_TOPIC = new Set(["scramble", "connect", "opposites", "antonyms", "synonyms", "forms", "riddles", "sounds", "oddone", "ladder", "mysentence", "abc", "guide", "dagesh", "echo", "numspan", "nonsense", "snatch", "hearbuild", "fullspell", "storyorder", "groups", "chain", "transsearch", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "syllables", "wheel", "vowels", "letters", "letterpairs", "fillblank", "world", "catch", "catch-fair"]);
 
 /** The everyday English topics among the subjects (Hebrew interface): the group's name and the one entry in it. */
@@ -3998,11 +4001,24 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   // English for a Hebrew-speaking child (Gadi 2026-11-15): the Ministry of
   // Education Band I words, in topic sets, each with one checked Hebrew
   // translation (scripts/play-en-he-build.cjs). Four sets a day, in order.
+  // Every other interface language but English (2026-12-25): the English bank's first words in
+  // topic sets, each with its translation in the screen language (english-bank-remote.ts), loaded
+  // for that language only. The same state also opens the translation word search.
   const [enSets, setEnSets] = useState<Array<{ topic: string; words: string[][] }>>([]);
+  const [enTReady, setEnTReady] = useState<boolean | null>(lang === "he" ? true : null);
   useEffect(() => {
     if (lang !== "he") return;
     let alive = true;
     void import("@/lib/play-content/en-he-band1.json").then((m) => { if (alive) setEnSets((m.default ?? m) as Array<{ topic: string; words: string[][] }>); }).catch(() => undefined);
+    return () => { alive = false; };
+  }, [lang]);
+  useEffect(() => {
+    // Hebrew has its translations built in (a switch back to Hebrew never waits on another language's file).
+    if (lang === "he") { setEnTReady(true); return; }
+    let alive = true;
+    setEnTReady(englishTLang(lang) ? null : false);
+    setEnSets([]);
+    void ensureEnglishT(lang).then((ok) => { if (!alive) return; setEnTReady(ok); setEnSets(ok ? englishTopicSets(lang) : []); });
     return () => { alive = false; };
   }, [lang]);
   const [dayIndex] = useState(() => Math.floor(Date.now() / 86400000));
@@ -4016,10 +4032,10 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     for (let i = 0; i < 4; i++) for (const [en, he] of enSets[(start + i) % enSets.length].words) {
       if (used.has(he)) continue;
       used.add(he);
-      out.push({ word: en, language: "en", meaning: he, examples: [], uiLang: "he" });
+      out.push({ word: en, language: "en", meaning: he, examples: [], uiLang: lang });
     }
     return out;
-  }, [enSets, dayIndex]);
+  }, [enSets, dayIndex, lang]);
   const [lists, setLists] = useState<Array<{ setId: string; title: string; words: Array<{ en: string; he: string }> }>>([]);
   useEffect(() => {
     if (loading || !user || !isPaid) return;
@@ -4158,7 +4174,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     // Only languages with enough words for a game get a chip; the rest
     // stay under "all languages".
     const out = [...m.entries()].filter(([, n]) => n >= MIN_WORDS_FOR_GAME.quiz).sort((a, b) => b[1] - a[1]);
-    if (lang === "he" && builtinEn.length >= MIN_WORDS_FOR_GAME.quiz && !out.some(([c]) => c === "en")) out.push(["en", builtinEn.length]);
+    if (lang !== "en" && builtinEn.length >= MIN_WORDS_FOR_GAME.quiz && !out.some(([c]) => c === "en")) out.push(["en", builtinEn.length]);
     return out;
   }, [effectivePool, lang, builtinEn]);
   const [wordLang, setWordLang] = useState<string | null>(null);
@@ -4191,7 +4207,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   // English with no English words of the child's own (or on the words of the
   // grade): the built-in topic sets, each word with its Hebrew translation.
   const ownEnglish = useMemo(() => effectivePool.filter((p) => wordLangOf(p) === "en").length, [effectivePool]);
-  const useBuiltinEn = lang === "he" && !listMode && activeWordLang === "en" && builtinEn.length >= MIN_WORDS_FOR_GAME.quiz && (src === "level" || ownEnglish < MIN_WORDS_FOR_GAME.quiz);
+  const useBuiltinEn = lang !== "en" && !listMode && activeWordLang === "en" && builtinEn.length >= MIN_WORDS_FOR_GAME.quiz && (src === "level" || ownEnglish < MIN_WORDS_FOR_GAME.quiz);
   const gamePool = useMemo(
     () => (useBuiltinEn ? builtinEn : listMode || activeWordLang === "all" ? effectivePool : effectivePool.filter((p) => wordLangOf(p) === activeWordLang)),
     [effectivePool, activeWordLang, listMode, useBuiltinEn, builtinEn],
@@ -4420,7 +4436,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE4_OPEN,
-      heOnly: true,
+      // Every language with an alphabet (2026-12-25); not Chinese.
+      heOnly: !abcOpen(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="5" width="7" height="7" rx="2" /><rect x="14" y="12" width="7" height="7" rx="2" /><path d="M10 9h3a2 2 0 0 1 2 2v1" />
@@ -4455,7 +4472,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE5_OPEN,
-      heOnly: true,
+      // Every language (2026-12-25): the sounds need no words, the syllables come from its sound bank.
+      heOnly: !echoOpen(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="3" width="8" height="8" rx="3" /><rect x="13" y="3" width="8" height="8" rx="3" /><rect x="3" y="13" width="8" height="8" rx="3" /><rect x="13" y="13" width="8" height="8" rx="3" fill="currentColor" />
@@ -4575,7 +4593,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       id: "syllables",
       title: syllablesCopy(lang).title,
       desc: syllablesCopy(lang).desc,
-      enabled: lang === "he",
+      // Every language whose sound bank splits its words into syllables (2026-12-25); not Persian.
+      enabled: true,
+      heOnly: !(soundsReady && hasSyllables(lang)),
       accent: "amber",
       category: "notebook",
       kidsFriendly: true,
@@ -4672,7 +4692,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE6_OPEN,
-      heOnly: true,
+      // Every language whose sound bank chains (2026-12-25); not Chinese, Thai, the Indic scripts or Amharic.
+      heOnly: !(soundsReady && chainOpen(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="2.5" y="8.5" width="9" height="7" rx="3.5" /><rect x="12.5" y="8.5" width="9" height="7" rx="3.5" />
@@ -4690,7 +4711,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE6_OPEN,
-      heOnly: true,
+      // Every interface language but English (2026-12-25), the list from its translations of the English bank.
+      heOnly: !(enTReady && transSearchOpen(lang)),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="3" width="18" height="18" rx="3" /><path d="M9 3v18M15 3v18M3 9h18M3 15h18" />
@@ -5208,9 +5230,9 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     },
   ];
   // A game whose bank of this language is still loading waits for it.
-  const SOUND_BANK_GAMES = new Set<string>(["sounds", "oddone", "guide"]);
+  const SOUND_BANK_GAMES = new Set<string>(["sounds", "oddone", "guide", "syllables", "chain"]);
   const BANK_LOADING = (id: string) =>
-    (SOUND_BANK_GAMES.has(id) && soundsReady === null) || ((id === "groups" || id === "storyorder") && !sortStoryReady);
+    (SOUND_BANK_GAMES.has(id) && soundsReady === null) || ((id === "groups" || id === "storyorder") && !sortStoryReady) || (id === "transsearch" && enTReady === null);
   // A game hidden from this player (waiting for approval, or Hebrew only) never opens,
   // whatever link or path asked for it (2026-12-13 night review).
   useEffect(() => {
@@ -5218,7 +5240,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     const g = games.find((x) => x.id === stage.game);
     if (g && BANK_LOADING(g.id)) return;
     if (g && ((g.preview && !(tester || PREVIEW_LOCAL)) || (g.heOnly && lang !== "he") || gridGameHidden(g.id, lang))) setStage({ kind: "menu" });
-  }, [stage, tester, lang, soundsReady, sortStoryReady]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [stage, tester, lang, soundsReady, sortStoryReady, enTReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
 
   // Word Duel questions for one game, and "play this against someone" on
@@ -5500,7 +5522,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
             // Kids Mode shows the games curated for younger players; testers
             // see every game there too (Gadi 2026-11-02). The Hebrew reading
             // games are not offered in another language at all.
-            (g) => (!g.heOnly || lang === "he") && !gridGameHidden(g.id, lang) && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he" && g.id !== "sounds") && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
+            // The letter games that play in every language (2026-12-25) stay; their own gates (heOnly) decide.
+            (g) => (!g.heOnly || lang === "he") && !gridGameHidden(g.id, lang) && (!g.preview || tester || PREVIEW_LOCAL) && (!kidsMode || g.kidsFriendly || tester) && !(topicOf(g.id) === "letters" && lang !== "he" && !LETTER_GAMES_EVERYWHERE.has(g.id)) && !(onTopic && OFF_TOPIC.has(g.id)) && g.id !== "speed",
           );
           // On the class screen there is no "play with someone" (Gadi 2026-12-15): it is a parent
           // against a child at home, and it can match players online; the class plays together

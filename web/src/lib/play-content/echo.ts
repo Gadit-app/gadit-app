@@ -17,7 +17,14 @@
  * list of letters that are easy to hear. ד and ג carry the dagesh a word
  * opens with (as in דָּג, גַּג), and בּ is the strong one. The marks are put in
  * the bank's order (NFC: the vowel, then the dagesh or the shin dot).
+ *
+ * Every other interface language (2026-12-25): "tones" as it is (pictures
+ * and notes need no language), and "syllables" from the syllables of that
+ * language's sound-games bank (`sy` in public/play-content/<lang>/sounds.json,
+ * registered by sounds-remote.ts): four short, common syllables that each
+ * start with another letter, so no two sound alike. Persian has no split.
  */
+import { soundBankWords } from "./sounds";
 
 export type EchoMode = "tones" | "syllables";
 export const ECHO_MODES: EchoMode[] = ["tones", "syllables"];
@@ -68,6 +75,65 @@ export function syllableSet(letter: string): SyllableTile[] {
     { vowel: "o", shown: o, spoken: o },
     { vowel: "u", shown: u, spoken: u },
   ];
+}
+
+const seg = typeof Intl !== "undefined" && "Segmenter" in Intl ? new Intl.Segmenter(undefined, { granularity: "grapheme" }) : null;
+const graphemesOf = (s: string): string[] => (seg ? Array.from(seg.segment(s), (x) => x.segment) : [...s]);
+const POOLS = new Map<string, string[]>();
+/**
+ * The short syllables of `lang`'s sound bank, the most common first: one to
+ * three letters as the eye sees them (a kana, a Hangul block, a Chinese
+ * character, "ma", "kvě"), letters and their marks only. Empty before the
+ * bank is registered, and for a bank with no syllables.
+ */
+export function syllablePool(lang: string): string[] {
+  const hit = POOLS.get(lang);
+  if (hit) return hit;
+  const n = new Map<string, number>();
+  for (const w of soundBankWords(lang)) {
+    for (const raw of w.sy ?? []) {
+      // In lower case: a German noun's "Ge" is the syllable "ge".
+      let sy = raw.normalize("NFC").trim();
+      try { sy = sy.toLocaleLowerCase(lang); } catch { sy = sy.toLowerCase(); }
+      const g = graphemesOf(sy);
+      if (!sy || g.length > 3 || !/^[\p{L}\p{M}]+$/u.test(sy)) continue;
+      n.set(sy, (n.get(sy) ?? 0) + 1);
+    }
+  }
+  const out = [...n.entries()].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length).map(([sy]) => sy);
+  if (out.length) POOLS.set(lang, out);
+  return out;
+}
+/** The 24 most common syllables a game draws from, four that start with four different letters. */
+const TOP = 24;
+const firstOf = (sy: string) => graphemesOf(sy.toLowerCase())[0] ?? sy;
+/** Whether `lang` (not Hebrew) has four syllables for the "syllables" mode (after its bank is registered). */
+export const hasOtherSyllables = (lang: string): boolean => new Set(syllablePool(lang).slice(0, TOP).map(firstOf)).size >= TILES;
+/**
+ * Four tiles for a game beyond Hebrew: common syllables of the language, each
+ * starting with another letter, and not the same four as the game before when
+ * there is a choice. `vowel` is only the tile's position here (a React key).
+ * Null when the language has too few.
+ */
+export function otherSyllableSet(lang: string, prev?: string | null, rand: () => number = Math.random): SyllableTile[] | null {
+  const pool = syllablePool(lang).slice(0, TOP);
+  const keys: Vowel[] = ["a", "i", "o", "u"];
+  for (let attempt = 0; attempt < 12; attempt++) {
+    const picked: string[] = [];
+    const firsts = new Set<string>();
+    const order = [...pool];
+    for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+    for (const sy of order) {
+      if (picked.length >= TILES) break;
+      const f = firstOf(sy);
+      if (firsts.has(f)) continue;
+      firsts.add(f); picked.push(sy);
+    }
+    if (picked.length < TILES) return null;
+    if (picked.join("|") === prev && attempt < 11) continue;
+    return picked.map((sy, k) => ({ vowel: keys[k], shown: sy, spoken: sy }));
+  }
+  return null;
 }
 
 /** A letter for a new game, never the one just played when there is a choice. */

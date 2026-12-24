@@ -3,6 +3,7 @@ import crypto from "node:crypto";
 import { verifyUserAndGetPlan, getDefaultBucket } from "@/lib/firebase-admin";
 import { logAiUsage, ttsCostUsd } from "@/lib/ai-cost";
 import { cleanWav, geminiSpeech, GEMINI_TTS_MODEL, GEMINI_VOICE, HEBREW_RE, readsExactly, realtimeSpeech, RT_MODEL, RT_VOICE } from "@/lib/speech";
+import { LANG_NAME } from "@/lib/reading-check-prompt";
 
 /**
  * Text-to-speech for paid tiers (Clear/Deep).
@@ -105,7 +106,7 @@ export async function POST(req: NextRequest) {
   }
 
   // Validate input
-  let body: { text?: unknown; lang?: unknown; voice?: unknown };
+  let body: { text?: unknown; lang?: unknown; voice?: unknown; inLang?: unknown };
   try {
     body = await req.json();
   } catch {
@@ -172,7 +173,16 @@ export async function POST(req: NextRequest) {
   // swallow: "boat" came out like "bow" (Gadi 2026-10-22). Single words get
   // their own instructions and their own cache key ("|word1").
   const singleWord = !/\s/.test(text.trim()) && text.trim().length <= 24;
-  const ttsInstructions = singleWord
+  // A lone syllable or letter of a reading game beyond Hebrew and English (2026-12-25): "ma" or
+  // "kvě" alone is read as English unless the voice is told the language. Asked for by the game
+  // (inLang), with its own cache key, so every other single word keeps its sound.
+  const inLangName = body.inLang === true && singleWord && lang && lang !== "he" && lang !== "en" ? LANG_NAME[lang] : undefined;
+  const wordKey = singleWord ? (inLangName ? `${text}|word1|${lang}` : `${text}|word1`) : text;
+  const ttsInstructions = inLangName
+    ? `This is ${inLangName}. Say this ${inLangName} syllable or word on its own, the way a ${inLangName} teacher says it to a child ` +
+      `who is learning to read ${inLangName}. Pronounce it in ${inLangName}, never as English. Speak slowly and very clearly, ` +
+      "and pronounce every sound fully. Say only it, once, with no other words."
+    : singleWord
     ? "Say this one word on its own for a child who is learning it. Speak slowly and very clearly, " +
       "with a standard neutral accent, and pronounce every sound fully, including the full vowel and the last consonant " +
       "(for example boat ends in a clear t, and is never said like bow). Say only the word, once, with no other words."
@@ -182,7 +192,7 @@ export async function POST(req: NextRequest) {
 
   // The new voice, marin, for every language (Gadi 2026-11-02).
   if (process.env.OPENAI_API_KEY) {
-    const rHash = contentHash(singleWord ? `${text}|word1` : text, RT_VOICE, RT_MODEL, "wav");
+    const rHash = contentHash(wordKey, RT_VOICE, RT_MODEL, "wav");
     const rPath = `tts-cache/${rHash}.wav`;
     const rHeaders = (cache: string) => ({
       "Content-Type": "audio/wav",
@@ -245,7 +255,7 @@ export async function POST(req: NextRequest) {
   // cache-key change, so every prior cached MP3 effectively becomes
   // stale; common words re-cache within hours of normal traffic.
   const model = "gpt-4o-mini-tts";
-  const hash = contentHash(singleWord ? `${text}|word1` : text, voice, model, AUDIO_FORMAT);
+  const hash = contentHash(wordKey, voice, model, AUDIO_FORMAT);
   const cachePath = `tts-cache/${hash}.${AUDIO_EXT}`;
 
   // Check Firebase Storage cache

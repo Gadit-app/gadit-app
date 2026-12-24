@@ -23,19 +23,27 @@
  * the game, after the tile that was next glows. The score is the longest
  * sequence repeated; the best of each mode is kept on this device.
  * The logic is lib/play-content/echo.ts.
+ *
+ * Every other interface language (2026-12-25): the sounds as they are, and
+ * the syllables from that language's sound-games bank, said by its own voice
+ * (told the language, so a lone syllable is not read as English); the copy
+ * is echo-langs.json. A language with no syllables (Persian) has the sounds.
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { User } from "firebase/auth";
 import { useAuth } from "@/lib/auth-context";
 import { sfx, sfxOn } from "@/lib/game-sfx";
 import {
   ECHO_CAP, ECHO_MODES, ECHO_WAIT, PICTURE_TILES, TONE_HZ,
-  firstSequence, growSequence, judgeTap, pickLetter, stepTiming, syllableSet,
+  firstSequence, growSequence, hasOtherSyllables, judgeTap, otherSyllableSet, pickLetter, stepTiming, syllableSet,
   type EchoMode, type SyllableTile,
 } from "@/lib/play-content/echo";
+import { dirForLang } from "@/lib/play-engine";
+import { ensureSounds } from "@/lib/play-content/sounds-remote";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
+import ECHO_LANGS from "./echo-langs.json";
 
 type Copy = {
   title: string; desc: string; how: string; dir: "rtl" | "ltr";
@@ -85,7 +93,23 @@ const COPY: Record<string, Copy> = {
     wasNext: "This one was next",
   },
 };
-export const echoCopy = (lang: string): Copy => COPY[lang] ?? COPY.en;
+type Row = Record<"title" | "desc" | "how" | "modeTones" | "modeSyllables" | "best" | "reached" | "newBestIs" | "prep" | "watch" | "turn" | "again" | "good" | "newBest" | "wasNext", string> & { names: string[] };
+const ROWS = ECHO_LANGS as Record<string, Row>;
+const built: Record<string, Copy> = {};
+export const echoCopy = (lang: string): Copy => {
+  if (COPY[lang]) return COPY[lang];
+  const r = ROWS[lang];
+  if (!r) return COPY.en;
+  const n = (s: string) => (x: number) => s.replace("{n}", String(x));
+  return (built[lang] ??= {
+    title: r.title, desc: r.desc, how: r.how, dir: dirForLang(lang),
+    modes: { tones: r.modeTones, syllables: r.modeSyllables }, names: r.names,
+    best: n(r.best), reached: n(r.reached), newBestIs: n(r.newBestIs),
+    prep: r.prep, watch: r.watch, turn: r.turn, again: r.again, good: r.good, newBest: r.newBest, wasNext: r.wasNext,
+  });
+};
+/** "Remember the sequence" plays in `lang`: Hebrew, and every language with its copy (the sounds need no words). */
+export const echoOpen = (lang: string): boolean => lang === "he" || lang === "en" || !!ROWS[lang];
 
 type Phase = "start" | "prep" | "watch" | "repeat" | "pause" | "again" | "over" | "end";
 
@@ -109,7 +133,7 @@ const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve,
  * list), so the first call also stores the sound on the server and the warm
  * call after it is a cache hit.
  */
-async function voiceReady(user: User | null, texts: string[]): Promise<boolean> {
+async function voiceReady(user: User | null, texts: string[], lang: string = "he"): Promise<boolean> {
   if (!user) return false;
   const ctl = new AbortController();
   const tm = setTimeout(() => ctl.abort(), ECHO_WAIT.probe);
@@ -120,7 +144,8 @@ async function voiceReady(user: User | null, texts: string[]): Promise<boolean> 
         const res = await fetch("/api/tts", {
           method: "POST",
           headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-          body: JSON.stringify({ text, lang: "he" }),
+          // Beyond Hebrew, the body useSpeech sends (the language told), so the warm call after it is a cache hit.
+          body: JSON.stringify(lang === "he" ? { text, lang: "he" } : { text, lang, inLang: true }),
           signal: ctl.signal,
         });
         void res.body?.cancel().catch(() => {});
@@ -138,7 +163,20 @@ async function voiceReady(user: User | null, texts: string[]): Promise<boolean> 
 export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string; t: PlayT }) {
   const c = echoCopy(lang);
   const { user } = useAuth();
-  const { speak, stop: stopSpeech, warm } = useSpeech();
+  const he = lang === "he";
+  const { speak, stop: stopSpeech, warm } = useSpeech(he ? "he" : lang, { inLang: !he });
+  // Beyond Hebrew the syllables come from the language's sound-games bank, loaded as a file.
+  const [bankReady, setBankReady] = useState(he);
+  useEffect(() => {
+    if (he) return;
+    let alive = true;
+    void ensureSounds(lang).then((ok) => { if (alive && ok) setBankReady(true); });
+    return () => { alive = false; };
+  }, [he, lang]);
+  const modes: EchoMode[] = he ? ECHO_MODES : bankReady && hasOtherSyllables(lang) ? ECHO_MODES : ["tones"];
+  // The four syllables on the start screen's small picture of the mode.
+  const sample = useMemo(() => (he ? syllableSet("מ") : bankReady ? otherSyllableSet(lang, null, () => 0.5) ?? [] : []), [he, lang, bankReady]);
+  const tl: { lang: string; dir: "rtl" | "ltr" } = he ? { lang: "he", dir: "rtl" } : { lang, dir: dirForLang(lang) };
   const [mode, setMode] = useState<EchoMode | null>(null);
   const [phase, setPhase] = useState<Phase>("start");
   const [seq, setSeq] = useState<number[]>([]);
@@ -284,14 +322,20 @@ export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string
       void showSequence(first);
       return;
     }
-    const letter = pickLetter(lastLetter.current);
-    lastLetter.current = letter;
-    const set = syllableSet(letter);
+    let set: SyllableTile[];
+    if (he) {
+      const letter = pickLetter(lastLetter.current);
+      lastLetter.current = letter;
+      set = syllableSet(letter);
+    } else {
+      set = otherSyllableSet(lang, lastLetter.current) ?? [];
+      lastLetter.current = set.map((x) => x.shown).join("|");
+    }
     play.current = { mode: m, voice: false, syl: set };
     setSyl(set); setPhase("prep");
     void (async () => {
       const texts = set.map((x) => x.spoken);
-      const ok = await voiceReady(user, texts);
+      const ok = await voiceReady(user, texts, lang);
       if (gen.current !== my) return;
       if (ok) {
         play.current.voice = true;
@@ -375,12 +419,12 @@ export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string
         <div className="wb-play-question" dir={c.dir}>
           <p className="ec-how">{c.how}</p>
           <div className="ec-modes">
-            {ECHO_MODES.map((m) => (
+            {modes.map((m) => (
               <button key={m} type="button" className="ec-mode" onClick={() => start(m)}>
-                <span className="ec-mini" aria-hidden="true" dir="rtl">
+                <span className="ec-mini" aria-hidden="true" dir={tl.dir}>
                   {m === "tones"
                     ? PICTURE_TILES.map((p, i) => <span key={p.en} className={`ec-c${i}`}>{p.emoji}</span>)
-                    : syllableSet("מ").map((s, i) => <span key={s.vowel} className={`ec-c${i}`} lang="he">{s.shown}</span>)}
+                    : sample.map((s, i) => <span key={s.vowel} className={`ec-c${i}`} lang={tl.lang}>{s.shown}</span>)}
                 </span>
                 <b>{c.modes[m]}</b>
                 {bests[m] > 0 && <small>{c.best(bests[m])}</small>}
@@ -431,7 +475,7 @@ export function GameEcho({ onExit, lang, t }: { onExit: () => void; lang: string
               aria-disabled={phase !== "repeat"}
             >
               {mode === "syllables" ? (
-                <span className="ec-syl" lang="he" dir="rtl">{s?.shown}</span>
+                <span className="ec-syl" lang={tl.lang} dir={tl.dir}>{s?.shown}</span>
               ) : src ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={src} alt="" width={150} height={150} draggable={false} />

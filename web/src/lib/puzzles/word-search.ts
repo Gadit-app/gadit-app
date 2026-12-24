@@ -31,8 +31,10 @@ const JOINERS = /[\u200B-\u200D\u2060\uFEFF]/g;
 export const NO_GRID_LANGS = new Set(["ja", "zh-CN", "zh-TW", "zh"]);
 /** Can the puzzles be played in this language? */
 export const gridLangOk = (lang: string) => !NO_GRID_LANGS.has(lang);
-/** The /play games built on a letter grid; their cards are not offered where there is none. */
-const GRID_GAMES = new Set(["wordsearch", "crossword", "arrowword", "transsearch"]);
+/** The /play games built on a letter grid; their cards are not offered where there is none.
+ *  The translation word search is not one of them (2026-12-25): its grid is English in every
+ *  interface language, so Japanese and Chinese play it too. */
+const GRID_GAMES = new Set(["wordsearch", "crossword", "arrowword"]);
 export const gridGameHidden = (game: string, lang: string) => GRID_GAMES.has(game) && !gridLangOk(lang);
 /** Grids that read right to left. */
 export const RTL_GRID = new Set(["he", "ar", "fa", "yi"]);

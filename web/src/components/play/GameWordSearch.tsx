@@ -16,8 +16,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
 import type { PlayWord } from "@/lib/play-engine";
 import { dirForLang, shuffle } from "@/lib/play-engine";
-import { ENGLISH_BANK } from "@/lib/learn/english-bank";
-import { RTL_GRID, gridLetters, lineBetween, makeWordSearch, matchLine, type Cell } from "@/lib/puzzles/word-search";
+import { ensureEnglishT, hasEnglishT, translationCandidates } from "@/lib/play-content/english-bank-remote";
+import TRANS_LANGS from "./transsearch-langs.json";
+import { RTL_GRID, lineBetween, makeWordSearch, matchLine, type Cell } from "@/lib/puzzles/word-search";
 import { useNiqqud } from "@/lib/niqqud-display";
 import { GameResult } from "./GameResult";
 import { PlayHeader, type PlayT } from "./GameQuiz";
@@ -58,15 +59,33 @@ const TRANS_COPY: Record<string, Copy> = {
   he: { title: "תפזורת תרגום", desc: "הרשימה בעברית, והמילים בלוח באנגלית", prompt: "מוצאים בלוח את המילה באנגלית וגוררים עליה אצבע", found: (n, of) => `נמצאו ${n} מתוך ${of}`, hint: "רמז", done: "מצאתם את כל המילים באנגלית", wordsToFind: "מה מחפשים באנגלית" },
   en: { title: "Translation word search", desc: "The list in your language, the words in the grid in English", prompt: "Find the English word in the grid and drag your finger along it", found: (n, of) => `Found ${n} of ${of}`, hint: "Hint", done: "You found every English word", wordsToFind: "Find in English" },
 };
-export const transSearchCopy = (lang: string): Copy => TRANS_COPY[lang] ?? TRANS_COPY.en;
+/**
+ * Every other interface language but English (2026-12-25): the list in the
+ * screen language, from the English bank's translations of that language
+ * (lib/play-content/english-bank-remote.ts); the copy is transsearch-langs.json.
+ */
+type TransRow = Record<"title" | "desc" | "prompt" | "found" | "hint" | "done" | "wordsToFind", string>;
+const TRANS_ROWS = TRANS_LANGS as Record<string, TransRow>;
+const TRANS_MORE = new Map<string, Copy>();
+export const transSearchCopy = (lang: string): Copy => {
+  if (TRANS_COPY[lang]) return TRANS_COPY[lang];
+  const r = TRANS_ROWS[lang];
+  if (!r) return TRANS_COPY.en;
+  let c = TRANS_MORE.get(lang);
+  if (!c) {
+    c = { title: r.title, desc: r.desc, prompt: r.prompt, found: (n, of) => pzFill(r.found, n, of), hint: r.hint, done: r.done, wordsToFind: r.wordsToFind };
+    TRANS_MORE.set(lang, c);
+  }
+  return c;
+};
+/** The translation word search plays in `lang` (never English: it would be English to English). */
+export const transSearchOpen = (lang: string): boolean => lang === "he" || (lang !== "en" && !!TRANS_ROWS[lang] && hasEnglishT(lang));
 
 /** English words of the bank with a one-word translation in the UI language, by level. */
 function translationItems(ui: string, level: PuzzleLevel, maxLen: number, n: number): Item[] {
   const maxD = level === "easy" ? 1 : level === "medium" ? 2 : 3;
-  const tr = (x: (typeof ENGLISH_BANK)[number]) => (ui === "ar" ? x.ar : ui === "ru" ? x.ru : x.he);
-  const fits = ENGLISH_BANK.filter((x) => x.d <= maxD && /^[a-z]+$/i.test(x.w) && tr(x) && !/[,/(]/.test(tr(x)))
-    .map((x) => ({ word: x.w, meaning: tr(x), lang: "en" }))
-    .filter((x) => { const k = gridLetters(x.word, false).length; return k >= 3 && k <= maxLen; });
+  // Hebrew as it always was; another language: its translation, shown only when it is in that language's script and not the English word.
+  const fits = translationCandidates(ui, maxD, maxLen);
   // One translation shows once (two English words with the same Hebrew would be a riddle with two answers).
   const seen = new Set<string>();
   return shuffle(fits).filter((x) => !seen.has(x.meaning) && seen.add(x.meaning)).slice(0, n);
@@ -106,8 +125,17 @@ export function GameWordSearch(props: { pool: PlayWord[]; onExit: () => void; la
 function WordSearchBoard({ pool, onExit, lang, t, level, kids, onLevel, translate = false }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; kids: boolean; onLevel: () => void; translate?: boolean }) {
   const c = translate ? transSearchCopy(lang) : wordSearchCopy(lang);
   const { nq } = useNiqqud();
-  // The starter words of the UI language (its bank) load first.
-  const ready = useStarterBank(lang);
+  // The starter words of the UI language (its bank) load first; the translation search, the
+  // translations of the screen language too (Hebrew has them built in).
+  const starterReady = useStarterBank(lang);
+  const [trReady, setTrReady] = useState(() => !translate || hasEnglishT(lang));
+  useEffect(() => {
+    if (trReady) return;
+    let alive = true;
+    void ensureEnglishT(lang).then((ok) => { if (!alive) return; if (ok) setTrReady(true); else onExit(); });
+    return () => { alive = false; };
+  }, [lang, trReady, onExit]);
+  const ready = starterReady && trReady;
   // easy: a small grid of short first words; medium: the kids grid; hard: the big grid, words backwards too
   const size = level === "easy" ? 6 : level === "medium" ? 8 : 10;
   const count = level === "easy" ? 4 : level === "medium" ? 6 : 8;
