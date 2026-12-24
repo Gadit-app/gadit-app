@@ -6,6 +6,7 @@ import { senseQuestions } from "@/lib/journey/sense";
 import { buildable } from "@/lib/journey/build";
 import { nextListWords } from "@/lib/journey/list-words";
 import { hasStarterWords, nextStarterWords } from "@/lib/journey/starter-words";
+import { gradeWords } from "@/lib/journey/grade-words";
 import { afterFirstAnswer, cleanLevel, currentLevel } from "@/lib/journey/ladder";
 import { readableIn } from "@/lib/journey/readable";
 import { cleanLook, cleanOwned, owns, shopItem } from "@/lib/journey/shop";
@@ -240,6 +241,15 @@ export async function GET(req: NextRequest) {
   // games (lib/journey/starter-words.ts), with the same rules; they never move a
   // ladder (no lvlGrade).
   const starter = !lv && uiOk && hasStarterWords(ui);
+  // The grade words came after the starter words (both 2026-12-24): a starter card
+  // that was never opened gives way to them, for a child whose grade has its words.
+  // It stays stored (its id is in `have`), so it is never asked again.
+  if (starter && grade !== null && grade >= 1 && gradeWords(ui, grade).length) {
+    for (let i = cards.length - 1; i >= 0; i--) {
+      const c = cards[i];
+      if (c.id.startsWith("lvl-start-") && c.stars === 0 && c.right + c.wrong === 0) cards.splice(i, 1);
+    }
+  }
   if (starter) {
     const need = Math.min(Math.max(DAILY_MAX - unopened(() => true), LEVEL_POOL - unopened(isLevel)), MAX_CARDS - cards.length);
     if (need > 0) {
