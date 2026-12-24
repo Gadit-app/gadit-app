@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "lavice",
+   "meaning": "Dlouhý školní stůl se sedátkem pro děti.",
+   "examples": [
+    "Naše lavice je u okna.",
+    "První lavice je prázdná.",
+    "Lavice je ze dřeva."
+   ]
+  },
+  {
+   "word": "tabule",
+   "meaning": "Velká plocha ve třídě, na kterou se píše křídou.",
+   "examples": [
+    "Tabule je čistá.",
+    "Ve třídě je tabule.",
+    "Na stěně je tabule."
+   ]
+  },
+  {
+   "word": "úkol",
+   "meaning": "Práce, kterou má dítě udělat.",
+   "examples": [
+    "Můj úkol je hotový.",
+    "Úkol je na zítra.",
+    "Dnešní úkol je krátký."
+   ]
+  },
+  {
+   "word": "přestávka",
+   "meaning": "Krátký čas mezi dvěma hodinami.",
+   "examples": [
+    "Teď je přestávka.",
+    "Přestávka byla krátká.",
+    "Každá přestávka je veselá."
+   ]
+  },
+  {
+   "word": "třída",
+   "meaning": "Místnost, kde se děti učí.",
+   "examples": [
+    "Naše třída je velká.",
+    "Třída je v prvním patře.",
+    "Třída má nové okno."
+   ]
+  },
+  {
+   "word": "číslo",
+   "meaning": "Znak, který ukazuje, kolik čeho je.",
+   "examples": [
+    "To číslo je sedm.",
+    "Číslo je napsané na kartě.",
+    "Každé číslo má své místo."
+   ]
+  },
+  {
+   "word": "pravítko",
+   "meaning": "Pomůcka na měření a rovné čáry.",
+   "examples": [
+    "Pravítko leží v penálu.",
+    "Moje pravítko je dlouhé.",
+    "Pravítko pomůže s čárou."
+   ]
+  },
+  {
+   "word": "kruh",
+   "meaning": "Kulatý tvar bez rohů.",
+   "examples": [
+    "Kruh je pěkně kulatý.",
+    "Na papíru je kruh.",
+    "Kruh nemá rohy."
+   ]
+  },
+  {
+   "word": "louže",
+   "meaning": "Voda na zemi po dešti.",
+   "examples": [
+    "Před školou je louže.",
+    "Louže se leskne.",
+    "Velká louže je u cesty."
+   ]
+  },
+  {
+   "word": "podzim",
+   "meaning": "Část roku, kdy padá listí a bývá chladněji.",
+   "examples": [
+    "Teď je podzim.",
+    "Podzim má barevné listí.",
+    "Podzim bývá větrný."
+   ]
+  },
+  {
+   "word": "jaro",
+   "meaning": "Část roku, kdy se otepluje a všechno roste.",
+   "examples": [
+    "Jaro už začíná.",
+    "Jaro je zelené.",
+    "Jaro přináší teplo."
+   ]
+  },
+  {
+   "word": "listí",
+   "meaning": "Mnoho malých zelených částí na větvích.",
+   "examples": [
+    "Pod stromem je listí.",
+    "Listí šustí ve větru.",
+    "Žluté listí padá dolů."
+   ]
+  },
+  {
+   "word": "duha",
+   "meaning": "Barevný oblouk na nebi po dešti.",
+   "examples": [
+    "Na nebi je duha.",
+    "Duha má mnoho barev.",
+    "Po dešti se ukázala duha."
+   ]
+  },
+  {
+   "word": "zub",
+   "meaning": "Tvrdá bílá část v puse na kousání.",
+   "examples": [
+    "Můj zub se kýve.",
+    "Zub si čistím ráno.",
+    "V puse je zub."
+   ]
+  },
+  {
+   "word": "ručník",
+   "meaning": "Kus látky na osušení rukou a těla.",
+   "examples": [
+    "Ručník visí v koupelně.",
+    "Modrý ručník je suchý.",
+    "Po mytí vezmu ručník."
+   ]
+  },
+  {
+   "word": "mýdlo",
+   "meaning": "Věc na mytí rukou.",
+   "examples": [
+    "Mýdlo voní hezky.",
+    "Na umyvadle leží mýdlo.",
+    "Mýdlo patří k vodě."
+   ]
+  },
+  {
+   "word": "zdravý",
+   "meaning": "Takový, komu je dobře a má sílu.",
+   "examples": [
+    "Jogurt je zdravý.",
+    "Petr je zdravý a silný.",
+    "Oběd může být zdravý."
+   ]
+  },
+  {
+   "word": "pokoj",
+   "meaning": "Místo doma, kde spíme nebo si hrajeme.",
+   "examples": [
+    "Můj pokoj je uklizený.",
+    "Pokoj má žlutou stěnu.",
+    "Pokoj je nahoře."
+   ]
+  },
+  {
+   "word": "skříň",
+   "meaning": "Velký kus nábytku na oblečení a věci.",
+   "examples": [
+    "Skříň stojí u stěny.",
+    "Bílá skříň je vysoká.",
+    "Ve pokoji je skříň."
+   ]
+  },
+  {
+   "word": "sklep",
+   "meaning": "Místnost dole pod domem.",
+   "examples": [
+    "Sklep je pod domem.",
+    "Náš sklep je chladný.",
+    "Sklep má těžké dveře."
+   ]
+  },
+  {
+   "word": "chodník",
+   "meaning": "Pruh u silnice pro chůzi.",
+   "examples": [
+    "Chodník vede kolem školy.",
+    "Na rohu končí chodník.",
+    "Chodník je po dešti mokrý."
+   ]
+  },
+  {
+   "word": "semafor",
+   "meaning": "Zařízení se světly pro auta a lidi na ulici.",
+   "examples": [
+    "Semafor svítí zeleně.",
+    "U přechodu stojí semafor.",
+    "Semafor je na rohu."
+   ]
+  },
+  {
+   "word": "náměstí",
+   "meaning": "Velký otevřený prostor ve městě.",
+   "examples": [
+    "Náměstí je plné lidí.",
+    "Uprostřed města je náměstí.",
+    "Náměstí má kašnu."
+   ]
+  },
+  {
+   "word": "obchod",
+   "meaning": "Místo, kde se prodávají věci.",
+   "examples": [
+    "Obchod je otevřený.",
+    "Ulice má malý obchod.",
+    "Vedle parku stojí obchod."
+   ]
+  },
+  {
+   "word": "smutný",
+   "meaning": "Takový, komu chybí radost.",
+   "examples": [
+    "Honza je smutný.",
+    "Příběh je smutný.",
+    "Když prší, bývá den smutný."
+   ]
+  },
+  {
+   "word": "statečný",
+   "meaning": "Takový, kdo se nebojí a jedná klidně.",
+   "examples": [
+    "Lev je statečný.",
+    "Statečný kamarád pomůže.",
+    "Hasič je statečný."
+   ]
+  },
+  {
+   "word": "počítat",
+   "meaning": "Zjišťovat, kolik čeho je.",
+   "examples": [
+    "Umím počítat do deseti.",
+    "Budeme počítat kostky.",
+    "Chci počítat příklady."
+   ]
+  },
+  {
+   "word": "měřit",
+   "meaning": "Zjišťovat délku nebo velikost.",
+   "examples": [
+    "Umím měřit pravítkem.",
+    "Budeme měřit stůl.",
+    "Chci měřit délku provázku."
+   ]
+  },
+  {
+   "word": "šeptat",
+   "meaning": "Mluvit velmi tiše.",
+   "examples": [
+    "V knihovně je dobré šeptat.",
+    "Děti mají šeptat.",
+    "Umím šeptat kamarádovi."
+   ]
+  },
+  {
+   "word": "pomáhat",
+   "meaning": "Dělat něco pro druhého, aby to měl snazší.",
+   "examples": [
+    "Chci pomáhat doma.",
+    "Je hezké pomáhat druhým.",
+    "Umíme pomáhat ve třídě."
+   ]
+  },
+  {
+   "word": "těžký",
+   "meaning": "Takový, který nejde snadno zvednout.",
+   "examples": [
+    "Batoh je těžký.",
+    "Kámen je těžký.",
+    "Tento úkol není těžký."
+   ]
+  },
+  {
+   "word": "rychlý",
+   "meaning": "Takový, který se pohybuje nebo děje za krátkou chvíli.",
+   "examples": [
+    "Zajíc je rychlý.",
+    "Vlak je rychlý.",
+    "Tomáš je rychlý běžec."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "věta",
+   "meaning": "Je to několik slov, která dohromady něco sdělují.",
+   "examples": [
+    "Tato věta je krátká.",
+    "V sešitě je věta.",
+    "Na řádku stojí věta."
+   ]
+  },
+  {
+   "word": "příběh",
+   "meaning": "Je to vyprávění o tom, co se stalo.",
+   "examples": [
+    "Dnešní příběh je veselý.",
+    "Ve čtenance je příběh o létě.",
+    "Každý příběh má začátek i konec."
+   ]
+  },
+  {
+   "word": "rým",
+   "meaning": "Je to podobný zvuk na konci dvou slov.",
+   "examples": [
+    "Na konci verše je rým.",
+    "Děti hledaly rým ke slovu les.",
+    "Krátký rým se dobře pamatuje."
+   ]
+  },
+  {
+   "word": "slabika",
+   "meaning": "Je to kousek slova, který vyslovíme najednou.",
+   "examples": [
+    "První slabika zní jasně.",
+    "Ve slově les je jedna slabika.",
+    "Dlouhá slabika se čte pomalu."
+   ]
+  },
+  {
+   "word": "otázka",
+   "meaning": "Je to věta, na kterou čekáme odpověď.",
+   "examples": [
+    "V učebnici je otázka pod obrázkem.",
+    "Krátká otázka má jasnou odpověď.",
+    "Těžká otázka čeká na řešení."
+   ]
+  },
+  {
+   "word": "součet",
+   "meaning": "Je to výsledek, když dáme hodnoty dohromady.",
+   "examples": [
+    "Správný součet vyšel hned.",
+    "Na tabuli je součet dvou čísel.",
+    "Každý součet si zkontroluj."
+   ]
+  },
+  {
+   "word": "polovina",
+   "meaning": "Je to jedna ze dvou stejně velkých částí celku.",
+   "examples": [
+    "Na obrázku chybí polovina kruhu.",
+    "Jedna polovina stačí.",
+    "Polovina koláče zůstala na talíři."
+   ]
+  },
+  {
+   "word": "délka",
+   "meaning": "Ukazuje, jak je něco dlouhé od jednoho konce ke druhému.",
+   "examples": [
+    "Délka provázku je deset centimetrů.",
+    "V zadání je délka strany.",
+    "Správná délka se zapisuje číslem."
+   ]
+  },
+  {
+   "word": "litr",
+   "meaning": "Je to jednotka pro množství tekutiny.",
+   "examples": [
+    "V láhvi je litr šťávy.",
+    "Na polici stojí litr sirupu.",
+    "Odměrka ukázala litr vody."
+   ]
+  },
+  {
+   "word": "zlomek",
+   "meaning": "Je to číslo, které ukazuje část celku.",
+   "examples": [
+    "Ve cvičení je zlomek.",
+    "Každý zlomek má čitatele a jmenovatele.",
+    "Správný zlomek je menší než jedna."
+   ]
+  },
+  {
+   "word": "kořen",
+   "meaning": "Je to část rostliny v zemi, která přijímá vodu.",
+   "examples": [
+    "Rostlině roste kořen v zemi.",
+    "Na obrázku je kořen pampelišky.",
+    "Každý kořen přijímá vodu."
+   ]
+  },
+  {
+   "word": "semeno",
+   "meaning": "Je to malá část rostliny, z níž může vyrůst nová.",
+   "examples": [
+    "V sáčku je semeno fazole.",
+    "Na jaře sázíme semeno do hlíny.",
+    "Malé semeno může vyklíčit."
+   ]
+  },
+  {
+   "word": "hmyz",
+   "meaning": "Patří sem malí živočichové se šesti nohama.",
+   "examples": [
+    "Nad loukou létal hmyz.",
+    "Pod kamenem se schoval hmyz.",
+    "Tento hmyz má šest nohou."
+   ]
+  },
+  {
+   "word": "počasí",
+   "meaning": "Ukazuje, jestli je venku teplo, vítr nebo mraky.",
+   "examples": [
+    "Dnes je počasí proměnlivé.",
+    "Ráno bylo počasí chladné.",
+    "Na výlet je počasí dobré."
+   ]
+  },
+  {
+   "word": "půda",
+   "meaning": "Je to vrstva země, ve které rostou rostliny.",
+   "examples": [
+    "V květináči je tmavá půda.",
+    "Mokrá půda voní po dešti.",
+    "Tato půda drží vodu."
+   ]
+  },
+  {
+   "word": "kámen",
+   "meaning": "Je to tvrdý kus přírodního materiálu.",
+   "examples": [
+    "U cesty ležel kámen.",
+    "V potoce je hladký kámen.",
+    "Malý kámen se leskl."
+   ]
+  },
+  {
+   "word": "mapa",
+   "meaning": "Je to zmenšený obrázek krajiny nebo světa shora.",
+   "examples": [
+    "Na stěně visí mapa.",
+    "Turistická mapa ukazuje cesty.",
+    "Ve třídě je mapa kraje."
+   ]
+  },
+  {
+   "word": "řeka",
+   "meaning": "Je to velký tok, který teče krajinou.",
+   "examples": [
+    "Za vesnicí teče řeka.",
+    "Široká řeka měla most.",
+    "Na mapě je řeka modře."
+   ]
+  },
+  {
+   "word": "vesnice",
+   "meaning": "Je to menší místo, kde bydlí lidé.",
+   "examples": [
+    "Tato vesnice je malá.",
+    "Za kopcem leží vesnice.",
+    "Na mapě je vesnice u lesa."
+   ]
+  },
+  {
+   "word": "ostrov",
+   "meaning": "Je to kus souše ze všech stran obklopený vodou.",
+   "examples": [
+    "Na obrázku je ostrov v moři.",
+    "Malý ostrov měl pláž.",
+    "Tento ostrov najdu na mapě."
+   ]
+  },
+  {
+   "word": "poctivý",
+   "meaning": "Takový člověk nelže a bere jen to, co mu patří.",
+   "examples": [
+    "Tomáš je poctivý.",
+    "Být poctivý se vyplatí.",
+    "Náš poctivý kamarád mluví pravdu."
+   ]
+  },
+  {
+   "word": "trpělivý",
+   "meaning": "Takový člověk umí klidně čekat.",
+   "examples": [
+    "Dobrý rybář musí být trpělivý.",
+    "Náš trpělivý spolužák čekal v klidu.",
+    "Kdo je trpělivý, ten vše zvládne."
+   ]
+  },
+  {
+   "word": "zdvořilý",
+   "meaning": "Takový člověk mluví slušně a chová se hezky k druhým.",
+   "examples": [
+    "Adam je vždy zdvořilý.",
+    "Je slušné být zdvořilý.",
+    "Každý zdvořilý žák pozdraví."
+   ]
+  },
+  {
+   "word": "opatrný",
+   "meaning": "Takový člověk dává pozor, aby se nic nepokazilo.",
+   "examples": [
+    "Buď opatrný na mokré podlaze.",
+    "Každý opatrný chodec se rozhlédne.",
+    "Při práci je dobré být opatrný."
+   ]
+  },
+  {
+   "word": "pilný",
+   "meaning": "Takový člověk pracuje svědomitě a nelení.",
+   "examples": [
+    "Náš pilný spolužák má hotovo.",
+    "Kdo je pilný, ten se zlepší.",
+    "Být pilný je užitečné."
+   ]
+  },
+  {
+   "word": "sbírat",
+   "meaning": "Brát postupně více věcí a ukládat je k sobě.",
+   "examples": [
+    "Na podzim chodíme sbírat kaštany.",
+    "Chci sbírat známky.",
+    "Budeme sbírat papír."
+   ]
+  },
+  {
+   "word": "hledat",
+   "meaning": "Snažit se něco najít.",
+   "examples": [
+    "Musím hledat správnou cestu.",
+    "Budeme hledat chybu v příkladu.",
+    "Děti šly hledat houby."
+   ]
+  },
+  {
+   "word": "porovnat",
+   "meaning": "Podívat se, v čem jsou dvě věci stejné nebo jiné.",
+   "examples": [
+    "Máme porovnat dvě čísla.",
+    "Zkus porovnat oba obrázky.",
+    "Je dobré porovnat délku stran."
+   ]
+  },
+  {
+   "word": "vysvětlit",
+   "meaning": "Říct něco tak, aby tomu druhý porozuměl.",
+   "examples": [
+    "Pan učitel umí vysvětlit nový postup.",
+    "Dokážeš vysvětlit svůj nápad?",
+    "Prosím, zkus vysvětlit odpověď."
+   ]
+  },
+  {
+   "word": "opravit",
+   "meaning": "Udělat něco znovu správně.",
+   "examples": [
+    "Musím opravit chybu v sešitě.",
+    "Paní učitelka pomůže opravit větu.",
+    "Zkusím opravit jeden příklad."
+   ]
+  },
+  {
+   "word": "opakovat",
+   "meaning": "Dělat nebo říkat znovu totéž.",
+   "examples": [
+    "Máme opakovat násobilku.",
+    "Je dobré opakovat nová slova.",
+    "Budu opakovat po učiteli."
+   ]
+  },
+  {
+   "word": "sledovat",
+   "meaning": "Dívat se pozorně na to, co se děje.",
+   "examples": [
+    "Budeme sledovat růst fazole.",
+    "Chci sledovat let ptáka.",
+    "Ve filmu můžeme sledovat cestu řeky."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "odstavec",
+   "meaning": "Část textu, která patří k jednomu menšímu tématu.",
+   "examples": [
+    "Na stránce je nový odstavec.",
+    "Každý odstavec začíná na novém řádku.",
+    "Tento odstavec je velmi krátký."
+   ]
+  },
+  {
+   "word": "shrnutí",
+   "meaning": "Krátké uvedení nejdůležitějších myšlenek z delšího textu nebo vyprávění.",
+   "examples": [
+    "Na konci je shrnutí.",
+    "Přečti si shrnutí v rámečku.",
+    "Moje shrnutí má tři body."
+   ]
+  },
+  {
+   "word": "podmět",
+   "meaning": "Část věty, která říká, kdo nebo co něco dělá.",
+   "examples": [
+    "V první větě je podmět.",
+    "Učitel označil podmět modře.",
+    "Někdy zůstane podmět nevyjádřený."
+   ]
+  },
+  {
+   "word": "přípona",
+   "meaning": "Skupina písmen přidaná za základ slova.",
+   "examples": [
+    "Na konci slova je přípona.",
+    "Urči, kde je přípona.",
+    "Tahle přípona mění význam slova."
+   ]
+  },
+  {
+   "word": "určit",
+   "meaning": "Zjistit nebo přesně říct, co něco je, kde to je nebo kolik toho je.",
+   "examples": [
+    "Máme určit hlavní myšlenku.",
+    "Zkus určit směr na mapě.",
+    "Pomůže ti určit správnou odpověď."
+   ]
+  },
+  {
+   "word": "úhel",
+   "meaning": "Místo mezi dvěma čarami, které se setkají v jednom bodě.",
+   "examples": [
+    "Na obrázku je pravý úhel.",
+    "Změř úhel u vrcholu.",
+    "Tento úhel je ostrý."
+   ]
+  },
+  {
+   "word": "obsah",
+   "meaning": "Velikost plochy uvnitř obrazce.",
+   "examples": [
+    "Dnes počítáme obsah obdélníku.",
+    "Výsledek pro obsah je správný.",
+    "V geometrii hledáme obsah."
+   ]
+  },
+  {
+   "word": "obvod",
+   "meaning": "Délka celé hranice rovinného tvaru.",
+   "examples": [
+    "Dnes počítáme obvod zahrady.",
+    "Obvod čtverce je snadný.",
+    "Na pracovním listu je obvod."
+   ]
+  },
+  {
+   "word": "jmenovatel",
+   "meaning": "Dolní číslo v zápisu části celku.",
+   "examples": [
+    "Ve zlomku je jmenovatel dole.",
+    "Tento jmenovatel je pět.",
+    "Zakroužkuj jmenovatel modře."
+   ]
+  },
+  {
+   "word": "násobek",
+   "meaning": "Výsledek, který vznikne opakovaným přidáním stejného čísla.",
+   "examples": [
+    "Číslo 12 je násobek tří.",
+    "Najdi další násobek šesti.",
+    "Tento násobek je sudý."
+   ]
+  },
+  {
+   "word": "průměr",
+   "meaning": "Číslo, které ukazuje střední hodnotu z více údajů.",
+   "examples": [
+    "Na konci vypočítáme průměr.",
+    "Tento průměr je menší.",
+    "Z tabulky urči průměr."
+   ]
+  },
+  {
+   "word": "energie",
+   "meaning": "Schopnost vykonávat práci nebo způsobovat změny.",
+   "examples": [
+    "V baterii je energie.",
+    "Na práci je potřeba energie.",
+    "Energie se může měnit."
+   ]
+  },
+  {
+   "word": "biotop",
+   "meaning": "Přirozené místo, kde žijí určité rostliny a živočichové.",
+   "examples": [
+    "Rybník je biotop pro mnoho tvorů.",
+    "Lesní biotop je pestrý.",
+    "Každý biotop má své podmínky."
+   ]
+  },
+  {
+   "word": "savec",
+   "meaning": "Živočich, který dýchá plícemi a mláďata krmí mateřským mlékem.",
+   "examples": [
+    "Delfín je savec.",
+    "Netopýr je také savec.",
+    "Každý savec dýchá plícemi."
+   ]
+  },
+  {
+   "word": "gravitace",
+   "meaning": "Síla, která přitahuje věci k Zemi a k jiným tělesům.",
+   "examples": [
+    "Na vše působí gravitace.",
+    "Ve vesmíru je jiná gravitace.",
+    "Bez gravitace by věci pluly."
+   ]
+  },
+  {
+   "word": "obratlovec",
+   "meaning": "Živočich, který má v těle páteř.",
+   "examples": [
+    "Kapr je obratlovec.",
+    "Tento obratlovec žije ve vodě.",
+    "Každý obratlovec má páteř."
+   ]
+  },
+  {
+   "word": "koloběh",
+   "meaning": "Děj, který se stále opakuje v uzavřeném sledu.",
+   "examples": [
+    "V přírodě probíhá koloběh vody.",
+    "Na plakátu je koloběh látek.",
+    "Koloběh se stále opakuje."
+   ]
+  },
+  {
+   "word": "pokus",
+   "meaning": "Činnost, při které zkoušíme a sledujeme, co se stane.",
+   "examples": [
+    "Dnes uděláme pokus.",
+    "Pokus byl bezpečný a zajímavý.",
+    "Do zápisu patří pokus."
+   ]
+  },
+  {
+   "word": "zkoumat",
+   "meaning": "Pečlivě pozorovat a zjišťovat něco nového.",
+   "examples": [
+    "Budeme zkoumat vlastnosti látek.",
+    "Vědci chtějí zkoumat vesmír.",
+    "Máme zkoumat obrázek lupou."
+   ]
+  },
+  {
+   "word": "hornina",
+   "meaning": "Přírodní pevná hmota, ze které je tvořena zemská kůra.",
+   "examples": [
+    "Žula je hornina.",
+    "Tato hornina je velmi tvrdá.",
+    "V vitríně leží hornina."
+   ]
+  },
+  {
+   "word": "kontinent",
+   "meaning": "Velká souvislá část pevniny na Zemi.",
+   "examples": [
+    "Afrika je kontinent.",
+    "Každý kontinent má jinou přírodu.",
+    "Na mapě ukaž kontinent."
+   ]
+  },
+  {
+   "word": "podnebí",
+   "meaning": "Dlouhodobý charakter tepla, chladu, větru a srážek v určité oblasti.",
+   "examples": [
+    "Na Sahaře je suché podnebí.",
+    "Horské podnebí bývá chladné.",
+    "Místní podnebí ovlivňuje život lidí."
+   ]
+  },
+  {
+   "word": "pobřeží",
+   "meaning": "Místo, kde se pevnina setkává s mořem.",
+   "examples": [
+    "Dlouhé pobřeží láká turisty.",
+    "Skalnaté pobřeží je na obrázku.",
+    "Na mapě najdi pobřeží."
+   ]
+  },
+  {
+   "word": "logický",
+   "meaning": "Takový, který dává smysl a dobře na sebe navazuje.",
+   "examples": [
+    "Tvůj nápad je logický.",
+    "Tento závěr je logický.",
+    "Jeho postup je logický."
+   ]
+  },
+  {
+   "word": "pohoří",
+   "meaning": "Dlouhý pás vysokých hor.",
+   "examples": [
+    "Alpy jsou pohoří.",
+    "Na mapě najdi pohoří.",
+    "Toto pohoří leží v Asii."
+   ]
+  },
+  {
+   "word": "technologie",
+   "meaning": "Používání nástrojů, strojů a postupů k vytváření nebo zpracování věcí.",
+   "examples": [
+    "Moderní technologie mění svět.",
+    "V hodině probíráme technologie.",
+    "Tato technologie šetří čas."
+   ]
+  },
+  {
+   "word": "program",
+   "meaning": "Sada pokynů, podle kterých počítač pracuje.",
+   "examples": [
+    "V počítači běží program.",
+    "Otevři program na kreslení.",
+    "Tento program je přehledný."
+   ]
+  },
+  {
+   "word": "klávesnice",
+   "meaning": "Zařízení s tlačítky pro psaní do počítače.",
+   "examples": [
+    "Vedle monitoru je klávesnice.",
+    "Moje klávesnice má česká písmena.",
+    "Nová klávesnice je bezdrátová."
+   ]
+  },
+  {
+   "word": "tvořivý",
+   "meaning": "Takový, kdo rád vymýšlí nové nápady a řešení.",
+   "examples": [
+    "Adam je tvořivý.",
+    "Každý tvořivý žák rád vymýšlí.",
+    "Velmi tvořivý tým připravil plakát."
+   ]
+  },
+  {
+   "word": "srovnat",
+   "meaning": "Zjistit, v čem jsou dvě nebo více věcí stejné a různé.",
+   "examples": [
+    "Máme srovnat dva obrázky.",
+    "Zkus srovnat výsledky.",
+    "Pomůže nám srovnat údaje."
+   ]
+  },
+  {
+   "word": "objasnit",
+   "meaning": "Říct něco tak, aby tomu druhý lépe rozuměl.",
+   "examples": [
+    "Učitel chce objasnit pravidlo.",
+    "Můžeš objasnit svůj nápad?",
+    "Text má objasnit postup."
+   ]
+  },
+  {
+   "word": "zvídavý",
+   "meaning": "Takový, kdo se rád ptá a chce poznat nové věci.",
+   "examples": [
+    "Marek je zvídavý.",
+    "Každý zvídavý žák rád objevuje.",
+    "Tento zvídavý chlapec často klade otázky."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "buňka",
+   "meaning": "Nejmenší základní část těla rostlin, živočichů i hub.",
+   "examples": [
+    "Na obrázku je buňka rostliny.",
+    "Každá buňka má membránu.",
+    "Pod mikroskopem byla buňka dobře vidět."
+   ]
+  },
+  {
+   "word": "organismus",
+   "meaning": "Živá bytost fungující jako celek.",
+   "examples": [
+    "Člověk je organismus s mnoha soustavami.",
+    "Každý organismus potřebuje živiny.",
+    "Jednobuněčný organismus žije i ve vodě."
+   ]
+  },
+  {
+   "word": "experiment",
+   "meaning": "Záměrné ověření jevu podle plánu.",
+   "examples": [
+    "Dnes nás čeká experiment v laboratoři.",
+    "Krátký experiment ověří naši domněnku.",
+    "Ve dvojici připravíme experiment podle návodu."
+   ]
+  },
+  {
+   "word": "hustota",
+   "meaning": "Množství látky v určitém objemu.",
+   "examples": [
+    "Pro výpočet stačí hustota a objem.",
+    "Na tabulce je hustota hliníku.",
+    "V učivu se objevila hustota látek."
+   ]
+  },
+  {
+   "word": "poměr",
+   "meaning": "Porovnání dvou hodnot dělením.",
+   "examples": [
+    "Ve skupině je poměr dívek a chlapců.",
+    "V receptu je poměr vody a mouky.",
+    "Správný poměr stran určí tvar."
+   ]
+  },
+  {
+   "word": "pravděpodobnost",
+   "meaning": "Míra toho, jak moc jev může nastat.",
+   "examples": [
+    "U mince je pravděpodobnost snadná na výpočet.",
+    "V zadání počítáme pravděpodobnost jevu.",
+    "Menší pravděpodobnost znamená vzácnější výsledek."
+   ]
+  },
+  {
+   "word": "populace",
+   "meaning": "Soubor jedinců stejného druhu v určitém místě.",
+   "examples": [
+    "V lese žije populace srnců.",
+    "Malá populace se může rychle změnit.",
+    "V učebnici je populace popsána grafem."
+   ]
+  },
+  {
+   "word": "zdroj",
+   "meaning": "To, odkud něco získáváme.",
+   "examples": [
+    "Baterie je zdroj proudu.",
+    "Internet není vždy spolehlivý zdroj informací.",
+    "Les může být zdroj dřeva."
+   ]
+  },
+  {
+   "word": "eroze",
+   "meaning": "Postupné obrušování povrchu větrem, vodou nebo ledem.",
+   "examples": [
+    "Silná eroze mění svah.",
+    "Na poli se řeší eroze povrchu.",
+    "V učivu je eroze krajiny."
+   ]
+  },
+  {
+   "word": "argument",
+   "meaning": "Důvod, který podporuje tvrzení.",
+   "examples": [
+    "Silný argument podpoří tvrzení.",
+    "V debatě zazněl argument s příkladem.",
+    "Každý argument má být jasný."
+   ]
+  },
+  {
+   "word": "metafora",
+   "meaning": "Obrazné pojmenování podle podobnosti.",
+   "examples": [
+    "V básni je metafora velmi působivá.",
+    "Tato metafora vystihuje náladu.",
+    "V odstavci je metafora o moři."
+   ]
+  },
+  {
+   "word": "závěr",
+   "meaning": "Poslední shrnující myšlenka textu nebo práce.",
+   "examples": [
+    "Na konci práce je závěr stručný.",
+    "Správný závěr vychází z dat.",
+    "Každý závěr musí navazovat na zjištění."
+   ]
+  },
+  {
+   "word": "analyzovat",
+   "meaning": "Podrobně rozebrat a zjistit části i vztahy.",
+   "examples": [
+    "Máme analyzovat výsledky měření.",
+    "Ve dvojici budeme analyzovat krátký text.",
+    "Někdy stačí analyzovat jeden graf."
+   ]
+  },
+  {
+   "word": "důkaz",
+   "meaning": "Ukázání, že tvrzení platí.",
+   "examples": [
+    "V geometrii hledáme důkaz tvrzení.",
+    "Každý důkaz má jasné kroky.",
+    "Učitel ukázal důkaz na příkladu."
+   ]
+  },
+  {
+   "word": "pozorovat",
+   "meaning": "Všímat si jevu a sledovat změny.",
+   "examples": [
+    "Budeme pozorovat změny barvy.",
+    "V terénu lze pozorovat různé druhy.",
+    "Někdy stačí pozorovat jeden detail."
+   ]
+  },
+  {
+   "word": "metoda",
+   "meaning": "Promyšlený způsob práce.",
+   "examples": [
+    "Tato metoda šetří čas.",
+    "V návodu je metoda popsána jasně.",
+    "Každá metoda má své použití."
+   ]
+  },
+  {
+   "word": "hypotéza",
+   "meaning": "Předběžné vysvětlení, které se teprve prověřuje.",
+   "examples": [
+    "Na začátku práce stojí hypotéza autora.",
+    "Jedna hypotéza se později nepotvrdila.",
+    "Na plakátu je hypotéza vyznačena barevně."
+   ]
+  },
+  {
+   "word": "proměnná",
+   "meaning": "Znak, jehož hodnota se může měnit.",
+   "examples": [
+    "V zadání je proměnná a.",
+    "Každá proměnná může mít jinou hodnotu.",
+    "Nezávislá proměnná je na vodorovné ose."
+   ]
+  },
+  {
+   "word": "molekula",
+   "meaning": "Částice složená z více spojených atomů.",
+   "examples": [
+    "V modelu je molekula vody.",
+    "Každá molekula se skládá z atomů.",
+    "Na obrázku je molekula zjednodušená."
+   ]
+  },
+  {
+   "word": "ekosystém",
+   "meaning": "Společenstvo živých bytostí a jejich prostředí.",
+   "examples": [
+    "Lesní ekosystém má mnoho vztahů.",
+    "Každý ekosystém reaguje na změny prostředí.",
+    "V učivu je ekosystém rybníka."
+   ]
+  },
+  {
+   "word": "recyklace",
+   "meaning": "Opětovné využití materiálu po zpracování.",
+   "examples": [
+    "Doma funguje recyklace papíru.",
+    "Pro město je recyklace užitečná.",
+    "Ve videu byla recyklace dobře vysvětlená."
+   ]
+  },
+  {
+   "word": "formulovat",
+   "meaning": "Vyjádřit myšlenku jasně a přesně.",
+   "examples": [
+    "Máme formulovat hlavní myšlenku.",
+    "V odpovědi zkus formulovat závěr stručně.",
+    "Je třeba formulovat tvrzení přesně."
+   ]
+  },
+  {
+   "word": "symbol",
+   "meaning": "Znak, který něco zastupuje.",
+   "examples": [
+    "Chemický symbol označuje prvek.",
+    "V legendě je symbol lesa.",
+    "Každý symbol má své místo."
+   ]
+  },
+  {
+   "word": "graf",
+   "meaning": "Obrázek ukazující data a jejich vztahy.",
+   "examples": [
+    "Sloupcový graf ukazuje změny.",
+    "V pracovním listu je graf teplot.",
+    "Tento graf má jasnou osu."
+   ]
+  },
+  {
+   "word": "funkce",
+   "meaning": "Závislost, která přiřazuje vstupu právě jednu hodnotu.",
+   "examples": [
+    "Lineární funkce roste stále stejně.",
+    "V zadání je funkce zapsaná vzorcem.",
+    "Každá funkce má svůj předpis."
+   ]
+  },
+  {
+   "word": "chemický",
+   "meaning": "Týkající se látek a jejich změn.",
+   "examples": [
+    "Tento chemický proces je pomalý.",
+    "V učivu je chemický prvek často zmíněn.",
+    "Příklad ukázal chemický děj."
+   ]
+  },
+  {
+   "word": "přesvědčivý",
+   "meaning": "Takový, který působí věrohodně a dává smysl.",
+   "examples": [
+    "Jeho argument je přesvědčivý pro čtenáře.",
+    "Text nabízí přesvědčivý výklad.",
+    "Tento důkaz je přesvědčivý a stručný."
+   ]
+  },
+  {
+   "word": "stabilní",
+   "meaning": "Málo se mění a drží se v podobném stavu.",
+   "examples": [
+    "Výsledek zůstal stabilní po celý den.",
+    "Tento systém je stabilní i při změně.",
+    "Graf ukazuje stabilní teplotu."
+   ]
+  },
+  {
+   "word": "kyselina",
+   "meaning": "Látka, která v roztoku uvolňuje vodíkové ionty.",
+   "examples": [
+    "Tato kyselina reaguje s kovem.",
+    "Některá kyselina mění barvu indikátoru.",
+    "V laboratoři byla kyselina v označené lahvi."
+   ]
+  },
+  {
+   "word": "rovnoběžný",
+   "meaning": "Takový, který se nikde neprotne s jiným.",
+   "examples": [
+    "Tento směr je rovnoběžný s okrajem.",
+    "Na obrázku je rovnoběžný pruh.",
+    "Jeden okraj zůstal rovnoběžný s druhým."
+   ]
+  },
+  {
+   "word": "migrovat",
+   "meaning": "Přesouvat se z jednoho místa na jiné.",
+   "examples": [
+    "Některé druhy umí migrovat na jih.",
+    "Ptáci mohou migrovat ve skupinách.",
+    "Živočichové začnou migrovat podle období."
+   ]
+  },
+  {
+   "word": "interpretace",
+   "meaning": "Vysvětlení smyslu textu, jevu nebo výsledku.",
+   "examples": [
+    "Tato interpretace textu je zajímavá.",
+    "V semináři vznikla interpretace básně.",
+    "Každá interpretace musí mít oporu."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "katalyzátor",
+   "meaning": "látka, která urychluje reakci bez trvalé změny",
+   "examples": [
+    "V chemii katalyzátor urychluje reakci.",
+    "Ve směsi působil katalyzátor už při nízké teplotě.",
+    "Učitel ukázal, jak katalyzátor mění rychlost děje."
+   ]
+  },
+  {
+   "word": "koeficient",
+   "meaning": "číslo určující velikost členu ve výrazu",
+   "examples": [
+    "Ve vzorci koeficient stojí před neznámou.",
+    "U kvadratické rovnice koeficient určuje průběh křivky.",
+    "V zadání byl koeficient záporný."
+   ]
+  },
+  {
+   "word": "udržitelnost",
+   "meaning": "možnost dlouhodobě fungovat bez velkého zatížení přírody",
+   "examples": [
+    "Pro firmu je udržitelnost dlouhodobý cíl.",
+    "Ve zprávě měla udržitelnost samostatnou kapitolu.",
+    "Dnes se často řeší udržitelnost výroby."
+   ]
+  },
+  {
+   "word": "ironie",
+   "meaning": "vyjádření, kdy skutečný smysl míří opačně než použitá slova",
+   "examples": [
+    "V eseji ironie zesiluje kritický tón.",
+    "V odstavci se objevila ironie jako skrytá narážka.",
+    "V ukázce byla ironie nenápadná ale účinná."
+   ]
+  },
+  {
+   "word": "předpoklad",
+   "meaning": "myšlenka považovaná za pravdivou bez úplného potvrzení",
+   "examples": [
+    "Základní předpoklad modelu byl jednoduchý.",
+    "Bez dat je tento předpoklad nejistý.",
+    "Na začátku úlohy platí předpoklad nezávislosti."
+   ]
+  },
+  {
+   "word": "vypravěč",
+   "meaning": "hlas, který v díle sděluje děj čtenáři",
+   "examples": [
+    "V románu vypravěč zná myšlenky všech postav.",
+    "Nespolehlivý vypravěč může čtenáře zmást.",
+    "V ukázce vypravěč mluví v první osobě."
+   ]
+  },
+  {
+   "word": "téma",
+   "meaning": "hlavní myšlenka textu nebo díla",
+   "examples": [
+    "Hlavní téma básně je proměna času.",
+    "Na semináři téma vyvolalo dlouhou diskusi.",
+    "V článku téma souvisí s etikou techniky."
+   ]
+  },
+  {
+   "word": "rovnice",
+   "meaning": "matematický zápis se znakem = a neznámými",
+   "examples": [
+    "Na tabuli byla rovnice se dvěma neznámými.",
+    "Každá rovnice potřebuje správné řešení.",
+    "V zápisu zůstala rovnice bez výsledku."
+   ]
+  },
+  {
+   "word": "derivace",
+   "meaning": "číslo popisující okamžitou změnu veličiny",
+   "examples": [
+    "V analýze derivace popisuje okamžitou změnu.",
+    "Pro tuto úlohu je derivace hlavní nástroj.",
+    "V učivu derivace souvisí se sklonem tečny."
+   ]
+  },
+  {
+   "word": "inflace",
+   "meaning": "růst cen, který snižuje kupní sílu peněz",
+   "examples": [
+    "Při vysokých cenách inflace snižuje hodnotu úspor.",
+    "V učebnici inflace souvisí s množstvím peněz.",
+    "Pro domácnosti je inflace důležité téma."
+   ]
+  },
+  {
+   "word": "investice",
+   "meaning": "vložené prostředky s očekáváním budoucího přínosu",
+   "examples": [
+    "Pro podnik byla investice do strojů užitečná.",
+    "Dlouhodobá investice vyžaduje trpělivost.",
+    "V rozpočtu investice zvýšila budoucí kapacitu."
+   ]
+  },
+  {
+   "word": "spotřeba",
+   "meaning": "množství něčeho využitého za určitou dobu",
+   "examples": [
+    "Domácí spotřeba elektřiny letos klesla.",
+    "V tabulce spotřeba rostla každým měsícem.",
+    "Menší spotřeba šetří peníze i materiál."
+   ]
+  },
+  {
+   "word": "účinnost",
+   "meaning": "míra, jak dobře něco plní svůj účel",
+   "examples": [
+    "U motoru účinnost vyjadřuje využití dodaného vstupu.",
+    "V chemii účinnost reakce závisí na podmínkách.",
+    "Nová metoda měla účinnost vyšší než stará."
+   ]
+  },
+  {
+   "word": "syntéza",
+   "meaning": "spojení částí do nového celku",
+   "examples": [
+    "V závěru práce syntéza spojila hlavní poznatky.",
+    "V laboratoři syntéza probíhala za zahřátí.",
+    "Pro tento úkol je syntéza důležitější než výčet detailů."
+   ]
+  },
+  {
+   "word": "sloučenina",
+   "meaning": "látka vzniklá spojením atomů různých prvků",
+   "examples": [
+    "Ve vzorku byla sloučenina mědi a kyslíku.",
+    "Každá sloučenina má určité vlastnosti.",
+    "V chemii sloučenina vzniká spojením prvků."
+   ]
+  },
+  {
+   "word": "prvek",
+   "meaning": "základní druh atomů se stejným protonovým číslem",
+   "examples": [
+    "V soustavě byl prvek s nízkým protonovým číslem.",
+    "Důležitý prvek textu tvoří opakování motivu.",
+    "Každý prvek má vlastní protonové číslo."
+   ]
+  },
+  {
+   "word": "empirický",
+   "meaning": "založený na zkušenosti, měření nebo pozorování",
+   "examples": [
+    "Jeho přístup byl empirický a založený na datech.",
+    "Tento závěr je empirický a ne pouze teoretický.",
+    "Výzkum byl empirický díky měření v terénu."
+   ]
+  },
+  {
+   "word": "abstraktní",
+   "meaning": "vyjadřující obecné myšlenky, ne konkrétní věci",
+   "examples": [
+    "Pojem byl abstraktní a dobře vysvětlený.",
+    "Pro některé žáky je abstraktní myšlení náročné.",
+    "Jeho styl byl abstraktní a velmi obecný."
+   ]
+  },
+  {
+   "word": "komplexní",
+   "meaning": "zahrnující mnoho částí a vztahů",
+   "examples": [
+    "Článek nabídl komplexní pohled na problém.",
+    "Řešení bylo komplexní a zahrnulo více oblastí.",
+    "Tento model je komplexní a vyžaduje více dat."
+   ]
+  },
+  {
+   "word": "relevantní",
+   "meaning": "důležitý pro dané téma nebo úkol",
+   "examples": [
+    "Pro otázku byl relevantní jen poslední údaj.",
+    "V diskuzi zůstal relevantní hlavně jeden bod.",
+    "Při výběru materiálů je relevantní aktuálnost informací."
+   ]
+  },
+  {
+   "word": "objektivní",
+   "meaning": "nezávislý na osobních pocitech a přáních",
+   "examples": [
+    "Posudek byl objektivní a věcný.",
+    "Věda usiluje o objektivní popis jevů.",
+    "Jeho tón byl objektivní díky uvedeným datům."
+   ]
+  },
+  {
+   "word": "aplikovat",
+   "meaning": "použít poznatek nebo pravidlo v praxi",
+   "examples": [
+    "V této úloze máme aplikovat známý vzorec.",
+    "Je nutné aplikovat pravidlo na nový případ.",
+    "V projektu šlo aplikovat teorii v praxi."
+   ]
+  },
+  {
+   "word": "odvodit",
+   "meaning": "získat výsledek z jiných známých údajů",
+   "examples": [
+    "Z rovnice lze odvodit neznámý vztah.",
+    "Máme odvodit výsledek z daných údajů.",
+    "Učitel ukázal, jak odvodit vzorec krok za krokem."
+   ]
+  },
+  {
+   "word": "definovat",
+   "meaning": "přesně vymezit obsah pojmu",
+   "examples": [
+    "Na začátku je třeba definovat základní pojem.",
+    "V eseji musíme definovat používané termíny.",
+    "Nelze definovat hranice zcela jasně."
+   ]
+  },
+  {
+   "word": "klasifikovat",
+   "meaning": "rozdělit podle společných znaků do skupin",
+   "examples": [
+    "Biolog může klasifikovat druh podle znaků.",
+    "Data lze klasifikovat do několika skupin.",
+    "V úkolu jsme měli klasifikovat texty podle stylu."
+   ]
+  },
+  {
+   "word": "zobecnit",
+   "meaning": "vytvořit širší pravidlo z jednotlivých případů",
+   "examples": [
+    "Z několika příkladů nelze snadno zobecnit pravidlo.",
+    "Autor se pokusil zobecnit výsledky výzkumu.",
+    "Je nebezpečné zobecnit jeden případ na všechny."
+   ]
+  },
+  {
+   "word": "vyhodnotit",
+   "meaning": "posoudit výsledek podle stanovených kritérií",
+   "examples": [
+    "Po měření musíme vyhodnotit získaná data.",
+    "Komise měla vyhodnotit všechny návrhy.",
+    "Úkolem bylo vyhodnotit úspěšnost práce."
+   ]
+  },
+  {
+   "word": "důsledek",
+   "meaning": "to, co nastane kvůli jiné události nebo rozhodnutí",
+   "examples": [
+    "Každé rozhodnutí může mít důsledek pro rozpočet.",
+    "Tento krok měl důsledek i pro další výpočet.",
+    "V textu byl důsledek popsán až v závěru."
+   ]
+  },
+  {
+   "word": "faktor",
+   "meaning": "okolnost, která něco ovlivňuje",
+   "examples": [
+    "V pokusu faktor teploty silně ovlivnil výsledek.",
+    "Při růstu cen hraje faktor času velkou roli.",
+    "V modelu faktor ovlivňuje konečný výsledek."
+   ]
+  },
+  {
+   "word": "struktura",
+   "meaning": "uspořádání částí do celku",
+   "examples": [
+    "V textu struktura usnadňuje orientaci.",
+    "U krystalu struktura ovlivňuje vlastnosti.",
+    "Jasná struktura pomáhá při prezentaci."
+   ]
+  },
+  {
+   "word": "proces",
+   "meaning": "sled navazujících změn nebo kroků",
+   "examples": [
+    "V průmyslu proces zahrnuje několik navazujících kroků.",
+    "Učení je proces s dlouhým trváním.",
+    "V přírodě proces probíhá nepřetržitě."
+   ]
+  },
+  {
+   "word": "kontext",
+   "meaning": "souvislosti, které pomáhají chápat sdělení",
+   "examples": [
+    "Při četbě je kontext velmi důležitý.",
+    "Historický kontext pomáhá porozumět dílu.",
+    "Bez širších souvislostí kontext snadno uniká."
+   ]
+  }
+ ]
+}

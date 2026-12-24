@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "lição",
+   "meaning": "É a atividade que a professora pede para aprender.",
+   "examples": [
+    "Hoje a lição é curta.",
+    "Eu fiz a lição cedo.",
+    "A lição fica no caderno."
+   ]
+  },
+  {
+   "word": "número",
+   "meaning": "É um sinal usado para contar e medir.",
+   "examples": [
+    "Este número é grande.",
+    "Eu achei o número três.",
+    "No dado saiu um número alto."
+   ]
+  },
+  {
+   "word": "contar",
+   "meaning": "É dizer quantos há.",
+   "examples": [
+    "Vamos contar as tampinhas.",
+    "Eu gosto de contar nos dedos.",
+    "A turma vai contar em voz alta."
+   ]
+  },
+  {
+   "word": "soma",
+   "meaning": "É o resultado de juntar quantidades.",
+   "examples": [
+    "A soma deu dez.",
+    "Na conta, a soma ficou certa.",
+    "Eu conferi a soma no caderno."
+   ]
+  },
+  {
+   "word": "igual",
+   "meaning": "É quando duas coisas são do mesmo jeito ou valor.",
+   "examples": [
+    "Meu desenho ficou igual ao seu.",
+    "Este lado é igual ao outro.",
+    "Dois mais dois é igual a quatro."
+   ]
+  },
+  {
+   "word": "caderno",
+   "meaning": "É o material onde a gente escreve e cola atividades.",
+   "examples": [
+    "Meu caderno está na mochila.",
+    "A professora abriu o caderno novo.",
+    "Eu guardei o caderno na mochila."
+   ]
+  },
+  {
+   "word": "recreio",
+   "meaning": "É o tempo de jogar e descansar entre as aulas.",
+   "examples": [
+    "No recreio eu jogo amarelinha.",
+    "A sirene tocou para o recreio agora.",
+    "Depois do recreio voltamos para a sala."
+   ]
+  },
+  {
+   "word": "fila",
+   "meaning": "É uma linha de pessoas esperando a vez.",
+   "examples": [
+    "A turma fez fila no pátio.",
+    "Eu estou na fila do lanche.",
+    "A fila andou bem devagar."
+   ]
+  },
+  {
+   "word": "turma",
+   "meaning": "É o grupo de alunos da mesma sala.",
+   "examples": [
+    "A turma cantou junto.",
+    "Nossa turma fez um cartaz.",
+    "A professora chamou a turma toda."
+   ]
+  },
+  {
+   "word": "quadro",
+   "meaning": "É a parte da sala onde a professora escreve.",
+   "examples": [
+    "A conta está no quadro grande.",
+    "Eu olhei para o quadro.",
+    "No quadro havia um desenho."
+   ]
+  },
+  {
+   "word": "borracha",
+   "meaning": "É o objeto que apaga o que foi escrito no papel.",
+   "examples": [
+    "A borracha caiu no chão.",
+    "Minha borracha está limpa.",
+    "Eu peguei a borracha da mochila."
+   ]
+  },
+  {
+   "word": "inverno",
+   "meaning": "É a época do ano em que faz mais frio.",
+   "examples": [
+    "No inverno usamos casaco.",
+    "No inverno a sopa esquenta.",
+    "No inverno as manhãs são frias."
+   ]
+  },
+  {
+   "word": "outono",
+   "meaning": "É a época do ano em que muitas folhas caem.",
+   "examples": [
+    "No outono a praça fica bonita.",
+    "No outono o ar muda.",
+    "No outono algumas folhas caem."
+   ]
+  },
+  {
+   "word": "poça",
+   "meaning": "É um pouco de água parado no chão.",
+   "examples": [
+    "No pátio havia uma poça.",
+    "Eu pulei a poça sem molhar o tênis.",
+    "O sapato parou perto da poça funda."
+   ]
+  },
+  {
+   "word": "folha",
+   "meaning": "É a parte verde que nasce em muitas plantas.",
+   "examples": [
+    "Uma folha caiu no chão.",
+    "Eu desenhei uma folha grande.",
+    "A lagarta ficou na folha verde."
+   ]
+  },
+  {
+   "word": "semente",
+   "meaning": "É a parte que pode virar uma planta.",
+   "examples": [
+    "A semente entrou na terra.",
+    "Cada aluno plantou uma semente.",
+    "Da semente pode nascer uma muda."
+   ]
+  },
+  {
+   "word": "horta",
+   "meaning": "É um lugar onde crescem verduras e temperos.",
+   "examples": [
+    "Perto da sala há uma horta pequena.",
+    "Na horta nasceu alface.",
+    "Eu reguei a horta hoje."
+   ]
+  },
+  {
+   "word": "joelho",
+   "meaning": "É a parte da perna que dobra.",
+   "examples": [
+    "Meu joelho encostou no banco.",
+    "O joelho ajuda a sentar.",
+    "Eu dobrei o joelho devagar."
+   ]
+  },
+  {
+   "word": "escovar",
+   "meaning": "É limpar os dentes ou arrumar o cabelo com um objeto.",
+   "examples": [
+    "Eu vou escovar os dentes.",
+    "Depois do lanche, é hora de escovar bem.",
+    "Vamos escovar com calma."
+   ]
+  },
+  {
+   "word": "limpo",
+   "meaning": "É sem sujeira.",
+   "examples": [
+    "O copo está limpo.",
+    "Meu tênis ficou limpo.",
+    "O quadro parece limpo agora."
+   ]
+  },
+  {
+   "word": "copo",
+   "meaning": "É um recipiente para beber água ou suco.",
+   "examples": [
+    "O copo está na pia.",
+    "Eu enchi o copo de água.",
+    "Cada criança pegou um copo branco."
+   ]
+  },
+  {
+   "word": "toalha",
+   "meaning": "É um pano que seca o corpo ou a pele.",
+   "examples": [
+    "A toalha ficou no banheiro.",
+    "Eu pendurei a toalha ontem.",
+    "A toalha secou no varal."
+   ]
+  },
+  {
+   "word": "tapete",
+   "meaning": "É a peça de pano ou outro material que fica no chão.",
+   "examples": [
+    "O tapete está perto do sofá.",
+    "Eu sentei no tapete da sala.",
+    "O brinquedo caiu no tapete macio."
+   ]
+  },
+  {
+   "word": "cozinha",
+   "meaning": "É a parte da casa onde se prepara a comida.",
+   "examples": [
+    "A panela está na cozinha.",
+    "Eu entrei na cozinha com cuidado.",
+    "Na cozinha tem uma geladeira."
+   ]
+  },
+  {
+   "word": "escada",
+   "meaning": "É a estrutura com degraus para subir e descer.",
+   "examples": [
+    "A escada leva ao andar de cima.",
+    "Eu subi a escada devagar.",
+    "A mochila ficou perto da escada de ferro."
+   ]
+  },
+  {
+   "word": "calçada",
+   "meaning": "É a parte da rua onde as pessoas andam.",
+   "examples": [
+    "Eu ando pela calçada larga.",
+    "A bicicleta ficou na calçada molhada.",
+    "A calçada estava molhada."
+   ]
+  },
+  {
+   "word": "semáforo",
+   "meaning": "É o sinal de cores que organiza a passagem na rua.",
+   "examples": [
+    "O semáforo ficou verde.",
+    "Paramos perto do semáforo novo.",
+    "O carro esperou no semáforo ali."
+   ]
+  },
+  {
+   "word": "praça",
+   "meaning": "É um lugar aberto da cidade para passear e jogar.",
+   "examples": [
+    "A praça tem um banco.",
+    "Fomos à praça de manhã.",
+    "Na praça havia muitas crianças."
+   ]
+  },
+  {
+   "word": "bairro",
+   "meaning": "É a parte da cidade onde a gente mora ou visita.",
+   "examples": [
+    "Meu bairro tem uma padaria.",
+    "Eu conheço bem o bairro todo.",
+    "No bairro há uma praça."
+   ]
+  },
+  {
+   "word": "medo",
+   "meaning": "É o sentimento de susto diante de algo.",
+   "examples": [
+    "Às vezes eu sinto medo à noite.",
+    "O medo passou rápido.",
+    "Com a luz acesa, o medo diminui."
+   ]
+  },
+  {
+   "word": "calmo",
+   "meaning": "É tranquilo e sem agitação.",
+   "examples": [
+    "O lago ficou calmo.",
+    "Ele falou calmo na fila.",
+    "Depois da música, o bebê ficou calmo logo."
+   ]
+  },
+  {
+   "word": "ajudar",
+   "meaning": "É fazer algo para outra pessoa.",
+   "examples": [
+    "Eu posso ajudar a arrumar.",
+    "Vamos ajudar a professora.",
+    "Meu amigo gosta de ajudar sempre."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "frase",
+   "meaning": "Conjunto de palavras que forma uma ideia completa.",
+   "examples": [
+    "A frase ficou clara no cartaz.",
+    "Leia a frase em voz alta.",
+    "Cada frase termina com ponto."
+   ]
+  },
+  {
+   "word": "história",
+   "meaning": "Texto que conta fatos inventados ou reais.",
+   "examples": [
+    "A história começa na floresta.",
+    "Hoje a história tem três personagens.",
+    "Eu li a história com atenção."
+   ]
+  },
+  {
+   "word": "rima",
+   "meaning": "Palavras com sons parecidos no fim.",
+   "examples": [
+    "Na cantiga a rima ficou divertida.",
+    "Vamos achar uma rima para cantar.",
+    "No poema a rima ajuda a lembrar."
+   ]
+  },
+  {
+   "word": "texto",
+   "meaning": "Parte escrita que leva uma mensagem ao leitor.",
+   "examples": [
+    "O texto fala sobre animais do campo.",
+    "Esse texto tem cinco linhas.",
+    "Vamos copiar o texto no papel."
+   ]
+  },
+  {
+   "word": "título",
+   "meaning": "Nome que aparece no começo de uma leitura.",
+   "examples": [
+    "O título aparece no alto da página.",
+    "Pense em um título para o desenho.",
+    "O título chamou minha atenção."
+   ]
+  },
+  {
+   "word": "metade",
+   "meaning": "Uma das duas partes iguais de um todo.",
+   "examples": [
+    "Comi metade da pera no lanche.",
+    "A metade da fita ficou torta.",
+    "Um litro é metade de dois litros."
+   ]
+  },
+  {
+   "word": "medida",
+   "meaning": "Quantidade usada para saber tamanho, peso ou tempo.",
+   "examples": [
+    "A medida da corda foi anotada.",
+    "Use a medida certa na atividade.",
+    "A régua mostra a medida do lado."
+   ]
+  },
+  {
+   "word": "dobro",
+   "meaning": "Quantidade que vale duas vezes outra.",
+   "examples": [
+    "Dois é o dobro de um.",
+    "O dobro da quantia deu dez.",
+    "Ela fez o dobro no desafio."
+   ]
+  },
+  {
+   "word": "cálculo",
+   "meaning": "Conta feita para achar um resultado.",
+   "examples": [
+    "O cálculo saiu certo no final.",
+    "Cada cálculo pede atenção.",
+    "Vou conferir o cálculo com calma."
+   ]
+  },
+  {
+   "word": "raiz",
+   "meaning": "Parte da planta que fica debaixo da terra.",
+   "examples": [
+    "A raiz busca água no solo.",
+    "A raiz da muda ficou forte.",
+    "Vimos a raiz perto da terra."
+   ]
+  },
+  {
+   "word": "inseto",
+   "meaning": "Animal pequeno com corpo dividido em partes.",
+   "examples": [
+    "O inseto pousou na parede.",
+    "Cada inseto tem um jeito de andar.",
+    "No jardim apareceu um inseto verde."
+   ]
+  },
+  {
+   "word": "clima",
+   "meaning": "Jeito mais comum do tempo de um lugar.",
+   "examples": [
+    "O clima daqui é quente no verão.",
+    "O clima muda ao longo do ano.",
+    "Falamos sobre o clima da serra."
+   ]
+  },
+  {
+   "word": "planeta",
+   "meaning": "Grande corpo redondo que se move no espaço.",
+   "examples": [
+    "Cada planeta segue um caminho.",
+    "No livro o planeta parecia enorme.",
+    "Um planeta pode ser rochoso."
+   ]
+  },
+  {
+   "word": "energia",
+   "meaning": "Força que faz algo funcionar ou se mover.",
+   "examples": [
+    "A energia faz a lanterna funcionar.",
+    "Guarde energia para a corrida.",
+    "Os alimentos dão energia ao corpo."
+   ]
+  },
+  {
+   "word": "mapa",
+   "meaning": "Desenho que mostra lugares e caminhos.",
+   "examples": [
+    "O mapa mostra a estrada até o parque.",
+    "No mural o mapa tinha cores.",
+    "Vamos usar o mapa da cidade."
+   ]
+  },
+  {
+   "word": "rio",
+   "meaning": "Curso de água que corre pela terra.",
+   "examples": [
+    "O rio passa perto da ponte.",
+    "A água do rio segue para o mar.",
+    "Vimos um rio largo na viagem."
+   ]
+  },
+  {
+   "word": "aldeia",
+   "meaning": "Lugar pequeno onde moram várias famílias.",
+   "examples": [
+    "A aldeia fica perto do campo.",
+    "No conto a aldeia era pequena.",
+    "Muita gente se conhece na aldeia."
+   ]
+  },
+  {
+   "word": "região",
+   "meaning": "Parte de uma área maior que tem algo em comum.",
+   "examples": [
+    "Esta região tem muitas montanhas.",
+    "A região muda de nome no mapa.",
+    "Cada região tem costumes próprios."
+   ]
+  },
+  {
+   "word": "honesto",
+   "meaning": "Que fala a verdade e age certo.",
+   "examples": [
+    "Ser honesto faz bem ao grupo.",
+    "O menino foi honesto no jogo.",
+    "Quem é honesto fala a verdade."
+   ]
+  },
+  {
+   "word": "paciente",
+   "meaning": "Que sabe esperar sem reclamar.",
+   "examples": [
+    "Quem é paciente espera sua vez.",
+    "Ela foi paciente durante a atividade.",
+    "Um aluno paciente escuta primeiro."
+   ]
+  },
+  {
+   "word": "educado",
+   "meaning": "Que trata os outros com respeito.",
+   "examples": [
+    "Falar por favor é ser educado.",
+    "O colega foi educado com todos.",
+    "Um jeito educado melhora a conversa."
+   ]
+  },
+  {
+   "word": "curioso",
+   "meaning": "Com vontade de saber ou descobrir.",
+   "examples": [
+    "O aluno curioso faz perguntas.",
+    "Fiquei curioso sobre o vulcão.",
+    "Um olhar curioso nota detalhes."
+   ]
+  },
+  {
+   "word": "recolher",
+   "meaning": "Juntar e guardar o que está espalhado.",
+   "examples": [
+    "Depois da arte vamos recolher os papéis.",
+    "É hora de recolher o material.",
+    "Todos ajudaram a recolher as peças."
+   ]
+  },
+  {
+   "word": "observar",
+   "meaning": "Olhar com atenção para notar detalhes.",
+   "examples": [
+    "Vamos observar as formigas no pátio.",
+    "É bom observar antes de responder.",
+    "Nós vamos observar o céu hoje."
+   ]
+  },
+  {
+   "word": "comparar",
+   "meaning": "Ver o que duas coisas têm de parecido ou diferente.",
+   "examples": [
+    "Podemos comparar dois desenhos agora.",
+    "É útil comparar tamanhos na aula.",
+    "Vamos comparar as respostas no fim."
+   ]
+  },
+  {
+   "word": "separar",
+   "meaning": "Pôr em grupos ou deixar afastado.",
+   "examples": [
+    "A tarefa pede separar as figuras.",
+    "Vamos separar por cor e forma.",
+    "É melhor separar o papel do plástico."
+   ]
+  },
+  {
+   "word": "desenhar",
+   "meaning": "Fazer figuras com traços no papel.",
+   "examples": [
+    "Gosto de desenhar depois da leitura.",
+    "Vamos desenhar um mapa simples.",
+    "Ela quer desenhar com giz colorido."
+   ]
+  },
+  {
+   "word": "descobrir",
+   "meaning": "Achar ou entender algo que não se sabia antes.",
+   "examples": [
+    "Quero descobrir como a mola funciona.",
+    "A pergunta ajuda a descobrir a resposta.",
+    "Vamos descobrir juntos o caminho."
+   ]
+  },
+  {
+   "word": "explicar",
+   "meaning": "Dizer de modo claro para alguém entender.",
+   "examples": [
+    "Tente explicar a ideia ao grupo.",
+    "Vou explicar cada passo devagar.",
+    "Ela soube explicar muito bem."
+   ]
+  },
+  {
+   "word": "escolher",
+   "meaning": "Pegar uma opção entre duas ou mais.",
+   "examples": [
+    "Cada um pode escolher uma cor.",
+    "Preciso escolher um caminho no mapa.",
+    "Vamos escolher o melhor horário."
+   ]
+  },
+  {
+   "word": "construir",
+   "meaning": "Fazer ou montar algo aos poucos.",
+   "examples": [
+    "Vamos construir uma ponte de papel.",
+    "É divertido construir com blocos.",
+    "Podemos construir juntos um brinquedo."
+   ]
+  },
+  {
+   "word": "procurar",
+   "meaning": "Tentar achar alguma coisa.",
+   "examples": [
+    "Vamos procurar pistas no texto.",
+    "Ela gosta de procurar conchas na areia.",
+    "Preciso procurar a resposta no cartaz."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "parágrafo",
+   "meaning": "Parte de um texto que reúne ideias sobre um mesmo assunto.",
+   "examples": [
+    "O segundo parágrafo fala sobre os animais.",
+    "A professora pediu um parágrafo com cinco linhas.",
+    "Eu revisei cada parágrafo antes de entregar."
+   ]
+  },
+  {
+   "word": "adjetivo",
+   "meaning": "Palavra que indica como alguém ou algo é.",
+   "examples": [
+    "O adjetivo deixa a descrição mais clara.",
+    "Nesta frase, alegre é um adjetivo.",
+    "Cada adjetivo combina com um nome."
+   ]
+  },
+  {
+   "word": "resumo",
+   "meaning": "Texto curto com as ideias principais de outro texto.",
+   "examples": [
+    "Fiz um resumo do capítulo ontem.",
+    "O resumo ficou claro e curto.",
+    "A professora leu meu resumo para a turma."
+   ]
+  },
+  {
+   "word": "verbo",
+   "meaning": "Palavra que indica ação, estado ou mudança.",
+   "examples": [
+    "O verbo mostra a ação na frase.",
+    "Nós sublinhamos o verbo de azul.",
+    "Cada verbo tem um tempo."
+   ]
+  },
+  {
+   "word": "sílaba",
+   "meaning": "Cada parte em que uma palavra pode ser dividida na fala.",
+   "examples": [
+    "A palavra banana tem mais de uma sílaba.",
+    "A professora bateu palmas para marcar cada sílaba.",
+    "Separei a sílaba final da palavra."
+   ]
+  },
+  {
+   "word": "sinônimo",
+   "meaning": "Palavra que tem sentido parecido com outra.",
+   "examples": [
+    "Feliz é um sinônimo de contente.",
+    "O dicionário ajuda a encontrar um sinônimo.",
+    "Escrevi um sinônimo para evitar repetição."
+   ]
+  },
+  {
+   "word": "fração",
+   "meaning": "Modo de representar partes de um todo.",
+   "examples": [
+    "A fração representa uma parte da pizza.",
+    "Na prova apareceu uma fração simples.",
+    "Eu colori a fração indicada."
+   ]
+  },
+  {
+   "word": "ângulo",
+   "meaning": "Abertura formada por duas linhas que se encontram.",
+   "examples": [
+    "O ângulo reto parece um canto.",
+    "Medimos o ângulo com o transferidor.",
+    "Esse desenho tem um ângulo pequeno."
+   ]
+  },
+  {
+   "word": "área",
+   "meaning": "Tamanho da superfície de uma figura.",
+   "examples": [
+    "A área do retângulo foi calculada.",
+    "Pintamos a área dentro da figura.",
+    "A professora explicou a área no quadro."
+   ]
+  },
+  {
+   "word": "perímetro",
+   "meaning": "Medida do contorno de uma figura plana.",
+   "examples": [
+    "O perímetro soma todos os lados.",
+    "Calculei o perímetro do jardim.",
+    "O exercício pede o perímetro da figura."
+   ]
+  },
+  {
+   "word": "decimal",
+   "meaning": "Número escrito com vírgula para mostrar partes menores que a unidade.",
+   "examples": [
+    "Esse decimal tem duas casas.",
+    "Escrevi o decimal com vírgula.",
+    "O professor leu o decimal em voz alta."
+   ]
+  },
+  {
+   "word": "múltiplo",
+   "meaning": "Valor que aparece na tabuada de outro valor.",
+   "examples": [
+    "Dez é múltiplo de cinco.",
+    "Procuramos um múltiplo comum.",
+    "Cada múltiplo aparece na tabuada."
+   ]
+  },
+  {
+   "word": "gráfico",
+   "meaning": "Desenho com barras, linhas ou setores para mostrar dados.",
+   "examples": [
+    "O gráfico mostra a quantidade de chuva.",
+    "Fizemos um gráfico de barras na aula.",
+    "O gráfico ficou fácil de ler."
+   ]
+  },
+  {
+   "word": "mamífero",
+   "meaning": "Animal que costuma ter pelos e alimenta os filhotes com leite.",
+   "examples": [
+    "O golfinho é um mamífero.",
+    "Todo mamífero cuida dos filhotes por um tempo.",
+    "No cartaz, cada mamífero tinha uma foto."
+   ]
+  },
+  {
+   "word": "gravidade",
+   "meaning": "Força que puxa os objetos para baixo.",
+   "examples": [
+    "A gravidade faz a bola cair.",
+    "Sem gravidade, o pulo seria diferente.",
+    "A professora falou sobre gravidade na ciência."
+   ]
+  },
+  {
+   "word": "habitat",
+   "meaning": "Lugar onde um ser vivo encontra abrigo, alimento e espaço para viver.",
+   "examples": [
+    "A floresta é habitat de muitos animais.",
+    "Cada habitat oferece alimento e abrigo.",
+    "Pesquisamos qual habitat combina com o urso."
+   ]
+  },
+  {
+   "word": "célula",
+   "meaning": "Menor parte viva que forma o corpo dos seres vivos.",
+   "examples": [
+    "A célula forma os tecidos do corpo.",
+    "Cada célula tem uma função.",
+    "No desenho, a célula estava ampliada."
+   ]
+  },
+  {
+   "word": "mistura",
+   "meaning": "Junção de duas ou mais substâncias.",
+   "examples": [
+    "A mistura mudou de cor.",
+    "Fizemos uma mistura de água e sal.",
+    "Nem toda mistura fica igual."
+   ]
+  },
+  {
+   "word": "sólido",
+   "meaning": "Estado da matéria com forma própria.",
+   "examples": [
+    "O gelo é um sólido.",
+    "Um sólido mantém a forma.",
+    "No desenho, o cubo parece um sólido."
+   ]
+  },
+  {
+   "word": "líquido",
+   "meaning": "Estado da matéria que escorre e toma a forma do recipiente.",
+   "examples": [
+    "A água é um líquido.",
+    "Todo líquido pode escorrer.",
+    "O copo estava cheio de líquido."
+   ]
+  },
+  {
+   "word": "continente",
+   "meaning": "Grande porção de terra cercada por oceanos.",
+   "examples": [
+    "A África é um continente.",
+    "Cada continente tem muitos países.",
+    "Localizei o continente no mapa."
+   ]
+  },
+  {
+   "word": "costa",
+   "meaning": "Faixa de terra junto ao mar.",
+   "examples": [
+    "A costa tem praias e falésias.",
+    "No mapa, vimos a costa do país.",
+    "A cidade fica perto da costa."
+   ]
+  },
+  {
+   "word": "oceano",
+   "meaning": "Grande massa de água salgada.",
+   "examples": [
+    "O oceano cobre grande parte da Terra.",
+    "Um oceano pode separar continentes.",
+    "Vimos no mapa onde começa o oceano."
+   ]
+  },
+  {
+   "word": "relevo",
+   "meaning": "Conjunto de formas da superfície da terra.",
+   "examples": [
+    "O relevo da região tem serras e planícies.",
+    "No mapa físico, o relevo aparece em cores.",
+    "Estudamos como o relevo muda a paisagem."
+   ]
+  },
+  {
+   "word": "território",
+   "meaning": "Área pertencente a um país, povo ou grupo.",
+   "examples": [
+    "O território do país aparece no mapa.",
+    "Cada território tem limites.",
+    "O território pode ter montanhas e vales."
+   ]
+  },
+  {
+   "word": "teclado",
+   "meaning": "Peça do computador com botões para digitar.",
+   "examples": [
+    "O teclado tem letras e números.",
+    "Usei o teclado para digitar o trabalho.",
+    "Meu teclado está bem organizado."
+   ]
+  },
+  {
+   "word": "internet",
+   "meaning": "Rede mundial usada para buscar e trocar informações.",
+   "examples": [
+    "A internet ajuda na pesquisa escolar.",
+    "Hoje a internet estava lenta.",
+    "Aprendemos a usar a internet com cuidado."
+   ]
+  },
+  {
+   "word": "arquivo",
+   "meaning": "Conjunto de dados guardado no computador.",
+   "examples": [
+    "Salvei o arquivo na pasta certa.",
+    "O arquivo tem imagens e texto.",
+    "Enviei o arquivo para a professora."
+   ]
+  },
+  {
+   "word": "programa",
+   "meaning": "Conjunto de instruções que faz o computador realizar tarefas.",
+   "examples": [
+    "Esse programa abre desenhos simples.",
+    "O programa travou no meio da atividade.",
+    "Instalamos um programa novo no computador."
+   ]
+  },
+  {
+   "word": "analisar",
+   "meaning": "Examinar com atenção para entender melhor.",
+   "examples": [
+    "Vamos analisar a tabela juntos.",
+    "É preciso analisar os dados com calma.",
+    "A turma vai analisar o resultado."
+   ]
+  },
+  {
+   "word": "concluir",
+   "meaning": "Chegar a uma ideia depois de pensar ou observar.",
+   "examples": [
+    "Depois da leitura, posso concluir a ideia principal.",
+    "Vamos concluir a resposta em grupo.",
+    "É cedo para concluir sem observar tudo."
+   ]
+  },
+  {
+   "word": "responsável",
+   "meaning": "Que cumpre o que deve fazer e cuida das consequências.",
+   "examples": [
+    "Ser responsável ajuda em casa e na escola.",
+    "Todo aluno pode ser responsável.",
+    "Ela foi responsável ao guardar o material."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "densidade",
+   "meaning": "quantidade de massa em certo volume.",
+   "examples": [
+    "A densidade da madeira é menor que a da água.",
+    "No laboratório, densidade ajuda a identificar materiais.",
+    "A tabela mostra a densidade de cada amostra."
+   ]
+  },
+  {
+   "word": "equação",
+   "meaning": "sentença matemática com letras ou valores desconhecidos.",
+   "examples": [
+    "A equação tem uma incógnita no primeiro membro.",
+    "Resolver a equação exige atenção aos sinais.",
+    "A professora escreveu uma equação simples na lousa."
+   ]
+  },
+  {
+   "word": "razão",
+   "meaning": "comparação entre duas quantidades por divisão.",
+   "examples": [
+    "A razão entre 8 e 4 é 2.",
+    "No exercício, razão compara duas grandezas.",
+    "A razão da maquete foi escrita ao lado."
+   ]
+  },
+  {
+   "word": "probabilidade",
+   "meaning": "chance de algo acontecer.",
+   "examples": [
+    "A probabilidade de sair par é pequena.",
+    "A probabilidade muda quando os casos aumentam.",
+    "No jogo, probabilidade ajuda a prever resultados."
+   ]
+  },
+  {
+   "word": "população",
+   "meaning": "conjunto de habitantes de um lugar.",
+   "examples": [
+    "A população da cidade aumentou neste século.",
+    "A tabela mostra a população de cada município.",
+    "A população depende de nascimentos e migrações."
+   ]
+  },
+  {
+   "word": "recurso",
+   "meaning": "bem natural ou material usado para atender necessidades.",
+   "examples": [
+    "Água doce é um recurso importante para todos.",
+    "O solo é um recurso usado na agricultura.",
+    "A reserva protege cada recurso da área."
+   ]
+  },
+  {
+   "word": "erosão",
+   "meaning": "desgaste do solo pela água, vento ou gelo.",
+   "examples": [
+    "A erosão remove parte do solo da encosta.",
+    "Plantas podem reduzir a erosão no terreno.",
+    "O desenho mostra a erosão perto do rio."
+   ]
+  },
+  {
+   "word": "organismo",
+   "meaning": "ser vivo formado por partes que funcionam juntas.",
+   "examples": [
+    "Cada organismo precisa de matéria e energia.",
+    "O microscópio revelou um organismo muito pequeno.",
+    "Um organismo reage ao ambiente ao redor."
+   ]
+  },
+  {
+   "word": "experimento",
+   "meaning": "teste planejado para verificar uma ideia.",
+   "examples": [
+    "O experimento começou com materiais simples.",
+    "No relatório, anotei cada etapa do experimento.",
+    "O experimento confirmou a previsão do grupo."
+   ]
+  },
+  {
+   "word": "argumento",
+   "meaning": "ideia usada para defender uma opinião.",
+   "examples": [
+    "Seu argumento ficou claro na apresentação.",
+    "Cada argumento precisa de bons dados.",
+    "O debate melhora com um argumento bem organizado."
+   ]
+  },
+  {
+   "word": "metáfora",
+   "meaning": "comparação implícita entre coisas diferentes.",
+   "examples": [
+    "No poema, metáfora cria imagens fortes.",
+    "A turma encontrou uma metáfora no segundo verso.",
+    "Essa metáfora aproxima ideias diferentes."
+   ]
+  },
+  {
+   "word": "método",
+   "meaning": "modo organizado de fazer uma tarefa.",
+   "examples": [
+    "O método da pesquisa foi descrito no relatório.",
+    "Cada método serve para um tipo de problema.",
+    "Seguir o método evita confusão."
+   ]
+  },
+  {
+   "word": "hipótese",
+   "meaning": "explicação inicial que ainda precisa de teste.",
+   "examples": [
+    "Nossa hipótese será testada amanhã.",
+    "A hipótese mudou após a leitura dos dados.",
+    "Cada hipótese precisa ser verificada."
+   ]
+  },
+  {
+   "word": "variável",
+   "meaning": "fator que pode mudar em uma situação.",
+   "examples": [
+    "A luz foi a variável escolhida pelo grupo.",
+    "No teste, só uma variável deve mudar.",
+    "Tempo é uma variável importante nesse problema."
+   ]
+  },
+  {
+   "word": "átomo",
+   "meaning": "menor parte de um elemento químico.",
+   "examples": [
+    "Todo átomo tem núcleo e eletrosfera.",
+    "O modelo mostra um átomo de carbono.",
+    "Um átomo pode formar ligações com outros."
+   ]
+  },
+  {
+   "word": "nutriente",
+   "meaning": "substância que ajuda o corpo ou a planta a funcionar.",
+   "examples": [
+    "O rótulo informa cada nutriente do alimento.",
+    "A raiz absorve nutriente do solo.",
+    "Vitamina é um nutriente importante."
+   ]
+  },
+  {
+   "word": "ecossistema",
+   "meaning": "conjunto de seres vivos e ambiente em interação.",
+   "examples": [
+    "O lago forma um ecossistema com muitos seres.",
+    "Cada ecossistema muda com o clima local.",
+    "Poluição pode afetar um ecossistema inteiro."
+   ]
+  },
+  {
+   "word": "temperatura",
+   "meaning": "grau de calor ou frio de algo.",
+   "examples": [
+    "A temperatura caiu durante a noite.",
+    "O termômetro indica a temperatura da água.",
+    "A temperatura influencia a velocidade da reação."
+   ]
+  },
+  {
+   "word": "volume",
+   "meaning": "espaço ocupado por um corpo.",
+   "examples": [
+    "O volume do cubo foi calculado em aula.",
+    "Este frasco tem volume suficiente para o teste.",
+    "No exercício, volume aparece em centímetros cúbicos."
+   ]
+  },
+  {
+   "word": "porcentagem",
+   "meaning": "parte de cem usada para comparar valores.",
+   "examples": [
+    "A porcentagem de acertos foi alta.",
+    "No problema, porcentagem aparece no preço final.",
+    "Converter fração em porcentagem ajuda na comparação."
+   ]
+  },
+  {
+   "word": "polígono",
+   "meaning": "figura plana fechada formada por segmentos.",
+   "examples": [
+    "Triângulo é um polígono de três lados.",
+    "O polígono foi desenhado na malha.",
+    "Cada polígono tem vértices e lados."
+   ]
+  },
+  {
+   "word": "simetria",
+   "meaning": "correspondência de forma entre partes.",
+   "examples": [
+    "A borboleta mostra simetria nas asas.",
+    "No desenho, simetria deixou a figura equilibrada.",
+    "O eixo de simetria passa pelo centro."
+   ]
+  },
+  {
+   "word": "latitude",
+   "meaning": "distância de um lugar até a linha do equador.",
+   "examples": [
+    "A latitude ajuda a localizar um ponto.",
+    "Cidades na mesma latitude podem ter climas parecidos.",
+    "O mapa mostra a latitude de várias capitais."
+   ]
+  },
+  {
+   "word": "bioma",
+   "meaning": "grande conjunto de ambientes com clima e seres parecidos.",
+   "examples": [
+    "A caatinga é um bioma brasileiro.",
+    "Cada bioma tem vegetação característica.",
+    "O clima influencia o bioma de uma área."
+   ]
+  },
+  {
+   "word": "interpretar",
+   "meaning": "entender e explicar o sentido de algo.",
+   "examples": [
+    "Precisamos interpretar a charge com atenção.",
+    "Vou interpretar os dados antes de responder.",
+    "Ler devagar ajuda a interpretar o enunciado."
+   ]
+  },
+  {
+   "word": "justificar",
+   "meaning": "apresentar razões para sustentar uma resposta.",
+   "examples": [
+    "É preciso justificar cada resposta.",
+    "O grupo vai justificar a escolha do material.",
+    "Saber justificar fortalece a resposta final."
+   ]
+  },
+  {
+   "word": "registrar",
+   "meaning": "anotar informação para guardar ou acompanhar.",
+   "examples": [
+    "Vamos registrar o resultado na tabela.",
+    "O aplicativo permite registrar cada etapa.",
+    "É melhor registrar os dados para evitar esquecimento."
+   ]
+  },
+  {
+   "word": "classificar",
+   "meaning": "separar em grupos por características comuns.",
+   "examples": [
+    "A tarefa pede classificar os seres por grupos.",
+    "Vamos classificar as rochas pela origem.",
+    "Aprender a classificar ajuda a organizar a informação."
+   ]
+  },
+  {
+   "word": "deduzir",
+   "meaning": "chegar a uma ideia com base em pistas.",
+   "examples": [
+    "Dá para deduzir a regra da sequência.",
+    "O leitor pode deduzir o sentido pelo contexto.",
+    "Sem pressa, é mais fácil deduzir a resposta."
+   ]
+  },
+  {
+   "word": "estimar",
+   "meaning": "calcular um valor aproximado.",
+   "examples": [
+    "Vamos estimar a altura da torre.",
+    "O problema pede estimar o resultado mentalmente.",
+    "Antes da conta, tente estimar um valor."
+   ]
+  },
+  {
+   "word": "relacionar",
+   "meaning": "mostrar ligação entre duas ou mais coisas.",
+   "examples": [
+    "A atividade pede relacionar causa e efeito.",
+    "Quero relacionar o mapa com o texto.",
+    "Saber relacionar ideias ajuda na revisão."
+   ]
+  },
+  {
+   "word": "proporcional",
+   "meaning": "que varia na mesma relação que outro valor.",
+   "examples": [
+    "O aumento foi proporcional ao tempo.",
+    "Em escala, o desenho fica proporcional ao objeto.",
+    "Nem todo crescimento é proporcional nesse caso."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "molécula",
+   "meaning": "Conjunto de átomos ligados que forma uma substância.",
+   "examples": [
+    "Cada molécula de água tem dois hidrogênios.",
+    "A professora desenhou uma molécula na tela.",
+    "Uma molécula pode ser representada por um modelo."
+   ]
+  },
+  {
+   "word": "catalisador",
+   "meaning": "Substância que acelera uma reação sem ser consumida.",
+   "examples": [
+    "O manganês funciona como catalisador nessa reação.",
+    "Sem catalisador, o processo ficou mais lento.",
+    "O relatório explica o papel do catalisador no ensaio."
+   ]
+  },
+  {
+   "word": "função",
+   "meaning": "Relação que associa cada entrada a uma única saída.",
+   "examples": [
+    "A função cresce quando x aumenta.",
+    "O domínio da função aparece no enunciado.",
+    "No exercício, cada função tem uma regra."
+   ]
+  },
+  {
+   "word": "coeficiente",
+   "meaning": "Número que multiplica uma grandeza em uma expressão.",
+   "examples": [
+    "O coeficiente de x vale três.",
+    "Mudando o coeficiente, a reta fica mais inclinada.",
+    "O professor pediu o coeficiente angular."
+   ]
+  },
+  {
+   "word": "sustentabilidade",
+   "meaning": "Uso equilibrado do meio para durar no futuro.",
+   "examples": [
+    "A sustentabilidade orienta o projeto da feira científica.",
+    "A empresa citou sustentabilidade no relatório anual.",
+    "O debate sobre sustentabilidade envolveu toda a classe."
+   ]
+  },
+  {
+   "word": "eficiência",
+   "meaning": "Capacidade de obter bom resultado com pouco desperdício.",
+   "examples": [
+    "A eficiência do motor foi comparada em laboratório.",
+    "O estudo mostrou maior eficiência no segundo modelo.",
+    "A eficiência do sistema depende da manutenção."
+   ]
+  },
+  {
+   "word": "tema",
+   "meaning": "Assunto principal desenvolvido em uma obra ou discussão.",
+   "examples": [
+    "O tema do romance aparece no primeiro capítulo.",
+    "Em redação, o tema exige leitura atenta.",
+    "A classe debateu o tema central do poema."
+   ]
+  },
+  {
+   "word": "ironia",
+   "meaning": "Modo de dizer o contrário para produzir efeito crítico.",
+   "examples": [
+    "A ironia do conto aparece no final.",
+    "Sem contexto, a ironia pode passar despercebida.",
+    "O leitor percebe a ironia na fala da personagem."
+   ]
+  },
+  {
+   "word": "significativo",
+   "meaning": "Que tem importância clara ou valor expressivo.",
+   "examples": [
+    "Houve aumento significativo na produção mensal.",
+    "O resultado foi significativo para a pesquisa.",
+    "Um detalhe significativo alterou a leitura do texto."
+   ]
+  },
+  {
+   "word": "consequência",
+   "meaning": "Resultado que acontece por causa de um fato.",
+   "examples": [
+    "A consequência da poluição afeta o solo.",
+    "Toda escolha traz consequência para o projeto.",
+    "O texto analisa consequência econômica da seca."
+   ]
+  },
+  {
+   "word": "pressuposto",
+   "meaning": "Ideia aceita antes da análise ou da prova.",
+   "examples": [
+    "O argumento parte de um pressuposto discutível.",
+    "Sem esse pressuposto, a conclusão muda.",
+    "O autor esclarece cada pressuposto do ensaio."
+   ]
+  },
+  {
+   "word": "teorema",
+   "meaning": "Proposição demonstrada por raciocínio lógico.",
+   "examples": [
+    "O teorema foi demonstrado em poucas etapas.",
+    "A prova do teorema exige atenção.",
+    "Cada teorema do capítulo tem um exemplo."
+   ]
+  },
+  {
+   "word": "amostra",
+   "meaning": "Pequena parte usada para representar o todo.",
+   "examples": [
+    "A amostra foi retirada do lago com cuidado.",
+    "Cada amostra recebeu uma etiqueta.",
+    "A amostra precisa representar o conjunto."
+   ]
+  },
+  {
+   "word": "reação",
+   "meaning": "Transformação causada pelo encontro entre substâncias.",
+   "examples": [
+    "A reação liberou calor rapidamente.",
+    "O esquema mostra cada etapa da reação.",
+    "Sem luz, a reação ocorreu mais devagar."
+   ]
+  },
+  {
+   "word": "solvente",
+   "meaning": "Substância capaz de dissolver outra.",
+   "examples": [
+    "A água atua como solvente em muitas misturas.",
+    "O laboratório separou o solvente do soluto.",
+    "O solvente evaporou antes da medição."
+   ]
+  },
+  {
+   "word": "algoritmo",
+   "meaning": "Sequência de passos para resolver um problema.",
+   "examples": [
+    "O algoritmo ordena os dados em segundos.",
+    "Cada algoritmo segue passos definidos.",
+    "O erro estava na última linha do algoritmo."
+   ]
+  },
+  {
+   "word": "matriz",
+   "meaning": "Tabela retangular de números organizada em linhas e colunas.",
+   "examples": [
+    "A matriz tem três linhas e duas colunas.",
+    "O determinante dessa matriz é zero.",
+    "A matriz representa o sistema linear."
+   ]
+  },
+  {
+   "word": "vetor",
+   "meaning": "Objeto matemático com módulo, direção e sentido.",
+   "examples": [
+    "O vetor indica direção e intensidade.",
+    "No desenho, cada vetor parte da origem.",
+    "Somar um vetor ao outro muda o resultado."
+   ]
+  },
+  {
+   "word": "cronologia",
+   "meaning": "Ordem temporal em que os fatos se sucedem.",
+   "examples": [
+    "A cronologia dos fatos ficou clara no resumo.",
+    "O filme altera a cronologia para criar suspense.",
+    "A cronologia ajuda a entender o processo histórico."
+   ]
+  },
+  {
+   "word": "enredo",
+   "meaning": "Conjunto de acontecimentos que compõe a trama.",
+   "examples": [
+    "O enredo apresenta conflito e resolução.",
+    "Neste conto, o enredo avança rapidamente.",
+    "O filme tem enredo simples, mas eficaz."
+   ]
+  },
+  {
+   "word": "tese",
+   "meaning": "Ideia principal defendida com argumentos.",
+   "examples": [
+    "A tese do artigo aparece na introdução.",
+    "Cada parágrafo precisa sustentar a tese.",
+    "O grupo identificou a tese principal."
+   ]
+  },
+  {
+   "word": "inferir",
+   "meaning": "Tirar uma conclusão a partir de dados ou pistas.",
+   "examples": [
+    "É possível inferir o sentido pela comparação.",
+    "O leitor deve inferir a causa do conflito.",
+    "Sem dados suficientes, não convém inferir nada."
+   ]
+  },
+  {
+   "word": "refutar",
+   "meaning": "Mostrar que uma ideia não se sustenta.",
+   "examples": [
+    "O segundo gráfico ajuda a refutar a afirmação.",
+    "Faltou informação para refutar a alegação.",
+    "O autor tentou refutar a crítica com dados."
+   ]
+  },
+  {
+   "word": "contrastar",
+   "meaning": "Comparar destacando diferenças importantes.",
+   "examples": [
+    "O exercício pede contrastar duas teorias.",
+    "O professor sugeriu contrastar campo e cidade.",
+    "É útil contrastar os resultados antes da conclusão."
+   ]
+  },
+  {
+   "word": "plausível",
+   "meaning": "Que parece aceitável ou provável.",
+   "examples": [
+    "A explicação parece plausível diante dos dados.",
+    "O texto oferece uma leitura plausível do poema.",
+    "Sem apoio suficiente, a ideia não soa plausível."
+   ]
+  },
+  {
+   "word": "ambíguo",
+   "meaning": "Que permite mais de um sentido.",
+   "examples": [
+    "O pronome deixou o enunciado ambíguo.",
+    "Um final ambíguo permite várias leituras.",
+    "O comentário ficou ambíguo sem pontuação."
+   ]
+  },
+  {
+   "word": "explícito",
+   "meaning": "Dito de modo direto e sem dúvida.",
+   "examples": [
+    "O objetivo do estudo ficou explícito no resumo.",
+    "O aviso deve ser explícito para evitar dúvidas.",
+    "No artigo, o autor foi explícito sobre o procedimento."
+   ]
+  },
+  {
+   "word": "gradual",
+   "meaning": "Que acontece aos poucos, sem mudança brusca.",
+   "examples": [
+    "O aquecimento foi gradual ao longo da manhã.",
+    "A recuperação do solo é um processo gradual.",
+    "O aumento gradual reduziu o impacto."
+   ]
+  },
+  {
+   "word": "dispersão",
+   "meaning": "Espalhamento de valores em torno de um centro.",
+   "examples": [
+    "A dispersão dos dados foi pequena.",
+    "O gráfico revela grande dispersão entre as medidas.",
+    "Em estatística, a dispersão indica variabilidade."
+   ]
+  },
+  {
+   "word": "biodiversidade",
+   "meaning": "Variedade de seres vivos em um ambiente.",
+   "examples": [
+    "A biodiversidade da floresta depende da conservação.",
+    "O texto relaciona biodiversidade e equilíbrio ecológico.",
+    "Preservar a biodiversidade é uma meta global."
+   ]
+  },
+  {
+   "word": "escassez",
+   "meaning": "Falta ou quantidade insuficiente de algo.",
+   "examples": [
+    "A escassez de água preocupa a região.",
+    "O relatório discute escassez de matérias-primas.",
+    "Em economia, escassez influencia preços."
+   ]
+  },
+  {
+   "word": "demanda",
+   "meaning": "Quantidade procurada de um bem ou serviço.",
+   "examples": [
+    "A demanda por transporte cresce no verão.",
+    "O gráfico mostra queda na demanda interna.",
+    "A empresa ajustou a produção à demanda."
+   ]
+  }
+ ]
+}

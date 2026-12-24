@@ -85,6 +85,8 @@ const nextConfig: NextConfig = {
     "/api/invaders": ["./public/play-content/*/invaders.json"],
     "/api/admin/invaders-pics": ["./public/play-content/*/invaders.json"],
     "/api/journey": ["./public/play-content/*/play-words.json"],
+    // The words of the grade in every UI language beyond he/en (lib/journey/grade-words.ts).
+    "/api/play/level-words": ["./public/play-content/*/level-words.json"],
   },
   // The review addresses of the new landing pages became the real pages
   // (Gadi 2026-10-07): keep any shared review link working.

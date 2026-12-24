@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "aralin",
+   "meaning": "Ito ang paksa sa klase.",
+   "examples": [
+    "May bagong aralin kami ngayon.",
+    "Madali ang aralin sa klase.",
+    "Binasa ko ang aralin kahapon."
+   ]
+  },
+  {
+   "word": "pisara",
+   "meaning": "Ito ang patag na bagay na sinusulatan sa harap ng klase.",
+   "examples": [
+    "Malinis ang pisara sa silid.",
+    "Gumuhit ako sa pisara.",
+    "Nasa harap ang pisara."
+   ]
+  },
+  {
+   "word": "gunting",
+   "meaning": "Ito ang gamit sa pagputol ng karton o sinulid.",
+   "examples": [
+    "Iabot mo ang gunting dito.",
+    "Nasa kahon ang gunting.",
+    "Gamit ko ang gunting sa gawain."
+   ]
+  },
+  {
+   "word": "pandikit",
+   "meaning": "Ito ang gamit para magsama ang dalawang piraso.",
+   "examples": [
+    "Kunin mo ang pandikit sa bag.",
+    "May pandikit sa estante.",
+    "Ginamit ko ang pandikit sa proyekto."
+   ]
+  },
+  {
+   "word": "bilang",
+   "meaning": "Ito ang tanda para sa dami o puwesto.",
+   "examples": [
+    "Tingnan mo ang bilang lima.",
+    "Hanapin ang bilang sa card.",
+    "Anong bilang ang kasunod?"
+   ]
+  },
+  {
+   "word": "dagdag",
+   "meaning": "Ito ay paglalagay ng mas marami.",
+   "examples": [
+    "May dagdag na kendi sa supot.",
+    "Gawin ang dagdag sa kuwaderno.",
+    "Madali ang dagdag na tanong."
+   ]
+  },
+  {
+   "word": "bawas",
+   "meaning": "Ito ay pag-alis ng kaunti sa dami.",
+   "examples": [
+    "May bawas na piraso sa plato.",
+    "Gawin ang bawas sa kuwaderno.",
+    "Madali ang bawas na gawain."
+   ]
+  },
+  {
+   "word": "hugis",
+   "meaning": "Ito ang anyo ng isang bagay.",
+   "examples": [
+    "Tingnan ang hugis ng dahon.",
+    "Iguhit mo ang hugis sa kahon.",
+    "Iba ang hugis ng biskwit."
+   ]
+  },
+  {
+   "word": "bilog",
+   "meaning": "Ganito ang anyo na paikot at walang sulok.",
+   "examples": [
+    "May bilog sa card.",
+    "Ang biskwit ko ay bilog.",
+    "Hanapin ang bilog sa kahon."
+   ]
+  },
+  {
+   "word": "parisukat",
+   "meaning": "Ganito ang anyo na may apat na magkakapantay na gilid.",
+   "examples": [
+    "Iguhit ang parisukat sa kuwaderno.",
+    "May parisukat sa bandila.",
+    "Ang kahon ay parisukat."
+   ]
+  },
+  {
+   "word": "tatsulok",
+   "meaning": "Ganito ang anyo na may tatlong sulok.",
+   "examples": [
+    "May tatsulok sa larawan.",
+    "Iguhit ang tatsulok sa kahon.",
+    "Ang karatula ay tatsulok."
+   ]
+  },
+  {
+   "word": "haba",
+   "meaning": "Ito ang layo mula sa isang dulo hanggang sa kabila.",
+   "examples": [
+    "Sukatin ang haba ng lubid.",
+    "Pareho ba ang haba ng dalawang patpat?",
+    "Tingnan ang haba sa kahon."
+   ]
+  },
+  {
+   "word": "pantay",
+   "meaning": "Ganito kapag magkapareho ang taas, haba, o dami.",
+   "examples": [
+    "Ang guhit ay pantay sa magkabilang gilid.",
+    "Gawing pantay ang dalawang tumpok.",
+    "Ang hati ng tinapay ay pantay."
+   ]
+  },
+  {
+   "word": "oras",
+   "meaning": "Ito ang sukat ng pagdaan ng sandali.",
+   "examples": [
+    "Alam ko ang oras ng klase.",
+    "Tingnan mo ang oras sa relo.",
+    "Maaga pa ang oras ng uwian."
+   ]
+  },
+  {
+   "word": "panahon",
+   "meaning": "Ito ang lagay ng init, lamig, at hangin sa paligid.",
+   "examples": [
+    "Malamig ang panahon ngayon.",
+    "Iba ang panahon sa bawat lugar.",
+    "Mainit ang panahon sa tanghali."
+   ]
+  },
+  {
+   "word": "bahaghari",
+   "meaning": "Ito ang makulay na guhit sa langit.",
+   "examples": [
+    "May bahaghari sa langit.",
+    "Makulay ang bahaghari sa larawan.",
+    "Tuwang-tuwa ako sa bahaghari."
+   ]
+  },
+  {
+   "word": "hamog",
+   "meaning": "Ito ang maliliit na patak sa damo tuwing umaga.",
+   "examples": [
+    "May hamog sa damo.",
+    "Malamig ang hamog sa umaga.",
+    "Kita ang hamog sa bakuran."
+   ]
+  },
+  {
+   "word": "ilog",
+   "meaning": "Ito ang mahabang daluyan ng tubig.",
+   "examples": [
+    "Malinis ang ilog sa baryo.",
+    "May bangka sa ilog.",
+    "Mahaba ang ilog na iyon."
+   ]
+  },
+  {
+   "word": "bakuran",
+   "meaning": "Ito ang bukas na bahagi sa tabi o likod ng tirahan.",
+   "examples": [
+    "Malinis ang bakuran namin.",
+    "May paso sa bakuran.",
+    "Naglaro kami sa bakuran."
+   ]
+  },
+  {
+   "word": "lusak",
+   "meaning": "Ito ang basang lupa na malambot at madumi.",
+   "examples": [
+    "May lusak sa daan.",
+    "Iwasan ang lusak sa gilid.",
+    "Madulas ang lusak pagkatapos ng ambon."
+   ]
+  },
+  {
+   "word": "hangin",
+   "meaning": "Ito ay dumadaloy na hindi nakikita pero nararamdaman.",
+   "examples": [
+    "Malamig ang hangin sa labas.",
+    "Malakas ang hangin mamaya.",
+    "Pumasok ang hangin sa silid."
+   ]
+  },
+  {
+   "word": "bangketa",
+   "meaning": "Ito ang daanan ng tao sa gilid ng kalsada.",
+   "examples": [
+    "Dumaan kami sa bangketa.",
+    "Malinis ang bangketa sa tapat.",
+    "Tahimik ang bangketa sa umaga."
+   ]
+  },
+  {
+   "word": "tawiran",
+   "meaning": "Dito ligtas na dumaraan ang tao sa kabilang gilid.",
+   "examples": [
+    "Tumayo kami sa tawiran.",
+    "May guhit sa tawiran.",
+    "Ligtas ang tawiran para sa tao."
+   ]
+  },
+  {
+   "word": "sasakyan",
+   "meaning": "Ito ang gamit sa pagpunta sa ibang lugar.",
+   "examples": [
+    "Maraming sasakyan sa kalsada.",
+    "Hintayin ang sasakyan dito.",
+    "Malinis ang sasakyan namin."
+   ]
+  },
+  {
+   "word": "ngipin",
+   "meaning": "Ito ang matitigas na bahagi sa loob ng bibig na gamit sa pagnguya.",
+   "examples": [
+    "Malinis ang ngipin ko.",
+    "Magsipilyo ka ng ngipin.",
+    "Ipinakita niya ang ngipin."
+   ]
+  },
+  {
+   "word": "pahinga",
+   "meaning": "Ito ang pagtigil muna para lumuwag ang pakiramdam at katawan.",
+   "examples": [
+    "May pahinga kami mamaya.",
+    "Kailangan ko ng pahinga.",
+    "Pagkatapos ng laro, pahinga muna tayo."
+   ]
+  },
+  {
+   "word": "ehersisyo",
+   "meaning": "Ito ang paggalaw ng katawan para sumigla at lumakas.",
+   "examples": [
+    "May ehersisyo kami sa umaga.",
+    "Sabay-sabay ang ehersisyo sa plasa.",
+    "Mahalaga ang ehersisyo para sa bata."
+   ]
+  },
+  {
+   "word": "inom",
+   "meaning": "Ilagay sa bibig at lunukin ang tubig.",
+   "examples": [
+    "Kapag nauuhaw, inom muna.",
+    "Sa pahinga, inom ka ng tubig.",
+    "Pagkatapos maglaro, inom ng tubig."
+   ]
+  },
+  {
+   "word": "lungkot",
+   "meaning": "Ito ang pakiramdam kapag gusto mong tumahimik at umiyak.",
+   "examples": [
+    "May lungkot sa mukha niya.",
+    "Nawala ang lungkot ko.",
+    "Kapag sabay tayo, wala ang lungkot."
+   ]
+  },
+  {
+   "word": "malinis",
+   "meaning": "Walang dumi at maayos tingnan.",
+   "examples": [
+    "Ang silid namin ay malinis.",
+    "Ang damit ko ay malinis.",
+    "Gusto ko ang malinis na bakuran."
+   ]
+  },
+  {
+   "word": "maingat",
+   "meaning": "Kumikilos nang dahan-dahan para walang masira.",
+   "examples": [
+    "Ang bata ay maingat sa baso.",
+    "Sa hagdan ay maingat ang bata.",
+    "Maging maingat sa pagtawid."
+   ]
+  },
+  {
+   "word": "matapang",
+   "meaning": "Hindi agad natatakot sa mahirap na bagay.",
+   "examples": [
+    "Ang batang iyon ay matapang.",
+    "Sa dula ay matapang ang bida.",
+    "Kapag sumasagot siya, matapang ang kilos niya."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "pangungusap",
+   "meaning": "Ito ay mga salitang buo ang diwa.",
+   "examples": [
+    "Basahin ang pangungusap sa kahon.",
+    "Isulat ang pangungusap sa kuwaderno.",
+    "May limang salita ang pangungusap na ito."
+   ]
+  },
+  {
+   "word": "kuwento",
+   "meaning": "Ito ay salaysay ng mga pangyayari.",
+   "examples": [
+    "Maganda ang kuwento sa ating babasahin.",
+    "Gumawa kami ng kuwento tungkol sa palengke.",
+    "Malinaw ang kuwento sa pahinang ito."
+   ]
+  },
+  {
+   "word": "tugma",
+   "meaning": "Ito ay pagkakapareho ng tunog sa hulihan ng salita.",
+   "examples": [
+    "May tugma ang huling salita sa tula.",
+    "Hanapin mo ang tugma ng bawat linya.",
+    "Madaling tandaan ang tugma sa awit."
+   ]
+  },
+  {
+   "word": "talata",
+   "meaning": "Ito ay pangkat ng mga pangungusap tungkol sa iisang paksa.",
+   "examples": [
+    "Basahin ang unang talata ng akda.",
+    "Maikli ang talata sa pahinang ito.",
+    "Bawat talata ay may sariling paksa."
+   ]
+  },
+  {
+   "word": "diwa",
+   "meaning": "Ito ang pangunahing mensahe o kaisipan.",
+   "examples": [
+    "Ang diwa ng kuwento ay pagtutulungan.",
+    "Hanapin ang diwa ng binasa natin.",
+    "Malinaw ang diwa ng tula sa huling linya."
+   ]
+  },
+  {
+   "word": "alamat",
+   "meaning": "Ito ay kuwentong bayan tungkol sa pinagmulan ng isang bagay o lugar.",
+   "examples": [
+    "Binasa namin ang alamat sa klase.",
+    "Kilala ang alamat ng pinya sa maraming bata.",
+    "May aral ang alamat na ito."
+   ]
+  },
+  {
+   "word": "bugtong",
+   "meaning": "Ito ay palaisipan na pahulaan ang sagot.",
+   "examples": [
+    "Nakaaaliw ang bugtong sa paligsahan.",
+    "Sasagutin namin ang bugtong pagkatapos ng awit.",
+    "Naisip ko agad ang sagot sa bugtong."
+   ]
+  },
+  {
+   "word": "kalahati",
+   "meaning": "Ito ang isa sa dalawang magkasinglaki na bahagi.",
+   "examples": [
+    "Ang kalahati ng tinapay ay nasa plato.",
+    "Isulat ang kalahati ng labindalawa.",
+    "Natira ang kalahati ng tubig sa baso."
+   ]
+  },
+  {
+   "word": "suma",
+   "meaning": "Ito ang kinalabasan kapag pinagsama ang mga dami.",
+   "examples": [
+    "Ang suma ay nasa dulo ng hanay.",
+    "Kunin ang suma ng 8 at 6.",
+    "Tama ang suma sa iyong sagot."
+   ]
+  },
+  {
+   "word": "sukat",
+   "meaning": "Ito ang laki o dami ng isang bagay.",
+   "examples": [
+    "Ang sukat ng tela ay isang metro.",
+    "Malinaw ang sukat ng silid sa talaan.",
+    "Tingnan ang sukat ng dalawang kahon."
+   ]
+  },
+  {
+   "word": "pagitan",
+   "meaning": "Ito ang puwang na nasa gitna ng dalawang bagay o numero.",
+   "examples": [
+    "May pagitan ang dalawang kahon sa estante.",
+    "Isulat ang nasa pagitan ng 4 at 6.",
+    "Umupo ka sa pagitan ng dalawang kaklase."
+   ]
+  },
+  {
+   "word": "timbang",
+   "meaning": "Ito ang bigat ng isang bagay.",
+   "examples": [
+    "Ang timbang ng mangga ay isang kilo.",
+    "Sinukat namin ang timbang ng gulay.",
+    "Magkaiba ang timbang ng dalawang bag."
+   ]
+  },
+  {
+   "word": "ugat",
+   "meaning": "Ito ang bahaging sumisipsip ng tubig mula sa lupa.",
+   "examples": [
+    "Makapal ang ugat ng halaman.",
+    "Kulay puti ang ugat sa paso.",
+    "Lumabas ang ugat sa basang lupa."
+   ]
+  },
+  {
+   "word": "binhi",
+   "meaning": "Ito ang maliit na bahagi ng halaman na puwedeng itanim.",
+   "examples": [
+    "Ilagay ang binhi sa paso.",
+    "Maliit ang binhi ng kamatis.",
+    "Mabilis tumubo ang binhi sa mamasa-masang lupa."
+   ]
+  },
+  {
+   "word": "insekto",
+   "meaning": "Ito ay munting hayop na may anim na paa.",
+   "examples": [
+    "May insekto sa dahon ng pechay.",
+    "Pinagmasdan namin ang insekto sa hardin.",
+    "Gumuhit siya ng insekto sa kuwaderno."
+   ]
+  },
+  {
+   "word": "sanga",
+   "meaning": "Ito ang bahaging tumutubo mula sa katawan ng halaman.",
+   "examples": [
+    "May bunga sa sanga ng mangga.",
+    "Mahaba ang sanga ng santol.",
+    "Nakita namin ang sanga sa gawing kanan."
+   ]
+  },
+  {
+   "word": "bukal",
+   "meaning": "Dito lumalabas mula sa lupa ang malinaw na tubig.",
+   "examples": [
+    "Malamig ang bukal sa may gubat.",
+    "Doon kumukuha ng tubig sa bukal ang mga tao.",
+    "May malapit na bukal sa nayon."
+   ]
+  },
+  {
+   "word": "mapa",
+   "meaning": "Ito ang guhit na nagpapakita kung saan matatagpuan ang mga lugar.",
+   "examples": [
+    "Tingnan ang mapa ng lalawigan.",
+    "Kulayan mo ang mapa ng pulo.",
+    "Nasa dingding ang mapa sa silid."
+   ]
+  },
+  {
+   "word": "lawa",
+   "meaning": "Ito ay malaking tubigan na napapaligiran ng lupa.",
+   "examples": [
+    "Tahimik ang lawa sa umaga.",
+    "May bangka sa lawa malapit sa pampang.",
+    "Makikita sa mapa ang lawa sa gitna."
+   ]
+  },
+  {
+   "word": "nayon",
+   "meaning": "Ito ay maliit na pamayanan.",
+   "examples": [
+    "Tahimik ang nayon sa gabi.",
+    "Maraming taniman sa nayon.",
+    "Nasa paanan ng burol ang nayon."
+   ]
+  },
+  {
+   "word": "bundok",
+   "meaning": "Ito ay mataas na anyong-lupa.",
+   "examples": [
+    "Mataas ang bundok sa malayo.",
+    "Makikita ang bundok sa silangan.",
+    "May malamig na simoy sa bundok."
+   ]
+  },
+  {
+   "word": "pulo",
+   "meaning": "Ito ay lupang napapaligiran ng tubig.",
+   "examples": [
+    "Maliit ang pulo sa larawan.",
+    "May parola sa pulo sa dulo ng look.",
+    "Nasa timog ang pulo sa mapa."
+   ]
+  },
+  {
+   "word": "masipag",
+   "meaning": "Mahilig gumawa at hindi agad sumusuko sa gawain.",
+   "examples": [
+    "Ang masipag na bata ay maagang natatapos.",
+    "Nanatiling masipag ang pangkat sa proyekto.",
+    "Kilala siyang masipag sa silid-aralan."
+   ]
+  },
+  {
+   "word": "masunurin",
+   "meaning": "Nakikinig at gumagawa ng tama ayon sa bilin.",
+   "examples": [
+    "Ang masunurin na bata ay nakikinig sa tagubilin.",
+    "Nanatiling masunurin ang bunso sa pila.",
+    "Kilala siyang masunurin sa loob ng silid."
+   ]
+  },
+  {
+   "word": "patas",
+   "meaning": "Magkapareho ang turing sa bawat isa.",
+   "examples": [
+    "Patas ang hatian ng kendi.",
+    "Gusto namin ang patas na laro.",
+    "Ang patas na pasya ay tinanggap ng lahat."
+   ]
+  },
+  {
+   "word": "wasto",
+   "meaning": "Ito ay tama at hindi mali.",
+   "examples": [
+    "Wasto ang sagot mo sa ikalawang tanong.",
+    "Piliin ang wasto na paraan sa gawain.",
+    "Naging wasto ang sukat matapos ulitin."
+   ]
+  },
+  {
+   "word": "magiliw",
+   "meaning": "Palakaibigan at maayos makitungo sa iba.",
+   "examples": [
+    "Magiliw ang bati ng tindera.",
+    "Ang magiliw na kaklase ay marunong makinig.",
+    "Nanatiling magiliw ang tagapagsalita."
+   ]
+  },
+  {
+   "word": "payapa",
+   "meaning": "Tahimik at walang gulo.",
+   "examples": [
+    "Payapa ang paligid ng paaralan sa hapon.",
+    "Naging payapa ang silid matapos ang awit.",
+    "Masarap magbasa sa payapa na sulok."
+   ]
+  },
+  {
+   "word": "tipon",
+   "meaning": "Ilagay nang magkakasama sa isang lugar.",
+   "examples": [
+    "Tipon ang mga tansan sa garapon.",
+    "Tipon ang dahon sa isang bunton.",
+    "Tipon muna ang gamit bago umuwi."
+   ]
+  },
+  {
+   "word": "tanim",
+   "meaning": "Ilagay sa lupa upang tumubo.",
+   "examples": [
+    "Tanim ang binhi sa paso.",
+    "Tanim ng pechay sa likod ng silid.",
+    "Tanim muna ng sibuyas sa kahon."
+   ]
+  },
+  {
+   "word": "lutas",
+   "meaning": "Hanapin ang tamang sagot sa suliranin o tanong.",
+   "examples": [
+    "Lutas ang palaisipan sa pahina.",
+    "Lutas natin ang tanong bago maglaro.",
+    "Lutas ang suliranin gamit ang guhit."
+   ]
+  },
+  {
+   "word": "hanap",
+   "meaning": "Subukang makita o makuha ang isang bagay.",
+   "examples": [
+    "Hanap ng salita sa kahon.",
+    "Hanap mo ang kapares ng larawan.",
+    "Hanap tayo ng tahimik na sulok."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "pang-uri",
+   "meaning": "Salitang naglalarawan sa tao, hayop, bagay, o lugar.",
+   "examples": [
+    "Tinukoy namin ang pang-uri sa ikalawang pangungusap.",
+    "Sa talaan, ang pang-uri ay naglalarawan ng kulay.",
+    "Madaling makita ang pang-uri sa maikling tula."
+   ]
+  },
+  {
+   "word": "pandiwa",
+   "meaning": "Salitang nagsasaad ng kilos o galaw.",
+   "examples": [
+    "Hinanap ko ang pandiwa sa unang pangungusap.",
+    "Sa usapan, ang pandiwa ay nagsasabi ng kilos.",
+    "Nilagyan namin ng bilog ang pandiwa sa papel."
+   ]
+  },
+  {
+   "word": "panghalip",
+   "meaning": "Salitang ginagamit kapalit ng ngalan ng tao, hayop, bagay, o lugar.",
+   "examples": [
+    "Pinalitan ng panghalip ang pangalan sa talata.",
+    "Sa gawain, ang panghalip ay tumutukoy sa naunang ngalan.",
+    "Isinulat ko ang panghalip sa tamang puwang."
+   ]
+  },
+  {
+   "word": "pang-abay",
+   "meaning": "Salitang nagdaragdag ng turing sa kilos o katangian.",
+   "examples": [
+    "Tinukoy namin ang pang-abay sa bawat pangungusap.",
+    "Sa talahanayan, ang pang-abay ay naglalarawan ng kilos.",
+    "Mas malinaw ang diwa kapag tama ang pang-abay."
+   ]
+  },
+  {
+   "word": "paksa",
+   "meaning": "Ito ang pangunahing bagay na pinag-uusapan sa teksto o usapan.",
+   "examples": [
+    "Nahanap namin ang paksa ng binasang teksto.",
+    "Malinaw ang paksa ng sanaysay na binasa namin.",
+    "Bago sumulat, piliin muna ang paksa."
+   ]
+  },
+  {
+   "word": "balangkas",
+   "meaning": "Ayos ng mahahalagang punto bago magsulat o magsalita.",
+   "examples": [
+    "Gumawa kami ng balangkas bago sumulat.",
+    "Nakatulong ang balangkas sa pag-aayos ng ideya.",
+    "Sa pisara, ipinakita ng guro ang balangkas."
+   ]
+  },
+  {
+   "word": "lagom",
+   "meaning": "Maikling paglalahad ng pinakamahalagang ideya.",
+   "examples": [
+    "Sa dulo ng ulat, may lagom ng mahahalagang punto.",
+    "Binasa ko ang lagom bago sagutin ang tanong.",
+    "Maikli ngunit malinaw ang lagom ng aralin."
+   ]
+  },
+  {
+   "word": "sanaysay",
+   "meaning": "Sulat na nagpapahayag ng kaisipan tungkol sa isang paksa.",
+   "examples": [
+    "Nagsulat kami ng sanaysay tungkol sa kalikasan.",
+    "Binasa ng klase ang sanaysay sa aklat.",
+    "May pamagat ang sanaysay na ipinasa ko."
+   ]
+  },
+  {
+   "word": "praksiyon",
+   "meaning": "Bilang na nagpapakita ng bahagi ng isang buo.",
+   "examples": [
+    "Sa pagsusulit, may tanong tungkol sa praksiyon.",
+    "Iginuhit namin ang praksiyon sa bilog na hugis.",
+    "Mas naunawaan ko ang praksiyon sa tulong ng larawan."
+   ]
+  },
+  {
+   "word": "anggulo",
+   "meaning": "Sukat ng layo ng dalawang guhit na nagtatagpo.",
+   "examples": [
+    "Sinukat namin ang anggulo gamit ang panukat.",
+    "May tamang anggulo sa sulok ng papel.",
+    "Sa pagguhit, mahalaga ang anggulo ng bawat linya."
+   ]
+  },
+  {
+   "word": "lawak",
+   "meaning": "Sukat ng laki ng ibabaw ng isang lugar o hugis.",
+   "examples": [
+    "Kinalkula namin ang lawak ng bakuran.",
+    "Mas malaki ang lawak ng parihaba kaysa sa una.",
+    "Nahanap ko ang lawak sa pamamagitan ng pormula."
+   ]
+  },
+  {
+   "word": "perimetro",
+   "meaning": "Kabuuang haba ng gilid ng isang hugis.",
+   "examples": [
+    "Kinuwenta namin ang perimetro ng hardin.",
+    "Iba ang perimetro at lawak ng hugis.",
+    "Sa takdang-aralin, may perimetro ng parihaba."
+   ]
+  },
+  {
+   "word": "numerador",
+   "meaning": "Bilang sa itaas ng guhit sa praksiyon.",
+   "examples": [
+    "Sa praksiyon na isa sa tatlo, ang numerador ay isa.",
+    "Isulat ang numerador sa itaas ng guhit.",
+    "Madaling tandaan ang numerador kapag may halimbawa."
+   ]
+  },
+  {
+   "word": "denominador",
+   "meaning": "Bilang sa ibaba ng guhit sa praksiyon.",
+   "examples": [
+    "Sa praksiyon na isa sa tatlo, ang denominador ay tatlo.",
+    "Laging nasa ibaba ang denominador ng praksiyon.",
+    "Sinuri namin ang denominador sa bawat halimbawa."
+   ]
+  },
+  {
+   "word": "ekwasyon",
+   "meaning": "Pahayag sa matematika na may magkapantay na halaga sa magkabilang panig.",
+   "examples": [
+    "Nilutas ko ang ekwasyon sa kuwaderno.",
+    "May ekwasyon sa dulo ng pahina.",
+    "Madaling sundan ang ekwasyon sa halimbawa."
+   ]
+  },
+  {
+   "word": "desimal",
+   "meaning": "Paraan ng pagsulat ng bahagi gamit ang tuldok.",
+   "examples": [
+    "Isinulat namin sa desimal ang bahagi ng isang buo.",
+    "May tuldok ang desimal sa gitna ng mga bilang.",
+    "Sa talahanayan, ginamit ang desimal sa sukat."
+   ]
+  },
+  {
+   "word": "enerhiya",
+   "meaning": "Lakas na kailangan upang gumalaw, uminit, o gumawa ng gawain.",
+   "examples": [
+    "Nagbibigay ang pagkain ng enerhiya sa katawan.",
+    "Kailangan ng halaman ang enerhiya mula sa araw.",
+    "Sa agham, pinag-aralan namin ang enerhiya ng hangin."
+   ]
+  },
+  {
+   "word": "grabidad",
+   "meaning": "Puwersang humihila sa mga bagay pababa o papunta sa isa't isa.",
+   "examples": [
+    "Dahil sa grabidad, bumabagsak ang mansanas.",
+    "Ipinaliwanag ng guro kung paano gumagana ang grabidad.",
+    "Nararamdaman natin ang grabidad araw-araw."
+   ]
+  },
+  {
+   "word": "ekosistema",
+   "meaning": "Samahan ng mga nilalang at kapaligirang nagtutulungan sa isang lugar.",
+   "examples": [
+    "May ekosistema sa gubat at sa dagat.",
+    "Pinag-aralan namin ang ekosistema ng bakawan.",
+    "Mahalaga ang balanse sa isang ekosistema."
+   ]
+  },
+  {
+   "word": "selula",
+   "meaning": "Pinakamaliit na yunit ng buhay sa halaman at hayop.",
+   "examples": [
+    "Sa mikroskopyo, nakita namin ang selula ng sibuyas.",
+    "Ang selula ay bahagi ng katawan ng halaman.",
+    "May guhit ng selula sa aming aklat."
+   ]
+  },
+  {
+   "word": "mamalya",
+   "meaning": "Uri ng hayop na may balahibo at nagpapasuso sa anak.",
+   "examples": [
+    "Ang balyena ay mamalya kahit nakatira sa dagat.",
+    "May balahibo ang maraming mamalya.",
+    "Sa ulat, nagbigay ako ng halimbawa ng mamalya."
+   ]
+  },
+  {
+   "word": "likido",
+   "meaning": "Anyo ng bagay na dumadaloy at sumusunod sa sisidlan.",
+   "examples": [
+    "Ang tubig ay likido sa karaniwang init.",
+    "Ibinuhos namin ang likido sa baso.",
+    "Sa talahanayan, nakahiwalay ang likido sa iba."
+   ]
+  },
+  {
+   "word": "solido",
+   "meaning": "Anyo ng bagay na may sariling hugis at hindi basta dumadaloy.",
+   "examples": [
+    "Ang yelo ay solido kapag malamig.",
+    "May sariling hugis ang solido.",
+    "Inihanay namin ang solido at likido sa tsart."
+   ]
+  },
+  {
+   "word": "kontinente",
+   "meaning": "Napakalaking lawak ng lupa sa daigdig.",
+   "examples": [
+    "Bawat kontinente ay may maraming bansa.",
+    "Sa globo, madaling hanapin ang kontinente.",
+    "Pinakulayan namin ang bawat kontinente sa mapa."
+   ]
+  },
+  {
+   "word": "klima",
+   "meaning": "Karaniwang lagay ng init, lamig, ulan, at hangin sa isang lugar.",
+   "examples": [
+    "Iba ang klima sa bundok at sa baybayin.",
+    "Mainit ang klima sa ilang lugar.",
+    "Sa balita, tinalakay ang klima ng bansa."
+   ]
+  },
+  {
+   "word": "baybayin",
+   "meaning": "Bahagi ng lupa na katabi ng dagat.",
+   "examples": [
+    "Maraming tao ang pumupunta sa baybayin tuwing bakasyon.",
+    "Malinis ang baybayin sa aming larawan.",
+    "Sa mapa, nakita ko ang mahabang baybayin."
+   ]
+  },
+  {
+   "word": "ekwador",
+   "meaning": "Guhit sa gitna ng daigdig na naghahati sa hilaga at timog.",
+   "examples": [
+    "Malapit sa ekwador ang mga lugar na mainit.",
+    "Ipinakita sa globo ang ekwador bilang guhit.",
+    "Hinati ng ekwador ang daigdig sa dalawa."
+   ]
+  },
+  {
+   "word": "teknolohiya",
+   "meaning": "Paggamit ng kaalaman at kasangkapan upang mapadali ang gawain.",
+   "examples": [
+    "Malaki ang tulong ng teknolohiya sa pag-aaral.",
+    "Sa klase, tinalakay ang bagong teknolohiya sa paaralan.",
+    "Mabilis ang gawain kapag tama ang gamit ng teknolohiya."
+   ]
+  },
+  {
+   "word": "kompyuter",
+   "meaning": "Kagamitang elektroniko na tumutulong sa paggawa at pag-iingat ng impormasyon.",
+   "examples": [
+    "Ginamit namin ang kompyuter sa silid-aklatan.",
+    "Sa kompyuter ko ginawa ang ulat.",
+    "Maingat kong isinara ang kompyuter pagkatapos ng gawain."
+   ]
+  },
+  {
+   "word": "datos",
+   "meaning": "Mga impormasyong ginagamit sa pag-aaral o pagbuo ng sagot.",
+   "examples": [
+    "Kulang ang datos kaya hindi pa tapos ang sagot.",
+    "Tinipon namin ang datos mula sa obserbasyon.",
+    "Makikita sa tsart ang mahahalagang datos."
+   ]
+  },
+  {
+   "word": "maghambing",
+   "meaning": "Tingnan ang pagkakatulad at pagkakaiba ng dalawa o higit pa.",
+   "examples": [
+    "Matuto tayong maghambing ng dalawang larawan.",
+    "Sa agham, kailangan maghambing ng resulta.",
+    "Hihilingin ng guro na maghambing ng ideya."
+   ]
+  },
+  {
+   "word": "magpaliwanag",
+   "meaning": "Magbigay ng dahilan o impormasyon upang mas maunawaan ang isang bagay.",
+   "examples": [
+    "Handa akong magpaliwanag ng aking sagot.",
+    "Sa ulat, kailangan magpaliwanag nang malinaw.",
+    "Pinayagan kaming magpaliwanag sa harap ng klase."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "organismo",
+   "meaning": "Anumang may buhay at gumaganap ng mga proseso para mabuhay.",
+   "examples": [
+    "Ang bawat organismo ay may sariling pangangailangan.",
+    "Sa dagat, may organismo na napakaliit.",
+    "Inilarawan ng aklat ang organismo sa larawan."
+   ]
+  },
+  {
+   "word": "eksperimento",
+   "meaning": "Pagsubok na sinusunod ang hakbang upang malaman ang sagot sa tanong.",
+   "examples": [
+    "Nagsimula ang eksperimento matapos ihanda ang mga gamit.",
+    "Sa klase, ang eksperimento ay sinunod sa tamang hakbang.",
+    "Isinulat namin ang resulta ng eksperimento sa talaan."
+   ]
+  },
+  {
+   "word": "densidad",
+   "meaning": "Sukat ng siksik ng bagay batay sa masa at laki.",
+   "examples": [
+    "Mas mataas ang densidad ng bakal kaysa kahoy.",
+    "Tinukoy ng pangkat ang densidad ng bato.",
+    "Sa talahanayan, makikita ang densidad ng bawat sangkap."
+   ]
+  },
+  {
+   "word": "atomo",
+   "meaning": "Pinakamaliit na bahagi ng elemento na may katangiang kemikal nito.",
+   "examples": [
+    "Ang atomo ay binubuo ng mas maliliit na bahagi.",
+    "Sa modelo, ang atomo ay ipinakita bilang munting yunit.",
+    "Bawat elemento ay may natatanging atomo."
+   ]
+  },
+  {
+   "word": "molekula",
+   "meaning": "Pangkat ng mga atomo na magkakadikit.",
+   "examples": [
+    "Ang tubig ay may molekula na binubuo ng ilang atomo.",
+    "Iginuhit ng pangkat ang molekula sa kuwaderno.",
+    "Sa aralin, ipinaliwanag kung paano nabubuo ang molekula."
+   ]
+  },
+  {
+   "word": "potosintesis",
+   "meaning": "Proseso ng halaman sa paggawa ng sariling pagkain gamit ang liwanag.",
+   "examples": [
+    "Kailangan ng liwanag para sa potosintesis ng halaman.",
+    "Ipinakita sa tsart ang potosintesis sa dahon.",
+    "Mas mabilis ang potosintesis kapag sapat ang tubig."
+   ]
+  },
+  {
+   "word": "habitat",
+   "meaning": "Likas na tirahan ng isang nilalang.",
+   "examples": [
+    "Ang gubat ay habitat ng maraming hayop.",
+    "Pinoprotektahan ang habitat ng mga ibon sa latian.",
+    "Sa mapa, nakita namin ang habitat ng pawikan."
+   ]
+  },
+  {
+   "word": "mineral",
+   "meaning": "Likas na sangkap mula sa lupa o bato.",
+   "examples": [
+    "May mineral na nakukuha mula sa ilalim ng lupa.",
+    "Sa aralin, tinalakay ang gamit ng mineral sa mga produkto.",
+    "Kinilala ng klase ang mineral sa larawan."
+   ]
+  },
+  {
+   "word": "sustansiya",
+   "meaning": "Bahaging kailangan ng katawan o halaman para lumaki at gumana.",
+   "examples": [
+    "Kailangan ng halaman ang sustansiya mula sa lupa.",
+    "May sustansiya ang gulay na nakabubuti sa katawan.",
+    "Tiningnan namin kung anong sustansiya ang kulang."
+   ]
+  },
+  {
+   "word": "temperatura",
+   "meaning": "Antas ng init o lamig ng isang bagay o lugar.",
+   "examples": [
+    "Sinukat ang temperatura ng tubig bawat minuto.",
+    "Mataas ang temperatura sa tanghali.",
+    "Nagbago ang temperatura nang ilipat ang lalagyan."
+   ]
+  },
+  {
+   "word": "baryabol",
+   "meaning": "Simbolo o dami na maaaring magbago ng halaga.",
+   "examples": [
+    "Sa pagsubok, iisa lamang ang baryabol na binago.",
+    "Mahalagang malaman ang baryabol bago magsimula.",
+    "Isinulat ng grupo ang baryabol sa talahanayan."
+   ]
+  },
+  {
+   "word": "proporsyon",
+   "meaning": "Paghahambing ng dalawang dami ayon sa kanilang ugnay.",
+   "examples": [
+    "Makikita sa guhit ang proporsyon ng bahagi.",
+    "Mahalaga ang proporsyon sa wastong pagguhit.",
+    "Malinaw ang proporsyon sa ipinakitang modelo."
+   ]
+  },
+  {
+   "word": "probabilidad",
+   "meaning": "Tantiya kung gaano kalamang mangyari ang isang kaganapan.",
+   "examples": [
+    "Pinag-aralan namin ang probabilidad sa larong may baraha.",
+    "Mababa ang probabilidad kung kaunti ang maaaring mangyari.",
+    "Sa tsart, inilahad ang probabilidad ng bawat kinalabasan."
+   ]
+  },
+  {
+   "word": "pormula",
+   "meaning": "Maikling anyo ng tuntunin o relasyon sa agham at matematika.",
+   "examples": [
+    "Ginamit namin ang pormula upang makuha ang sagot.",
+    "Nasa kahon ang pormula para sa gawain.",
+    "Kapaki-pakinabang ang pormula sa paglutas ng suliranin."
+   ]
+  },
+  {
+   "word": "estadistika",
+   "meaning": "Pag-aaral ng pagtipon at pagbasa ng mga bilang na impormasyon.",
+   "examples": [
+    "Sa estadistika, mahalaga ang wastong pagbasa ng talaan.",
+    "Gamit ang estadistika, nakita ang pangkalahatang padron.",
+    "Ipinaliwanag sa klase ang estadistika sa ulat."
+   ]
+  },
+  {
+   "word": "populasyon",
+   "meaning": "Kabuuang dami ng naninirahan sa isang lugar.",
+   "examples": [
+    "Lumalaki ang populasyon sa ilang lungsod.",
+    "Ipinakita ng grap ang populasyon ng lalawigan.",
+    "May epekto ang populasyon sa paggamit ng tubig."
+   ]
+  },
+  {
+   "word": "erosyon",
+   "meaning": "Unti-unting pagkalagas ng lupa dahil sa tubig o hangin.",
+   "examples": [
+    "Nagdudulot ng erosyon ang malakas na agos.",
+    "Sa larawan, malinaw ang erosyon sa dalisdis.",
+    "Pinipigil ng damo ang erosyon ng lupa."
+   ]
+  },
+  {
+   "word": "rekurso",
+   "meaning": "Bagay o yaman na nagagamit upang matugunan ang pangangailangan.",
+   "examples": [
+    "Ang tubig ay mahalagang rekurso ng pamayanan.",
+    "Kailangang tipirin ang rekurso ng paaralan.",
+    "Tinalakay namin kung paano gamitin ang rekurso nang maayos."
+   ]
+  },
+  {
+   "word": "urbanisasyon",
+   "meaning": "Paglawak ng mga lungsod at pagdami ng gawaing panlungsod.",
+   "examples": [
+    "Bumibilis ang urbanisasyon sa paligid ng sentro.",
+    "May epekto ang urbanisasyon sa trapiko at tirahan.",
+    "Ipinakita sa ulat ang lawak ng urbanisasyon."
+   ]
+  },
+  {
+   "word": "agrikultura",
+   "meaning": "Gawaing kaugnay sa pagtatanim at pag-aalaga ng hayop.",
+   "examples": [
+    "Mahalaga ang agrikultura sa suplay ng pagkain.",
+    "Maraming pamilya ang umaasa sa agrikultura.",
+    "Tinalakay sa klase ang makabagong agrikultura."
+   ]
+  },
+  {
+   "word": "migrasyon",
+   "meaning": "Paglipat ng mga tao o hayop mula sa isang lugar.",
+   "examples": [
+    "May migrasyon kapag lumilipat ang mga tao.",
+    "Ipinakita ng ulat ang migrasyon sa rehiyon.",
+    "Napag-usapan ang migrasyon dahil sa paghahanap ng trabaho."
+   ]
+  },
+  {
+   "word": "industriya",
+   "meaning": "Sektor na gumagawa ng produkto o serbisyo sa malakihang paraan.",
+   "examples": [
+    "Malaki ang ambag ng industriya sa ekonomiya.",
+    "May industriya na gumagamit ng makinarya.",
+    "Sa talata, ipinaliwanag ang pag-unlad ng industriya."
+   ]
+  },
+  {
+   "word": "polusyon",
+   "meaning": "Pagdumi ng kapaligiran dahil sa mapaminsalang sangkap.",
+   "examples": [
+    "Ang usok ay sanhi ng polusyon sa hangin.",
+    "Nababawasan ang polusyon kapag tama ang pagtatapon ng basura.",
+    "Ipinakita ng larawan ang epekto ng polusyon sa ilog."
+   ]
+  },
+  {
+   "word": "konserbasyon",
+   "meaning": "Pag-iingat sa kalikasan at yaman upang hindi masayang.",
+   "examples": [
+    "Mahalaga ang konserbasyon ng kagubatan.",
+    "Itinuro sa amin ang konserbasyon ng tubig.",
+    "Sumulat kami tungkol sa konserbasyon ng likas na yaman."
+   ]
+  },
+  {
+   "word": "argumento",
+   "meaning": "Pahayag na may dahilan upang suportahan ang isang paninindigan.",
+   "examples": [
+    "Matibay ang argumento kapag may malinaw na dahilan.",
+    "Sa debate, inilahad niya ang argumento nang maayos.",
+    "Sinuri ng klase ang argumento sa teksto."
+   ]
+  },
+  {
+   "word": "metapora",
+   "meaning": "Paghahambing na hindi gumagamit ng tahasang salitang pantulad.",
+   "examples": [
+    "Ang metapora ay nagpapalalim ng kahulugan.",
+    "May metapora sa ikalawang saknong.",
+    "Tinukoy namin ang metapora sa tula."
+   ]
+  },
+  {
+   "word": "konklusyon",
+   "meaning": "Huling pasya o sagot batay sa napag-aralan.",
+   "examples": [
+    "Batay sa tala, ito ang konklusyon ng pangkat.",
+    "Isinulat namin ang konklusyon sa hulihan.",
+    "Nagbigay siya ng konklusyon matapos ang talakayan."
+   ]
+  },
+  {
+   "word": "ebidensiya",
+   "meaning": "Impormasyong nagpapatunay o sumusuporta sa isang pahayag.",
+   "examples": [
+    "Kailangan ng ebidensiya upang maging kapanipaniwala ang pahayag.",
+    "May ebidensiya sa teksto para sa sagot.",
+    "Hinahanap ng pangkat ang ebidensiya sa larawan at talata."
+   ]
+  },
+  {
+   "word": "analisahin",
+   "meaning": "Himayin ang mga bahagi upang mas maunawaan.",
+   "examples": [
+    "Dapat analisahin ang talahanayan bago sumagot.",
+    "Mabuting analisahin ang nilalaman bago magpasya.",
+    "Hiling ng klase na analisahin ang mga detalye."
+   ]
+  },
+  {
+   "word": "obserbahan",
+   "meaning": "Tingnang mabuti upang mapansin ang mahahalagang detalye.",
+   "examples": [
+    "Dapat obserbahan ang pagbabago sa kulay.",
+    "Sa gawain, obserbahan ang galaw ng tubig.",
+    "Mabuting obserbahan ang larawan bago magsalita."
+   ]
+  },
+  {
+   "word": "hipotesis",
+   "meaning": "Pansamantalang sagot na susubukin sa pananaliksik.",
+   "examples": [
+    "Ang hipotesis ay susubukin sa susunod na gawain.",
+    "Bawat pangkat ay gumawa ng hipotesis.",
+    "Isinulat muna ang hipotesis bago ang pagsubok."
+   ]
+  },
+  {
+   "word": "konteksto",
+   "meaning": "Mga salita o kalagayang nakapaligid na nagbibigay-linaw sa kahulugan.",
+   "examples": [
+    "Malalaman ang kahulugan sa konteksto ng pangungusap.",
+    "Tingnan ang konteksto bago pumili ng sagot.",
+    "Sa pagbasa, mahalaga ang konteksto ng salita."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "katalista",
+   "meaning": "sangkap na nagpapabilis ng reaksiyong kimikal nang hindi nauubos.",
+   "examples": [
+    "Sa halo, katalista ang nagpabilis sa reaksiyon.",
+    "Tinutukoy sa ulat kung paano gumana ang katalista sa proseso.",
+    "Sa talahanayan, katalista ang kulang na impormasyon."
+   ]
+  },
+  {
+   "word": "koepisyente",
+   "meaning": "numerong kasama ng titik sa pahayag matematika.",
+   "examples": [
+    "Sa ekwasyon, koepisyente ang bilang bago ang x.",
+    "Hanapin ang koepisyente bago pagsamahin ang mga termino.",
+    "Mali ang sagot kapag mali ang koepisyente ng ikalawang termino."
+   ]
+  },
+  {
+   "word": "pagpapanatili",
+   "meaning": "kakayahang magpatuloy nang hindi inuubos ang kailangan ng hinaharap.",
+   "examples": [
+    "Sa proyekto, pagpapanatili ang sentrong ideya ng plano.",
+    "Mahalaga ang pagpapanatili upang hindi maaksaya ang tubig.",
+    "Tinalakay sa klase ang pagpapanatili ng malinis na paligid."
+   ]
+  },
+  {
+   "word": "ironiya",
+   "meaning": "pagkakaiba ng inaasahan at aktuwal na nangyari o sinabi.",
+   "examples": [
+    "May ironiya sa wakas ng maikling akda.",
+    "Napansin ng klase ang ironiya sa pahayag ng tauhan.",
+    "Sa talakayan, ironiya ang naging pokus ng pagsusuri."
+   ]
+  },
+  {
+   "word": "palagay",
+   "meaning": "isip o pahayag na tinatanggap kahit wala pang sapat na patunay.",
+   "examples": [
+    "Ang palagay ng mananaliksik ay susubukin pa.",
+    "Iwasan ang palagay kung kulang ang batayan.",
+    "Sa simula, palagay pa lamang ang sagot niya."
+   ]
+  },
+  {
+   "word": "interpretasyon",
+   "meaning": "pagbibigay ng kahulugan sa teksto, pangyayari, o datos.",
+   "examples": [
+    "Magkaiba ang interpretasyon ng dalawang mambabasa.",
+    "Sa dula, interpretasyon ng direktor ang sinusunod.",
+    "Nilinaw ng ulat ang interpretasyon sa grap."
+   ]
+  },
+  {
+   "word": "funksiyon",
+   "meaning": "ugnayang nagtutugma sa bawat unang halaga sa iisang kasunod na halaga.",
+   "examples": [
+    "Sa grap, funksiyon ang relasyong walang dobleng kapareha.",
+    "Tinukoy ng klase kung funksiyon ang ipinakitang talaan.",
+    "Sa pagsusulit, funksiyon ang paksa ng unang bahagi."
+   ]
+  },
+  {
+   "word": "konstante",
+   "meaning": "halagang hindi nagbabago sa isang pahayag o proseso.",
+   "examples": [
+    "Sa pormula, konstante ang bilang na hindi ginagalaw.",
+    "Mananatiling konstante ang sukat sa buong gawain.",
+    "Sa talahanayan, konstante ang pagitan ng mga halaga."
+   ]
+  },
+  {
+   "word": "algoritmo",
+   "meaning": "sunod-sunod na hakbang para malutas ang isang suliranin.",
+   "examples": [
+    "Sa programang ginawa, algoritmo ang unang binuo.",
+    "Madaling sundan ang algoritmo kapag maayos ang ayos nito.",
+    "Ipinakita sa klase ang algoritmo ng paghahati."
+   ]
+  },
+  {
+   "word": "alokasyon",
+   "meaning": "maingat na paghahati ng limitadong pondo, oras, o gamit.",
+   "examples": [
+    "Sa badyet, alokasyon ng papel ang binawasan.",
+    "Tinalakay ang alokasyon ng tubig sa komunidad.",
+    "Mahalaga ang alokasyon para maiwasan ang pag-aaksaya."
+   ]
+  },
+  {
+   "word": "episyensiya",
+   "meaning": "paggamit ng kaunting sangkap o oras para sa pinakamainam na resulta.",
+   "examples": [
+    "Sinukat ng grupo ang episyensiya ng kanilang disenyo.",
+    "Sa pagawaan, episyensiya ang mahalagang sukatan.",
+    "Mas mataas ang episyensiya kapag kaunti ang nasasayang."
+   ]
+  },
+  {
+   "word": "suplay",
+   "meaning": "dami ng produktong handang ipamahagi o gamitin.",
+   "examples": [
+    "Kapag mababa ang suplay ay tumataas ang presyo.",
+    "Sinuri ng klase ang suplay ng malinis na tubig.",
+    "Sa talaan, suplay ang inihambing sa pangangailangan."
+   ]
+  },
+  {
+   "word": "implikasyon",
+   "meaning": "maaaring epekto o pahiwatig ng isang pahayag o pasya.",
+   "examples": [
+    "Pinag-usapan ang implikasyon ng bagong tuntunin sa paaralan.",
+    "May implikasyon sa kalikasan ang sobrang paggamit ng plastik.",
+    "Sa sanaysay, implikasyon ng datos ang huling bahagi."
+   ]
+  },
+  {
+   "word": "makabuluhan",
+   "meaning": "may malinaw na halaga at malalim na saysay.",
+   "examples": [
+    "Naging makabuluhan ang talakayan dahil sa mahusay na tanong.",
+    "Pumili ng makabuluhan na paksa para sa pananaliksik.",
+    "Ang grap ay makabuluhan kapag may malinaw na paliwanag."
+   ]
+  },
+  {
+   "word": "kahihinatnan",
+   "meaning": "resultang sumusunod mula sa naunang kilos o pangyayari.",
+   "examples": [
+    "Isipin ang kahihinatnan bago gumawa ng pasya.",
+    "Sa akda, kahihinatnan ng pag-aaksaya ang sentro ng aral.",
+    "Tinalakay ng klase ang kahihinatnan ng maling datos."
+   ]
+  },
+  {
+   "word": "obhetibo",
+   "meaning": "nakabatay sa katotohanan, hindi sa personal na damdamin.",
+   "examples": [
+    "Dapat obhetibo ang tono ng ulat.",
+    "Nanatiling obhetibo ang paglalarawan sa artikulo.",
+    "Mas obhetibo ang sagot kapag may batayan."
+   ]
+  },
+  {
+   "word": "lohikal",
+   "meaning": "ayon sa tamang pag-iisip at malinaw na pagkakasunod.",
+   "examples": [
+    "Ang lohikal na sagot ay may sapat na dahilan.",
+    "Mas lohikal ang ikalawang paraan ng paglutas.",
+    "Sa talakayan, lohikal ang pagkakaayos ng mga punto."
+   ]
+  },
+  {
+   "word": "kritikal",
+   "meaning": "maingat magsuri at hindi basta tumatanggap ng pahayag.",
+   "examples": [
+    "Ang kritikal na pag-iisip ay mahalaga sa pananaliksik.",
+    "Mas kritikal ang pagtingin niya sa datos kaysa sa hula.",
+    "Sa klase, kritikal ang tanong na inihain ng pangkat."
+   ]
+  },
+  {
+   "word": "abstrakto",
+   "meaning": "ukol sa ideya, hindi sa bagay na nahahawakan.",
+   "examples": [
+    "Sa sining, abstrakto ang anyo ng ilang larawan.",
+    "Minsan abstrakto ang paksa kaya kailangan ng halimbawa.",
+    "Nagiging abstrakto ang paliwanag kapag kulang ang kongkretong detalye."
+   ]
+  },
+  {
+   "word": "literal",
+   "meaning": "ayon sa tuwirang kahulugan ng mga salita.",
+   "examples": [
+    "Huwag literal ang pagbasa sa talinghaga.",
+    "Sa pagsasalin, literal na anyo minsan ay hindi angkop.",
+    "Ang literal na sagot ay nasa unang pangungusap."
+   ]
+  },
+  {
+   "word": "teorya",
+   "meaning": "paliwanag na suportado ng maraming pag-aaral at pagmamasid.",
+   "examples": [
+    "Sa pisika, teorya ang nagpapaliwanag sa naobserbahan.",
+    "Hindi agad teorya ang isang bagong ideya.",
+    "Inihambing sa klase ang teorya at patunay."
+   ]
+  },
+  {
+   "word": "sintesis",
+   "meaning": "pagsasama ng mga ideya upang makabuo ng bagong kabuuan.",
+   "examples": [
+    "Sa rebyu, sintesis ng sanggunian ang hinihingi.",
+    "Maayos ang sintesis kapag pinagdugtong ang kaugnay na punto.",
+    "Natutuhan ng klase ang sintesis mula sa maraming babasahin."
+   ]
+  },
+  {
+   "word": "mutasyon",
+   "meaning": "pagbabago sa henetikong ayos ng isang nilalang.",
+   "examples": [
+    "Sa biyolohiya, mutasyon ang paksa ng modyul.",
+    "Maaaring mutasyon ang dahilan ng bagong katangian.",
+    "Ipinakita sa tsart kung paano nangyari ang mutasyon."
+   ]
+  },
+  {
+   "word": "kromosoma",
+   "meaning": "bahaging kinalalagyan ng impormasyong namamana sa selula.",
+   "examples": [
+    "Sa larawan, kromosoma ang mahahabang hibla sa loob.",
+    "Ipinaliwanag ng guro kung bakit mahalaga ang kromosoma.",
+    "Sa gawain, kromosoma ang tinukoy ng bilang tatlo."
+   ]
+  },
+  {
+   "word": "oksidasyon",
+   "meaning": "prosesong kemikal na may pagkawala ng elektron.",
+   "examples": [
+    "Sa reaksiyon, oksidasyon ang nangyari sa bakal.",
+    "Ipinaliwanag sa tala ang oksidasyon at kasunod na pagbabago.",
+    "Sa kimika, oksidasyon ang kabaligtaran ng reduksiyon."
+   ]
+  },
+  {
+   "word": "beripikahin",
+   "meaning": "tiyaking tama sa pamamagitan ng muling pagsuri.",
+   "examples": [
+    "Bago isumite, beripikahin ang bawat sanggunian.",
+    "Kailangang beripikahin ang sagot bago lagyan ng pinal na bilang.",
+    "Sa ulat, beripikahin muna ang pinagmulan ng datos."
+   ]
+  },
+  {
+   "word": "tantiyahin",
+   "meaning": "alamin ang lapit na halaga kapag walang eksaktong sukat.",
+   "examples": [
+    "Maaaring tantiyahin ang taas gamit ang anino.",
+    "Sa pagsusulit, tantiyahin muna bago magkuwenta nang detalyado.",
+    "Tinuruan kami na tantiyahin ang gastos sa proyekto."
+   ]
+  },
+  {
+   "word": "uriin",
+   "meaning": "pagpangkatin ayon sa magkakatulad na katangian.",
+   "examples": [
+    "Sa gawain, uriin ang mga pahayag ayon sa paksa.",
+    "Madaling uriin ang datos kapag malinaw ang batayan.",
+    "Pinapagawa kami na uriin ang sangkap ng halo."
+   ]
+  },
+  {
+   "word": "patunayan",
+   "meaning": "ipakita ang katotohanan gamit ang malinaw na dahilan o datos.",
+   "examples": [
+    "Sa solusyon, patunayan ang bawat hakbang.",
+    "Mahirap patunayan ang sagot kung walang batayan.",
+    "Hiniling ng guro na patunayan ang iyong palagay."
+   ]
+  },
+  {
+   "word": "maglahad",
+   "meaning": "ipakita nang maayos at sunod-sunod ang impormasyon.",
+   "examples": [
+    "Sa pambungad, maglahad ng maikling pangkalahatang ideya.",
+    "Kailangang maglahad ng halimbawa ang bawat pangkat.",
+    "Sa ulat, maglahad muna bago magbigay ng pagsusuri."
+   ]
+  },
+  {
+   "word": "pahiwatig",
+   "meaning": "di-tuwirang mensaheng kailangang basahin sa pagitan ng mga salita.",
+   "examples": [
+    "May pahiwatig ang huling linya ng tula.",
+    "Hinahanap ng klase ang pahiwatig sa usapan ng tauhan.",
+    "Sa poster, pahiwatig ng pagtitipid ang mga kulay."
+   ]
+  },
+  {
+   "word": "simbolismo",
+   "meaning": "paggamit ng bagay o larawan upang kumatawan sa ideya.",
+   "examples": [
+    "Sa nobela, simbolismo ng pag-asa ang ilaw.",
+    "Napansin ang simbolismo sa paulit-ulit na kulay.",
+    "Sa sining, simbolismo ang nagbibigay ng dagdag na kahulugan."
+   ]
+  }
+ ]
+}

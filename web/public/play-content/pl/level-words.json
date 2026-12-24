@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "lekcja",
+   "meaning": "To czas w klasie, kiedy dzieci uczą się z nauczycielem.",
+   "examples": [
+    "Pierwsza lekcja zaczyna się o ósmej.",
+    "Ta lekcja była ciekawa.",
+    "Po dzwonku trwa lekcja."
+   ]
+  },
+  {
+   "word": "liczba",
+   "meaning": "To znak albo wyraz, który pokazuje, ile czegoś jest.",
+   "examples": [
+    "Liczba 7 jest nieparzysta.",
+    "Na karcie jest liczba 12.",
+    "Ta liczba ma dwie cyfry."
+   ]
+  },
+  {
+   "word": "kałuża",
+   "meaning": "To woda na ziemi po mokrej pogodzie.",
+   "examples": [
+    "Przy bramie leży kałuża.",
+    "Kałuża błyszczy po południu.",
+    "Na drodze jest kałuża."
+   ]
+  },
+  {
+   "word": "odważny",
+   "meaning": "Taki, który nie boi się trudnej sytuacji.",
+   "examples": [
+    "Ten chłopiec jest odważny.",
+    "Odważny uczeń zgłosił się do odpowiedzi.",
+    "Mój brat jest odważny."
+   ]
+  },
+  {
+   "word": "liczyć",
+   "meaning": "Mówić po kolei, ile czegoś jest.",
+   "examples": [
+    "Umiem liczyć do stu.",
+    "Lubię liczyć klocki.",
+    "Będziemy liczyć guziki."
+   ]
+  },
+  {
+   "word": "tablica",
+   "meaning": "To duża rzecz na ścianie, na której nauczyciel pokazuje i zapisuje.",
+   "examples": [
+    "Na ścianie wisi tablica.",
+    "Tablica jest czysta.",
+    "Duża tablica stoi z przodu klasy."
+   ]
+  },
+  {
+   "word": "przerwa",
+   "meaning": "To czas między zajęciami na odpoczynek i rozmowę.",
+   "examples": [
+    "Teraz jest przerwa.",
+    "Krótka przerwa mija szybko.",
+    "Na korytarzu trwa przerwa."
+   ]
+  },
+  {
+   "word": "zadanie",
+   "meaning": "To praca, którą trzeba zrobić samemu albo z klasą.",
+   "examples": [
+    "To zadanie jest łatwe.",
+    "Zeszyt ma jedno zadanie.",
+    "Nowe zadanie czeka na mnie."
+   ]
+  },
+  {
+   "word": "litera",
+   "meaning": "To znak, z którego powstają wyrazy.",
+   "examples": [
+    "To jest litera Ż.",
+    "Każda litera ma swój kształt.",
+    "Na początku wyrazu stoi litera M."
+   ]
+  },
+  {
+   "word": "zegar",
+   "meaning": "To rzecz, która pokazuje godzinę.",
+   "examples": [
+    "Na półce stoi zegar.",
+    "Zegar pokazuje siódmą.",
+    "Stary zegar tyka cicho."
+   ]
+  },
+  {
+   "word": "kalendarz",
+   "meaning": "To kartki albo książeczka z dniami i miesiącami.",
+   "examples": [
+    "Na ścianie wisi kalendarz.",
+    "Kalendarz ma dwanaście miesięcy.",
+    "Dziadek sprawdza kalendarz."
+   ]
+  },
+  {
+   "word": "wiosna",
+   "meaning": "To pora roku, gdy robi się cieplej i wszystko rośnie.",
+   "examples": [
+    "Wiosna budzi rośliny.",
+    "Lubię gdy przychodzi wiosna.",
+    "W tym roku wiosna jest ciepła."
+   ]
+  },
+  {
+   "word": "lato",
+   "meaning": "To pora roku z ciepłymi dniami i wakacjami.",
+   "examples": [
+    "Lato pachnie trawą.",
+    "Czekam, aż przyjdzie lato.",
+    "Lato to czas wycieczek."
+   ]
+  },
+  {
+   "word": "jesień",
+   "meaning": "To pora roku, gdy liście zmieniają kolor i spadają.",
+   "examples": [
+    "Jesień maluje liście.",
+    "Jesień bywa chłodna.",
+    "U nas jesień jest kolorowa."
+   ]
+  },
+  {
+   "word": "zima",
+   "meaning": "To pora roku z mrozem i krótkim dniem.",
+   "examples": [
+    "Zima przynosi mróz.",
+    "Lubię gdy nadchodzi zima.",
+    "W tym roku zima jest łagodna."
+   ]
+  },
+  {
+   "word": "chmura",
+   "meaning": "To biała albo szara masa na niebie.",
+   "examples": [
+    "Jedna chmura zasłoniła niebo.",
+    "Ta chmura jest bardzo ciemna.",
+    "Chmura płynie powoli."
+   ]
+  },
+  {
+   "word": "błoto",
+   "meaning": "To mokra i brudna ziemia.",
+   "examples": [
+    "Po spacerze widzę błoto na butach.",
+    "Błoto jest przy płocie.",
+    "Na drodze leży błoto."
+   ]
+  },
+  {
+   "word": "liść",
+   "meaning": "To płaska część rośliny, zwykle zielona.",
+   "examples": [
+    "Jeden liść spadł na ławkę.",
+    "Liść leży na chodniku.",
+    "Mały liść pływa w wodzie."
+   ]
+  },
+  {
+   "word": "nasiono",
+   "meaning": "To mała część rośliny, z której może wyrosnąć nowa.",
+   "examples": [
+    "Małe nasiono wpadło do ziemi.",
+    "Nasiono potrzebuje wody.",
+    "To nasiono jest bardzo lekkie."
+   ]
+  },
+  {
+   "word": "warzywo",
+   "meaning": "To roślina, którą jemy do obiadu albo kanapki.",
+   "examples": [
+    "Marchew to warzywo.",
+    "Każde warzywo warto umyć.",
+    "Na talerzu leży warzywo."
+   ]
+  },
+  {
+   "word": "zdrowy",
+   "meaning": "Taki, który czuje się dobrze i ma siłę.",
+   "examples": [
+    "Mój brat jest zdrowy.",
+    "Zdrowy posiłek smakuje dobrze.",
+    "Zdrowy sen jest ważny."
+   ]
+  },
+  {
+   "word": "mydło",
+   "meaning": "To rzecz do mycia rąk i ciała.",
+   "examples": [
+    "W łazience leży mydło.",
+    "Mydło pachnie cytryną.",
+    "Białe mydło pieni się w wodzie."
+   ]
+  },
+  {
+   "word": "szczoteczka",
+   "meaning": "To mała rzecz z włosiem do mycia zębów.",
+   "examples": [
+    "Moja szczoteczka stoi w kubku.",
+    "Szczoteczka ma miękkie włosie.",
+    "Ta szczoteczka jest niebieska."
+   ]
+  },
+  {
+   "word": "śniadanie",
+   "meaning": "To pierwszy posiłek rano.",
+   "examples": [
+    "Dziś śniadanie jem wcześnie.",
+    "Śniadanie było smaczne.",
+    "Na stole czeka śniadanie."
+   ]
+  },
+  {
+   "word": "pokój",
+   "meaning": "To część mieszkania, w której można spać, bawić się lub uczyć.",
+   "examples": [
+    "Mój pokój jest jasny.",
+    "Pokój ma dwa regały.",
+    "Ten pokój jest cichy."
+   ]
+  },
+  {
+   "word": "balkon",
+   "meaning": "To miejsce przy mieszkaniu, na które wychodzi się przez drzwi.",
+   "examples": [
+    "Na piętrze jest balkon.",
+    "Balkon ma metalową poręcz.",
+    "Nasz balkon jest wąski."
+   ]
+  },
+  {
+   "word": "chodnik",
+   "meaning": "To część przy ulicy dla pieszych.",
+   "examples": [
+    "Chodnik prowadzi do parku.",
+    "Na rogu kończy się chodnik.",
+    "Szary chodnik jest równy."
+   ]
+  },
+  {
+   "word": "skrzyżowanie",
+   "meaning": "To miejsce, gdzie spotykają się dwie albo więcej ulic.",
+   "examples": [
+    "To skrzyżowanie jest blisko sklepu.",
+    "Na mapie widzę skrzyżowanie.",
+    "Skrzyżowanie ma pasy dla pieszych."
+   ]
+  },
+  {
+   "word": "ulica",
+   "meaning": "To droga w mieście, przy której stoją budynki.",
+   "examples": [
+    "Nasza ulica jest spokojna.",
+    "Ulica skręca w lewo.",
+    "Ta ulica ma nowe lampy."
+   ]
+  },
+  {
+   "word": "sąsiad",
+   "meaning": "To osoba, która mieszka blisko ciebie.",
+   "examples": [
+    "Mój sąsiad wita się codziennie.",
+    "Sąsiad mieszka obok.",
+    "Uśmiechnięty sąsiad niesie zakupy."
+   ]
+  },
+  {
+   "word": "smutny",
+   "meaning": "Taki, któremu nie chce się uśmiechać.",
+   "examples": [
+    "Dziś jestem smutny.",
+    "Smutny chłopiec usiadł na ławce.",
+    "Ten obrazek jest smutny."
+   ]
+  },
+  {
+   "word": "spokojny",
+   "meaning": "Taki, który nie hałasuje i nie spieszy się.",
+   "examples": [
+    "Mój głos jest spokojny.",
+    "Spokojny uczeń słucha pani.",
+    "Wieczór jest spokojny."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "zdanie",
+   "meaning": "To kilka wyrazów, które razem przekazują myśl.",
+   "examples": [
+    "To jest zdanie.",
+    "Napisz jedno zdanie.",
+    "Każde zdanie zaczyna się wielką literą."
+   ]
+  },
+  {
+   "word": "opowiadanie",
+   "meaning": "To dłuższy tekst, który mówi o wydarzeniach i osobach.",
+   "examples": [
+    "Czytam krótkie opowiadanie.",
+    "To opowiadanie ma ciekawy początek.",
+    "W zeszycie napisałem opowiadanie."
+   ]
+  },
+  {
+   "word": "rym",
+   "meaning": "To podobne brzmienie końcówek wyrazów.",
+   "examples": [
+    "W tym wierszu jest rym.",
+    "Znajdź rym do tego wyrazu.",
+    "Ten rym brzmi zabawnie."
+   ]
+  },
+  {
+   "word": "akapit",
+   "meaning": "To część tekstu zaczynająca się od nowej linijki.",
+   "examples": [
+    "Nowy akapit zaczyna się od wcięcia.",
+    "Ten akapit jest bardzo krótki.",
+    "W tekście widzę drugi akapit."
+   ]
+  },
+  {
+   "word": "tytuł",
+   "meaning": "To nazwa tekstu, rozdziału albo książki.",
+   "examples": [
+    "Na górze strony jest tytuł.",
+    "Wymyśliłem ciekawy tytuł.",
+    "Ten tytuł pasuje do tekstu."
+   ]
+  },
+  {
+   "word": "bohater",
+   "meaning": "To osoba lub zwierzę, o których mówi tekst.",
+   "examples": [
+    "Główny bohater pomógł kolegom.",
+    "Ten bohater jest sprytny.",
+    "W książce występuje bohater."
+   ]
+  },
+  {
+   "word": "wyraz",
+   "meaning": "To część zdania oddzielona spacjami.",
+   "examples": [
+    "To jest wyraz.",
+    "Każdy wyraz oddziela spacja.",
+    "Trudny wyraz zapisałem w zeszycie."
+   ]
+  },
+  {
+   "word": "przecinek",
+   "meaning": "To mały znak, który robi krótką pauzę w tekście.",
+   "examples": [
+    "W tym miejscu wstaw przecinek.",
+    "Mały przecinek pomaga dobrze czytać.",
+    "Tutaj potrzebny jest przecinek."
+   ]
+  },
+  {
+   "word": "opis",
+   "meaning": "To tekst, który mówi, jaki ktoś lub coś jest.",
+   "examples": [
+    "To jest krótki opis.",
+    "Napisz opis swojej maskotki.",
+    "Ten opis jest bardzo dokładny."
+   ]
+  },
+  {
+   "word": "notatka",
+   "meaning": "To krótki zapis najważniejszych informacji.",
+   "examples": [
+    "To jest notatka.",
+    "Mała notatka leży obok książki.",
+    "Ta notatka przypomina mi o pracy."
+   ]
+  },
+  {
+   "word": "suma",
+   "meaning": "To wynik dodawania.",
+   "examples": [
+    "To jest suma dwóch liczb.",
+    "Ta suma wyszła poprawnie.",
+    "Na tablicy pojawiła się suma."
+   ]
+  },
+  {
+   "word": "połowa",
+   "meaning": "To jedna z dwóch równych części całości.",
+   "examples": [
+    "To jest połowa tortu.",
+    "Prawie połowa klasy przyszła wcześniej.",
+    "Jedna połowa koła jest zacieniowana."
+   ]
+  },
+  {
+   "word": "miara",
+   "meaning": "To sposób określania długości, wielkości albo objętości.",
+   "examples": [
+    "Ta miara długości jest ważna.",
+    "Ta miara jest podana w centymetrach.",
+    "W zadaniu pojawiła się miara."
+   ]
+  },
+  {
+   "word": "kształt",
+   "meaning": "To to, jak wygląda obrys czegoś.",
+   "examples": [
+    "Ten kształt ma cztery boki.",
+    "Dziwny kształt przyciąga wzrok.",
+    "Narysuj kształt figury starannie."
+   ]
+  },
+  {
+   "word": "korzeń",
+   "meaning": "To część rośliny, która rośnie w ziemi i pobiera wodę.",
+   "examples": [
+    "Gruby korzeń rośnie pod ziemią.",
+    "Na obrazku widać korzeń.",
+    "Ten korzeń należy do fasoli."
+   ]
+  },
+  {
+   "word": "ziarno",
+   "meaning": "To mała część rośliny, z której może wyrosnąć nowa roślina.",
+   "examples": [
+    "Jedno ziarno spadło na ziemię.",
+    "Małe ziarno może wykiełkować.",
+    "Na dłoni leży ziarno."
+   ]
+  },
+  {
+   "word": "owad",
+   "meaning": "To małe zwierzę z sześcioma nogami.",
+   "examples": [
+    "Ten owad ma sześć nóg.",
+    "Na liściu usiadł owad.",
+    "Mały owad schował się w trawie."
+   ]
+  },
+  {
+   "word": "pogoda",
+   "meaning": "To stan nieba i powietrza w danym dniu.",
+   "examples": [
+    "Dziś pogoda jest słoneczna.",
+    "Taka pogoda sprzyja spacerowi.",
+    "W górach pogoda bywa zmienna."
+   ]
+  },
+  {
+   "word": "gleba",
+   "meaning": "To wierzchnia warstwa ziemi, w której rosną rośliny.",
+   "examples": [
+    "Żyzna gleba pomaga roślinom rosnąć.",
+    "Po deszczu gleba jest mokra.",
+    "W doniczce była sucha gleba."
+   ]
+  },
+  {
+   "word": "planeta",
+   "meaning": "To duże ciało krążące wokół gwiazdy.",
+   "examples": [
+    "Ziemia to planeta.",
+    "Ta planeta jest bardzo daleko.",
+    "Każda planeta ma swoją drogę."
+   ]
+  },
+  {
+   "word": "mapa",
+   "meaning": "To rysunek pokazujący teren, miejsca i drogi.",
+   "examples": [
+    "Ta mapa pokazuje drogę do celu.",
+    "Na ścianie wisi mapa.",
+    "Ta mapa jest bardzo kolorowa."
+   ]
+  },
+  {
+   "word": "rzeka",
+   "meaning": "To duża płynąca woda.",
+   "examples": [
+    "Szeroka rzeka płynie przez miasto.",
+    "Na mapie zaznaczona jest rzeka.",
+    "Ta rzeka ma długi bieg."
+   ]
+  },
+  {
+   "word": "wieś",
+   "meaning": "To mała miejscowość z domami, polami i gospodarstwami.",
+   "examples": [
+    "To jest mała wieś.",
+    "Cicha wieś leży blisko lasu.",
+    "Ta wieś ma jedną główną drogę."
+   ]
+  },
+  {
+   "word": "region",
+   "meaning": "To większy obszar mający wspólne cechy.",
+   "examples": [
+    "Ten region słynie z jezior.",
+    "Nasz region leży na północy kraju.",
+    "Każdy region ma własne cechy."
+   ]
+  },
+  {
+   "word": "uczciwy",
+   "meaning": "Mówi prawdę i nie oszukuje.",
+   "examples": [
+    "Ten uczeń jest uczciwy.",
+    "Mój kolega jest uczciwy.",
+    "W zabawie warto być uczciwy."
+   ]
+  },
+  {
+   "word": "cierpliwy",
+   "meaning": "Spokojnie czeka i nie zniechęca się szybko.",
+   "examples": [
+    "Ten chłopiec jest cierpliwy.",
+    "Warto być cierpliwy przy układaniu puzzli.",
+    "Mój brat bywa cierpliwy."
+   ]
+  },
+  {
+   "word": "uprzejmy",
+   "meaning": "Jest miły i grzeczny wobec innych.",
+   "examples": [
+    "Ten sprzedawca jest uprzejmy.",
+    "W rozmowie warto być uprzejmy.",
+    "Nasz gość był bardzo uprzejmy."
+   ]
+  },
+  {
+   "word": "ostrożny",
+   "meaning": "Działa powoli i myśli o bezpieczeństwie.",
+   "examples": [
+    "Ten rowerzysta jest ostrożny.",
+    "Warto być ostrożny na schodach.",
+    "Mój kolega jest ostrożny."
+   ]
+  },
+  {
+   "word": "zbierać",
+   "meaning": "Brać różne rzeczy i gromadzić je razem.",
+   "examples": [
+    "Lubię zbierać kasztany.",
+    "W parku można zbierać liście.",
+    "Będziemy zbierać informacje do projektu."
+   ]
+  },
+  {
+   "word": "ważyć",
+   "meaning": "Sprawdzać, ile coś ma kilogramów lub gramów.",
+   "examples": [
+    "Trzeba ważyć owoce przed zakupem.",
+    "W kuchni można ważyć mąkę.",
+    "Uczymy się ważyć różne przedmioty."
+   ]
+  },
+  {
+   "word": "obserwować",
+   "meaning": "Uważnie patrzeć, żeby coś lepiej poznać.",
+   "examples": [
+    "Lubię obserwować mrówki.",
+    "Przez okno można obserwować chmury.",
+    "Warto obserwować zmiany pogody."
+   ]
+  },
+  {
+   "word": "wyjaśniać",
+   "meaning": "Mówić tak, aby coś stało się zrozumiałe.",
+   "examples": [
+    "Pani lubi wyjaśniać trudne zadania.",
+    "Trzeba wyjaśniać wszystko krok po kroku.",
+    "Kolega umie wyjaśniać zasady gry."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "przymiotnik",
+   "meaning": "To część mowy, która mówi, jaki ktoś lub coś jest.",
+   "examples": [
+    "W tym zdaniu przymiotnik opisuje cechę.",
+    "Proszę znaleźć przymiotnik w tekście.",
+    "Ten przymiotnik pasuje do rzeczownika."
+   ]
+  },
+  {
+   "word": "streszczenie",
+   "meaning": "To krótki zapis najważniejszych informacji z dłuższego tekstu.",
+   "examples": [
+    "Na jutro piszemy streszczenie.",
+    "To streszczenie jest krótkie i jasne.",
+    "Dobre streszczenie zawiera najważniejsze informacje."
+   ]
+  },
+  {
+   "word": "rzeczownik",
+   "meaning": "To część mowy, która nazywa osoby, miejsca, przedmioty lub pojęcia.",
+   "examples": [
+    "W tym zdaniu rzeczownik nazywa zwierzę.",
+    "Proszę podkreślić rzeczownik.",
+    "Ten rzeczownik oznacza miejsce."
+   ]
+  },
+  {
+   "word": "czasownik",
+   "meaning": "To część mowy, która nazywa czynność albo stan.",
+   "examples": [
+    "W tym zdaniu czasownik mówi o ruchu.",
+    "Proszę wskazać czasownik.",
+    "Ten czasownik pasuje do podmiotu."
+   ]
+  },
+  {
+   "word": "synonim",
+   "meaning": "To wyraz o takim samym lub bardzo podobnym znaczeniu jak inny wyraz.",
+   "examples": [
+    "Do tego wyrazu dobierz synonim.",
+    "Ten synonim brzmi naturalnie.",
+    "Dobry synonim pomaga uniknąć powtórzeń."
+   ]
+  },
+  {
+   "word": "narrator",
+   "meaning": "To osoba opowiadająca wydarzenia w utworze.",
+   "examples": [
+    "W tej książce narrator jest dzieckiem.",
+    "Czy narrator mówi w pierwszej osobie?",
+    "To narrator opisuje początek historii."
+   ]
+  },
+  {
+   "word": "ułamek",
+   "meaning": "To zapis pokazujący część całości.",
+   "examples": [
+    "Na rysunku widzę ułamek.",
+    "Ten ułamek jest mniejszy od jedności.",
+    "Prosty ułamek można łatwo narysować."
+   ]
+  },
+  {
+   "word": "kąt",
+   "meaning": "To figura utworzona przez dwa promienie wychodzące z jednego punktu.",
+   "examples": [
+    "Na rysunku zaznacz kąt.",
+    "Ten kąt ma dziewięćdziesiąt stopni.",
+    "Ostry kąt jest mniejszy od prostego."
+   ]
+  },
+  {
+   "word": "pole",
+   "meaning": "To wielkość powierzchni figury.",
+   "examples": [
+    "Proszę znaleźć pole figury.",
+    "To pole ma wynik w centymetrach kwadratowych.",
+    "Małe pole łatwo obliczyć."
+   ]
+  },
+  {
+   "word": "obwód",
+   "meaning": "To długość linii biegnącej wokół figury.",
+   "examples": [
+    "Najpierw znajdź obwód.",
+    "Ten obwód zapisujemy w centymetrach.",
+    "Czy obwód tej figury wynosi dwanaście?"
+   ]
+  },
+  {
+   "word": "mianownik",
+   "meaning": "To liczba pod kreską w zapisie części całości.",
+   "examples": [
+    "Tu mianownik jest równy pięć.",
+    "Zmień mianownik na dziesięć.",
+    "W tym zapisie mianownik stoi pod kreską."
+   ]
+  },
+  {
+   "word": "procent",
+   "meaning": "To setna część całości.",
+   "examples": [
+    "Wynik to jeden procent.",
+    "Ten procent łatwo obliczyć.",
+    "Na wykresie zaznaczono procent uczniów."
+   ]
+  },
+  {
+   "word": "energia",
+   "meaning": "To zdolność do wykonywania pracy i powodowania zmian.",
+   "examples": [
+    "W fizyce ważna jest energia.",
+    "Ta energia pochodzi z wiatru.",
+    "Duża energia może zmieniać ruch ciała."
+   ]
+  },
+  {
+   "word": "siedlisko",
+   "meaning": "To miejsce, w którym dany gatunek żyje i znajduje warunki do życia.",
+   "examples": [
+    "To siedlisko jest blisko wody.",
+    "Każde siedlisko ma własne warunki.",
+    "Dobre siedlisko daje zwierzętom pokarm i schronienie."
+   ]
+  },
+  {
+   "word": "ssak",
+   "meaning": "To zwierzę, które po urodzeniu pije mleko matki.",
+   "examples": [
+    "Delfin to ssak.",
+    "Czy nietoperz to ssak?",
+    "Każdy ssak oddycha powietrzem."
+   ]
+  },
+  {
+   "word": "grawitacja",
+   "meaning": "To siła, która przyciąga ciała ku sobie.",
+   "examples": [
+    "Na każdą rzecz działa grawitacja.",
+    "W doświadczeniu widzimy, jak działa grawitacja.",
+    "Silna grawitacja przyciąga ciała do siebie."
+   ]
+  },
+  {
+   "word": "parowanie",
+   "meaning": "To zmiana cieczy w gaz.",
+   "examples": [
+    "Na słońcu zachodzi parowanie.",
+    "Szybkie parowanie widać po deszczu.",
+    "W przyrodzie parowanie jest bardzo ważne."
+   ]
+  },
+  {
+   "word": "magnes",
+   "meaning": "To przedmiot, który przyciąga niektóre metale.",
+   "examples": [
+    "Na półce leży magnes.",
+    "Ten magnes przyciąga spinacze.",
+    "Silny magnes działa przez cienki papier."
+   ]
+  },
+  {
+   "word": "kontynent",
+   "meaning": "To bardzo wielki obszar lądu na Ziemi.",
+   "examples": [
+    "Afryka to kontynent.",
+    "Każdy kontynent ma wiele państw.",
+    "Na globusie wskaż kontynent."
+   ]
+  },
+  {
+   "word": "klimat",
+   "meaning": "To typowa pogoda danego miejsca w długim czasie.",
+   "examples": [
+    "W górach klimat bywa surowy.",
+    "Suchy klimat utrudnia wzrost roślin.",
+    "Na życie ludzi wpływa klimat."
+   ]
+  },
+  {
+   "word": "wybrzeże",
+   "meaning": "To pas lądu przy morzu lub oceanie.",
+   "examples": [
+    "Na globusie wskaż wybrzeże.",
+    "Polskie wybrzeże ma wiele plaż.",
+    "To wybrzeże leży nad zimnym morzem."
+   ]
+  },
+  {
+   "word": "równik",
+   "meaning": "To umowna linia dzieląca Ziemię na dwie półkule.",
+   "examples": [
+    "Na globusie widać równik.",
+    "Czy równik przebiega przez Amerykę Południową?",
+    "Na ilustracji równik dzieli Ziemię na dwie półkule."
+   ]
+  },
+  {
+   "word": "pustynia",
+   "meaning": "To obszar, na którym prawie nie pada i rośnie mało roślin.",
+   "examples": [
+    "Sahara to pustynia.",
+    "Ta pustynia jest gorąca w dzień.",
+    "Czy pustynia ma dużo roślin?"
+   ]
+  },
+  {
+   "word": "ocean",
+   "meaning": "To bardzo wielki słony zbiornik wody.",
+   "examples": [
+    "Przez ocean płyną statki.",
+    "Ten ocean jest zaznaczony na globusie.",
+    "Ogromny ocean otacza wiele wysp."
+   ]
+  },
+  {
+   "word": "technologia",
+   "meaning": "To sposób tworzenia i używania narzędzi, materiałów oraz urządzeń.",
+   "examples": [
+    "Nowa technologia ułatwia naukę.",
+    "W tym roku technologia zmienia nasze projekty.",
+    "Dobra technologia pomaga oszczędzać czas."
+   ]
+  },
+  {
+   "word": "program",
+   "meaning": "To zestaw poleceń dla komputera.",
+   "examples": [
+    "Ten program rysuje figury.",
+    "Muszę uruchomić program.",
+    "Prosty program działa bez błędów."
+   ]
+  },
+  {
+   "word": "ekran",
+   "meaning": "To część urządzenia, na której widać obraz.",
+   "examples": [
+    "Ten ekran świeci bardzo jasno.",
+    "Na biurku stoi ekran.",
+    "Czysty ekran lepiej pokazuje kolory."
+   ]
+  },
+  {
+   "word": "klawiatura",
+   "meaning": "To zestaw klawiszy do wpisywania znaków.",
+   "examples": [
+    "Na biurku leży klawiatura.",
+    "Ta klawiatura ma polskie znaki.",
+    "Bezprzewodowa klawiatura łączy się z tabletem."
+   ]
+  },
+  {
+   "word": "tłumaczyć",
+   "meaning": "To mówić lub pisać tak, aby coś stało się zrozumiałe.",
+   "examples": [
+    "Trzeba tłumaczyć trudne pojęcia prostymi słowami.",
+    "Lubię tłumaczyć kolegom nowe tematy.",
+    "Nauczyciel prosi, aby tłumaczyć każdy krok."
+   ]
+  },
+  {
+   "word": "analizować",
+   "meaning": "To dokładnie badać coś krok po kroku.",
+   "examples": [
+    "Uczymy się analizować dane z doświadczenia.",
+    "Warto analizować wykres powoli.",
+    "Trzeba analizować tekst krok po kroku."
+   ]
+  },
+  {
+   "word": "ciekawy",
+   "meaning": "Taki, który chce wiedzieć więcej i chętnie poznaje nowe rzeczy.",
+   "examples": [
+    "Ten temat jest ciekawy.",
+    "Uczeń jest ciekawy świata.",
+    "Dla mnie ten eksperyment jest ciekawy."
+   ]
+  },
+  {
+   "word": "odpowiedzialny",
+   "meaning": "Taki, na kim można polegać i kto dba o skutki swoich działań.",
+   "examples": [
+    "Ten uczeń jest odpowiedzialny.",
+    "Każdy dyżurny powinien być odpowiedzialny.",
+    "Bardzo odpowiedzialny uczeń dba o wspólny sprzęt."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "komórka",
+   "meaning": "najmniejsza część ciała zdolna do wykonywania podstawowych czynności życiowych",
+   "examples": [
+    "Każda komórka ma błonę.",
+    "Na rysunku komórka jest podpisana.",
+    "Jedna komórka może się dzielić."
+   ]
+  },
+  {
+   "word": "organizm",
+   "meaning": "pojedyncza istota żywa funkcjonująca samodzielnie",
+   "examples": [
+    "Woda jest potrzebna, aby organizm dobrze działał.",
+    "Każdy organizm potrzebuje składników odżywczych.",
+    "Na schemacie organizm reaguje na bodźce."
+   ]
+  },
+  {
+   "word": "doświadczenie",
+   "meaning": "zaplanowana próba sprawdzająca, co dzieje się w określonych warunkach",
+   "examples": [
+    "Nasze doświadczenie trwało dziesięć minut.",
+    "To doświadczenie pokazuje działanie drożdży.",
+    "W grupie każde doświadczenie wymaga planu."
+   ]
+  },
+  {
+   "word": "gęstość",
+   "meaning": "wielkość pokazująca, ile masy mieści się w danej objętości",
+   "examples": [
+    "Ta wielkość to gęstość cieczy.",
+    "W tabeli gęstość aluminium jest podana.",
+    "Im większa masa, tym nie zawsze większa gęstość."
+   ]
+  },
+  {
+   "word": "równanie",
+   "meaning": "zapis matematyczny z niewiadomą i znakiem równości",
+   "examples": [
+    "To równanie ma jedno rozwiązanie.",
+    "Najpierw przepisz równanie do brudnopisu.",
+    "Sprawdź, czy równanie jest prawdziwe."
+   ]
+  },
+  {
+   "word": "stosunek",
+   "meaning": "porównanie dwóch wielkości przez dzielenie jednej przez drugą",
+   "examples": [
+    "Ten stosunek wynosi dwa do trzech.",
+    "Na wykresie stosunek jest stały.",
+    "Uprość stosunek bez kalkulatora."
+   ]
+  },
+  {
+   "word": "prawdopodobieństwo",
+   "meaning": "miara szansy, że dane zdarzenie zajdzie",
+   "examples": [
+    "To prawdopodobieństwo jest bardzo małe.",
+    "W grze prawdopodobieństwo sukcesu wynosi pół.",
+    "Oblicz prawdopodobieństwo dla jednego losu."
+   ]
+  },
+  {
+   "word": "populacja",
+   "meaning": "wszystkie osobniki jednego gatunku żyjące na danym obszarze",
+   "examples": [
+    "W tym kraju populacja szybko rośnie.",
+    "Ta populacja jest liczna.",
+    "W raporcie populacja fok została oszacowana."
+   ]
+  },
+  {
+   "word": "zasób",
+   "meaning": "coś użytecznego, czym można dysponować i korzystać",
+   "examples": [
+    "Woda pitna to cenny zasób.",
+    "Czas to ważny zasób.",
+    "Ten zasób trzeba oszczędzać."
+   ]
+  },
+  {
+   "word": "erozja",
+   "meaning": "niszczenie powierzchni lądu przez wodę, wiatr lub lód",
+   "examples": [
+    "Na stoku erozja postępuje po ulewie.",
+    "Na zboczu erozja odsłania skałę.",
+    "W podręczniku erozja jest pokazana na zdjęciu."
+   ]
+  },
+  {
+   "word": "argument",
+   "meaning": "powód lub przykład wspierający jakieś stanowisko",
+   "examples": [
+    "To jest mocny argument.",
+    "W dyskusji argument powinien być jasny.",
+    "Każdy argument musi mieć uzasadnienie."
+   ]
+  },
+  {
+   "word": "metafora",
+   "meaning": "wyrażenie, które przenosi znaczenie na zasadzie podobieństwa",
+   "examples": [
+    "W tym wierszu metafora buduje nastrój.",
+    "Nauczyciel wyjaśnił, czym jest metafora.",
+    "To wyrażenie działa jak metafora."
+   ]
+  },
+  {
+   "word": "wniosek",
+   "meaning": "myśl wynikająca z wcześniejszych informacji lub obserwacji",
+   "examples": [
+    "Na końcu pracy pojawia się wniosek.",
+    "Ten wniosek wynika z danych.",
+    "Czy ten wniosek jest logiczny?"
+   ]
+  },
+  {
+   "word": "dowód",
+   "meaning": "informacja potwierdzająca prawdziwość twierdzenia lub opinii",
+   "examples": [
+    "W matematyce dowód musi być spójny.",
+    "Ten dowód przekonuje czytelnika.",
+    "Każdy dowód opiera się na faktach."
+   ]
+  },
+  {
+   "word": "metoda",
+   "meaning": "uporządkowany sposób wykonania czegoś",
+   "examples": [
+    "Ta metoda jest prosta.",
+    "W ćwiczeniu metoda krok po kroku pomaga.",
+    "Każda metoda ma zalety i ograniczenia."
+   ]
+  },
+  {
+   "word": "hipoteza",
+   "meaning": "przypuszczenie, które można sprawdzić",
+   "examples": [
+    "Najpierw powstaje hipoteza.",
+    "Ta hipoteza wymaga sprawdzenia.",
+    "Czy hipoteza zgadza się z wynikiem?"
+   ]
+  },
+  {
+   "word": "cząsteczka",
+   "meaning": "zespół połączonych atomów tworzących substancję",
+   "examples": [
+    "Jedna cząsteczka wody ma trzy atomy.",
+    "Ta cząsteczka porusza się szybciej.",
+    "Na modelu cząsteczka jest zbudowana z kulek."
+   ]
+  },
+  {
+   "word": "pierwiastek",
+   "meaning": "substancja zbudowana z jednego rodzaju atomów",
+   "examples": [
+    "Tlen to pierwiastek.",
+    "Każdy pierwiastek ma symbol.",
+    "Ten pierwiastek występuje w skałach."
+   ]
+  },
+  {
+   "word": "reakcja",
+   "meaning": "przemiana, w której z jednych substancji powstają inne",
+   "examples": [
+    "W probówce zaszła reakcja.",
+    "Ta reakcja wymaga ogrzania.",
+    "Ta reakcja zmieniła barwę roztworu."
+   ]
+  },
+  {
+   "word": "temperatura",
+   "meaning": "wielkość określająca stopień nagrzania ciała lub powietrza",
+   "examples": [
+    "Dziś temperatura jest dodatnia.",
+    "Ta temperatura sprzyja kiełkowaniu.",
+    "Na wykresie temperatura rośnie powoli."
+   ]
+  },
+  {
+   "word": "ciśnienie",
+   "meaning": "nacisk wywierany na powierzchnię",
+   "examples": [
+    "W oponie ciśnienie było za niskie.",
+    "To ciśnienie mierzy manometr.",
+    "Gdy rośnie wysokość, ciśnienie maleje."
+   ]
+  },
+  {
+   "word": "objętość",
+   "meaning": "ilość miejsca zajmowanego przez ciało",
+   "examples": [
+    "Ta objętość jest podana w litrach.",
+    "Oblicz objętość sześcianu.",
+    "Ta bryła ma dużą objętość."
+   ]
+  },
+  {
+   "word": "promień",
+   "meaning": "odcinek od środka okręgu do jego brzegu",
+   "examples": [
+    "Okrąg ma promień pięciu centymetrów.",
+    "Ten promień jest zaznaczony na rysunku.",
+    "Bez danych promień trudno wyznaczyć."
+   ]
+  },
+  {
+   "word": "średnica",
+   "meaning": "odcinek łączący dwa punkty okręgu przez środek",
+   "examples": [
+    "Ta średnica ma sześć centymetrów.",
+    "Na rysunku średnica przechodzi przez środek.",
+    "Znając promień, średnica jest dwa razy większa."
+   ]
+  },
+  {
+   "word": "skala",
+   "meaning": "stosunek odległości na rysunku do odległości rzeczywistej",
+   "examples": [
+    "Na planie skala wynosi jeden do stu.",
+    "Ta skala ułatwia odczyt odległości.",
+    "Bez opisu skala bywa myląca."
+   ]
+  },
+  {
+   "word": "współrzędna",
+   "meaning": "liczba określająca położenie punktu",
+   "examples": [
+    "Pierwsza współrzędna oznacza położenie w poziomie.",
+    "Ta współrzędna jest ujemna.",
+    "Na osi każda współrzędna ma wartość."
+   ]
+  },
+  {
+   "word": "migracja",
+   "meaning": "przemieszczanie się ludzi lub zwierząt z jednego miejsca do drugiego",
+   "examples": [
+    "Jesienią migracja wielu zwierząt przyspiesza.",
+    "W tym obszarze migracja zmieniała liczbę mieszkańców.",
+    "Sezonowa migracja zależy od temperatury."
+   ]
+  },
+  {
+   "word": "ekosystem",
+   "meaning": "układ organizmów i ich nieożywionego otoczenia",
+   "examples": [
+    "Staw tworzy mały ekosystem.",
+    "Ten ekosystem jest wrażliwy na suszę.",
+    "Każdy ekosystem ma producentów i konsumentów."
+   ]
+  },
+  {
+   "word": "interpretacja",
+   "meaning": "wyjaśnienie sensu tekstu, zjawiska lub danych",
+   "examples": [
+    "Twoja interpretacja tekstu jest spójna.",
+    "Ta interpretacja wyniku jest możliwa.",
+    "Czasem jedna interpretacja nie wystarcza."
+   ]
+  },
+  {
+   "word": "weryfikować",
+   "meaning": "sprawdzać, czy coś jest prawdziwe lub poprawne",
+   "examples": [
+    "Trzeba weryfikować dane z różnych źródeł.",
+    "W nauce warto weryfikować hipotezy.",
+    "Przed oddaniem pracy należy weryfikować obliczenia."
+   ]
+  },
+  {
+   "word": "klasyfikować",
+   "meaning": "dzielić obiekty na grupy według cech",
+   "examples": [
+    "Uczymy się klasyfikować substancje według cech.",
+    "W biologii trzeba klasyfikować organizmy.",
+    "Łatwiej klasyfikować obiekty, gdy znamy kryterium."
+   ]
+  },
+  {
+   "word": "dosłowny",
+   "meaning": "zgodny z podstawowym znaczeniem słów, bez przenośni",
+   "examples": [
+    "Ten cytat nie jest dosłowny.",
+    "Odczyt dosłowny zmienia sens metafory.",
+    "Czasem przekład dosłowny brzmi nienaturalnie."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "funkcja",
+   "meaning": "Przyporządkowanie każdemu elementowi jednej wartości.",
+   "examples": [
+    "Na wykresie funkcja rośnie bardzo szybko.",
+    "W tabeli funkcja opisuje zmianę dwóch wielkości.",
+    "Dla klasy funkcja liniowa była dziś tematem ćwiczeń."
+   ]
+  },
+  {
+   "word": "zmienna",
+   "meaning": "Wielkość, która może przyjmować różne wartości.",
+   "examples": [
+    "W tym wzorze zmienna oznacza nieznaną wartość.",
+    "Każda zmienna wpływa na końcowy wynik.",
+    "W arkuszu zmienna ma jasno podany zakres."
+   ]
+  },
+  {
+   "word": "współczynnik",
+   "meaning": "Liczba stojąca przy symbolu we wzorze.",
+   "examples": [
+    "W tym wyrażeniu współczynnik przy x wynosi trzy.",
+    "Ujemny współczynnik zmienia kierunek prostej.",
+    "We wzorze współczynnik stoi przed symbolem."
+   ]
+  },
+  {
+   "word": "katalizator",
+   "meaning": "Substancja przyspieszająca przemianę bez trwałego zużycia.",
+   "examples": [
+    "W probówce katalizator działa już w małej ilości.",
+    "Podczas ćwiczenia katalizator skrócił czas procesu.",
+    "W chemii katalizator ułatwia zajście przemiany."
+   ]
+  },
+  {
+   "word": "synteza",
+   "meaning": "Łączenie prostszych składników w bardziej złożoną całość.",
+   "examples": [
+    "W chemii synteza prowadzi do nowego związku.",
+    "W rozdziale synteza została opisana krok po kroku.",
+    "W biologii synteza białka zachodzi w cytoplazmie."
+   ]
+  },
+  {
+   "word": "atom",
+   "meaning": "Najmniejsza jednostka budowy materii opisywana w chemii.",
+   "examples": [
+    "W prostym modelu atom ma kilka powłok.",
+    "Każdy atom węgla ma sześć protonów.",
+    "Na rysunku atom przypomina mały układ."
+   ]
+  },
+  {
+   "word": "roztwór",
+   "meaning": "Mieszanina, w której jedna substancja jest rozpuszczona w drugiej.",
+   "examples": [
+    "W kolbie roztwór zmienił barwę.",
+    "Ten roztwór zawiera wodę i cukier.",
+    "Po wymieszaniu roztwór był jednorodny."
+   ]
+  },
+  {
+   "word": "neuron",
+   "meaning": "Element układu nerwowego przewodzący impulsy.",
+   "examples": [
+    "Na schemacie neuron jest wyraźnie podpisany.",
+    "Każdy neuron przekazuje sygnał dalej.",
+    "W biologii neuron ma różne wypustki."
+   ]
+  },
+  {
+   "word": "ewolucja",
+   "meaning": "Stopniowy rozwój gatunków w bardzo długim czasie.",
+   "examples": [
+    "W podręczniku ewolucja jest pokazana na schemacie.",
+    "Dla przyrodników ewolucja była ważnym tematem badań.",
+    "Według nauki ewolucja zachodzi stopniowo."
+   ]
+  },
+  {
+   "word": "algebra",
+   "meaning": "Dział matematyki zajmujący się symbolami i działaniami na nich.",
+   "examples": [
+    "Dla wielu osób algebra staje się łatwiejsza po ćwiczeniach.",
+    "Na początku roku algebra wraca w kilku działach.",
+    "W liceum algebra pomaga zapisywać ogólne zależności."
+   ]
+  },
+  {
+   "word": "parabola",
+   "meaning": "Wykres funkcji kwadratowej o charakterystycznym łuku.",
+   "examples": [
+    "Na rysunku parabola jest skierowana ramionami w górę.",
+    "Czasem parabola przecina oś w dwóch punktach.",
+    "W tym przykładzie parabola ma jedno minimum."
+   ]
+  },
+  {
+   "word": "logarytm",
+   "meaning": "Wykładnik potęgi potrzebny do otrzymania danej liczby.",
+   "examples": [
+    "We wzorach logarytm pojawia się bardzo często.",
+    "Uczniom logarytm wydaje się trudny tylko na początku.",
+    "W matematyce logarytm ma wiele zastosowań."
+   ]
+  },
+  {
+   "word": "macierz",
+   "meaning": "Prostokątna tabela liczb ustawionych w wierszach i kolumnach.",
+   "examples": [
+    "W tym przykładzie macierz ma dwa wiersze.",
+    "W algebrze macierz może opisywać przekształcenie liniowe.",
+    "Czasem macierz jednostkowa ma szczególną rolę."
+   ]
+  },
+  {
+   "word": "algorytm",
+   "meaning": "Dokładny ciąg kroków prowadzących do rozwiązania.",
+   "examples": [
+    "Na informatyce algorytm zapisano w punktach.",
+    "Ten algorytm działa szybko dla małych danych.",
+    "Dobrze ułożony algorytm porządkuje kolejne czynności."
+   ]
+  },
+  {
+   "word": "wydajność",
+   "meaning": "Skuteczność działania w stosunku do użytego czasu lub środków.",
+   "examples": [
+    "W fabryce wydajność nowej linii wzrosła.",
+    "Podczas testu wydajność była dokładnie mierzona.",
+    "W fizyce wydajność urządzenia zależy od warunków."
+   ]
+  },
+  {
+   "word": "zrównoważony",
+   "meaning": "Uwzględniający potrzeby ludzi i przyrody w długim czasie.",
+   "examples": [
+    "Ten model jest zrównoważony ekonomicznie i środowiskowo.",
+    "Sposób produkcji powinien być zrównoważony społecznie.",
+    "Projekt miasta ma być zrównoważony długofalowo."
+   ]
+  },
+  {
+   "word": "efektywność",
+   "meaning": "Uzyskiwanie dobrych rezultatów przy małym nakładzie.",
+   "examples": [
+    "W gospodarce efektywność ma duże znaczenie.",
+    "Po zmianie ustawień efektywność procesu wzrosła.",
+    "Na lekcji efektywność różnych strategii była porównywana."
+   ]
+  },
+  {
+   "word": "konsumpcja",
+   "meaning": "Zużywanie dóbr i usług przez ludzi.",
+   "examples": [
+    "W ekonomii konsumpcja jest ważnym pojęciem.",
+    "Nadmierna konsumpcja obciąża środowisko.",
+    "Latem konsumpcja wody zwykle rośnie."
+   ]
+  },
+  {
+   "word": "podaż",
+   "meaning": "Ilość towaru oferowana na rynku.",
+   "examples": [
+    "Na wykresie podaż ma kierunek rosnący.",
+    "Gdy podaż maleje, ceny często rosną.",
+    "W dużych miastach podaż mieszkań wzrosła."
+   ]
+  },
+  {
+   "word": "popyt",
+   "meaning": "Chęć kupowania towaru po określonej cenie.",
+   "examples": [
+    "Gdy cena spada, popyt zwykle rośnie.",
+    "W sezonie popyt na bilety jest wysoki.",
+    "Na lekcji popyt został przedstawiony na wykresie."
+   ]
+  },
+  {
+   "word": "recykling",
+   "meaning": "Ponowne wykorzystanie odpadów po przetworzeniu.",
+   "examples": [
+    "W mieście recykling staje się codzienną praktyką.",
+    "Dla środowiska recykling papieru ma duże znaczenie.",
+    "Na plakacie recykling pokazano prostymi symbolami."
+   ]
+  },
+  {
+   "word": "motyw",
+   "meaning": "Powracający element treści w utworze.",
+   "examples": [
+    "W tej powieści motyw podróży pojawia się wielokrotnie.",
+    "Na lekcji motyw czasu został dokładnie omówiony.",
+    "Czasem motyw drogi łączy różne utwory."
+   ]
+  },
+  {
+   "word": "ironia",
+   "meaning": "Sposób mówienia, w którym sens jest odwrotny od słów.",
+   "examples": [
+    "W tym fragmencie ironia jest łatwa do zauważenia.",
+    "U autora ironia nadaje wypowiedzi szczególny ton.",
+    "Czasami ironia pojawia się niespodziewanie."
+   ]
+  },
+  {
+   "word": "kontekst",
+   "meaning": "Otoczenie znaczeniowe pomagające zrozumieć fragment.",
+   "examples": [
+    "Bez szerszych danych kontekst bywa mylący.",
+    "W interpretacji kontekst historyczny ułatwia odbiór utworu.",
+    "Na sprawdzianie kontekst miał duże znaczenie."
+   ]
+  },
+  {
+   "word": "symbol",
+   "meaning": "Znak lub obraz niosący ukryte znaczenie.",
+   "examples": [
+    "W tym obrazie symbol ma kilka odczytań.",
+    "Często symbol światła oznacza wiedzę.",
+    "Jeden symbol może znaczyć coś innego w innym czasie."
+   ]
+  },
+  {
+   "word": "archaizm",
+   "meaning": "Dawne słowo lub forma dziś rzadko używana.",
+   "examples": [
+    "W wielu tekstach staropolskich archaizm pojawia się regularnie.",
+    "Ten archaizm wymaga objaśnienia w przypisie.",
+    "W słowniku archaizm jest odpowiednio oznaczony."
+   ]
+  },
+  {
+   "word": "istotny",
+   "meaning": "Bardzo ważny dla zrozumienia całości.",
+   "examples": [
+    "W tym zadaniu istotny okazuje się szczegół.",
+    "W badaniu istotny okazał się dobór próby.",
+    "Dla autora istotny był porządek wydarzeń."
+   ]
+  },
+  {
+   "word": "konsekwencja",
+   "meaning": "Następstwo wynikające z wcześniejszego faktu lub decyzji.",
+   "examples": [
+    "Naturalna konsekwencja tego wyboru była łatwa do przewidzenia.",
+    "W dyskusji konsekwencja została jasno omówiona.",
+    "Po czasie konsekwencja tej zmiany stała się widoczna."
+   ]
+  },
+  {
+   "word": "założenie",
+   "meaning": "Punkt wyjścia przyjęty bez pełnego sprawdzenia.",
+   "examples": [
+    "Na początku modelu jedno założenie zapisano bardzo wyraźnie.",
+    "Każde założenie trzeba sprawdzić w dalszej części.",
+    "W tym rozumowaniu założenie okazało się błędne."
+   ]
+  },
+  {
+   "word": "interpretować",
+   "meaning": "Objaśniać znaczenie tekstu, danych lub zjawiska.",
+   "examples": [
+    "Na języku polskim uczymy się interpretować poezję.",
+    "Trzeba interpretować wykres bardzo uważnie.",
+    "Można interpretować ten fragment na kilka sposobów."
+   ]
+  },
+  {
+   "word": "spójny",
+   "meaning": "Dobrze połączony i logicznie uporządkowany.",
+   "examples": [
+    "Wywód ma być spójny od początku do końca.",
+    "Ten esej jest spójny i klarowny.",
+    "Plan odpowiedzi powinien być spójny logicznie."
+   ]
+  },
+  {
+   "word": "precyzyjny",
+   "meaning": "Bardzo dokładny i jednoznaczny.",
+   "examples": [
+    "Opis musi być precyzyjny i jednoznaczny.",
+    "W laboratorium pomiar bywa bardziej precyzyjny niż dawniej.",
+    "Język naukowy bywa bardziej precyzyjny niż potoczny."
+   ]
+  }
+ ]
+}

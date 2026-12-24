@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "bài học",
+   "meaning": "Phần em được cô dạy trong giờ.",
+   "examples": [
+    "Em mở bài học mới.",
+    "Cô giảng bài học rất rõ.",
+    "Bài học hôm nay nói về mùa."
+   ]
+  },
+  {
+   "word": "con số",
+   "meaning": "Dấu viết để chỉ lượng như 1, 2, 3.",
+   "examples": [
+    "Con số này là 8.",
+    "Em tô con số thật đẹp.",
+    "Cô đọc con số trên thẻ."
+   ]
+  },
+  {
+   "word": "phép tính",
+   "meaning": "Cách làm với các con số để ra kết quả.",
+   "examples": [
+    "Em làm phép tính vào vở.",
+    "Cô viết phép tính lên bảng.",
+    "Phép tính này có hai số."
+   ]
+  },
+  {
+   "word": "đếm",
+   "meaning": "Nói các lượng theo thứ tự 1, 2, 3.",
+   "examples": [
+    "Em đếm quả cam.",
+    "Cả lớp đếm từ một đến mười.",
+    "Bé học đếm bằng que."
+   ]
+  },
+  {
+   "word": "mùa",
+   "meaning": "Khoảng thời gian trong năm có thời tiết riêng.",
+   "examples": [
+    "Một năm có bốn mùa.",
+    "Em thích mùa thu.",
+    "Mỗi mùa có vẻ đẹp riêng."
+   ]
+  },
+  {
+   "word": "sân trường",
+   "meaning": "Khoảng đất rộng ở trước các phòng học.",
+   "examples": [
+    "Giờ ra chơi em ra sân trường.",
+    "Sân trường có nhiều bạn.",
+    "Cô quét sân trường sạch."
+   ]
+  },
+  {
+   "word": "thư viện",
+   "meaning": "Nơi có nhiều sách cho em đọc và mượn.",
+   "examples": [
+    "Em vào thư viện sau giờ.",
+    "Ở thư viện có nhiều truyện.",
+    "Cô dẫn lớp đến thư viện."
+   ]
+  },
+  {
+   "word": "đồng hồ",
+   "meaning": "Đồ vật cho em biết giờ.",
+   "examples": [
+    "Em nhìn đồng hồ trước khi đi.",
+    "Nhà em có một đồng hồ.",
+    "Cô sửa đồng hồ trong lớp."
+   ]
+  },
+  {
+   "word": "hàng xóm",
+   "meaning": "Người sống gần nhà em.",
+   "examples": [
+    "Bác hàng xóm rất hiền.",
+    "Em chào hàng xóm mỗi sáng.",
+    "Nhà hàng xóm có cây chuối."
+   ]
+  },
+  {
+   "word": "ngã tư",
+   "meaning": "Chỗ hai con đường cắt nhau.",
+   "examples": [
+    "Xe dừng ở ngã tư.",
+    "Em nhìn đèn tại ngã tư.",
+    "Chú đứng ở ngã tư."
+   ]
+  },
+  {
+   "word": "vỉa hè",
+   "meaning": "Phần đường cao hơn để người đi bộ đi.",
+   "examples": [
+    "Em đi trên vỉa hè.",
+    "Mẹ dắt em trên vỉa hè.",
+    "Chúng em không chơi ở vỉa hè."
+   ]
+  },
+  {
+   "word": "công viên",
+   "meaning": "Nơi có cây xanh để mọi người vui chơi và đi dạo.",
+   "examples": [
+    "Chiều nay em ra công viên.",
+    "Nhà em gần công viên.",
+    "Các bạn chạy trong công viên."
+   ]
+  },
+  {
+   "word": "bưu điện",
+   "meaning": "Nơi người ta gửi thư và nhận đồ gửi.",
+   "examples": [
+    "Bố đến bưu điện gửi thư.",
+    "Em thấy bưu điện ở góc phố.",
+    "Cô kể chuyện về bưu điện."
+   ]
+  },
+  {
+   "word": "xe buýt",
+   "meaning": "Xe lớn chở nhiều người đi trên đường.",
+   "examples": [
+    "Em lên xe buýt cùng mẹ.",
+    "Chú lái xe buýt rất cẩn thận.",
+    "Nhà trường cho lớp xem xe buýt."
+   ]
+  },
+  {
+   "word": "cầu vồng",
+   "meaning": "Dải màu hiện trên trời sau cơn mưa.",
+   "examples": [
+    "Sau mưa có cầu vồng.",
+    "Em vẽ cầu vồng bảy màu.",
+    "Cả lớp nhìn cầu vồng ngoài sân."
+   ]
+  },
+  {
+   "word": "sương mù",
+   "meaning": "Lớp hơi trắng làm nhìn xa không rõ.",
+   "examples": [
+    "Buổi sáng có sương mù.",
+    "Ngọn đồi chìm trong sương mù.",
+    "Em thấy sương mù ngoài đồng."
+   ]
+  },
+  {
+   "word": "bầu trời",
+   "meaning": "Khoảng rộng ở trên đầu em.",
+   "examples": [
+    "Buổi sáng bầu trời trong veo.",
+    "Em nhìn bầu trời sau mưa.",
+    "Trên bầu trời có nhiều sao."
+   ]
+  },
+  {
+   "word": "giọt nước",
+   "meaning": "Phần rất nhỏ rơi từ vòi hay từ mưa.",
+   "examples": [
+    "Trên lá có giọt nước.",
+    "Một giọt nước rơi xuống tay.",
+    "Em nhìn giọt nước trong veo."
+   ]
+  },
+  {
+   "word": "cánh đồng",
+   "meaning": "Khoảng đất rộng trồng lúa hoặc rau.",
+   "examples": [
+    "Bố dẫn em ra cánh đồng.",
+    "Con trâu đi trên cánh đồng.",
+    "Em vẽ cánh đồng có lúa."
+   ]
+  },
+  {
+   "word": "suối",
+   "meaning": "Dòng nước nhỏ chảy giữa đồi cây.",
+   "examples": [
+    "Nước suối rất trong.",
+    "Em nghe tiếng suối róc rách.",
+    "Suối chảy dưới chân đồi."
+   ]
+  },
+  {
+   "word": "thói quen",
+   "meaning": "Việc em làm thường xuyên mỗi ngày.",
+   "examples": [
+    "Dậy sớm là thói quen tốt.",
+    "Em giữ thói quen rửa mặt.",
+    "Cô khen thói quen đúng giờ."
+   ]
+  },
+  {
+   "word": "đánh răng",
+   "meaning": "Làm sạch răng bằng bàn chải.",
+   "examples": [
+    "Em đánh răng sau bữa sáng.",
+    "Tối nào em cũng đánh răng.",
+    "Bé học đánh răng đúng cách."
+   ]
+  },
+  {
+   "word": "khăn mặt",
+   "meaning": "Miếng vải nhỏ dùng để lau sau khi rửa.",
+   "examples": [
+    "Em treo khăn mặt trong nhà tắm.",
+    "Khăn mặt của em màu vàng.",
+    "Mẹ giặt khăn mặt vào buổi chiều."
+   ]
+  },
+  {
+   "word": "giấc ngủ",
+   "meaning": "Thời gian em nhắm mắt và nghỉ ngơi.",
+   "examples": [
+    "Em có giấc ngủ ngon.",
+    "Một giấc ngủ sâu rất dễ chịu.",
+    "Cô nhắc giấc ngủ đủ giờ."
+   ]
+  },
+  {
+   "word": "dũng cảm",
+   "meaning": "Không sợ khi làm điều đúng.",
+   "examples": [
+    "Bạn Nam rất dũng cảm.",
+    "Em dũng cảm nói lời xin lỗi.",
+    "Cô khen bé dũng cảm."
+   ]
+  },
+  {
+   "word": "lo lắng",
+   "meaning": "Cảm thấy không yên trong lòng.",
+   "examples": [
+    "Mẹ lo lắng khi em đi muộn.",
+    "Em không còn lo lắng nữa.",
+    "Bạn nhỏ lo lắng trước giờ kiểm tra."
+   ]
+  },
+  {
+   "word": "lễ phép",
+   "meaning": "Biết chào hỏi và nói năng đúng mực.",
+   "examples": [
+    "Em luôn lễ phép với người lớn.",
+    "Cô khen bạn rất lễ phép.",
+    "Lời nói lễ phép làm ai cũng vui."
+   ]
+  },
+  {
+   "word": "chăm chỉ",
+   "meaning": "Làm việc đều và không ngại khó.",
+   "examples": [
+    "Bạn Mai rất chăm chỉ.",
+    "Em chăm chỉ quét nhà.",
+    "Cô khen lớp học chăm chỉ."
+   ]
+  },
+  {
+   "word": "sạch sẽ",
+   "meaning": "Không bẩn, nhìn rất dễ chịu.",
+   "examples": [
+    "Áo em luôn sạch sẽ.",
+    "Lớp học sạch sẽ hơn rồi.",
+    "Giữ bàn tay sạch sẽ."
+   ]
+  },
+  {
+   "word": "bậc thang",
+   "meaning": "Mỗi phần để đặt chân khi đi lên hoặc xuống.",
+   "examples": [
+    "Em bước lên bậc thang.",
+    "Mèo ngồi trên bậc thang.",
+    "Bé lau bậc thang giúp mẹ."
+   ]
+  },
+  {
+   "word": "tủ lạnh",
+   "meaning": "Tủ giữ cho đồ ăn và nước mát hơn.",
+   "examples": [
+    "Sữa ở trong tủ lạnh.",
+    "Mẹ mở tủ lạnh lấy cam.",
+    "Nhà em có một tủ lạnh."
+   ]
+  },
+  {
+   "word": "tiếng trống",
+   "meaning": "Âm thanh báo giờ học hoặc giờ ra chơi ở trường.",
+   "examples": [
+    "Buổi sáng có tiếng trống vào lớp.",
+    "Em nghe tiếng trống rất rõ.",
+    "Cả sân im khi tiếng trống vang lên."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "câu",
+   "meaning": "Một nhóm từ diễn đạt trọn một ý.",
+   "examples": [
+    "Em viết một câu rõ ý.",
+    "Cô giáo sửa câu này.",
+    "Bạn đặt câu với từ mới."
+   ]
+  },
+  {
+   "word": "truyện",
+   "meaning": "Bài văn kể về người, con vật hoặc sự việc.",
+   "examples": [
+    "Em thích đọc truyện ngắn.",
+    "Bài truyện hôm nay rất hay.",
+    "Bạn kể lại truyện trước nhóm."
+   ]
+  },
+  {
+   "word": "vần",
+   "meaning": "Phần âm làm cho các tiếng nghe giống nhau ở cuối.",
+   "examples": [
+    "Hai tiếng này cùng vần.",
+    "Em tìm vần cho tiếng đầu.",
+    "Bé đọc câu có vần."
+   ]
+  },
+  {
+   "word": "kể",
+   "meaning": "Nói lại một sự việc thành lời.",
+   "examples": [
+    "Em kể chuyện cho ông nghe.",
+    "Bạn kể rất mạch lạc.",
+    "Cô mời từng bạn kể trước nhóm."
+   ]
+  },
+  {
+   "word": "so sánh",
+   "meaning": "Đặt hai điều cạnh nhau để thấy giống hoặc khác.",
+   "examples": [
+    "Em so sánh hai số.",
+    "Bài này yêu cầu so sánh độ dài.",
+    "Cả nhóm so sánh kết quả với nhau."
+   ]
+  },
+  {
+   "word": "nửa",
+   "meaning": "Một phần bằng nhau trong hai phần của một vật.",
+   "examples": [
+    "Em ăn nửa quả lê.",
+    "Nửa trang giấy đã kín chữ.",
+    "Bạn chia tờ bìa thành nửa."
+   ]
+  },
+  {
+   "word": "tổng",
+   "meaning": "Kết quả khi cộng các số lại.",
+   "examples": [
+    "Tổng của 4 và 5 là 9.",
+    "Em viết tổng vào ô trống.",
+    "Nhóm em kiểm tra tổng lần nữa."
+   ]
+  },
+  {
+   "word": "đo",
+   "meaning": "Dùng dụng cụ để biết dài, nặng hoặc nhiều bao nhiêu.",
+   "examples": [
+    "Em đo chiều rộng của sân.",
+    "Cô cho chúng em đo đoạn dây.",
+    "Bạn đo nước trong cốc."
+   ]
+  },
+  {
+   "word": "chia",
+   "meaning": "Tách thành các phần bằng nhau hoặc theo từng phần.",
+   "examples": [
+    "Em chia 12 cho 3.",
+    "Cô chia nhóm thành hai tổ.",
+    "Bạn chia số kẹo đều nhau."
+   ]
+  },
+  {
+   "word": "nhân",
+   "meaning": "Làm phép toán gộp nhiều lần cùng một số.",
+   "examples": [
+    "Em nhân 3 với 4.",
+    "Bài này yêu cầu nhân các số.",
+    "Bạn nhân nhẩm rất nhanh."
+   ]
+  },
+  {
+   "word": "rễ",
+   "meaning": "Phần thường ở dưới đất, hút nước cho thân.",
+   "examples": [
+    "Rễ bám chặt vào đất.",
+    "Em vẽ rễ dưới gốc.",
+    "Rễ giúp thân đứng vững."
+   ]
+  },
+  {
+   "word": "hạt",
+   "meaning": "Phần nhỏ có thể gieo xuống đất để nảy mầm.",
+   "examples": [
+    "Hạt đậu rất nhỏ.",
+    "Em gieo hạt vào chậu.",
+    "Mỗi hạt cần nước sạch."
+   ]
+  },
+  {
+   "word": "côn trùng",
+   "meaning": "Loài vật nhỏ có sáu chân như kiến hay bướm.",
+   "examples": [
+    "Bọ rùa là côn trùng có ích.",
+    "Em quan sát một côn trùng trên tường.",
+    "Nhiều côn trùng sống ngoài vườn."
+   ]
+  },
+  {
+   "word": "thời tiết",
+   "meaning": "Tình hình nóng, lạnh hay ẩm của không khí.",
+   "examples": [
+    "Thời tiết hôm nay khá mát.",
+    "Bản tin nói về thời tiết cuối tuần.",
+    "Em xem thời tiết trước khi ra ngoài."
+   ]
+  },
+  {
+   "word": "đất",
+   "meaning": "Phần nền nơi người và vật sống trên đó.",
+   "examples": [
+    "Đất sau nhà rất tơi.",
+    "Bé nặn hình bằng đất.",
+    "Rễ hút nước từ đất."
+   ]
+  },
+  {
+   "word": "bản đồ",
+   "meaning": "Hình vẽ cho biết vị trí các nơi trên một vùng.",
+   "examples": [
+    "Em tìm đường trên bản đồ.",
+    "Bản đồ treo ở góc phòng.",
+    "Cô chỉ ngọn núi trên bản đồ."
+   ]
+  },
+  {
+   "word": "làng",
+   "meaning": "Nơi nhiều gia đình sống gần nhau ở vùng quê.",
+   "examples": [
+    "Làng em có con đường nhỏ.",
+    "Cuối tuần, bé về làng thăm ông.",
+    "Làng bên có chợ phiên."
+   ]
+  },
+  {
+   "word": "núi",
+   "meaning": "Vùng đất rất cao và lớn hơn đồi.",
+   "examples": [
+    "Ngọn núi hiện ra xa xa.",
+    "Đường lên núi quanh co.",
+    "Phía xa là núi lớn."
+   ]
+  },
+  {
+   "word": "hướng",
+   "meaning": "Phía mà người ta đi, nhìn hoặc quay về.",
+   "examples": [
+    "Mũi tên chỉ hướng ra cổng.",
+    "Em xác định hướng trên giấy.",
+    "Bạn quay đúng hướng rồi."
+   ]
+  },
+  {
+   "word": "biển",
+   "meaning": "Vùng nước mặn rất rộng ở ngoài đất liền.",
+   "examples": [
+    "Gia đình em đi biển vào hè.",
+    "Biển hôm nay rất êm.",
+    "Trên bản đồ có ký hiệu biển."
+   ]
+  },
+  {
+   "word": "thật thà",
+   "meaning": "Luôn nói đúng sự việc, không gian dối.",
+   "examples": [
+    "Bạn ấy rất thật thà.",
+    "Người thật thà được mọi người tin.",
+    "Em quý tính thật thà."
+   ]
+  },
+  {
+   "word": "kiên nhẫn",
+   "meaning": "Biết chờ đợi và làm tiếp mà không cáu.",
+   "examples": [
+    "Em kiên nhẫn xếp hàng.",
+    "Bạn kiên nhẫn giải từng bài.",
+    "Cô khen bé kiên nhẫn."
+   ]
+  },
+  {
+   "word": "lịch sự",
+   "meaning": "Biết nói năng và cư xử đúng mực với mọi người.",
+   "examples": [
+    "Bạn luôn lịch sự khi chào hỏi.",
+    "Nói lời cảm ơn là lịch sự.",
+    "Em giữ thái độ lịch sự nơi đông người."
+   ]
+  },
+  {
+   "word": "hiền",
+   "meaning": "Không hay gây gắt, đối xử nhẹ nhàng với người khác.",
+   "examples": [
+    "Bạn nhỏ ấy rất hiền.",
+    "Giọng cô thật hiền.",
+    "Con vật này khá hiền."
+   ]
+  },
+  {
+   "word": "gom",
+   "meaning": "Lấy nhiều thứ lại một chỗ.",
+   "examples": [
+    "Em gom giấy vụn vào sọt.",
+    "Bạn gom bút màu sau giờ học.",
+    "Chị em gom quần áo đã khô."
+   ]
+  },
+  {
+   "word": "quan sát",
+   "meaning": "Nhìn kĩ để biết rõ hơn.",
+   "examples": [
+    "Em quan sát chiếc kén trên cành.",
+    "Cô cho cả nhóm quan sát mẫu vật.",
+    "Bạn quan sát rồi ghi lại."
+   ]
+  },
+  {
+   "word": "lắng nghe",
+   "meaning": "Chú ý điều người khác nói.",
+   "examples": [
+    "Cả nhóm lắng nghe cô hướng dẫn.",
+    "Em lắng nghe ý kiến của bạn.",
+    "Hãy lắng nghe khi người khác phát biểu."
+   ]
+  },
+  {
+   "word": "giải thích",
+   "meaning": "Nói cho người khác hiểu rõ hơn.",
+   "examples": [
+    "Cô giải thích cách làm rất rõ.",
+    "Bạn giải thích vì sao mình chọn đáp án.",
+    "Em thử giải thích ý của câu."
+   ]
+  },
+  {
+   "word": "chuẩn bị",
+   "meaning": "Làm sẵn để dùng cho việc sắp tới.",
+   "examples": [
+    "Em chuẩn bị đồ dùng từ tối.",
+    "Cả nhóm chuẩn bị cho buổi trưng bày.",
+    "Bạn chuẩn bị rất nhanh."
+   ]
+  },
+  {
+   "word": "giữ",
+   "meaning": "Làm cho còn nguyên, không để mất hay hỏng.",
+   "examples": [
+    "Em giữ lời hứa với bạn.",
+    "Bạn giữ yên lặng trong phòng.",
+    "Cô nhắc mọi người giữ vệ sinh."
+   ]
+  },
+  {
+   "word": "giúp",
+   "meaning": "Làm cho người khác đỡ khó khăn hơn.",
+   "examples": [
+    "Em giúp bạn buộc dây.",
+    "Bạn ấy giúp em mở hộp.",
+    "Lời chỉ dẫn này giúp em hiểu bài."
+   ]
+  },
+  {
+   "word": "chọn",
+   "meaning": "Lấy ra thứ mình thấy hợp nhất.",
+   "examples": [
+    "Em chọn quả tròn nhất.",
+    "Bạn chọn đáp án đúng.",
+    "Cô cho mỗi tổ chọn một màu."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "đoạn văn",
+   "meaning": "Phần chữ gồm nhiều ý nhỏ xoay quanh một ý chính.",
+   "examples": [
+    "Em viết đoạn văn về sân chơi.",
+    "Cô giao một đoạn văn ngắn cho cả nhóm.",
+    "Bạn ấy sửa đoạn văn cho rõ ý."
+   ]
+  },
+  {
+   "word": "tính từ",
+   "meaning": "Đơn vị ngôn ngữ dùng để nêu đặc điểm, màu sắc hoặc trạng thái.",
+   "examples": [
+    "Cao là một tính từ quen thuộc.",
+    "Cô yêu cầu em tìm tính từ trong hai dòng chữ.",
+    "Bài này có nhiều tính từ chỉ màu sắc."
+   ]
+  },
+  {
+   "word": "tóm tắt",
+   "meaning": "Phần nêu ý chính thật ngắn gọn.",
+   "examples": [
+    "Em viết tóm tắt ở cuối trang.",
+    "Nhóm em làm tóm tắt sau khi xem đoạn phim.",
+    "Cô khen phần tóm tắt của bạn ấy."
+   ]
+  },
+  {
+   "word": "chính tả",
+   "meaning": "Cách viết đúng theo âm và dấu của tiếng Việt.",
+   "examples": [
+    "Hôm nay em luyện chính tả vào buổi sáng.",
+    "Bạn ấy viết sai chính tả ở vài tiếng.",
+    "Cô nhắc cả nhóm chú ý chính tả."
+   ]
+  },
+  {
+   "word": "thuyết minh",
+   "meaning": "Nói hoặc viết để người khác hiểu rõ một sự vật hay vấn đề.",
+   "examples": [
+    "Nhóm em thuyết minh về chiếc quạt điện.",
+    "Bạn ấy thuyết minh rất mạch lạc.",
+    "Cô giao mỗi tổ thuyết minh một đồ vật."
+   ]
+  },
+  {
+   "word": "ẩn dụ",
+   "meaning": "Cách gọi một sự vật bằng tên của sự vật khác để gợi hình ảnh.",
+   "examples": [
+    "Cô giới thiệu phép ẩn dụ trong giờ tiếng Việt.",
+    "Em tìm một ẩn dụ trong đoạn thơ.",
+    "Bài này dùng ẩn dụ rất hay."
+   ]
+  },
+  {
+   "word": "phân số",
+   "meaning": "Số viết dưới dạng một phần của đơn vị, có tử và mẫu.",
+   "examples": [
+    "Em tô màu một phân số của hình tròn.",
+    "Bài này có một phân số lớn hơn một.",
+    "Cô hướng dẫn em quy đồng phân số."
+   ]
+  },
+  {
+   "word": "góc",
+   "meaning": "Phần tạo bởi hai tia chung gốc.",
+   "examples": [
+    "Em dùng ê ke để kiểm tra góc vuông.",
+    "Hình này có một góc nhọn.",
+    "Cô vẽ góc lên giấy ô li."
+   ]
+  },
+  {
+   "word": "diện tích",
+   "meaning": "Mức rộng hẹp của bề mặt một hình.",
+   "examples": [
+    "Em tính diện tích hình chữ nhật.",
+    "Mảnh sân này có diện tích khá lớn.",
+    "Cô hỏi diện tích của hình tam giác."
+   ]
+  },
+  {
+   "word": "chu vi",
+   "meaning": "Độ dài đường bao quanh một hình.",
+   "examples": [
+    "Em tìm chu vi của hình vuông.",
+    "Mảnh sân này có chu vi là hai mươi mét.",
+    "Cô ghi chu vi bên cạnh hình."
+   ]
+  },
+  {
+   "word": "tỉ lệ",
+   "meaning": "Mối quan hệ giữa hai đại lượng khi đặt cạnh nhau.",
+   "examples": [
+    "Bản vẽ này theo tỉ lệ một trên một trăm.",
+    "Em nhìn tỉ lệ trên biểu mẫu.",
+    "Cô hỏi tỉ lệ nam và nữ trong tổ."
+   ]
+  },
+  {
+   "word": "biểu đồ",
+   "meaning": "Hình vẽ giúp nhìn dữ kiện dễ hơn.",
+   "examples": [
+    "Em xem biểu đồ trên màn hình.",
+    "Nhóm em vẽ biểu đồ bằng bút màu.",
+    "Cô hỏi em nhận xét từ biểu đồ."
+   ]
+  },
+  {
+   "word": "xấp xỉ",
+   "meaning": "Gần bằng nhưng chưa hoàn toàn bằng.",
+   "examples": [
+    "Kết quả này xấp xỉ ba mươi.",
+    "Số dân của vùng đó xấp xỉ một triệu.",
+    "Em làm tròn để được giá trị xấp xỉ."
+   ]
+  },
+  {
+   "word": "năng lượng",
+   "meaning": "Khả năng làm cho vật chuyển động, nóng lên hoặc phát sáng.",
+   "examples": [
+    "Mặt Trời cung cấp năng lượng cho muôn loài.",
+    "Thức ăn cho em năng lượng mỗi ngày.",
+    "Nước chảy có thể tạo ra năng lượng điện."
+   ]
+  },
+  {
+   "word": "sinh cảnh",
+   "meaning": "Nơi một loài ở, kiếm ăn và lớn lên.",
+   "examples": [
+    "Rừng là sinh cảnh của nhiều loài thú.",
+    "Ao nhỏ cũng là sinh cảnh của nhiều loài.",
+    "Cô cho em xem hình về sinh cảnh ven hồ."
+   ]
+  },
+  {
+   "word": "thú",
+   "meaning": "Nhóm động vật đẻ con, có lông và nuôi con sau khi sinh.",
+   "examples": [
+    "Dơi là một thú biết bay.",
+    "Voi là thú rất to.",
+    "Em học về thú trong giờ khoa học."
+   ]
+  },
+  {
+   "word": "trọng lực",
+   "meaning": "Sức hút làm mọi vật rơi xuống phía dưới.",
+   "examples": [
+    "Viên phấn rơi xuống vì trọng lực.",
+    "Phi hành gia cảm nhận trọng lực khác trên Mặt Trăng.",
+    "Cô dùng hình vẽ để nói về trọng lực."
+   ]
+  },
+  {
+   "word": "nhiệt độ",
+   "meaning": "Mức nóng hoặc lạnh của một vật hay nơi chốn.",
+   "examples": [
+    "Hôm nay nhiệt độ khá cao.",
+    "Em xem nhiệt độ trên nhiệt kế.",
+    "Cô ghi nhiệt độ của nước ấm."
+   ]
+  },
+  {
+   "word": "quang hợp",
+   "meaning": "Quá trình lá tạo chất dinh dưỡng nhờ ánh sáng.",
+   "examples": [
+    "Lá non quang hợp khi có ánh sáng.",
+    "Nhờ quang hợp, lá tạo chất dinh dưỡng.",
+    "Cô cho em xem sơ đồ quang hợp."
+   ]
+  },
+  {
+   "word": "tế bào",
+   "meaning": "Phần rất nhỏ tạo nên cơ thể sinh vật.",
+   "examples": [
+    "Cơ thể người có rất nhiều tế bào.",
+    "Em nhìn tế bào qua kính hiển vi.",
+    "Cô nói mỗi tế bào có nhiệm vụ riêng."
+   ]
+  },
+  {
+   "word": "lục địa",
+   "meaning": "Vùng nổi rất lớn trên bề mặt địa cầu.",
+   "examples": [
+    "Mỗi lục địa có hình dạng khác nhau.",
+    "Trên quả địa cầu có nhiều lục địa.",
+    "Cô chỉ vị trí từng lục địa."
+   ]
+  },
+  {
+   "word": "khí hậu",
+   "meaning": "Đặc điểm về độ nóng, độ lạnh và độ ẩm của một nơi trong nhiều năm.",
+   "examples": [
+    "Nơi đó có khí hậu khá mát mẻ quanh năm.",
+    "Em tìm hiểu khí hậu của vùng cao.",
+    "Cô nói khí hậu ảnh hưởng đến đời sống."
+   ]
+  },
+  {
+   "word": "duyên hải",
+   "meaning": "Vùng nằm sát mép nước mặn lớn.",
+   "examples": [
+    "Vùng duyên hải thường có nhiều cảng.",
+    "Em chỉ dải duyên hải trên quả địa cầu.",
+    "Cô nói về nghề muối ở duyên hải."
+   ]
+  },
+  {
+   "word": "cao nguyên",
+   "meaning": "Vùng ở cao so với nơi chung quanh và khá bằng phẳng.",
+   "examples": [
+    "Nơi này là một cao nguyên rộng.",
+    "Cà phê thường được trồng trên cao nguyên.",
+    "Cô cho em xem ảnh cao nguyên."
+   ]
+  },
+  {
+   "word": "khoáng sản",
+   "meaning": "Chất có ích lấy từ tự nhiên như kim loại, than hoặc muối.",
+   "examples": [
+    "Than là một khoáng sản quan trọng.",
+    "Vùng này có nhiều khoáng sản quý.",
+    "Cô nhắc em dùng khoáng sản tiết kiệm."
+   ]
+  },
+  {
+   "word": "công nghệ",
+   "meaning": "Cách dùng kiến thức và dụng cụ để tạo ra sản phẩm hoặc xử lí việc.",
+   "examples": [
+    "Ngày nay công nghệ làm cuộc sống tiện hơn.",
+    "Em thích tìm hiểu công nghệ mới.",
+    "Cô giới thiệu công nghệ in ba chiều."
+   ]
+  },
+  {
+   "word": "thiết bị",
+   "meaning": "Đồ dùng được tạo ra để làm một việc nhất định.",
+   "examples": [
+    "Máy chiếu là một thiết bị quen thuộc.",
+    "Em lau thiết bị bằng khăn mềm.",
+    "Cô cất thiết bị vào tủ."
+   ]
+  },
+  {
+   "word": "dữ liệu",
+   "meaning": "Các thông tin được thu thập để lưu lại và xử lí.",
+   "examples": [
+    "Em nhập dữ liệu vào máy tính.",
+    "Mớ dữ liệu này cần sắp xếp lại.",
+    "Cô dùng dữ liệu để làm biểu mẫu."
+   ]
+  },
+  {
+   "word": "lập trình",
+   "meaning": "Viết các lệnh để máy thực hiện công việc.",
+   "examples": [
+    "Em học lập trình trên máy tính.",
+    "Rô-bốt làm đúng việc nhờ lập trình.",
+    "Cô cho nhóm em thử lập trình một trò chơi."
+   ]
+  },
+  {
+   "word": "thuật toán",
+   "meaning": "Các bước sắp xếp theo thứ tự để giải một việc.",
+   "examples": [
+    "Em viết thuật toán trước khi dùng máy.",
+    "Một thuật toán tốt cho kết quả nhanh hơn.",
+    "Cô yêu cầu nhóm nêu thuật toán của mình."
+   ]
+  },
+  {
+   "word": "đối chiếu",
+   "meaning": "Đặt hai hay nhiều điều cạnh nhau để thấy điểm giống và khác.",
+   "examples": [
+    "Em đối chiếu hai bảng số.",
+    "Cô bảo cả tổ đối chiếu kết quả.",
+    "Nhóm em đối chiếu hình và chữ."
+   ]
+  },
+  {
+   "word": "suy luận",
+   "meaning": "Nghĩ từ điều đã biết để tìm ra điều chưa biết.",
+   "examples": [
+    "Em suy luận từ dấu vết trên cát.",
+    "Khả năng suy luận làm em tìm ra đáp án.",
+    "Cô khen bạn ấy biết suy luận."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "sinh vật",
+   "meaning": "Cơ thể có sự sống, lớn lên và tạo thế hệ mới.",
+   "examples": [
+    "Rêu là sinh vật sống ở nơi ẩm.",
+    "Con người cũng là sinh vật cần nước và không khí.",
+    "Kính hiển vi giúp em thấy sinh vật rất nhỏ."
+   ]
+  },
+  {
+   "word": "thí nghiệm",
+   "meaning": "Hoạt động làm thử để kiểm tra điều đã học.",
+   "examples": [
+    "Cả nhóm làm thí nghiệm với nước muối.",
+    "Kết quả thí nghiệm khác với dự đoán ban đầu.",
+    "Phòng thực hành có dụng cụ cho thí nghiệm đơn giản."
+   ]
+  },
+  {
+   "word": "mật độ",
+   "meaning": "Mức tập trung của vật hoặc người trong một khoảng xác định.",
+   "examples": [
+    "Mật độ dân cư ở thành phố thường cao.",
+    "Bài tập yêu cầu tính mật độ của khối gỗ.",
+    "Rừng thưa có mật độ thực vật thấp."
+   ]
+  },
+  {
+   "word": "nguyên tử",
+   "meaning": "Hạt rất nhỏ cấu tạo nên mọi chất.",
+   "examples": [
+    "Mọi chất đều được tạo từ nguyên tử.",
+    "Mô hình nguyên tử giúp em dễ hình dung hơn.",
+    "Nguyên tử rất nhỏ nên khó hình dung trực tiếp."
+   ]
+  },
+  {
+   "word": "mô",
+   "meaning": "Tập hợp tế bào cùng làm một nhiệm vụ.",
+   "examples": [
+    "Cơ có nhiều mô khác nhau.",
+    "Tranh vẽ cho thấy mô biểu bì của thân.",
+    "Nhờ kính hiển vi, em phân biệt được các mô."
+   ]
+  },
+  {
+   "word": "hợp chất",
+   "meaning": "Chất tạo bởi từ hai nguyên tố khác nhau trở lên.",
+   "examples": [
+    "Nước là hợp chất quen thuộc trong đời sống.",
+    "Bảng tuần hoàn giúp nhận biết nhiều hợp chất.",
+    "Muối ăn là một hợp chất có hai nguyên tố."
+   ]
+  },
+  {
+   "word": "dung dịch",
+   "meaning": "Hỗn hợp đồng nhất khi một chất tan trong chất lỏng.",
+   "examples": [
+    "Cốc nước đường là một dung dịch đơn giản.",
+    "Màu của dung dịch thay đổi sau khi khuấy.",
+    "Em lọc dung dịch trước khi đun nóng."
+   ]
+  },
+  {
+   "word": "hấp thụ",
+   "meaning": "Nhận và giữ lại chất, nhiệt hoặc ánh sáng.",
+   "examples": [
+    "Tấm vải đen hấp thụ nhiệt mạnh.",
+    "Than hoạt tính hấp thụ mùi trong không khí.",
+    "Bông hấp thụ nước rất nhanh."
+   ]
+  },
+  {
+   "word": "phản ứng",
+   "meaning": "Sự đáp lại hoặc biến đổi khi có tác động.",
+   "examples": [
+    "Kim loại có thể phản ứng với một số chất.",
+    "Phản ứng xảy ra nhanh hơn khi đun nóng.",
+    "Em ghi màu sắc sau phản ứng vào phiếu."
+   ]
+  },
+  {
+   "word": "di truyền",
+   "meaning": "Sự truyền đặc điểm từ bố mẹ sang con.",
+   "examples": [
+    "Tính trạng này có liên quan đến di truyền.",
+    "Bài học nói về di truyền ở sinh vật.",
+    "Một số đặc điểm bên ngoài do di truyền quyết định."
+   ]
+  },
+  {
+   "word": "ẩn số",
+   "meaning": "Giá trị chưa biết cần tìm trong bài toán.",
+   "examples": [
+    "Bài toán có một ẩn số cần tìm.",
+    "Em đặt ẩn số trước khi lập biểu thức.",
+    "Mỗi ẩn số phải có điều kiện phù hợp."
+   ]
+  },
+  {
+   "word": "xác suất",
+   "meaning": "Mức khả năng một việc có thể xảy ra.",
+   "examples": [
+    "Xác suất xuất hiện mặt ngửa là một phần hai.",
+    "Bài này hỏi xác suất chọn đúng một viên trắng.",
+    "Em học xác suất qua trò tung đồng xu."
+   ]
+  },
+  {
+   "word": "hàm số",
+   "meaning": "Quan hệ giữa hai đại lượng theo một quy tắc.",
+   "examples": [
+    "Đồ thị hàm số đi qua gốc tọa độ.",
+    "Em thay giá trị vào hàm số để tính kết quả.",
+    "Hàm số này tăng khi x tăng."
+   ]
+  },
+  {
+   "word": "tọa độ",
+   "meaning": "Bộ số xác định vị trí của một điểm.",
+   "examples": [
+    "Mỗi điểm có một cặp tọa độ riêng.",
+    "Em xác định tọa độ của A trên mặt phẳng.",
+    "Máy tính vẽ hình theo tọa độ đã cho."
+   ]
+  },
+  {
+   "word": "tiếp tuyến",
+   "meaning": "Đường thẳng chỉ chạm một điểm trên đường tròn.",
+   "examples": [
+    "Đường tiếp tuyến vuông góc với bán kính tại tiếp điểm.",
+    "Em kẻ tiếp tuyến qua điểm M.",
+    "Bài hình yêu cầu dựng một tiếp tuyến."
+   ]
+  },
+  {
+   "word": "đồng dạng",
+   "meaning": "Có cùng hình nhưng khác hoặc bằng kích thước.",
+   "examples": [
+    "Hai tam giác đồng dạng có các góc tương ứng bằng nhau.",
+    "Nhờ đồng dạng, em tìm được chiều cao cột cờ.",
+    "Bài này dùng định lí đồng dạng để giải."
+   ]
+  },
+  {
+   "word": "nghịch đảo",
+   "meaning": "Giá trị khi đổi tử và mẫu cho nhau.",
+   "examples": [
+    "Phân số nghịch đảo của hai phần ba là ba phần hai.",
+    "Muốn chia số hữu tỉ, em nhân với nghịch đảo.",
+    "Em viết nghịch đảo của mỗi số vào phiếu."
+   ]
+  },
+  {
+   "word": "tỉ số",
+   "meaning": "Kết quả so sánh hai số bằng phép chia.",
+   "examples": [
+    "Tỉ số giữa chiều dài và chiều rộng là hai.",
+    "Em dùng tỉ số để so sánh hai đại lượng.",
+    "Bài tập cho tỉ số nam và nữ trong câu lạc bộ."
+   ]
+  },
+  {
+   "word": "khái niệm",
+   "meaning": "Ý chung về một sự vật hoặc hiện tượng.",
+   "examples": [
+    "Bài đầu giới thiệu khái niệm số hữu tỉ.",
+    "Em cần hiểu rõ khái niệm trước khi làm bài.",
+    "Khái niệm này xuất hiện nhiều lần trong chương."
+   ]
+  },
+  {
+   "word": "chứng minh",
+   "meaning": "Dùng lí lẽ để làm rõ điều đúng.",
+   "examples": [
+    "Em cần chứng minh hai đoạn thẳng bằng nhau.",
+    "Bạn trình bày chứng minh rất rõ ràng.",
+    "Bài hình này khó ở bước chứng minh."
+   ]
+  },
+  {
+   "word": "dân số",
+   "meaning": "Tổng số người sống trong một nơi.",
+   "examples": [
+    "Dân số thành phố tăng khá nhanh.",
+    "Biểu bảng cho biết dân số từng năm.",
+    "Nước ta có dân số đông."
+   ]
+  },
+  {
+   "word": "tài nguyên",
+   "meaning": "Nguồn của cải tự nhiên con người có thể sử dụng.",
+   "examples": [
+    "Nước ngọt là tài nguyên quan trọng.",
+    "Con người cần dùng tài nguyên hợp lí.",
+    "Bài địa lí nói về tài nguyên rừng."
+   ]
+  },
+  {
+   "word": "xói mòn",
+   "meaning": "Hiện tượng bề mặt bị bào mòn do nước hoặc gió.",
+   "examples": [
+    "Mưa lớn dễ gây xói mòn ở sườn dốc.",
+    "Trồng cỏ giúp giảm xói mòn bề mặt.",
+    "Vùng trống thường chịu xói mòn mạnh."
+   ]
+  },
+  {
+   "word": "ô nhiễm",
+   "meaning": "Tình trạng môi trường bị bẩn và có hại.",
+   "examples": [
+    "Khói bụi làm không khí ô nhiễm nặng hơn.",
+    "Tiếng ồn lớn kéo dài gây ô nhiễm âm thanh.",
+    "Chúng em tìm cách giảm ô nhiễm nguồn nước."
+   ]
+  },
+  {
+   "word": "đô thị",
+   "meaning": "Khu vực tập trung đông dân và nhiều hoạt động dịch vụ.",
+   "examples": [
+    "Đô thị thường có mật độ dân cư cao.",
+    "Nhiều dịch vụ tập trung ở đô thị.",
+    "Bản đồ cho thấy nhiều đô thị lớn của vùng."
+   ]
+  },
+  {
+   "word": "trầm tích",
+   "meaning": "Vật liệu lắng xuống và tích tụ theo thời gian.",
+   "examples": [
+    "Sông mang nhiều trầm tích ra vùng cửa sông.",
+    "Lớp trầm tích mới bồi thêm mỗi năm.",
+    "Đá trầm tích hình thành từ vật liệu lắng đọng."
+   ]
+  },
+  {
+   "word": "sa mạc",
+   "meaning": "Vùng rất khô, ít mưa và ít cây cối.",
+   "examples": [
+    "Sa mạc rất khô và ít mưa.",
+    "Lạc đà sống tốt ở sa mạc.",
+    "Thực vật ở sa mạc thường giữ nước tốt."
+   ]
+  },
+  {
+   "word": "thủy triều",
+   "meaning": "Hiện tượng nước biển lên xuống theo chu kì.",
+   "examples": [
+    "Thủy triều lên làm mực nước tăng.",
+    "Ngư dân xem thủy triều trước khi ra khơi.",
+    "Bài học nêu nguyên nhân của thủy triều."
+   ]
+  },
+  {
+   "word": "kết luận",
+   "meaning": "Ý cuối cùng rút ra sau khi xem xét.",
+   "examples": [
+    "Cuối bài, em viết một kết luận ngắn.",
+    "Kết luận phải dựa trên kết quả đã có.",
+    "Nhóm em rút ra kết luận sau khi xem các số liệu."
+   ]
+  },
+  {
+   "word": "căn cứ",
+   "meaning": "Điều làm cơ sở để tin hoặc quyết định.",
+   "examples": [
+    "Em cần nêu căn cứ cho ý kiến của mình.",
+    "Bản nhận xét có căn cứ rõ ràng.",
+    "Cô hỏi căn cứ nào giúp em chọn đáp án."
+   ]
+  },
+  {
+   "word": "phương pháp",
+   "meaning": "Cách làm có bước rõ ràng để đạt mục đích.",
+   "examples": [
+    "Mỗi bài có một phương pháp giải phù hợp.",
+    "Em thử phương pháp khác để kiểm tra lại.",
+    "Phương pháp làm việc của bạn rất khoa học."
+   ]
+  },
+  {
+   "word": "phân tích",
+   "meaning": "Tách và xem xét từng phần để hiểu rõ.",
+   "examples": [
+    "Em phân tích nhân vật qua lời nói và hành động.",
+    "Bài toán yêu cầu phân tích đề trước khi giải.",
+    "Bạn phân tích biểu hiện của hiện tượng khá rõ."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "giả thuyết",
+   "meaning": "ý kiến nêu ra để kiểm tra bằng lí lẽ hoặc thực nghiệm",
+   "examples": [
+    "Nhóm em nêu giả thuyết trước khi làm bài thực hành.",
+    "Bài này cần giả thuyết rõ ràng cùng bằng chứng.",
+    "Trong giờ Sinh, cô yêu cầu viết một giả thuyết ngắn."
+   ]
+  },
+  {
+   "word": "phân tử",
+   "meaning": "đơn vị rất nhỏ của chất, vẫn giữ tính chất cơ bản",
+   "examples": [
+    "Nước gồm các phân tử liên kết với nhau.",
+    "Mô hình phân tử làm em dễ hình dung cấu tạo chất.",
+    "Kích thước của phân tử rất nhỏ."
+   ]
+  },
+  {
+   "word": "xúc tác",
+   "meaning": "chất làm quá trình hóa học diễn ra nhanh hơn",
+   "examples": [
+    "Chất này đóng vai trò xúc tác trong quá trình ấy.",
+    "Men là một dạng xúc tác sinh học.",
+    "Có xúc tác thì tốc độ biến đổi tăng lên."
+   ]
+  },
+  {
+   "word": "dung môi",
+   "meaning": "chất có khả năng hòa tan chất khác",
+   "examples": [
+    "Nước là dung môi quen thuộc trong phòng học.",
+    "Muối tan đều trong dung môi thích hợp.",
+    "Cô hỏi vì sao dung môi này hòa tan tốt hơn."
+   ]
+  },
+  {
+   "word": "áp suất",
+   "meaning": "độ lớn lực tác dụng trên một đơn vị bề mặt",
+   "examples": [
+    "Trong bình kín, áp suất của khí tăng khi thể tích giảm.",
+    "Bài Vật lí hôm nay nói về áp suất chất lỏng.",
+    "Em cần hiểu áp suất trước khi học phần sau."
+   ]
+  },
+  {
+   "word": "đột biến",
+   "meaning": "sự thay đổi bất thường ở gen hoặc nhiễm sắc thể",
+   "examples": [
+    "Trong Sinh học, đột biến có thể làm xuất hiện tính trạng mới.",
+    "Bài hôm nay nêu một ví dụ về đột biến ở gen.",
+    "Không phải mọi đột biến đều có lợi."
+   ]
+  },
+  {
+   "word": "cơ chế",
+   "meaning": "cách một quá trình vận hành theo các phần liên kết",
+   "examples": [
+    "Bài này nêu cơ chế hoạt động của tim.",
+    "Cô yêu cầu nêu cơ chế truyền nhiệt.",
+    "Hiểu cơ chế này thì phần sau dễ hơn."
+   ]
+  },
+  {
+   "word": "điện li",
+   "meaning": "quá trình chất tách thành ion khi tan trong nước",
+   "examples": [
+    "Muối điện li mạnh trong nước.",
+    "Hóa học 11 có bài về điện li.",
+    "Dung dịch này không điện li hoàn toàn."
+   ]
+  },
+  {
+   "word": "hệ số",
+   "meaning": "giá trị đứng trước đại lượng trong biểu thức",
+   "examples": [
+    "Trong biểu thức này, 3 là hệ số của x.",
+    "Em cần tìm hệ số phù hợp cho mô hình.",
+    "Thầy nhắc đổi hệ số trước khi rút gọn."
+   ]
+  },
+  {
+   "word": "đạo hàm",
+   "meaning": "đại lượng cho biết mức biến đổi tại một điểm",
+   "examples": [
+    "Trong Toán, đạo hàm cho biết độ dốc tại một điểm.",
+    "Bài này yêu cầu tính đạo hàm của hàm bậc ba.",
+    "Nhờ đạo hàm, em tìm được cực trị."
+   ]
+  },
+  {
+   "word": "mệnh đề",
+   "meaning": "phát biểu có thể xác định đúng hoặc sai",
+   "examples": [
+    "Mỗi mệnh đề chỉ nhận một giá trị đúng hoặc sai.",
+    "Toán học dùng mệnh đề rất nhiều.",
+    "Em hãy xét mệnh đề này trước."
+   ]
+  },
+  {
+   "word": "logarit",
+   "meaning": "số mũ cần có để tạo ra một giá trị",
+   "examples": [
+    "Trong chương này, logarit xuất hiện ở nhiều bài toán khó.",
+    "Thầy cho ví dụ về logarit cơ số mười.",
+    "Muốn làm phần này, em phải nhớ quy tắc logarit cơ bản."
+   ]
+  },
+  {
+   "word": "vectơ",
+   "meaning": "đại lượng có độ dài và hướng xác định",
+   "examples": [
+    "Trong hình học, vectơ có hướng nên khác đại lượng vô hướng.",
+    "Em vẽ vectơ từ A đến B.",
+    "Phép cộng vectơ cần làm cẩn thận."
+   ]
+  },
+  {
+   "word": "cực trị",
+   "meaning": "giá trị lớn nhất hoặc nhỏ nhất trong phạm vi xét",
+   "examples": [
+    "Đồ thị này có một điểm cực trị gần gốc.",
+    "Đạo hàm bằng không chưa chắc cho cực trị thật.",
+    "Em xét khoảng để tìm cực trị phù hợp."
+   ]
+  },
+  {
+   "word": "tiệm cận",
+   "meaning": "đường mà đồ thị tiến gần mãi nhưng khó chạm",
+   "examples": [
+    "Đường thẳng ấy là tiệm cận của đồ thị.",
+    "Bài này có một tiệm cận đứng.",
+    "Em cần nhận ra tiệm cận ngay từ đầu."
+   ]
+  },
+  {
+   "word": "bất đẳng thức",
+   "meaning": "quan hệ cho biết một bên lớn hoặc nhỏ hơn bên kia",
+   "examples": [
+    "Trong bài này, bất đẳng thức đúng với mọi số dương.",
+    "Thầy yêu cầu biến đổi bất đẳng thức theo từng bước.",
+    "Em vừa tìm ra một bất đẳng thức quen thuộc."
+   ]
+  },
+  {
+   "word": "chủ đề",
+   "meaning": "vấn đề trung tâm được triển khai trong tác phẩm",
+   "examples": [
+    "Trong bài nghị luận, chủ đề là ý thức học tập.",
+    "Nhóm em chọn chủ đề về môi trường học đường.",
+    "Tác phẩm này có chủ đề khá gần gũi."
+   ]
+  },
+  {
+   "word": "mỉa mai",
+   "meaning": "cách nói chê kín bằng lời tưởng như khen",
+   "examples": [
+    "Chi tiết ấy tạo sắc thái mỉa mai nhẹ nhàng.",
+    "Em nhận ra giọng mỉa mai trong đoạn ấy.",
+    "Tác giả dùng mỉa mai để nêu hạn chế xã hội."
+   ]
+  },
+  {
+   "word": "trần thuật",
+   "meaning": "cách trình bày sự việc và diễn biến bằng lời",
+   "examples": [
+    "Cách trần thuật ở bài này rất rõ ràng.",
+    "Em chú ý giọng trần thuật của nhân vật.",
+    "Sự thay đổi trần thuật làm nhịp văn khác đi."
+   ]
+  },
+  {
+   "word": "biểu tượng",
+   "meaning": "hình ảnh mang ý nghĩa đại diện cho điều rộng hơn",
+   "examples": [
+    "Con thuyền là biểu tượng của khát vọng ra khơi.",
+    "Trong bài thơ, trăng mang ý nghĩa biểu tượng.",
+    "Em cần nêu biểu tượng nổi bật nhất."
+   ]
+  },
+  {
+   "word": "bối cảnh",
+   "meaning": "không gian và thời điểm gắn với sự việc",
+   "examples": [
+    "Tác phẩm dùng bối cảnh lịch sử để làm nổi rõ tâm trạng nhân vật.",
+    "Tác phẩm đặt bối cảnh ở một miền quê.",
+    "Hiểu bối cảnh thì ý chính sáng hơn."
+   ]
+  },
+  {
+   "word": "ngụ ý",
+   "meaning": "điều muốn nói ra một cách gián tiếp",
+   "examples": [
+    "Lời ấy có ngụ ý phê bình nhẹ.",
+    "Em chưa hiểu ngụ ý sau hình ảnh đó.",
+    "Tác giả để ngụ ý ở phần cuối."
+   ]
+  },
+  {
+   "word": "lập luận",
+   "meaning": "sắp xếp lí lẽ để bảo vệ một ý kiến",
+   "examples": [
+    "Bài nghị luận cần lập luận chặt chẽ.",
+    "Em sắp xếp lập luận theo thứ tự hợp lí.",
+    "Thiếu dẫn liệu thì lập luận kém thuyết phục."
+   ]
+  },
+  {
+   "word": "bền vững",
+   "meaning": "duy trì lâu dài mà vẫn giữ sự cân bằng",
+   "examples": [
+    "Nông nghiệp bền vững cần dùng nước hợp lí.",
+    "Mô hình bền vững luôn tính đến tương lai.",
+    "Lối sống bền vững giảm lãng phí hằng ngày."
+   ]
+  },
+  {
+   "word": "hiệu suất",
+   "meaning": "mức tạo ra kết quả so với phần bỏ vào",
+   "examples": [
+    "Máy hoạt động với hiệu suất cao hơn trước.",
+    "Bài Vật lí yêu cầu tính hiệu suất của động cơ.",
+    "Muốn tăng hiệu suất, cần giảm thất thoát."
+   ]
+  },
+  {
+   "word": "nguồn lực",
+   "meaning": "những điều có thể huy động để đạt mục tiêu",
+   "examples": [
+    "Địa phương có nguồn lực lao động khá dồi dào.",
+    "Nhà trường sắp xếp nguồn lực theo nhu cầu.",
+    "Các nguồn lực tự nhiên không phải lúc nào cũng vô hạn."
+   ]
+  },
+  {
+   "word": "chi phí",
+   "meaning": "khoản phải bỏ ra cho một hoạt động",
+   "examples": [
+    "Doanh nghiệp luôn muốn giảm chi phí sản xuất.",
+    "Em so sánh chi phí giữa hai phương án.",
+    "Mức chi phí vận chuyển tăng theo quãng đường."
+   ]
+  },
+  {
+   "word": "lợi nhuận",
+   "meaning": "phần thu được sau khi trừ khoản đã bỏ",
+   "examples": [
+    "Mức lợi nhuận phụ thuộc vào doanh thu và chi ra.",
+    "Mục tiêu của doanh nghiệp không chỉ là lợi nhuận ngắn hạn.",
+    "Sau một quý, lợi nhuận của đơn vị tăng."
+   ]
+  },
+  {
+   "word": "tiêu thụ",
+   "meaning": "sử dụng hoặc mua dùng một sản phẩm",
+   "examples": [
+    "Thị trường tiêu thụ mặt hàng này khá tốt.",
+    "Gia đình nên giảm tiêu thụ điện vào giờ cao điểm.",
+    "Mức tiêu thụ nước thay đổi theo tháng nóng."
+   ]
+  },
+  {
+   "word": "khan hiếm",
+   "meaning": "ở mức ít hơn nhu cầu thực tế",
+   "examples": [
+    "Nước sạch trở nên khan hiếm ở nhiều nơi.",
+    "Khi hàng hóa khan hiếm, giá thường tăng.",
+    "Kim loại hiếm cho thấy trạng thái khan hiếm của nguồn cung."
+   ]
+  },
+  {
+   "word": "diễn giải",
+   "meaning": "trình bày lại cho rõ nghĩa hơn",
+   "examples": [
+    "Em diễn giải ý này bằng lời ngắn gọn.",
+    "Cô yêu cầu diễn giải biểu thức theo cách dễ hiểu.",
+    "Bài làm tốt thường biết diễn giải rõ ràng."
+   ]
+  },
+  {
+   "word": "hậu quả",
+   "meaning": "điều xảy ra sau một nguyên nhân hay hành động",
+   "examples": [
+    "Dùng nước lãng phí sẽ gây hậu quả lâu dài.",
+    "Em cần nêu hậu quả của việc chặt rừng bừa bãi.",
+    "Một sai sót nhỏ cũng có thể tạo hậu quả lớn."
+   ]
+  }
+ ]
+}

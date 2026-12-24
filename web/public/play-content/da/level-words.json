@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "lektion",
+   "meaning": "Det er en time, hvor man lærer noget i skolen.",
+   "examples": [
+    "Vi har en lektion i dag.",
+    "Efter pause kommer en lektion med regning.",
+    "Læreren starter en lektion nu."
+   ]
+  },
+  {
+   "word": "opgave",
+   "meaning": "Det er noget, læreren beder dig om at lave.",
+   "examples": [
+    "Jeg løser en opgave i hæftet.",
+    "Vi får en opgave på tavlen.",
+    "Min makker hjælper med en opgave i dag."
+   ]
+  },
+  {
+   "word": "tavle",
+   "meaning": "Det er den store flade foran i rummet, som man kan skrive på.",
+   "examples": [
+    "Læreren skriver på en tavle med kridt.",
+    "Der hænger en tavle foran os.",
+    "Jeg peger på en tavle i klassen."
+   ]
+  },
+  {
+   "word": "lineal",
+   "meaning": "Det er en ting, man kan måle og tegne streger med.",
+   "examples": [
+    "Jeg måler siden med en lineal i timen.",
+    "På bordet ligger en lineal ved siden af saksen.",
+    "Vi laver en streg med en lineal i dag."
+   ]
+  },
+  {
+   "word": "viskelæder",
+   "meaning": "Det bruger man til at fjerne streger fra papir.",
+   "examples": [
+    "Jeg finder et viskelæder i penalhuset.",
+    "Min ven låner et viskelæder i timen.",
+    "På gulvet ligger et viskelæder under bordet."
+   ]
+  },
+  {
+   "word": "klasse",
+   "meaning": "Det er den gruppe børn, man går i sammen hver dag.",
+   "examples": [
+    "Vores klasse går stille ind.",
+    "Jeg sidder i en klasse med mange børn.",
+    "Hele min klasse synger sammen."
+   ]
+  },
+  {
+   "word": "frikvarter",
+   "meaning": "Det er pausen mellem timerne.",
+   "examples": [
+    "Vi leger ude i frikvarter i dag.",
+    "Efter dansk kommer et frikvarter med leg.",
+    "Jeg har frugt i frikvarter hver dag."
+   ]
+  },
+  {
+   "word": "kalender",
+   "meaning": "Det er noget, som viser dage, uger og måneder.",
+   "examples": [
+    "På væggen hænger en kalender med billeder.",
+    "Vi ser i en kalender for at finde datoen.",
+    "Min lærer peger på en kalender i dag."
+   ]
+  },
+  {
+   "word": "plus",
+   "meaning": "Det er et tegn, som viser at man lægger sammen.",
+   "examples": [
+    "Mellem to og tre står plus i regnestykket.",
+    "Jeg skriver plus på min tavle.",
+    "Læreren forklarer plus med klodser."
+   ]
+  },
+  {
+   "word": "minus",
+   "meaning": "Det er et tegn, som viser at man tager fra.",
+   "examples": [
+    "Mellem fem og to står minus i regnestykket.",
+    "Jeg skriver minus på mit ark.",
+    "Læreren viser minus med klodser."
+   ]
+  },
+  {
+   "word": "cirkel",
+   "meaning": "Det er en rund form uden hjørner.",
+   "examples": [
+    "Jeg laver en cirkel på papiret.",
+    "På arket er der en cirkel med prikker.",
+    "Vi finder en cirkel på plakaten."
+   ]
+  },
+  {
+   "word": "mønster",
+   "meaning": "Det er noget, der gentager sig på en bestemt måde.",
+   "examples": [
+    "På trøjen er der et mønster med striber.",
+    "Vi laver et mønster med perler.",
+    "Læreren viser et mønster på tavlen."
+   ]
+  },
+  {
+   "word": "årstid",
+   "meaning": "Det er en tid med særligt vejr, som forår eller vinter.",
+   "examples": [
+    "Forår er en årstid med lyse dage.",
+    "Vinter er en årstid med kolde morgener.",
+    "Vi lærer om hver årstid i klassen."
+   ]
+  },
+  {
+   "word": "pyt",
+   "meaning": "Det er en lille vandsamling på jorden.",
+   "examples": [
+    "Der ligger en pyt ved gyngen.",
+    "Mine støvler står i en pyt på stien.",
+    "Jeg ser en pyt på fortovet."
+   ]
+  },
+  {
+   "word": "vind",
+   "meaning": "Det er luft, der bevæger sig udenfor.",
+   "examples": [
+    "Jeg mærker vind i ansigtet.",
+    "Der kommer vind ved legepladsen.",
+    "Vind får flaget til at bevæge sig."
+   ]
+  },
+  {
+   "word": "skygge",
+   "meaning": "Det er det mørke på jorden, når solen lyser bag noget.",
+   "examples": [
+    "Bænken står i en skygge ved muren.",
+    "Jeg finder en skygge under parasollen.",
+    "Min skygge følger mig på vejen."
+   ]
+  },
+  {
+   "word": "knæ",
+   "meaning": "Det sidder midt på benet og hjælper dig med at bøje det.",
+   "examples": [
+    "Jeg bøjer mit knæ på måtten.",
+    "Mit knæ rammer ikke bordet.",
+    "På billedet har drengen plaster på sit knæ i dag."
+   ]
+  },
+  {
+   "word": "tand",
+   "meaning": "Den sidder i munden og hjælper med at tygge.",
+   "examples": [
+    "Jeg børster hver tand om morgenen.",
+    "Tandlægen ser på en tand i munden.",
+    "Min lillebror har en løs tand nu."
+   ]
+  },
+  {
+   "word": "sæbe",
+   "meaning": "Det bruger man med vand, når man gør hænder rene.",
+   "examples": [
+    "Vi bruger sæbe før frokost.",
+    "Der står sæbe ved vasken.",
+    "Mine hænder bliver rene med sæbe her."
+   ]
+  },
+  {
+   "word": "madpakke",
+   "meaning": "Det er noget i en kasse eller pose, som man har med hjemmefra til pausen.",
+   "examples": [
+    "Jeg lægger en madpakke i tasken.",
+    "I pausen tager jeg min madpakke frem.",
+    "Min madpakke ligger i køleskabet hjemme."
+   ]
+  },
+  {
+   "word": "køkken",
+   "meaning": "Det er rummet, hvor man laver mad.",
+   "examples": [
+    "Der dufter godt i vores køkken i dag.",
+    "På tegningen er der et køkken med bord.",
+    "Vi hjælper til i køkken derhjemme."
+   ]
+  },
+  {
+   "word": "nøgle",
+   "meaning": "Den bruger man til at låse op med.",
+   "examples": [
+    "Jeg finder en nøgle i tasken.",
+    "En nøgle ligger på hylden.",
+    "Vi bruger en nøgle til døren."
+   ]
+  },
+  {
+   "word": "trappe",
+   "meaning": "Den går op eller ned mellem etager.",
+   "examples": [
+    "Jeg går op ad en trappe hver morgen.",
+    "Ved siden af døren er der en trappe.",
+    "Vi sidder på en trappe i solen."
+   ]
+  },
+  {
+   "word": "fortov",
+   "meaning": "Det er den del af vejen, hvor mennesker går.",
+   "examples": [
+    "Vi går på et fortov ved vejen.",
+    "Der ligger blade på et fortov i efteråret.",
+    "Jeg ser en snegl på et fortov i byen."
+   ]
+  },
+  {
+   "word": "lyskryds",
+   "meaning": "Det er et sted på vejen med farver, som viser stop og gå.",
+   "examples": [
+    "Ved hjørnet er der et lyskryds med tre lamper.",
+    "Vi venter ved et lyskryds før vi går.",
+    "Bilen stopper ved et lyskryds i byen."
+   ]
+  },
+  {
+   "word": "butik",
+   "meaning": "Det er et sted, hvor man kan købe ting.",
+   "examples": [
+    "På gaden ligger en butik med frugt.",
+    "Jeg ser en butik ved siden af bageren.",
+    "Vi går forbi en butik på vej hjem."
+   ]
+  },
+  {
+   "word": "bibliotek",
+   "meaning": "Det er et sted med mange bøger, som man kan låne.",
+   "examples": [
+    "Vi låner bøger på et bibliotek i dag.",
+    "Der er ro på et bibliotek om eftermiddagen.",
+    "Min klasse går til et bibliotek sammen."
+   ]
+  },
+  {
+   "word": "modig",
+   "meaning": "Man er sådan, når man tør noget svært.",
+   "examples": [
+    "Du er modig på den høje rutsjebane.",
+    "Min ven er modig og prøver først.",
+    "Jeg føler mig modig i vandet."
+   ]
+  },
+  {
+   "word": "rolig",
+   "meaning": "Man er sådan, når man ikke larmer eller skynder sig.",
+   "examples": [
+    "Jeg er rolig på tæppet.",
+    "Klassen er rolig efter pausen.",
+    "Hun bliver rolig med musik."
+   ]
+  },
+  {
+   "word": "nervøs",
+   "meaning": "Man er sådan, når maven kilder før noget vigtigt.",
+   "examples": [
+    "Jeg bliver nervøs før jeg skal vise noget.",
+    "Han ser nervøs ud i dag.",
+    "Hun er nervøs men smiler alligevel."
+   ]
+  },
+  {
+   "word": "tælle",
+   "meaning": "Man gør det for at finde ud af, hvor mange der er.",
+   "examples": [
+    "Vi skal tælle til tyve i kor.",
+    "Kan du tælle klodserne på bordet.",
+    "Jeg elsker at tælle trapper på vej op."
+   ]
+  },
+  {
+   "word": "måle",
+   "meaning": "Man gør det for at finde længde eller højde.",
+   "examples": [
+    "Vi skal måle bordet med en lineal.",
+    "Kan du måle hvor lang snoren er.",
+    "I dag vil jeg måle min højde."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "sætning",
+   "meaning": "Ord der står sammen og giver mening.",
+   "examples": [
+    "Vi skriver en sætning i hæftet.",
+    "Hver sætning starter med stort bogstav.",
+    "Læreren læser en sætning højt."
+   ]
+  },
+  {
+   "word": "fortælling",
+   "meaning": "En tekst om noget der sker.",
+   "examples": [
+    "Vi hører en fortælling om en rejse.",
+    "Min søster skriver en fortælling i dansk.",
+    "På siden er der en kort fortælling."
+   ]
+  },
+  {
+   "word": "rim",
+   "meaning": "Ord der lyder næsten ens til sidst.",
+   "examples": [
+    "Vi finder et rim i sangen.",
+    "Ordet mus har ikke rim med sol.",
+    "Klassen laver et rim sammen."
+   ]
+  },
+  {
+   "word": "afsnit",
+   "meaning": "En del af en tekst med flere linjer.",
+   "examples": [
+    "Et afsnit begynder på en ny linje.",
+    "Vi læser ét afsnit ad gangen.",
+    "Hvert afsnit handler om noget nyt."
+   ]
+  },
+  {
+   "word": "titel",
+   "meaning": "Navnet på en tekst eller en film.",
+   "examples": [
+    "Bogens titel står øverst på siden.",
+    "Jeg kan lide den titel på historien.",
+    "Skriv en titel med store bogstaver."
+   ]
+  },
+  {
+   "word": "spørgsmål",
+   "meaning": "Noget man siger eller skriver for at få noget at vide.",
+   "examples": [
+    "Jeg stiller et spørgsmål til teksten.",
+    "Der står et spørgsmål nederst på siden.",
+    "Læreren læser hvert spørgsmål langsomt."
+   ]
+  },
+  {
+   "word": "svar",
+   "meaning": "Det man siger eller skriver tilbage.",
+   "examples": [
+    "Mit svar står i hæftet.",
+    "Vi finder et svar i teksten.",
+    "Hvert svar skal være tydeligt."
+   ]
+  },
+  {
+   "word": "halv",
+   "meaning": "Noget der er delt i to lige store dele.",
+   "examples": [
+    "Jeg spiser en halv banan.",
+    "En halv time går hurtigt.",
+    "Tegn en halv pizza på papiret."
+   ]
+  },
+  {
+   "word": "sum",
+   "meaning": "Det tal man får når man lægger tal sammen.",
+   "examples": [
+    "Vi regner en sum i bogen.",
+    "Skriv den sum på arket.",
+    "Hver sum skal passe."
+   ]
+  },
+  {
+   "word": "tal",
+   "meaning": "Et tegn eller ord der viser hvor mange.",
+   "examples": [
+    "Skriv et tal i hver rude.",
+    "Et tal kan være meget stort.",
+    "Vi finder næste tal i rækken."
+   ]
+  },
+  {
+   "word": "brøk",
+   "meaning": "Et tal der viser en del af noget.",
+   "examples": [
+    "En brøk viser en del af en kage.",
+    "Vi tegner en brøk på tavlen.",
+    "Hver brøk har to tal."
+   ]
+  },
+  {
+   "word": "længde",
+   "meaning": "Hvor langt noget er fra den ene ende til den anden.",
+   "examples": [
+    "Vi sammenligner længde på to snore.",
+    "Skriv længde ved siden af figuren.",
+    "Bordets længde passer til rummet."
+   ]
+  },
+  {
+   "word": "vægt",
+   "meaning": "Hvor tungt noget er.",
+   "examples": [
+    "Vi finder vægt på en pose mel.",
+    "Skriv vægt under billedet.",
+    "Denne vægt er større end den anden."
+   ]
+  },
+  {
+   "word": "kant",
+   "meaning": "Siden yderst på en form eller en ting.",
+   "examples": [
+    "Farv hver kant med grøn.",
+    "En trekant har mere end én kant.",
+    "Jeg følger en kant med fingeren."
+   ]
+  },
+  {
+   "word": "rod",
+   "meaning": "Den del af en plante som er nede i jorden.",
+   "examples": [
+    "En rod suger vand fra jorden.",
+    "Vi ser en rod på tegningen.",
+    "Hver rod vokser nedad."
+   ]
+  },
+  {
+   "word": "frø",
+   "meaning": "En lille del af en plante som kan blive til en ny plante.",
+   "examples": [
+    "Et frø kan ligge i en potte.",
+    "Vi planter et frø i jord.",
+    "Hvert frø er meget lille."
+   ]
+  },
+  {
+   "word": "insekt",
+   "meaning": "Et lille dyr med seks ben.",
+   "examples": [
+    "Et insekt kan have vinger.",
+    "Vi ser et insekt på bladet.",
+    "Hvert insekt har seks ben."
+   ]
+  },
+  {
+   "word": "vejr",
+   "meaning": "Det man mærker udenfor med sol skyer varme eller kulde.",
+   "examples": [
+    "Vi taler om vejr i naturfag.",
+    "Godt vejr lokker os ud.",
+    "Koldt vejr kræver hue."
+   ]
+  },
+  {
+   "word": "jord",
+   "meaning": "Det brune lag på marken og i haven hvor planter kan gro.",
+   "examples": [
+    "Vi fylder jord i en potte.",
+    "Der sidder jord på guleroden.",
+    "Frøet ligger i varm jord."
+   ]
+  },
+  {
+   "word": "planet",
+   "meaning": "En stor kugle i rummet som kredser om en stjerne.",
+   "examples": [
+    "Jorden er en planet i rummet.",
+    "Vi læser om hver planet i bogen.",
+    "En planet kan kredse om en stjerne."
+   ]
+  },
+  {
+   "word": "kort",
+   "meaning": "Et billede af et område set ovenfra.",
+   "examples": [
+    "Vi finder byen på et kort.",
+    "Tegn et kort over vejen hjem.",
+    "Læreren viser et kort af Danmark."
+   ]
+  },
+  {
+   "word": "flod",
+   "meaning": "Et stort vandløb der løber gennem land.",
+   "examples": [
+    "En flod løber gennem landet.",
+    "Vi ser en flod på kortet.",
+    "Båden ligger ved en flod."
+   ]
+  },
+  {
+   "word": "kyst",
+   "meaning": "Området der ligger ved havet.",
+   "examples": [
+    "Vi går langs en kyst på ferien.",
+    "På kortet kan du se en kyst.",
+    "En kyst ligger ved havet."
+   ]
+  },
+  {
+   "word": "bjerg",
+   "meaning": "Et meget højt stykke land.",
+   "examples": [
+    "Vi ser et højt bjerg på billedet.",
+    "På kortet ligger et bjerg mod nord.",
+    "Et bjerg rager højt op."
+   ]
+  },
+  {
+   "word": "ærlig",
+   "meaning": "En person som siger sandheden.",
+   "examples": [
+    "En ærlig elev siger hvad der skete.",
+    "At være ærlig er vigtigt.",
+    "Min ven er ærlig når vi spiller."
+   ]
+  },
+  {
+   "word": "høflig",
+   "meaning": "En person som taler pænt og viser god opførsel.",
+   "examples": [
+    "Hun er høflig og siger tak.",
+    "En høflig tone gør samtalen rar.",
+    "Vær høflig mod nye elever."
+   ]
+  },
+  {
+   "word": "venlig",
+   "meaning": "En person som er rar mod andre.",
+   "examples": [
+    "En venlig nabo hjælper gerne.",
+    "Skriv en venlig besked på kortet.",
+    "Vores lærer er venlig og rolig."
+   ]
+  },
+  {
+   "word": "forsigtig",
+   "meaning": "En person som passer på og gør ting roligt.",
+   "examples": [
+    "Vær forsigtig på den glatte sti.",
+    "En forsigtig hånd flytter glasset.",
+    "Han er forsigtig med saksen."
+   ]
+  },
+  {
+   "word": "nyttig",
+   "meaning": "Noget der kan hjælpe og være til gavn.",
+   "examples": [
+    "Denne regel er nyttig i spillet.",
+    "En nyttig liste hænger ved døren.",
+    "Viden om planter er nyttig ude."
+   ]
+  },
+  {
+   "word": "samle",
+   "meaning": "At tage flere ting sammen på ét sted.",
+   "examples": [
+    "Vi skal samle blade i gården.",
+    "Kan du samle klodserne i kassen.",
+    "Eleverne vil samle fakta til plakaten."
+   ]
+  },
+  {
+   "word": "vælge",
+   "meaning": "At bestemme hvad man helst vil have eller gøre.",
+   "examples": [
+    "Du må vælge en farve.",
+    "Vi skal vælge den bedste overskrift.",
+    "Kan I vælge to ord fra listen."
+   ]
+  },
+  {
+   "word": "huske",
+   "meaning": "At have noget i tankerne igen.",
+   "examples": [
+    "Jeg skal huske min hue.",
+    "Kan du huske siden til i morgen.",
+    "Vi prøver at huske de svære ord."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "paragraf",
+   "meaning": "Et lille stykke af en tekst med et nummer ved.",
+   "examples": [
+    "Vi læste paragraf 4 i hæftet.",
+    "Hver paragraf har et lille nummer.",
+    "Læreren pegede på en paragraf i teksten."
+   ]
+  },
+  {
+   "word": "adjektiv",
+   "meaning": "Et ord der fortæller, hvordan nogen eller noget er.",
+   "examples": [
+    "Ordet blå er et adjektiv i sætningen.",
+    "Vi fandt et adjektiv til hvert navneord.",
+    "I dag øver vi adjektiv sammen."
+   ]
+  },
+  {
+   "word": "sammendrag",
+   "meaning": "En kort tekst, der tager det vigtigste med.",
+   "examples": [
+    "Skriv et sammendrag af kapitlet.",
+    "Mit sammendrag er kun fem linjer langt.",
+    "Gruppen læste et sammendrag højt."
+   ]
+  },
+  {
+   "word": "synonym",
+   "meaning": "Et ord der betyder næsten det samme som et andet ord.",
+   "examples": [
+    "Hurtig er et synonym til kvik.",
+    "Vi fandt et synonym i ordbogen.",
+    "Læreren skrev et synonym på papiret."
+   ]
+  },
+  {
+   "word": "beskrive",
+   "meaning": "At fortælle med ord, hvordan noget ser ud eller er.",
+   "examples": [
+    "Du skal beskrive figuren med egne ord.",
+    "Kan du beskrive lyden fra maskinen.",
+    "Vi prøver at beskrive farverne i billedet."
+   ]
+  },
+  {
+   "word": "diskutere",
+   "meaning": "At tale sammen om forskellige meninger og grunde.",
+   "examples": [
+    "Klassen skal diskutere teksten sammen.",
+    "Vi må diskutere flere løsninger.",
+    "To grupper vil diskutere samme emne."
+   ]
+  },
+  {
+   "word": "sammenligne",
+   "meaning": "At se på hvad der ligner, og hvad der er forskelligt.",
+   "examples": [
+    "Vi skal sammenligne de to kort.",
+    "Kan I sammenligne svarene i makkerpar.",
+    "Eleverne lærte at sammenligne materialer."
+   ]
+  },
+  {
+   "word": "forklare",
+   "meaning": "At gøre noget lettere at forstå med ord.",
+   "examples": [
+    "Du kan forklare reglen for mig.",
+    "Vi skal forklare vores valg.",
+    "Læreren bad os forklare svaret."
+   ]
+  },
+  {
+   "word": "undersøge",
+   "meaning": "At kigge nøje på noget for at finde viden.",
+   "examples": [
+    "Klassen vil undersøge vandets vej.",
+    "Kan I undersøge hvorfor is smelter.",
+    "Vi skal undersøge mønsteret nøje."
+   ]
+  },
+  {
+   "word": "konkludere",
+   "meaning": "At sige, hvad man mener til sidst ud fra det, man har fundet.",
+   "examples": [
+    "Til sidst skal vi konkludere ud fra forsøget.",
+    "Gruppen kan konkludere noget nyt.",
+    "Det er svært at konkludere uden fakta."
+   ]
+  },
+  {
+   "word": "vinkel",
+   "meaning": "Det rum der er mellem to linjer, som mødes.",
+   "examples": [
+    "Her kan du se en vinkel i figuren.",
+    "Hver vinkel skal måles med gradskive.",
+    "Læreren tegnede en vinkel på papiret."
+   ]
+  },
+  {
+   "word": "areal",
+   "meaning": "Hvor meget plads en flade dækker.",
+   "examples": [
+    "Vi regner areal af rektanglet i dag.",
+    "Hvilket areal har denne flade.",
+    "Bogen viser areal med små ruder."
+   ]
+  },
+  {
+   "word": "procent",
+   "meaning": "En måde at vise en del ud af hundrede på.",
+   "examples": [
+    "Batteriet viser 80 procent nu.",
+    "Kun 25 procent af siden er farvet.",
+    "Vi lærte at regne med procent i timen."
+   ]
+  },
+  {
+   "word": "decimal",
+   "meaning": "Et tal med komma, som viser dele af en hel.",
+   "examples": [
+    "Skriv 0,7 som decimal i skemaet.",
+    "Tallet kan også stå som decimal i bogen.",
+    "Vi læste en decimal højt."
+   ]
+  },
+  {
+   "word": "diameter",
+   "meaning": "En ret linje gennem midten af en rund figur fra side til side.",
+   "examples": [
+    "Mål en diameter i den runde figur.",
+    "Cirklen har en diameter på seks centimeter.",
+    "Læreren tegnede en diameter med tusch."
+   ]
+  },
+  {
+   "word": "omkreds",
+   "meaning": "Længden hele vejen rundt om en figur.",
+   "examples": [
+    "Find omkreds af den blå figur.",
+    "Vi målte omkreds med en snor.",
+    "Hvad er omkreds rundt om haven."
+   ]
+  },
+  {
+   "word": "parallel",
+   "meaning": "Om linjer der altid har samme afstand og aldrig mødes.",
+   "examples": [
+    "Linje a er parallel med linje b.",
+    "Den øverste side er parallel med bunden.",
+    "En gade kan være parallel med en anden gade."
+   ]
+  },
+  {
+   "word": "energi",
+   "meaning": "Det som får ting og kroppe til at virke og bevæge sig.",
+   "examples": [
+    "Solen giver energi til jorden.",
+    "Vi talte om energi i naturfag.",
+    "Kroppen bruger energi hele dagen."
+   ]
+  },
+  {
+   "word": "levested",
+   "meaning": "Det sted i naturen hvor en plante eller et dyr passer godt ind og kan leve.",
+   "examples": [
+    "Skoven er levested for mange dyr.",
+    "Et levested skal passe til arten.",
+    "Vi skrev om hvert levested i hæftet."
+   ]
+  },
+  {
+   "word": "pattedyr",
+   "meaning": "Et dyr med hår eller pels, som giver mælk til sine unger.",
+   "examples": [
+    "En hval er et pattedyr selv om den lever i havet.",
+    "Klassen lærte hvad et pattedyr er.",
+    "Flagermus er også et pattedyr i naturen."
+   ]
+  },
+  {
+   "word": "tyngdekraft",
+   "meaning": "Den kraft der trækker ting ned mod jorden.",
+   "examples": [
+    "I fysik lærer vi om tyngdekraft hver uge.",
+    "Filmen viser hvordan tyngdekraft virker på Månen.",
+    "Uden tyngdekraft ville ting svæve rundt."
+   ]
+  },
+  {
+   "word": "fordampning",
+   "meaning": "Når vand bliver til usynlig damp og stiger op.",
+   "examples": [
+    "Når solen varmer vand sker fordampning hurtigt.",
+    "Vi tegnede fordampning i kredsløbet.",
+    "I glasset kunne vi tale om fordampning i timen."
+   ]
+  },
+  {
+   "word": "kontinent",
+   "meaning": "Et meget stort landområde på kloden.",
+   "examples": [
+    "Afrika er et kontinent på kloden.",
+    "Hvert kontinent har mange lande.",
+    "Vi farvede et kontinent på kortet."
+   ]
+  },
+  {
+   "word": "klima",
+   "meaning": "Det vejr et sted plejer at have gennem lang tid.",
+   "examples": [
+    "Grønland har et koldt klima året rundt.",
+    "Vi sammenlignede klima i to lande.",
+    "Kortet viser klima med farver."
+   ]
+  },
+  {
+   "word": "ressource",
+   "meaning": "Noget man kan bruge, når man skal løse noget eller lave noget.",
+   "examples": [
+    "Vand er en vigtig ressource mange steder.",
+    "Tid er også en ressource i gruppearbejde.",
+    "Klassen talte om hver ressource i naturen."
+   ]
+  },
+  {
+   "word": "breddegrad",
+   "meaning": "En tænkt linje på kloden, der viser hvor langt nord eller syd et sted ligger.",
+   "examples": [
+    "Ækvator er en vigtig breddegrad på kloden.",
+    "Kortet viser hver breddegrad tydeligt.",
+    "Island ligger på en høj breddegrad i nord."
+   ]
+  },
+  {
+   "word": "teknologi",
+   "meaning": "Redskaber og smarte løsninger, som mennesker laver for at hjælpe i hverdagen.",
+   "examples": [
+    "Ny teknologi kan hjælpe i hverdagen.",
+    "Vi talte om teknologi i gamle og nye ting.",
+    "Klassen brugte teknologi til at bygge en model."
+   ]
+  },
+  {
+   "word": "robot",
+   "meaning": "En maskine der kan udføre arbejde automatisk.",
+   "examples": [
+    "Vores robot kørte hen over gulvet.",
+    "En robot kan følge en kode.",
+    "Vi byggede en robot i værkstedet."
+   ]
+  },
+  {
+   "word": "sensor",
+   "meaning": "En del i en maskine som kan mærke lys, varme eller bevægelse.",
+   "examples": [
+    "En sensor tændte lyset ved døren.",
+    "Robotten bruger en sensor til at opdage afstand.",
+    "Vi lærte hvordan en sensor virker."
+   ]
+  },
+  {
+   "word": "digital",
+   "meaning": "Noget der virker med tal og elektronik, ofte på en skærm.",
+   "examples": [
+    "Vi kiggede på en digital klokke.",
+    "Læreren viste en digital model.",
+    "Undervisningen er digital i dag."
+   ]
+  },
+  {
+   "word": "ansvarlig",
+   "meaning": "En person er det, når man passer godt på det, man skal gøre.",
+   "examples": [
+    "Du skal være ansvarlig med udstyret.",
+    "En ansvarlig elev afleverer til tiden.",
+    "En elev er ansvarlig for gruppens mappe."
+   ]
+  },
+  {
+   "word": "kritisk",
+   "meaning": "At tænke nøje og ikke tro på alt med det samme.",
+   "examples": [
+    "Du skal være kritisk når du læser på nettet.",
+    "En kritisk læser spørger videre.",
+    "Klassen lærte at være kritisk over for reklamer."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "celle",
+   "meaning": "Mindste levende enhed i planter, dyr og andre livsformer.",
+   "examples": [
+    "En celle kan ses i mikroskop.",
+    "Læreren tegnede en celle på papir.",
+    "Vi lærte, at en celle har en membran."
+   ]
+  },
+  {
+   "word": "organisme",
+   "meaning": "Et levende væsen som kan vokse, reagere og bruge energi.",
+   "examples": [
+    "En organisme kan være meget lille.",
+    "Hver organisme har bestemte kendetegn.",
+    "Vi talte om en organisme og dens miljø."
+   ]
+  },
+  {
+   "word": "eksperiment",
+   "meaning": "En planlagt afprøvning for at finde ud af noget.",
+   "examples": [
+    "Vores eksperiment viste en tydelig forskel.",
+    "Hun skrev formålet med eksperiment i hæftet.",
+    "Et eksperiment kræver ofte udstyr."
+   ]
+  },
+  {
+   "word": "densitet",
+   "meaning": "Hvor meget masse der er samlet i et bestemt rumfang.",
+   "examples": [
+    "Jern har høj densitet.",
+    "Vi sammenlignede densitet for tre materialer.",
+    "I tabellen stod densitet ved siden af masse."
+   ]
+  },
+  {
+   "word": "atom",
+   "meaning": "Meget lille byggedel som alt stof består af.",
+   "examples": [
+    "Et atom er meget lille.",
+    "Modellen viser et atom med kerne.",
+    "Vi tegnede et atom i hæftet."
+   ]
+  },
+  {
+   "word": "molekyle",
+   "meaning": "To eller flere atomer som er bundet sammen.",
+   "examples": [
+    "Et molekyle kan bestå af flere atomer.",
+    "Vi byggede et molekyle af kugler.",
+    "I kemi lærte vi, hvad et molekyle er."
+   ]
+  },
+  {
+   "word": "hypotese",
+   "meaning": "Et fagligt gæt som kan prøves i praksis.",
+   "examples": [
+    "Min hypotese passede med resultatet.",
+    "Før forsøget skrev vi en hypotese.",
+    "En hypotese skal kunne testes."
+   ]
+  },
+  {
+   "word": "variabel",
+   "meaning": "Noget der kan ændre værdi i en undersøgelse.",
+   "examples": [
+    "Temperatur var en vigtig variabel.",
+    "Hver variabel blev noteret i skemaet.",
+    "Vi ændrede kun én variabel ad gangen."
+   ]
+  },
+  {
+   "word": "ligning",
+   "meaning": "Et regnestykke med ukendt størrelse og lighedstegn.",
+   "examples": [
+    "Vi løste en ligning i timen.",
+    "En ligning kan have én ukendt.",
+    "Denne ligning gav samme værdi på begge sider."
+   ]
+  },
+  {
+   "word": "forhold",
+   "meaning": "Sammenligning mellem to størrelser med samme enhed eller type.",
+   "examples": [
+    "Vi skrev forhold som 2:3.",
+    "Et forhold kan forkortes.",
+    "Forhold mellem farverne var let at se."
+   ]
+  },
+  {
+   "word": "sandsynlighed",
+   "meaning": "Hvor stor chance der er for at noget sker.",
+   "examples": [
+    "Vi arbejdede med sandsynlighed i matematik.",
+    "En terning bruges ofte til sandsynlighed.",
+    "Opgaven handlede om sandsynlighed."
+   ]
+  },
+  {
+   "word": "statistik",
+   "meaning": "Tal og oplysninger der viser mønstre i en gruppe.",
+   "examples": [
+    "Vi læste statistik om unges skærmtid.",
+    "Diagrammet bygger på statistik fra undersøgelsen.",
+    "Vi brugte statistik til at se ændringer over tid."
+   ]
+  },
+  {
+   "word": "funktion",
+   "meaning": "Regel hvor hver x-værdi passer til én y-værdi.",
+   "examples": [
+    "Grafen viser en funktion.",
+    "Vi indsatte værdier i en funktion.",
+    "En funktion kan tegnes som graf."
+   ]
+  },
+  {
+   "word": "volumen",
+   "meaning": "Hvor meget plads noget fylder.",
+   "examples": [
+    "Vi fandt volumen af klodsen.",
+    "Beholderen har et volumen på to liter.",
+    "Tabellen viser volumen for hver figur."
+   ]
+  },
+  {
+   "word": "befolkning",
+   "meaning": "Alle mennesker der bor i et område.",
+   "examples": [
+    "Tabellen viser befolkning i hvert land.",
+    "Vi sammenlignede befolkning i to lande.",
+    "Stigende befolkning kræver mere plads."
+   ]
+  },
+  {
+   "word": "erosion",
+   "meaning": "Slid på land eller sten forårsaget af vand, is eller blæst.",
+   "examples": [
+    "Vand kan give erosion i skrænter.",
+    "Vi læste om erosion i geografi.",
+    "Kraftig strøm kan føre til erosion."
+   ]
+  },
+  {
+   "word": "økosystem",
+   "meaning": "Samspil mellem levende væsner og deres omgivelser.",
+   "examples": [
+    "En sø kan være et økosystem.",
+    "Vi tegnede et økosystem med planter og dyr.",
+    "Mennesker påvirker hvert økosystem."
+   ]
+  },
+  {
+   "word": "bæredygtig",
+   "meaning": "God for fremtiden og bruger ikke for meget af naturen.",
+   "examples": [
+    "En bæredygtig løsning sparer materialer.",
+    "Denne idé er bæredygtig.",
+    "Transport kan være bæredygtig."
+   ]
+  },
+  {
+   "word": "forurening",
+   "meaning": "Stoffer eller affald som gør natur og luft mere beskidt.",
+   "examples": [
+    "Forurening kan skade vandmiljøet.",
+    "Vi læste om forurening fra trafik.",
+    "Mindre forurening giver renere luft."
+   ]
+  },
+  {
+   "word": "argument",
+   "meaning": "En grund der støtter en mening eller påstand.",
+   "examples": [
+    "Hvert argument skal være klart.",
+    "Han fandt et stærkt argument i teksten.",
+    "Vi skrev et argument for vores valg."
+   ]
+  },
+  {
+   "word": "metafor",
+   "meaning": "Billede i sprog hvor noget beskrives som noget andet.",
+   "examples": [
+    "Digtet bruger en metafor om lys.",
+    "Jeg fandt en metafor i teksten.",
+    "En tekst kan bruge metafor for at skabe billeder."
+   ]
+  },
+  {
+   "word": "kontekst",
+   "meaning": "Det omkringliggende indhold som hjælper med at forstå noget.",
+   "examples": [
+    "Ordet fik ny betydning i en anden kontekst.",
+    "Vi så på kontekst før vi svarede.",
+    "Svære ord bliver lettere med kontekst."
+   ]
+  },
+  {
+   "word": "tema",
+   "meaning": "Det vigtigste emne eller den centrale idé i en tekst.",
+   "examples": [
+    "Tekstens tema handler om valg og fællesskab.",
+    "Vi fandt et tema i novellen.",
+    "Et tema kan gå igen flere steder."
+   ]
+  },
+  {
+   "word": "kilde",
+   "meaning": "Sted eller person som oplysninger kommer fra.",
+   "examples": [
+    "Vi skulle angive kilde under billedet.",
+    "En sikker kilde er vigtig.",
+    "Hjemmesiden var ikke en troværdig kilde."
+   ]
+  },
+  {
+   "word": "analysere",
+   "meaning": "At dele noget op for at forstå det bedre.",
+   "examples": [
+    "Vi skal analysere teksten sammen.",
+    "Det hjælper at analysere figuren trin for trin.",
+    "Eleverne lærte at analysere data."
+   ]
+  },
+  {
+   "word": "observere",
+   "meaning": "At se nøje efter og lægge mærke til detaljer.",
+   "examples": [
+    "Vi gik ud for at observere planter.",
+    "Det er vigtigt at observere uden at gætte.",
+    "Forskerne kunne observere ændringen."
+   ]
+  },
+  {
+   "word": "beregne",
+   "meaning": "At regne noget ud med værdier og regler.",
+   "examples": [
+    "Vi skulle beregne hastigheden.",
+    "Programmet kan beregne gennemsnittet.",
+    "Han lærte at beregne rumfang."
+   ]
+  },
+  {
+   "word": "tolke",
+   "meaning": "At finde mening i noget man ser, hører eller læser.",
+   "examples": [
+    "Vi skulle tolke digtet på to måder.",
+    "Det kan være svært at tolke grafen.",
+    "Eleverne prøvede at tolke symbolerne."
+   ]
+  },
+  {
+   "word": "registrere",
+   "meaning": "At notere noget, så det bliver gemt og kan bruges.",
+   "examples": [
+    "Vi måtte registrere hvert resultat.",
+    "Skemaet kan registrere fravær.",
+    "Det er smart at registrere ændringer undervejs."
+   ]
+  },
+  {
+   "word": "formulere",
+   "meaning": "At sætte tanker tydeligt i ord.",
+   "examples": [
+    "Vi skulle formulere en kort tekst.",
+    "Kan du formulere det mere klart?",
+    "Det er vigtigt at formulere sin mening."
+   ]
+  },
+  {
+   "word": "metode",
+   "meaning": "Måde at arbejde på trin for trin.",
+   "examples": [
+    "Vores metode gav et klart resultat.",
+    "Læreren viste en ny metode.",
+    "En metode skal passe til formålet."
+   ]
+  },
+  {
+   "word": "data",
+   "meaning": "Oplysninger som kan bruges til at undersøge noget.",
+   "examples": [
+    "Alle data blev skrevet i et skema.",
+    "Vi arbejdede med data fra forsøget.",
+    "Man kan vise data i en graf."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "katalysator",
+   "meaning": "stof der får en kemisk proces til at gå hurtigere",
+   "examples": [
+    "I reaktionen virker katalysator uden selv at blive brugt op.",
+    "Forsøget viser hvordan katalysator kan øge hastigheden.",
+    "Læreren nævner katalysator i gennemgangen af kemi."
+   ]
+  },
+  {
+   "word": "koefficient",
+   "meaning": "tal der ganges med en ukendt størrelse i et matematisk udtryk",
+   "examples": [
+    "I udtrykket står koefficient foran den ukendte størrelse.",
+    "Eleverne finder koefficient ved at omskrive formlen.",
+    "En negativ koefficient ændrer grafens hældning."
+   ]
+  },
+  {
+   "word": "bæredygtighed",
+   "meaning": "brug af natur og materialer uden at ødelægge fremtidige muligheder",
+   "examples": [
+    "Rapporten undersøger bæredygtighed i moderne produktion.",
+    "Klassen drøfter bæredygtighed når materialer skal vælges.",
+    "I geografi kobles bæredygtighed til forbrug og natur."
+   ]
+  },
+  {
+   "word": "ironi",
+   "meaning": "sprogbrug hvor man mener noget andet end ordene siger",
+   "examples": [
+    "Novellen bruger ironi for at skabe afstand.",
+    "Læreren spørger hvordan ironi ændrer læserens indtryk.",
+    "I teksten virker ironi mere skarp end humor."
+   ]
+  },
+  {
+   "word": "antagelse",
+   "meaning": "noget man regner med uden fuldt bevis",
+   "examples": [
+    "Modellen bygger på en antagelse om stabile priser.",
+    "En antagelse skal testes før konklusionen godkendes.",
+    "I diskussionen blev hver antagelse gjort tydelig."
+   ]
+  },
+  {
+   "word": "fortolke",
+   "meaning": "forklare mening ud fra tegn tekst eller resultater",
+   "examples": [
+    "Klassen skal fortolke digtet ud fra sproget.",
+    "Det er muligt at fortolke grafen på flere måder.",
+    "Eleverne lærer at fortolke resultater uden at gætte."
+   ]
+  },
+  {
+   "word": "signifikant",
+   "meaning": "så tydelig at den næppe skyldes tilfældighed",
+   "examples": [
+    "Forskellen mellem grupperne er signifikant i tabellen.",
+    "Resultatet er ikke signifikant når usikkerheden er stor.",
+    "En signifikant ændring kræver mere end små udsving."
+   ]
+  },
+  {
+   "word": "konsekvens",
+   "meaning": "følge af en handling eller en beslutning",
+   "examples": [
+    "En ny regel kan få stor konsekvens for budgettet.",
+    "Rapporten forklarer hver konsekvens af ændringen.",
+    "I teksten får valget en uventet konsekvens."
+   ]
+  },
+  {
+   "word": "teori",
+   "meaning": "samlet forklaring på hvordan noget hænger sammen",
+   "examples": [
+    "Darwin udviklede en teori om arternes forandring.",
+    "I fysik bruges teori til at forklare målinger.",
+    "En teori skal kunne prøves mod observationer."
+   ]
+  },
+  {
+   "word": "syntese",
+   "meaning": "dannelse af en ny forbindelse ud fra andre stoffer",
+   "examples": [
+    "I laboratoriet laver klassen syntese af et enkelt stof.",
+    "Kemilæreren forklarer forskellen på analyse og syntese.",
+    "Ved organisk kemi indgår syntese ofte i forsøget."
+   ]
+  },
+  {
+   "word": "enzym",
+   "meaning": "stof i levende systemer der sætter processer i gang",
+   "examples": [
+    "Et enzym kan få en proces til at ske hurtigere.",
+    "I biologibogen beskrives hvert enzym med sin opgave.",
+    "Temperaturen påvirker hvordan et enzym virker."
+   ]
+  },
+  {
+   "word": "ion",
+   "meaning": "atom eller gruppe med elektrisk ladning",
+   "examples": [
+    "En ion har enten overskud eller underskud af elektroner.",
+    "I saltvand findes hver ion frit i væsken.",
+    "Opgaven beder os bestemme hvilken ion der dannes."
+   ]
+  },
+  {
+   "word": "genetisk",
+   "meaning": "som handler om arv i levende organismer",
+   "examples": [
+    "Forskerne undersøger genetisk variation i populationen.",
+    "Et genetisk mønster kan spores gennem generationer.",
+    "Biologi handler også om genetisk materiale i celler."
+   ]
+  },
+  {
+   "word": "acceleration",
+   "meaning": "ændring i fart pr. tidsenhed",
+   "examples": [
+    "Grafen viser acceleration som hældning på kurven.",
+    "Bilen har konstant acceleration i den første del.",
+    "I fysik måles acceleration ofte i meter per sekund i anden."
+   ]
+  },
+  {
+   "word": "integral",
+   "meaning": "matematisk størrelse for samlet ændring eller areal under en kurve",
+   "examples": [
+    "Et integral kan beregne arealet under grafen.",
+    "I analysen bruges integral til at finde samlet ændring.",
+    "Læreren viser hvordan integral hænger sammen med stamfunktion."
+   ]
+  },
+  {
+   "word": "vektor",
+   "meaning": "størrelse med både retning og længde",
+   "examples": [
+    "En vektor kan tegnes som en pil i planen.",
+    "I opgaven skal hver vektor lægges sammen.",
+    "Kraft kan beskrives med en vektor."
+   ]
+  },
+  {
+   "word": "korrelation",
+   "meaning": "mål for hvor stærkt to størrelser følges ad",
+   "examples": [
+    "Der er tydelig korrelation mellem tid og højde.",
+    "Tabellen viser svag korrelation mellem de to målinger.",
+    "Korrelation betyder ikke altid at det ene skaber det andet."
+   ]
+  },
+  {
+   "word": "omkostning",
+   "meaning": "udgift ved at fremstille eller gennemføre noget",
+   "examples": [
+    "Virksomheden vil sænke omkostning ved at spare materiale.",
+    "Hver omkostning skal med i regnearket.",
+    "Transport er en vigtig omkostning i produktionen."
+   ]
+  },
+  {
+   "word": "incitament",
+   "meaning": "forhold der giver lyst til at handle på en bestemt måde",
+   "examples": [
+    "En rabat kan være et incitament for kunderne.",
+    "Løn kan fungere som incitament for højere indsats.",
+    "Økonomi handler også om hvilket incitament regler skaber."
+   ]
+  },
+  {
+   "word": "emission",
+   "meaning": "udledning af stoffer til omgivelserne",
+   "examples": [
+    "Fabrikken måler emission fra skorstenen hver uge.",
+    "Lav emission er et mål i miljørapporten.",
+    "Klassen sammenligner emission fra forskellige energikilder."
+   ]
+  },
+  {
+   "word": "biodiversitet",
+   "meaning": "mangfoldighed af arter i et område",
+   "examples": [
+    "Skoven har høj biodiversitet med mange arter.",
+    "Landbrug kan påvirke biodiversitet i et område.",
+    "Rapporten forklarer hvorfor biodiversitet styrker naturens balance."
+   ]
+  },
+  {
+   "word": "synsvinkel",
+   "meaning": "den vinkel en tekst eller sag ses fra",
+   "examples": [
+    "Teksten skifter synsvinkel midt i fortællingen.",
+    "Vi undersøger hvilken synsvinkel novellen bruger.",
+    "Samme hændelse får ny betydning med en anden synsvinkel."
+   ]
+  },
+  {
+   "word": "motiv",
+   "meaning": "gennemgående element som vender tilbage i en tekst",
+   "examples": [
+    "Vand fungerer som motiv gennem hele digtet.",
+    "Læreren beder os finde et tilbagevendende motiv.",
+    "Et motiv kan binde tekstens dele sammen."
+   ]
+  },
+  {
+   "word": "symbolik",
+   "meaning": "brug af ting eller handlinger med videre betydning",
+   "examples": [
+    "Farverne får tydelig symbolik i romanen.",
+    "Klassen taler om symbolik i billedets detaljer.",
+    "I analysen forklares symbolik med konkrete eksempler."
+   ]
+  },
+  {
+   "word": "kontrast",
+   "meaning": "tydelig forskel mellem to ting",
+   "examples": [
+    "Forfatteren skaber kontrast mellem by og natur.",
+    "Lys og mørke danner kontrast i maleriet.",
+    "En skarp kontrast gør pointen tydeligere."
+   ]
+  },
+  {
+   "word": "implicit",
+   "meaning": "underforstået og ikke sagt direkte",
+   "examples": [
+    "Kritikken er implicit og ikke sagt direkte.",
+    "I teksten ligger en implicit antagelse om frihed.",
+    "Budskabet er implicit i personernes handlinger."
+   ]
+  },
+  {
+   "word": "kompleks",
+   "meaning": "med mange dele som påvirker hinanden",
+   "examples": [
+    "Problemstillingen er kompleks og kræver flere fag.",
+    "Teksten virker kompleks men strukturen hjælper læseren.",
+    "Et kompleks system kan ændre sig hurtigt."
+   ]
+  },
+  {
+   "word": "konsistent",
+   "meaning": "uden indre modstrid mellem dele eller udsagn",
+   "examples": [
+    "En analyse skal være konsistent fra start til slut.",
+    "Modellen er konsistent med de målte værdier.",
+    "Hvis sproget er konsistent bliver argumentationen klarere."
+   ]
+  },
+  {
+   "word": "afgrænse",
+   "meaning": "bestemme hvad der hører med og ikke med",
+   "examples": [
+    "Først må vi afgrænse emnet i opgaven.",
+    "Det hjælper at afgrænse perioden i analysen.",
+    "Gruppen prøver at afgrænse hvilke kilder der er centrale."
+   ]
+  },
+  {
+   "word": "differentiere",
+   "meaning": "opdele efter forskelle eller gøre mere varieret",
+   "examples": [
+    "Læreren vil differentiere arbejdet efter niveau.",
+    "En virksomhed kan differentiere sine produkter.",
+    "Vi kan differentiere udtrykket ved hjælp af reglerne."
+   ]
+  },
+  {
+   "word": "påstand",
+   "meaning": "udsagn som kræver grunde eller beviser",
+   "examples": [
+    "Hver påstand i teksten skal støttes af belæg.",
+    "En påstand uden kilde virker svag.",
+    "Debatindlægget åbner med en klar påstand."
+   ]
+  },
+  {
+   "word": "dokumentere",
+   "meaning": "vise med kilder tal eller eksempler at noget passer",
+   "examples": [
+    "Du skal dokumentere svaret med beregninger.",
+    "Figuren kan dokumentere udviklingen over tid.",
+    "Det er vigtigt at dokumentere sine valg i rapporten."
+   ]
+  }
+ ]
+}

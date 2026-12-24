@@ -3966,17 +3966,22 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
     setSourceChosen(true);
     try { localStorage.setItem("gadit.play.source", v); } catch { /* private mode */ }
   };
-  // Words of the grade (/api/play/level-words): Hebrew and English interfaces.
+  // Words of the grade (/api/play/level-words): every interface language. Hebrew and English
+  // from the curriculum units; the others from public/play-content/<lang>/level-words.json, with examples.
   const [levelWords, setLevelWords] = useState<PlayWord[]>([]);
   useEffect(() => {
-    if (loading || !user || (lang !== "he" && lang !== "en")) return;
+    if (loading || !user) return;
     let alive = true;
     void (async () => {
       try {
         const r = await fetch(`/api/play/level-words?ui=${lang}`, { headers: { Authorization: `Bearer ${await user.getIdToken()}` } });
-        const d = (await r.json()) as { words?: Array<{ word?: string; meaning?: string }> };
+        const d = (await r.json()) as { words?: Array<{ word?: string; meaning?: string; examples?: unknown }> };
         if (!alive || !Array.isArray(d.words)) return;
-        const all = d.words.filter((w) => w.word && w.meaning).map((w) => ({ word: w.word as string, language: lang, meaning: w.meaning as string, examples: [], uiLang: lang }) as PlayWord);
+        const all = d.words.filter((w) => w.word && w.meaning).map((w) => ({
+          word: w.word as string, language: lang, meaning: w.meaning as string,
+          examples: Array.isArray(w.examples) ? w.examples.filter((x): x is string => typeof x === "string") : [],
+          uiLang: lang,
+        }) as PlayWord);
         // The same forty all day, another forty tomorrow.
         const day = new Date().toISOString().slice(0, 10);
         const rank = (w: string) => { let h = 0; const k = day + "|" + w; for (let i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) >>> 0; return h; };

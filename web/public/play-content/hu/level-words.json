@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "tanóra",
+   "meaning": "Ez az idő a közös iskolai munkára való.",
+   "examples": [
+    "A tanóra most kezdődik.",
+    "A tanóra csendes.",
+    "Ma hosszú a tanóra."
+   ]
+  },
+  {
+   "word": "szünet",
+   "meaning": "Ilyenkor pihenünk két munka között.",
+   "examples": [
+    "A szünet vidám.",
+    "Most jön a szünet.",
+    "A szünet rövid."
+   ]
+  },
+  {
+   "word": "feladat",
+   "meaning": "Olyan munka, amit meg kell csinálni.",
+   "examples": [
+    "A feladat könnyű.",
+    "Ez a feladat kész.",
+    "Ma új feladat vár."
+   ]
+  },
+  {
+   "word": "betű",
+   "meaning": "Ilyen jelekből állnak a szavak.",
+   "examples": [
+    "Ez a betű magas.",
+    "A betű szép legyen.",
+    "Ma új betű jön."
+   ]
+  },
+  {
+   "word": "vonal",
+   "meaning": "Hosszú jel, amely egyenesen vagy görbén halad.",
+   "examples": [
+    "A vonal egyenes.",
+    "Húzz egy vonal ide.",
+    "Ez a vonal hosszú."
+   ]
+  },
+  {
+   "word": "szám",
+   "meaning": "Ezzel mutatjuk meg, mennyi valami.",
+   "examples": [
+    "A szám öt.",
+    "Ez a szám kerek.",
+    "A szám a táblán van."
+   ]
+  },
+  {
+   "word": "kivonás",
+   "meaning": "Olyan matekmunka, amikor kevesebb marad.",
+   "examples": [
+    "A kivonás ma könnyű.",
+    "A kivonás érdekes.",
+    "Most jön a kivonás."
+   ]
+  },
+  {
+   "word": "tavasz",
+   "meaning": "Ilyenkor melegebb lesz, és sok növény újra nő.",
+   "examples": [
+    "A tavasz megérkezett.",
+    "A tavasz napos.",
+    "Nekem a tavasz kedves."
+   ]
+  },
+  {
+   "word": "ősz",
+   "meaning": "Ilyenkor sok levél lehullik, és hűvösebb lesz.",
+   "examples": [
+    "Az ősz szeles.",
+    "Az ősz hamar eljön.",
+    "Ma az ősz a téma."
+   ]
+  },
+  {
+   "word": "pocsolya",
+   "meaning": "Kis víz az úton esős idő után.",
+   "examples": [
+    "A pocsolya mély.",
+    "Nagy a pocsolya az udvaron.",
+    "A pocsolya csillog."
+   ]
+  },
+  {
+   "word": "erdő",
+   "meaning": "Sok fa együtt növő hely.",
+   "examples": [
+    "Az erdő csendes.",
+    "Az erdő közel van.",
+    "Ma az erdő zöld."
+   ]
+  },
+  {
+   "word": "patak",
+   "meaning": "Kicsi folyó, amelyben víz csörgedez.",
+   "examples": [
+    "A patak tiszta.",
+    "A patak gyors.",
+    "A patak a domb alatt van."
+   ]
+  },
+  {
+   "word": "levél",
+   "meaning": "A növény zöld része, ami az ágon nő.",
+   "examples": [
+    "A levél lehullik.",
+    "Ez a levél sárga.",
+    "A levél nedves."
+   ]
+  },
+  {
+   "word": "termés",
+   "meaning": "Ez nő a növényen, amikor beérik.",
+   "examples": [
+    "A termés sok.",
+    "A termés érik.",
+    "Idén a termés szép."
+   ]
+  },
+  {
+   "word": "térd",
+   "meaning": "A láb közepe, ahol hajlik.",
+   "examples": [
+    "A térd hajlik.",
+    "A térd koszos lett.",
+    "Vigyázz a térd helyére."
+   ]
+  },
+  {
+   "word": "fog",
+   "meaning": "Kemény rész a szájban, ezzel rágunk.",
+   "examples": [
+    "A fog kemény.",
+    "Ez a fog mozog.",
+    "A fog tiszta legyen."
+   ]
+  },
+  {
+   "word": "váll",
+   "meaning": "A kar itt kapcsolódik a törzshöz.",
+   "examples": [
+    "A váll erős.",
+    "A váll széles.",
+    "A váll mozog."
+   ]
+  },
+  {
+   "word": "tisztálkodni",
+   "meaning": "A testet és a hajat rendbe tenni vízzel.",
+   "examples": [
+    "Este kell tisztálkodni.",
+    "Jó tisztálkodni meleg vízzel.",
+    "Minden nap fontos tisztálkodni."
+   ]
+  },
+  {
+   "word": "fésülködni",
+   "meaning": "A hajat sorba igazítani.",
+   "examples": [
+    "Reggel kell fésülködni.",
+    "Szeretek egyedül fésülködni.",
+    "Fürdés után jó fésülködni."
+   ]
+  },
+  {
+   "word": "egészséges",
+   "meaning": "Olyan, ami jót tesz a testnek.",
+   "examples": [
+    "A zöldség egészséges.",
+    "Az alvás egészséges.",
+    "A reggeli lehet egészséges."
+   ]
+  },
+  {
+   "word": "óvatos",
+   "meaning": "Aki vigyáz magára és másokra.",
+   "examples": [
+    "Légy óvatos a lépcsőn.",
+    "Az óvatos gyerek körülnéz.",
+    "Ma óvatos vagyok."
+   ]
+  },
+  {
+   "word": "bátor",
+   "meaning": "Aki nem ijed meg könnyen.",
+   "examples": [
+    "A bátor gyerek jelentkezik.",
+    "Ma bátor vagy.",
+    "A bátor hős segít."
+   ]
+  },
+  {
+   "word": "csendes",
+   "meaning": "Alig ad hangot.",
+   "examples": [
+    "A terem csendes.",
+    "Ma csendes a kert.",
+    "A csendes sarok tetszik."
+   ]
+  },
+  {
+   "word": "haragos",
+   "meaning": "Olyan, aki mérges valami miatt.",
+   "examples": [
+    "Most haragos a fiú.",
+    "Néha haragos vagyok.",
+    "A haragos hang nem szép."
+   ]
+  },
+  {
+   "word": "udvar",
+   "meaning": "Nyitott hely a ház vagy az épület mellett.",
+   "examples": [
+    "Az udvar tágas.",
+    "Az udvar tele van gyerekkel.",
+    "Ma tiszta az udvar."
+   ]
+  },
+  {
+   "word": "járda",
+   "meaning": "Az út melletti rész, ahol az emberek gyalog mennek.",
+   "examples": [
+    "A járda nedves.",
+    "A járda a ház előtt van.",
+    "A járda széles."
+   ]
+  },
+  {
+   "word": "zebra",
+   "meaning": "Az út olyan része, ahol gyalog át lehet menni.",
+   "examples": [
+    "A zebra fehér csíkos.",
+    "A zebra a sarkon van.",
+    "A zebra előtt megállunk."
+   ]
+  },
+  {
+   "word": "posta",
+   "meaning": "Itt adják fel és veszik át a leveleket és csomagokat.",
+   "examples": [
+    "A posta sárga épület.",
+    "A posta már nyitva van.",
+    "A posta közel van."
+   ]
+  },
+  {
+   "word": "piac",
+   "meaning": "Itt sok árus kínál ennivalót és más holmit.",
+   "examples": [
+    "A piac reggel nyit.",
+    "A piac ma hangos.",
+    "A piac tele van kosárral."
+   ]
+  },
+  {
+   "word": "lakás",
+   "meaning": "Olyan hely, ahol egy család él.",
+   "examples": [
+    "A lakás világos.",
+    "Ez a lakás tiszta.",
+    "A lakás csendes."
+   ]
+  },
+  {
+   "word": "polc",
+   "meaning": "Erre tesszük a tárgyakat a fal mellett.",
+   "examples": [
+    "A polc magas.",
+    "A polc tele van dobozzal.",
+    "A polc a falnál áll."
+   ]
+  },
+  {
+   "word": "seprű",
+   "meaning": "Ezzel söpörjük össze a port.",
+   "examples": [
+    "A seprű a sarokban áll.",
+    "A seprű könnyű.",
+    "Fogd meg a seprű nyelét."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "mondat",
+   "meaning": "Több szó együtt, amely egy teljes gondolatot fejez ki.",
+   "examples": [
+    "Ez egy mondat.",
+    "A táblán van mondat.",
+    "Most jön egy mondat."
+   ]
+  },
+  {
+   "word": "mese",
+   "meaning": "Kitalált történet emberekről, állatokról vagy más lényekről.",
+   "examples": [
+    "Este jó a mese.",
+    "A kedvencem a mese.",
+    "Ma rövid mese hangzott el."
+   ]
+  },
+  {
+   "word": "vers",
+   "meaning": "Ritmusos, sorokból álló irodalmi szöveg.",
+   "examples": [
+    "Nekem tetszik a vers.",
+    "Ma új vers hangzik el.",
+    "A füzetben van vers."
+   ]
+  },
+  {
+   "word": "szereplő",
+   "meaning": "Az a személy vagy állat, akiről a történet szól.",
+   "examples": [
+    "A mesében sok szereplő van.",
+    "A nyúl is szereplő.",
+    "Ez a lány fő szereplő."
+   ]
+  },
+  {
+   "word": "cím",
+   "meaning": "Néhány szó, amely megmutatja, miről szól egy írás.",
+   "examples": [
+    "Felül áll a cím.",
+    "A cím rövid legyen.",
+    "Ma új cím kerül a lapra."
+   ]
+  },
+  {
+   "word": "összeg",
+   "meaning": "Az a szám, amit két vagy több szám együtt ad.",
+   "examples": [
+    "Tíz az összeg.",
+    "A táblán látszik az összeg.",
+    "Ez itt az összeg."
+   ]
+  },
+  {
+   "word": "fél",
+   "meaning": "Két egyenlő rész közül az egyik.",
+   "examples": [
+    "Ez csak fél kör.",
+    "A pohár fél tele van.",
+    "A sütiből fél maradt."
+   ]
+  },
+  {
+   "word": "egyenes",
+   "meaning": "Olyan alakzat, amely se jobbra, se balra nem fordul.",
+   "examples": [
+    "Ez az út egyenes.",
+    "A pálca egyenes.",
+    "A rajzon van egyenes."
+   ]
+  },
+  {
+   "word": "mérni",
+   "meaning": "Valaminek a nagyságát eszközzel megállapítani.",
+   "examples": [
+    "Mérőszalaggal lehet mérni.",
+    "Ma fogunk mérni.",
+    "Szeretek mérni."
+   ]
+  },
+  {
+   "word": "térkép",
+   "meaning": "Rajz, amely egy helyet felülről mutat jelekkel.",
+   "examples": [
+    "A falon lóg térkép.",
+    "A könyvben is van térkép.",
+    "Az asztalon van térkép."
+   ]
+  },
+  {
+   "word": "folyó",
+   "meaning": "Sokáig tartó, mederben haladó természetes víz.",
+   "examples": [
+    "A Duna folyó.",
+    "A Tisza is folyó.",
+    "A térképen kék a folyó."
+   ]
+  },
+  {
+   "word": "falu",
+   "meaning": "Kisebb település, ahol kevesebben laknak, mint egy városban.",
+   "examples": [
+    "Ez a hely falu.",
+    "A domb mögött van falu.",
+    "A térképen kis pont a falu."
+   ]
+  },
+  {
+   "word": "hegy",
+   "meaning": "A földfelszín magas kiemelkedése.",
+   "examples": [
+    "Messze látszik a hegy.",
+    "A rajzon barna a hegy.",
+    "Előttünk áll a hegy."
+   ]
+  },
+  {
+   "word": "sziget",
+   "meaning": "Olyan földdarab, amelyet minden oldalról víz vesz körül.",
+   "examples": [
+    "Ez a kis földdarab sziget.",
+    "A térképen zöld a sziget.",
+    "A híd után jön a sziget."
+   ]
+  },
+  {
+   "word": "gyökér",
+   "meaning": "A növény föld alatti része, amely vizet vesz fel.",
+   "examples": [
+    "A répa alatt van gyökér.",
+    "Minden növénynek kell gyökér.",
+    "A könyvben látszik a gyökér."
+   ]
+  },
+  {
+   "word": "mag",
+   "meaning": "Kicsi rész, amelyből új növény nőhet.",
+   "examples": [
+    "A cserépben van mag.",
+    "Egy szem mag leesett.",
+    "Tavasszal jó mag ültetni."
+   ]
+  },
+  {
+   "word": "rovar",
+   "meaning": "Kis állat hat lábbal.",
+   "examples": [
+    "A hangya rovar.",
+    "A kertben sok rovar él.",
+    "Ez a kis állat rovar."
+   ]
+  },
+  {
+   "word": "időjárás",
+   "meaning": "A levegő állapota egy helyen és időben.",
+   "examples": [
+    "Ma változik az időjárás.",
+    "Télen más az időjárás.",
+    "Nyáron is változhat az időjárás."
+   ]
+  },
+  {
+   "word": "talaj",
+   "meaning": "A föld felső rétege, amelyben a növény nő.",
+   "examples": [
+    "Nedves a talaj.",
+    "A mag alatt van talaj.",
+    "A kertben barna a talaj."
+   ]
+  },
+  {
+   "word": "évszak",
+   "meaning": "Az év négy nagy része közül egy.",
+   "examples": [
+    "A tél egy évszak.",
+    "Melyik évszak a kedvenced?",
+    "Négyféle évszak van."
+   ]
+  },
+  {
+   "word": "árnyék",
+   "meaning": "Sötétebb rész, ahová nem jut közvetlen fény.",
+   "examples": [
+    "A ház mellett árnyék van.",
+    "Délben rövid az árnyék.",
+    "A rajzon szürke az árnyék."
+   ]
+  },
+  {
+   "word": "becsületes",
+   "meaning": "Olyan ember, aki igazat mond és nem csal.",
+   "examples": [
+    "Lili becsületes.",
+    "Szerintem ő becsületes.",
+    "A becsületes gyerek visszaadja a radírt."
+   ]
+  },
+  {
+   "word": "türelmes",
+   "meaning": "Nyugodtan tud várni, és nem siettet másokat.",
+   "examples": [
+    "Marci türelmes.",
+    "A tanító türelmes.",
+    "A türelmes gyerek kivárja a sorát."
+   ]
+  },
+  {
+   "word": "udvarias",
+   "meaning": "Szépen beszél és tisztelettel viselkedik másokkal.",
+   "examples": [
+    "Anna udvarias.",
+    "Az udvarias tanuló köszön.",
+    "Légy udvarias a boltban."
+   ]
+  },
+  {
+   "word": "kíváncsi",
+   "meaning": "Szeretne új dolgokat megtudni.",
+   "examples": [
+    "Peti kíváncsi.",
+    "A kíváncsi gyerek sokat kérdez.",
+    "Ma mindenki kíváncsi."
+   ]
+  },
+  {
+   "word": "figyelmes",
+   "meaning": "Jól odanéz és meghallja, ami fontos.",
+   "examples": [
+    "Dóri figyelmes.",
+    "A figyelmes tanuló hamar észreveszi a hibát.",
+    "Maradj figyelmes órán."
+   ]
+  },
+  {
+   "word": "gyűjteni",
+   "meaning": "Sok hasonló dolgot egy helyre tenni.",
+   "examples": [
+    "Szeretek bélyeget gyűjteni.",
+    "Kagylót fogunk gyűjteni.",
+    "A gyerekek matricát szeretnek gyűjteni."
+   ]
+  },
+  {
+   "word": "keresni",
+   "meaning": "Próbálni megtalálni valamit vagy valakit.",
+   "examples": [
+    "Most fogunk keresni.",
+    "A zsákban kell keresni.",
+    "Szeretek kincset keresni."
+   ]
+  },
+  {
+   "word": "javítani",
+   "meaning": "Valamit jobbá tenni vagy a hibát rendbe hozni.",
+   "examples": [
+    "A hibát kell javítani.",
+    "Lehet még javítani.",
+    "Most fogjuk javítani."
+   ]
+  },
+  {
+   "word": "vizsgálni",
+   "meaning": "Valamit alaposan megnézni, hogy többet tudjunk róla.",
+   "examples": [
+    "Nagyítóval jó vizsgálni.",
+    "Szeretek köveket vizsgálni.",
+    "Ma vizet fogunk vizsgálni."
+   ]
+  },
+  {
+   "word": "hasonlítani",
+   "meaning": "Két dolgot együtt nézni, hogy miben egyeznek vagy térnek el.",
+   "examples": [
+    "Könnyű két képet hasonlítani.",
+    "Órán fogunk hasonlítani.",
+    "Szeretek tárgyakat hasonlítani."
+   ]
+  },
+  {
+   "word": "választani",
+   "meaning": "Több lehetőség közül egyet eldönteni.",
+   "examples": [
+    "Néha nehéz választani.",
+    "Színt is lehet választani.",
+    "Ma verset fogunk választani."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "bekezdés",
+   "meaning": "Egy szöveg néhány mondatból álló része.",
+   "examples": [
+    "A bekezdés beljebb kezdődik.",
+    "Az első bekezdés rövid.",
+    "A lapon új bekezdés látszik."
+   ]
+  },
+  {
+   "word": "melléknév",
+   "meaning": "Olyan szó, amely valaminek a tulajdonságát nevezi meg.",
+   "examples": [
+    "A melléknév tulajdonságot jelöl.",
+    "Ma a melléknév kerül sorra.",
+    "A füzetben sok melléknév van."
+   ]
+  },
+  {
+   "word": "összefoglaló",
+   "meaning": "Rövid szöveg, amely a legfontosabb tudnivalókat emeli ki.",
+   "examples": [
+    "Az összefoglaló rövid és világos.",
+    "A fejezet végén összefoglaló van.",
+    "Ma egy összefoglaló segít az ismétlésben."
+   ]
+  },
+  {
+   "word": "ige",
+   "meaning": "Olyan szó, amely cselekvést, történést vagy létezést fejez ki.",
+   "examples": [
+    "Az ige cselekvést is kifejezhet.",
+    "A példában két ige szerepel.",
+    "Ma az ige a téma."
+   ]
+  },
+  {
+   "word": "vázlat",
+   "meaning": "Röviden leírt terv vagy jegyzet, amely segít az átlátásban.",
+   "examples": [
+    "A vázlat segít a tanulásban.",
+    "A füzet szélén vázlat készül.",
+    "A dolgozat előtt vázlat hasznos."
+   ]
+  },
+  {
+   "word": "törtszám",
+   "meaning": "Olyan szám, amely egy egész részeit mutatja.",
+   "examples": [
+    "A törtszám lehet kisebb egynél.",
+    "A táblán törtszám szerepel.",
+    "Ma új törtszám jön."
+   ]
+  },
+  {
+   "word": "szög",
+   "meaning": "Két félegyenes találkozásánál kialakuló nyílás.",
+   "examples": [
+    "A szög nagyságát fokban adjuk meg.",
+    "A lapon egy szög látszik.",
+    "Ez a szög hegyes."
+   ]
+  },
+  {
+   "word": "terület",
+   "meaning": "Egy síkidom felszínének nagysága.",
+   "examples": [
+    "A terület most a téma.",
+    "A rajzhoz terület is tartozik.",
+    "Ez a terület könnyen számolható."
+   ]
+  },
+  {
+   "word": "kerület",
+   "meaning": "Egy síkidom határvonalának teljes hossza.",
+   "examples": [
+    "A kerület most már érthető.",
+    "A négyzet kerület egyszerű feladat.",
+    "Ma a kerület kiszámítása következik."
+   ]
+  },
+  {
+   "word": "szorzás",
+   "meaning": "Olyan művelet, amellyel azonos mennyiségeket többször veszünk.",
+   "examples": [
+    "A szorzás gyorsíthatja a számolást.",
+    "Ma a szorzás kerül elő.",
+    "A táblán szorzás látható."
+   ]
+  },
+  {
+   "word": "osztó",
+   "meaning": "Olyan szám, amellyel egy másik számot elosztunk.",
+   "examples": [
+    "Az osztó fontos része a műveletnek.",
+    "A példában az osztó kisebb.",
+    "Ma az osztó helyét keressük."
+   ]
+  },
+  {
+   "word": "arány",
+   "meaning": "Két mennyiség egymáshoz viszonyított kapcsolata.",
+   "examples": [
+    "Az arány megmutatja, mi mennyihez viszonyul.",
+    "A receptben jó arány kell.",
+    "A feladatlapon arány szerepel."
+   ]
+  },
+  {
+   "word": "energia",
+   "meaning": "Az a képesség, amely változást vagy mozgást hozhat létre.",
+   "examples": [
+    "Ma az energia a téma.",
+    "A Nap energia forrása.",
+    "A kísérletben energia szabadul fel."
+   ]
+  },
+  {
+   "word": "élőhely",
+   "meaning": "Az a környezet, ahol egy faj számára megfelelőek a feltételek.",
+   "examples": [
+    "Az élőhely minden fajnak fontos.",
+    "A képen egy élőhely látható.",
+    "A mocsár különleges élőhely."
+   ]
+  },
+  {
+   "word": "emlős",
+   "meaning": "Olyan gerinces állat, amely kicsinyeit tejjel táplálja.",
+   "examples": [
+    "A delfin emlős.",
+    "A feladatlapon emlős is szerepel.",
+    "A denevér is emlős."
+   ]
+  },
+  {
+   "word": "gravitáció",
+   "meaning": "Az a természeti jelenség, amely miatt a testek egymás felé vonzódnak.",
+   "examples": [
+    "A gravitáció miatt esnek lefelé a tárgyak.",
+    "Ma a gravitáció kerül sorra.",
+    "A videó a gravitáció működését mutatja be."
+   ]
+  },
+  {
+   "word": "oldat",
+   "meaning": "Két vagy több anyag egyenletes keveréke.",
+   "examples": [
+    "Az oldat átlátszó is lehet.",
+    "A pohárban oldat van.",
+    "A kísérlethez oldat készül."
+   ]
+  },
+  {
+   "word": "párolgás",
+   "meaning": "Amikor egy folyadék lassan légneművé válik.",
+   "examples": [
+    "A párolgás lassan is végbemehet.",
+    "Melegben gyorsabb a párolgás.",
+    "A rajz a párolgás folyamatát mutatja."
+   ]
+  },
+  {
+   "word": "kontinens",
+   "meaning": "A Föld nagy, összefüggő szárazföldi része.",
+   "examples": [
+    "Afrika egy kontinens.",
+    "A földgömbön minden kontinens jól látszik.",
+    "Ma új kontinens kerül szóba."
+   ]
+  },
+  {
+   "word": "éghajlat",
+   "meaning": "Egy táj hosszú idő alatt megfigyelt jellemző időjárása.",
+   "examples": [
+    "Az éghajlat hosszú idő alatt alakul ki.",
+    "Európában többféle éghajlat van.",
+    "Az atlaszban az éghajlat is jelölve van."
+   ]
+  },
+  {
+   "word": "partvidék",
+   "meaning": "A szárazföld széle a nagy vizek mellett.",
+   "examples": [
+    "A partvidék gyakran szeles.",
+    "A térképen hosszú partvidék látszik.",
+    "A tenger mellett partvidék húzódik."
+   ]
+  },
+  {
+   "word": "domborzat",
+   "meaning": "Egy táj felszínének formái együtt.",
+   "examples": [
+    "A domborzat sokféle lehet.",
+    "A térképen a domborzat színekkel jelenik meg.",
+    "Ennek a tájnak érdekes a domborzat."
+   ]
+  },
+  {
+   "word": "óceán",
+   "meaning": "Nagyon nagy, sós víztömeg a Földön.",
+   "examples": [
+    "Az óceán vize sós.",
+    "A Földön több óceán van.",
+    "A térképen kék az óceán."
+   ]
+  },
+  {
+   "word": "sivatag",
+   "meaning": "Olyan terület, ahol nagyon kevés csapadék hullik.",
+   "examples": [
+    "A sivatag nappal nagyon meleg lehet.",
+    "A képen homokos sivatag látszik.",
+    "Afrikában nagy sivatag található."
+   ]
+  },
+  {
+   "word": "áramkör",
+   "meaning": "Összekapcsolt részek rendszere, amelyben az elektromosság halad.",
+   "examples": [
+    "Az áramkör csak akkor működik, ha zárt.",
+    "A rajzon egyszerű áramkör látható.",
+    "Ma kis áramkör készül."
+   ]
+  },
+  {
+   "word": "billentyűzet",
+   "meaning": "Gombokból álló eszköz, amellyel gépen lehet jeleket bevinni.",
+   "examples": [
+    "A billentyűzet sok gombból áll.",
+    "A gép előtt billentyűzet van.",
+    "Az új billentyűzet tiszta."
+   ]
+  },
+  {
+   "word": "program",
+   "meaning": "Gépnek adott utasítások sora.",
+   "examples": [
+    "A számítógépen program fut.",
+    "Ehhez a robothoz program kell.",
+    "Ma egy új program indul."
+   ]
+  },
+  {
+   "word": "szerkeszt",
+   "meaning": "Részeket rendez és alakít, hogy kész legyen egy munka.",
+   "examples": [
+    "Bori plakátot szerkeszt.",
+    "A tanuló táblázatot szerkeszt.",
+    "A diák jegyzetet szerkeszt."
+   ]
+  },
+  {
+   "word": "magyaráz",
+   "meaning": "Érthetően elmond valamit, hogy más is megértse.",
+   "examples": [
+    "A tanár türelmesen magyaráz.",
+    "Máté a társának magyaráz.",
+    "A videó érthetően magyaráz."
+   ]
+  },
+  {
+   "word": "felelős",
+   "meaning": "Olyan emberre mondjuk, aki figyel a tettei következményére és elvégzi, ami rá tartozik.",
+   "examples": [
+    "A felelős tanuló vigyáz a rendre.",
+    "Nóri felelős.",
+    "A csapatban mindenki felelős."
+   ]
+  },
+  {
+   "word": "érdeklődő",
+   "meaning": "Olyan emberre mondjuk, aki szívesen kérdez és új dolgokat akar megismerni.",
+   "examples": [
+    "Az új diák érdeklődő.",
+    "Az érdeklődő tanuló sokat kérdez.",
+    "A csoportban több érdeklődő ül."
+   ]
+  },
+  {
+   "word": "következtet",
+   "meaning": "Adatokból vagy jelekből új megállapítást alkot.",
+   "examples": [
+    "A tanuló az adatokból következtet.",
+    "Zsófi gyorsan következtet.",
+    "A kutató megfigyelésből következtet."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "sejt",
+   "meaning": "Az élőlények testének legkisebb felépítő egysége.",
+   "examples": [
+    "A mikroszkóp alatt sejt látható ma.",
+    "Minden sejt vizet is tartalmaz.",
+    "A rajzon egy sejt részei szerepelnek."
+   ]
+  },
+  {
+   "word": "élőlény",
+   "meaning": "Olyan létező, amely táplálkozik, növekszik és szaporodik.",
+   "examples": [
+    "A tóban sok élőlény található.",
+    "Minden élőlény alkalmazkodik a környezetéhez.",
+    "A képen egy apró élőlény mozog."
+   ]
+  },
+  {
+   "word": "kísérlet",
+   "meaning": "Tervezett próba, amellyel egy jelenséget ellenőrzünk.",
+   "examples": [
+    "Ma új kísérlet kezdődik a teremben.",
+    "A videó egy egyszerű kísérlet menetét mutatja.",
+    "A füzetben minden kísérlet külön oldalt kap."
+   ]
+  },
+  {
+   "word": "sűrűség",
+   "meaning": "Megmutatja, mennyi tömeg jut adott térfogatra.",
+   "examples": [
+    "A feladatban sűrűség kiszámítása szerepel.",
+    "A vas nagy sűrűség miatt nehéz.",
+    "A táblázat egy anyag sűrűség értékét mutatja."
+   ]
+  },
+  {
+   "word": "atom",
+   "meaning": "Az anyag nagyon kicsi része, kémiai úton nem bontható tovább.",
+   "examples": [
+    "A modellen minden atom külön színű.",
+    "Egy molekula több atom kapcsolatából áll.",
+    "A rajzon az atom közepén mag van."
+   ]
+  },
+  {
+   "word": "molekula",
+   "meaning": "Összekapcsolódott atomokból álló legkisebb részecske.",
+   "examples": [
+    "A víz ismert molekula példája.",
+    "A modellen molekula látható pálcikákkal.",
+    "Két atom együtt már lehet molekula."
+   ]
+  },
+  {
+   "word": "összetett",
+   "meaning": "Több részből álló, nem egyszerű.",
+   "examples": [
+    "Ez a mondat összetett szerkezetű.",
+    "A feladat összetett gondolkodást igényel.",
+    "Ez a példa összetett felépítésű."
+   ]
+  },
+  {
+   "word": "tulajdonság",
+   "meaning": "Valaminek felismerhető jellemzője vagy sajátossága.",
+   "examples": [
+    "A keménység fontos tulajdonság egy kőzetnél.",
+    "Minden anyagnak van mérhető tulajdonság is.",
+    "A táblázat egy új tulajdonság nevét mutatja."
+   ]
+  },
+  {
+   "word": "egyenlet",
+   "meaning": "Olyan matematikai kapcsolat, amelyben ismeretlen szerepel.",
+   "examples": [
+    "A füzetben egyenlet megoldása következik.",
+    "Minden egyenlet két oldalt tartalmaz.",
+    "A táblán egyenlet áll már reggel."
+   ]
+  },
+  {
+   "word": "valószínűség",
+   "meaning": "Annak mértéke, mennyire várható egy esemény.",
+   "examples": [
+    "A játékban valószínűség számítása a cél.",
+    "A dobás előtt valószínűség csak becslés lehet.",
+    "A feladatlap egy egyszerű valószínűség példát mutat."
+   ]
+  },
+  {
+   "word": "százalék",
+   "meaning": "Olyan jelölés, amely egy egészből vett részt mutat.",
+   "examples": [
+    "A kördiagram százalék szerint mutatja az eredményt.",
+    "A felmérésben ötven százalék azonos választ adott.",
+    "A dolgozatban százalék átváltása is szerepel."
+   ]
+  },
+  {
+   "word": "függvény",
+   "meaning": "Olyan kapcsolat, ahol minden bemenethez egy kimenet tartozik.",
+   "examples": [
+    "A grafikon egy függvény képét adja.",
+    "Minden függvény szabály szerint rendel párokat.",
+    "A táblázat mögött függvény is állhat."
+   ]
+  },
+  {
+   "word": "koordináta",
+   "meaning": "Szám, amely egy pont helyét megadja.",
+   "examples": [
+    "A pont helyét koordináta adja meg.",
+    "A rajzon minden koordináta egész szám.",
+    "A tengelyek mellett koordináta könnyen leolvasható."
+   ]
+  },
+  {
+   "word": "diagram",
+   "meaning": "Adatokat képpel vagy rajzzal bemutató ábra.",
+   "examples": [
+    "A jelentésben diagram segíti az értelmezést.",
+    "A falon színes diagram látható ma.",
+    "Egy jó diagram gyorsan áttekinthető."
+   ]
+  },
+  {
+   "word": "népesség",
+   "meaning": "Egy területen élő emberek összessége.",
+   "examples": [
+    "A grafikon népesség változását mutatja.",
+    "Néhány térségben sűrű a népesség.",
+    "A térképen népesség eloszlása látható."
+   ]
+  },
+  {
+   "word": "erőforrás",
+   "meaning": "Olyan készlet vagy lehetőség, amit fel lehet használni.",
+   "examples": [
+    "A víz fontos erőforrás sok ország számára.",
+    "A feladat egy megújuló erőforrás példáját kéri.",
+    "Minden erőforrás felelős használatot igényel."
+   ]
+  },
+  {
+   "word": "erózió",
+   "meaning": "A felszín lassú pusztulása víz vagy szél hatására.",
+   "examples": [
+    "A meredek lejtőn erózió is kialakulhat.",
+    "A tankönyv szerint erózió formálja a tájat.",
+    "Erős eső után erózió nyoma látszik."
+   ]
+  },
+  {
+   "word": "légkör",
+   "meaning": "A Földet körülvevő gázréteg.",
+   "examples": [
+    "A Föld körül légkör található.",
+    "A sűrű légkör visszatartja a hőt.",
+    "A képen a légkör rétegei látszanak."
+   ]
+  },
+  {
+   "word": "település",
+   "meaning": "Olyan hely, ahol emberek tartósan együtt élnek.",
+   "examples": [
+    "A térképen minden település jellel szerepel.",
+    "A folyó mellett régi település alakult ki.",
+    "Egy nagy település sok szolgáltatást nyújt."
+   ]
+  },
+  {
+   "word": "szilárd",
+   "meaning": "Olyan halmazállapotú, amely megtartja alakját.",
+   "examples": [
+    "A jég szilárd anyag.",
+    "Szobahőmérsékleten a vas szilárd marad.",
+    "A kőzet többnyire szilárd anyagból áll."
+   ]
+  },
+  {
+   "word": "metafora",
+   "meaning": "Képes kifejezés, amely hasonlóság alapján nevez meg valamit.",
+   "examples": [
+    "A versben metafora teszi élővé a képet.",
+    "Ez a sor erős metafora példája.",
+    "A tanár egy új metafora jelentését kérdezi."
+   ]
+  },
+  {
+   "word": "érv",
+   "meaning": "Olyan gondolat, amely egy véleményt alátámaszt.",
+   "examples": [
+    "A vitában minden érv számít.",
+    "Az esszében egy erős érv is szerepel.",
+    "Jó érv nélkül nehéz meggyőzni másokat."
+   ]
+  },
+  {
+   "word": "indoklás",
+   "meaning": "Annak megmutatása, miért helyes valami.",
+   "examples": [
+    "A megoldás mellé indoklás is kell.",
+    "Rövid indoklás nélkül a válasz hiányos.",
+    "A füzetben minden indoklás külön sorba kerül."
+   ]
+  },
+  {
+   "word": "stílus",
+   "meaning": "A kifejezés jellegzetes módja.",
+   "examples": [
+    "Ebben a műben játékos a stílus.",
+    "A leírásban hivatalos a stílus.",
+    "A szerzőnél egyedi a stílus."
+   ]
+  },
+  {
+   "word": "bizonyíték",
+   "meaning": "Olyan adat vagy tény, amely alátámaszt valamit.",
+   "examples": [
+    "Az állítás mellé bizonyíték is szükséges.",
+    "A kutatásban minden bizonyíték fontos.",
+    "Erős bizonyíték nélkül bizonytalan a válasz."
+   ]
+  },
+  {
+   "word": "módszer",
+   "meaning": "Feladat megoldásának megtervezett módja.",
+   "examples": [
+    "Erre a feladatra más módszer is van.",
+    "A tanár egy gyors módszer szerint halad.",
+    "Minden módszer gyakorlással válik könnyebbé."
+   ]
+  },
+  {
+   "word": "adat",
+   "meaning": "Valamilyen tény vagy mérésből származó információ.",
+   "examples": [
+    "Minden adat fontos a mérésnél.",
+    "Egyetlen adat még nem elég a döntéshez.",
+    "A grafikon alatt adat forrása is szerepel."
+   ]
+  },
+  {
+   "word": "folyamat",
+   "meaning": "Egymást követő változások sora.",
+   "examples": [
+    "A tanulás is összetett folyamat lehet.",
+    "Egy kísérlet során folyamat is megfigyelhető.",
+    "A rajzon minden folyamat nyíllal látszik."
+   ]
+  },
+  {
+   "word": "megfigyelni",
+   "meaning": "Tudatosan észlelni egy jelenséget.",
+   "examples": [
+    "Először kell megfigyelni a mintát.",
+    "Órán fogunk megfigyelni több változást.",
+    "Fontos lassan megfigyelni minden részletet."
+   ]
+  },
+  {
+   "word": "értelmezni",
+   "meaning": "Megmagyarázni, mit jelent valami.",
+   "examples": [
+    "A grafikont együtt fogjuk értelmezni ma.",
+    "Előbb kell értelmezni a kérdést.",
+    "Nem könnyű értelmezni ezt a jelképet."
+   ]
+  },
+  {
+   "word": "rendszerezni",
+   "meaning": "Csoportokba sorolni megadott szempontok szerint.",
+   "examples": [
+    "A jegyzetet érdemes témák szerint rendszerezni.",
+    "Vizsga előtt jó rendszerezni a fogalmakat.",
+    "Előbb kell rendszerezni a gyűjtött adatokat."
+   ]
+  },
+  {
+   "word": "ábrázolni",
+   "meaning": "Képen, rajzon vagy grafikonon megmutatni.",
+   "examples": [
+    "Grafikonon könnyű ábrázolni a változást.",
+    "A feladatban pontokat kell ábrázolni.",
+    "Térképen is lehet ábrázolni egy útvonalat."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "hipotézis",
+   "meaning": "Ideiglenes magyarázó állítás, amelyet ellenőrizni kell.",
+   "examples": [
+    "A dolgozat elején a hipotézis külön sorba kerül.",
+    "A csoport szerint a hipotézis logikus.",
+    "Ebben a vitában a hipotézis a kiindulópont."
+   ]
+  },
+  {
+   "word": "katalizátor",
+   "meaning": "Olyan anyag, amely gyorsít egy átalakulást, miközben alig változik.",
+   "examples": [
+    "Ebben az átalakulásban a katalizátor fontos szerepű.",
+    "A tananyag szerint a katalizátor felgyorsítja a változást.",
+    "A rajzon külön jel mutatja a katalizátor helyét."
+   ]
+  },
+  {
+   "word": "reakció",
+   "meaning": "Anyagok kölcsönhatása, amely új összetételt vagy állapotot hoz létre.",
+   "examples": [
+    "A lombikban lassú reakció zajlik.",
+    "A képlet egy egyszerű reakció leírása.",
+    "Melegítés után gyorsabb a reakció most."
+   ]
+  },
+  {
+   "word": "enzim",
+   "meaning": "Élő rendszerekben működő fehérje, amely gyorsít átalakulásokat.",
+   "examples": [
+    "Az emésztésben minden enzim más szerepű.",
+    "A tanár szerint az enzim fehérje.",
+    "A táblázat egy ismert enzim nevét adja meg."
+   ]
+  },
+  {
+   "word": "vegyület",
+   "meaning": "Különböző elemekből felépülő tiszta anyag.",
+   "examples": [
+    "A só ismert vegyület a kémiában.",
+    "Ez a képlet egy új vegyület szerkezetét mutatja.",
+    "A jegyzet szerint a vegyület vízben oldódik."
+   ]
+  },
+  {
+   "word": "mutáció",
+   "meaning": "Az örökítőanyag megváltozása.",
+   "examples": [
+    "A filmrészlet témája a mutáció ma.",
+    "A biológia anyagában szerepel a mutáció gyakran.",
+    "Néha egyetlen mutáció is jól kimutatható."
+   ]
+  },
+  {
+   "word": "együttható",
+   "meaning": "Szám, amely egy tag előtt áll a kifejezésben.",
+   "examples": [
+    "A képlet első együttható negatív.",
+    "Ebben a sorban az együttható nulla.",
+    "A másodfokú tag előtt áll az együttható mindig."
+   ]
+  },
+  {
+   "word": "változó",
+   "meaning": "Olyan jel, amely többféle értéket vehet fel.",
+   "examples": [
+    "A képletben az x változó ismeretlen.",
+    "Ebben a modellben minden változó számít.",
+    "A táblázat szerint az egyik változó állandó."
+   ]
+  },
+  {
+   "word": "vektor",
+   "meaning": "Irányt és nagyságot is megadó mennyiség.",
+   "examples": [
+    "A rajzon a vektor jobbra mutat.",
+    "Két összetevőből áll a vektor itt.",
+    "A fizikában a vektor irányt is jelöl."
+   ]
+  },
+  {
+   "word": "algoritmus",
+   "meaning": "Lépések pontos sorozata egy probléma megoldására.",
+   "examples": [
+    "A kereséshez jól jön az algoritmus gyakran.",
+    "Ez az algoritmus néhány lépésből áll.",
+    "A példa egy rendező algoritmus működését mutatja."
+   ]
+  },
+  {
+   "word": "maximum",
+   "meaning": "Legnagyobb elérhető vagy megengedett érték.",
+   "examples": [
+    "A görbének itt van a maximum pontja.",
+    "A vizsgálat szerint a maximum délben jelentkezik.",
+    "Külön jelölni kell a maximum helyét."
+   ]
+  },
+  {
+   "word": "minimum",
+   "meaning": "Legkisebb elérhető vagy megengedett érték.",
+   "examples": [
+    "A táblázat utolsó sora mutatja a minimum értéket.",
+    "Ennél a görbénél egyetlen minimum látható.",
+    "A példában a minimum könnyen felismerhető."
+   ]
+  },
+  {
+   "word": "statisztika",
+   "meaning": "Nagy mennyiségű információ vizsgálata és összegzése.",
+   "examples": [
+    "A hírekben gyakran szerepel statisztika gazdasági témában.",
+    "A projekt végén egy rövid statisztika készült.",
+    "A gazdasági részben fontos a statisztika mindig."
+   ]
+  },
+  {
+   "word": "infláció",
+   "meaning": "A pénz vásárlóerejének csökkenése az árak emelkedése miatt.",
+   "examples": [
+    "A cikk központi fogalma az infláció ma.",
+    "A közgazdaságtan órán szóba került az infláció többször.",
+    "A pénzromlás neve infláció a köznyelvben."
+   ]
+  },
+  {
+   "word": "hatékonyság",
+   "meaning": "A cél elérése kevés ráfordítással.",
+   "examples": [
+    "Egy üzem működését mutatja a hatékonyság jól.",
+    "A vita során központi kérdés a hatékonyság maradt.",
+    "Kevesebb ráfordítás mellett nőhet a hatékonyság sokat."
+   ]
+  },
+  {
+   "word": "fenntarthatóság",
+   "meaning": "A jövő lehetőségeit kímélő működés.",
+   "examples": [
+    "A környezeti témában alapfogalom a fenntarthatóság ma.",
+    "Egyre több vállalat célja a fenntarthatóság hosszú távon.",
+    "A plakát közepén áll a fenntarthatóság szó."
+   ]
+  },
+  {
+   "word": "kibocsátás",
+   "meaning": "Valamely anyag környezetbe jutása.",
+   "examples": [
+    "Az egyik mérőszám a kibocsátás ebben az elemzésben.",
+    "A grafikon a kibocsátás alakulását mutatja.",
+    "A cél itt a kisebb kibocsátás minden évben."
+   ]
+  },
+  {
+   "word": "fogyasztás",
+   "meaning": "Valaminek használat közbeni felhasználása.",
+   "examples": [
+    "Egy város működésében fontos a fogyasztás mértéke.",
+    "A táblázat a napi fogyasztás értékét jelzi.",
+    "Kevesebb csomagolással csökkenhet a fogyasztás jelentősen."
+   ]
+  },
+  {
+   "word": "narrátor",
+   "meaning": "Az elbeszélt történet megszólalója.",
+   "examples": [
+    "A regény elején megszólal a narrátor először.",
+    "Ebben a részletben bizonytalan a narrátor végig.",
+    "A történetet végig ugyanaz a narrátor mondja el."
+   ]
+  },
+  {
+   "word": "irónia",
+   "meaning": "Olyan kifejezésmód, amely mást sejtet a kimondottaknál.",
+   "examples": [
+    "A szerző hangjában erős az irónia sokszor.",
+    "Az utolsó mondat tiszta irónia szerintem.",
+    "Órán szóba került az irónia szerepe."
+   ]
+  },
+  {
+   "word": "motívum",
+   "meaning": "Visszatérő tartalmi vagy képi elem.",
+   "examples": [
+    "A víz visszatérő motívum ebben a műben.",
+    "A dolgozat szerint a kapu fontos motívum itt.",
+    "Ebben a jelenetben erős a motívum hatása."
+   ]
+  },
+  {
+   "word": "konfliktus",
+   "meaning": "Érdekek vagy nézetek ütközése.",
+   "examples": [
+    "A történet középpontjában belső konfliktus áll.",
+    "Az első fejezetben megjelenik a konfliktus lassan.",
+    "A vita oka egy régi konfliktus lehet."
+   ]
+  },
+  {
+   "word": "szimbólum",
+   "meaning": "Olyan jel, amely többet jelent önmagánál.",
+   "examples": [
+    "A fehér szín gyakori szimbólum itt.",
+    "Ebben a műben a kapu szimbólum marad.",
+    "A rajzon minden szimbólum külön jelentést hordoz."
+   ]
+  },
+  {
+   "word": "jelentős",
+   "meaning": "Fontos mértékű vagy nagy hatású.",
+   "examples": [
+    "A változás mértéke jelentős ma.",
+    "Ebben a korszakban jelentős az újítás szerepe.",
+    "A két eredmény közti különbség jelentős maradt."
+   ]
+  },
+  {
+   "word": "objektív",
+   "meaning": "Tényekre támaszkodó, személyes elfogultságtól mentes.",
+   "examples": [
+    "Egy jó ismertetés objektív marad.",
+    "A leírás akkor pontos, ha objektív marad.",
+    "A tudományos stílus többnyire objektív hangú."
+   ]
+  },
+  {
+   "word": "relatív",
+   "meaning": "Valamihez viszonyítva értelmezhető, nem önmagában.",
+   "examples": [
+    "A sebesség itt relatív fogalom.",
+    "Bizonyos helyzetben minden határ relatív lehet.",
+    "A közelség fogalma sokszor relatív marad."
+   ]
+  },
+  {
+   "word": "következmény",
+   "meaning": "Valamely esemény vagy döntés utáni hatás.",
+   "examples": [
+    "A kapkodás gyakori következmény ilyenkor.",
+    "Egy rossz becslés után lehet következmény később.",
+    "A késés néha közvetlen következmény marad."
+   ]
+  },
+  {
+   "word": "feltételezés",
+   "meaning": "Bizonytalan kiinduló állítás, amely magyarázatot kínál.",
+   "examples": [
+    "A vita alapja egy feltételezés most.",
+    "A nyitó állítás csak feltételezés marad.",
+    "Ellenőrzés nélkül ez még feltételezés ma."
+   ]
+  },
+  {
+   "word": "indokolni",
+   "meaning": "Okokkal megmutatni, miért helyes valami.",
+   "examples": [
+    "Vizsgán mindig kell indokolni a választ.",
+    "Nehéz röviden indokolni ezt az állítást.",
+    "Érdemes külön is indokolni a döntést."
+   ]
+  },
+  {
+   "word": "viszonyítani",
+   "meaning": "Két dolgot egymáshoz mérve összehasonlítani.",
+   "examples": [
+    "Hasznos múlthoz viszonyítani az új értéket.",
+    "Gyakran átlaghoz kell viszonyítani egy mérést.",
+    "A két korszakot csak óvatosan szabad viszonyítani együtt."
+   ]
+  },
+  {
+   "word": "azonosítani",
+   "meaning": "Biztosan felismerni és megkülönböztetni valamit.",
+   "examples": [
+    "A fajokat nem mindig könnyű azonosítani terepen.",
+    "A grafikon fő trendjét gyorsan lehet azonosítani.",
+    "Először a problémát kell azonosítani pontosan."
+   ]
+  },
+  {
+   "word": "alátámasztani",
+   "meaning": "Érvekkel vagy tényekkel megerősíteni egy állítást.",
+   "examples": [
+    "Egy állítást példával is lehet alátámasztani világosan.",
+    "A dolgozatban fontos alátámasztani a véleményt.",
+    "Több forrással érdemes alátámasztani a választ."
+   ]
+  }
+ ]
+}

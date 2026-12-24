@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "somo",
+   "meaning": "Kazi ya kujifunza darasani.",
+   "examples": [
+    "Leo tunaanza somo la kusoma.",
+    "Kila somo lina kazi ndogo.",
+    "Baada ya mapumziko tunarudi kwenye somo."
+   ]
+  },
+  {
+   "word": "namba",
+   "meaning": "Alama ya kuonyesha kiasi au nafasi.",
+   "examples": [
+    "Andika namba moja hadi kumi.",
+    "Kwenye ukuta kuna namba kubwa.",
+    "Kadi ina namba ya mstari."
+   ]
+  },
+  {
+   "word": "jumla",
+   "meaning": "Kiasi kinachopatikana vitu vinapowekwa pamoja.",
+   "examples": [
+    "Tafuta jumla ya mbili na tatu.",
+    "Kwenye kikapu jumla ni sita.",
+    "Mimi naona jumla kwenye ubao."
+   ]
+  },
+  {
+   "word": "duara",
+   "meaning": "Umbo la mviringo lisilo na kona.",
+   "examples": [
+    "Chora duara kubwa kwa penseli.",
+    "Gurudumu lina umbo la duara.",
+    "Kwenye karatasi kuna duara moja."
+   ]
+  },
+  {
+   "word": "pembe",
+   "meaning": "Sehemu ambapo mistari miwili hukutana.",
+   "examples": [
+    "Katika kona kuna pembe kali.",
+    "Pembetatu ina pembe tatu.",
+    "Tazama pembe ya jedwali."
+   ]
+  },
+  {
+   "word": "mstari",
+   "meaning": "Alama ndefu nyoofu ya kuchora.",
+   "examples": [
+    "Chora mstari mrefu kwa rula.",
+    "Kila mtoto asimame kwenye mstari.",
+    "Kwenye karatasi kuna mstari wa bluu."
+   ]
+  },
+  {
+   "word": "daftari",
+   "meaning": "Karatasi nyingi zilizofungwa kwa kuandikia.",
+   "examples": [
+    "Weka daftari ndani ya droo.",
+    "Kila ukurasa wa daftari una nafasi.",
+    "Jana nilisahau daftari darasani."
+   ]
+  },
+  {
+   "word": "darasa",
+   "meaning": "Chumba cha kusomea pamoja.",
+   "examples": [
+    "Wanafunzi wako ndani ya darasa.",
+    "Kila darasa lina ubao mbele.",
+    "Leo darasa ni tulivu."
+   ]
+  },
+  {
+   "word": "ubao",
+   "meaning": "Sehemu kubwa ya mbele ya chumba ya kuandikia.",
+   "examples": [
+    "Andika jawabu kwenye ubao.",
+    "Kila mtoto anaangalia ubao.",
+    "Mbele kuna ubao mweusi."
+   ]
+  },
+  {
+   "word": "saa",
+   "meaning": "Kifaa kinachoonyesha wakati.",
+   "examples": [
+    "Kengele ililia saa tatu.",
+    "Ukutani kuna saa kubwa.",
+    "Tuliwasili saa mbili."
+   ]
+  },
+  {
+   "word": "mapumziko",
+   "meaning": "Wakati mfupi kati ya kazi za darasa.",
+   "examples": [
+    "Wakati wa mapumziko tunakula tunda.",
+    "Baada ya mapumziko tunaimba.",
+    "Kengele ya mapumziko imelia."
+   ]
+  },
+  {
+   "word": "asubuhi",
+   "meaning": "Wakati wa mapema baada ya kuamka.",
+   "examples": [
+    "Kila asubuhi tunaosha uso.",
+    "Leo asubuhi hewa ni baridi.",
+    "Watoto wengi hufika asubuhi mapema."
+   ]
+  },
+  {
+   "word": "jioni",
+   "meaning": "Wakati wa mwisho wa mchana kabla ya usiku.",
+   "examples": [
+    "Kila jioni tunasoma hadithi.",
+    "Leo jioni anga linang'aa.",
+    "Bibi huleta maziwa jioni."
+   ]
+  },
+  {
+   "word": "msimu",
+   "meaning": "Kipindi cha hali fulani ya hewa.",
+   "examples": [
+    "Katika msimu wa baridi tunavaa sweta.",
+    "Maua huchanua katika msimu wa joto.",
+    "Kila msimu una hali yake."
+   ]
+  },
+  {
+   "word": "kivuli",
+   "meaning": "Eneo la giza linalotokea mwanga ukizibwa.",
+   "examples": [
+    "Tunapumzika chini ya kivuli.",
+    "Ukuta ulitoa kivuli kizuri.",
+    "Mwamba una kivuli upande huu."
+   ]
+  },
+  {
+   "word": "dimbwi",
+   "meaning": "Maji yaliyobaki kwenye shimo baada ya kunyesha.",
+   "examples": [
+    "Baada ya kunyesha kuna dimbwi njiani.",
+    "Usikanyage dimbwi kwa viatu vipya.",
+    "Chura yuko karibu na dimbwi."
+   ]
+  },
+  {
+   "word": "upepo",
+   "meaning": "Hewa inayotembea.",
+   "examples": [
+    "Leo upepo unavuma sana.",
+    "Majani yanatikisika kwa upepo.",
+    "Kofia ilichukuliwa na upepo."
+   ]
+  },
+  {
+   "word": "barabara",
+   "meaning": "Njia kubwa ya kupitia kutoka sehemu moja hadi nyingine.",
+   "examples": [
+    "Tunavuka barabara kwa uangalifu.",
+    "Maduka yako kando ya barabara.",
+    "Leo barabara ina watu wengi."
+   ]
+  },
+  {
+   "word": "soko",
+   "meaning": "Mahali pa kununua na kuuza vitu vingi.",
+   "examples": [
+    "Leo tunaenda soko la kijiji.",
+    "Soko lina matunda mengi.",
+    "Watu wengi wanafika soko mapema."
+   ]
+  },
+  {
+   "word": "duka",
+   "meaning": "Mahali pa kuuza vitu.",
+   "examples": [
+    "Karibu na njia kuna duka dogo.",
+    "Tulipata chumvi katika duka.",
+    "Kila jioni duka hufungwa mapema."
+   ]
+  },
+  {
+   "word": "bustani",
+   "meaning": "Sehemu yenye maua na mimea mizuri.",
+   "examples": [
+    "Karibu na lango kuna bustani ya maua.",
+    "Watoto wanamwagilia bustani kwa kopo.",
+    "Leo bustani ina harufu nzuri."
+   ]
+  },
+  {
+   "word": "jirani",
+   "meaning": "Mtu anayeishi karibu na wewe.",
+   "examples": [
+    "Leo jirani ametusalimia.",
+    "Tunaenda kwa jirani kuchukua sukari.",
+    "Kila jirani ana bustani ndogo."
+   ]
+  },
+  {
+   "word": "sebule",
+   "meaning": "Chumba cha kukaa pamoja ndani.",
+   "examples": [
+    "Familia hukaa sebule baada ya kazi.",
+    "Katika sebule kuna zulia.",
+    "Tulizungumza sebule kwa utulivu."
+   ]
+  },
+  {
+   "word": "godoro",
+   "meaning": "Kitu laini cha kulalia kitandani.",
+   "examples": [
+    "Mtoto analala juu ya godoro.",
+    "Kitanda kina godoro jipya.",
+    "Tulitoa godoro nje kidogo."
+   ]
+  },
+  {
+   "word": "kidole",
+   "meaning": "Sehemu ndogo iliyo mwisho wa kiganja au mguu.",
+   "examples": [
+    "Weka pete kwenye kidole.",
+    "Usionyeshe kwa kidole darasani.",
+    "Mtoto ana kidole kimoja chenye wino."
+   ]
+  },
+  {
+   "word": "tumbo",
+   "meaning": "Sehemu ya mwili inayobeba chakula.",
+   "examples": [
+    "Baada ya kula tumbo hushiba.",
+    "Mtoto anashika tumbo kwa kucheka.",
+    "Shati langu limefunika tumbo."
+   ]
+  },
+  {
+   "word": "sabuni",
+   "meaning": "Kitu cha kuoshea ili kuondoa uchafu.",
+   "examples": [
+    "Tunaosha uso kwa sabuni.",
+    "Harufu ya sabuni ni nzuri.",
+    "Weka sabuni karibu na bomba."
+   ]
+  },
+  {
+   "word": "taulo",
+   "meaning": "Kitambaa cha kujifutia baada ya kuoga.",
+   "examples": [
+    "Baada ya kuoga tumia taulo.",
+    "Katika kikapu kuna taulo kavu.",
+    "Asha alining'iniza taulo kwenye kamba."
+   ]
+  },
+  {
+   "word": "usingizi",
+   "meaning": "Hali ya mwili wakati wa kupumzika usiku.",
+   "examples": [
+    "Baada ya chakula nilipata usingizi.",
+    "Mtoto mdogo ana usingizi mchana.",
+    "Wakati wa hadithi hakuna usingizi darasani."
+   ]
+  },
+  {
+   "word": "huzuni",
+   "meaning": "Hisia ya kutofurahi moyoni.",
+   "examples": [
+    "Kupoteza penseli kulinipa huzuni.",
+    "Uso wake una huzuni leo.",
+    "Rafiki alinifariji nilipokuwa na huzuni."
+   ]
+  },
+  {
+   "word": "hasira",
+   "meaning": "Hisia ya kukasirika sana.",
+   "examples": [
+    "Kusubiri sana kunaweza kuleta hasira.",
+    "Alivuta pumzi ili hasira ipungue.",
+    "Katika mchezo mdogo hasira si nzuri."
+   ]
+  },
+  {
+   "word": "jasiri",
+   "meaning": "Asiyeogopa kufanya jambo jema.",
+   "examples": [
+    "Mtoto huyo ni jasiri wakati wa kujibu.",
+    "Mtoto jasiri hujaribu tena.",
+    "Kuwa jasiri darasani ni vizuri."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "sentensi",
+   "meaning": "Ni mkusanyiko wa maneno unaotoa wazo kamili.",
+   "examples": [
+    "Leo tuliandika sentensi fupi kwenye karatasi.",
+    "Tunasoma sentensi kwa sauti.",
+    "Kila sentensi huanza kwa herufi kubwa."
+   ]
+  },
+  {
+   "word": "hadithi",
+   "meaning": "Ni simulizi la jambo au matukio.",
+   "examples": [
+    "Bibi alitusimulia hadithi tamu.",
+    "Tulimaliza kusoma hadithi leo.",
+    "Kila hadithi ina mwanzo na mwisho."
+   ]
+  },
+  {
+   "word": "shairi",
+   "meaning": "Ni maandishi ya beti na vina.",
+   "examples": [
+    "Tulikariri shairi mbele ya wenzetu.",
+    "Tulipiga makofi baada ya shairi.",
+    "Leo shairi hili lina beti tatu."
+   ]
+  },
+  {
+   "word": "aya",
+   "meaning": "Ni sehemu ya maandishi yenye mistari kadhaa.",
+   "examples": [
+    "Leo tulisoma aya ya kwanza.",
+    "Mwandishi alianza aya mpya.",
+    "Hii ni aya fupi ya kusoma."
+   ]
+  },
+  {
+   "word": "herufi",
+   "meaning": "Ni alama ya kuandikia sauti.",
+   "examples": [
+    "Jina langu huanza na herufi A.",
+    "Tafuta herufi iliyokosekana.",
+    "Kila sentensi huanza kwa herufi kubwa."
+   ]
+  },
+  {
+   "word": "nusu",
+   "meaning": "Ni sehemu moja kati ya sehemu mbili sawa.",
+   "examples": [
+    "Tulikula nusu ya keki.",
+    "Nilikunywa nusu ya chupa.",
+    "Mduara huu umegawanywa kuwa nusu mbili."
+   ]
+  },
+  {
+   "word": "kipimo",
+   "meaning": "Ni kiasi kinachotumika kulinganisha ukubwa au urefu.",
+   "examples": [
+    "Tumia kipimo cha lita moja.",
+    "Kijiko hiki ni kipimo cha sukari.",
+    "Tulijifunza kipimo cha urefu."
+   ]
+  },
+  {
+   "word": "hesabu",
+   "meaning": "Ni kazi ya kutumia tarakimu kupata jibu.",
+   "examples": [
+    "Leo tunafanya hesabu ya kutoa.",
+    "Karatasi yangu ina hesabu tano.",
+    "Nilikosea hesabu moja."
+   ]
+  },
+  {
+   "word": "mzizi",
+   "meaning": "Ni sehemu ya mmea iliyo ndani ya ardhi.",
+   "examples": [
+    "Sehemu hii ni mzizi wa mmea.",
+    "Tuliona mzizi mrefu shambani.",
+    "Virutubishi huingia kupitia mzizi."
+   ]
+  },
+  {
+   "word": "mbegu",
+   "meaning": "Ni chembe inayoweza kuota na kuwa mmea.",
+   "examples": [
+    "Kila mbegu huota ikipata udongo mzuri.",
+    "Tulipanda mbegu ya mahindi.",
+    "Kuku alimeza mbegu moja."
+   ]
+  },
+  {
+   "word": "mdudu",
+   "meaning": "Ni kiumbe mdogo mwenye miguu mingi au michache.",
+   "examples": [
+    "Kwenye jani kuna mdudu mdogo.",
+    "Tuliona mdudu karibu na ua.",
+    "Wakati mwingine mdudu huyu huruka mbali."
+   ]
+  },
+  {
+   "word": "udongo",
+   "meaning": "Ni sehemu ya ardhi laini ambamo mimea hukua.",
+   "examples": [
+    "Mimea hukua vizuri kwenye udongo wenye rutuba.",
+    "Viatu vyake vina udongo mwingi.",
+    "Tulichimba udongo kwa koleo."
+   ]
+  },
+  {
+   "word": "ramani",
+   "meaning": "Ni mchoro unaoonyesha mahali na vitu vilipo.",
+   "examples": [
+    "Tulitazama ramani ya nchi yetu.",
+    "Kwenye ukurasa kuna ramani yenye alama nyingi.",
+    "Kwa ramani tunaweza kuona mto."
+   ]
+  },
+  {
+   "word": "mto",
+   "meaning": "Ni mkondo mkubwa unaotiririka kuelekea baharini au ziwani.",
+   "examples": [
+    "Watoto walivuka mto kwa daraja.",
+    "Kijiji chetu kiko karibu na mto.",
+    "Mto huu hutiririka hadi baharini."
+   ]
+  },
+  {
+   "word": "kijiji",
+   "meaning": "Ni makazi madogo ya watu wengi.",
+   "examples": [
+    "Tulitembelea kijiji cha pwani.",
+    "Ramani inaonyesha kijiji chetu.",
+    "Kila kijiji kina watu wengi."
+   ]
+  },
+  {
+   "word": "kisiwa",
+   "meaning": "Ni sehemu ya nchi iliyozungukwa na bahari au ziwa.",
+   "examples": [
+    "Tuliona kisiwa kutoka ufukweni.",
+    "Hicho ni kisiwa kilicho mbali.",
+    "Wavuvi walifika kisiwa mapema."
+   ]
+  },
+  {
+   "word": "bonde",
+   "meaning": "Ni eneo la chini kati ya milima au vilima.",
+   "examples": [
+    "Tulitembea kwenye bonde la kijani.",
+    "Mto unapita ndani ya bonde.",
+    "Bonde hilo liko kati ya vilima."
+   ]
+  },
+  {
+   "word": "aminifu",
+   "meaning": "Ni mtu wa kusema ukweli na kutunza jambo alilopewa.",
+   "examples": [
+    "Mtoto aminifu hurudisha kitu alichookota.",
+    "Rafiki yangu ni aminifu kila siku.",
+    "Mtu aminifu husema ukweli."
+   ]
+  },
+  {
+   "word": "mvumilivu",
+   "meaning": "Ni mtu anayengoja bila kulalamika sana.",
+   "examples": [
+    "Mtoto mvumilivu husubiri zamu yake.",
+    "Kuwa mvumilivu husaidia kazi kukamilika.",
+    "Rafiki mvumilivu halalamiki upesi."
+   ]
+  },
+  {
+   "word": "staarabu",
+   "meaning": "Ni mwenye heshima na mwenendo mzuri.",
+   "examples": [
+    "Mtoto staarabu husalimia wakubwa.",
+    "Lugha staarabu hupendeza kusikia.",
+    "Kila mwanafunzi anapaswa kuwa staarabu."
+   ]
+  },
+  {
+   "word": "bidii",
+   "meaning": "Ni kufanya kazi kwa moyo na nguvu nyingi.",
+   "examples": [
+    "Kazi ya bidii huleta matokeo mazuri.",
+    "Alifanya kazi kwa bidii wiki hii.",
+    "Maandishi yake yanaonyesha bidii kubwa."
+   ]
+  },
+  {
+   "word": "baridi",
+   "meaning": "Ni hali yenye ukosefu wa joto.",
+   "examples": [
+    "Leo kuna baridi kali.",
+    "Nilivaa sweta kwa sababu ya baridi.",
+    "Usiku kulikuwa na baridi nje."
+   ]
+  },
+  {
+   "word": "kusoma",
+   "meaning": "Ni kuangalia maandishi na kuyatambua.",
+   "examples": [
+    "Watoto hupenda kusoma kila siku.",
+    "Napenda kusoma hadithi fupi.",
+    "Njia moja ya kujifunza ni kusoma."
+   ]
+  },
+  {
+   "word": "kuandika",
+   "meaning": "Ni kuweka maneno au alama kwenye karatasi.",
+   "examples": [
+    "Tunatumia penseli kuandika majina.",
+    "Aliwahi kuandika jawabu lake.",
+    "Ili ukumbuke, anza kuandika leo."
+   ]
+  },
+  {
+   "word": "kuchagua",
+   "meaning": "Ni kutwaa kitu kimoja kati ya vingi.",
+   "examples": [
+    "Ni vizuri kuchagua matunda mabivu.",
+    "Tulipata nafasi ya kuchagua kikundi.",
+    "Kila mtu anapaswa kuchagua jibu sahihi."
+   ]
+  },
+  {
+   "word": "kukusanya",
+   "meaning": "Ni kuleta vitu pamoja kutoka sehemu mbalimbali.",
+   "examples": [
+    "Tulianza kukusanya karatasi baada ya kazi.",
+    "Ninapenda kukusanya majani makavu.",
+    "Kazi yetu ni kukusanya taarifa leo."
+   ]
+  },
+  {
+   "word": "kueleza",
+   "meaning": "Ni kusema jambo kwa uwazi kwa wengine.",
+   "examples": [
+    "Jaribu kueleza picha unayoona.",
+    "Alisimama mbele kueleza wazo lake.",
+    "Kazi yake ni kueleza hatua zote."
+   ]
+  },
+  {
+   "word": "kusikiliza",
+   "meaning": "Ni kupokea sauti kwa uangalifu.",
+   "examples": [
+    "Ni lazima kusikiliza anaposoma mwenzako.",
+    "Tunatakiwa kusikiliza maelekezo yote.",
+    "Njia bora ni kusikiliza vizuri."
+   ]
+  },
+  {
+   "word": "kutunza",
+   "meaning": "Ni kuweka kitu salama na katika hali nzuri.",
+   "examples": [
+    "Ni muhimu kutunza vifaa vya kazi.",
+    "Bibi anapenda kutunza kuku.",
+    "Lazima tutumie muda kutunza nguo zetu."
+   ]
+  },
+  {
+   "word": "kugawa",
+   "meaning": "Ni kutenga kitu katika sehemu kadhaa.",
+   "examples": [
+    "Tutajifunza kugawa machungwa manne.",
+    "Njia hii ya kugawa keki kwa usawa ni rahisi.",
+    "Alijaribu kugawa peremende kwa wenzake."
+   ]
+  },
+  {
+   "word": "kuunganisha",
+   "meaning": "Ni kuweka vitu pamoja viwe kimoja.",
+   "examples": [
+    "Tunataka kuunganisha vipande vya picha.",
+    "Kazi hii ni kuunganisha mistari.",
+    "Hatua ya kuunganisha herufi hutengeneza neno."
+   ]
+  },
+  {
+   "word": "kutazama",
+   "meaning": "Ni kuelekeza macho kuona kitu.",
+   "examples": [
+    "Tulisimama kutazama nyota usiku.",
+    "Usipende kutazama tu bila kusaidia.",
+    "Watoto walipenda kutazama picha ukutani."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "paragrafu",
+   "meaning": "Kifungu cha maandishi kinachozungumzia wazo moja.",
+   "examples": [
+    "Leo tutaandika paragrafu fupi pamoja.",
+    "Kila ukurasa una paragrafu mbili safi.",
+    "Alisoma paragrafu kuhusu wanyama wa porini."
+   ]
+  },
+  {
+   "word": "kivumishi",
+   "meaning": "Neno linaloeleza sifa ya mtu, kitu, au mahali.",
+   "examples": [
+    "Neno refu ni kivumishi katika mfano huu.",
+    "Tulitafuta kivumishi kwenye kifungu cha leo.",
+    "Kila mwanafunzi aliandika kivumishi moja."
+   ]
+  },
+  {
+   "word": "muhtasari",
+   "meaning": "Maelezo mafupi yanayobeba mambo makuu tu.",
+   "examples": [
+    "Baada ya kusoma tuliandika muhtasari mfupi.",
+    "Kazi ya leo ilikuwa muhtasari wa habari.",
+    "Alitoa muhtasari wazi wa kifungu."
+   ]
+  },
+  {
+   "word": "nomino",
+   "meaning": "Neno linalotaja mtu, kitu, mnyama, au mahali.",
+   "examples": [
+    "Jina la mnyama ni nomino katika sarufi.",
+    "Tulizunguka nomino kwenye kifungu.",
+    "Kila kikundi kilitafuta nomino mbili."
+   ]
+  },
+  {
+   "word": "kitenzi",
+   "meaning": "Neno linaloonyesha tendo au hali.",
+   "examples": [
+    "Neno pika ni kitenzi katika mfano huu.",
+    "Tuliona kitenzi kwenye habari fupi.",
+    "Mwanafunzi aliandika kitenzi moja kwenye karatasi."
+   ]
+  },
+  {
+   "word": "kisawe",
+   "meaning": "Neno lenye maana karibu sawa na neno lingine.",
+   "examples": [
+    "Neno haraka lina kisawe katika orodha.",
+    "Tulijadili kisawe cha neno moja.",
+    "Kamusi ilitupa kisawe rahisi."
+   ]
+  },
+  {
+   "word": "tahajia",
+   "meaning": "Jinsi neno huandikwa kwa mpangilio sahihi wa silabi zake.",
+   "examples": [
+    "Tulikagua tahajia ya kila neno.",
+    "Kosa la tahajia lilirekebishwa mapema.",
+    "Mashindano ya tahajia yalikuwa ya kuvutia."
+   ]
+  },
+  {
+   "word": "desimali",
+   "meaning": "Idadi iliyoandikwa kwa nukta kuonyesha sehemu ndogo.",
+   "examples": [
+    "Katika swali hili desimali iko baada ya nukta.",
+    "Tulibadili sehemu kuwa desimali rahisi.",
+    "Jibu la mwisho lilikuwa desimali fupi."
+   ]
+  },
+  {
+   "word": "sehemu",
+   "meaning": "Idadi inayoonyesha kipande kati ya vipande sawa vya kitu.",
+   "examples": [
+    "Katika mchoro huu sehemu moja ni robo.",
+    "Tunda hili lina sehemu nne sawa.",
+    "Alitia rangi sehemu ya juu tu."
+   ]
+  },
+  {
+   "word": "eneo",
+   "meaning": "Ukubwa wa sehemu ya ndani ya umbo au mahali.",
+   "examples": [
+    "Tulipima eneo la kiwanja kidogo.",
+    "Kila umbo lina eneo lake.",
+    "Jedwali linaonyesha eneo la mashamba."
+   ]
+  },
+  {
+   "word": "mraba",
+   "meaning": "Umbo lenye pande nne zilizo sawa.",
+   "examples": [
+    "Kwenye karatasi kuna mraba mkubwa.",
+    "Tulichora mraba kwa penseli.",
+    "Upande wa mraba huu ni mfupi."
+   ]
+  },
+  {
+   "word": "ujazo",
+   "meaning": "Nafasi inayochukuliwa na kitu.",
+   "examples": [
+    "Chupa hii ina ujazo mkubwa.",
+    "Tulihesabu ujazo wa kisanduku.",
+    "Katika jaribio ujazo ulibaki uleule."
+   ]
+  },
+  {
+   "word": "wastani",
+   "meaning": "Idadi inayowakilisha kiwango cha kawaida cha kundi.",
+   "examples": [
+    "Taarifa hizi zina wastani wa alama nzuri.",
+    "Tulitafuta wastani wa matokeo ya kundi.",
+    "Kila kundi lilieleza wastani wake."
+   ]
+  },
+  {
+   "word": "grafu",
+   "meaning": "Mchoro unaoonyesha taarifa kwa namna rahisi kueleweka.",
+   "examples": [
+    "Tuliangalia grafu ya joto la wiki.",
+    "Kwenye ukuta kuna grafu yenye sehemu nyingi.",
+    "Mwanafunzi alisoma grafu kwa utulivu."
+   ]
+  },
+  {
+   "word": "nishati",
+   "meaning": "Uwezo wa kufanya kazi au kusababisha mabadiliko.",
+   "examples": [
+    "Chakula hutupa nishati ya kufanya kazi.",
+    "Mwanga hutoa nishati kwa mimea.",
+    "Betri ina nishati kidogo leo."
+   ]
+  },
+  {
+   "word": "makazi",
+   "meaning": "Mahali ambapo kiumbe huishi kwa kawaida.",
+   "examples": [
+    "Msitu ni makazi ya viumbe wengi.",
+    "Bahari ni makazi ya baadhi ya wanyama.",
+    "Tulijifunza jinsi makazi hubadilika."
+   ]
+  },
+  {
+   "word": "mamalia",
+   "meaning": "Mnyama anayenyonya watoto wake.",
+   "examples": [
+    "Nyangumi ni mamalia wa baharini.",
+    "Tulitaja mamalia watatu wa porini.",
+    "Picha hii inaonyesha mamalia mkubwa."
+   ]
+  },
+  {
+   "word": "graviti",
+   "meaning": "Nguvu inayovuta vitu kuelekea chini.",
+   "examples": [
+    "Tunda huanguka chini kwa sababu ya graviti.",
+    "Kwenye jaribio graviti ilivuta kipande cha karatasi.",
+    "Bila graviti vitu vingeelea hewani."
+   ]
+  },
+  {
+   "word": "uvukizi",
+   "meaning": "Hali ya kimiminika kubadilika na kuwa mvuke.",
+   "examples": [
+    "Joto huchochea uvukizi wa kimiminika.",
+    "Tuliona uvukizi karibu na birika.",
+    "Kwenye mchoro uvukizi huenda juu."
+   ]
+  },
+  {
+   "word": "chembe",
+   "meaning": "Kipande kidogo sana cha kitu.",
+   "examples": [
+    "Vumbi lina chembe ndogo sana.",
+    "Kioo hiki kinaonyesha chembe vizuri.",
+    "Kila chembe husogea taratibu."
+   ]
+  },
+  {
+   "word": "bara",
+   "meaning": "Eneo kubwa la ardhi duniani.",
+   "examples": [
+    "Dunia ina bara kadhaa kubwa.",
+    "Tulitafuta bara kwenye globu.",
+    "Watu huishi katika kila bara isipokuwa moja."
+   ]
+  },
+  {
+   "word": "tabianchi",
+   "meaning": "Hali ya hewa ya sehemu kwa muda mrefu.",
+   "examples": [
+    "Pwani ina tabianchi yenye unyevu.",
+    "Tulijadili tabianchi ya sehemu kavu.",
+    "Mmea fulani hukua katika tabianchi maalumu."
+   ]
+  },
+  {
+   "word": "pwani",
+   "meaning": "Sehemu ya nchi iliyo karibu na bahari.",
+   "examples": [
+    "Wavuvi wengi huishi karibu na pwani.",
+    "Tulisoma kuhusu pwani ya nchi yetu.",
+    "Hewa ya pwani huwa na unyevu."
+   ]
+  },
+  {
+   "word": "tambarare",
+   "meaning": "Eneo pana lisilo na miinuko mingi.",
+   "examples": [
+    "Sehemu hii ni tambarare na pana.",
+    "Tuliona tambarare kwenye picha ya nchi.",
+    "Mashamba mengi yako katika tambarare."
+   ]
+  },
+  {
+   "word": "ikweta",
+   "meaning": "Mzunguko wa kufikirika unaopita katikati ya dunia.",
+   "examples": [
+    "Dunia hugawanyika karibu na ikweta katikati.",
+    "Tulionyesha ikweta kwenye globu.",
+    "Nchi zilizo karibu na ikweta huwa na joto."
+   ]
+  },
+  {
+   "word": "teknolojia",
+   "meaning": "Matumizi ya njia na vifaa vya kisasa kufanya kazi.",
+   "examples": [
+    "Leo tunatumia teknolojia kusaidia mawasiliano.",
+    "Kijiji chetu kimepata teknolojia mpya.",
+    "Watu wengi hujifunza teknolojia mapema."
+   ]
+  },
+  {
+   "word": "programu",
+   "meaning": "Seti ya maelekezo kwa kompyuta kufanya kazi fulani.",
+   "examples": [
+    "Kompyuta haiwezi kazi bila programu sahihi.",
+    "Tulifungua programu ya kuchora.",
+    "Kila programu ina kazi maalumu."
+   ]
+  },
+  {
+   "word": "kifaa",
+   "meaning": "Chombo kinachotumiwa kufanya kazi fulani.",
+   "examples": [
+    "Kila kifaa kina matumizi yake.",
+    "Fundi alitengeneza kifaa kipya cha kupimia.",
+    "Kwenye rafu kuna kifaa kidogo cha sauti."
+   ]
+  },
+  {
+   "word": "kulinganisha",
+   "meaning": "Kuangalia vitu viwili au zaidi ili kuona kufanana na tofauti.",
+   "examples": [
+    "Kazi hii ya kulinganisha husaidia kuona tofauti.",
+    "Leo tutajifunza kulinganisha maumbo mawili.",
+    "Jedwali hili linafaa kwa kulinganisha matokeo."
+   ]
+  },
+  {
+   "word": "kufafanua",
+   "meaning": "Kutoa maana wazi ili wengine waelewe.",
+   "examples": [
+    "Kazi yako ni kufafanua wazo kwa maneno rahisi.",
+    "Alijaribu kufafanua hatua zote tatu.",
+    "Michoro husaidia kufafanua jambo gumu."
+   ]
+  },
+  {
+   "word": "kuchunguza",
+   "meaning": "Kuangalia kwa uangalifu ili kupata ukweli zaidi.",
+   "examples": [
+    "Tulienda uwanjani kuchunguza aina za majani.",
+    "Darubini hutusaidia kuchunguza mbali.",
+    "Kazi ya leo ni kuchunguza mabadiliko ya joto."
+   ]
+  },
+  {
+   "word": "dadisi",
+   "meaning": "Anayependa kuuliza na kutaka kujua zaidi.",
+   "examples": [
+    "Mtoto dadisi huuliza maswali mengi.",
+    "Yeye ni dadisi wakati wa kazi.",
+    "Akili dadisi hupenda kutafuta majibu."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "seli",
+   "meaning": "Kitengo kidogo cha msingi cha mwili wa kiumbe hai.",
+   "examples": [
+    "Chini ya hadubini, seli huonekana wazi.",
+    "Kila seli ina kazi maalumu mwilini.",
+    "Mchoro unaonyesha seli moja ya jani."
+   ]
+  },
+  {
+   "word": "kiumbe",
+   "meaning": "Kitu chenye uhai kama mmea, mnyama au binadamu.",
+   "examples": [
+    "Bakteria ni kiumbe mdogo sana.",
+    "Kila kiumbe huhitaji chakula na hewa.",
+    "Baharini anaweza kuishi kiumbe wa aina nyingi."
+   ]
+  },
+  {
+   "word": "jaribio",
+   "meaning": "Uchunguzi wa kisayansi wa kupima jambo.",
+   "examples": [
+    "Leo tunafanya jaribio la sukari na mafuta.",
+    "Matokeo ya jaribio yaliandikwa kwa jedwali.",
+    "Kila kikundi kilirudia jaribio mara mbili."
+   ]
+  },
+  {
+   "word": "wiani",
+   "meaning": "Uwiano wa uzito wa kitu kwa nafasi kinachochukua.",
+   "examples": [
+    "Mafuta yana wiani mdogo kuliko asali.",
+    "Katika swali hili, wiani hupatikana kwa fomula rahisi.",
+    "Kielelezo kinaonyesha wiani wa metali mbalimbali."
+   ]
+  },
+  {
+   "word": "atomi",
+   "meaning": "Kitengo kidogo sana cha elementi chenye sifa zake.",
+   "examples": [
+    "Kila atomi ina kiini katikati.",
+    "Chati inaonyesha atomi za elementi tofauti.",
+    "Katika modeli hii, atomi huchorwa kama umbo dogo."
+   ]
+  },
+  {
+   "word": "molekuli",
+   "meaning": "Muungano wa atomi mbili au zaidi.",
+   "examples": [
+    "Gesi fulani huwa na molekuli za atomi mbili.",
+    "Kwenye mchoro, molekuli inaonekana kama mkusanyiko wa atomi.",
+    "Harufu ya manukato hutokana na molekuli hewani."
+   ]
+  },
+  {
+   "word": "kiungo",
+   "meaning": "Kipande cha mwili chenye kazi maalumu.",
+   "examples": [
+    "Ini ni kiungo muhimu katika mwili.",
+    "Kila kiungo hufanya kazi tofauti.",
+    "Mchoro unaonyesha kiungo kilichopo ndani ya mwili."
+   ]
+  },
+  {
+   "word": "oksijeni",
+   "meaning": "Gesi inayohitajika sana katika kupumua.",
+   "examples": [
+    "Mimea hutoa oksijeni mchana.",
+    "Bila oksijeni moto hauwaki vizuri.",
+    "Kwenye jaribio, oksijeni ilijaa ndani ya chupa."
+   ]
+  },
+  {
+   "word": "halijoto",
+   "meaning": "Kiasi cha joto kilichopo kwenye kitu au mahali.",
+   "examples": [
+    "Leo halijoto ya chumba iko juu.",
+    "Kipimio hiki hupima halijoto ya kioevu.",
+    "Jedwali linaonyesha halijoto kwa wakati tofauti."
+   ]
+  },
+  {
+   "word": "shinikizo",
+   "meaning": "Nguvu inayobana au kusukuma juu ya upande fulani.",
+   "examples": [
+    "Hewa ndani ya tairi ina shinikizo kubwa.",
+    "Kadiri kina kinavyozidi, shinikizo huzidi.",
+    "Kwenye maabara, shinikizo lilipimwa kwa kipimio."
+   ]
+  },
+  {
+   "word": "mmeng'enyo",
+   "meaning": "Mchakato wa chakula kubadilika mwilini ili kitumike.",
+   "examples": [
+    "Mlo wenye nyuzinyuzi husaidia mmeng'enyo mzuri.",
+    "Kwenye mchoro, mmeng'enyo huanza mdomoni.",
+    "Kila kiumbe kina mmeng'enyo wa aina yake."
+   ]
+  },
+  {
+   "word": "urithi",
+   "meaning": "Sifa zinazotoka kwa wazazi kwenda kwa watoto.",
+   "examples": [
+    "Urefu mara nyingi hutajwa pamoja na urithi.",
+    "Katika baiolojia, urithi huhusu kupitishwa kwa sifa.",
+    "Mchoro unaonyesha urithi wa sifa katika familia."
+   ]
+  },
+  {
+   "word": "spishi",
+   "meaning": "Kundi la viumbe wenye sifa zinazofanana sana.",
+   "examples": [
+    "Simba na chui ni spishi tofauti.",
+    "Msitu mmoja unaweza kuwa na spishi nyingi.",
+    "Watafiti walihesabu spishi za mimea kandokando ya bwawa."
+   ]
+  },
+  {
+   "word": "mlinganyo",
+   "meaning": "Kauli ya kihesabu yenye alama ya usawa.",
+   "examples": [
+    "Kwa mfano, mlinganyo huu una jawabu moja.",
+    "Ili kutatua, andika mlinganyo kwanza.",
+    "Kwenye ukuta, mlinganyo uliwasilishwa kwa alama."
+   ]
+  },
+  {
+   "word": "uwiano",
+   "meaning": "Uhusiano wa kiasi kimoja kwa kingine.",
+   "examples": [
+    "Katika kielelezo, uwiano husaidia kuelewa umbali.",
+    "Chumvi na unga vina uwiano wa moja kwa mbili.",
+    "Swali linauliza uwiano wa wavulana na wasichana."
+   ]
+  },
+  {
+   "word": "uwezekano",
+   "meaning": "Nafasi ya jambo kutokea.",
+   "examples": [
+    "Kuna uwezekano wa kupata uso mmoja wa kete.",
+    "Katika mchezo wa kete, uwezekano hutegemea idadi ya nyuso.",
+    "Mchoro unaonyesha uwezekano wa kila tukio."
+   ]
+  },
+  {
+   "word": "asilimia",
+   "meaning": "Kiasi kinachoonyeshwa kwa kila mia.",
+   "examples": [
+    "Fomu inaonyesha asilimia ya waliofaulu.",
+    "Tisini ni asilimia kubwa ya kundi.",
+    "Kwenye jedwali, asilimia ziliandikwa wazi."
+   ]
+  },
+  {
+   "word": "fomula",
+   "meaning": "Mpangilio wa alama unaotumika kupata jibu.",
+   "examples": [
+    "Katika swali hili, fomula hii husaidia kupata wiani.",
+    "Andika fomula kabla ya kuhesabu.",
+    "Mwanafunzi alikumbuka fomula ya kasi."
+   ]
+  },
+  {
+   "word": "kigezo",
+   "meaning": "Jambo linalotumika kupima au kuamua ubora.",
+   "examples": [
+    "Usahihi ni kigezo cha kukubali jibu.",
+    "Urefu ulikuwa kigezo cha kupanga safu.",
+    "Katika kupanga vikundi, kigezo kilitajwa mapema."
+   ]
+  },
+  {
+   "word": "sambamba",
+   "meaning": "Iliyonyooka pamoja bila kukutana.",
+   "examples": [
+    "Mistari hii ni sambamba kwenye mchoro.",
+    "Reli mbili huenda sambamba kwa umbali mrefu.",
+    "Pande za umbo hili ziko sambamba."
+   ]
+  },
+  {
+   "word": "idadi",
+   "meaning": "Kiasi cha vitu au viumbe vinavyohesabika.",
+   "examples": [
+    "Mjini, idadi ya wakaaji imezidi.",
+    "Watafiti walipata idadi ya tembo porini.",
+    "Jedwali linaonyesha idadi kwa kila mwaka."
+   ]
+  },
+  {
+   "word": "rasilimali",
+   "meaning": "Kitu cha asili au kazi kinachosaidia maendeleo.",
+   "examples": [
+    "Ardhi ni rasilimali muhimu kwa jamii.",
+    "Msitu ni rasilimali inayolindwa vizuri.",
+    "Taifa lina rasilimali za aina mbalimbali."
+   ]
+  },
+  {
+   "word": "mmomonyoko",
+   "meaning": "Kuondoka kwa tabaka la juu la ardhi kwa nguvu za asili.",
+   "examples": [
+    "Miteremko isiyo na mimea hupata mmomonyoko haraka.",
+    "Kupanda mimea huzuia mmomonyoko.",
+    "Picha inaonyesha mmomonyoko kandokando ya kilima."
+   ]
+  },
+  {
+   "word": "mteremko",
+   "meaning": "Ardhi inayoshuka kutoka juu kwenda chini.",
+   "examples": [
+    "Kioevu hushuka haraka kwenye mteremko.",
+    "Kwenye kilima, mteremko wa upande huu ni mpole.",
+    "Mimea mingi ilipandwa kwenye mteremko."
+   ]
+  },
+  {
+   "word": "istiari",
+   "meaning": "Tamathali inayotaja kitu kwa jina la kingine kwa kufanana.",
+   "examples": [
+    "Katika kauli hii, istiari inaleta picha akilini.",
+    "Ubeti ulitumia istiari kuonyesha hisia.",
+    "Mwandishi alitumia istiari kufanya lugha ivutie."
+   ]
+  },
+  {
+   "word": "hitimisho",
+   "meaning": "Wazo la mwisho linalotokana na yaliyotolewa.",
+   "examples": [
+    "Baada ya data, hitimisho liliandikwa mwisho.",
+    "Kila kikundi kilitoa hitimisho lake.",
+    "Mwisho, hitimisho linafaa kuendana na ushahidi."
+   ]
+  },
+  {
+   "word": "ushahidi",
+   "meaning": "Taarifa au vitu vinavyoonyesha jambo ni kweli.",
+   "examples": [
+    "Picha inaweza kuwa ushahidi wa mabadiliko.",
+    "Kabla ya kuamua, tafuta ushahidi wa kutosha.",
+    "Ripoti ilitoa ushahidi wazi kuhusu matokeo."
+   ]
+  },
+  {
+   "word": "mbinu",
+   "meaning": "Njia maalumu ya kufanya kazi au kujifunza.",
+   "examples": [
+    "Kila kikundi kilitumia mbinu tofauti.",
+    "Leo, mbinu hii husaidia kukumbuka kanuni.",
+    "Mtafiti aliandika mbinu ya ukusanyaji data."
+   ]
+  },
+  {
+   "word": "kuchanganua",
+   "meaning": "Kupitia taarifa kwa undani ili kupata maana yake.",
+   "examples": [
+    "Tunahitaji kuchanganua data kabla ya jibu.",
+    "Jedwali hili husaidia kuchanganua matokeo.",
+    "Katika kazi hii, kuchanganua vyanzo ni muhimu."
+   ]
+  },
+  {
+   "word": "kuainisha",
+   "meaning": "Kuweka vitu katika makundi yenye sifa zinazofanana.",
+   "examples": [
+    "Unapaswa kuainisha mimea kwa sifa zake.",
+    "Kadi hizi hutusaidia kuainisha taarifa.",
+    "Katika kazi ya leo, kuainisha ni hatua ya kwanza."
+   ]
+  },
+  {
+   "word": "kufasiri",
+   "meaning": "Kutoa maana ya jambo kwa maneno rahisi.",
+   "examples": [
+    "Tunajifunza kufasiri picha na takwimu.",
+    "Kila mwanafunzi alijaribu kufasiri ujumbe wa kifungu.",
+    "Katika kazi hii, kufasiri data ni muhimu."
+   ]
+  },
+  {
+   "word": "kufuatilia",
+   "meaning": "Kuangalia jambo kwa makini kwa muda.",
+   "examples": [
+    "Tunapaswa kufuatilia mabadiliko ya hali ya hewa.",
+    "Kipimio hiki hutumika kufuatilia joto la kioevu.",
+    "Katika jaribio, kufuatilia matokeo ni muhimu."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "nadharia",
+   "meaning": "maelezo ya kisayansi yanayojaribu kuelewa jambo fulani",
+   "examples": [
+    "Katika fizikia, nadharia husaidia kuelewa chanzo cha tukio.",
+    "Mtafiti aliandika nadharia kabla ya kufanya uchunguzi.",
+    "Bila ile nadharia maelezo ya data hubaki dhaifu."
+   ]
+  },
+  {
+   "word": "kichocheo",
+   "meaning": "dutu inayoharakisha mabadiliko bila kutumika yote",
+   "examples": [
+    "Katika kemia, kichocheo huharakisha mabadiliko ya dutu.",
+    "Enzaimu ni kichocheo muhimu mwilini.",
+    "Bila kichocheo hatua hiyo ingeenda polepole."
+   ]
+  },
+  {
+   "word": "elementi",
+   "meaning": "aina ya dutu yenye sehemu za msingi zinazofanana",
+   "examples": [
+    "Haidrojeni ni elementi nyepesi sana.",
+    "Jedwali linaonyesha nafasi ya kila elementi.",
+    "Kila elementi ina alama yake ya kikemia."
+   ]
+  },
+  {
+   "word": "asidi",
+   "meaning": "dutu yenye tabia ya kutoa ioni hidrojeni kwenye myeyusho",
+   "examples": [
+    "Katika maabara, asidi huhitaji uangalifu mkubwa.",
+    "Dutu hiyo si asidi wala besi.",
+    "Kiashirio hiki hubadilika mbele ya asidi kali."
+   ]
+  },
+  {
+   "word": "mmenyuko",
+   "meaning": "hali ambapo dutu hubadilika na kutoa bidhaa mpya",
+   "examples": [
+    "Joto linaweza kuharakisha mmenyuko wa kemia.",
+    "Bidhaa mpya hutokea baada ya mmenyuko kukamilika.",
+    "Katika chupa, mmenyuko ulitoa povu nyingi."
+   ]
+  },
+  {
+   "word": "nyutroni",
+   "meaning": "sehemu ndogo isiyo na chaji ndani ya kiini",
+   "examples": [
+    "Kiini kinaweza kuwa na nyutroni kadhaa.",
+    "Tofauti ya isotopu hutokana na nyutroni zaidi.",
+    "Katika jedwali, nyutroni huhesabiwa pamoja na protoni."
+   ]
+  },
+  {
+   "word": "elektroni",
+   "meaning": "sehemu ndogo yenye chaji hasi karibu na kiini",
+   "examples": [
+    "Katika saketi, elektroni husogea kupitia waya.",
+    "Chaji hasi hubebwa na elektroni katika ganda.",
+    "Mchoro unaonyesha nafasi ya elektroni karibu na kiini."
+   ]
+  },
+  {
+   "word": "protoni",
+   "meaning": "sehemu ndogo yenye chaji chanya ndani ya kiini",
+   "examples": [
+    "Chaji chanya hubebwa na protoni.",
+    "Ndani ya kiini, protoni hupatikana pamoja na nyutroni.",
+    "Idadi ya protoni huamua aina ya elementi."
+   ]
+  },
+  {
+   "word": "kromosomu",
+   "meaning": "muundo ndani ya kiini unaobeba taarifa za sifa",
+   "examples": [
+    "Kila kromosomu hubeba taarifa za sifa.",
+    "Mchoro wa kromosomu unaonekana wazi chini ya hadubini.",
+    "Katika biolojia, kromosomu husomwa pamoja na jeni."
+   ]
+  },
+  {
+   "word": "usanisinuru",
+   "meaning": "utengenezaji wa chakula kwa kutumia mwanga",
+   "examples": [
+    "Mimea hutegemea usanisinuru kutengeneza chakula.",
+    "Mwanga wa kutosha husaidia usanisinuru.",
+    "Bila majani yenye kijani, usanisinuru huwa hafifu."
+   ]
+  },
+  {
+   "word": "kimiminika",
+   "meaning": "dutu inayotiririka na kuchukua umbo la chombo",
+   "examples": [
+    "Petroli ni kimiminika chenye umbo la chombo.",
+    "Zebaki ni kimiminika hata kwenye joto la kawaida.",
+    "Kila kimiminika kinaweza kutiririka."
+   ]
+  },
+  {
+   "word": "vekta",
+   "meaning": "kiasi chenye ukubwa na upande maalumu",
+   "examples": [
+    "Nguvu ni vekta kwa sababu ina upande.",
+    "Katika fizikia, vekta huonyeshwa kwa mshale.",
+    "Uhamisho ni vekta lakini umbali si hivyo."
+   ]
+  },
+  {
+   "word": "matriki",
+   "meaning": "mpangilio wa vipengele kwa safu na nguzo",
+   "examples": [
+    "Katika aljebra, matriki hupangwa kwa safu na nguzo.",
+    "Mwanafunzi alitatua matriki ya mbili kwa mbili.",
+    "Kipengele cha kwanza katika matriki kiko kona ya juu."
+   ]
+  },
+  {
+   "word": "parabola",
+   "meaning": "mchoro wa aljebra wenye umbo la upinde maalumu",
+   "examples": [
+    "Mchoro wa parabola hutokea kwenye kazi za pili.",
+    "Kwenye mchoro, parabola inaweza kufunguka juu.",
+    "Kilele cha parabola huonyesha kiwango cha juu au chini."
+   ]
+  },
+  {
+   "word": "logaritimu",
+   "meaning": "idadi inayoonyesha mara za msingi kupata kiasi fulani",
+   "examples": [
+    "Katika mahesabu ya kisayansi, logaritimu hurahisisha kazi ngumu.",
+    "Jedwali la logaritimu lilitumika kabla ya vikokotoo.",
+    "Kwa msingi huo, logaritimu ya moja ni sifuri."
+   ]
+  },
+  {
+   "word": "uhifadhi",
+   "meaning": "ulinzi wa vitu vya asili ili vidumu kwa muda mrefu",
+   "examples": [
+    "Katika misitu, uhifadhi husaidia kulinda mimea.",
+    "Jamii ilijadili uhifadhi wa udongo na misitu.",
+    "Bila uhifadhi maeneo mengi hupoteza rutuba."
+   ]
+  },
+  {
+   "word": "tija",
+   "meaning": "kiasi kinachopatikana kwa kutumia muda au mali",
+   "examples": [
+    "Uwekezaji mzuri unaweza kuinua tija.",
+    "Mashine mpya ilileta tija kubwa kiwandani.",
+    "Bila mpango, tija hushuka."
+   ]
+  },
+  {
+   "word": "mtaji",
+   "meaning": "fedha au mali inayowekwa kuanzisha uzalishaji",
+   "examples": [
+    "Biashara huhitaji mtaji kabla ya kuanza.",
+    "Familia ilikusanya mtaji kwa shughuli ndogo.",
+    "Bila mtaji upanuzi huwa mgumu."
+   ]
+  },
+  {
+   "word": "uzalishaji",
+   "meaning": "uundaji wa bidhaa au huduma kwa matumizi",
+   "examples": [
+    "Teknolojia bora huinua uzalishaji.",
+    "Kiwanda hicho kina uzalishaji wa juu.",
+    "Gharama zikiongezeka, uzalishaji unaweza kushuka."
+   ]
+  },
+  {
+   "word": "uhaba",
+   "meaning": "hali ya kuwa chini kuliko mahitaji",
+   "examples": [
+    "Ukame huleta uhaba wa mazao.",
+    "Bei hupanda wakati wa uhaba.",
+    "Katika uchumi, uhaba huathiri uchaguzi."
+   ]
+  },
+  {
+   "word": "mahitaji",
+   "meaning": "vitu vinavyotakiwa ili kufikia lengo fulani",
+   "examples": [
+    "Bei hubadilika kulingana na mahitaji ya soko.",
+    "Kila jamii ina mahitaji yake muhimu.",
+    "Mzalishaji alisoma mahitaji kabla ya kupanga kazi."
+   ]
+  },
+  {
+   "word": "dhamira",
+   "meaning": "wazo kuu linalojitokeza katika kazi ya fasihi",
+   "examples": [
+    "Katika riwaya, dhamira kuu hujitokeza taratibu.",
+    "Mjadala ulieleza dhamira ya usawa.",
+    "Bila kusoma sura zote, dhamira inaweza kufichika."
+   ]
+  },
+  {
+   "word": "kejeli",
+   "meaning": "maneno yanayosema kinyume kwa kusudi la kuonyesha maana",
+   "examples": [
+    "Mwandishi alitumia kejeli kukosoa tabia fulani.",
+    "Katika tamthilia, kejeli huleta maana ya ndani.",
+    "Msomaji mwangalifu hutambua kejeli mapema."
+   ]
+  },
+  {
+   "word": "msimulizi",
+   "meaning": "anayeeleza matukio katika kazi ya kifasihi",
+   "examples": [
+    "Katika riwaya, msimulizi anaweza kuwa mhusika mkuu.",
+    "Sauti ya msimulizi ilibadilika kati ya sura.",
+    "Bila msimulizi matukio yasingeunganishwa wazi."
+   ]
+  },
+  {
+   "word": "tamathali",
+   "meaning": "matumizi ya lugha kwa njia ya kisanaa",
+   "examples": [
+    "Mshairi alitumia tamathali kuipa lugha uzito.",
+    "Katika uchambuzi, tamathali husaidia kuona maana fiche.",
+    "Mifano ya tamathali huonekana sana katika mashairi."
+   ]
+  },
+  {
+   "word": "muktadha",
+   "meaning": "hali inayozunguka maneno au tukio na kusaidia kuelewa maana",
+   "examples": [
+    "Neno hilo linaeleweka vizuri ndani ya muktadha.",
+    "Bila muktadha kauli inaweza kupotosha.",
+    "Mwandishi aliweka tukio kwenye muktadha wa kijamii."
+   ]
+  },
+  {
+   "word": "mantiki",
+   "meaning": "mpangilio wa mawazo unaofuata sababu zinazokubalika",
+   "examples": [
+    "Maelezo bora hujengwa juu ya mantiki.",
+    "Jibu lake halikuwa na mantiki.",
+    "Katika mjadala, mantiki ni muhimu kuliko kelele."
+   ]
+  },
+  {
+   "word": "athari",
+   "meaning": "matokeo yanayotokana na jambo fulani",
+   "examples": [
+    "Ukataji ovyo una athari kwa ardhi.",
+    "Kila uamuzi una athari zake.",
+    "Utafiti huo ulionyesha athari za joto."
+   ]
+  },
+  {
+   "word": "bainifu",
+   "meaning": "inayotofautisha kitu na vingine vya aina moja",
+   "examples": [
+    "Sauti hii ni bainifu katika lahaja hiyo.",
+    "Alama bainifu husaidia kutofautisha makundi.",
+    "Tabia bainifu huonekana kwenye jedwali."
+   ]
+  },
+  {
+   "word": "rejea",
+   "meaning": "maandishi yanayoelekeza chanzo cha habari",
+   "examples": [
+    "Mwisho wa kazi, rejea huwekwa kwa mpangilio.",
+    "Kila rejea inapaswa kuonyesha chanzo wazi.",
+    "Bila rejea taarifa hukosa msingi."
+   ]
+  },
+  {
+   "word": "kubashiri",
+   "meaning": "kutoa jibu la awali bila uhakika kamili",
+   "examples": [
+    "Katika sayansi, kubashiri hutangulia uchunguzi.",
+    "Si vizuri kubashiri bila data ya kutosha.",
+    "Wengi hupenda kubashiri jibu kabla ya suluhisho kuandikwa."
+   ]
+  },
+  {
+   "word": "kukokotoa",
+   "meaning": "kupata jibu kwa kutumia hatua za kihesabu",
+   "examples": [
+    "Katika aljebra, kukokotoa kunahitaji hatua za mpangilio.",
+    "Njia hiyo husaidia kukokotoa matokeo haraka.",
+    "Kabla ya kuamua, kukokotoa gharama ni muhimu."
+   ]
+  }
+ ]
+}

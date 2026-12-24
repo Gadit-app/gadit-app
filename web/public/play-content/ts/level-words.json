@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "nomboro",
+   "meaning": "I rito ro fana na 1, 2 kumbe 3.",
+   "examples": [
+    "Ndzi tsale nomboro 4 eka phepha.",
+    "Hi dyondza nomboro namuntlha ekilasini.",
+    "Mudyondzisi u kombisa nomboro ebodweni."
+   ]
+  },
+  {
+   "word": "layini",
+   "meaning": "I ntila wo lulama lowu vanhu kumbe swilo swi landzaka.",
+   "examples": [
+    "Vana va yima layini loko va nghena.",
+    "Ndzi koka layini hi rula.",
+    "Eka papila ku na layini yo leha."
+   ]
+  },
+  {
+   "word": "mfungho",
+   "meaning": "I xikombiso lexi kombaka mhaka yo karhi.",
+   "examples": [
+    "Eka matematiki hi tirhisa mfungho wa +.",
+    "Mudyondzisi u tsale mfungho ebodweni.",
+    "Ndzi vona mfungho eka patu."
+   ]
+  },
+  {
+   "word": "mpimo",
+   "meaning": "I ndlela yo tiva ku leha, ku anama kumbe ku tika.",
+   "examples": [
+    "Hi tirhisa mpimo ku pima desika.",
+    "Mpahla leyi yi na mpimo lowukulanyana.",
+    "Mudyondzisi u komba mpimo wa ntila."
+   ]
+  },
+  {
+   "word": "xikwere",
+   "meaning": "I xivumbeko lexi nga ni matlhelo ya mune lama ringanana.",
+   "examples": [
+    "Ndzi dirowa xikwere eka phepha.",
+    "Ekhadibodini ku na xikwere xin'wana.",
+    "Bokisi leri ri fana na xikwere namuntlha."
+   ]
+  },
+  {
+   "word": "xixika",
+   "meaning": "I nkarhi wa lembe lowu titimelaka swinene.",
+   "examples": [
+    "Eka xixika hi ambala jesi.",
+    "Moya wu titimela hi xixika swinene.",
+    "Vana va nwa supu loko ku ri xixika."
+   ]
+  },
+  {
+   "word": "ndzhuti",
+   "meaning": "I munyama wa nchumu loko ku vonakala.",
+   "examples": [
+    "Hi tshama eka ndzhuti wa boroho.",
+    "Movha wu endla ndzhuti endleleni.",
+    "Ndzi vona ndzhuti ehansi ka bazi."
+   ]
+  },
+  {
+   "word": "ritshuri",
+   "meaning": "I misisi ya misava leyi hahaka emoyeni.",
+   "examples": [
+    "Emoyeni ku ni ritshuri namuntlha.",
+    "Ndzi sula ritshuri eka desika.",
+    "Patu ri pfuxa ritshuri loko ku omile."
+   ]
+  },
+  {
+   "word": "ribye",
+   "meaning": "I xiphemu xo tiya xa misava.",
+   "examples": [
+    "Ndzi teki ribye endleleni.",
+    "Hi vona ribye ejarateni.",
+    "N'wana u tlula ribye loko a famba."
+   ]
+  },
+  {
+   "word": "tluka",
+   "meaning": "I xiphemu xa ximilana lexi kumekaka eka rhavi.",
+   "examples": [
+    "Ndzi teka tluka leri weke ehansi.",
+    "Moya wu yisa tluka ekusuhi.",
+    "Eka phepha ku cheriwe tluka rinene."
+   ]
+  },
+  {
+   "word": "ximilana",
+   "meaning": "I nchumu lowu hanyaka emisaveni naswona wu kula.",
+   "examples": [
+    "Ndzi cheleta ximilana mixo wun'wana ni wun'wana.",
+    "Ekhoneni ku mela ximilana lexintshwa.",
+    "Mudyondzisi u kombisa ximilana erivaleni."
+   ]
+  },
+  {
+   "word": "xidziva",
+   "meaning": "I ndhawu leyi hlengeletaka mati ehansi.",
+   "examples": [
+    "Ndzi tlula xidziva endleleni.",
+    "Ehandle ku na xidziva lerikulu.",
+    "Vana va languta xidziva hi ku hlola."
+   ]
+  },
+  {
+   "word": "meno",
+   "meaning": "I swilo swo tiya emilon’wini leswi luma swakudya.",
+   "examples": [
+    "Ndzi basisa meno nimixo.",
+    "N'wana u kombisa meno loko a hleka.",
+    "Sesepa a yi basisi meno kahle."
+   ]
+  },
+  {
+   "word": "khwiri",
+   "meaning": "I ndhawu ya le mahlweni ka miri laha swakudya swi yaka kona.",
+   "examples": [
+    "N'wana u khoma khwiri loko a hleka.",
+    "Emahlweni ka miri ku kumeka khwiri ra hina.",
+    "Jesi yi funengeta khwiri loko ku titimela."
+   ]
+  },
+  {
+   "word": "nhlana",
+   "meaning": "I xiphemu xa le ndzhaku ka miri.",
+   "examples": [
+    "Eka miri wa munhu ku na nhlana endzhaku.",
+    "Jesi yi funengeta nhlana kahle.",
+    "Ndzi ololoxa nhlana loko ndzi yima."
+   ]
+  },
+  {
+   "word": "sesepa",
+   "meaning": "I nchumu lowu basisisaka swandla kumbe miri.",
+   "examples": [
+    "Ndzi hlamba swandla hi sesepa siku rin'wana ni rin'wana.",
+    "Ekamelweni ku na sesepa eka sinki.",
+    "Nuka wa sesepa wu nun'hwela kahle."
+   ]
+  },
+  {
+   "word": "khixi",
+   "meaning": "I kamara laha swakudya swi swekiwaka kona.",
+   "examples": [
+    "Mukulu u le khixi nimadyambu.",
+    "Hi suka ekamareni hi ya khixi swin'we.",
+    "Swakudya swa le khixi swi hisa."
+   ]
+  },
+  {
+   "word": "xitolo",
+   "meaning": "I ndhawu leyi swilo swi xavisiwaka eka yona.",
+   "examples": [
+    "Hi ya xitolo hi famba hi milenge.",
+    "Maphepha ma xavisiwa eka xitolo lexi.",
+    "Bazi ri yima kusuhi na xitolo lexi."
+   ]
+  },
+  {
+   "word": "xitarata",
+   "meaning": "I ndlela ya le dorobeni leyi vanhu ni mimovha swi fambaka eka yona.",
+   "examples": [
+    "Vana va tlula xitarata hi ku languta.",
+    "Xibedyana xi tsema xitarata hi ku hatlisa.",
+    "Hi tshama ekusuhi na xitarata lexikulu."
+   ]
+  },
+  {
+   "word": "bazi",
+   "meaning": "I movha lowukulu lowu rhwalaka vanhu vo tala.",
+   "examples": [
+    "Ndzi vona bazi lerikulu hi mixo.",
+    "Vana va nghena bazi hi layini.",
+    "Ekheneni ra xitarata ku yima bazi ro leha."
+   ]
+  },
+  {
+   "word": "garaji",
+   "meaning": "I ndhawu leyi movha yi yimisiwaka eka yona.",
+   "examples": [
+    "N'wana u tirhisa garaji ku fihla baisikili.",
+    "Movha wu huma garaji nimixo.",
+    "Hi tlanga ekusuhi na garaji ya hina."
+   ]
+  },
+  {
+   "word": "doroba",
+   "meaning": "I ndhawu leyikulu leyi nga ni switarata ni switolo swo tala.",
+   "examples": [
+    "Bazi ri ya doroba nimixo.",
+    "Ndzi vona tindlu to leha e doroba namuntlha.",
+    "Xitolo lexikulu xi le doroba leriya."
+   ]
+  },
+  {
+   "word": "boroho",
+   "meaning": "I ndlela leyi hundzaka ehenhla ka mati kumbe patu.",
+   "examples": [
+    "Hi tsemakanya boroho loko hi famba.",
+    "Movha wu hundza boroho hi ku nonoka.",
+    "Ndzi languta ehansi ka boroho namuntlha."
+   ]
+  },
+  {
+   "word": "xifundo",
+   "meaning": "I ntirho wa siku wo tiva mhaka yin'wana ekilasini.",
+   "examples": [
+    "Namuntlha hi ni xifundo xa matematiki.",
+    "Mudyondzisi u sungula xifundo hi risimu.",
+    "Ndzi tsala leswi hi swi tivaka eka xifundo lexi."
+   ]
+  },
+  {
+   "word": "xikambelo",
+   "meaning": "I ntirho wo kombisa leswi u swi tivaka.",
+   "examples": [
+    "Mundzuku hi ta endla xikambelo xa ririmi.",
+    "Ndzi lunghiselela xikambelo namadyambu.",
+    "Mudyondzisi u nyika vana xikambelo xo koma."
+   ]
+  },
+  {
+   "word": "phepha",
+   "meaning": "I nchumu wo olova lowu tsariwaka eka wona.",
+   "examples": [
+    "Ndzi tsala eka phepha ro basa.",
+    "Mudyondzisi u nyika n'wana phepha rin'we.",
+    "Raba ri wela ehenhla ka phepha lero."
+   ]
+  },
+  {
+   "word": "raba",
+   "meaning": "I nchumu wo sula leswi nga tsariwa.",
+   "examples": [
+    "Ndzi tirhisa raba loko ndzi hoxile.",
+    "Eka desika ku na raba ra mina.",
+    "Phepha ri basa loko raba ri sula."
+   ]
+  },
+  {
+   "word": "xikhwama",
+   "meaning": "I nchumu lowu vekiwaka swilo eka wona loko u famba.",
+   "examples": [
+    "Ndzi veka phepha eka xikhwama xa mina.",
+    "Raba ri lahlekile eka xikhwama xa mina.",
+    "N'wana u rhwala xikhwama hi nhlana."
+   ]
+  },
+  {
+   "word": "choko",
+   "meaning": "I nchumu lowu tsariwaka ebodweni hi wona.",
+   "examples": [
+    "Mudyondzisi u tsala hi choko ebodweni.",
+    "Ndzi vona choko yo basa eka desika.",
+    "Ku ni choko enkwameni wa mudyondzisi."
+   ]
+  },
+  {
+   "word": "nkarhi",
+   "meaning": "I xiyenge xa siku kumbe xa awara.",
+   "examples": [
+    "Hi fika hi nkarhi ekilasini.",
+    "Mudyondzisi u languta nkarhi eka wachi.",
+    "Ndzi hetile ntirho hi nkarhi namuntlha."
+   ]
+  },
+  {
+   "word": "gome",
+   "meaning": "I ku titwa u ri ehansi embilwini.",
+   "examples": [
+    "Ndzi vona gome ebusweni bya yena.",
+    "Ebusweni bya yena ku na gome namuntlha.",
+    "N'wana u vula gome hi rito ro olova."
+   ]
+  },
+  {
+   "word": "xivindzi",
+   "meaning": "I ku yima u nga chavi loko ntirho wu tika.",
+   "examples": [
+    "N'wana u kombisa xivindzi loko a hlamula.",
+    "Mintlangu yi lava xivindzi eka vana.",
+    "Mudyondzisi u bumabumela xivindzi xa yena."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "xivulwa",
+   "meaning": "I marito lama hleriweke ma vula mhaka leyi heleleke.",
+   "examples": [
+    "Mudyondzisi u tsale xivulwa ebodweni.",
+    "Ndzi hlaya xivulwa hi rito ra le henhla.",
+    "Eka ntirho ku na xivulwa xo koma."
+   ]
+  },
+  {
+   "word": "ntsheketo",
+   "meaning": "I mhaka leyi tsariweke kumbe leyi byeriwaka leswaku vanhu va yi yingisela.",
+   "examples": [
+    "Hi yingisele ntsheketo wa namuntlha.",
+    "Ndzi rhandza ntsheketo wa swiharhi.",
+    "Mudyondzisi u hi byela ntsheketo wo leha."
+   ]
+  },
+  {
+   "word": "xitlhokovetselo",
+   "meaning": "I marito lama hleleriweke kahle, ma tala ku vuyeleriwa hi ndlela yo saseka.",
+   "examples": [
+    "Hi vuyelerile xitlhokovetselo ekilasini.",
+    "Mina ndzi tsale xitlhokovetselo xo koma.",
+    "Mudyondzisi u hlaye xitlhokovetselo hi rito ro twala."
+   ]
+  },
+  {
+   "word": "rito",
+   "meaning": "I xiphemu xa ku vulavula lexi nga ni nhlamuselo.",
+   "examples": [
+    "Mudyondzisi u hlamuse rito ro tika.",
+    "Ndzi tiva rito leri kahle.",
+    "Hi tsale rito rin'wana ebodweni."
+   ]
+  },
+  {
+   "word": "ndzimana",
+   "meaning": "I ntlawa wa swivulwa leswi vulavulaka hi mhaka yin'we.",
+   "examples": [
+    "Hi hlaye ndzimana yo sungula.",
+    "Ndzi tsale ndzimana hi ndhawu ya ka hina.",
+    "Mudyondzisi u hi kombise ndzimana yo koma."
+   ]
+  },
+  {
+   "word": "hafu",
+   "meaning": "I xin'wana xa nchumu loko wu avanyisiwile hi timbirhi leti ringanaka.",
+   "examples": [
+    "Ndzi dye hafu ya khekhe.",
+    "Hi pime hafu ya mita.",
+    "Ndzi tiva hafu eka tinhlayo."
+   ]
+  },
+  {
+   "word": "katsa",
+   "meaning": "Ku veka tinhlayo kumbe swilo swin'we leswaku ku huma ntsengo hinkwawo.",
+   "examples": [
+    "Hi ta katsa timbirhi na nharhu.",
+    "Mudyondzisi u hi komba ku katsa tinhlayo.",
+    "Ndzi kota ku katsa hi ku olova."
+   ]
+  },
+  {
+   "word": "pima",
+   "meaning": "Ku tiva ku leha, ku anama kumbe ku tika ka nchumu.",
+   "examples": [
+    "Mudyondzisi u hi dyondzisa ku pima nchumu.",
+    "Ndzi tirhisa rula ku pima bokisi.",
+    "Hi fanele ku pima kahle."
+   ]
+  },
+  {
+   "word": "xiphemu",
+   "meaning": "I lexi humaka eka nchumu lowu avanyisiweke.",
+   "examples": [
+    "Ndzi vone xiphemu xa phezili.",
+    "Hi avane khekhe hi xiphemu xin'wana ni xin'wana.",
+    "Mudyondzisi u hi kombise xiphemu xa mepe."
+   ]
+  },
+  {
+   "word": "ntsengo",
+   "meaning": "I nhlayo ya hinkwaswo leswi katsiweke.",
+   "examples": [
+    "Hi lavile ntsengo wa nharhu na mune.",
+    "Mudyondzisi u vutisile ntsengo wa ntirho.",
+    "Ndzi tsale ntsengo ehansi."
+   ]
+  },
+  {
+   "word": "rimitsu",
+   "meaning": "I xiphemu xa nchumu lowu milaka lexi kumekaka ehansi ka misava.",
+   "examples": [
+    "Ndzi vone rimitsu ra tinyawa.",
+    "Nsinya lowu wu ni rimitsu ro leha.",
+    "Hi funengete rimitsu hi misava."
+   ]
+  },
+  {
+   "word": "mbewu",
+   "meaning": "I nchumu lowutsongo lowu byariwaka leswaku ku mila swin'wana.",
+   "examples": [
+    "Hi byale mbewu namuntlha.",
+    "Mudyondzisi u hi kombise mbewu ya tinyawa.",
+    "Loko misava yi tsakamile, mbewu yi mila."
+   ]
+  },
+  {
+   "word": "xitsotswana",
+   "meaning": "I xiharhi lexitsongo lexi nga ni milenge yo tala.",
+   "examples": [
+    "Ndzi vone xitsotswana eka nsinya.",
+    "Ejarateni ku famba xitsotswana lexitsongo.",
+    "Mudyondzisi u hi kombise xitsotswana exifanisweni."
+   ]
+  },
+  {
+   "word": "maxelo",
+   "meaning": "I ndlela leyi moya ni xibakabaka swi tshamaka ha yona hi siku.",
+   "examples": [
+    "Namuntlha maxelo ma kufumela.",
+    "Hi vulavula hi maxelo ekilasini.",
+    "Radiyo yi vula maxelo ya mundzuku."
+   ]
+  },
+  {
+   "word": "misava",
+   "meaning": "I nchumu wa ntumbuluko lowu funengetaka ehansi laha swilo swi milaka kona.",
+   "examples": [
+    "Mbewu yi mila eka misava.",
+    "Ndzi chele misava embiteni.",
+    "Nsinya wu kule eka misava yo nona."
+   ]
+  },
+  {
+   "word": "xivumbeko",
+   "meaning": "I ndlela leyi nchumu wu langutekaka ha yona hi matlhelo ya wona.",
+   "examples": [
+    "Bokisi ri ni xivumbeko xo leha.",
+    "Hi dirowile xivumbeko ebodweni.",
+    "Ndzi tiva xivumbeko xa nkanyezi."
+   ]
+  },
+  {
+   "word": "mepe",
+   "meaning": "I xifaniso lexi kombaka tindhawu ta ndhawu kumbe ta tiko.",
+   "examples": [
+    "Hi langute mepe wa xifundzha.",
+    "Mudyondzisi u hi kombise mepe.",
+    "Hi bone mepe lowu kombaka ndlela."
+   ]
+  },
+  {
+   "word": "lwandle",
+   "meaning": "I ndhawu leyikulu ya ntumbuluko leyi teleke hi mati yo tala ngopfu.",
+   "examples": [
+    "Hi vone lwandle eka mepe.",
+    "Vana va dirowile lwandle.",
+    "Moya wu huma ehenhla ka lwandle."
+   ]
+  },
+  {
+   "word": "muti",
+   "meaning": "I ndhawu leyi mindyangu yi tshamaka swin'we eka yona.",
+   "examples": [
+    "Muti wa ka hina wu rhulile.",
+    "Hi dirowile muti eka mepe.",
+    "Ndzi vona muti lowo saseka ekule."
+   ]
+  },
+  {
+   "word": "ndlela",
+   "meaning": "I laha vanhu kumbe swifambo swi hundzaka kona.",
+   "examples": [
+    "Hi tsemakanya ndlela hi ku landza milawu.",
+    "Mepe wu kombisa ndlela leyikulu.",
+    "Ndzi tiva ndlela yo ya ekaya."
+   ]
+  },
+  {
+   "word": "tiko",
+   "meaning": "I ndhawu leyikulu leyi vanhu va yona va tshamaka swin'we tanihi va un'wana.",
+   "examples": [
+    "Hi rhandza tiko ra hina.",
+    "Mepe wu kombisa tiko rin'wana.",
+    "Ndzi dyondza hi tiko ra ka hina."
+   ]
+  },
+  {
+   "word": "ntshava",
+   "meaning": "I ndhawu ya ntumbuluko leyi tlakukeke ngopfu ku tlula leyi yi rhendzeleke.",
+   "examples": [
+    "Hi vone ntshava ekule.",
+    "Mepe wu komba ntshava yin'wana.",
+    "Vana va vula leswaku ehenhla ka ntshava ku titimela."
+   ]
+  },
+  {
+   "word": "lulama",
+   "meaning": "Ku endla leswi faneleke ni ku nga kanganyisi van'wana.",
+   "examples": [
+    "Hi fanele ku lulama mikarhi hinkwayo.",
+    "Ndzi ringeta ku lulama loko ndzi tlanga.",
+    "Mina ndzi dyondza ku lulama ekaya."
+   ]
+  },
+  {
+   "word": "rhula",
+   "meaning": "Ku va ni mbilu yo leha ni ku nga hatliseli ku kariha.",
+   "examples": [
+    "Ndzi lava ku rhula loko ndzi rindza.",
+    "Hi dyondza ku rhula ekilasini.",
+    "Swa pfuna ku rhula loko ntirho wu tika."
+   ]
+  },
+  {
+   "word": "hlonipha",
+   "meaning": "Ku kombisa xichavo eka van'wana hi ku vulavula ni ku tikhoma kahle.",
+   "examples": [
+    "Hi fanele ku hlonipha vakulu.",
+    "Ndzi ta hlonipha vanghana va mina.",
+    "Siku rin'wana ni rin'wana hi dyondza ku hlonipha."
+   ]
+  },
+  {
+   "word": "yingisa",
+   "meaning": "Ku twa kahle leswi munhu a vulavulaka swona.",
+   "examples": [
+    "Vana va fanele ku yingisa mudyondzisi.",
+    "Ndzi ringeta ku yingisa kahle.",
+    "Hi yingisa ntsheketo hi ku miyela."
+   ]
+  },
+  {
+   "word": "tsala",
+   "meaning": "Ku veka marito kumbe tinhlayo ehansi leswaku swi hlayiwa.",
+   "examples": [
+    "Ndzi rhandza ku tsala masiku hinkwawo.",
+    "Mudyondzisi u hi byela ku tsala xivulwa.",
+    "Hi ta tsala tinhlayo ta hina."
+   ]
+  },
+  {
+   "word": "byela",
+   "meaning": "Ku tivisa munhu mhaka hi nomo.",
+   "examples": [
+    "Ndzi fanele ku byela leswi ndzi swi voneke.",
+    "Hi ta byela vanghana mhaka leyi.",
+    "Mudyondzisi u hi dyondzisa ku byela hi ku rhula."
+   ]
+  },
+  {
+   "word": "vutisa",
+   "meaning": "Ku lava nhlamuselo eka munhu.",
+   "examples": [
+    "Ndzi ta vutisa loko ndzi nga twisisi.",
+    "Vana va nga vutisa mudyondzisi.",
+    "Ndzi lava ku vutisa hi mepe."
+   ]
+  },
+  {
+   "word": "hlamula",
+   "meaning": "Ku vula leswi faneleke endzhaku ka leswi u vutisiweke swona.",
+   "examples": [
+    "Ndzi ta hlamula hi rito ra le henhla.",
+    "Mudyondzisi u kombela ku hlamula kahle.",
+    "Vana va dyondza ku hlamula hi ku landza swivulwa."
+   ]
+  },
+  {
+   "word": "hlengeleta",
+   "meaning": "Ku teka swilo leswi hangalakeke u swi veka swin'we.",
+   "examples": [
+    "Hi ta hlengeleta maribye ya le jarateni.",
+    "Ndzi rhandza ku hlengeleta swilo swa ntirho.",
+    "Vana va hlengeleta mbewu namuntlha."
+   ]
+  },
+  {
+   "word": "tirhisa",
+   "meaning": "Ku endla ntirho hi nchumu wo karhi leswaku wu pfuna.",
+   "examples": [
+    "Hi fanele ku tirhisa rula loko hi pima.",
+    "Ndzi ta tirhisa mepe ku kuma ndlela.",
+    "Mudyondzisi u hi dyondzisa ku tirhisa tinhlayo."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "riviti",
+   "meaning": "I rito leri thyiwaka munhu, nchumu kumbe ndhawu.",
+   "examples": [
+    "Ndzi tsale riviti ra mina kahle.",
+    "Eka xivulwa lexi, riviti ri rhangile.",
+    "Mudyondzisi u vutisile riviti ra nchumu."
+   ]
+  },
+  {
+   "word": "riendli",
+   "meaning": "I rito leri kombaka xiendlo kumbe xiyimo.",
+   "examples": [
+    "Eka xivulwa lexi, riendli ri kombisa xiendlo.",
+    "Hi lavile riendli eka xivulwa.",
+    "Mudyondzisi u tsale riendli ebodweni."
+   ]
+  },
+  {
+   "word": "xihlawuri",
+   "meaning": "I rito leri byelaka leswaku munhu kumbe nchumu u njhani.",
+   "examples": [
+    "Eka xivulwa lexi, xihlawuri xi hlamusela n'wana.",
+    "Mudyondzisi u kombisile xihlawuri ebukwini.",
+    "Ndzi tsale xihlawuri lexi faneleke."
+   ]
+  },
+  {
+   "word": "xingheniso",
+   "meaning": "I xiphemu xo sungula lexi tivisaka leswi tsalwa ri vulavulaka hi swona.",
+   "examples": [
+    "Eka tsalwa leri, xingheniso xi komile.",
+    "Hi hlaye xingheniso ku sungula.",
+    "Mudyondzisi u tsale xingheniso ebodweni."
+   ]
+  },
+  {
+   "word": "mahetelelo",
+   "meaning": "I xiphemu xa le makumu lexi pfunaka ku pfala tsalwa.",
+   "examples": [
+    "Eka tsalwa leri, mahetelelo ma twala kahle.",
+    "Vana va tsale mahetelelo hi marito ya vona.",
+    "Mudyondzisi u hlaye mahetelelo ya xiviko."
+   ]
+  },
+  {
+   "word": "nhlokomhaka",
+   "meaning": "I marito lama nga ehenhla ka tsalwa lama tivisaka leswi ri nga ta vulavula hi swona.",
+   "examples": [
+    "Ehenhla ka phepha ku na nhlokomhaka leyi vonakaka.",
+    "Ndzi hlawule nhlokomhaka ya tsalwa.",
+    "Mudyondzisi u tsale nhlokomhaka leyintshwa."
+   ]
+  },
+  {
+   "word": "nkomiso",
+   "meaning": "I matsalwa lama humesaka timhaka ta nkoka ntsena.",
+   "examples": [
+    "Ndzi tsale nkomiso wa tsalwa.",
+    "Mudyondzisi u kombela vana ku endla nkomiso.",
+    "Eka buku leyi, nkomiso wu le makumu."
+   ]
+  },
+  {
+   "word": "xivutiso",
+   "meaning": "I marito lama lavaka nhlamulo.",
+   "examples": [
+    "Ndzi hlamule xivutiso xa vumbirhi.",
+    "Mudyondzisi u vutisile xivutiso xo tika.",
+    "Hi hlaye xivutiso hi rhanga."
+   ]
+  },
+  {
+   "word": "nhlamulo",
+   "meaning": "I marito lama nyikaka leswi lavekaka eka xivutiso.",
+   "examples": [
+    "Ndzi tsale nhlamulo eka phepha.",
+    "Mudyondzisi u langutile nhlamulo yin'wana na yin'wana.",
+    "Vana va nyikele nhlamulo ya vona."
+   ]
+  },
+  {
+   "word": "furekixini",
+   "meaning": "I ndlela yo kombisa xiphemu xa nchumu lowu avanyisiweke hi ku ringana.",
+   "examples": [
+    "Hi dyondze furekixini namuntlha.",
+    "Ndzi tsale furekixini ebodweni.",
+    "Eka buku ya tinhlayo, furekixini yi na ntila exikarhi."
+   ]
+  },
+  {
+   "word": "yengeli",
+   "meaning": "I mpfhuka lowu vumbiwaka hi milayini yimbirhi leyi hlanganaka.",
+   "examples": [
+    "Hi pime yengeli hi xitirhisiwa.",
+    "Ebodweni ku na yengeli leyikulu.",
+    "Mudyondzisi u tsale yengeli hi milayini yimbirhi."
+   ]
+  },
+  {
+   "word": "eriya",
+   "meaning": "I mpimo wa ndhawu leyi nchumu wu yi tekaka.",
+   "examples": [
+    "Hi lavile eriya ya nsimu.",
+    "Eka xivutiso lexi, eriya yi fanele yi pimiwa.",
+    "Mudyondzisi u hlamusele eriya ya ndhawu leyi."
+   ]
+  },
+  {
+   "word": "desimali",
+   "meaning": "I ndlela yo tsala nhlayo hi khoma ni swiphemu leswi landzelaka.",
+   "examples": [
+    "Ndzi tsale desimali hi khoma.",
+    "Eka nhlayo leyi, desimali yi le xikarhi.",
+    "Mudyondzisi u hlaye desimali hi ku twala."
+   ]
+  },
+  {
+   "word": "avanyisa",
+   "meaning": "Ku endla leswaku nchumu wu huma hi swiphemu swo ringana.",
+   "examples": [
+    "Hi ta avanyisa swakudya hi ku ringana.",
+    "Mudyondzisi u kombela vana ku avanyisa phepha hi mimbirhi.",
+    "Leswi swa olova ku avanyisa."
+   ]
+  },
+  {
+   "word": "andzisa",
+   "meaning": "Ku endla leswaku nhlayo yi kula hi ku yi phindha.",
+   "examples": [
+    "Hi ta andzisa tinhlayo timbirhi.",
+    "Mudyondzisi u dyondzise ndlela yo andzisa.",
+    "Ndzi kota ku andzisa hi ku hatlisa."
+   ]
+  },
+  {
+   "word": "matimba",
+   "meaning": "I ntirho kumbe mpfuno lowu endlaka swilo swi tirha.",
+   "examples": [
+    "Dyambu ri nyika matimba eka misava.",
+    "Miri wu lava swakudya leswaku wu kuma matimba.",
+    "Gezi i muxaka wa matimba."
+   ]
+  },
+  {
+   "word": "gezi",
+   "meaning": "I matimba lama fambisaka rivoni ni michini yo tala.",
+   "examples": [
+    "Kilasi yi tirhisa gezi.",
+    "Vana va dyondza loko ku ri na gezi.",
+    "Eka xikaya, gezi yi pfuna ngopfu."
+   ]
+  },
+  {
+   "word": "giraviti",
+   "meaning": "I matimba lama kokaka swilo ehansi.",
+   "examples": [
+    "Hi dyondze giraviti eka sayense.",
+    "Eka misava, giraviti yi tirha nkarhi hinkwawo.",
+    "Mudyondzisi u hlamusele giraviti hi xikombiso."
+   ]
+  },
+  {
+   "word": "vutshamo",
+   "meaning": "I ndhawu leyi xiharhi kumbe ximilana swi hanyaka eka yona.",
+   "examples": [
+    "Nambu i vutshamo bya swiharhi swin'wana.",
+    "Hi dyondze vutshamo bya tinyoxi.",
+    "Mudyondzisi u kombisile vutshamo bya xiharhi ebukwini."
+   ]
+  },
+  {
+   "word": "oksijini",
+   "meaning": "I moya lowu vanhu ni swiharhi va wu hefemulaka leswaku va hanya.",
+   "examples": [
+    "Moya wu na oksijini.",
+    "Swimilana swi pfuna ku endla oksijini.",
+    "Hi hefumula oksijini siku hinkwaro."
+   ]
+  },
+  {
+   "word": "mamale",
+   "meaning": "I xiharhi lexi an'wisaka vana hi masi.",
+   "examples": [
+    "Hi dyondze mamale eka sayense.",
+    "Eka buku leyi, mamale yi hlamuseriwile kahle.",
+    "N'wana u tivile leswaku mamale yi an'wisa vana."
+   ]
+  },
+  {
+   "word": "kontinente",
+   "meaning": "I xiphemu lexikulu xa misava lexi akaka matiko yo tala.",
+   "examples": [
+    "Afrika i kontinente.",
+    "Mudyondzisi u kombisile kontinente emepe.",
+    "Hi hlaye hi kontinente yin'wana."
+   ]
+  },
+  {
+   "word": "kilayimete",
+   "meaning": "I mahiselo ni moya swa ndhawu leswi tolovelekeke lembe na lembe.",
+   "examples": [
+    "Hi dyondze kilayimete ya ndhawu leyi.",
+    "Eka ndhawu leyi, kilayimete yi hisa.",
+    "Mudyondzisi u fananisile kilayimete ya tindhawu timbirhi."
+   ]
+  },
+  {
+   "word": "ribuwa",
+   "meaning": "I ndhawu leyi misava yi hlanganaka ni mati yo tala.",
+   "examples": [
+    "Swikepe swi yimisa ekusuhi ni ribuwa.",
+    "Eka ndhawu leyi, ribuwa ri leha.",
+    "Hi dyondze leswaku ribuwa ri kumeka ekusuhi ni lwandle."
+   ]
+  },
+  {
+   "word": "ndzilakano",
+   "meaning": "I ntila lowu hambanisaka tindhawu timbirhi.",
+   "examples": [
+    "Ntila lowu i ndzilakano wa tindhawu timbirhi.",
+    "Hi vonile ndzilakano emepe.",
+    "Mudyondzisi u hlamusele ndzilakano wa ndhawu."
+   ]
+  },
+  {
+   "word": "vuxeni",
+   "meaning": "I tlhelo leri dyambu ri humelelaka eka rona.",
+   "examples": [
+    "Tlhelo leri i vuxeni.",
+    "Khampasi yi kombisa vuxeni.",
+    "Mudyondzisi u tsale vuxeni ebodweni."
+   ]
+  },
+  {
+   "word": "dzonga",
+   "meaning": "I tlhelo rin'wana ra misava leri kombiwaka hi khampasi.",
+   "examples": [
+    "Tlhelo leri i dzonga.",
+    "Khampasi yi kombisa dzonga.",
+    "Ebodweni hi kumile dzonga ehansi."
+   ]
+  },
+  {
+   "word": "thekinoloji",
+   "meaning": "I tindlela ni switirhisiwa leswi endlaka ntirho wu olova hi vutivi.",
+   "examples": [
+    "Hi dyondza thekinoloji hi Ravuntlhanu.",
+    "Eka kilasi leyi, thekinoloji yi tsakisa.",
+    "Mudyondzisi u kombisile ntirho wa thekinoloji."
+   ]
+  },
+  {
+   "word": "muchini",
+   "meaning": "I xitirhisiwa lexi endlaka ntirho wo karhi.",
+   "examples": [
+    "Eka fektri, muchini wu tirha masiku hinkwawo.",
+    "Mudyondzisi u hi kombise muchini lowutsongo.",
+    "Ndzi vone muchini wa ku rhunga."
+   ]
+  },
+  {
+   "word": "modeli",
+   "meaning": "I nchumu lowutsongo lowu fanaka ni nchumu wa xiviri.",
+   "examples": [
+    "Hi endle modeli ya nchumu wo leha.",
+    "Mudyondzisi u tisile modeli ekilasini.",
+    "Eka kilasi ku na modeli leyinene."
+   ]
+  },
+  {
+   "word": "ringanisa",
+   "meaning": "Ku lavisisa leswi fanaka kumbe leswi hambanaka exikarhi ka swilo.",
+   "examples": [
+    "Hi ta ringanisa tinhlayo timbirhi.",
+    "Mudyondzisi u kombela vana ku ringanisa swivulwa leswi.",
+    "Ndzi kota ku ringanisa swilo leswi."
+   ]
+  },
+  {
+   "word": "tlhalosa",
+   "meaning": "Ku vula mhaka hi ku yi endla yi twisiseka kahle.",
+   "examples": [
+    "Ndzi ta tlhalosa nhlamulo ya mina.",
+    "Mudyondzisi u kombela n'wana ku tlhalosa marito lawa.",
+    "Ndzi nga tlhalosa leswi ndzi swi kotaka."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "sele",
+   "meaning": "xiphemu lexitsongo xa nchumu lowu hanyaka",
+   "examples": [
+    "Namuntlha hi vona sele eka mayikhirosope.",
+    "Miri wa munhu wu endliwa hi sele yo tala.",
+    "Eka sayense sele yi paluxa masungulo ya vutomi."
+   ]
+  },
+  {
+   "word": "atomo",
+   "meaning": "xiphemu lexitsongo ngopfu xa nchumu wa khimiya",
+   "examples": [
+    "Matluka ya khimiya ma vulavula hi atomo.",
+    "Nchumu wun'wana ni wun'wana wu akiwa hi atomo.",
+    "Eka dyondzo atomo yi hlamuseriwa hi xifaniso."
+   ]
+  },
+  {
+   "word": "molekhuli",
+   "meaning": "ntlawa wa tiatomo leti khomelaneke",
+   "examples": [
+    "Moya wu na molekhuli yo tala.",
+    "Eka khimiya molekhuli yi kumiwa minkarhi yo tala.",
+    "Eka chati molekhuli yi vekiwa hi swirhendzevutana."
+   ]
+  },
+  {
+   "word": "eksperimente",
+   "meaning": "ku ringa mhaka hi maendlelo ku kuma ntiyiso",
+   "examples": [
+    "Namuntlha hi endla eksperimente ya munyu ni chukele.",
+    "Eka labhu eksperimente yi lava ku landzela milawu.",
+    "Tichara u yimisa eksperimente loko siku ri hela."
+   ]
+  },
+  {
+   "word": "densiti",
+   "meaning": "ku tika ka nchumu eka ndhawu leyitsongo",
+   "examples": [
+    "Eka sayense densiti yi pimiwa hi ku tekela swiphemu.",
+    "Mafurha ma na densiti ya le hansi.",
+    "Loko densiti yi tlakuka nchumu wu tika ngopfu."
+   ]
+  },
+  {
+   "word": "vholumu",
+   "meaning": "ndhawu leyi tekiwaka hi nchumu",
+   "examples": [
+    "Xibya lexi xi ni vholumu leyikulu.",
+    "Hi kuma vholumu hi milawu ya tinhlayo.",
+    "Loko moya wu hisa vholumu yi engeteleka."
+   ]
+  },
+  {
+   "word": "minerali",
+   "meaning": "nchumu wa ntumbuluko lowu humaka ehansi",
+   "examples": [
+    "Swakudya swi ni minerali yo laveka emirini.",
+    "Emaribyeni ku kumeka minerali yo tala.",
+    "Eka jioloji minerali yi vekiwa hi mitlawa."
+   ]
+  },
+  {
+   "word": "fotosinthesisi",
+   "meaning": "endlelo ro endla swakudya hi ku vonakala ni moya",
+   "examples": [
+    "Mahluka ma endla fotosinthesisi hi ku vonakala.",
+    "Eka sayense fotosinthesisi yi hlamusela swakudya swa mahluka.",
+    "Loko ku ri munyama fotosinthesisi yi hunguteka."
+   ]
+  },
+  {
+   "word": "ekwexini",
+   "meaning": "xivulwa xa tinhlayo lexi nga ni ku ringana",
+   "examples": [
+    "Eka tinhlayo ekwexini yi fanele ku ringana.",
+    "Hi veka letere eka ekwexini yin'wana.",
+    "Ekhirini ku tsariwe ekwexini yin'wana."
+   ]
+  },
+  {
+   "word": "reshiyo",
+   "meaning": "ku fananisa swiphemu swimbirhi hi tinhlayo",
+   "examples": [
+    "Eka xifaniso reshiyo ya vakapeni i yinene.",
+    "Hi kota hi reshiyo ku pimanisa swilo swimbirhi.",
+    "Eka recipe reshiyo ya fulawa ni chukele yi hlawuleka."
+   ]
+  },
+  {
+   "word": "probabiliti",
+   "meaning": "mpimo wa ku koteka ka mhaka ku endleka",
+   "examples": [
+    "Eka ndzayo probabiliti yi paluxa ku koteka ka nchumu.",
+    "Eka ntlangu probabiliti ya ku hlula yi le hansi.",
+    "Hi kota ku hlamusela probabiliti hi xifaniso."
+   ]
+  },
+  {
+   "word": "variyabulu",
+   "meaning": "letere kumbe xikombiso lexi yimelaka nhlayo",
+   "examples": [
+    "Eka ekwexini variyabulu yi yimela nhlayo.",
+    "Leterexi x i variyabulu eka xivulwa lexi.",
+    "Loko variyabulu yi hundzuka vuyelo byi hundzuka."
+   ]
+  },
+  {
+   "word": "girafu",
+   "meaning": "xifaniso lexi paluxaka vuxaka bya tinhlayo",
+   "examples": [
+    "Eka ntirho girafu yi endla vuxaka bya tinhlayo byi vonaka.",
+    "Eka pheji girafu leyi yi ni mitila yimbirhi.",
+    "Ekhompyuteni ku hume girafu leyintshwa."
+   ]
+  },
+  {
+   "word": "peresente",
+   "meaning": "xiphemu xa dzana hinkwaro",
+   "examples": [
+    "Eka xikweleti peresente yi paluxa ku engeteleka.",
+    "Leswi i peresente ya lava fikeleke.",
+    "Hi fananisa peresente ni reshiyo."
+   ]
+  },
+  {
+   "word": "fomula",
+   "meaning": "ndlela yo tsala vuxaka bya sayense kumbe tinhlayo",
+   "examples": [
+    "Eka sayense fomula yi olovisa vuxaka byo tsariwa.",
+    "Eka khimiya fomula yin'wana yi na maletere ni tinhlayo.",
+    "Ntirho lowu wu lava fomula leyi faneleke."
+   ]
+  },
+  {
+   "word": "populexini",
+   "meaning": "nhlayo ya vaaki va ndhawu yin'we",
+   "examples": [
+    "Eka ndhawu leyi populexini yi kula hi ku hatlisa.",
+    "Chati yi paluxa populexini hi mivala.",
+    "Ku tiva populexini swi olovisa makungu."
+   ]
+  },
+  {
+   "word": "xitirhisiwa",
+   "meaning": "nchumu lowu olovisaka ku endla ntirho",
+   "examples": [
+    "Xitirho lexi i xitirhisiwa xa labhu.",
+    "Ekhompyuteni xitirhisiwa lexi xi olovisa ntirho.",
+    "Mudyondzi u tlhela a veka xitirhisiwa etafoleni."
+   ]
+  },
+  {
+   "word": "khukhuleko",
+   "meaning": "ku susiwa ka vuandlalo hi mati kumbe moya",
+   "examples": [
+    "Moya lowukulu wu tisa khukhuleko emasin'wini.",
+    "Mahluka ma hunguta khukhuleko wa vuandlalo.",
+    "Eka jeografi khukhuleko yi khumba ndhawu hi malembe."
+   ]
+  },
+  {
+   "word": "silafalo",
+   "meaning": "ku thyakisa swilo swa ntumbuluko",
+   "examples": [
+    "Feme yi tisa silafalo emoyeni.",
+    "Eka muganga silafalo yi khumba vanhu.",
+    "Hi lava ku hunguta silafalo namuntlha."
+   ]
+  },
+  {
+   "word": "habitati",
+   "meaning": "ndhawu leyi xivumbiwa xi tshamaka eka yona",
+   "examples": [
+    "Xivumbiwa xin'wana xi lava habitati yo karhi.",
+    "Mahluka ma na habitati ya wona.",
+    "Ku onhaka ka habitati ku khumba swivumbiwa."
+   ]
+  },
+  {
+   "word": "ikhosisiteme",
+   "meaning": "swilo leswi hanyaka ni ndhawu ya swona swi tirha swin'we",
+   "examples": [
+    "Eka hlathi ikhosisiteme yi fanele yi tshama yi ringanile.",
+    "Swivumbiwa ni ndhawu swi endla ikhosisiteme yin'we.",
+    "Ku onhaka ka ikhosisiteme ku khumba vutomi."
+   ]
+  },
+  {
+   "word": "agumenti",
+   "meaning": "mavonelo lama seketeriwaka hi swivangelo",
+   "examples": [
+    "Eka mbulavulo agumenti yi fanele yi twala.",
+    "Eka tsalwa agumenti yinene yi seketeriwa hi swivangelo.",
+    "Hi ta xopaxopa agumenti leyi namuntlha."
+   ]
+  },
+  {
+   "word": "mitafora",
+   "meaning": "ku vitana nchumu hi vito ra wun'wana hi ku fananisa",
+   "examples": [
+    "Mutsari u veka mitafora ku nandzihisa tsalwa.",
+    "Eka rungula mitafora yi paluxa miehleketo.",
+    "Hi kota ku kuma mitafora eka tsalwa leri."
+   ]
+  },
+  {
+   "word": "makumu",
+   "meaning": "xiphemu xo hetelela xa mhaka kumbe tsalwa",
+   "examples": [
+    "Eka tsalwa makumu ma fanele ma twala.",
+    "Mudyondzi u veke makumu endzhaku ka mavonelo.",
+    "Hi fikile eka makumu ya nkanelo."
+   ]
+  },
+  {
+   "word": "nhlamuselo",
+   "meaning": "ku vula leswi mhaka yi vulaka swona",
+   "examples": [
+    "Eka papila nhlamuselo ya mhaka leyi yi le rivaleni.",
+    "Mudyondzi u nyike nhlamuselo leyinene ya xifaniso.",
+    "Hi kombela nhlamuselo yin'wana hi mhaka leyi."
+   ]
+  },
+  {
+   "word": "mavonelo",
+   "meaning": "leswi munhu a ehleketaka swona hi mhaka",
+   "examples": [
+    "Hi mhaka leyi mavonelo ya vanhu ma hambana.",
+    "Eka nkanelo mavonelo ya wena ma twala kahle.",
+    "Agumenti yi seketela mavonelo ya mutsari."
+   ]
+  },
+  {
+   "word": "vumbhoni",
+   "meaning": "leswi seketelaka leswaku mhaka i ntiyiso",
+   "examples": [
+    "Eka tsalwa vumbhoni byi nga seketela agumenti ya wena.",
+    "Mudyondzi u humese vumbhoni eka rungula leri.",
+    "Loko ku ri na vumbhoni mhaka yi twala."
+   ]
+  },
+  {
+   "word": "xopaxopa",
+   "meaning": "ku avula mhaka hi swiphemu leswaku yi twisiseka",
+   "examples": [
+    "Hi ta xopaxopa rungula leri namuntlha.",
+    "Mudyondzi a nga xopaxopa chati hi ndlela leyinene.",
+    "Loko hi xopaxopa tsalwa hi kuma miehleketo leyikulu."
+   ]
+  },
+  {
+   "word": "langutisisa",
+   "meaning": "ku vona nchumu hi ku kongoma swinene",
+   "examples": [
+    "Hi fanele ku langutisisa xifaniso lexi kahle.",
+    "Eka labhu hi ta langutisisa muhlovo lowu hundzukaka.",
+    "Ku langutisisa swilo swi endla ku vona swo tala."
+   ]
+  },
+  {
+   "word": "maendlelo",
+   "meaning": "magoza lama landzelanaka eka ntirho",
+   "examples": [
+    "Eka ntirho maendlelo ma fanele ma landzeleka.",
+    "Eka eksperimente maendlelo ma tsariwe eka pheji.",
+    "Ku tiva maendlelo swi olovisa ntirho."
+   ]
+  },
+  {
+   "word": "fananisa",
+   "meaning": "ku veka swilo swimbirhi leswaku ku vonaka vuxaka",
+   "examples": [
+    "Hi ta fananisa swifaniso swimbirhi.",
+    "Namuntlha hi ta fananisa mivala leyi hi vona ku hambana.",
+    "Loko hi fananisa swivulwa hi vona vuxaka."
+   ]
+  },
+  {
+   "word": "lavisisa",
+   "meaning": "ku lava leswi engetelekeke hi mhaka",
+   "examples": [
+    "Hi fanele ku lavisisa mhaka leyi hi vuenti.",
+    "Mudyondzi u rhandza ku lavisisa swilo leswintshwa.",
+    "Ku lavisisa swivangelo swi endla mhaka yi vonaka."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "xiringanyeto",
+   "meaning": "mianakanyo ya ku sungula leyi kambisisiwaka hi vumbhoni.",
+   "examples": [
+    "Eka phurojeke ya sayense, xiringanyeto xi tsariwe ku sungula.",
+    "Mudyondzisi u kombele leswaku xiringanyeto xi seketeleriwa hi leswi voniweke.",
+    "Loko xiringanyeto xi nga twali, ku kambisisa ka nonoka."
+   ]
+  },
+  {
+   "word": "khatalisita",
+   "meaning": "xilo lexi hatlisaka ku cinca handle ko hela xona.",
+   "examples": [
+    "Eka laboretri, khatalisita yi hatlisile ku cinca ka swilo.",
+    "Mudyondzisi u te khatalisita a yi heli hi ku olova.",
+    "Eka xivutiso lexi, khatalisita yi fanele ku tiviwa hi ntirho wa yona."
+   ]
+  },
+  {
+   "word": "reakixini",
+   "meaning": "ku cinca ka swilo loko swi hlangana.",
+   "examples": [
+    "Loko swilo sweswo swi hlangana, reakixini yi va kona.",
+    "Tsalwa ra khemisitiri ri hlamusela reakixini hi swifaniso.",
+    "Vadyondzi va kambise reakixini eka ndhawu yo lawuleka."
+   ]
+  },
+  {
+   "word": "elemenete",
+   "meaning": "muxaka wa nchumu lowu nga si hlanganisiwangiki na wun'wana.",
+   "examples": [
+    "Oksijini i elemenete ya nkoka eka moya.",
+    "Nongonoko wa khemisitiri wu kombisa elemenete yin'wana ni yin'wana.",
+    "Elemenete yin'we a yi fani ni khomphawundi."
+   ]
+  },
+  {
+   "word": "khomphawundi",
+   "meaning": "nchumu lowu vumbiweke hi ku hlangana ka ti-elemenete.",
+   "examples": [
+    "Eka dyondzo ya khemisitiri, khomphawundi yi hambana ni elemenete.",
+    "Swakudya swin'wana swi na khomphawundi yo karhi.",
+    "Mudyondzi u hlamuserile khomphawundi hi xikombiso xo olova."
+   ]
+  },
+  {
+   "word": "presha",
+   "meaning": "ntikelo lowu endliwaka eka ndhawu kumbe nchumu.",
+   "examples": [
+    "Loko moya wu tsindziyela, presha yi engeteleka.",
+    "Mudyondzisi u hlamuserile presha ya gasi hi xikombiso.",
+    "Eka tanka, presha yi kucetela ku huma ka gasi."
+   ]
+  },
+  {
+   "word": "fankixini",
+   "meaning": "nawu lowu hlanganisaka minxavo hi ndlela yo karhi.",
+   "examples": [
+    "Eka alijebura, fankixini yi vula vuxaka bya minxavo.",
+    "Mudyondzi u kume fankixini leyi fanelaka minxavo leyi nyikiweke.",
+    "Loko fankixini yi cinca, mbuyelo wu tlhela wu cinca."
+   ]
+  },
+  {
+   "word": "khofixiyente",
+   "meaning": "nhlayo leyi andzaka kumbe hungutaka xiphemu xa alijebura.",
+   "examples": [
+    "Eka xibalo lexi, khofixiyente yi le emahlweni ka leta.",
+    "Mudyondzi u hundzuluxe khofixiyente leswaku ku olova ku hlaya.",
+    "Loko khofixiyente yi kula, mbuyelo wa xibalo wu cinceka."
+   ]
+  },
+  {
+   "word": "khonstante",
+   "meaning": "nhlayo leyi nga cinci loko ku hlayiwa.",
+   "examples": [
+    "Eka mbulavulo lowu, khonstante a yi cinci.",
+    "Mudyondzi u vone khonstante ekusuhi ni leta.",
+    "Loko ku hlayiwa, khonstante yi tshama yi ri yin'we."
+   ]
+  },
+  {
+   "word": "eksponente",
+   "meaning": "nhlayo leyi vulaka ku andzisiwa ka xisekelo hi xoxe.",
+   "examples": [
+    "Eka 2³, eksponente i nhlayo leyi nga henhla.",
+    "Mudyondzi u tsarile eksponente hi ndlela leyi faneleke.",
+    "Loko eksponente yi kula, mbuyelo wu hatla wu kula."
+   ]
+  },
+  {
+   "word": "sekhense",
+   "meaning": "nongonoko wa swilo leswi landzelelana.",
+   "examples": [
+    "Tinhlayo leti ti endla sekhense leyi landzelelaka.",
+    "Mudyondzi u fanele ku kuma nawu wa sekhense.",
+    "Eka dyondzo ya tinhlayo, sekhense yi pfuna ku vona ndlela."
+   ]
+  },
+  {
+   "word": "logaritimi",
+   "meaning": "nhlayo leyi humesiwaka hi matimba ya xisekelo lexi tivariweke.",
+   "examples": [
+    "Eka matirhiselo ya sayense, logaritimi yi pfuna ku olovisa ku hlaya.",
+    "Mudyondzi u tirhisile logaritimi eka xibalo xa matimba.",
+    "Loko xisekelo xi tiviwa, logaritimi yi nga kumeka."
+   ]
+  },
+  {
+   "word": "mphakelo",
+   "meaning": "ku tisiwa ka leswi lavekaka eka vanhu kumbe tindhawu.",
+   "examples": [
+    "Eka ikhonomi, mphakelo wu khumba nxavo.",
+    "Mphakelo wa swakudya wu fanele ku ringana eka ndhawu.",
+    "Loko mphakelo wu hunguta, xilaveko xi nga tlula leswi kumekaka."
+   ]
+  },
+  {
+   "word": "xilaveko",
+   "meaning": "swilo leswi vanhu kumbe bindzu swi swi lavaka.",
+   "examples": [
+    "Eka makete, xilaveko xi cinca hi nkarhi.",
+    "Loko xilaveko xi kula, nxavo wu tala ku tlakuka.",
+    "Mudyondzisi u hlamuserile xilaveko hi xikombiso xa siku."
+   ]
+  },
+  {
+   "word": "bajete",
+   "meaning": "pulani ya matirhiselo ya mali eka nkarhi wo karhi.",
+   "examples": [
+    "Ndyangu wu endle bajete ya n'hweti leyi taka.",
+    "Eka bindzu, bajete yi pfuna ku lawula mali.",
+    "Mudyondzi u dyondzile ndlela yo endla bajete leyi twalaka."
+   ]
+  },
+  {
+   "word": "inivhesimente",
+   "meaning": "ku veka mali leswaku yi vuyisa leswi engetelekeke.",
+   "examples": [
+    "Inivhesimente leyinene yi nga vuyisa mali hi nkarhi.",
+    "Eka ikhonomi, inivhesimente yi pfuna ku kurisa bindzu.",
+    "Mudyondzisi u humesile xikombiso xa inivhesimente eka vurimi."
+   ]
+  },
+  {
+   "word": "mbangu",
+   "meaning": "ndhawu ni swilo hinkwaswo leswi rhendzeleke vutomi.",
+   "examples": [
+    "Vanhu hinkwavo va fanele ku sirhelela mbangu.",
+    "Nsila leyi lahliwaka hi ndlela yo biha yi onha mbangu.",
+    "Eka tidyondzo, mbangu wu kucetela vutomi bya swilo leswi hanyaka."
+   ]
+  },
+  {
+   "word": "efisiyense",
+   "meaning": "ku endla ntirho kahle hi nkarhi kumbe swilo switsongo.",
+   "examples": [
+    "Eka bindzu, efisiyense yi hunguta ku onhiwa ka switirho.",
+    "Mudyondzi u fanerile ku hlamusela efisiyense hi marito ya yena.",
+    "Loko efisiyense yi antswa, mali yi tirhisiwa kahle."
+   ]
+  },
+  {
+   "word": "mongo",
+   "meaning": "mhaka leyikulu leyi tsalwa ri yi tlakusaka.",
+   "examples": [
+    "Eka novhele, mongo wu humela hi swiendlo swa vatlangi.",
+    "Mudyondzisi u vutisile mongo wa tsalwa.",
+    "Loko mongo wu twisisiwa, ku hlaya ku olova."
+   ]
+  },
+  {
+   "word": "xihlekiso",
+   "meaning": "rito kumbe xiyimo lexi vulaka swo hambana ni leswi vonakaka.",
+   "examples": [
+    "Mutsari u tirhisile xihlekiso ku paluxa ku kanetana ka munhu.",
+    "Eka tsalwa leri, xihlekiso xi endla marito ma twala ngopfu.",
+    "Mudyondzi u kume xihlekiso endzhaku ka ku hlaya hi vukheta."
+   ]
+  },
+  {
+   "word": "muvulavuri",
+   "meaning": "munhu loyi a rungulaka kumbe a hlamuselaka leswi humelelaka.",
+   "examples": [
+    "Eka tsalwa, muvulavuri u hi byela leswi humelelaka.",
+    "Loko muvulavuri a tshembeka, muhlayi wa twisisa kahle.",
+    "Mudyondzisi u vutise leswaku muvulavuri i mani."
+   ]
+  },
+  {
+   "word": "pholoto",
+   "meaning": "ndlela leyi swiendlo swa tsalwa swi landzelanaka ha yona.",
+   "examples": [
+    "Pholoto ya novhele yi sungula hi mhaka yo olova.",
+    "Mudyondzi u hlamuserile pholoto hi magoza.",
+    "Loko pholoto yi akiwa kahle, tsalwa ri tsakisela muhlayi."
+   ]
+  },
+  {
+   "word": "xifaniso",
+   "meaning": "rito kumbe xivulwa lexi vumbaka mivono emiehleketweni.",
+   "examples": [
+    "Mutsari u tirhisile xifaniso ku tiyisa mongo.",
+    "Eka xivulwa lexi, xifaniso xi endla mianakanyo yi vonakala.",
+    "Mudyondzi u kume xifaniso xa ntumbuluko eka tsalwa."
+   ]
+  },
+  {
+   "word": "toloka",
+   "meaning": "humesa nhlamulo ya leswi marito kumbe swikombiso swi vulaka.",
+   "examples": [
+    "Mudyondzisi u te: toloka marito lama.",
+    "Loko u hlaya xitsalwana, toloka leswi swi nga tumbela.",
+    "Eka ku tsala ka wena, toloka xifaniso lexi nyikeriweke."
+   ]
+  },
+  {
+   "word": "seketela",
+   "meaning": "nyika xivangelo kumbe vumbhoni bya ku tiyisa mhaka.",
+   "examples": [
+    "Eka mhaka leyi, seketela vonelo ra wena hi swivangelo.",
+    "Mudyondzisi u tsundzuxe vadyondzi leswaku seketela timhaka hi vumbhoni.",
+    "Loko u kaneta, seketela marito ya wena hi xikombiso."
+   ]
+  },
+  {
+   "word": "sola",
+   "meaning": "kombisa leswi nga fambiki kahle eka mhaka.",
+   "examples": [
+    "Loko u hlaya tsalwa, sola matlhelo lama nga oloviki.",
+    "Eka nkanelo wa kilasi, sola mianakanyo hi ndlela ya xichavo.",
+    "Mudyondzisi u te: sola tsalwa leri hi swivangelo."
+   ]
+  },
+  {
+   "word": "boha",
+   "meaning": "fikelela makumu endzhaku ka ku ehleketa.",
+   "examples": [
+    "Endzhaku ka mbhurisano, boha leswaku hi yihi ndlela leyinene.",
+    "Loko u ri karhi u hlaya, boha mongo wa tsalwa.",
+    "Eka ku tsala ka wena, boha hi ku tirhisa vumbhoni."
+   ]
+  },
+  {
+   "word": "xitandzhaku",
+   "meaning": "mhangu leyi landzelaka endzhaku ka xiendlo kumbe xiyimo.",
+   "examples": [
+    "Ku nga lunghiseki ka ntirho ku ni xitandzhaku eka mbuyelo.",
+    "Mudyondzisi u hlamuserile xitandzhaku xa ku onha mbangu.",
+    "Eka tsalwa leri, xitandzhaku xi landzela xivangelo hi ku kongoma."
+   ]
+  },
+  {
+   "word": "xivangelo",
+   "meaning": "mhaka leyi endlaka leswaku nchumu wu humelela.",
+   "examples": [
+    "Mudyondzi u nyikile xivangelo xa nhlamulo ya yena.",
+    "Eka dyondzo ya sayense, xivangelo xi fanele ku twala.",
+    "Loko xivangelo xi ri erivaleni, mhaka yi twisiseka."
+   ]
+  },
+  {
+   "word": "nkumbetelo",
+   "meaning": "miehleketo leyi amukeriwaka handle ka vumbhoni lebyi heleleke.",
+   "examples": [
+    "Mudyondzi u humesile nkumbetelo emahlweni ka vumbhoni hinkwabyo.",
+    "Eka mbhurisano, nkumbetelo wu fanele ku kambisisiwa hi vukheta.",
+    "Loko nkumbetelo wu nga seketeleriwi, wu nga va wu hoxekile."
+   ]
+  },
+  {
+   "word": "xiyimo",
+   "meaning": "ku va njhani ka nchumu eka nkarhi wo karhi.",
+   "examples": [
+    "Eka ndhawu, xiyimo xa ikhonomi xi nga cinca hi nkarhi.",
+    "Mudyondzisi u hlamuserile xiyimo xa gasi loko ri hisiwa.",
+    "Loko xiyimo xi cinca, ndlela ya ntirho yi tlhela yi cinca."
+   ]
+  },
+  {
+   "word": "masungulo",
+   "meaning": "timhaka letikulu leti akaka dyondzo kumbe ntirho.",
+   "examples": [
+    "Eka dyondzo ya khemisitiri, masungulo ma fanele ku twisisiwa ku sungula.",
+    "Mudyondzi u tlhelela eka masungulo loko mhaka yi tika.",
+    "Loko masungulo ma tiyile, ku ya emahlweni ka olova."
+   ]
+  }
+ ]
+}

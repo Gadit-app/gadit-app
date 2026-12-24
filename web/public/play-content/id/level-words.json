@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "pelajaran",
+   "meaning": "Waktu saat guru menjelaskan hal baru di sekolah.",
+   "examples": [
+    "Hari ini ada pelajaran baru.",
+    "Aku suka pelajaran menggambar.",
+    "Setelah istirahat, pelajaran lanjut lagi."
+   ]
+  },
+  {
+   "word": "angka",
+   "meaning": "Tanda untuk menunjukkan banyak atau urutan.",
+   "examples": [
+    "Adi menulis angka di buku.",
+    "Kami mengenal angka sampai seratus.",
+    "Guru menunjuk angka di papan."
+   ]
+  },
+  {
+   "word": "musim",
+   "meaning": "Masa dalam setahun dengan cuaca tertentu.",
+   "examples": [
+    "Di negeri kita ada musim hujan.",
+    "Daun mudah kering saat musim kemarau.",
+    "Guru bercerita tentang musim di dunia."
+   ]
+  },
+  {
+   "word": "genangan",
+   "meaning": "Air yang berkumpul di permukaan tanah.",
+   "examples": [
+    "Ada genangan di halaman sekolah.",
+    "Sepatuku kena genangan air.",
+    "Kami melompati genangan di jalan."
+   ]
+  },
+  {
+   "word": "berani",
+   "meaning": "Tidak mudah takut saat melakukan hal yang benar.",
+   "examples": [
+    "Rina berani tampil di depan.",
+    "Anak berani mengakui salah.",
+    "Kakakku berani naik sepeda sendiri."
+   ]
+  },
+  {
+   "word": "hitung",
+   "meaning": "Menentukan banyaknya sesuatu dengan angka.",
+   "examples": [
+    "Ayo hitung kelereng itu.",
+    "Kami belajar hitung di papan.",
+    "Tolong hitung sampai sepuluh."
+   ]
+  },
+  {
+   "word": "halaman",
+   "meaning": "Sisi pada lembaran buku.",
+   "examples": [
+    "Buka halaman lima.",
+    "Aku menulis di halaman terakhir.",
+    "Gambar itu ada di halaman dua."
+   ]
+  },
+  {
+   "word": "papan",
+   "meaning": "Lembaran keras dari kayu atau bahan lain.",
+   "examples": [
+    "Guru menulis di papan.",
+    "Kami melihat gambar di papan.",
+    "Paku menempel pada papan."
+   ]
+  },
+  {
+   "word": "penghapus",
+   "meaning": "Alat untuk menghilangkan tulisan pensil.",
+   "examples": [
+    "Aku meminjam penghapus Rani.",
+    "Penggaris dan penghapus ada di kotak.",
+    "Guru mengambil penghapus dari meja."
+   ]
+  },
+  {
+   "word": "jendela",
+   "meaning": "Bagian dinding yang bisa dibuka untuk udara dan cahaya.",
+   "examples": [
+    "Aku membuka jendela pagi ini.",
+    "Burung hinggap dekat jendela.",
+    "Tirai ada di samping jendela."
+   ]
+  },
+  {
+   "word": "lonceng",
+   "meaning": "Alat yang berbunyi nyaring saat digerakkan.",
+   "examples": [
+    "Suara lonceng terdengar pagi.",
+    "Kami masuk saat lonceng berbunyi.",
+    "Di sepeda ada lonceng kecil."
+   ]
+  },
+  {
+   "word": "antre",
+   "meaning": "Berdiri menunggu giliran bersama orang lain.",
+   "examples": [
+    "Kami antre di kantin.",
+    "Anak-anak antre dengan rapi.",
+    "Ibu guru meminta kami antre."
+   ]
+  },
+  {
+   "word": "istirahat",
+   "meaning": "Waktu untuk berhenti belajar dan melepas lelah.",
+   "examples": [
+    "Saat istirahat kami makan bekal.",
+    "Bel berbunyi tanda istirahat.",
+    "Setelah istirahat kami masuk lagi."
+   ]
+  },
+  {
+   "word": "tugas",
+   "meaning": "Pekerjaan yang diberikan guru untuk dikerjakan murid.",
+   "examples": [
+    "Aku mengerjakan tugas malam ini.",
+    "Guru memberi tugas menulis.",
+    "Kakak selesai tugas lebih dulu."
+   ]
+  },
+  {
+   "word": "jawaban",
+   "meaning": "Kata atau hasil yang benar untuk suatu pertanyaan.",
+   "examples": [
+    "Aku menulis jawaban di buku.",
+    "Guru memeriksa jawaban kami.",
+    "Menurutku jawaban itu benar."
+   ]
+  },
+  {
+   "word": "bentuk",
+   "meaning": "Rupa atau wujud suatu benda.",
+   "examples": [
+    "Kue ini punya bentuk bintang.",
+    "Guru menggambar bentuk di papan.",
+    "Kami belajar bentuk lingkaran."
+   ]
+  },
+  {
+   "word": "garis",
+   "meaning": "Goresan panjang yang lurus atau melengkung.",
+   "examples": [
+    "Adi membuat garis lurus.",
+    "Guru menarik garis di papan.",
+    "Buku ini penuh garis tipis."
+   ]
+  },
+  {
+   "word": "lingkaran",
+   "meaning": "Bentuk bulat yang ujungnya bertemu.",
+   "examples": [
+    "Aku menggambar lingkaran besar.",
+    "Tutup botol berbentuk lingkaran.",
+    "Di buku ada lingkaran kecil."
+   ]
+  },
+  {
+   "word": "kebun",
+   "meaning": "Tanah tempat menanam sayur, buah, atau tanaman lain.",
+   "examples": [
+    "Kakek bekerja di kebun.",
+    "Kami melihat kupu-kupu di kebun.",
+    "Tomat tumbuh di kebun."
+   ]
+  },
+  {
+   "word": "sungai",
+   "meaning": "Aliran air besar di alam.",
+   "examples": [
+    "Perahu kecil ada di sungai.",
+    "Air sungai mengalir deras.",
+    "Kami melihat batu di sungai."
+   ]
+  },
+  {
+   "word": "lumpur",
+   "meaning": "Tanah basah yang lembek.",
+   "examples": [
+    "Sandalku terkena lumpur.",
+    "Jalan menjadi lumpur setelah hujan.",
+    "Anak bebek suka bermain di lumpur."
+   ]
+  },
+  {
+   "word": "petir",
+   "meaning": "Kilat dengan bunyi keras dari langit.",
+   "examples": [
+    "Kami masuk saat petir terdengar.",
+    "Suara petir membuat anjing bersembunyi.",
+    "Langit gelap lalu petir datang."
+   ]
+  },
+  {
+   "word": "payung",
+   "meaning": "Alat untuk melindungi kepala dari air atau sinar matahari.",
+   "examples": [
+    "Aku memakai payung saat gerimis.",
+    "Hari ini payung itu berwarna hijau.",
+    "Nina membawa payung ke sekolah."
+   ]
+  },
+  {
+   "word": "gigi",
+   "meaning": "Bagian keras di dalam mulut untuk mengunyah makanan.",
+   "examples": [
+    "Aku menyikat gigi setiap pagi.",
+    "Dokter memeriksa gigi anak itu.",
+    "Adik melihat gigi di cermin."
+   ]
+  },
+  {
+   "word": "sarapan",
+   "meaning": "Makan pada pagi hari.",
+   "examples": [
+    "Aku sarapan sebelum berangkat.",
+    "Nasi goreng jadi menu sarapan hari ini.",
+    "Kami duduk bersama saat sarapan."
+   ]
+  },
+  {
+   "word": "sepatu",
+   "meaning": "Alas kaki yang menutupi telapak dan punggung kaki.",
+   "examples": [
+    "Aku mengikat tali sepatu.",
+    "Di rak ada sepatu baru.",
+    "Kakiku basah karena sepatu bocor."
+   ]
+  },
+  {
+   "word": "tetangga",
+   "meaning": "Orang yang tinggal dekat tempat kita.",
+   "examples": [
+    "Kami menyapa tetangga setiap pagi.",
+    "Anak tetangga suka bermain bersama.",
+    "Ibu memberi kue kepada tetangga."
+   ]
+  },
+  {
+   "word": "trotoar",
+   "meaning": "Jalan kecil di sisi jalan raya untuk orang berjalan.",
+   "examples": [
+    "Kami berjalan di trotoar.",
+    "Pedagang itu berdiri dekat trotoar.",
+    "Daun kering jatuh ke trotoar."
+   ]
+  },
+  {
+   "word": "lampu",
+   "meaning": "Alat yang mengeluarkan cahaya.",
+   "examples": [
+    "Ayah menyalakan lampu teras.",
+    "Kupu-kupu malam mendekati lampu.",
+    "Kami mematikan lampu sebelum tidur."
+   ]
+  },
+  {
+   "word": "pasar",
+   "meaning": "Tempat banyak orang menjual dan membeli barang.",
+   "examples": [
+    "Ibu pergi ke pasar pagi-pagi.",
+    "Di pasar ada banyak sayur.",
+    "Kami membeli buah di pasar."
+   ]
+  },
+  {
+   "word": "sedih",
+   "meaning": "Merasa tidak gembira karena sesuatu.",
+   "examples": [
+    "Aku sedih saat pensil patah.",
+    "Wajahnya sedih pagi ini.",
+    "Jangan sedih, nanti kita coba lagi."
+   ]
+  },
+  {
+   "word": "marah",
+   "meaning": "Merasa sangat kesal karena sesuatu.",
+   "examples": [
+    "Ibu tidak marah lagi.",
+    "Jangan marah karena kalah.",
+    "Wajah Deni tampak marah."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "kalimat",
+   "meaning": "Gabungan kata yang menyampaikan pikiran lengkap.",
+   "examples": [
+    "Guru menulis kalimat di kertas besar",
+    "Aku membaca kalimat dengan suara jelas",
+    "Di layar ada kalimat sangat pendek"
+   ]
+  },
+  {
+   "word": "cerita",
+   "meaning": "Kisah tentang suatu kejadian.",
+   "examples": [
+    "Nenek membacakan cerita sore ini",
+    "Kami menulis cerita tentang taman",
+    "Dalam majalah ada cerita lucu"
+   ]
+  },
+  {
+   "word": "sajak",
+   "meaning": "Karangan pendek dengan bunyi yang indah.",
+   "examples": [
+    "Kakak membaca sajak di depan teman",
+    "Guru meminta sajak bertema alam",
+    "Aku suka bunyi dalam sajak"
+   ]
+  },
+  {
+   "word": "paragraf",
+   "meaning": "Bagian tulisan yang terdiri atas beberapa kalimat.",
+   "examples": [
+    "Tugas itu berisi satu paragraf pendek",
+    "Setiap paragraf dimulai sedikit ke dalam",
+    "Aku memahami paragraf pertama dengan baik"
+   ]
+  },
+  {
+   "word": "jumlah",
+   "meaning": "Banyaknya seluruh benda atau nilai.",
+   "examples": [
+    "Guru menulis jumlah buah di tabel",
+    "Kami mencari jumlah kelereng bersama",
+    "Di bawah soal ada jumlah yang benar"
+   ]
+  },
+  {
+   "word": "setengah",
+   "meaning": "Satu dari dua bagian yang sama besar.",
+   "examples": [
+    "Bibi memberi setengah bagian kue",
+    "Kami minum setengah gelas air",
+    "Lingkaran itu diarsir setengah bagian"
+   ]
+  },
+  {
+   "word": "ukur",
+   "meaning": "Menentukan panjang, berat, atau isi dengan alat.",
+   "examples": [
+    "Ayo ukur panjang tali ini",
+    "Kami diminta ukur lebar lapangan",
+    "Coba ukur tinggi pot itu"
+   ]
+  },
+  {
+   "word": "pecahan",
+   "meaning": "Bilangan yang menunjukkan bagian dari keseluruhan.",
+   "examples": [
+    "Guru menjelaskan pecahan dengan gambar",
+    "Soal ini memakai pecahan sederhana",
+    "Aku menulis pecahan di kotak kecil"
+   ]
+  },
+  {
+   "word": "jarak",
+   "meaning": "Ruang di antara dua tempat.",
+   "examples": [
+    "Peta itu menunjukkan jarak antar kota",
+    "Kami menghitung jarak dari sekolah ke taman",
+    "Jarak dua tiang cukup jauh"
+   ]
+  },
+  {
+   "word": "timbangan",
+   "meaning": "Alat untuk mengetahui berat benda.",
+   "examples": [
+    "Pedagang memakai timbangan untuk buah",
+    "Di dapur ada timbangan kecil",
+    "Jarum timbangan berhenti di nomor lima"
+   ]
+  },
+  {
+   "word": "serangga",
+   "meaning": "Hewan kecil yang berkaki enam.",
+   "examples": [
+    "Kupu-kupu adalah serangga yang cantik",
+    "Anak itu melihat serangga di daun",
+    "Kami belajar tentang serangga di taman"
+   ]
+  },
+  {
+   "word": "biji",
+   "meaning": "Bagian kecil pada tumbuhan yang bisa tumbuh menjadi tanaman baru.",
+   "examples": [
+    "Petani menanam biji di ladang",
+    "Mangga punya biji besar",
+    "Dalam pot ada biji yang baru tumbuh"
+   ]
+  },
+  {
+   "word": "akar",
+   "meaning": "Bagian tumbuhan yang biasanya berada di dalam tanah.",
+   "examples": [
+    "Wortel memiliki akar di dalam tanah",
+    "Air diserap akar tumbuhan",
+    "Kami melihat akar saat menanam"
+   ]
+  },
+  {
+   "word": "cuaca",
+   "meaning": "Keadaan udara pada suatu waktu.",
+   "examples": [
+    "Pagi ini cuaca sangat cerah",
+    "Layar itu menampilkan cuaca hari ini",
+    "Cuaca berubah saat sore tiba"
+   ]
+  },
+  {
+   "word": "peta",
+   "meaning": "Gambar wilayah dengan tanda tertentu.",
+   "examples": [
+    "Guru membawa peta Indonesia",
+    "Kami melihat peta di dinding",
+    "Arah utara ada di atas peta"
+   ]
+  },
+  {
+   "word": "desa",
+   "meaning": "Daerah tempat tinggal penduduk yang tidak besar.",
+   "examples": [
+    "Kakek tinggal di desa yang tenang",
+    "Jalan menuju desa sangat ramai",
+    "Kami membaca tentang desa di majalah"
+   ]
+  },
+  {
+   "word": "pulau",
+   "meaning": "Daratan yang dikelilingi air.",
+   "examples": [
+    "Kapal menuju pulau kecil",
+    "Peta menunjukkan letak pulau besar",
+    "Air laut mengelilingi pulau itu"
+   ]
+  },
+  {
+   "word": "danau",
+   "meaning": "Air luas yang dikelilingi daratan.",
+   "examples": [
+    "Kami melihat danau dari bukit",
+    "Air di danau tampak tenang",
+    "Peta itu menandai danau besar"
+   ]
+  },
+  {
+   "word": "makna",
+   "meaning": "Arti dari kata, kalimat, atau tanda.",
+   "examples": [
+    "Guru menjelaskan makna kata sulit",
+    "Aku mencari makna dari tanda itu",
+    "Setiap warna punya makna berbeda"
+   ]
+  },
+  {
+   "word": "tokoh",
+   "meaning": "Pelaku penting dalam cerita.",
+   "examples": [
+    "Dalam cerita ada tokoh utama",
+    "Kami menggambar tokoh yang lucu",
+    "Guru bertanya tentang tokoh favorit"
+   ]
+  },
+  {
+   "word": "judul",
+   "meaning": "Nama suatu tulisan atau karya.",
+   "examples": [
+    "Tulisan itu memiliki judul pendek",
+    "Aku menulis judul di bagian atas",
+    "Guru meminta judul yang menarik"
+   ]
+  },
+  {
+   "word": "sabar",
+   "meaning": "Tetap tenang saat menunggu atau menghadapi kesulitan.",
+   "examples": [
+    "Aku tetap sabar saat menunggu",
+    "Orang itu sabar mendengarkan teman",
+    "Kita perlu sabar ketika belajar"
+   ]
+  },
+  {
+   "word": "sopan",
+   "meaning": "Berlaku baik dan menghormati orang lain.",
+   "examples": [
+    "Siswa sopan saat berbicara",
+    "Kita harus sopan kepada orang tua",
+    "Ucapan sopan membuat suasana nyaman"
+   ]
+  },
+  {
+   "word": "rajin",
+   "meaning": "Sering melakukan pekerjaan atau belajar dengan sungguh-sungguh.",
+   "examples": [
+    "Ia rajin membaca setiap pagi",
+    "Anak itu rajin berlatih menulis",
+    "Murid rajin datang tepat waktu"
+   ]
+  },
+  {
+   "word": "teliti",
+   "meaning": "Hati-hati agar tidak ada yang terlewat atau salah.",
+   "examples": [
+    "Kamu harus teliti saat menyalin kata",
+    "Guru memuji kerja teliti itu",
+    "Anak teliti jarang membuat kesalahan"
+   ]
+  },
+  {
+   "word": "memilih",
+   "meaning": "Menentukan satu atau beberapa yang diinginkan.",
+   "examples": [
+    "Aku memilih warna hijau",
+    "Kami memilih gambar yang tepat",
+    "Mereka memilih jalan yang aman"
+   ]
+  },
+  {
+   "word": "mencari",
+   "meaning": "Berusaha menemukan sesuatu.",
+   "examples": [
+    "Aku mencari koin di lantai",
+    "Kami mencari kata di kamus",
+    "Mereka mencari jalan pulang"
+   ]
+  },
+  {
+   "word": "menyalin",
+   "meaning": "Menulis ulang sama seperti contoh.",
+   "examples": [
+    "Siswa menyalin kalimat ke kertas",
+    "Aku menyalin daftar dari layar",
+    "Kami menyalin catatan dengan rapi"
+   ]
+  },
+  {
+   "word": "mencatat",
+   "meaning": "Menulis hal penting agar tidak lupa.",
+   "examples": [
+    "Ketua kelompok mencatat hasil diskusi",
+    "Aku mencatat alamat pada kartu",
+    "Guru meminta kami mencatat kata baru"
+   ]
+  },
+  {
+   "word": "memeriksa",
+   "meaning": "Melihat dengan saksama untuk mengetahui keadaan atau kebenaran.",
+   "examples": [
+    "Guru memeriksa pekerjaan murid",
+    "Aku memeriksa isi kotak",
+    "Petugas memeriksa tiket di gerbang"
+   ]
+  },
+  {
+   "word": "membandingkan",
+   "meaning": "Melihat persamaan dan perbedaan antara dua hal atau lebih.",
+   "examples": [
+    "Kami membandingkan dua gambar",
+    "Soal ini meminta membandingkan panjang tali",
+    "Mereka membandingkan warna daun"
+   ]
+  },
+  {
+   "word": "mengumpulkan",
+   "meaning": "Membawa banyak benda ke satu tempat.",
+   "examples": [
+    "Siswa mengumpulkan daun kering",
+    "Kami mengumpulkan lembar kerja sore ini",
+    "Petani mengumpulkan biji di keranjang"
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "ringkasan",
+   "meaning": "Tulisan pendek yang memuat isi pokok bacaan.",
+   "examples": [
+    "Aku menulis ringkasan dari bacaan sains.",
+    "Guru meminta ringkasan sebelum diskusi.",
+    "Kami selesai membuat ringkasan pagi ini."
+   ]
+  },
+  {
+   "word": "adjektiva",
+   "meaning": "Jenis kata yang menerangkan keadaan atau ciri sesuatu.",
+   "examples": [
+    "Kata tinggi termasuk adjektiva dalam bahasa Indonesia.",
+    "Kami mencari adjektiva pada teks deskripsi.",
+    "Guru menjelaskan fungsi adjektiva hari ini."
+   ]
+  },
+  {
+   "word": "sinonim",
+   "meaning": "Kata yang punya arti mirip dengan kata lain.",
+   "examples": [
+    "Murid mencari sinonim dari kata cepat.",
+    "Di kamus ada sinonim untuk banyak kata.",
+    "Permainan ini meminta sinonim yang tepat."
+   ]
+  },
+  {
+   "word": "antonim",
+   "meaning": "Kata yang punya arti berlawanan dengan kata lain.",
+   "examples": [
+    "Kami menulis antonim dari kata tinggi.",
+    "Permainan bahasa tentang antonim sangat seru.",
+    "Guru memberi contoh antonim hari ini."
+   ]
+  },
+  {
+   "word": "pembilang",
+   "meaning": "Angka di bagian atas pada penulisan bilangan pecah.",
+   "examples": [
+    "Pada 3 per 4 angka 3 adalah pembilang.",
+    "Siswa menandai pembilang dengan warna hijau.",
+    "Kami belajar letak pembilang hari ini."
+   ]
+  },
+  {
+   "word": "penyebut",
+   "meaning": "Angka di bagian bawah pada penulisan bilangan pecah.",
+   "examples": [
+    "Pada 3 per 4 angka 4 adalah penyebut.",
+    "Guru menghapus penyebut yang salah.",
+    "Aku menulis penyebut di bawah garis."
+   ]
+  },
+  {
+   "word": "sudut",
+   "meaning": "Daerah yang terbentuk oleh dua garis yang bertemu pada satu titik.",
+   "examples": [
+    "Segitiga itu memiliki tiga sudut.",
+    "Kami mengukur sudut dengan busur.",
+    "Bangun itu memiliki sudut siku-siku."
+   ]
+  },
+  {
+   "word": "luas",
+   "meaning": "Besarnya permukaan suatu bangun atau daerah.",
+   "examples": [
+    "Kami menghitung luas persegi panjang.",
+    "Nilai luas kebun ditulis dalam meter persegi.",
+    "Soal tentang luas ada lima nomor."
+   ]
+  },
+  {
+   "word": "volume",
+   "meaning": "Banyaknya ruang di dalam suatu benda.",
+   "examples": [
+    "Botol itu memiliki volume satu liter.",
+    "Kami menghitung volume balok bersama.",
+    "Guru memberi soal volume yang baru."
+   ]
+  },
+  {
+   "word": "simetri",
+   "meaning": "Keseimbangan bentuk antara satu bagian dan bagian lainnya.",
+   "examples": [
+    "Kupu-kupu memiliki simetri yang indah.",
+    "Kami melipat kertas untuk melihat simetri.",
+    "Gambar itu tidak punya simetri lipat."
+   ]
+  },
+  {
+   "word": "perbandingan",
+   "meaning": "Hubungan antara dua hal yang dilihat bersama untuk mencari persamaan atau perbedaan.",
+   "examples": [
+    "Tabel itu membantu perbandingan tinggi tanaman.",
+    "Dalam matematika kami belajar perbandingan senilai.",
+    "Guru meminta perbandingan dua gambar."
+   ]
+  },
+  {
+   "word": "energi",
+   "meaning": "Tenaga yang dipakai untuk bergerak, bekerja, atau berubah.",
+   "examples": [
+    "Makanan memberi energi untuk belajar.",
+    "Matahari adalah sumber energi alami.",
+    "Kita perlu energi saat berolahraga."
+   ]
+  },
+  {
+   "word": "habitat",
+   "meaning": "Tempat makhluk hidup tinggal dan memperoleh kebutuhan.",
+   "examples": [
+    "Hutan adalah habitat bagi banyak hewan.",
+    "Guru menunjukkan gambar habitat laut.",
+    "Setiap makhluk hidup membutuhkan habitat yang sesuai."
+   ]
+  },
+  {
+   "word": "mamalia",
+   "meaning": "Hewan yang menyusui anaknya.",
+   "examples": [
+    "Paus termasuk mamalia walau hidup di laut.",
+    "Kelelawar adalah mamalia yang bisa terbang.",
+    "Kami membaca ciri mamalia pada bacaan sains."
+   ]
+  },
+  {
+   "word": "gravitasi",
+   "meaning": "Gaya tarik yang membuat benda jatuh ke bawah.",
+   "examples": [
+    "Buah jatuh karena gravitasi bumi.",
+    "Guru menunjukkan pengaruh gravitasi dengan bola.",
+    "Para astronot belajar tentang gravitasi."
+   ]
+  },
+  {
+   "word": "fotosintesis",
+   "meaning": "Cara tumbuhan membuat makanan dengan bantuan cahaya matahari.",
+   "examples": [
+    "Daun melakukan fotosintesis saat terkena cahaya.",
+    "Kami menggambar proses fotosintesis pada catatan.",
+    "Air membantu fotosintesis pada tumbuhan."
+   ]
+  },
+  {
+   "word": "benua",
+   "meaning": "Daratan sangat luas di permukaan bumi.",
+   "examples": [
+    "Pada globe kami mencari benua.",
+    "Setiap benua punya bentuk berbeda.",
+    "Di atlas tampak batas benua."
+   ]
+  },
+  {
+   "word": "iklim",
+   "meaning": "Keadaan cuaca umum di suatu wilayah dalam waktu lama.",
+   "examples": [
+    "Daerah tropis memiliki iklim hangat.",
+    "Kami membahas iklim gurun dan kutub.",
+    "Tumbuhan dapat berbeda karena iklim."
+   ]
+  },
+  {
+   "word": "pesisir",
+   "meaning": "Wilayah darat yang berbatasan dengan laut.",
+   "examples": [
+    "Desa itu berada di daerah pesisir.",
+    "Angin di pesisir terasa lembap.",
+    "Kami melihat bentuk pesisir pada atlas."
+   ]
+  },
+  {
+   "word": "samudra",
+   "meaning": "Laut yang sangat luas.",
+   "examples": [
+    "Peta itu menunjukkan samudra yang luas.",
+    "Kapal besar berlayar di samudra.",
+    "Arus samudra memengaruhi suhu air."
+   ]
+  },
+  {
+   "word": "teknologi",
+   "meaning": "Alat dan cara yang dibuat manusia untuk memudahkan pekerjaan.",
+   "examples": [
+    "Perkembangan teknologi membantu kegiatan belajar.",
+    "Guru mengenalkan teknologi sederhana di laboratorium.",
+    "Kami memakai teknologi untuk memperoleh informasi."
+   ]
+  },
+  {
+   "word": "digital",
+   "meaning": "Berhubungan dengan data yang diolah oleh komputer atau alat elektronik.",
+   "examples": [
+    "Jam digital ada di dinding ruang belajar.",
+    "Kami menyimpan foto dalam bentuk digital.",
+    "Guru menjelaskan cara kerja digital sederhana."
+   ]
+  },
+  {
+   "word": "aplikasi",
+   "meaning": "Program pada gawai atau komputer untuk melakukan tugas tertentu.",
+   "examples": [
+    "Aku membuka aplikasi kamus di tablet.",
+    "Sekolah memakai aplikasi untuk latihan soal.",
+    "Guru memilih aplikasi yang mudah dipakai."
+   ]
+  },
+  {
+   "word": "data",
+   "meaning": "Kumpulan keterangan yang dipakai untuk mengetahui sesuatu.",
+   "examples": [
+    "Kami menulis data tinggi tanaman.",
+    "Tabel itu berisi data hasil percobaan.",
+    "Guru meminta data yang rapi."
+   ]
+  },
+  {
+   "word": "menjelaskan",
+   "meaning": "Menerangkan sesuatu agar orang lain mengerti.",
+   "examples": [
+    "Kakak membantu menjelaskan cara kerja kipas.",
+    "Guru meminta kami menjelaskan alasan pilihan.",
+    "Aku mencoba menjelaskan hasil diskusi."
+   ]
+  },
+  {
+   "word": "menaksir",
+   "meaning": "Memperkirakan nilai atau jumlah tanpa menghitung tepat.",
+   "examples": [
+    "Kami belajar menaksir hasil perkalian.",
+    "Siswa diminta menaksir panjang tali.",
+    "Penjual buah bisa menaksir berat mangga."
+   ]
+  },
+  {
+   "word": "menganalisis",
+   "meaning": "Menguraikan bagian-bagian suatu hal untuk memahaminya.",
+   "examples": [
+    "Kami menganalisis isi bacaan bersama.",
+    "Siswa diminta menganalisis grafik sederhana.",
+    "Guru mengajar cara menganalisis masalah."
+   ]
+  },
+  {
+   "word": "penasaran",
+   "meaning": "Ingin sekali mengetahui sesuatu.",
+   "examples": [
+    "Aku penasaran dengan isi kotak percobaan.",
+    "Banyak murid merasa penasaran setelah melihat gambar baru.",
+    "Kami tetap tenang walau penasaran."
+   ]
+  },
+  {
+   "word": "amanah",
+   "meaning": "Dapat dipercaya untuk menjalankan tugas dengan baik.",
+   "examples": [
+    "Ketua kelompok harus amanah saat bekerja.",
+    "Guru memuji murid yang amanah.",
+    "Sikap amanah penting di sekolah."
+   ]
+  },
+  {
+   "word": "logis",
+   "meaning": "Masuk akal dan sesuai alasan yang jelas.",
+   "examples": [
+    "Alasan itu terdengar logis bagi semua teman.",
+    "Jawaban yang logis biasanya mudah dipahami.",
+    "Guru meminta penjelasan yang logis."
+   ]
+  },
+  {
+   "word": "mandiri",
+   "meaning": "Mampu melakukan sesuatu tanpa banyak bergantung pada orang lain.",
+   "examples": [
+    "Siswa mandiri dapat belajar tanpa disuruh.",
+    "Peserta pramuka terlihat mandiri saat praktik.",
+    "Guru senang melihat murid mandiri."
+   ]
+  },
+  {
+   "word": "orbit",
+   "meaning": "Jalur yang dilalui benda langit saat mengelilingi benda lain.",
+   "examples": [
+    "Bumi bergerak pada orbit mengelilingi matahari.",
+    "Kami menggambar orbit planet pada catatan.",
+    "Satelit tetap berada pada orbit tertentu."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "sel",
+   "meaning": "Bagian terkecil penyusun makhluk hidup.",
+   "examples": [
+    "Gambar sel tampak jelas di mikroskop.",
+    "Dinding sel tumbuhan terasa lebih kaku.",
+    "Setiap sel membutuhkan air dan nutrisi."
+   ]
+  },
+  {
+   "word": "organisme",
+   "meaning": "Makhluk hidup tunggal yang menjalankan proses kehidupan.",
+   "examples": [
+    "Di kolam, organisme saling berinteraksi.",
+    "Jamur adalah organisme yang tidak membuat makanan sendiri.",
+    "Setiap organisme memiliki ciri tertentu."
+   ]
+  },
+  {
+   "word": "eksperimen",
+   "meaning": "Kegiatan ilmiah untuk mencoba dan mengetahui hasil.",
+   "examples": [
+    "Melalui eksperimen, siswa menjawab pertanyaan ilmiah.",
+    "Langkah eksperimen ditulis pada lembar kerja.",
+    "Hasil eksperimen berubah saat suhu dinaikkan."
+   ]
+  },
+  {
+   "word": "densitas",
+   "meaning": "Massa tiap satuan volume zat.",
+   "examples": [
+    "Batu itu punya densitas lebih besar daripada gabus.",
+    "Tabel menunjukkan densitas beberapa cairan.",
+    "Minyak memiliki densitas lebih rendah daripada air."
+   ]
+  },
+  {
+   "word": "persamaan",
+   "meaning": "Kalimat matematika yang menyatakan dua nilai setara.",
+   "examples": [
+    "Dalam soal itu, persamaan memiliki satu penyelesaian.",
+    "Guru menulis persamaan pada layar.",
+    "Substitusi membantu memeriksa persamaan."
+   ]
+  },
+  {
+   "word": "rasio",
+   "meaning": "Perbandingan dua besaran sejenis.",
+   "examples": [
+    "Dalam resep, rasio sirup dan air adalah satu banding empat.",
+    "Diagram itu menunjukkan rasio siswa dan siswi.",
+    "Rasio tepung dan gula harus tepat."
+   ]
+  },
+  {
+   "word": "probabilitas",
+   "meaning": "Kemungkinan suatu peristiwa terjadi.",
+   "examples": [
+    "Dalam permainan itu, probabilitas keluar sisi bergambar dapat dihitung.",
+    "Guru menjelaskan probabilitas dengan dadu.",
+    "Probabilitas muncul bilangan genap cukup besar."
+   ]
+  },
+  {
+   "word": "populasi",
+   "meaning": "Jumlah penduduk atau makhluk hidup di wilayah tertentu.",
+   "examples": [
+    "Di kota itu, populasi terus bertambah.",
+    "Peneliti mencatat populasi rusa di padang.",
+    "Grafik memperlihatkan populasi selama lima tahun."
+   ]
+  },
+  {
+   "word": "konservasi",
+   "meaning": "Upaya menjaga alam agar tetap lestari.",
+   "examples": [
+    "Program konservasi dimulai oleh warga sekolah.",
+    "Konservasi hutan penting bagi air tanah.",
+    "Poster itu membahas konservasi penyu."
+   ]
+  },
+  {
+   "word": "erosi",
+   "meaning": "Pengikisan tanah oleh air, angin, atau gelombang.",
+   "examples": [
+    "Di lereng gundul, erosi sering terjadi.",
+    "Rumput dapat membantu mengurangi erosi.",
+    "Video itu menjelaskan proses erosi."
+   ]
+  },
+  {
+   "word": "argumen",
+   "meaning": "Alasan yang mendukung pendapat.",
+   "examples": [
+    "Dalam esai itu, argumen sangat jelas.",
+    "Setiap argumen perlu didukung fakta.",
+    "Diskusi berjalan tertib karena argumen disampaikan runtut."
+   ]
+  },
+  {
+   "word": "metafora",
+   "meaning": "Gaya bahasa yang membandingkan tanpa kata pembanding langsung.",
+   "examples": [
+    "Dalam puisi itu, metafora terasa kuat.",
+    "Guru memberi contoh metafora dari lagu.",
+    "Aku menemukan metafora pada bacaan."
+   ]
+  },
+  {
+   "word": "simpulan",
+   "meaning": "Hasil akhir dari penalaran atau pembahasan.",
+   "examples": [
+    "Pada bagian akhir laporan, simpulan ditulis singkat.",
+    "Kelompok kami menyusun simpulan dari hasil.",
+    "Simpulan harus sesuai fakta yang ditemukan."
+   ]
+  },
+  {
+   "word": "evidensi",
+   "meaning": "Keterangan yang mendukung suatu pernyataan.",
+   "examples": [
+    "Pada artikel itu, evidensi cukup meyakinkan.",
+    "Peneliti mencari evidensi dari beberapa sumber.",
+    "Tanpa evidensi, pendapat sulit diterima."
+   ]
+  },
+  {
+   "word": "metode",
+   "meaning": "Cara teratur untuk melakukan sesuatu.",
+   "examples": [
+    "Dalam percobaan itu, metode dipakai dengan urut.",
+    "Guru mengenalkan metode diskusi kelompok.",
+    "Setiap metode memiliki langkah berbeda."
+   ]
+  },
+  {
+   "word": "hipotesis",
+   "meaning": "Dugaan sementara yang perlu diuji.",
+   "examples": [
+    "Sebelum percobaan dimulai, hipotesis dibuat.",
+    "Kelompok kami menulis hipotesis di awal laporan.",
+    "Hipotesis itu sesuai dengan masalah penelitian."
+   ]
+  },
+  {
+   "word": "variabel",
+   "meaning": "Faktor yang dapat berubah dalam percobaan.",
+   "examples": [
+    "Dalam percobaan ini, suhu menjadi variabel utama.",
+    "Siswa harus menentukan variabel bebas lebih dulu.",
+    "Setiap variabel perlu dicatat dengan rapi."
+   ]
+  },
+  {
+   "word": "reaksi",
+   "meaning": "Perubahan yang terjadi ketika zat saling berinteraksi.",
+   "examples": [
+    "Dalam tabung itu, reaksi menghasilkan gas.",
+    "Guru menjelaskan reaksi dengan diagram sederhana.",
+    "Warna larutan berubah saat reaksi berlangsung."
+   ]
+  },
+  {
+   "word": "partikel",
+   "meaning": "Bagian sangat kecil dari suatu zat.",
+   "examples": [
+    "Dalam cahaya, partikel debu terlihat jelas.",
+    "Model itu menunjukkan gerak partikel.",
+    "Partikel pada gas bergerak bebas."
+   ]
+  },
+  {
+   "word": "ekosistem",
+   "meaning": "Kesatuan makhluk hidup dan lingkungannya.",
+   "examples": [
+    "Di pantai itu, ekosistem mangrove sangat penting.",
+    "Dalam ekosistem, setiap makhluk punya peran.",
+    "Poster itu menjelaskan ekosistem rawa."
+   ]
+  },
+  {
+   "word": "mineral",
+   "meaning": "Zat alami penyusun batuan dengan sifat tertentu.",
+   "examples": [
+    "Dalam granit, mineral tersusun rapat.",
+    "Mineral itu berkilau di bawah cahaya.",
+    "Guru membawa sampel mineral ke laboratorium."
+   ]
+  },
+  {
+   "word": "atmosfer",
+   "meaning": "Lapisan gas yang menyelimuti Bumi.",
+   "examples": [
+    "Di Bumi, atmosfer membantu menjaga suhu.",
+    "Pesawat terbang berada di atmosfer.",
+    "Lapisan atmosfer memiliki ciri berbeda."
+   ]
+  },
+  {
+   "word": "sedimentasi",
+   "meaning": "Pengendapan material yang terbawa air atau angin.",
+   "examples": [
+    "Di dasar waduk, sedimentasi terus terjadi.",
+    "Muara itu mengalami sedimentasi cukup cepat.",
+    "Gambar tersebut menunjukkan proses sedimentasi."
+   ]
+  },
+  {
+   "word": "literasi",
+   "meaning": "Kemampuan memahami bacaan dan memakai informasi.",
+   "examples": [
+    "Program literasi berlangsung setiap pekan.",
+    "Literasi membantu siswa memahami artikel.",
+    "Nilai literasi meningkat setelah latihan rutin."
+   ]
+  },
+  {
+   "word": "interpretasi",
+   "meaning": "Penjelasan makna dari grafik, gambar, atau bacaan.",
+   "examples": [
+    "Dalam membaca grafik, interpretasi harus sesuai.",
+    "Setiap kelompok memberi interpretasi berbeda.",
+    "Guru membahas interpretasi puisi di depan."
+   ]
+  },
+  {
+   "word": "inferensi",
+   "meaning": "Dugaan yang ditarik dari petunjuk yang ada.",
+   "examples": [
+    "Dari petunjuk kecil, inferensi dapat dibuat.",
+    "Dalam membaca, inferensi membantu memahami maksud.",
+    "Guru meminta inferensi setelah melihat gambar."
+   ]
+  },
+  {
+   "word": "struktur",
+   "meaning": "Susunan bagian-bagian yang membentuk keseluruhan.",
+   "examples": [
+    "Dalam teks itu, struktur mudah diikuti.",
+    "Daun memiliki struktur yang berbeda.",
+    "Model jembatan menunjukkan struktur yang kuat."
+   ]
+  },
+  {
+   "word": "fungsi",
+   "meaning": "Kegunaan suatu bagian atau benda.",
+   "examples": [
+    "Pada katup itu, fungsi utamanya mengatur aliran.",
+    "Hari ini, fungsi paru-paru dibahas.",
+    "Setiap tombol memiliki fungsi tertentu."
+   ]
+  },
+  {
+   "word": "menguji",
+   "meaning": "Memeriksa melalui percobaan atau penalaran.",
+   "examples": [
+    "Kami akan menguji larutan dengan kertas lakmus.",
+    "Guru meminta siswa menguji hasil dengan cara lain.",
+    "Peneliti menguji sampel di laboratorium."
+   ]
+  },
+  {
+   "word": "menafsirkan",
+   "meaning": "Menentukan makna berdasarkan petunjuk yang ada.",
+   "examples": [
+    "Siswa belajar menafsirkan grafik dengan tepat.",
+    "Kita perlu menafsirkan puisi secara hati-hati.",
+    "Guru membantu menafsirkan simbol pada diagram."
+   ]
+  },
+  {
+   "word": "mengidentifikasi",
+   "meaning": "Mengenali dan menentukan ciri atau jenisnya.",
+   "examples": [
+    "Praktikum itu melatih siswa mengidentifikasi mineral.",
+    "Petugas lapangan mengidentifikasi jenis tanah.",
+    "Guru meminta kami mengidentifikasi unsur utama teks."
+   ]
+  },
+  {
+   "word": "memverifikasi",
+   "meaning": "Memastikan kebenaran dengan pemeriksaan.",
+   "examples": [
+    "Tim perlu memverifikasi hasil sebelum dipublikasikan.",
+    "Guru mengajarkan cara memverifikasi informasi dari internet.",
+    "Siswa diminta memverifikasi isi pada tabel."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "molekul",
+   "meaning": "gabungan atom yang terikat secara kimia",
+   "examples": [
+    "Setiap molekul air tersusun dari dua hidrogen dan satu oksigen.",
+    "Guru menggambar molekul sederhana pada layar.",
+    "Ikatan dalam molekul menentukan sifat zat."
+   ]
+  },
+  {
+   "word": "katalis",
+   "meaning": "zat yang mempercepat proses tanpa ikut habis",
+   "examples": [
+    "Enzim dapat bertindak sebagai katalis alami.",
+    "Dalam proses itu katalis mempercepat perubahan tanpa habis.",
+    "Platinum sering menjadi katalis pada industri kimia."
+   ]
+  },
+  {
+   "word": "atom",
+   "meaning": "bagian sangat kecil penyusun materi",
+   "examples": [
+    "Setiap atom memiliki inti dan elektron.",
+    "Guru menerangkan atom melalui model sederhana.",
+    "Nomor atom menunjukkan banyak proton."
+   ]
+  },
+  {
+   "word": "unsur",
+   "meaning": "zat murni dengan satu jenis atom",
+   "examples": [
+    "Besi merupakan unsur penting dalam kimia.",
+    "Tabel periodik memuat banyak unsur.",
+    "Oksigen termasuk unsur nonlogam."
+   ]
+  },
+  {
+   "word": "senyawa",
+   "meaning": "zat murni dari dua atau lebih unsur",
+   "examples": [
+    "Garam dapur adalah senyawa ionik.",
+    "Satu senyawa dapat tersusun dari beberapa unsur.",
+    "Nama senyawa mengikuti aturan tertentu."
+   ]
+  },
+  {
+   "word": "enzim",
+   "meaning": "protein yang membantu proses kimia dalam tubuh",
+   "examples": [
+    "Tubuh memakai enzim untuk membantu pencernaan.",
+    "Setiap enzim bekerja pada zat tertentu.",
+    "Suhu dapat memengaruhi kerja enzim."
+   ]
+  },
+  {
+   "word": "larutan",
+   "meaning": "campuran homogen antara pelarut dan zat terlarut",
+   "examples": [
+    "Gula mudah larut dalam larutan hangat.",
+    "Konsentrasi larutan berubah setelah air ditambahkan.",
+    "Guru menyiapkan larutan berwarna untuk praktikum."
+   ]
+  },
+  {
+   "word": "momentum",
+   "meaning": "hasil kali massa dan kecepatan benda",
+   "examples": [
+    "Hukum kekekalan momentum berlaku saat tumbukan.",
+    "Nilai momentum bergantung pada massa dan kecepatan.",
+    "Grafik itu membantu memahami momentum benda bergerak."
+   ]
+  },
+  {
+   "word": "spektrum",
+   "meaning": "rentang gelombang atau warna yang tersusun berurutan",
+   "examples": [
+    "Prisma memecah cahaya menjadi spektrum warna.",
+    "Dalam fisika spektrum dipakai untuk mengenali unsur.",
+    "Guru menampilkan spektrum pada layar laboratorium."
+   ]
+  },
+  {
+   "word": "koefisien",
+   "meaning": "bilangan pengali pada suatu suku aljabar",
+   "examples": [
+    "Bilangan di depan x disebut koefisien.",
+    "Siswa menentukan koefisien dari suku kedua.",
+    "Perubahan koefisien mengubah grafik kurva."
+   ]
+  },
+  {
+   "word": "integral",
+   "meaning": "operasi kalkulus untuk memperoleh total perubahan",
+   "examples": [
+    "Pada kalkulus integral dipakai guna memperoleh area di bawah kurva.",
+    "Guru memberi contoh integral tak tentu.",
+    "Simbol integral muncul pada bab akhir semester."
+   ]
+  },
+  {
+   "word": "matriks",
+   "meaning": "susunan bilangan dalam baris dan kolom",
+   "examples": [
+    "Elemen matriks tersusun dalam baris dan kolom.",
+    "Operasi matriks memakai aturan khusus.",
+    "Guru memberi contoh matriks ordo dua."
+   ]
+  },
+  {
+   "word": "vektor",
+   "meaning": "besaran yang memiliki arah dan nilai",
+   "examples": [
+    "Besaran vektor mempunyai arah dan nilai.",
+    "Panah sering mewakili vektor pada diagram.",
+    "Gaya termasuk vektor dalam fisika."
+   ]
+  },
+  {
+   "word": "turunan",
+   "meaning": "laju perubahan sesaat suatu besaran",
+   "examples": [
+    "Nilai turunan menunjukkan laju perubahan.",
+    "Dalam kalkulus turunan dapat dicari dari limit.",
+    "Grafik turunan membantu membaca kemiringan kurva."
+   ]
+  },
+  {
+   "word": "linear",
+   "meaning": "berpola lurus dengan perubahan tetap",
+   "examples": [
+    "Hubungan linear tampak lurus pada grafik.",
+    "Model linear sering dipakai dalam aljabar.",
+    "Persoalan itu memiliki pola linear."
+   ]
+  },
+  {
+   "word": "kuadrat",
+   "meaning": "pangkat dua pada bilangan atau suku aljabar",
+   "examples": [
+    "Bentuk kuadrat muncul pada banyak rumus.",
+    "Akar dari x kuadrat dapat bernilai positif atau negatif.",
+    "Grafik kuadrat biasanya berupa parabola."
+   ]
+  },
+  {
+   "word": "teorema",
+   "meaning": "pernyataan yang terbukti benar melalui alasan runtut",
+   "examples": [
+    "Setiap teorema memerlukan alasan runtut.",
+    "Guru mengulas teorema sebelum latihan.",
+    "Nama teorema itu sering muncul dalam ujian."
+   ]
+  },
+  {
+   "word": "alokasi",
+   "meaning": "pembagian sumber untuk keperluan tertentu",
+   "examples": [
+    "Anggaran sekolah membutuhkan alokasi yang tepat.",
+    "Dalam ekonomi alokasi sumber menentukan hasil produksi.",
+    "Guru membahas alokasi waktu saat proyek akhir."
+   ]
+  },
+  {
+   "word": "konsumsi",
+   "meaning": "pemakaian barang atau jasa untuk memenuhi kebutuhan",
+   "examples": [
+    "Kenaikan konsumsi listrik terlihat pada siang hari.",
+    "Keluarga memantau konsumsi bulanan.",
+    "Grafik konsumsi membantu membaca pola pengeluaran."
+   ]
+  },
+  {
+   "word": "investasi",
+   "meaning": "penanaman dana untuk memperoleh hasil di masa depan",
+   "examples": [
+    "Banyak orang mempertimbangkan investasi jangka panjang.",
+    "Dalam ekonomi investasi dapat mendorong pertumbuhan.",
+    "Guru memberi contoh investasi pada sektor industri."
+   ]
+  },
+  {
+   "word": "komoditas",
+   "meaning": "barang utama yang diperdagangkan secara umum",
+   "examples": [
+    "Kopi merupakan komoditas penting bagi ekspor.",
+    "Harga komoditas berubah mengikuti permintaan global.",
+    "Guru membahas komoditas pada bab ekonomi."
+   ]
+  },
+  {
+   "word": "emisi",
+   "meaning": "zat yang dilepas ke udara dari suatu proses",
+   "examples": [
+    "Pabrik berupaya mengurangi emisi gas.",
+    "Kendaraan bermotor menghasilkan emisi ke udara.",
+    "Grafik emisi tahunan menunjukkan tren menurun."
+   ]
+  },
+  {
+   "word": "limbah",
+   "meaning": "sisa kegiatan yang tidak dipakai lagi",
+   "examples": [
+    "Sekolah memilah limbah organik dan anorganik.",
+    "Pengolahan limbah perlu aturan yang jelas.",
+    "Lingkungan tercemar oleh limbah rumah tangga."
+   ]
+  },
+  {
+   "word": "terbarukan",
+   "meaning": "dapat dipulihkan kembali oleh proses alam",
+   "examples": [
+    "Surya termasuk sumber terbarukan.",
+    "Bahan bakar terbarukan membantu mengurangi emisi.",
+    "Listrik terbarukan menarik perhatian banyak negara."
+   ]
+  },
+  {
+   "word": "ironi",
+   "meaning": "keadaan yang bertentangan dengan harapan atau maksud",
+   "examples": [
+    "Bagian akhir cerpen memuat ironi yang kuat.",
+    "Guru menanyakan peran ironi dalam karya itu.",
+    "Pembaca menemukan ironi setelah memahami alur."
+   ]
+  },
+  {
+   "word": "narator",
+   "meaning": "pemberi kisah dalam karya fiksi",
+   "examples": [
+    "Dalam novel itu narator mengetahui pikiran semua pelaku.",
+    "Suara narator memengaruhi pembaca.",
+    "Guru meminta siswa mengenali narator pada cerpen."
+   ]
+  },
+  {
+   "word": "diksi",
+   "meaning": "pilihan kata yang dipakai penulis",
+   "examples": [
+    "Penyair memakai diksi yang padat dan tajam.",
+    "Guru membahas diksi dalam puisi modern.",
+    "Perubahan diksi dapat mengubah suasana tulisan."
+   ]
+  },
+  {
+   "word": "alur",
+   "meaning": "rangkaian peristiwa dalam karya fiksi",
+   "examples": [
+    "Novel itu memiliki alur maju yang jelas.",
+    "Guru meminta bagan alur dari cerpen.",
+    "Pembaca mengikuti alur hingga bagian akhir."
+   ]
+  },
+  {
+   "word": "signifikan",
+   "meaning": "cukup besar atau penting untuk diperhatikan",
+   "examples": [
+    "Perbedaan itu cukup signifikan dalam penelitian sekolah.",
+    "Guru berkata perubahan nilai belum signifikan.",
+    "Kenaikan suhu laut sangat signifikan tahun ini."
+   ]
+  },
+  {
+   "word": "konsekuensi",
+   "meaning": "akibat yang muncul dari suatu tindakan atau keadaan",
+   "examples": [
+    "Setiap pilihan memiliki konsekuensi.",
+    "Guru membahas konsekuensi dari pemborosan air.",
+    "Konsekuensi ekonomi muncul setelah harga naik."
+   ]
+  },
+  {
+   "word": "asumsi",
+   "meaning": "anggapan awal yang diterima sementara",
+   "examples": [
+    "Model itu dibuat dengan asumsi tertentu.",
+    "Guru mengingatkan bahwa asumsi harus masuk akal.",
+    "Kesalahan asumsi dapat mengubah hasil akhir."
+   ]
+  },
+  {
+   "word": "objektif",
+   "meaning": "berdasarkan fakta, bukan perasaan pribadi",
+   "examples": [
+    "Penilaian ilmiah harus objektif.",
+    "Guru meminta ulasan yang objektif dan tenang.",
+    "Sikap objektif membantu diskusi berjalan baik."
+   ]
+  }
+ ]
+}

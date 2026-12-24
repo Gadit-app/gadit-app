@@ -1,0 +1,1452 @@
+{
+ "g12": [
+  {
+   "word": "ders",
+   "meaning": "Öğretmenin sınıfta anlattığı konudur.",
+   "examples": [
+    "Bu ders çok kısa.",
+    "Şimdi ders başlıyor.",
+    "Bugün ders eğlenceli geçti."
+   ]
+  },
+  {
+   "word": "sayı",
+   "meaning": "Bir şeyin kaç tane olduğunu gösteren sözdür.",
+   "examples": [
+    "Bu sayı tahtada yazılı.",
+    "Her sayı bir şey anlatır.",
+    "Defterde sayı var."
+   ]
+  },
+  {
+   "word": "mevsim",
+   "meaning": "Yıl içinde havaların benzer olduğu uzun zamandır.",
+   "examples": [
+    "En sevdiğim mevsim ilkbahar.",
+    "Her mevsim başka olur.",
+    "Resimde bir mevsim anlatılıyor."
+   ]
+  },
+  {
+   "word": "çamur",
+   "meaning": "Toprak ile su karışınca oluşan ıslak kirdir.",
+   "examples": [
+    "Yolda çamur vardı.",
+    "Çizmeler çamur oldu.",
+    "Yağıştan sonra çamur oluştu."
+   ]
+  },
+  {
+   "word": "cesur",
+   "meaning": "Korksa da geri durmayanı anlatır.",
+   "examples": [
+    "O çocuk cesur bir öğrenci.",
+    "Masaldaki tavşan cesur çıktı.",
+    "Bence cesur olmak güzeldir."
+   ]
+  },
+  {
+   "word": "teneffüs",
+   "meaning": "Ders aralarında dinlenmek için verilen kısa zamandır.",
+   "examples": [
+    "Şimdi teneffüs zamanı.",
+    "Bugün teneffüs kısa sürdü.",
+    "Bahçede teneffüs başladı."
+   ]
+  },
+  {
+   "word": "soru",
+   "meaning": "Bir şeyi öğrenmek için söylenen sözdür.",
+   "examples": [
+    "Bu soru çok kolay.",
+    "Öğretmen soru sordu.",
+    "Kitapta soru var."
+   ]
+  },
+  {
+   "word": "cevap",
+   "meaning": "Sorulana verilen sözdür.",
+   "examples": [
+    "Doğru cevap burada.",
+    "Ben cevap biliyorum.",
+    "Tahtada cevap yazıyor."
+   ]
+  },
+  {
+   "word": "cetvel",
+   "meaning": "Düz çizgi çizmeye ve ölçmeye yarayan araçtır.",
+   "examples": [
+    "Çantamda cetvel duruyor.",
+    "Düz çizgi için cetvel gerekir.",
+    "Bugün cetvel getirdim."
+   ]
+  },
+  {
+   "word": "harita",
+   "meaning": "Bir yerin küçültülmüş çizimidir.",
+   "examples": [
+    "Duvarında harita asılı.",
+    "Bu harita renkli.",
+    "Öğretmen harita gösterdi."
+   ]
+  },
+  {
+   "word": "toplama",
+   "meaning": "Sayıları bir araya getirip sonucu bulma işidir.",
+   "examples": [
+    "Bugün toplama öğreniyoruz.",
+    "Bu toplama çok kolay.",
+    "Defterde toplama var."
+   ]
+  },
+  {
+   "word": "çıkarma",
+   "meaning": "Bir sayıdan başka bir sayıyı ayırma işidir.",
+   "examples": [
+    "Sırada çıkarma çalıştık.",
+    "Bu çıkarma biraz zor.",
+    "Kitapta çıkarma sorusu var."
+   ]
+  },
+  {
+   "word": "şekil",
+   "meaning": "Bir şeyin dıştan nasıl göründüğünü anlatan biçimdir.",
+   "examples": [
+    "Tahtada şekil çizildi.",
+    "Bu şekil üçgene benziyor.",
+    "Defterime şekil çizdim."
+   ]
+  },
+  {
+   "word": "köşe",
+   "meaning": "İki kenarın birleştiği noktadır.",
+   "examples": [
+    "Karede dört köşe vardır.",
+    "Bu köşe çok sivri.",
+    "Sınıfta bir köşe boş."
+   ]
+  },
+  {
+   "word": "sabah",
+   "meaning": "Günün erken vaktidir.",
+   "examples": [
+    "Her sabah erken kalkarım.",
+    "Bu sabah hava serin.",
+    "Bizim için sabah erken başlar."
+   ]
+  },
+  {
+   "word": "öğle",
+   "meaning": "Güneş tepedeyken olan gündüz vaktidir.",
+   "examples": [
+    "Her gün öğle yemeği var.",
+    "Bugün öğle arası geldi.",
+    "Güneş tepede olunca öğle olur."
+   ]
+  },
+  {
+   "word": "sonbahar",
+   "meaning": "Yaprakların sararıp döküldüğü serin mevsimdir.",
+   "examples": [
+    "Ağaçlarda sonbahar başladı.",
+    "Resimde sonbahar var.",
+    "Bazen sonbahar çok serin olur."
+   ]
+  },
+  {
+   "word": "kış",
+   "meaning": "Havanın çok soğuk olduğu mevsimdir.",
+   "examples": [
+    "Bizde kış gelince atkı takarız.",
+    "Bu kış kar bekliyoruz.",
+    "Resimde kış anlatılıyor."
+   ]
+  },
+  {
+   "word": "gölge",
+   "meaning": "Işık gelmeyen yerde oluşan karanlık alandır.",
+   "examples": [
+    "Ağaç altında gölge var.",
+    "Sıcakta gölge iyi gelir.",
+    "Bahçede uzun gölge oluştu."
+   ]
+  },
+  {
+   "word": "yaprak",
+   "meaning": "Bitkinin dalında bulunan ince parçadır.",
+   "examples": [
+    "Dalda sarı yaprak kaldı.",
+    "Defterime yaprak çizdim.",
+    "Rüzgarda yaprak uçtu."
+   ]
+  },
+  {
+   "word": "tohum",
+   "meaning": "Toprağa ekilince yeni bitki çıkan küçük tanedir.",
+   "examples": [
+    "Toprağa tohum ektik.",
+    "Küçük tohum filiz oldu.",
+    "Saksıda tohum var."
+   ]
+  },
+  {
+   "word": "diş",
+   "meaning": "Ağzımızda bulunan sert parçadır.",
+   "examples": [
+    "Sabah diş fırçalarım.",
+    "Her diş temiz kalmalı.",
+    "Ağzımda bir diş sallanıyor."
+   ]
+  },
+  {
+   "word": "uyku",
+   "meaning": "Dinlenmek için gözlerimizi kapattığımız durumdur.",
+   "examples": [
+    "Erken uyku iyi gelir.",
+    "Gece uyku başladı.",
+    "Bugün bana uyku bastı."
+   ]
+  },
+  {
+   "word": "sabun",
+   "meaning": "Yıkarken köpüren temizlik maddesidir.",
+   "examples": [
+    "Lavaboda sabun bitti.",
+    "Eller için sabun kullandım.",
+    "Köpük yapan sabun güzel koktu."
+   ]
+  },
+  {
+   "word": "havlu",
+   "meaning": "Yıkandıktan sonra kurulanmak için kullanılan bezdir.",
+   "examples": [
+    "Banyoda havlu asılı.",
+    "Küçük havlu elimde.",
+    "Yüzümü havlu ile kuruladım."
+   ]
+  },
+  {
+   "word": "mutfak",
+   "meaning": "Yemek yapılan odadır.",
+   "examples": [
+    "Evde mutfak temiz.",
+    "Bu mutfak aydınlık.",
+    "Annem mutfak topluyor."
+   ]
+  },
+  {
+   "word": "balkon",
+   "meaning": "Evin dışa açık küçük bölümüdür.",
+   "examples": [
+    "Bizim balkon güneş alır.",
+    "Kuşlar balkon önüne kondu.",
+    "Yazın balkon serin olur."
+   ]
+  },
+  {
+   "word": "kaldırım",
+   "meaning": "Yolda yayaların yürüdüğü bölümdür.",
+   "examples": [
+    "Yürürken kaldırım kullanırız.",
+    "Bu kaldırım dar görünüyor.",
+    "Sokakta kaldırım var."
+   ]
+  },
+  {
+   "word": "durak",
+   "meaning": "Otobüs beklenen yerdir.",
+   "examples": [
+    "Bu durak kalabalık.",
+    "Evime yakın durak var.",
+    "Otobüs durak önünde durdu."
+   ]
+  },
+  {
+   "word": "market",
+   "meaning": "Yiyecek ve gerekli şeylerin satıldığı dükkandır.",
+   "examples": [
+    "Akşam market açık kaldı.",
+    "Bu market bize yakın.",
+    "Annem market listesi yaptı."
+   ]
+  },
+  {
+   "word": "komşu",
+   "meaning": "Yakınında oturan kişidir.",
+   "examples": [
+    "Yeni komşu taşındı.",
+    "Bizim komşu selam verdi.",
+    "Sokaktaki komşu çocuk güldü."
+   ]
+  },
+  {
+   "word": "nazik",
+   "meaning": "Kibar ve yumuşak davrananı anlatır.",
+   "examples": [
+    "O kız nazik konuşur.",
+    "Bence nazik olmak güzeldir.",
+    "Öğretmen nazik sözler sever."
+   ]
+  }
+ ],
+ "g34": [
+  {
+   "word": "cümle",
+   "meaning": "Duygu ya da düşünceyi anlatan söz dizisidir.",
+   "examples": [
+    "Tahtada bir cümle var.",
+    "Deftere kısa cümle yaz.",
+    "Bu cümle çok açık."
+   ]
+  },
+  {
+   "word": "öykü",
+   "meaning": "Yaşanan ya da tasarlanan olayları anlatan kısa yazıdır.",
+   "examples": [
+    "Akşam bir öykü okuduk.",
+    "Bu öykü çok ilginç.",
+    "Yarışmada kısa öykü yazdım."
+   ]
+  },
+  {
+   "word": "uyak",
+   "meaning": "Dizelerin sonunda ses benzerliğidir.",
+   "examples": [
+    "Şiirde güzel uyak var.",
+    "Öğretmen uyak bulmamızı istedi.",
+    "Bu iki dizede uyak duyuluyor."
+   ]
+  },
+  {
+   "word": "hece",
+   "meaning": "Kelimenin bir solukta söylenen parçasıdır.",
+   "examples": [
+    "Bu kelimede üç hece var.",
+    "Öğrenciler hece saydı.",
+    "İlk sırada kalın hece var."
+   ]
+  },
+  {
+   "word": "başlık",
+   "meaning": "Yazının neyle ilgili olduğunu gösteren addır.",
+   "examples": [
+    "Metnin üstünde başlık var.",
+    "Bu başlık konuyu anlatıyor.",
+    "Deftere renkli başlık yazdım."
+   ]
+  },
+  {
+   "word": "yarım",
+   "meaning": "Bir bütünün iki eş parçasından biridir.",
+   "examples": [
+    "Bardak yarım dolu.",
+    "Pasta yarım kaldı.",
+    "Yolun yarım bölümü bitti."
+   ]
+  },
+  {
+   "word": "eşit",
+   "meaning": "Aynı miktarda olandır.",
+   "examples": [
+    "İki parça eşit.",
+    "Paylar eşit olmalı.",
+    "Bu iki çizgi eşit görünüyor."
+   ]
+  },
+  {
+   "word": "kesir",
+   "meaning": "Bir bütünün eş parçalarını gösteren sayıdır.",
+   "examples": [
+    "Bugün öğrendiğimiz konu kesir.",
+    "Tahtadaki örnek bir kesir.",
+    "Bu soruda bir kesir var."
+   ]
+  },
+  {
+   "word": "litre",
+   "meaning": "Sıvıları ölçmek için kullanılan birimdir.",
+   "examples": [
+    "Şişede bir litre var.",
+    "Yağ için ölçü litre olabilir.",
+    "Bu kap iki litre alır."
+   ]
+  },
+  {
+   "word": "uzunluk",
+   "meaning": "Bir şeyin baştan sona kapladığı uzaklıktır.",
+   "examples": [
+    "Bu soruda istenen uzunluk.",
+    "İki kalem arasında uzunluk farkı var.",
+    "Çizginin uzunluk bilgisi tabloda yazıyor."
+   ]
+  },
+  {
+   "word": "kök",
+   "meaning": "Bitkiyi toprağa bağlayan bölümdür.",
+   "examples": [
+    "Fasulyede ilk çıkan bölüm kök.",
+    "Bitki için kök çok önemli.",
+    "Toprağın altında ince kök var."
+   ]
+  },
+  {
+   "word": "böcek",
+   "meaning": "Altı bacağı olan küçük canlıdır.",
+   "examples": [
+    "Yaprakta küçük böcek var.",
+    "Bahçede renkli böcek gördük.",
+    "Büyüteç ile böcek inceledim."
+   ]
+  },
+  {
+   "word": "hava",
+   "meaning": "Dışarıdaki gökyüzü durumudur.",
+   "examples": [
+    "Bugün hava serin.",
+    "Sabah hava açıktı.",
+    "Dışarıda hava değişti."
+   ]
+  },
+  {
+   "word": "doğa",
+   "meaning": "İnsan yapımı olmayan çevredir.",
+   "examples": [
+    "Temiz doğa bize çok şey öğretir.",
+    "Gezi için en güzel yer doğa.",
+    "Resimde canlı doğa var."
+   ]
+  },
+  {
+   "word": "maden",
+   "meaning": "Yerin altından çıkarılan yararlı maddedir.",
+   "examples": [
+    "Demir bir maden.",
+    "Yerin altında değerli maden bulunur.",
+    "Bu taş bir maden olabilir."
+   ]
+  },
+  {
+   "word": "orman",
+   "meaning": "Çok sayıda ağacın bulunduğu geniş alandır.",
+   "examples": [
+    "Uzakta büyük orman var.",
+    "Bugün orman çok sessizdi.",
+    "Gezi yolu orman içinden geçti."
+   ]
+  },
+  {
+   "word": "nehir",
+   "meaning": "Geniş ve uzun akan akarsudur.",
+   "examples": [
+    "Köprünün altında geniş nehir var.",
+    "Uzaktan parlak nehir göründü.",
+    "Bu nehir çok kıvrımlı."
+   ]
+  },
+  {
+   "word": "köy",
+   "meaning": "Nüfusu az olan küçük yerleşim yeridir.",
+   "examples": [
+    "Dedemin yaşadığı yer köy.",
+    "İleride küçük köy var.",
+    "En sessiz yer köy olabilir."
+   ]
+  },
+  {
+   "word": "ova",
+   "meaning": "Çevresine göre alçak ve düz geniş yerdir.",
+   "examples": [
+    "Uçaktan bakınca aşağısı ova.",
+    "Bu geniş düzlük ova.",
+    "İlkbaharda ova çok yeşil olur."
+   ]
+  },
+  {
+   "word": "ada",
+   "meaning": "Dört yanı suyla çevrili kara parçasıdır.",
+   "examples": [
+    "Denizin ortasında ada var.",
+    "Uzaktan küçük ada göründü.",
+    "Bu resimde tek ada seçiliyor."
+   ]
+  },
+  {
+   "word": "pusula",
+   "meaning": "Yön bulmaya yarayan araçtır.",
+   "examples": [
+    "Yön bulmak için pusula kullanırız.",
+    "Çantamda küçük pusula var.",
+    "Bu pusula kuzeyi gösterir."
+   ]
+  },
+  {
+   "word": "bölge",
+   "meaning": "Bir yerin ayrılmış parçasıdır.",
+   "examples": [
+    "Bu renkli alan bir bölge gösteriyor.",
+    "Her bölge farklı olabilir.",
+    "Yaşadığımız bölge çok yeşil."
+   ]
+  },
+  {
+   "word": "dürüst",
+   "meaning": "Doğruyu söyleyen ve hile yapmayan kişidir.",
+   "examples": [
+    "Herkes dürüst arkadaş sever.",
+    "Sınıfta dürüst davranmak önemlidir.",
+    "Bu çocuk dürüst."
+   ]
+  },
+  {
+   "word": "sabırlı",
+   "meaning": "Beklerken sakin kalabilendir.",
+   "examples": [
+    "Sabırlı çocuk sırasını bekler.",
+    "Her zaman sabırlı olmak güzel.",
+    "Dedem çok sabırlı."
+   ]
+  },
+  {
+   "word": "kibar",
+   "meaning": "İnsanlara yumuşak ve saygılı davranandır.",
+   "examples": [
+    "Her kibar öğrenci teşekkür eder.",
+    "Konuşurken kibar olmak gerekir.",
+    "Yeni arkadaş çok kibar."
+   ]
+  },
+  {
+   "word": "dikkatli",
+   "meaning": "İş yaparken özenle bakan ve düşünen kişidir.",
+   "examples": [
+    "Her dikkatli öğrenci hatayı fark eder.",
+    "Yolda dikkatli olmak gerekir.",
+    "Deneyde dikkatli davranırız."
+   ]
+  },
+  {
+   "word": "düzenli",
+   "meaning": "Eşyaları ve işleri yerli yerinde olandır.",
+   "examples": [
+    "Her düzenli öğrenci eşyasını çabuk bulur.",
+    "Evde düzenli çalışmak işleri kolaylaştırır.",
+    "Raflar bugün çok düzenli."
+   ]
+  },
+  {
+   "word": "meraklı",
+   "meaning": "Yeni şeyleri öğrenmeyi çok isteyen kişidir.",
+   "examples": [
+    "Her meraklı çocuk yeni bilgiler arar.",
+    "Yeni konularda meraklı olmak güzeldir.",
+    "Benim arkadaşım çok meraklı."
+   ]
+  },
+  {
+   "word": "anlatmak",
+   "meaning": "Bir şeyi sözle açıklamaktır.",
+   "examples": [
+    "Bugünkü görevimiz anlatmak.",
+    "Bir olayı sırayla anlatmak kolaylaştırır.",
+    "Düşünceni açıkça anlatmak önemlidir."
+   ]
+  },
+  {
+   "word": "incelemek",
+   "meaning": "Bir şeye dikkatle bakıp bilgi edinmektir.",
+   "examples": [
+    "Bilimde önemli iş incelemek.",
+    "Yaprağı büyüteçle incelemek eğlenceli.",
+    "Bir resmi dikkatle incelemek gerekir."
+   ]
+  },
+  {
+   "word": "paylaşmak",
+   "meaning": "Elindeki şeyi başkasıyla birlikte kullanmak ya da vermektir.",
+   "examples": [
+    "Güzel davranışlardan biri paylaşmak.",
+    "Oyuncağı arkadaşla paylaşmak sevindirir.",
+    "Bilgiyi paylaşmak hepimize yarar."
+   ]
+  },
+  {
+   "word": "toplamak",
+   "meaning": "Dağınık şeyleri bir araya getirmektir.",
+   "examples": [
+    "Bahçede yaprak toplamak eğlenceli.",
+    "Pul toplamak bazı çocukların hobisi.",
+    "Dağınık eşyayı toplamak uzun sürmedi."
+   ]
+  }
+ ],
+ "g56": [
+  {
+   "word": "paragraf",
+   "meaning": "Bir yazıda aynı düşünce çevresinde toplanan bölümdür.",
+   "examples": [
+    "Bu metinde paragraf çok açık görünüyor.",
+    "İlk sayfada paragraf hemen dikkat çekti.",
+    "Defne bugün paragraf üstüne çalıştı."
+   ]
+  },
+  {
+   "word": "sıfat",
+   "meaning": "Bir varlığın nasıl olduğunu ya da kaç tane olduğunu bildiren sözcüktür.",
+   "examples": [
+    "Bu örnekte sıfat bir adı niteliyor.",
+    "Öğretmen bugün sıfat konusunu işledi.",
+    "Sınıfta sıfat bulmak eğlenceli oldu."
+   ]
+  },
+  {
+   "word": "özet",
+   "meaning": "Bir yazının en önemli yanlarını kısa biçimde veren metindir.",
+   "examples": [
+    "Metnin sonunda özet yer alıyor.",
+    "Elif bugün özet hazırladı.",
+    "Kısa bir özet ana düşünceyi verdi."
+   ]
+  },
+  {
+   "word": "fiil",
+   "meaning": "Bir iş, oluş ya da durum bildiren sözcüktür.",
+   "examples": [
+    "Bu örnekte fiil hareket bildiriyor.",
+    "Tahtada fiil bulmak kolaydı.",
+    "Grup içinde fiil üzerine konuştuk."
+   ]
+  },
+  {
+   "word": "metin",
+   "meaning": "Okunmak için bir araya getirilen anlamlı yazı bütünüdür.",
+   "examples": [
+    "Bu metin çok anlaşılır yazılmış.",
+    "Öğretmen metin üzerinde durdu.",
+    "Kısa metin daha hızlı okunur."
+   ]
+  },
+  {
+   "word": "çap",
+   "meaning": "Bir çemberde merkezden geçen en uzun doğru parçasıdır.",
+   "examples": [
+    "Bu çizimde çap kolayca görülüyor.",
+    "Öğretmen bugün çap kavramını işledi.",
+    "Bu çizimde çap tam ortadan geçer."
+   ]
+  },
+  {
+   "word": "payda",
+   "meaning": "Bir bölmeli yazımda altta bulunan bölümdür.",
+   "examples": [
+    "Bu işlemde payda altta duruyor.",
+    "Tahtadaki örnekte payda hemen seçildi.",
+    "Arda bugün payda buldu."
+   ]
+  },
+  {
+   "word": "alan",
+   "meaning": "Bir yüzeyin kapladığı yerin ölçüsüdür.",
+   "examples": [
+    "Bu örnekte alan hesaplamak gerekiyor.",
+    "Karede alan önemli bir bilgidir.",
+    "Çizimde alan kolay bulundu."
+   ]
+  },
+  {
+   "word": "oran",
+   "meaning": "İki çokluğun birbirine göre büyüklüğünü gösteren ilişkidir.",
+   "examples": [
+    "Bu tabloda oran dikkat çekiyor.",
+    "İki miktar arasında oran kurulabilir.",
+    "Etkinlikte oran bulduk."
+   ]
+  },
+  {
+   "word": "enerji",
+   "meaning": "İş yapabilme gücüdür.",
+   "examples": [
+    "Uzun oyundan sonra enerji yeniden gerekir.",
+    "Besinlerden gelen enerji vücudu çalıştırır.",
+    "Bu konuda enerji değişimi işlendi."
+   ]
+  },
+  {
+   "word": "habitat",
+   "meaning": "Bir canlının yaşayıp beslenip barındığı yerdir.",
+   "examples": [
+    "Penguen için habitat buzlu bölgelerdir.",
+    "Her canlı uygun habitat içinde yaşar.",
+    "Belgeselde habitat örnekleri gördük."
+   ]
+  },
+  {
+   "word": "memeli",
+   "meaning": "Yavrularını doğurup kendi ürettiği besinle büyüten canlı türüdür.",
+   "examples": [
+    "Yunus bir memeli olarak bilinir.",
+    "Yarasa da memeli grubunda yer alır.",
+    "Bu canlı memeli olabilir."
+   ]
+  },
+  {
+   "word": "yerçekimi",
+   "meaning": "Nesnelerin aşağı yönelmesine yol açan doğal etkidir.",
+   "examples": [
+    "Atılan silgiyi yerçekimi aşağı çeker.",
+    "Uzay konusunda yerçekimi çok önemlidir.",
+    "Bu deneyde yerçekimi etkisi görüldü."
+   ]
+  },
+  {
+   "word": "kuvvet",
+   "meaning": "Bir cismi hareket ettiren, durduran ya da yönünü değiştiren etkidir.",
+   "examples": [
+    "İtmek bir kuvvet örneğidir.",
+    "Bu düzenekte kuvvet yön değiştirir.",
+    "Öğretmen bugün kuvvet işledi."
+   ]
+  },
+  {
+   "word": "sürtünme",
+   "meaning": "Birbirine değen yüzeyler arasında harekete karşı oluşan etkidir.",
+   "examples": [
+    "Kayarken sürtünme hareketi yavaşlatır.",
+    "Düz yüzeyde sürtünme daha az olur.",
+    "Bu deneyde sürtünme açıkça görüldü."
+   ]
+  },
+  {
+   "word": "madde",
+   "meaning": "Yer kaplayan ve duyularla algılanabilen her şeydir.",
+   "examples": [
+    "Taş bir madde örneğidir.",
+    "Her madde yer kaplar.",
+    "Bu etkinlikte madde çeşitleri konuşuldu."
+   ]
+  },
+  {
+   "word": "kıta",
+   "meaning": "Dünyadaki çok büyük kara parçalarından her biridir.",
+   "examples": [
+    "Her kıta farklı özellikler taşır.",
+    "Bir kıta milyonlarca insanı barındırabilir.",
+    "Atlas çalışmasında kıta bulduk."
+   ]
+  },
+  {
+   "word": "iklim",
+   "meaning": "Bir yerde uzun yıllar boyunca görülen sıcaklık ve yağış düzenidir.",
+   "examples": [
+    "Çölde iklim çok kurudur.",
+    "Bir yerde iklim yıllar içinde kolay değişmez.",
+    "Bu ünitede iklim üzerinde durduk."
+   ]
+  },
+  {
+   "word": "kıyı",
+   "meaning": "Kara ile denizin ya da gölün birleştiği yerdir.",
+   "examples": [
+    "Yaz aylarında kıyı kalabalık olur.",
+    "Bu kıyı yürüyüş için uygundu.",
+    "Uzakta kıyı net göründü."
+   ]
+  },
+  {
+   "word": "nüfus",
+   "meaning": "Bir yerde yaşayan insan toplamıdır.",
+   "examples": [
+    "Bu kentte nüfus hızla artıyor.",
+    "Kalabalık yerlerde nüfus yoğundur.",
+    "Tabloda nüfus bilgisi verildi."
+   ]
+  },
+  {
+   "word": "teknoloji",
+   "meaning": "İnsan yaşamını kolaylaştıran araç ve bilgilerin bütünüdür.",
+   "examples": [
+    "Günlük yaşamda teknoloji çok yerde karşımıza çıkar.",
+    "Yeni buluşlar teknoloji sayesinde yayılır.",
+    "Sınıfta teknoloji üstüne konuştuk."
+   ]
+  },
+  {
+   "word": "yazılım",
+   "meaning": "Bir dijital aracın ne yapacağını söyleyen komutlar bütünüdür.",
+   "examples": [
+    "Tablet içindeki yazılım düzgün çalışmalıdır.",
+    "Bu araçta yazılım güncel görünüyor.",
+    "Yeni özelliklerde yazılım önemli olur."
+   ]
+  },
+  {
+   "word": "donanım",
+   "meaning": "Bir dijital aracın elle tutulabilen parçalarının tümüdür.",
+   "examples": [
+    "Bilgisayarın donanım bölümü elle tutulabilir.",
+    "Hızlı çalışan bir araçta donanım önemlidir.",
+    "Bazı araçlarda donanım zamanla yenilenir."
+   ]
+  },
+  {
+   "word": "tasarım",
+   "meaning": "Bir ürün ortaya çıkmadan önce yapılan planlama ve görünüş çalışmasıdır.",
+   "examples": [
+    "Güzel bir tasarım ürünü çekici gösterir.",
+    "Bu afişte tasarım çok sade duruyor.",
+    "İlk adımda tasarım kâğıtta başlar."
+   ]
+  },
+  {
+   "word": "karşılaştırmak",
+   "meaning": "İki ya da daha çok şeyi benzer ve farklı yanlarına göre yan yana düşünmektir.",
+   "examples": [
+    "İki resmi karşılaştırmak çok yararlı olur.",
+    "Verileri karşılaştırmak doğru sonuca yaklaştırır.",
+    "Benzer yanları karşılaştırmak işi kolaylaştırır."
+   ]
+  },
+  {
+   "word": "açıklamak",
+   "meaning": "Bir konuyu anlaşılır duruma getirmek için bilgi vermektir.",
+   "examples": [
+    "Bir düşünceyi açıklamak bazen zaman ister.",
+    "Sonucu açıklamak için örnek verelim.",
+    "Arkadaşına yolu açıklamak kolaydı."
+   ]
+  },
+  {
+   "word": "tahmin",
+   "meaning": "Kesin bilgi olmadan söylenen görüştür.",
+   "examples": [
+    "Benim tahmin bu kez doğru çıktı.",
+    "Sonuç için tahmin önceden verildi.",
+    "Bazen tahmin veriye dayanır."
+   ]
+  },
+  {
+   "word": "yorum",
+   "meaning": "Bir durum üzerine söylenen kişisel görüştür.",
+   "examples": [
+    "Her okuyucu farklı yorum yapabilir.",
+    "Resim hakkında yorum dinlemek hoştu.",
+    "Bazen yorum kişiden kişiye değişebilir."
+   ]
+  },
+  {
+   "word": "sorgulamak",
+   "meaning": "Bir bilginin nedenini ve doğruluğunu düşünerek araştırmaktır.",
+   "examples": [
+    "Duyduğun bilgiyi sorgulamak iyi bir alışkanlıktır.",
+    "Bir iddiayı sorgulamak düşünmeyi güçlendirir.",
+    "Okuduğunu sorgulamak sana yardım eder."
+   ]
+  },
+  {
+   "word": "sorumlu",
+   "meaning": "Üstlendiği işi zamanında yapmaya özen gösteren kişidir.",
+   "examples": [
+    "Derya sorumlu bir grup üyesidir.",
+    "Bence sorumlu davranan biri verilen işi aksatmaz.",
+    "Her öğrenci sorumlu olmayı öğrenir."
+   ]
+  },
+  {
+   "word": "ilgili",
+   "meaning": "Bir konuya dikkatini veren ve onu önemseyen kişidir.",
+   "examples": [
+    "Bora fen konularına ilgili bir öğrencidir.",
+    "Yeni bilgiler arayan biri ilgili görünür.",
+    "Sınıftaki herkes projeye ilgili görünüyordu."
+   ]
+  },
+  {
+   "word": "şaşkın",
+   "meaning": "Beklemediği bir durum karşısında ne diyeceğini bilemeyen kişidir.",
+   "examples": [
+    "Beklenmedik sonuç herkesi şaşkın bıraktı.",
+    "O an ben biraz şaşkın kaldım.",
+    "Sınıfta bazı yüzler şaşkın görünüyordu."
+   ]
+  }
+ ],
+ "mid": [
+  {
+   "word": "hücre",
+   "meaning": "Canlıların en küçük yapı birimi.",
+   "examples": [
+    "Bugünkü konu hücre yapısı.",
+    "Şemada hücre açıkça görünüyor.",
+    "Defterde hücre çizimi var."
+   ]
+  },
+  {
+   "word": "organizma",
+   "meaning": "Yaşam özellikleri gösteren her varlık.",
+   "examples": [
+    "Her organizma çevresiyle etkileşim kurar.",
+    "Bu metinde organizma özellikleri anlatılıyor.",
+    "Tahtada organizma örneği var."
+   ]
+  },
+  {
+   "word": "deney",
+   "meaning": "Bir düşünceyi sınamak için yapılan işlem.",
+   "examples": [
+    "Yarın laboratuvarda deney yapacağız.",
+    "Bu ünitede deney önemli bir araç.",
+    "Defterde deney sonucu yazılı."
+   ]
+  },
+  {
+   "word": "yoğunluk",
+   "meaning": "Bir maddenin birim hacimdeki kütlesi.",
+   "examples": [
+    "Bu soruda yoğunluk hesaplanıyor.",
+    "Tabloda yoğunluk değeri verilmiş.",
+    "Bugünkü tekrar yoğunluk konusu üzerine."
+   ]
+  },
+  {
+   "word": "denklem",
+   "meaning": "İki ifadenin eşitliğini gösteren matematik cümlesi.",
+   "examples": [
+    "Tahtada bir denklem duruyor.",
+    "Bu sayfada denklem çözülüyor.",
+    "Yarın denklem konusu başlayacak."
+   ]
+  },
+  {
+   "word": "ihtimal",
+   "meaning": "Bir olayın gerçekleşme şansı.",
+   "examples": [
+    "Bu olay için ihtimal düşük görünüyor.",
+    "Soruda ihtimal hesabı isteniyor.",
+    "Tabloda her ihtimal ayrı gösterilmiş."
+   ]
+  },
+  {
+   "word": "istatistik",
+   "meaning": "Verileri sayı ve tablolarla inceleyen alan.",
+   "examples": [
+    "Bu ünitede istatistik işlenecek.",
+    "Grafiği anlamak için istatistik gerekir.",
+    "Bugün istatistik tekrar ettik."
+   ]
+  },
+  {
+   "word": "veri",
+   "meaning": "İnceleme için toplanan bilgi.",
+   "examples": [
+    "Araştırmada veri topladık.",
+    "Tabloda veri eksik görünüyor.",
+    "Bu soru için veri yeterli."
+   ]
+  },
+  {
+   "word": "grafik",
+   "meaning": "Bilgileri çizgi ya da şekillerle gösteren çizim.",
+   "examples": [
+    "Sonuçlar grafik ile gösterildi.",
+    "Defterde grafik çizdik.",
+    "Bu sayfada grafik çok açık."
+   ]
+  },
+  {
+   "word": "hacim",
+   "meaning": "Bir cismin uzayda kapladığı yer.",
+   "examples": [
+    "Bu kapta hacim hesaplanır.",
+    "Soruda hacim isteniyor.",
+    "Bugünkü örnek hacim üzerine kurulu."
+   ]
+  },
+  {
+   "word": "kütle",
+   "meaning": "Bir cismin içerdiği madde miktarı.",
+   "examples": [
+    "Terazide kütle ölçülür.",
+    "Bu problemde kütle veriliyor.",
+    "Tabloda kütle bilgisi var."
+   ]
+  },
+  {
+   "word": "atom",
+   "meaning": "Elementlerin en küçük yapı birimi.",
+   "examples": [
+    "Her atom çekirdek içerir.",
+    "Şemada atom basitçe gösterilmiş.",
+    "Bu bölümde atom anlatılıyor."
+   ]
+  },
+  {
+   "word": "molekül",
+   "meaning": "İki ya da daha çok atomdan oluşan küçük yapı.",
+   "examples": [
+    "Bir molekül birden çok atom içerebilir.",
+    "Şekilde molekül modeli var.",
+    "Bugünkü konu molekül yapısı."
+   ]
+  },
+  {
+   "word": "bileşik",
+   "meaning": "İki ya da daha çok elementten oluşan saf madde.",
+   "examples": [
+    "Tuz bir bileşik örneğidir.",
+    "Bu derste bileşik anlatılıyor.",
+    "Şemada bileşik yapısı var."
+   ]
+  },
+  {
+   "word": "hipotez",
+   "meaning": "Doğruluğu araştırılan geçici düşünce.",
+   "examples": [
+    "Araştırma bir hipotez ile başlar.",
+    "Defterde hipotez yazılı duruyor.",
+    "Bu deney için hipotez kurduk."
+   ]
+  },
+  {
+   "word": "değişken",
+   "meaning": "Farklı değerler alabilen nicelik.",
+   "examples": [
+    "Bu soruda değişken sayısı iki.",
+    "Tabloda değişken açıkça belli.",
+    "Deneyde tek değişken sabit kaldı."
+   ]
+  },
+  {
+   "word": "formül",
+   "meaning": "Bir kuralı simgelerle gösteren yazım.",
+   "examples": [
+    "Tahtada yeni bir formül var.",
+    "Bu soruda formül kullanılır.",
+    "Deftere formül yazdım."
+   ]
+  },
+  {
+   "word": "erozyon",
+   "meaning": "Toprağın su ve rüzgarla aşınması.",
+   "examples": [
+    "Yanlış tarım erozyon artırır.",
+    "Bu görsel erozyon etkisini gösteriyor.",
+    "Bugünkü konu erozyon üzerine kurulu."
+   ]
+  },
+  {
+   "word": "ekvator",
+   "meaning": "Dünyayı iki yarıya ayıran çizgi.",
+   "examples": [
+    "Haritada ekvator ortada durur.",
+    "Bugün ekvator çizgisini öğrendik.",
+    "Küre üzerinde ekvator belirgin görünüyor."
+   ]
+  },
+  {
+   "word": "atmosfer",
+   "meaning": "Bir gezegeni saran gaz katmanı.",
+   "examples": [
+    "Dünya çevresinde atmosfer bulunur.",
+    "Bu ünitede atmosfer katmanları var.",
+    "Şekilde atmosfer açıkça gösterilmiş."
+   ]
+  },
+  {
+   "word": "ekosistem",
+   "meaning": "Canlılarla çevrenin birlikte oluşturduğu düzen.",
+   "examples": [
+    "Orman bir ekosistem örneğidir.",
+    "Bu sayfada ekosistem anlatılıyor.",
+    "Dengeli bir ekosistem önemlidir."
+   ]
+  },
+  {
+   "word": "metafor",
+   "meaning": "Bir şeyi benzetmeyle anlatma yolu.",
+   "examples": [
+    "Şiirde metafor kullanılmış.",
+    "Bu cümlede metafor var.",
+    "Öğretmen metafor örneği verdi."
+   ]
+  },
+  {
+   "word": "argüman",
+   "meaning": "Bir düşünceyi destekleyen neden.",
+   "examples": [
+    "Yazar güçlü bir argüman sunuyor.",
+    "Metinde argüman açık değil.",
+    "Her argüman gerekçe ister."
+   ]
+  },
+  {
+   "word": "çıkarım",
+   "meaning": "Bilgilerden ulaşılan yeni yargı.",
+   "examples": [
+    "Parçadan bir çıkarım yaptık.",
+    "Bu soruda çıkarım gerekiyor.",
+    "Metinden çıkarım yapmak kolaydı."
+   ]
+  },
+  {
+   "word": "bağlam",
+   "meaning": "Bir sözün çevresindeki anlam ilişkisi.",
+   "examples": [
+    "Bir kelime bağlam ile anlaşılır.",
+    "Bu cümlede bağlam önemli.",
+    "Anlam için bağlam gerekir."
+   ]
+  },
+  {
+   "word": "gerekçe",
+   "meaning": "Bir kararın dayandığı neden.",
+   "examples": [
+    "Her cevap için gerekçe yaz.",
+    "Metinde gerekçe güçlü değil.",
+    "Bu kararın gerekçe kısmı açık."
+   ]
+  },
+  {
+   "word": "sav",
+   "meaning": "Doğru olduğu ileri sürülen düşünce.",
+   "examples": [
+    "Yazar ilk bölümde bir sav öne sürüyor.",
+    "Metindeki sav dikkat çekici.",
+    "Bu paragrafta sav belirgin."
+   ]
+  },
+  {
+   "word": "irdelemek",
+   "meaning": "Bir konuyu ayrıntılarıyla dikkatle ele almak.",
+   "examples": [
+    "Bu konuyu irdelemek zaman alır.",
+    "Metni irdelemek için not çıkar.",
+    "Soruyu irdelemek yararlı olur."
+   ]
+  },
+  {
+   "word": "gözlemlemek",
+   "meaning": "Dikkatle bakıp bilgi edinmek.",
+   "examples": [
+    "Gökyüzünü gözlemlemek keyifli olabilir.",
+    "Deneyde renk değişimini gözlemlemek gerekir.",
+    "Bitkiyi her gün gözlemlemek iyi olur."
+   ]
+  },
+  {
+   "word": "saptamak",
+   "meaning": "Bir durumu kesin olarak ortaya koymak.",
+   "examples": [
+    "Hatanın yerini saptamak önemli.",
+    "Sorunun nedenini saptamak kolay değildi.",
+    "Farkı saptamak için tabloya bak."
+   ]
+  },
+  {
+   "word": "sentezlemek",
+   "meaning": "Ayrı parçaları birleştirip yeni bir bütün kurmak.",
+   "examples": [
+    "Bilgileri sentezlemek üst düzey bir beceridir.",
+    "Metinleri sentezlemek zaman ister.",
+    "Fikirleri sentezlemek için plan yap."
+   ]
+  },
+  {
+   "word": "mantıksal",
+   "meaning": "Akıl yürütmeye uygun olan.",
+   "examples": [
+    "Bu sonuç mantıksal görünüyor.",
+    "Soruda mantıksal sıra önemli.",
+    "Metinde mantıksal bağ güçlü."
+   ]
+  }
+ ],
+ "high": [
+  {
+   "word": "katalizör",
+   "meaning": "Tepkime hızını değiştirip kendisi kalıcı değişmeyen madde.",
+   "examples": [
+    "Bugünkü konuda katalizör çok önemliydi.",
+    "Bu şemada katalizör açıkça gösterildi.",
+    "Bazı olaylarda katalizör hız artışı sağlar."
+   ]
+  },
+  {
+   "word": "tepkime",
+   "meaning": "Maddelerin yeni ürünler oluşturarak değişmesi olayı.",
+   "examples": [
+    "Bu kapta tepkime yavaş ilerledi.",
+    "Denklemde tepkime okla gösterildi.",
+    "Isı artınca tepkime hızlandı."
+   ]
+  },
+  {
+   "word": "element",
+   "meaning": "Aynı tür atomlardan oluşan saf madde.",
+   "examples": [
+    "Tabloda her element ayrı kutuda yer alır.",
+    "Bu örnekte element simgesi verildi.",
+    "Bazı sorularda element numarası istenir."
+   ]
+  },
+  {
+   "word": "kuram",
+   "meaning": "Bir olguyu açıklayan düzenli düşünce sistemi.",
+   "examples": [
+    "Bu konuda kuram ve gözlem birlikte ele alındı.",
+    "Yeni kuram sınıfta tartışıldı.",
+    "Metinde kuram açık bir dille sunuluyor."
+   ]
+  },
+  {
+   "word": "enzim",
+   "meaning": "Canlılarda kimyasal olayları hızlandıran özel protein.",
+   "examples": [
+    "Bu olayda enzim önemli rol oynar.",
+    "Şemada enzim ve madde ayrı renkteydi.",
+    "Bazı koşullarda enzim etkisini yitirir."
+   ]
+  },
+  {
+   "word": "genetik",
+   "meaning": "Kalıtım özellikleriyle ilgili.",
+   "examples": [
+    "Bu bölüm genetik temelleri anlatıyor.",
+    "Araştırmanın genetik yönü özellikle ilgi çekti.",
+    "Tabloda genetik benzerlik oranı verilmişti."
+   ]
+  },
+  {
+   "word": "işlev",
+   "meaning": "Bir şeyin yaptığı görev.",
+   "examples": [
+    "Bu simgenin işlev herkesçe biliniyor.",
+    "Parçanın işlev yanlış anlaşılmış.",
+    "Tabloda her bölümün işlev ayrı yazıldı."
+   ]
+  },
+  {
+   "word": "katsayı",
+   "meaning": "Bir çarpımda değişkenle çarpılan sabit sayı.",
+   "examples": [
+    "Denklemde katsayı eksi üç çıktı.",
+    "Bu terimde katsayı başta yer alıyor.",
+    "Soruda katsayı toplamı istenmişti."
+   ]
+  },
+  {
+   "word": "bağıntı",
+   "meaning": "İki öğe arasındaki kurallı ilişki.",
+   "examples": [
+    "İki küme arasında bağıntı tanımlandı.",
+    "Bu örnekte bağıntı simgelerle gösteriliyor.",
+    "Soruda bağıntı kuralı verilmişti."
+   ]
+  },
+  {
+   "word": "doğrusal",
+   "meaning": "Grafiği düz çizgi olan.",
+   "examples": [
+    "Grafikte ilişki doğrusal görünmüyor.",
+    "Bu model doğrusal kabul edilmiş.",
+    "Sorunun ilk kısmı doğrusal bir yapı içeriyor."
+   ]
+  },
+  {
+   "word": "parabol",
+   "meaning": "Karesel işlevin grafiği olan eğri.",
+   "examples": [
+    "Tahtadaki eğri parabol olarak çizildi.",
+    "Bu soruda parabol tepe noktası isteniyor.",
+    "Grafikte parabol aşağı doğru açılıyor."
+   ]
+  },
+  {
+   "word": "integral",
+   "meaning": "Birikimli toplamı hesaplayan matematik kavramı.",
+   "examples": [
+    "Bugün integral temel fikir olarak işlendi.",
+    "Bu bölümde integral alanla ilişkilendirildi.",
+    "Sınavda integral sorusu da vardı."
+   ]
+  },
+  {
+   "word": "sürdürülebilirlik",
+   "meaning": "Bir durumun uzun süre korunabilmesi.",
+   "examples": [
+    "Projede sürdürülebilirlik ana ölçü oldu.",
+    "Metin sürdürülebilirlik kavramını açıklıyor.",
+    "Sunumda sürdürülebilirlik sıkça vurgulandı."
+   ]
+  },
+  {
+   "word": "tasarruf",
+   "meaning": "Gereksiz kullanımı azaltma davranışı.",
+   "examples": [
+    "Evde tasarruf alışkanlığı önemlidir.",
+    "Bu proje tasarruf bilinci kazandırıyor.",
+    "Afişte tasarruf yolları sıralanmıştı."
+   ]
+  },
+  {
+   "word": "maliyet",
+   "meaning": "Bir üretim ya da hizmetin toplam gideri.",
+   "examples": [
+    "Ürünün maliyet beklenenden yüksek çıktı.",
+    "Hesapta maliyet kalemi ayrıca gösterildi.",
+    "Bu yöntemde maliyet düşebilir."
+   ]
+  },
+  {
+   "word": "tüketim",
+   "meaning": "Mal veya hizmet kullanma durumu.",
+   "examples": [
+    "Grafikte tüketim son ayda arttı.",
+    "Aşırı tüketim çevreyi olumsuz etkiler.",
+    "Bu tablo tüketim alışkanlıklarını gösteriyor."
+   ]
+  },
+  {
+   "word": "yenilenebilir",
+   "meaning": "Kullanıldıkça doğal olarak yeniden oluşabilen.",
+   "examples": [
+    "Bu enerji türü yenilenebilir kabul edilir.",
+    "Metinde yenilenebilir seçenekler sıralanmış.",
+    "Bazı ülkeler yenilenebilir sistemlere yöneliyor."
+   ]
+  },
+  {
+   "word": "biyoçeşitlilik",
+   "meaning": "Bir yerdeki canlı türlerinin çeşitliliği.",
+   "examples": [
+    "Parkta biyoçeşitlilik üzerine not aldık.",
+    "Bu bölgede biyoçeşitlilik oldukça yüksektir.",
+    "Afiş biyoçeşitlilik kaybına dikkat çekiyor."
+   ]
+  },
+  {
+   "word": "ironi",
+   "meaning": "Söylenenle kastedilenin ters düştüğü anlatım.",
+   "examples": [
+    "Bu cümlede ironi açıkça hissediliyor.",
+    "Yazar ironi kullanarak eleştirisini güçlendirmiş.",
+    "Parçada ironi ince bir biçimde kurulmuş."
+   ]
+  },
+  {
+   "word": "tema",
+   "meaning": "Bir eserde işlenen ana düşünce.",
+   "examples": [
+    "Şiirde tema değişim olarak öne çıkıyor.",
+    "Bu romanda tema dostluk çevresinde gelişiyor.",
+    "Öğretmen tema için kısa not yazdırdı."
+   ]
+  },
+  {
+   "word": "anlatıcı",
+   "meaning": "Olayları aktaran kurgusal ses.",
+   "examples": [
+    "Romanda anlatıcı olayları içeriden aktarıyor.",
+    "Bu öyküde anlatıcı güven vermiyor.",
+    "Metinde anlatıcı sık sık görüş bildiriyor."
+   ]
+  },
+  {
+   "word": "betimleme",
+   "meaning": "Varlıkları ayrıntılarıyla göz önüne getiren anlatım.",
+   "examples": [
+    "Bu bölümde betimleme oldukça güçlü.",
+    "Yazar betimleme sayesinde ortamı canlandırıyor.",
+    "Parçada betimleme ağır basıyor."
+   ]
+  },
+  {
+   "word": "karakter",
+   "meaning": "Kurguda yer alan kişi.",
+   "examples": [
+    "Ana karakter ilk sayfalarda tanıtılıyor.",
+    "Bu eserde karakter zamanla değişiyor.",
+    "Yan karakter olaylara yön veriyor."
+   ]
+  },
+  {
+   "word": "eleştirel",
+   "meaning": "Sorgulayıp değerlendiren bir bakış taşıyan.",
+   "examples": [
+    "Bu yazı eleştirel bir bakış sunuyor.",
+    "Öğretmen eleştirel okuma üzerinde durdu.",
+    "Metnin eleştirel yönü hemen fark ediliyor."
+   ]
+  },
+  {
+   "word": "varsayım",
+   "meaning": "Doğruluğu geçici olarak kabul edilen düşünce.",
+   "examples": [
+    "İlk varsayım yanlış çıkarsa model değişir.",
+    "Bu soruda varsayım açıkça verilmişti.",
+    "Araştırma bir varsayım ile başlıyor."
+   ]
+  },
+  {
+   "word": "sonuç",
+   "meaning": "Bir olayın sonunda ortaya çıkan durum.",
+   "examples": [
+    "Hesap sonunda sonuç beklediğimiz gibiydi.",
+    "Bu deneyde sonuç hemen görüldü.",
+    "Tabloda sonuç net biçimde yazılmış."
+   ]
+  },
+  {
+   "word": "belirgin",
+   "meaning": "Kolayca fark edilen, açık seçik.",
+   "examples": [
+    "İki çizgi arasındaki fark belirgin kaldı.",
+    "Metinde belirgin bir düzen bulunuyor.",
+    "Bu değişim oldukça belirgin görünüyor."
+   ]
+  },
+  {
+   "word": "kavramsal",
+   "meaning": "Düşünce birimleriyle ilgili.",
+   "examples": [
+    "Bu tartışma kavramsal bir düzeyde kaldı.",
+    "Metnin kavramsal çerçevesi dikkat çekiyor.",
+    "Sunum daha çok kavramsal açıklamalar içeriyordu."
+   ]
+  },
+  {
+   "word": "sınıflandırmak",
+   "meaning": "Benzer özelliklere göre gruplara ayırmak.",
+   "examples": [
+    "Canlıları sınıflandırmak bu ünitenin konusu.",
+    "Bilgileri sınıflandırmak çalışmayı kolaylaştırır.",
+    "Örnekleri sınıflandırmak için tablo kullandık."
+   ]
+  },
+  {
+   "word": "genellemek",
+   "meaning": "Tek tek durumlardan ortak yargı çıkarmak.",
+   "examples": [
+    "Tek örnekle genellemek doğru olmaz.",
+    "Birkaç gözlemle genellemek risklidir.",
+    "Bu verilerle hemen genellemek doğru değil."
+   ]
+  },
+  {
+   "word": "temellendirmek",
+   "meaning": "Bir düşünceyi dayanaklarla desteklemek.",
+   "examples": [
+    "Görüşünü temellendirmek için örnek verdi.",
+    "Sonucu temellendirmek her zaman gerekir.",
+    "İddiayı temellendirmek adına tablo kullandı."
+   ]
+  },
+  {
+   "word": "türetmek",
+   "meaning": "Var olandan yeni bir şey elde etmek.",
+   "examples": [
+    "Bu ekten sözcük türetmek kolaydır.",
+    "Yeni formül türetmek için kural uygulandı.",
+    "Örneği benzerinden türetmek mümkündür."
+   ]
+  }
+ ]
+}
