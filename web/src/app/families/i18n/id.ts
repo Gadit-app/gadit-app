@@ -146,7 +146,7 @@ const copy: FamI18n = {
       { q: "Anak saya belum lancar membaca. Apakah cocok?", a: "Cocok. Setiap kata, setiap penjelasan, dan setiap contoh bisa didengarkan, dan setiap arti punya gambar. Untuk si kecil juga ada permainan \"dengar dan pilih\": dengarkan sebuah kata lalu pilih gambar yang tepat." },
       { q: "Bagaimana menjaga semangat anak Anda?", a: "Setiap kata yang dipahami anak Anda menaikkan peringkatnya, dengan rangkaian hari dan target mingguan. Ada papan peringkat keluarga, permainan dari kata-katanya sendiri, dan duel kata antarsaudara." },
       { q: "Apakah Anda mendapat kabar tentang apa yang dilakukan anak Anda?", a: "Ya. Di dasbor orang tua Anda melihat setiap kata yang dicari anak Anda dan semua yang sudah ia selesaikan, dan Anda bisa mendapat notifikasi di ponsel atau lewat email saat ia mempelajari kata baru. Anda yang memilih apa yang ingin diketahui." },
-      { q: "Apakah juga membantu untuk bahasa Inggris dan bahasa lain?", a: "Ya. Anak Anda bisa mencari kata dalam bahasa Inggris atau bahasa lain apa pun dan mendapat penjelasan sederhana dalam bahasanya sendiri, dengan gambar dan contoh. Gadit bekerja dalam lebih dari 40 bahasa, jadi anak Anda juga bisa mendapat penjelasan dalam bahasa yang Anda gunakan di rumah. Dan dengan alat Say it, Anda mendengar kalimat dalam bahasa baru, mengucapkannya sendiri, dan mendapat bintang saat mengucapkannya dengan benar." },
+      { q: "Apakah juga membantu untuk bahasa Inggris dan bahasa lain?", a: "Ya. Anak Anda bisa mencari kata dalam bahasa Inggris atau bahasa lain apa pun dan mendapat penjelasan sederhana dalam bahasanya sendiri, dengan gambar dan contoh. Gadit bekerja dalam lebih dari 40 bahasa, jadi anak Anda juga bisa mendapat penjelasan dalam bahasa yang Anda gunakan di rumah. Dan dengan alat “Ucapkan”, Anda mendengar kalimat dalam bahasa baru, mengucapkannya sendiri, dan mendapat bintang saat mengucapkannya dengan benar." },
       { q: "Berapa biayanya?", a: "{familyYearly} per tahun atau {familyMonthly} per bulan untuk seluruh keluarga, setelah uji coba 14 hari. Pembayaran dengan kartu biasa apa pun dan tanpa kejutan." },
       { q: "Apa bedanya bulanan dan tahunan?", a: "Paketnya sama persis. Dengan tahunan, Anda membayar {familyYearly} sekali setahun dan hemat {familySave} dibandingkan membayar {familyMonthly} setiap bulan." },
       { q: "Berapa anak yang bisa saya hubungkan?", a: "Hingga 5 anak dalam satu paket Family, masing-masing dengan profil, buku catatan, dan latihannya sendiri." },
@@ -210,7 +210,7 @@ const copy: FamI18n = {
     },
     tools: [
       {
-        kicker: "Belajar bahasa · Say it",
+        kicker: "Belajar bahasa · Ucapkan",
         title: "Belajar berbicara bahasa baru dengan mudah",
         body: "Ketik kalimat dan pilih bahasa yang sedang Anda pelajari. Gadit membacakannya. Anak Anda mengucapkannya dan mendapat bintang saat mengucapkannya dengan benar.",
         points: ["Dengar cara mengucapkannya", "Ucapkan sendiri dan dapatkan bintang", "Pesan untuk orang tua"],

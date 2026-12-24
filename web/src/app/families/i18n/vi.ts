@@ -146,7 +146,7 @@ const copy: FamI18n = {
       { q: "Con tôi chưa đọc thạo. Gadit có phù hợp không?", a: "Có. Mọi từ, mọi lời giải thích và mọi ví dụ đều có thể nghe đọc to, và mỗi nghĩa đều có hình ảnh. Với các bé nhỏ còn có trò chơi \"nghe và chọn\": nghe một từ rồi chọn đúng hình." },
       { q: "Làm sao để con luôn hứng thú?", a: "Mỗi từ con hiểu giúp con lên hạng, cùng với chuỗi ngày học và mục tiêu hằng tuần. Có bảng xếp hạng gia đình, trò chơi tạo từ chính những từ của con, và đấu từ vựng giữa anh chị em." },
       { q: "Bạn có được cập nhật về những gì con làm không?", a: "Có. Trên bảng theo dõi dành cho phụ huynh, bạn thấy mọi từ con đã tra và mọi việc con đã hoàn thành, và bạn có thể nhận thông báo trên điện thoại hoặc qua email khi con học được một từ mới. Bạn chọn điều mình quan tâm." },
-      { q: "Gadit có giúp cả tiếng Anh và các ngôn ngữ khác không?", a: "Có. Con có thể tra một từ tiếng Anh hoặc bất kỳ ngôn ngữ nào khác và nhận lời giải thích đơn giản bằng ngôn ngữ của mình, kèm hình ảnh và ví dụ. Gadit hoạt động với hơn 40 ngôn ngữ, nên con cũng có thể nhận lời giải thích bằng ngôn ngữ cả nhà nói ở nhà. Và với công cụ Say it, bạn nghe một câu bằng ngôn ngữ mới, tự nói lại và nhận sao khi nói đúng." },
+      { q: "Gadit có giúp cả tiếng Anh và các ngôn ngữ khác không?", a: "Có. Con có thể tra một từ tiếng Anh hoặc bất kỳ ngôn ngữ nào khác và nhận lời giải thích đơn giản bằng ngôn ngữ của mình, kèm hình ảnh và ví dụ. Gadit hoạt động với hơn 40 ngôn ngữ, nên con cũng có thể nhận lời giải thích bằng ngôn ngữ cả nhà nói ở nhà. Và với công cụ “Nói thử”, bạn nghe một câu bằng ngôn ngữ mới, tự nói lại và nhận sao khi nói đúng." },
       { q: "Chi phí bao nhiêu?", a: "{familyYearly} mỗi năm hoặc {familyMonthly} mỗi tháng cho cả gia đình, sau 14 ngày dùng thử. Thanh toán bằng bất kỳ thẻ thông thường nào và không có bất ngờ." },
       { q: "Trả theo tháng và theo năm khác nhau thế nào?", a: "Đó hoàn toàn là cùng một gói. Theo năm, bạn trả {familyYearly} một lần mỗi năm và tiết kiệm {familySave} so với trả {familyMonthly} mỗi tháng." },
       { q: "Tôi có thể kết nối bao nhiêu con?", a: "Tối đa 5 con trong một gói Family, mỗi con có hồ sơ, sổ tay và bài luyện riêng." },
@@ -210,7 +210,7 @@ const copy: FamI18n = {
     },
     tools: [
       {
-        kicker: "Học ngoại ngữ · Say it",
+        kicker: "Học ngoại ngữ · Nói thử",
         title: "Học nói một ngôn ngữ mới thật dễ dàng",
         body: "Gõ một câu và chọn ngôn ngữ bạn đang học. Gadit đọc to câu đó. Con nói lại và nhận sao khi nói đúng.",
         points: ["Nghe cách nói", "Tự nói và nhận sao", "Tin nhắn gửi phụ huynh"],

@@ -22,6 +22,7 @@ import { AppIntentPing } from "@/components/AppIntentPing";
 import { WaitText, WaitDots } from "@/components/WaitText";
 import { useEffect, useState } from "react";
 import { familyUi } from "@/lib/family-ui-i18n";
+import { v2 } from "@/lib/i18n-v2";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { collection, doc, getDoc, onSnapshot, orderBy, query } from "firebase/firestore";
@@ -32,7 +33,7 @@ import { useHref } from "@/lib/href";
 import { BackLink } from "@/components/BackLink";
 import { DuelPermission } from "@/components/play/duel/DuelPermission";
 import { learnCopy } from "@/components/play/learn/learn-i18n";
-import { LANGUAGES, formatDayMonth, formatHourMinute } from "@/lib/i18n";
+import { LANGUAGES, formatDayMonth, formatHourMinute, type Lang } from "@/lib/i18n";
 import { FriendRequests } from "./FriendRequests";
 import { FamilySetupChecklist } from "./FamilySetupChecklist";
 import { ageLabelFor } from "./add/FamilyAddClient";
@@ -1439,27 +1440,26 @@ function ProgressCard({ c, t, lang, onLearnSaved, readOnly }: { c: ChildProgress
             </div>
           )}
           {/* The road to the fortress (Gadi 2026-11-15): what the game taught,
-              and one word to ask about at dinner. Hebrew and English only,
-              like the game itself. */}
-          {c.journey && (lang === "he" || lang === "en") && (() => {
+              and one word to ask about at dinner. Every UI language since
+              2026-12-25, like the game itself (v2 famJourney*). */}
+          {c.journey && (() => {
             const j = c.journey;
-            const he = lang === "he";
             return (
               <div className="fam-dash-recent">
-                <div className="fam-dash-recent-label">{he ? `הדרך למבצר: ${j.index} מילים באוסף` : `The road to the fortress: ${j.index} words in the collection`}</div>
+                <div className="fam-dash-recent-label">{v2(lang as Lang, "famJourneyRoad").replace("{n}", String(j.index))}</div>
                 {j.knownWeek.length > 0 && (
                   <>
-                    <div className="fam-dash-recent-label">{he ? "נכנסו לאוסף השבוע" : "Entered the collection this week"}</div>
+                    <div className="fam-dash-recent-label">{v2(lang as Lang, "famJourneyWeek")}</div>
                     <div className="fam-dash-chips">{j.knownWeek.map((w, i) => <span key={i} className="fam-dash-chip">{w}</span>)}</div>
                   </>
                 )}
                 {j.hard.length > 0 && (
                   <>
-                    <div className="fam-dash-recent-label">{he ? "מילים שעוד קשות" : "Words that are still hard"}</div>
+                    <div className="fam-dash-recent-label">{v2(lang as Lang, "famJourneyHard")}</div>
                     <div className="fam-dash-chips">{j.hard.map((w, i) => <span key={i} className="fam-dash-chip">{w}</span>)}</div>
                   </>
                 )}
-                {j.ask && <div className="fam-dash-recent-label" dir="auto">{he ? `שאלה לארוחת ערב: מה פירוש המילה "${j.ask}"?` : `A question for dinner: what does "${j.ask}" mean?`}</div>}
+                {j.ask && <div className="fam-dash-recent-label" dir="auto">{v2(lang as Lang, "famJourneyAsk").replace("{w}", j.ask)}</div>}
               </div>
             );
           })()}
@@ -2917,21 +2917,21 @@ const ACTIVITY_COPY: Record<string, { title: string; sub: string; empty: string;
   am: {
     title: "የቅርብ ጊዜ ፍለጋዎች",
     sub: "ልጆችዎ የፈለጉት እያንዳንዱ ቃል፣ አዲሱ መጀመሪያ።",
-    empty: "ገና ፍለጋዎች የሉም። ልጆችዎ በKids Mode ውስጥ ቃል ሲፈልጉ፣ እዚህ ይታያል።",
+    empty: "ገና ፍለጋዎች የሉም። ልጆችዎ በልጆች ሁነታ ውስጥ ቃል ሲፈልጉ፣ እዚህ ይታያል።",
     today: "ዛሬ",
     yesterday: "ትናንት",
   },
   el: {
     title: "Πρόσφατες αναζητήσεις",
     sub: "Κάθε λέξη που αναζήτησαν τα παιδιά σας, με τις πιο πρόσφατες πρώτες.",
-    empty: "Δεν υπάρχουν ακόμη αναζητήσεις. Όταν τα παιδιά σας αναζητούν μια λέξη στο Kids Mode, εμφανίζεται εδώ.",
+    empty: "Δεν υπάρχουν ακόμη αναζητήσεις. Όταν τα παιδιά σας αναζητούν μια λέξη στη λειτουργία για παιδιά, εμφανίζεται εδώ.",
     today: "Σήμερα",
     yesterday: "Χθες",
   },
   zu: {
     title: "Ukubheka kwakamuva",
     sub: "Wonke amagama izingane zakho eziwabhekile, amasha kuqala.",
-    empty: "Akukho ukubheka okwamanje. Lapho izingane zakho zisesha igama ku-Kids Mode, livela lapha.",
+    empty: "Akukho ukubheka okwamanje. Lapho izingane zakho zisesha igama kumodi yezingane, livela lapha.",
     today: "Namuhla",
     yesterday: "Izolo",
   },
@@ -2986,7 +2986,7 @@ const ACTIVITY_COPY: Record<string, { title: string; sub: string; empty: string;
   ar: {
     title: "عمليات البحث الأخيرة",
     sub: "كل كلمة بحث عنها أطفالك، الأحدث أولًا.",
-    empty: "لا توجد عمليات بحث بعد. عندما يبحث أطفالك عن كلمة في Kids Mode، ستظهر هنا.",
+    empty: "لا توجد عمليات بحث بعد. عندما يبحث أطفالك عن كلمة في وضع الأطفال، ستظهر هنا.",
     today: "اليوم",
     yesterday: "أمس",
   },

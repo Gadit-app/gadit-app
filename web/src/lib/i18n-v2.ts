@@ -358,6 +358,40 @@ export interface V2Strings {
   // Aria
   shareLabel: string;
   backLabel: string;
+
+  // ── Screen-reader labels and tooltips (2026-12-25 language sweep) ──
+  a11yVoiceInput: string;
+  a11yChangeLanguage: string;
+  a11yLanguage: string;
+  a11yOpenMenu: string;
+  a11yCloseMenu: string;
+  a11yGaditHome: string;
+  a11yFeatureTour: string;
+
+  // ── iOS app: permission before data goes to an outside service ──
+  consentTitle: string;
+  consentLead: string;
+  consentWhatT: string;
+  consentWhat: string;
+  consentWhoT: string;
+  consentWho: string;
+  consentWhyT: string;
+  consentWhy: string;
+  consentAllow: string;
+  consentLater: string;
+  consentPolicy: string;
+  consentDeclined: string;
+
+  // ── "Pick up where you left off" banner ({plan} = the plan name) ──
+  resumeTitle: string;
+  resumeBody: string;
+  resumeCta: string;
+
+  // ── Parent dashboard: the road to the fortress ({n} count, {w} a word) ──
+  famJourneyRoad: string;
+  famJourneyWeek: string;
+  famJourneyHard: string;
+  famJourneyAsk: string;
 }
 
 /** One file per language in lib/i18n-v2-packs/ (2026-10-31); English is the fallback. */

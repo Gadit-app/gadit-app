@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { sharePage } from "@/lib/landing-metadata";
+import { pageMetadata } from "@/lib/page-titles";
 import { AccountPage } from "./AccountClient";
 
 /**
@@ -13,9 +13,9 @@ const PAGE_META: Metadata = {
   robots: { index: false, follow: false },
 };
 
-/** The same title, also as the link preview (2026-12-02). */
+/** The tab title and link preview, in the visitor's UI language (2026-12-25). */
 export function generateMetadata(): Promise<Metadata> {
-  return sharePage(PAGE_META);
+  return pageMetadata("account", PAGE_META);
 }
 
 export default function AccountRoute() {

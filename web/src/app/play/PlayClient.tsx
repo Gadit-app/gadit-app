@@ -2723,7 +2723,7 @@ export const COPY: Record<string, PlayT> = {
     quizDesc: "Itugma ang salita sa kahulugan nito",
     fillblankTitle: "Punan ang Patlang",
     fillblankDesc: "Hanapin ang nawawalang salita sa pangungusap",
-    memoryTitle: "Memory Match",
+    memoryTitle: "Tandaan at Itugma",
     memoryDesc: "Ipares ang bawat salita sa kahulugan nito",
     anagramTitle: "Gulong Letra",
     anagramDesc: "Ayusin ang salita gamit ang clue",

@@ -23,6 +23,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useLang } from "@/lib/lang-context";
 import { LANGUAGES, langNameIn, getLangDir, type Lang } from "@/lib/i18n";
+import { v2 } from "@/lib/i18n-v2";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
 
@@ -81,7 +82,7 @@ export function LangSwitcher({
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label="Change language"
+        aria-label={v2(lang, "a11yChangeLanguage")}
         className="gd-font-sans-ui inline-flex items-center gap-2 transition-colors"
         style={{
           fontSize: 13,
@@ -130,7 +131,7 @@ export function LangSwitcher({
       {open && (
         <div
           role="listbox"
-          aria-label="Language"
+          aria-label={v2(lang, "a11yLanguage")}
           style={{
             position: "absolute",
             // `placement: "top"` opens the panel ABOVE the trigger —

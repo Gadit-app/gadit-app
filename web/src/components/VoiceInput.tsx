@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { v2 } from "@/lib/i18n-v2";
+import type { Lang } from "@/lib/i18n";
 
 type State = "idle" | "recording" | "transcribing" | "error";
 
@@ -254,8 +256,8 @@ export default function VoiceInput({
       disabled={state === "transcribing"}
       className={`${sizeClass} rounded-full flex items-center justify-center shrink-0 transition-colors ${hoverClass} disabled:opacity-60 disabled:cursor-wait`}
       style={{ background: bg, color, border, ...(state === "recording" ? { boxShadow: `0 0 0 ${3 + Math.round(level * 9)}px rgb(239 68 68 / 0.22)`, transition: "box-shadow 90ms linear" } : {}) }}
-      title={errorMsg || title || "Voice input"}
-      aria-label="Voice input"
+      title={errorMsg || title || v2(uiLang as Lang, "a11yVoiceInput")}
+      aria-label={v2(uiLang as Lang, "a11yVoiceInput")}
     >
       {renderIcon()}
     </button>

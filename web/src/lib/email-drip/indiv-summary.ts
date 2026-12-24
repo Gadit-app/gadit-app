@@ -1,6 +1,7 @@
 import { getAdminDb } from "@/lib/firebase-admin";
 import { readPracticeDays } from "@/lib/practice-days";
 import { computeGamification, toLocalDateStr } from "@/lib/gamification";
+import { mineIntl } from "./summary-i18n";
 
 /**
  * An individual subscriber's own numbers for the "first two weeks" email
@@ -52,13 +53,13 @@ function lineEn(n: Numbers): string {
 
 export async function indivNumbersSummary(uid: string, lang: string): Promise<string> {
   const n = await readNumbers(uid);
-  return lang === "he" ? lineHe(n) : lineEn(n);
+  return lang === "he" ? lineHe(n) : mineIntl(lang, n) ?? lineEn(n);
 }
 
 /** A realistic sample for the editor preview and test sends. */
 export function sampleNumbersSummary(lang: string): string {
   const n: Numbers = { total: 23, week: 9, streak: 4, recent: lang === "he" ? ["פוטוסינתזה", "אמביוולנטי", "קרן"] : ["ambivalent", "photosynthesis", "bank"] };
-  return lang === "he" ? lineHe(n) : lineEn(n);
+  return lang === "he" ? lineHe(n) : mineIntl(lang, n) ?? lineEn(n);
 }
 
 export function fillNumbers(text: string, summary: string): string {

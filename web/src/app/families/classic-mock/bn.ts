@@ -35,7 +35,7 @@ const t: FamMock = {
     dreamEx1: "\"গত রাতে আমি এক লম্বা যাত্রার স্বপ্ন দেখেছি।\"",
     dreamEx2: "\"সে একটা ভয়ের স্বপ্ন দেখে জেগে উঠল।\"",
     dreamEx3: "\"তার বড় স্বপ্ন মহাকাশে উড়ে যাওয়া।\"",
-    kidsLabel: "Kids Mode",
+    kidsLabel: "শিশু মোড",
     searchHint: "একটি শব্দ লেখো",
     tabMeanings: "অর্থ",
     tabPicture: "ছবি",

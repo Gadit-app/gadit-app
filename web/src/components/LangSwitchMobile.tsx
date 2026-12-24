@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLang } from "@/lib/lang-context";
 import { useAuth } from "@/lib/auth-context";
 import { LANGUAGES, langNameIn, getLangDir, type Lang } from "@/lib/i18n";
+import { v2 } from "@/lib/i18n-v2";
 import { toggleLangGroup } from "@/lib/lang-groups";
 import { LangSearchList } from "@/components/LangSearch";
 
@@ -89,7 +90,7 @@ export function LangSwitchMobile() {
         </svg>
       </button>
       {open && (
-        <ul className="wb-shell-lang-mobile-menu" role="listbox" aria-label="Language">
+        <ul className="wb-shell-lang-mobile-menu" role="listbox" aria-label={v2(lang, "a11yLanguage")}>
           <LangSearchList lang={lang} onPick={(c) => { setLang(c); setOpen(false); }}>
           {(langRows) => langRows.map((l) => (
             <li key={l.code}>

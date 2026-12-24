@@ -145,9 +145,57 @@ const scriptsOf = (d: DuelDoc): Partial<Record<Seat, ScriptStep[]>> => ({
   ...(d.players.b?.script ? { b: d.players.b.script } : {}),
 });
 
+/** The name of an invited player without a name, and of the computer opponent,
+ *  in every UI language (2026-12-25; the bot names match the screen's own
+ *  copy in components/play/duel/duel-i18n.ts). */
+const DUEL_NAMES: Record<string, { player: string; bot: string }> = {
+  he: { player: "שחקן", bot: "רובוט המילים" },
+  en: { player: "Player", bot: "Word Bot" },
+  ar: { player: "لاعب", bot: "روبوت الكلمات" },
+  ru: { player: "Игрок", bot: "Словобот" },
+  es: { player: "Jugador", bot: "Robot de palabras" },
+  pt: { player: "Jogador", bot: "Robô das Palavras" },
+  fr: { player: "Joueur", bot: "Robot des mots" },
+  de: { player: "Spieler", bot: "Wortroboter" },
+  cs: { player: "Hráč", bot: "Slovní robot" },
+  sk: { player: "Hráč", bot: "Slovný robot" },
+  it: { player: "Giocatore", bot: "Robot delle parole" },
+  ja: { player: "プレイヤー", bot: "ことばロボット" },
+  hi: { player: "खिलाड़ी", bot: "शब्द रोबोट" },
+  am: { player: "ተጫዋች", bot: "ቃላት ሮቦት" },
+  uk: { player: "Гравець", bot: "Словобот" },
+  tr: { player: "Oyuncu", bot: "Kelime Robotu" },
+  pl: { player: "Gracz", bot: "Robot Słów" },
+  fa: { player: "بازیکن", bot: "ربات کلمات" },
+  id: { player: "Pemain", bot: "Robot Kata" },
+  nl: { player: "Speler", bot: "Woordrobot" },
+  el: { player: "Παίκτης", bot: "Ρομπότ των λέξεων" },
+  zu: { player: "Umdlali", bot: "iRobhothi Lamagama" },
+  xh: { player: "Umdlali", bot: "Robhothi Yamagama" },
+  nso: { player: "Moraloki", bot: "Roboto ya Mantšu" },
+  tn: { player: "Motshameki", bot: "Roboto ya Mafoko" },
+  st: { player: "Sebapadi", bot: "Roboto ya Mantswe" },
+  ts: { player: "Mutlangi", bot: "Rhobhoti ra Marito" },
+  ss: { player: "Umdlali", bot: "Robhothi Lemagama" },
+  ve: { player: "Mutambi", bot: "Roboto ya Maipfi" },
+  nr: { player: "Umdlali", bot: "Robhodi Lamezwi" },
+  vi: { player: "Người chơi", bot: "Robot Từ vựng" },
+  fil: { player: "Manlalaro", bot: "Robot ng Salita" },
+  af: { player: "Speler", bot: "Woordrobot" },
+  sw: { player: "Mchezaji", bot: "Roboti ya Maneno" },
+  "zh-CN": { player: "玩家", bot: "单词机器人" },
+  "zh-TW": { player: "玩家", bot: "單字機器人" },
+  ko: { player: "플레이어", bot: "단어 로봇" },
+  th: { player: "ผู้เล่น", bot: "หุ่นยนต์คำศัพท์" },
+  bn: { player: "খেলোয়াড়", bot: "শব্দ রোবট" },
+  da: { player: "Spiller", bot: "Ordrobotten" },
+  hu: { player: "Játékos", bot: "Szórobot" },
+};
+const duelNames = (lang: string) => DUEL_NAMES[lang] ?? DUEL_NAMES.en;
+
 function publicPlayer(p: PlayerDoc, mode: DuelMode, lang: string): DuelPlayerPublic {
   // Online and recorded opponents are never shown by name.
-  const name = mode === "invite" && p.kind === "person" ? (p.name || (lang === "he" ? "שחקן" : "Player")) : p.name;
+  const name = mode === "invite" && p.kind === "person" ? (p.name || duelNames(lang).player) : p.name;
   return { name, avatar: p.avatar, kind: p.kind };
 }
 
@@ -594,7 +642,7 @@ export async function POST(req: NextRequest) {
       const own = cleanQuestions(body.questions);
       questions = own ?? (lang === "he" ? topicQuestions() : null);
       if (!questions) return NextResponse.json({ error: "no_questions" }, { status: 400 });
-      opponent = { uid: "bot", name: lang === "he" ? "רובוט המילים" : "Word Bot", avatar: null, kind: "bot", familyKey: "bot", band: me.band, script: botScript(questions) };
+      opponent = { uid: "bot", name: duelNames(lang).bot, avatar: null, kind: "bot", familyKey: "bot", band: me.band, script: botScript(questions) };
     }
     const code = await createRoom({
       mode: "ghost", lang, ...(lang === "he" ? { bucket } : {}), createdAt: now, startAt: now + COUNTDOWN_MS, questions: questions!,

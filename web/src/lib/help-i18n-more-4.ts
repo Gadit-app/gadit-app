@@ -616,7 +616,7 @@ export const HELP_MORE_4: Partial<Record<Lang, HelpContent>> = {
       {
         id: "partner",
         icon: "🤝",
-        title: "Partner program",
+        title: "Programa ng mga kasosyo",
         items: [
           {
             id: "join-partner",

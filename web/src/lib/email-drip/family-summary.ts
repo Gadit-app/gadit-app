@@ -1,6 +1,7 @@
 import { getAdminDb } from "@/lib/firebase-admin";
 import { readPracticeDays } from "@/lib/practice-days";
 import { computeGamification, toLocalDateStr } from "@/lib/gamification";
+import { childLineIntl, noChildIntl } from "./summary-i18n";
 
 /**
  * Each child's numbers for the "first two weeks" family email (Gadi
@@ -66,13 +67,15 @@ function lineEn(c: Child): string {
 const NONE_HE = "עוד לא חיברת ילד ל-Gadit. [מוסיפים ילד באזור המשפחה](/family?tab=members), ומחפשים יחד את המילה הראשונה.";
 const NONE_EN = "You haven't connected a child to Gadit yet. [Add a child in your family area](/family?tab=members), and look up the first word together.";
 
-/** The summary block in Hebrew, or English for every other language (the
- *  numbers read the same; a translated email keeps its own text around it). */
+/** The summary block in the email's language: Hebrew, English, or one of
+ *  the other UI languages (summary-i18n.ts); English when one is missing. */
+const lineFor = (lang: string) => (c: Child): string => (lang === "he" ? lineHe(c) : childLineIntl(lang, c.name, c) ?? lineEn(c));
+const noneFor = (lang: string): string => (lang === "he" ? NONE_HE : noChildIntl(lang) ?? NONE_EN);
+
 export async function familyChildrenSummary(familyId: string, lang: string): Promise<string> {
-  const he = lang === "he";
   const kids = await readChildren(familyId).catch(() => [] as Child[]);
-  if (!kids.length) return he ? NONE_HE : NONE_EN;
-  return kids.map(he ? lineHe : lineEn).join("\n\n");
+  if (!kids.length) return noneFor(lang);
+  return kids.map(lineFor(lang)).join("\n\n");
 }
 
 /** A sample block for the editor preview and test sends. */
@@ -81,7 +84,7 @@ export function sampleChildrenSummary(lang: string): string {
   const kids: Child[] = he
     ? [{ name: "נועה", total: 14, week: 6, streak: 3, recent: ["פוטוסינתזה", "ענן", "מקור"] }, { name: "איתי", total: 0, week: 0, streak: 0, recent: [] }]
     : [{ name: "Noa", total: 14, week: 6, streak: 3, recent: ["photosynthesis", "cloud", "source"] }, { name: "Itai", total: 0, week: 0, streak: 0, recent: [] }];
-  return kids.map(he ? lineHe : lineEn).join("\n\n");
+  return kids.map(lineFor(lang)).join("\n\n");
 }
 
 /** Put the block into a body that has the placeholder. */

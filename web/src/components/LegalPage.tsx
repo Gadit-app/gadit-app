@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useLang } from "@/lib/lang-context";
+import { v2 } from "@/lib/i18n-v2";
 import { useHref } from "@/lib/href";
 import { Lang, LANGUAGES, getLangDir } from "@/lib/i18n";
 
@@ -218,7 +219,7 @@ export default function LegalPage({
               <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20" />
             </svg>
             <select
-              aria-label="Language"
+              aria-label={v2(uiLang, "a11yLanguage")}
               value={locale}
               onChange={(e) => setLocale(e.target.value as Lang)}
               className="appearance-none max-w-full rounded-full bg-white border border-slate-200 text-xs text-slate-600 pl-8 pr-8 py-1.5 cursor-pointer hover:border-blue-300 focus:outline-none focus:border-blue-500"

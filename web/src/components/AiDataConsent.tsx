@@ -19,44 +19,29 @@
 import { useEffect, useRef, useState } from "react";
 import { useLang } from "@/lib/lang-context";
 import { useHref } from "@/lib/href";
+import { v2 } from "@/lib/i18n-v2";
+import type { Lang } from "@/lib/i18n";
 
 const KEY = "gadit-ai-data-consent";
 
 /** Routes that pass what the user typed, said or photographed to OpenAI or Google. */
 const GATED = /^\/api\/(define|quick-define|check-sentence|transcribe|ocr|say|tts|more-examples|niqqud|passage-words|understand-sentence|word-question|word-idioms|quiz|reading-check|learn|bagrut|spell-set|generate-image|help-chat|journey|game-idea|dictation-sets|class-activity|school-sets\/words|play\/(arrow-clues|context|pairs|say-vowel))(\/|\?|$)/;
 
-type Copy = { title: string; lead: string; whatT: string; what: string; whoT: string; who: string; whyT: string; why: string; allow: string; later: string; policy: string; declined: string };
-
-const COPY: Record<"en" | "he", Copy> = {
-  en: {
-    title: "Before you start",
-    lead: "To explain a word, Gadit sends what you ask about to two outside services that process it for us. We need your permission first.",
-    whatT: "What is sent",
-    what: "The words and sentences you type, your voice when you use the microphone, and the photos of text you take or upload.",
-    whoT: "Who receives it",
-    who: "OpenAI and Google (Gemini). We do not attach your name or your email address.",
-    whyT: "What it is used for",
-    why: "To write the definitions, understand speech, read the text in a photo and read words aloud. Nothing else.",
-    allow: "Allow and continue",
-    later: "Not now",
-    policy: "Privacy policy",
-    declined: "Nothing was sent. Looking up words, the microphone and photos need this permission, and we will ask again when you use them.",
-  },
-  he: {
-    title: "לפני שמתחילים",
-    lead: "כדי להסביר מילה, Gadit שולח את מה ששאלתם לשני שירותים חיצוניים שמעבדים אותו בשבילנו. קודם צריך את הרשות שלכם.",
-    whatT: "מה נשלח",
-    what: "המילים והמשפטים שאתם מקלידים, הקול שלכם כשאתם משתמשים במיקרופון, והתמונות של טקסט שאתם מצלמים או מעלים.",
-    whoT: "מי מקבל",
-    who: "OpenAI ו-Google (Gemini). אנחנו לא מצרפים את השם או את כתובת המייל שלכם.",
-    whyT: "בשביל מה",
-    why: "כדי לכתוב את ההגדרות, להבין דיבור, לקרוא טקסט מתמונה ולהקריא מילים. ולא לשום דבר אחר.",
-    allow: "מאשרים וממשיכים",
-    later: "לא עכשיו",
-    policy: "מדיניות הפרטיות",
-    declined: "לא נשלח דבר. חיפוש מילים, המיקרופון והתמונות צריכים את הרשות הזאת, ונשאל שוב כשתשתמשו בהם.",
-  },
-};
+/** The sheet's words come from the v2 text pack (every UI language, 2026-12-25). */
+const copyOf = (lang: Lang) => ({
+  title: v2(lang, "consentTitle"),
+  lead: v2(lang, "consentLead"),
+  whatT: v2(lang, "consentWhatT"),
+  what: v2(lang, "consentWhat"),
+  whoT: v2(lang, "consentWhoT"),
+  who: v2(lang, "consentWho"),
+  whyT: v2(lang, "consentWhyT"),
+  why: v2(lang, "consentWhy"),
+  allow: v2(lang, "consentAllow"),
+  later: v2(lang, "consentLater"),
+  policy: v2(lang, "consentPolicy"),
+  declined: v2(lang, "consentDeclined"),
+});
 
 function stored(): boolean {
   try {
@@ -77,7 +62,7 @@ function pathOf(input: RequestInfo | URL): string {
 }
 
 export function AiDataConsent() {
-  const { lang } = useLang();
+  const { lang, dir } = useLang();
   const href = useHref();
   const [open, setOpen] = useState(false);
   const [declined, setDeclined] = useState(false);
@@ -124,10 +109,9 @@ export function AiDataConsent() {
   };
 
   if (!open) return null;
-  const t = COPY[lang === "he" ? "he" : "en"];
-  const rtl = lang === "he";
+  const t = copyOf(lang);
   return (
-    <div className="adc" role="dialog" aria-modal="true" aria-labelledby="adc-title" dir={rtl ? "rtl" : "ltr"}>
+    <div className="adc" role="dialog" aria-modal="true" aria-labelledby="adc-title" dir={dir}>
       <style>{CSS}</style>
       <div className="adc-card">
         <h2 id="adc-title">{t.title}</h2>

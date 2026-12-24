@@ -37,9 +37,11 @@ const LANG_NAMES: Record<string, string> = {
   ko: "Korean", th: "Thai", bn: "Bengali", da: "Danish", hu: "Hungarian", xh: "Xhosa (isiXhosa)", nso: "Northern Sotho (Sepedi)", tn: "Tswana (Setswana)", st: "Southern Sotho (Sesotho)", ts: "Tsonga (Xitsonga)", ss: "Swati (siSwati)", ve: "Venda (Tshivenda)", nr: "South Ndebele (isiNdebele)",
 };
 
-// Languages written in a non-Latin script — for these we ask the model
-// for a Latin romanization so a learner can read the sounds too.
-const NON_LATIN = new Set(["he", "ar", "ru", "uk", "fa", "el", "hi", "ja", "am"]);
+// Languages written in a non-Latin script: for these we ask the model
+// for a Latin romanization so a learner can read the sounds too (the
+// prompt asks for a generic Latin-letter guide, so pinyin, romaja and the
+// Thai and Bengali romanizations come the same way; added 2026-12-25).
+const NON_LATIN = new Set(["he", "ar", "ru", "uk", "fa", "el", "hi", "ja", "am", "zh-CN", "zh-TW", "ko", "th", "bn"]);
 
 export async function POST(req: NextRequest) {
   const authHeader = req.headers.get("Authorization") || "";

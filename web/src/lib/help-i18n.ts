@@ -764,7 +764,7 @@ Object.assign(HELP, {
             q: "Ingabe i-Gadit iphephile ezinganeni?",
             a: [
               "I-Gadit yakhelwe ukuthi umzali ayisebenzise ngokuphepha eceleni kwengane. Imodi yezingane ikhiqiza izincazelo ezilula, ezicacile, nezifanele ubudala, cishe ezingeni leminyaka engu-5 kuya kwengu-10, isebenzisa injini efanayo enika amandla okuqukethwe kwabadala, kodwa inemiyalo ecacile yokwenza kube lula. Akukho okuqukethwe okwenziwe umsebenzisi okuke kuboniswe ezinganeni.",
-              "I-akhawunti yakho siqu eyabantu abadala, abaneminyaka engu-18 nangaphezulu. Izingane nentsha basebenzisa i-Gadit ngomuntu omdala. Ekhaya, umzali wengeza ingane ngayinye ekhasini le-Family, ingane ngayinye ithola indawo yayo ene-Kids Mode, futhi ibhodi lomzali likhombisa amagama ingane ngayinye ewabhekayo. Esikoleni, ikilasi lithola isixhumanisi kuthisha, futhi abafundi bajoyina ngaphandle kwe-akhawunti noma ikheli le-imeyili.",
+              "I-akhawunti yakho siqu eyabantu abadala, abaneminyaka engu-18 nangaphezulu. Izingane nentsha basebenzisa i-Gadit ngomuntu omdala. Ekhaya, umzali wengeza ingane ngayinye ekhasini le-Family, ingane ngayinye ithola indawo yayo enemodi yezingane, futhi ibhodi lomzali likhombisa amagama ingane ngayinye ewabhekayo. Esikoleni, ikilasi lithola isixhumanisi kuthisha, futhi abafundi bajoyina ngaphandle kwe-akhawunti noma ikheli le-imeyili.",
             ],
           },
           {
@@ -1122,7 +1122,7 @@ Object.assign(HELP, {
             q: "Ingaba i-Gadit ikhuselekile kubantwana?",
             a: [
               "Gadit yenzelwe ukuba umzali ayisebenzise ngokukhuselekileyo ecaleni komntwana. Imo yabantwana ivelisa iinkcazelo ezilula, ezicacileyo nezifanele ubudala, malunga nenqanaba leminyaka emi-5 ukuya kweli-10, isebenzisa injini efanayo eqhuba umxholo wabantu abadala enemiyalelo ecacileyo yokwenza lula. Akukho mxholo wenziwe ngabasebenzisi ukhe uboniswe abantwana.",
-              "Iakhawunti yakho ngokwakho yeyabantu abadala, abaneminyaka eli-18 nangaphezulu. Abantwana nabafikisayo basebenzisa Gadit ngomntu omdala. Ekhaya, umzali wongeza umntwana ngamnye kwiphepha le-Family, umntwana ngamnye ufumana indawo yakhe ene-Kids Mode, kwaye ibhodi yomzali ibonisa amagama akhangelwa ngumntwana ngamnye. Esikolweni, iklasi ifumana ilinki kutitshala, kwaye abafundi bajoyina ngaphandle kweakhawunti okanye idilesi ye-imeyile.",
+              "Iakhawunti yakho ngokwakho yeyabantu abadala, abaneminyaka eli-18 nangaphezulu. Abantwana nabafikisayo basebenzisa Gadit ngomntu omdala. Ekhaya, umzali wongeza umntwana ngamnye kwiphepha le-Family, umntwana ngamnye ufumana indawo yakhe enemo yabantwana, kwaye ibhodi yomzali ibonisa amagama akhangelwa ngumntwana ngamnye. Esikolweni, iklasi ifumana ilinki kutitshala, kwaye abafundi bajoyina ngaphandle kweakhawunti okanye idilesi ye-imeyile.",
             ],
           },
           {
@@ -3628,7 +3628,7 @@ Object.assign(HELP, {
             q: "I-Gadit iphephile kubantwana?",
             a: [
               "I-Gadit yakhelwe bona umbelethi ayisebenzise ngokuphephileko kunye nomntwana. Imodi yabantwana yenza iinhlathululo ezilula, eziqondileko nezifanele ubudala, ezisezingeni leminyaka ema-5 ukuya kweli-10, isebenzisa injini efanako esebenzisela okuqukethwe kwabadala kunye neenyeleliso eziqondileko zokwenza kube lula. Okuqukethwe okwenziwe ngabasebenzisi akukhe kwatjengiswa abantwana.",
-              "I-akhawunti yakho ngokwakho ngeyabadala, abaneminyaka eli-18 ukuya phezulu. Abantwana nabatjha basebenzisa i-Gadit ngomuntu omdala. Ekhaya, umbelethi ufaka umntwana ngamunye ekhasini le-Family, umntwana ngamunye uthola indawo yakhe ene-Kids Mode, begodu ibhodi yababelethi itjengisa amezwi umntwana ngamunye awafunako. Esikolweni, iklasi ithola ilinki ethiwe ngutitjhere, begodu abafundi bajoyina ngaphandle kwe-akhawunti namkha ikheli le-imeyili.",
+              "I-akhawunti yakho ngokwakho ngeyabadala, abaneminyaka eli-18 ukuya phezulu. Abantwana nabatjha basebenzisa i-Gadit ngomuntu omdala. Ekhaya, umbelethi ufaka umntwana ngamunye ekhasini le-Family, umntwana ngamunye uthola indawo yakhe enemodi yabantwana, begodu ibhodi yababelethi itjengisa amezwi umntwana ngamunye awafunako. Esikolweni, iklasi ithola ilinki ethiwe ngutitjhere, begodu abafundi bajoyina ngaphandle kwe-akhawunti namkha ikheli le-imeyili.",
             ],
           },
           {

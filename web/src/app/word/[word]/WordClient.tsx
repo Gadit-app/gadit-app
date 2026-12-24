@@ -813,7 +813,7 @@ function WordbookLangSwitch() {
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label="Change language"
+        aria-label={v2(lang, "a11yChangeLanguage")}
       >
         <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
           <circle cx="7" cy="7" r="5.5" stroke="currentColor" strokeWidth="1.2" />
@@ -2161,7 +2161,7 @@ export function WordClient({
         {classroomCode && <ClassroomTopbar code={classroomCode} lang={lang} />}
         {!classroomCode && !present && (
         <header className="wb-shell-topbar">
-          <Link href={href("/")} className="wb-wordmark" dir="ltr" aria-label="Gadit home">
+          <Link href={href("/")} className="wb-wordmark" dir="ltr" aria-label={v2(lang, "a11yGaditHome")}>
             Gad<span className="wb-wordmark-it">it</span>
           </Link>
           <ToolKidsToggle />

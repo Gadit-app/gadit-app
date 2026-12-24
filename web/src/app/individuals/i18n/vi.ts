@@ -49,7 +49,7 @@ const copy: IndCopy = {
   moreKicker: "Thêm công cụ",
   moreTitle: "Thêm công cụ giúp bạn ghi nhớ",
   more: [
-    { kicker: "Say it", title: "Nghe một câu và tự nói lại", body: "Gadit đọc to câu đó, và bạn nhận được điểm cho cách bạn nói.", img: "say" },
+    { kicker: "Nói thử", title: "Nghe một câu và tự nói lại", body: "Gadit đọc to câu đó, và bạn nhận được điểm cho cách bạn nói.", img: "say" },
     { kicker: "Trò chơi và câu đố", title: "Luyện tập ngắn với chính từ của bạn", body: "Câu đố và trò chơi được tạo từ những từ bạn đã tra và lưu vào sổ tay.", img: "play" },
   ],
   priceKicker: "Giá",
@@ -61,7 +61,7 @@ const copy: IndCopy = {
     "Tra từ không giới hạn, với nghĩa phù hợp cho câu của bạn",
     "Sổ tay cho mọi từ của bạn và luyện tập thông minh",
     "Chụp ảnh một trang và chạm vào bất kỳ từ nào",
-    "Say it: nói một câu và nhận điểm",
+    "Nói thử: nói một câu và nhận điểm",
     "Trò chơi và câu đố với những từ của bạn",
   ],
   priceCta: "Bắt đầu 14 ngày dùng thử miễn phí",

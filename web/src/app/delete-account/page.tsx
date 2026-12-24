@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { sharePage } from "@/lib/landing-metadata";
+import { pageMetadata } from "@/lib/page-titles";
 import type { ReactNode } from "react";
 import LegalPage from "@/components/LegalPage";
 import type { Lang } from "@/lib/i18n";
@@ -9,9 +9,9 @@ const PAGE_META: Metadata = {
   description: "How to delete your Gadit account and what data is removed.",
 };
 
-/** The same title, also as the link preview (2026-12-02). */
+/** The tab title and link preview, in the visitor's UI language (2026-12-25). */
 export function generateMetadata(): Promise<Metadata> {
-  return sharePage(PAGE_META);
+  return pageMetadata("deleteAccount", PAGE_META);
 }
 
 const LAST_UPDATED = "2026-08-19"; // ISO day; LegalPage writes it in the document's language

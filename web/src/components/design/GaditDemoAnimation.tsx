@@ -39,6 +39,7 @@ import { planCopy } from "@/lib/plan-copy";
 import { useEffect, useRef, useState } from "react";
 import { useLang } from "@/lib/lang-context";
 import type { Lang } from "@/lib/i18n";
+import { v2 } from "@/lib/i18n-v2";
 
 type Scene = "basic" | "clear" | "deep" | "partner";
 
@@ -3342,7 +3343,7 @@ export function GaditDemoAnimation() {
       className="wb-demo-anim"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      aria-label="Gadit feature tour"
+      aria-label={v2(lang, "a11yFeatureTour")}
     >
       {/* The intro sits on the PAGE background, so it follows the page
           theme (page tokens, readable on dark). Only the mockup FRAME

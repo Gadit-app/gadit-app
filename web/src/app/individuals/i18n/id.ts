@@ -49,7 +49,7 @@ const copy: IndCopy = {
   moreKicker: "Alat lainnya",
   moreTitle: "Alat lain yang membantumu mengingat",
   more: [
-    { kicker: "Say it", title: "Dengarkan kalimat dan ucapkan sendiri", body: "Gadit membacakan kalimatnya, dan kamu mendapat skor untuk cara kamu mengucapkannya.", img: "say" },
+    { kicker: "Ucapkan", title: "Dengarkan kalimat dan ucapkan sendiri", body: "Gadit membacakan kalimatnya, dan kamu mendapat skor untuk cara kamu mengucapkannya.", img: "say" },
     { kicker: "Permainan dan kuis", title: "Latihan singkat dari kata-katamu sendiri", body: "Kuis dan permainan yang dibuat dari kata-kata yang kamu cari dan simpan di buku catatanmu.", img: "play" },
   ],
   priceKicker: "Harga",
@@ -61,7 +61,7 @@ const copy: IndCopy = {
     "Pencarian tanpa batas, dengan arti untuk kalimatmu",
     "Buku catatan untuk semua katamu dan latihan pintar",
     "Foto halaman dan ketuk kata mana pun",
-    "Say it: ucapkan kalimat dan dapatkan skor",
+    "Ucapkan: katakan sebuah kalimat dan dapatkan skor",
     "Permainan dan kuis dari kata-katamu",
   ],
   priceCta: "Mulai uji coba gratis 14 hari",

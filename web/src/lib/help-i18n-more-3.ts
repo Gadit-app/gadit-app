@@ -1412,7 +1412,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             q: "آیا Gadit برای کودکان امن است؟",
             a: [
               "Gadit طوری طراحی شده که والدین بتوانند با خیال راحت همراه کودک از آن استفاده کنند. حالت کودک توضیح‌هایی ساده، ملموس و مناسب سن، حدود سطح 5 تا 10 سالگی، تولید می‌کند و از همان موتوری استفاده می‌کند که محتوای بزرگسالان را می‌سازد، با دستورالعمل‌های صریح برای ساده‌سازی. محتوای تولیدشده توسط کاربران هرگز به کودکان نشان داده نمی‌شود.",
-              "داشتن حساب شخصی فقط برای بزرگسالان 18 سال به بالا است. کودکان و نوجوانان از طریق یک بزرگسال از Gadit استفاده می‌کنند. در خانه، والد هر کودک را در صفحه Family اضافه می‌کند، هر کودک فضای خودش را با Kids Mode می‌گیرد و پنل والدین واژه‌هایی را که هر کودک جستجو می‌کند نشان می‌دهد. در مدرسه، کلاس یک لینک از معلم می‌گیرد و دانش‌آموزها بدون حساب و بدون آدرس ایمیل وارد می‌شوند.",
+              "داشتن حساب شخصی فقط برای بزرگسالان 18 سال به بالا است. کودکان و نوجوانان از طریق یک بزرگسال از Gadit استفاده می‌کنند. در خانه، والد هر کودک را در صفحه Family اضافه می‌کند، هر کودک فضای خودش را با حالت کودکان می‌گیرد و پنل والدین واژه‌هایی را که هر کودک جستجو می‌کند نشان می‌دهد. در مدرسه، کلاس یک لینک از معلم می‌گیرد و دانش‌آموزها بدون حساب و بدون آدرس ایمیل وارد می‌شوند.",
             ],
           },
           {
@@ -2128,7 +2128,7 @@ export const HELP_MORE_3: Partial<Record<Lang, HelpContent>> = {
             q: "Is Gadit veilig voor kinderen?",
             a: [
               "Gadit is ontworpen zodat een ouder het veilig samen met een kind kan gebruiken. De kindermodus geeft uitleg die eenvoudig, concreet en passend bij de leeftijd is, ongeveer op het niveau van 5 tot 10 jaar, met dezelfde engine die de inhoud voor volwassenen maakt, met expliciete instructies om te vereenvoudigen. Door gebruikers gemaakte inhoud wordt nooit aan kinderen getoond.",
-              "Een eigen account is voor volwassenen van 18 jaar en ouder. Kinderen en tieners gebruiken Gadit via een volwassene. Thuis voegt een ouder elk kind toe op de Family-pagina, elk kind krijgt een eigen plek met Kids Mode, en het ouderoverzicht laat de woorden zien die elk kind opzoekt. Op school krijgt de klas een link van de docent, en leerlingen doen mee zonder account of e-mailadres.",
+              "Een eigen account is voor volwassenen van 18 jaar en ouder. Kinderen en tieners gebruiken Gadit via een volwassene. Thuis voegt een ouder elk kind toe op de Family-pagina, elk kind krijgt een eigen plek met de Kindermodus, en het ouderoverzicht laat de woorden zien die elk kind opzoekt. Op school krijgt de klas een link van de docent, en leerlingen doen mee zonder account of e-mailadres.",
             ],
           },
           {

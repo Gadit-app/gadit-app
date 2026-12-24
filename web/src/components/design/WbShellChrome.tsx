@@ -750,7 +750,7 @@ export function WbShellBurger({
         ref={burgerRef}
         type="button"
         className="wb-shell-burger"
-        aria-label={open ? "Close menu" : "Open menu"}
+        aria-label={v2(lang, open ? "a11yCloseMenu" : "a11yOpenMenu")}
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
       >

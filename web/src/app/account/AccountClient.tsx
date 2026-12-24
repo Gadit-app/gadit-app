@@ -309,7 +309,7 @@ function LangSwitch() {
         type="button"
         className="wb-shell-link"
         onClick={() => setOpen((v) => !v)}
-        aria-label="Language"
+        aria-label={v2(lang, "a11yLanguage")}
       >
         🌐 {langNameIn(current.code, lang)}
       </button>

@@ -6,6 +6,7 @@ import { useLang } from "@/lib/lang-context";
 import { useHref } from "@/lib/href";
 import { isPlayModeClient } from "@/lib/play-copy";
 import { isIosApp } from "@/lib/native-app";
+import { v2 } from "@/lib/i18n-v2";
 
 /**
  * "Pick up where you left off" (Gadi 2026-10-21): a small banner on the
@@ -15,21 +16,8 @@ import { isIosApp } from "@/lib/native-app";
  * Never in the Play or iOS app: .gd-buy hides it there, and it does not
  * even ask the server.
  *
- * Copy: Hebrew and English; other languages show English until added here.
+ * Copy: the v2 text pack, every UI language (resumeTitle, resumeBody, resumeCta).
  */
-
-const COPY: Record<string, { title: string; body: (plan: string) => string; cta: string }> = {
-  he: {
-    title: "המשיכו מאיפה שעצרתם",
-    body: (plan) => `ההרשמה שלכם ל-${plan} שמורה, וחסר רק הצעד האחרון.`,
-    cta: "להשלמת ההרשמה",
-  },
-  en: {
-    title: "Pick up where you left off",
-    body: (plan) => `Your ${plan} signup is saved, only the last step is left.`,
-    cta: "Finish signing up",
-  },
-};
 
 const PLAN_NAME: Record<string, string> = { family: "Gadit Family", individual: "Gadit Individual", other: "Gadit" };
 
@@ -55,7 +43,7 @@ export default function CheckoutResumeBanner() {
   }, [user]);
 
   if (!pending || !user) return null;
-  const c = COPY[lang] ?? COPY.en;
+  const c = { title: v2(lang, "resumeTitle"), body: (plan: string) => v2(lang, "resumeBody").replace("{plan}", plan), cta: v2(lang, "resumeCta") };
   const url = `${href("/checkout")}?price=${encodeURIComponent(pending.priceId)}&utm_source=recovery&utm_medium=site&utm_campaign=checkout_recovery&utm_content=banner`;
   return (
     <div className="gd-buy" dir={dir} style={{ padding: "12px 16px 0", boxSizing: "border-box" }}>

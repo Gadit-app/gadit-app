@@ -305,7 +305,49 @@ function childCard(c: ReportChild, C: Copy, rtl: boolean, linkLang: string): str
 
 /** "New in Gadit this week" (what's new, 2026-12-15): up to three items of the
  *  last 8 days that have text in the email's language; nothing otherwise. */
-const NEWS_HEAD: Record<string, string> = { he: "חדש ב-Gadit השבוע", en: "New in Gadit this week" };
+const NEWS_HEAD: Record<string, string> = {
+  he: "חדש ב-Gadit השבוע",
+  en: "New in Gadit this week",
+  af: "Nuut in Gadit hierdie week",
+  am: "በዚህ ሳምንት በGadit አዲስ",
+  ar: "الجديد في Gadit هذا الأسبوع",
+  bn: "এই সপ্তাহে Gadit-এ নতুন",
+  cs: "Novinky v Gadit tento týden",
+  da: "Nyt i Gadit denne uge",
+  de: "Neu bei Gadit diese Woche",
+  el: "Νέα στο Gadit αυτή την εβδομάδα",
+  es: "Novedades de Gadit esta semana",
+  fa: "تازه‌های Gadit در این هفته",
+  fil: "Bago sa Gadit ngayong linggo",
+  fr: "Nouveau sur Gadit cette semaine",
+  hi: "इस हफ़्ते Gadit में नया",
+  hu: "Újdonságok a Gaditban ezen a héten",
+  id: "Baru di Gadit minggu ini",
+  it: "Novità di Gadit questa settimana",
+  ja: "今週のGaditの新着",
+  ko: "이번 주 Gadit의 새 소식",
+  nl: "Nieuw in Gadit deze week",
+  nr: "Okutjha ku-Gadit iveke le",
+  nso: "Tše mpsha go Gadit beke ye",
+  pl: "Nowości w Gadit w tym tygodniu",
+  pt: "Novidades do Gadit esta semana",
+  ru: "Новое в Gadit на этой неделе",
+  sk: "Novinky v Gadit tento týždeň",
+  ss: "Lokusha ku-Gadit kulelisonto",
+  st: "Tse ncha ho Gadit bekeng ena",
+  sw: "Mapya katika Gadit wiki hii",
+  th: "สิ่งใหม่ใน Gadit สัปดาห์นี้",
+  tn: "Se sesha mo Gadit beke eno",
+  tr: "Bu hafta Gadit'te yeni olanlar",
+  ts: "Leswintshwa eka Gadit evhikini leri",
+  uk: "Нове в Gadit цього тижня",
+  ve: "Zwiswa kha Gadit kha vhege ino",
+  vi: "Có gì mới trên Gadit tuần này",
+  xh: "Okutsha kwi-Gadit kule veki",
+  "zh-CN": "本周 Gadit 新内容",
+  "zh-TW": "本週 Gadit 新內容",
+  zu: "Okusha ku-Gadit kuleli sonto",
+};
 export function newsBlock(contentLang: string, linkLang: string, rtl: boolean, now: number): string {
   const head = NEWS_HEAD[contentLang];
   if (!NEWS_OPEN || !head) return "";

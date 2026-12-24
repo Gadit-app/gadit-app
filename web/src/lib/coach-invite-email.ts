@@ -54,20 +54,67 @@ const COACH_COPY: Record<string, { subject: string; body: string }> = {
   zu: {"subject":"U-{parent} ukwengeze njengomqeqeshi ka-{child} ku-Gadit","body":"Sawubona,\n\nU-{parent} ukunike ukufinyelela ephrofayilini ka-**{child}** ku-Gadit, ukuze ukwazi ukusebenza ngamagama akhe ngesikhathi sezifundo zenu.\n\n## Indlela yokungena\n1. Vula [ikhasi lomqeqeshi](/coach).\n2. Ngena ngaleli kheli le-imeyili: **{email}**. Ukuqeqesha kudinga uhlelo lwe-Individual noma lwe-Family ku-Gadit, nekheli elifanayo.\n3. Thepha u-{child} ukuze ungene ephrofayilini yakhe: engeza amagama encwadini yamanothi, nizijwayeze ndawonye futhi nidlale.\n\nUma usuqedile, thepha u-\"Phuma ekuqeqesheni\" phezulu esikrinini ukuze ubuyele ekhasini lomqeqeshi.\nUmzali angakususa ukufinyelela noma nini."},
 };
 
+/** When the parent or the child has no name, and the button text if the body
+ *  has no coach-page link: each fits its place in that language's body. */
+const COACH_FALLBACK: Record<string, { parent: string; child: string; cta: string }> = {
+  he: { parent: "הורה", child: "הילד", cta: "לעמוד המאמנים" },
+  en: { parent: "A parent", child: "their child", cta: "Open the coach page" },
+  af: { parent: "'n Ouer", child: "die kind", cta: "Maak die afrigterbladsy oop" },
+  am: { parent: "አንድ ወላጅ", child: "ልጁ", cta: "የአሰልጣኞችን ገጽ ይክፈቱ" },
+  ar: { parent: "أحد الوالدين", child: "الطفل", cta: "افتح صفحة المدرّبين" },
+  bn: { parent: "একজন অভিভাবক", child: "শিশুটি", cta: "কোচ পেজটি খুলুন" },
+  cs: { parent: "Jeden z rodičů", child: "dítě", cta: "Otevřít stránku lektora" },
+  da: { parent: "En forælder", child: "barnet", cta: "Åbn coachsiden" },
+  de: { parent: "Ein Elternteil", child: "das Kind", cta: "Coach-Seite öffnen" },
+  el: { parent: "Ένας γονέας", child: "Παιδί", cta: "Άνοιξε τη σελίδα καθοδήγησης" },
+  es: { parent: "Una madre o un padre", child: "su hijo", cta: "Abrir la página de tutores" },
+  fa: { parent: "یکی از والدین", child: "فرزندشان", cta: "باز کردن صفحهٔ مربیان" },
+  fil: { parent: "Nanay o Tatay", child: "Bata", cta: "Buksan ang pahina ng coach" },
+  fr: { parent: "Un parent", child: "son enfant", cta: "Ouvrir la page accompagnateur" },
+  hi: { parent: "एक अभिभावक", child: "बच्चे", cta: "कोच पेज खोलें" },
+  hu: { parent: "Egy szülő", child: "a gyermek", cta: "Korrepetitori oldal megnyitása" },
+  id: { parent: "Orang tua", child: "anaknya", cta: "Buka halaman pembimbing" },
+  it: { parent: "Un genitore", child: "suo figlio", cta: "Apri la pagina dei tutor" },
+  ja: { parent: "保護者", child: "お子", cta: "コーチ用ページを開く" },
+  ko: { parent: "보호자", child: "아이", cta: "코치 페이지 열기" },
+  nl: { parent: "Een ouder", child: "hun kind", cta: "Open de coachpagina" },
+  nr: { parent: "Umbelethi", child: "mntwana", cta: "Vula ikhasi lomeluleki" },
+  nso: { parent: "Motswadi", child: "ngwana", cta: "Bula letlakala la mokhoutšhi" },
+  pl: { parent: "Rodzic", child: "dziecko", cta: "Otwórz stronę korepetytora" },
+  pt: { parent: "Um responsável", child: "seu filho", cta: "Abrir a página de tutores" },
+  ru: { parent: "Один из родителей", child: "ребёнок", cta: "Открыть страницу наставника" },
+  sk: { parent: "Jeden z rodičov", child: "dieťa", cta: "Otvoriť stránku lektora" },
+  ss: { parent: "Umzali", child: "mntfwana", cta: "Vula likhasi lemcecesheli" },
+  st: { parent: "Motswadi", child: "ngwana", cta: "Bula leqephe la mokwetlisi" },
+  sw: { parent: "Mzazi", child: "mtoto wake", cta: "Fungua ukurasa wa wakufunzi" },
+  th: { parent: "ผู้ปกครอง", child: "เด็ก", cta: "เปิดหน้าสำหรับโค้ช" },
+  tn: { parent: "Motsadi", child: "ngwana", cta: "Bula tsebe ya mokatisi" },
+  tr: { parent: "Bir veli", child: "çocuk", cta: "Koç sayfasını aç" },
+  ts: { parent: "Mutswari", child: "n'wana", cta: "Pfulani tluka ra vatoloveti" },
+  uk: { parent: "Один із батьків", child: "дитина", cta: "Відкрити сторінку наставника" },
+  ve: { parent: "Mubebi", child: "ṅwana", cta: "Vulani siaṱari ḽa mugudisi" },
+  vi: { parent: "Phụ huynh", child: "bé", cta: "Mở trang dành cho người kèm cặp" },
+  xh: { parent: "mzali", child: "mntwana", cta: "Vula iphepha lomqeqeshi" },
+  "zh-CN": { parent: "一位家长", child: "孩子", cta: "打开辅导老师页面" },
+  "zh-TW": { parent: "一位家長", child: "孩子", cta: "打開輔導老師頁面" },
+  zu: { parent: "mzali", child: "ngane", cta: "Vula ikhasi lomqeqeshi" },
+};
+
 export async function sendCoachInvite(opts: { to: string; parentName: string; childName: string; lang: string }): Promise<void> {
   // The coach's language (every UI language since 2026-10-19), English otherwise.
   const lang = COACH_COPY[opts.lang] ? opts.lang : "en";
   const he = lang === "he";
   const c = COACH_COPY[lang];
-  const parent = opts.parentName || (he ? "הורה" : "A parent");
-  const child = opts.childName || (he ? "הילד" : "their child");
+  const fb = COACH_FALLBACK[lang] ?? COACH_FALLBACK.en;
+  const parent = opts.parentName || fb.parent;
+  const child = opts.childName || fb.child;
   const prefix = lang === "en" ? "" : `/${lang}`;
   const link = `${BASE}${prefix}/coach`;
   const fill = (t: string) => t.replaceAll("{parent}", parent).replaceAll("{child}", child).replaceAll("{email}", opts.to);
   const subject = fill(c.subject);
   const body = fill(c.body);
   // The button reads like the coach-page link in the body.
-  const ctaText = body.match(/\[([^\]]+)\]\(\/coach\)/)?.[1] ?? (he ? "לעמוד המאמנים" : "Open the coach page");
+  const ctaText = body.match(/\[([^\]]+)\]\(\/coach\)/)?.[1] ?? fb.cta;
   const html = renderEmailHtmlV2({
     he,
     lang,
