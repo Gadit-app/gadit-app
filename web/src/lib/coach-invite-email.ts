@@ -112,7 +112,8 @@ export async function sendCoachInvite(opts: { to: string; parentName: string; ch
   const link = `${BASE}${prefix}/coach`;
   const fill = (t: string) => t.replaceAll("{parent}", parent).replaceAll("{child}", child).replaceAll("{email}", opts.to);
   const subject = fill(c.subject);
-  const body = fill(c.body);
+  // German without the child's name: "Profil von das Kind" is wrong, the genitive reads right.
+  const body = fill(lang === "de" && !opts.childName ? c.body.replace("Profil von **{child}**", "Profil des Kindes") : c.body);
   // The button reads like the coach-page link in the body.
   const ctaText = body.match(/\[([^\]]+)\]\(\/coach\)/)?.[1] ?? fb.cta;
   const html = renderEmailHtmlV2({

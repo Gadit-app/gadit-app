@@ -32,6 +32,7 @@ import { LangSwitchMobile } from "@/components/LangSwitchMobile";
 import { WbShellNav, WbShellBurger } from "@/components/design/WbShellChrome";
 import { LANGUAGES, langNameIn } from "@/lib/i18n";
 import { toggleLangGroup } from "@/lib/lang-groups";
+import { deckHref } from "@/lib/deck-langs";
 import { LangSearchList } from "@/components/LangSearch";
 
 // Code-split off the anonymous marketing homepage's critical bundle (Gadi
@@ -516,11 +517,11 @@ export function HomePage() {
             Tagged gd-buy — sales collateral is hidden in the Play app. */}
         <span className="gd-buy">·</span>
         <span className="gd-buy" style={{ opacity: 0.55 }}>{footerDeck(lang, "decks")}</span>
-        <a className="gd-buy" href={`/decks/schools-${lang === "he" ? "he" : "en"}.html`} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "schools")}</a>
+        <a className="gd-buy" href={deckHref("schools", lang)} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "schools")}</a>
         <span className="gd-buy">·</span>
-        <a className="gd-buy" href={`/decks/families-${lang === "he" ? "he" : "en"}.html`} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "families")}</a>
+        <a className="gd-buy" href={deckHref("families", lang)} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "families")}</a>
         <span className="gd-buy">·</span>
-        <a className="gd-buy" href={`/decks/individuals-${lang === "he" ? "he" : "en"}.html`} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "individuals")}</a>
+        <a className="gd-buy" href={deckHref("individuals", lang)} target="_blank" rel="noopener noreferrer">{footerDeck(lang, "individuals")}</a>
       </footer>
     </div>
   );

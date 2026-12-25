@@ -30,11 +30,32 @@ export type DictationSet = {
   src?: "native" | "en" | "mixed";
 };
 
-/** Which letters a list was written in (see DictationSet.src). */
+/** Which letters a list was written in (see DictationSet.src): any script other than Latin is the child's own. */
 export function listSource(text: string): "native" | "en" | "mixed" {
-  const latin = /[A-Za-z]/.test(text);
-  const other = /[\u0590-\u05FF\u0600-\u06FF\u0400-\u04FF]/.test(text);
+  const latin = /\p{Script=Latin}/u.test(text);
+  const other = /(?!\p{Script=Latin})\p{L}/u.test(text);
   return other && !latin ? "native" : latin && !other ? "en" : "mixed";
+}
+
+/**
+ * The same, once the list is paired: when the child's own language is written in
+ * Latin letters too (es, fr, de, zu, ...), the letters cannot tell a Spanish list
+ * from an English one (the 41-language audit, 2026-12-26: every such list opened
+ * as English), so the pairs do: the side the given words match is the list's side.
+ */
+export function listSourceOf(text: string, words: WordPair[], nativeLang: string): "native" | "en" | "mixed" {
+  const bySigns = listSource(text);
+  if (bySigns !== "en" || nativeLang === "en" || /(?!\p{Script=Latin})\p{L}/u.test(words.map((w) => w.he).join(""))) return bySigns;
+  const norm = (s: string) => s.normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
+  const given = ` ${norm(text).replace(/[^\p{L}\p{M}' ]+/gu, " ").replace(/\s+/g, " ")} `;
+  const has = (w: string) => { const x = norm(w); return !!x && given.includes(` ${x} `); };
+  let own = 0, en = 0;
+  for (const w of words) {
+    if (norm(w.he) === norm(w.en)) continue; // the same in both: tells nothing
+    if (has(w.he)) own++;
+    if (has(w.en)) en++;
+  }
+  return own > en * 2 ? "native" : en > own * 2 ? "en" : own + en ? "mixed" : "en";
 }
 
 export const DICTATION_SETS: DictationSet[] = [

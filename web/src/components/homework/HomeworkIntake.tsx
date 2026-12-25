@@ -11,7 +11,7 @@
  * /api/spell-set, workbook pages become a lesson through /api/learn, and the
  * task itself is stored by /api/homework-task.
  */
-import { listSource } from "@/lib/dictation-sets";
+import { listSourceOf } from "@/lib/dictation-sets";
 import { WaitText } from "@/components/WaitText";
 import { GaditIcon } from "@/components/design/GaditIcon";
 import { useEffect, useRef, useState } from "react";
@@ -138,7 +138,7 @@ export function HomeworkIntake({ lang, dir, nativeLang, learnLang, initialFiles,
         if (!r.ok || !j.safe || !Array.isArray(j.words) || j.words.length < 2) throw new Error("list");
         // No title: the pairing service names every list "My list" in English;
         // the card says "a word list" in the child's language instead.
-        body = { kind, title: "", words: j.words, testDate: date, src: listSource(t) };
+        body = { kind, title: "", words: j.words, testDate: date, src: listSourceOf(t, j.words, nativeLang) };
       } else if (kind === "pages") {
         if (!learnLang) throw new Error("lang");
         const r = await fetch("/api/learn", { method: "POST", headers, body: JSON.stringify({ action: "unit", lang: learnLang, text: t, testDate: date, ui: lang }) });

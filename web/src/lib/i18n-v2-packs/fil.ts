@@ -239,7 +239,7 @@ const t: Partial<V2Strings> = {
  "listenToWord": "Makinig",
  "offlineDownloadPack": "I-download ang offline pack",
  "offlineDownloadingPack": "Dina-download…",
- "offlinePackHeader": "Offline pack",
+ "offlinePackHeader": "Offline na pakete",
  "offlinePackDescription": "Sine-save ang mga salita ng aming diksiyonaryo sa device na ito, para mahanap mo ang mga ito kahit walang internet.",
  "shareLabel": "Ibahagi",
  "backLabel": "Bumalik",

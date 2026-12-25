@@ -89,6 +89,9 @@ const COPY: Record<string, GoalCopy> = {
   },
 };
 const built: Record<string, GoalCopy> = {};
+/** "All languages together" (the words-source menu), every interface language (the 41-language audit, 2026-12-26). */
+const ALL_LANGS: Record<string, string> = {"ar":"كل اللغات معًا", "ru":"Все языки вместе", "es":"Todos los idiomas juntos", "pt":"Todas as línguas juntas", "fr":"Toutes les langues ensemble", "de":"Alle Sprachen zusammen", "cs":"Všechny jazyky dohromady", "sk":"Všetky jazyky spolu", "it":"Tutte le lingue insieme", "ja":"すべての言語をまとめて", "hi":"सभी भाषाएँ एक साथ", "am":"ሁሉም ቋንቋዎች በአንድ ላይ", "uk":"Усі мови разом", "tr":"Tüm diller birlikte", "pl":"Wszystkie języki razem", "fa":"همه زبان‌ها با هم", "id":"Semua bahasa sekaligus", "nl":"Alle talen samen", "el":"Όλες οι γλώσσες μαζί", "zu":"Zonke izilimi ndawonye", "vi":"Tất cả ngôn ngữ cùng lúc", "fil":"Lahat ng wika nang sabay", "af":"Al die tale saam", "sw":"Lugha zote pamoja", "zh-CN":"所有语言一起", "zh-TW":"所有語言一起", "ko":"모든 언어 함께", "th":"ทุกภาษารวมกัน", "bn":"সব ভাষা একসাথে", "da":"Alle sprog samlet", "hu":"Az összes nyelv együtt", "xh":"Zonke iilwimi kunye", "nso":"Maleme ka moka mmogo", "tn":"Dipuo tsotlhe mmogo", "st":"Dipuo tsohle hammoho", "ts":"Tindzimi hinkwato swin'we", "ss":"Tonkhe tilwimi ndzawonye", "ve":"Nyambo dzoṱhe khathihi", "nr":"Woke amalimi ndawonye"};
+
 export function goalCopy(lang: string): GoalCopy {
   if (COPY[lang]) return COPY[lang];
   if (built[lang]) return built[lang];
@@ -111,7 +114,7 @@ export function goalCopy(lang: string): GoalCopy {
     moreTitle: v.moreTitle, moreSub: v.moreSub,
     start: v.start, step: (n) => v.step.replace("{n}", String(n)),
     barTitle: v.barTitle, from: v.from, language: v.language, grade: v.grade,
-    srcSmart: v.srcSmart.split(/[:：፦]/)[0].trim(), allLangs: COPY.en.allLangs, allGrades: v.allGrades,
+    srcSmart: v.srcSmart.split(/[:：፦]/)[0].trim(), allLangs: ALL_LANGS[lang] ?? COPY.en.allLangs, allGrades: v.allGrades,
     fortTitle: v.fortTitle, fortDesc: v.fortDesc, fortNew: v.fortNew, myCards: v.myCards,
   });
 }

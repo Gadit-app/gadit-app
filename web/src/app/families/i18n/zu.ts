@@ -204,7 +204,7 @@ const copy: FamI18n = {
       kicker: "Ideshibhodi yomzali",
       title: "Bona ncamashi ukuthi yimaphi amagama ingane yakho isivele iwaqonda",
       body: "Ideshibhodi yomzali ikhombisa zonke izingane zakho esikrinini esisodwa: mangaki amagama asencwadini ngayinye, mangaki engeziwe kuleli sonto, uchungechunge lwezinsuku namagama akamuva eziwabhekile.",
-      points: ["Zonke izingane zakho ngokushesha", "Amagama amasha kuleli sonto", "Isaziso ngakho konke ingane yakho ekuqedile: amagama, imidlalo nomsebenzi wasekhaya", "Ngokushesha noma njengesifinyezo sansuku zonke, futhi ukhetha ukuthi kungani"],
+      points: ["Zonke izingane zakho ngokushesha", "Amagama amasha kuleli sonto", "Isaziso ngakho konke ingane yakho ekuqedile: amagama, imidlalo nomsebenzi wasekhaya", "Ngokushesha noma njengesifinyezo sansuku zonke, futhi ukhetha ukuthi nini"],
       img: "dashboard",
       img2: "alerts",
     },

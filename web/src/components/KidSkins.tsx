@@ -492,7 +492,7 @@ const COPY: Record<string, SkinCopy> = {
     locked: (n) => `${n} pang pagsasanay`,
     wearing: "Suot mo",
     classics: "Mga klasik",
-    sets: { space: "Barkada sa Kalawakan", magic: "Salamangkero ng Salita", street: "Street Style", ninja: "Ninja ng Anino", sport: "Araw ng Laro", hoodie: "Wild na Hoodie" },
+    sets: { space: "Barkada sa Kalawakan", magic: "Salamangkero ng Salita", street: "Estilong Kalye", ninja: "Ninja ng Anino", sport: "Araw ng Laro", hoodie: "Wild na Hoodie" },
     newTitle: "Bagong skin na-unlock",
     putOn: "Isuot",
     later: "Mamaya",

@@ -1,0 +1,731 @@
+{
+ "am": {
+  "n": 61,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "የቃላት ቅርጾች",
+  "desc": "ከአረፍተ ነገሩ ጋር የሚስማማውን የቃል ቅርጽ ምረጥ",
+  "prompt": "የትኛው ቅርጽ ከአረፍተ ነገሩ ጋር ይስማማል?",
+  "loading": "ዓረፍተ ነገሮቹን እያዘጋጀን ነው",
+  "names": {
+   "tense": "ጊዜ",
+   "number": "ቁጥር",
+   "gender": "ጾታ",
+   "person": "ሰው"
+  },
+  "notes": {
+   "tense": "አረፍተ ነገሩ መቼ እንደሚሆን ይነግራል",
+   "number": "ስንት ነው: አንድ ወይም ከዚያ በላይ",
+   "gender": "ወንድ ወይም ሴት",
+   "person": "ማን እንደሚያደርገው"
+  }
+ },
+ "ar": {
+  "n": 54,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "صيغ الكلمات",
+  "desc": "اختر صيغة الكلمة التي تناسب الجملة",
+  "prompt": "أي صيغة تناسب الجملة؟",
+  "loading": "نجهز الجمل",
+  "names": {
+   "tense": "الزمن",
+   "number": "العدد",
+   "gender": "الجنس",
+   "person": "الشخص"
+  },
+  "notes": {
+   "tense": "الجملة تدل على وقت حدوثه",
+   "number": "كم عددها: واحد أو اثنان أو أكثر",
+   "gender": "مذكر أو مؤنث",
+   "person": "من الذي يفعل ذلك"
+  }
+ },
+ "bn": {
+  "n": 68,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "শব্দের রূপ",
+  "desc": "বাক্যের সঙ্গে মেলে এমন শব্দের রূপটি বেছে নাও",
+  "prompt": "কোন রূপটি বাক্যের সঙ্গে মেলে?",
+  "loading": "বাক্যগুলো তৈরি করা হচ্ছে",
+  "names": {
+   "tense": "কাল",
+   "number": "বচন",
+   "person": "পুরুষ"
+  },
+  "notes": {
+   "tense": "বাক্যটি বলে কখন কাজটি হচ্ছে",
+   "number": "কতটি: একটি নাকি একের বেশি",
+   "person": "কে কাজটি করছে"
+  }
+ },
+ "cs": {
+  "n": 74,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Tvary slov",
+  "desc": "Vyber tvar slova, který se hodí do věty",
+  "prompt": "Který tvar se hodí do věty?",
+  "loading": "Chystáme věty",
+  "names": {
+   "tense": "čas",
+   "number": "číslo",
+   "gender": "rod",
+   "person": "osoba",
+   "case": "pád"
+  },
+  "notes": {
+   "tense": "věta říká, kdy se to děje",
+   "number": "kolik: jedno nebo více",
+   "gender": "mužský, ženský nebo střední",
+   "person": "kdo to dělá",
+   "case": "slova okolo rozhodnou o koncovce"
+  }
+ },
+ "da": {
+  "n": 58,
+  "cats": [
+   "tense",
+   "number",
+   "gender"
+  ],
+  "title": "Ordbøjninger",
+  "desc": "Vælg den ordform, der passer til sætningen",
+  "prompt": "Hvilken form passer til sætningen?",
+  "loading": "Gør sætningerne klar",
+  "names": {
+   "tense": "tid",
+   "number": "tal",
+   "gender": "køn"
+  },
+  "notes": {
+   "tense": "sætningen viser, hvornår det sker",
+   "number": "hvor mange: én eller flere",
+   "gender": "et en-ord eller et et-ord"
+  }
+ },
+ "de": {
+  "n": 61,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Wortformen",
+  "desc": "Wähle die Wortform, die in den Satz passt",
+  "prompt": "Welche Form passt in den Satz?",
+  "loading": "Sätze werden vorbereitet",
+  "names": {
+   "tense": "Zeitform",
+   "number": "Zahl",
+   "gender": "Geschlecht",
+   "person": "Person",
+   "case": "Fall"
+  },
+  "notes": {
+   "tense": "der Satz zeigt, wann etwas passiert",
+   "number": "wie viele: eins oder mehrere",
+   "gender": "männlich, weiblich oder sächlich",
+   "person": "wer es tut",
+   "case": "die Wörter darum herum bestimmen die Endung"
+  }
+ },
+ "el": {
+  "n": 61,
+  "cats": [
+   "tense",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Μορφές λέξεων",
+  "desc": "Διάλεξε τη μορφή της λέξης που ταιριάζει στην πρόταση",
+  "prompt": "Ποια μορφή ταιριάζει στην πρόταση;",
+  "loading": "Ετοιμάζουμε τις προτάσεις",
+  "names": {
+   "tense": "χρόνος",
+   "number": "αριθμός",
+   "gender": "γένος",
+   "person": "πρόσωπο",
+   "case": "πτώση"
+  },
+  "notes": {
+   "tense": "η πρόταση δείχνει πότε γίνεται",
+   "number": "πόσα: ένα ή περισσότερα",
+   "gender": "αρσενικό, θηλυκό ή ουδέτερο",
+   "person": "ποιος το κάνει",
+   "case": "οι λέξεις γύρω του αποφασίζουν την κατάληξη"
+  }
+ },
+ "en": {
+  "n": 52,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ]
+ },
+ "es": {
+  "n": 80,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "Formas de palabras",
+  "desc": "Elige la forma de la palabra que encaja en la oración",
+  "prompt": "¿Qué forma encaja en la oración?",
+  "loading": "Preparando las oraciones",
+  "names": {
+   "tense": "tiempo",
+   "number": "número",
+   "gender": "género",
+   "person": "persona"
+  },
+  "notes": {
+   "tense": "la oración dice cuándo pasa",
+   "number": "cuántos: uno o más",
+   "gender": "masculino o femenino",
+   "person": "quién lo hace"
+  }
+ },
+ "fa": {
+  "n": 55,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "شکل‌های واژه",
+  "desc": "شکل واژه‌ای را انتخاب کن که با جمله جور است",
+  "prompt": "کدام شکل با جمله جور است؟",
+  "loading": "جمله‌ها را آماده می‌کنیم",
+  "names": {
+   "tense": "زمان",
+   "number": "شمار",
+   "person": "شخص"
+  },
+  "notes": {
+   "tense": "جمله نشان می‌دهد چه وقتی اتفاق می‌افتد",
+   "number": "چند تا: یکی یا بیشتر",
+   "person": "چه کسی آن را انجام می‌دهد"
+  }
+ },
+ "fil": {
+  "n": 45,
+  "cats": [
+   "tense"
+  ],
+  "title": "Mga anyo ng salita",
+  "desc": "Piliin ang anyo ng salitang babagay sa pangungusap",
+  "prompt": "Aling anyo ang babagay sa pangungusap?",
+  "loading": "Inihahanda ang mga pangungusap",
+  "names": {
+   "tense": "panahon"
+  },
+  "notes": {
+   "tense": "sinasabi ng pangungusap kung kailan ito nangyayari"
+  }
+ },
+ "fr": {
+  "n": 62,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "Formes des mots",
+  "desc": "Choisis la forme du mot qui va dans la phrase",
+  "prompt": "Quelle forme va dans la phrase ?",
+  "loading": "On prépare les phrases",
+  "names": {
+   "tense": "temps",
+   "number": "nombre",
+   "gender": "genre",
+   "person": "personne"
+  },
+  "notes": {
+   "tense": "la phrase dit quand ça se passe",
+   "number": "combien : un ou plusieurs",
+   "gender": "masculin ou féminin",
+   "person": "qui le fait"
+  }
+ },
+ "hi": {
+  "n": 58,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "शब्द रूप",
+  "desc": "वाक्य में जो रूप ठीक बैठे, उसे चुनो",
+  "prompt": "वाक्य में कौन सा रूप ठीक बैठेगा?",
+  "loading": "वाक्य तैयार किए जा रहे हैं",
+  "names": {
+   "tense": "काल",
+   "number": "वचन",
+   "gender": "लिंग",
+   "person": "पुरुष"
+  },
+  "notes": {
+   "tense": "वाक्य से पता चलता है कि काम कब होता है",
+   "number": "कितने: एक या एक से ज़्यादा",
+   "gender": "पुल्लिंग या स्त्रीलिंग",
+   "person": "काम कौन करता है"
+  }
+ },
+ "hu": {
+  "n": 42,
+  "cats": [
+   "tense",
+   "number",
+   "person",
+   "case"
+  ],
+  "title": "Szóalakok",
+  "desc": "Válaszd ki a szó mondatba illő alakját",
+  "prompt": "Melyik alak illik a mondatba?",
+  "loading": "Előkészítjük a mondatokat",
+  "names": {
+   "tense": "igeidő",
+   "number": "szám",
+   "person": "személy",
+   "case": "eset"
+  },
+  "notes": {
+   "tense": "a mondat megmutatja, mikor történik",
+   "number": "hány darab: egy vagy több",
+   "person": "ki csinálja",
+   "case": "a körülötte álló szavak döntik el a toldalékát"
+  }
+ },
+ "it": {
+  "n": 70,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "Forme delle parole",
+  "desc": "Scegli la forma della parola che va bene nella frase",
+  "prompt": "Quale forma va bene nella frase?",
+  "loading": "Prepariamo le frasi",
+  "names": {
+   "tense": "tempo",
+   "number": "numero",
+   "gender": "genere",
+   "person": "persona"
+  },
+  "notes": {
+   "tense": "la frase dice quando succede",
+   "number": "quanti: uno o più",
+   "gender": "maschile o femminile",
+   "person": "chi fa l'azione"
+  }
+ },
+ "nl": {
+  "n": 66,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Woordvormen",
+  "desc": "Kies de vorm van het woord die in de zin past",
+  "prompt": "Welke vorm past in de zin?",
+  "loading": "Zinnen worden klaargezet",
+  "names": {
+   "tense": "tijd",
+   "number": "getal",
+   "person": "persoon"
+  },
+  "notes": {
+   "tense": "de zin vertelt wanneer het gebeurt",
+   "number": "hoeveel: één of meer",
+   "person": "wie het doet"
+  }
+ },
+ "nr": {
+  "n": 77,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Ukuma kwamagama",
+  "desc": "Khetha indlela yegama efaneleko emutjheni",
+  "prompt": "Ngiyiphi indlela efaneleko emutjheni?",
+  "loading": "Silungisa imitjho",
+  "names": {
+   "tense": "isikhathi",
+   "number": "ubunengi",
+   "person": "umuntu"
+  },
+  "notes": {
+   "tense": "umutjho utjho bona kwenzeka nini",
+   "number": "bangaki: munye namkha banengi",
+   "person": "ngubani oyenzako"
+  }
+ },
+ "nso": {
+  "n": 49,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Dibopego tša mantšu",
+  "desc": "Kgetha sebopego sa lentšu seo se swanetšego polelong",
+  "prompt": "Ke sebopego sefe seo se swanetšego polelong?",
+  "loading": "Dipolelo di a lokišwa",
+  "names": {
+   "tense": "nako",
+   "number": "palo",
+   "person": "motho"
+  },
+  "notes": {
+   "tense": "polelo e bontšha gore go direga neng",
+   "number": "ke tše kae: e tee goba tše dintši",
+   "person": "ke mang a dirago seo"
+  }
+ },
+ "pl": {
+  "n": 73,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Formy wyrazów",
+  "desc": "Wybierz formę wyrazu, która pasuje do zdania",
+  "prompt": "Która forma pasuje do zdania?",
+  "loading": "Przygotowujemy zdania",
+  "names": {
+   "tense": "czas",
+   "number": "liczba",
+   "gender": "rodzaj",
+   "person": "osoba",
+   "case": "przypadek"
+  },
+  "notes": {
+   "tense": "zdanie mówi, kiedy to się dzieje",
+   "number": "ile: jedno czy więcej",
+   "gender": "męski, żeński czy nijaki",
+   "person": "kto to robi",
+   "case": "wyrazy obok decydują o końcówce"
+  }
+ },
+ "pt": {
+  "n": 55,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person"
+  ],
+  "title": "Formas das palavras",
+  "desc": "Escolhe a forma da palavra que combina com a frase",
+  "prompt": "Que forma combina com a frase?",
+  "loading": "A preparar as frases",
+  "names": {
+   "tense": "tempo",
+   "number": "número",
+   "gender": "género",
+   "person": "pessoa"
+  },
+  "notes": {
+   "tense": "a frase mostra quando acontece",
+   "number": "quantos: um ou mais",
+   "gender": "masculino ou feminino",
+   "person": "quem faz isso"
+  }
+ },
+ "ru": {
+  "n": 76,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Формы слов",
+  "desc": "Выбери форму слова, которая подходит к предложению",
+  "prompt": "Какая форма подходит к предложению?",
+  "loading": "Готовим предложения",
+  "names": {
+   "tense": "время",
+   "number": "число",
+   "gender": "род",
+   "person": "лицо",
+   "case": "падеж"
+  },
+  "notes": {
+   "tense": "предложение подсказывает, когда это происходит",
+   "number": "сколько: один или больше",
+   "gender": "мужской, женский или средний",
+   "person": "кто это делает",
+   "case": "слова рядом подсказывают, какое нужно окончание"
+  }
+ },
+ "sk": {
+  "n": 72,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Tvary slov",
+  "desc": "Vyber tvar slova, ktorý sa hodí do vety",
+  "prompt": "Ktorý tvar sa hodí do vety?",
+  "loading": "Pripravujeme vety",
+  "names": {
+   "tense": "čas",
+   "number": "číslo",
+   "gender": "rod",
+   "person": "osoba",
+   "case": "pád"
+  },
+  "notes": {
+   "tense": "veta hovorí, kedy sa to deje",
+   "number": "koľko: jedno alebo viac",
+   "gender": "mužský, ženský alebo stredný",
+   "person": "kto to robí",
+   "case": "slová okolo určujú jeho koncovku"
+  }
+ },
+ "ss": {
+  "n": 62,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Takhi temagama",
+  "desc": "Khetsa sakhi seligama lesifanele umusho",
+  "prompt": "Ngusiphi sakhi lesifanele umusho?",
+  "loading": "Silungisa imisho",
+  "names": {
+   "tense": "sikhatsi",
+   "number": "bunengi",
+   "person": "umuntfu"
+  },
+  "notes": {
+   "tense": "umusho usho kutsi kwenteka nini",
+   "number": "bangakhi: kunye noma ngetulu",
+   "person": "ngubani lokwentako"
+  }
+ },
+ "st": {
+  "n": 42,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Mefuta ya mantswe",
+  "desc": "Kgetha sebopeho sa lentswe se tshwanetseng polelo",
+  "prompt": "Ke sebopeho sefe se tshwanetseng polelo?",
+  "loading": "Re lokisa dipolelo",
+  "names": {
+   "tense": "nako",
+   "number": "palo",
+   "person": "motho"
+  },
+  "notes": {
+   "tense": "polelo e bontsha hore ho etsahala neng",
+   "number": "ke tse kae: e le nngwe kapa ho feta",
+   "person": "ke mang ya e etsang"
+  }
+ },
+ "sw": {
+  "n": 68,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Maumbo ya maneno",
+  "desc": "Chagua umbo la neno linalofaa kwenye sentensi",
+  "prompt": "Ni umbo gani linafaa kwenye sentensi?",
+  "loading": "Tunaandaa sentensi",
+  "names": {
+   "tense": "wakati",
+   "number": "idadi",
+   "person": "nafsi"
+  },
+  "notes": {
+   "tense": "sentensi inaonyesha linatokea lini",
+   "number": "ni vingapi: kimoja au zaidi",
+   "person": "nani anayefanya"
+  }
+ },
+ "tn": {
+  "n": 52,
+  "cats": [
+   "number",
+   "person"
+  ],
+  "title": "Mefuta ya mafoko",
+  "desc": "Tlhaola mofuta wa lefoko o o tshwanetseng mo polelong",
+  "prompt": "Ke mofuta ofe o o tshwanetseng mo polelong?",
+  "loading": "Re baakanya dipolelo",
+  "names": {
+   "tense": "nako",
+   "number": "palo",
+   "person": "motho"
+  },
+  "notes": {
+   "tense": "polelo e bontsha gore go diragala leng",
+   "number": "ke tse kae: sengwe kgotsa tsotlhe",
+   "person": "ke mang yo o dirang seo"
+  }
+ },
+ "tr": {
+  "n": 58,
+  "cats": [
+   "tense",
+   "number",
+   "person",
+   "case"
+  ],
+  "title": "Sözcük biçimleri",
+  "desc": "Cümleye uyan sözcük biçimini seç",
+  "prompt": "Cümleye hangi biçim uyar?",
+  "loading": "Cümleler hazırlanıyor",
+  "names": {
+   "tense": "zaman",
+   "number": "sayı",
+   "person": "kişi",
+   "case": "hal"
+  },
+  "notes": {
+   "tense": "cümle bunun ne zaman olduğunu söyler",
+   "number": "kaç tane: bir ya da daha fazla",
+   "person": "bunu kim yapıyor",
+   "case": "çevresindeki sözcükler sonunu belirler"
+  }
+ },
+ "uk": {
+  "n": 64,
+  "cats": [
+   "tense",
+   "number",
+   "gender",
+   "person",
+   "case"
+  ],
+  "title": "Форми слів",
+  "desc": "Обери форму слова, яка підходить до речення",
+  "prompt": "Яка форма підходить до речення?",
+  "loading": "Готуємо речення",
+  "names": {
+   "tense": "час",
+   "number": "число",
+   "gender": "рід",
+   "person": "особа",
+   "case": "відмінок"
+  },
+  "notes": {
+   "tense": "речення підказує, коли це відбувається",
+   "number": "скільки: одне чи більше",
+   "gender": "чоловічий, жіночий або середній",
+   "person": "хто це робить",
+   "case": "слова поруч визначають закінчення"
+  }
+ },
+ "ve": {
+  "n": 61,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Zwivhumbeo zwa maipfi",
+  "desc": "Nanga tshivhumbeo tsha ipfi tshi elanaho na fhungo",
+  "prompt": "Ndi tshivhumbeo tshifhio tshi elanaho na fhungo?",
+  "loading": "Ri khou lugisa mafhungo",
+  "names": {
+   "tense": "tshifhinga",
+   "number": "mbalo",
+   "person": "muthu"
+  },
+  "notes": {
+   "tense": "fhungo li sumbedza uri zwi itea lini",
+   "number": "ndi zingana: nthihi kana nnzhi",
+   "person": "ndi nnyi a no zwi ita"
+  }
+ },
+ "xh": {
+  "n": 68,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Iimo zamagama",
+  "desc": "Khetha imo yegama ehambelana nesivakalisi",
+  "prompt": "Yeyiphi imo ehambelana nesivakalisi?",
+  "loading": "Silungisa izivakalisi",
+  "names": {
+   "tense": "ixesha",
+   "number": "inani",
+   "person": "umntu"
+  },
+  "notes": {
+   "tense": "isivakalisi sixela ukuba kwenzeka nini",
+   "number": "zingaphi: ibe nye okanye zibe ninzi",
+   "person": "ngubani owenza oko"
+  }
+ },
+ "zu": {
+  "n": 70,
+  "cats": [
+   "tense",
+   "number",
+   "person"
+  ],
+  "title": "Izimo zamagama",
+  "desc": "Khetha isimo segama esihambisana nomusho",
+  "prompt": "Yisiphi isimo esihambisana nomusho?",
+  "loading": "Silungisa imisho",
+  "names": {
+   "tense": "isikhathi",
+   "number": "inani",
+   "person": "umuntu"
+  },
+  "notes": {
+   "tense": "umusho usho ukuthi kwenzeka nini",
+   "number": "kungaki: kunye noma kungaphezu kokukodwa",
+   "person": "ngubani okwenzayo"
+  }
+ }
+}

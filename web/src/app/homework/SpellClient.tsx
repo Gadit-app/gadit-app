@@ -39,8 +39,8 @@ import { useHref } from "@/lib/href";
 import { useAuth } from "@/lib/auth-context";
 import { TTSButton } from "@/components/design/TTSButton";
 import { KidsCelebration } from "@/components/design/KidsCelebration";
-import { langNameIn } from "@/lib/i18n";
-import { DICTATION_SETS, getCatTitle, listSource, type DictationSet, type WordPair } from "@/lib/dictation-sets";
+import { langNameIn, LANGUAGES } from "@/lib/i18n";
+import { DICTATION_SETS, getCatTitle, listSourceOf, type DictationSet, type WordPair } from "@/lib/dictation-sets";
 import { nativeSet } from "@/lib/dictation-sets-native";
 import { SPELL_T_EXTRA, CELEBRATIONS_EXTRA } from "@/lib/spell-i18n";
 import { CURSIVE_FAMILY, PRINT_FAMILY, drawCursiveStart, drawLetterStart, isLatinWord, loadTraceFont, traceStyleCopy } from "@/lib/trace-letters";
@@ -457,11 +457,34 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
     if (familyRole === "kid" || (kidsAccess && kidsMode)) router.replace(href("/homework") + window.location.search);
   }, [adult, authLoading, planReady, familyRole, kidsAccess, kidsMode, router, href]);
 
-  // The non-English side of every pair = the learner's own language. English
-  // UI users have no obvious "other" language, so they practice Hebrew (the
-  // feature's original market). Gadi 2026-09-19: make dictation work in every
-  // language, not only Hebrew↔English.
-  const nativeLang = lang === "en" ? "he" : lang;
+  // The non-English side of every pair = the learner's own language. Gadi
+  // 2026-09-19: make dictation work in every language, not only Hebrew↔English.
+  // The English interface (the 41-language audit, 2026-12-26: an English family
+  // saw Hebrew beside its English words): the other side is the family's home
+  // language, guessed once from the browser's languages and changeable on the
+  // dictation screen; with none, dictation is in English only. An English-only
+  // family keeps the Hebrew pair data internally (the ready-made sets are
+  // English and Hebrew, so nothing is generated), but the Hebrew is never shown.
+  const HOME_KEY = "gadit-dict-home";
+  const [homeLang, setHomeLang] = useState("");
+  useEffect(() => {
+    if (lang !== "en") return;
+    let v: string | null = null;
+    try { v = localStorage.getItem(HOME_KEY); } catch { /* no storage */ }
+    if (v === null) {
+      const ours = new Set(LANGUAGES.map((l) => l.code as string));
+      for (const raw of (typeof navigator !== "undefined" ? navigator.languages ?? [] : [])) {
+        const full = raw === "zh-TW" || raw === "zh-HK" ? "zh-TW" : raw.startsWith("zh") ? "zh-CN" : raw.split("-")[0].toLowerCase();
+        const code = full === "iw" ? "he" : full === "tl" ? "fil" : full;
+        if (code !== "en" && ours.has(code)) { v = code; break; }
+      }
+    }
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setHomeLang(v ?? "");
+  }, [lang]);
+  const chooseHome = (code: string) => { setHomeLang(code); try { localStorage.setItem(HOME_KEY, code); } catch { /* this visit only */ } };
+  const englishOnly = lang === "en" && !homeLang;
+  const nativeLang = lang === "en" ? (homeLang || "he") : lang;
   // Listen and pick from the child's own notebook: one set per language the
   // game can play (the child's language and English), 4+ words each.
   const [nbSets, setNbSets] = useState<{ side: "native" | "en"; code: string; words: WordPair[] }[]>([]);
@@ -474,9 +497,11 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
     : (SAME_LANG[lang] ?? SAME_LANG.en).replace("{lang}", d === "he2he" ? nativeName : englishName));
   // The set's display title: he UI → Hebrew title; en UI → English title; any
   // other UI → the localized title we stored in titleHe when generating.
-  const setTitle = (s: DictationSet) => (lang === "he" || nativeLang !== "he" ? s.titleHe : s.titleEn);
+  const setTitle = (s: DictationSet) => (lang === "en" ? s.titleEn || s.titleHe : lang === "he" || nativeLang !== "he" ? s.titleHe : s.titleEn);
 
   const [qdir, setQdir] = useState<Dir>("he2en");
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => { if (englishOnly && qdir !== "en2en") setQdir("en2en"); }, [englishOnly, qdir]);
   const [mode, setModeState] = useState<"type" | "trace">("type");
   // Dictation choices are asked once, on one screen, then remembered on this
   // device (Gadi 2026-10-12, the council): "which language do we write in?"
@@ -504,6 +529,10 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
   const [picFew, setPicFew] = useState(false);
   const picRun = useRef(0);
   const [pickLang, setPickLang] = useState<"native" | "en" | null>(null);
+  // English only: a choice remembered on this device or saved with a list
+  // never brings the hidden Hebrew side back.
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => { if (englishOnly && pickLang === "native") setPickLang("en"); }, [englishOnly, pickLang]);
   const [picked, setPicked] = useState<string | null>(null);
   const hearRef = useRef<HTMLSpanElement>(null);
   const [setupFor, setSetupFor] = useState<DictationSet | null>(null);
@@ -743,7 +772,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
       // saved lists of up to 40 words, "name (1/7)", and the first one starts.
       const parts = splitList(data.words, 40);
       const partName = (i: number) => (parts.length > 1 ? `${name} (${i + 1}/${parts.length})` : name);
-      begin({ id: "custom", icon: "📝", titleEn: partName(0), titleHe: partName(0), words: parts[0], src: listSource(lt) });
+      begin({ id: "custom", icon: "📝", titleEn: partName(0), titleHe: partName(0), words: parts[0], src: listSourceOf(lt, data.words, nativeLang) });
       void (async () => { for (let i = 0; i < parts.length; i++) await saveNewList(parts[i], partName(i), "📝"); })();
       setListText("");
       setListName("");
@@ -939,7 +968,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
   // The small hint under a same-language dictation: the child's own word for an
   // English list (en2en). A Hebrew dictation shows none: the English beside it
   // looked like "something in English" to a mother (Chemda 2026-12-16).
-  const hintOf = (w: WordPair) => (qdir === "he2he" ? "" : w.he);
+  const hintOf = (w: WordPair) => (qdir === "he2he" || englishOnly ? "" : w.he);
   const answerLang = qdir === "he2en" || qdir === "en2en" ? "en" : nativeLang;
   const promptLang = nativeSide ? nativeLang : "en";
   const answerRtl = RTL_SET.has(answerLang);
@@ -1015,7 +1044,8 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
           if (!list.includes(w)) list.push(w);
         }
         const out: { side: "native" | "en"; code: string; words: WordPair[] }[] = [];
-        for (const [side, code] of [["native", nativeLang], ["en", "en"]] as const) {
+        const sides: ReadonlyArray<readonly ["native" | "en", string]> = englishOnly ? [["en", "en"]] : [["native", nativeLang], ["en", "en"]];
+        for (const [side, code] of sides) {
 
           const ws = by[code] ?? [];
           if (ws.length >= 4) out.push({ side, code, words: ws.map((w) => ({ en: w, he: w })) });
@@ -1024,7 +1054,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
       } catch { /* no notebook card */ }
     })();
     return () => { cancelled = true; };
-  }, [hw, drill, user, nativeLang]);
+  }, [hw, drill, user, nativeLang, englishOnly]);
 
   function startNotebook(nb: { side: "native" | "en"; code: string; words: WordPair[] }) {
     const words = [...nb.words].sort(() => Math.random() - 0.5).slice(0, 10);
@@ -1035,6 +1065,12 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
 
   /** Start a set: straight away when the choices are known, else ask once. */
   function begin(s: DictationSet) {
+    // English only: there is one language, so there is nothing to ask.
+    if (englishOnly) {
+      if (drillRef.current === "spell") setQdir("en2en"); else setPickLang("en");
+      start(s);
+      return;
+    }
     if (drillRef.current !== "spell") {
       if (pickLang) { start(s); return; }
       setSetupWrite(nativeLang === "he" ? "en" : "native");
@@ -1681,6 +1717,17 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
               {createMsg && <div style={{ marginTop: 8, fontSize: 13, color: "var(--ink-muted,#6B7280)" }}>{creating ? <WaitText text={createMsg} live /> : createMsg}</div>}
             </div>}
 
+            {/* The English interface only: the family's home language for the other side of each word. */}
+            {lang === "en" && (
+              <label style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 8, marginTop: 18, fontSize: 14, color: "var(--ink,#0B1220)" }}>
+                <span style={{ fontWeight: 600 }}>Your home language</span>
+                <select value={homeLang} onChange={(e) => chooseHome(e.target.value)}
+                  style={{ padding: "7px 10px", borderRadius: 10, border: "1px solid var(--hairline,#E5E7EB)", background: "var(--paper,#F9FAFB)", color: "var(--ink,#0B1220)", fontSize: 14 }}>
+                  <option value="">English only</option>
+                  {LANGUAGES.filter((l) => l.code !== "en").map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
+                </select>
+              </label>
+            )}
             <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--teal-deep,#0A7472)", margin: "22px 0 12px" }}>{t("pickCat", lang)}</h2>
             {drill === "pic" && createMsg && <div style={{ margin: "-4px 0 10px", fontSize: 13, color: "var(--ink-muted,#6B7280)" }}>{creating ? <WaitText text={createMsg} live /> : createMsg}</div>}
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 12 }}>
@@ -1881,7 +1928,7 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
               {set && current && (
                 <ReportQuestionButton where={drill === "pic" ? "homework-pick-picture" : drill === "pick" ? "homework-pick" : "homework-dictation"} snapshot={() => ({ set: setTitle(set), word: current, dir: qdir, drill, ...(drill === "pic" ? { pictures: picOptions.map((o) => ({ word: o, url: pics[o] })) } : {}) })} />
               )}
-              {set && (
+              {set && !englishOnly && (
                 <button type="button" className="wb-dict-change" onClick={() => {
                   if (drill !== "spell") setSetupWrite(pickLang ?? "en");
                   else { setSetupWrite(qdir === "he2en" || qdir === "en2en" ? "en" : "native"); setSetupHear(sameLang ? "same" : "other"); }

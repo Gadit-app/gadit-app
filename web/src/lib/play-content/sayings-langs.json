@@ -1,0 +1,160 @@
+{
+ "langs": {
+  "af": {
+   "n": 39,
+   "saying": "Die versteekte spreekwoord",
+   "sayingLine": "Die letters in die genommerde blokkies maak ’n spreekwoord",
+   "meaning": "Betekenis"
+  },
+  "ar": {
+   "n": 38,
+   "saying": "المثل المخفي",
+   "sayingLine": "الحروف في المربعات المرقمة تكوّن مثلًا",
+   "meaning": "المعنى"
+  },
+  "cs": {
+   "n": 35,
+   "saying": "Skryté přísloví",
+   "sayingLine": "Písmena v očíslovaných políčkách tvoří přísloví",
+   "meaning": "Význam"
+  },
+  "da": {
+   "n": 40,
+   "saying": "Det skjulte ordsprog",
+   "sayingLine": "Bogstaverne i de nummererede felter danner et ordsprog",
+   "meaning": "Betydning"
+  },
+  "de": {
+   "n": 32,
+   "saying": "Das versteckte Sprichwort",
+   "sayingLine": "Die Buchstaben in den nummerierten Kästchen ergeben ein Sprichwort",
+   "meaning": "Bedeutung"
+  },
+  "el": {
+   "n": 30,
+   "saying": "Η κρυφή παροιμία",
+   "sayingLine": "Τα γράμματα στα αριθμημένα κουτάκια φτιάχνουν μια παροιμία",
+   "meaning": "Σημασία"
+  },
+  "en": {
+   "n": 33,
+   "saying": "The hidden saying",
+   "sayingLine": "The letters in the numbered squares make a saying",
+   "meaning": "Meaning"
+  },
+  "es": {
+   "n": 30,
+   "saying": "El refrán escondido",
+   "sayingLine": "Las letras de las casillas numeradas forman un refrán",
+   "meaning": "Significado"
+  },
+  "fa": {
+   "n": 34,
+   "saying": "ضرب‌المثل پنهان",
+   "sayingLine": "حرف‌های خانه‌های شماره‌دار یک ضرب‌المثل را می‌سازند",
+   "meaning": "معنی"
+  },
+  "fil": {
+   "n": 8,
+   "saying": "Nakatagong kasabihan",
+   "sayingLine": "Ang mga titik sa mga kahong may numero ay bubuo ng isang kasabihan",
+   "meaning": "Kahulugan"
+  },
+  "fr": {
+   "n": 31,
+   "saying": "Le proverbe caché",
+   "sayingLine": "Les lettres des cases numérotées forment un proverbe",
+   "meaning": "Signification"
+  },
+  "hu": {
+   "n": 35,
+   "saying": "A rejtett közmondás",
+   "sayingLine": "A számozott négyzetek betűiből egy közmondás áll össze",
+   "meaning": "Jelentése"
+  },
+  "id": {
+   "n": 32,
+   "saying": "Peribahasa tersembunyi",
+   "sayingLine": "Huruf di kotak bernomor membentuk sebuah peribahasa",
+   "meaning": "Artinya"
+  },
+  "it": {
+   "n": 34,
+   "saying": "Il proverbio nascosto",
+   "sayingLine": "Le lettere nelle caselle numerate formano un proverbio",
+   "meaning": "Significato"
+  },
+  "nl": {
+   "n": 35,
+   "saying": "Het verborgen spreekwoord",
+   "sayingLine": "De letters in de genummerde vakjes vormen een spreekwoord",
+   "meaning": "Betekenis"
+  },
+  "nso": {
+   "n": 1,
+   "saying": "Seema se se utilwego",
+   "sayingLine": "Ditlhaka ka mabokoseng a dinomoro di bopa seema",
+   "meaning": "Tlhalošo"
+  },
+  "pl": {
+   "n": 40,
+   "saying": "Ukryte przysłowie",
+   "sayingLine": "Litery w ponumerowanych polach tworzą przysłowie",
+   "meaning": "Znaczenie"
+  },
+  "pt": {
+   "n": 32,
+   "saying": "O provérbio escondido",
+   "sayingLine": "As letras nas casinhas numeradas formam um provérbio",
+   "meaning": "Significado"
+  },
+  "ru": {
+   "n": 36,
+   "saying": "Скрытая пословица",
+   "sayingLine": "Буквы в пронумерованных клетках составят пословицу",
+   "meaning": "Смысл"
+  },
+  "sk": {
+   "n": 34,
+   "saying": "Skryté príslovie",
+   "sayingLine": "Písmená v očíslovaných políčkach tvoria príslovie",
+   "meaning": "Význam"
+  },
+  "sw": {
+   "n": 24,
+   "saying": "Methali ya siri",
+   "sayingLine": "Herufi kwenye visanduku vyenye namba hutengeneza methali",
+   "meaning": "Maana"
+  },
+  "tn": {
+   "n": 1,
+   "saying": "Seane se se fitlhegileng",
+   "sayingLine": "Ditlhaka tse di mo mabokosong a dinomoro di dira seane",
+   "meaning": "Bokao"
+  },
+  "tr": {
+   "n": 36,
+   "saying": "Gizli atasözü",
+   "sayingLine": "Numaralı kutulardaki harfler bir atasözü oluşturur",
+   "meaning": "Anlamı"
+  },
+  "uk": {
+   "n": 40,
+   "saying": "Приховане прислів’я",
+   "sayingLine": "Літери в пронумерованих клітинках складають прислів’я",
+   "meaning": "Значення"
+  },
+  "xh": {
+   "n": 1,
+   "saying": "Isaci esifihlakeleyo",
+   "sayingLine": "Oonobumba abakwiibhokisi ezinamanani benza isaci",
+   "meaning": "Intsingiselo"
+  },
+  "zu": {
+   "n": 2,
+   "saying": "Isaga esifihlekile",
+   "sayingLine": "Izinhlamvu ezisemabhokisini anezinombolo zakha isaga",
+   "meaning": "Incazelo"
+  }
+ }
+}

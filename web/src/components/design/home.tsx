@@ -36,6 +36,7 @@ import {
 } from "./primitives";
 import { LangSwitcher } from "./LangSwitcher";
 import VoiceInput from "@/components/VoiceInput";
+import { deckHref, type DeckKey } from "@/lib/deck-langs";
 
 type Script = "latin" | "he" | "ar";
 
@@ -586,13 +587,12 @@ export function HomeFooter() {
   ];
 
   // Sales decks (Gadi 2026-08-18) — static self-contained HTML in
-  // public/decks/, one per product. Only English + Hebrew exist so far;
-  // every other UI language falls back to the English deck. Plain <a>
+  // public/decks/, one per product, in the languages listed in
+  // lib/deck-langs.ts; every other UI language opens the English deck. Plain <a>
   // (not the app router / href helper) because these are static files
   // served straight from /public with no locale prefix, opened in a new
   // tab. Local label maps (en fallback) so a new footer group doesn't
   // force a full i18n sweep.
-  const deckLang = lang === "he" ? "he" : "en";
   const deckGroupLabel: Record<string, string> = {
     en: "Decks", he: "מצגות", ar: "عروض", ru: "Презентации", es: "Presentaciones",
     pt: "Apresentações", fr: "Présentations", de: "Präsentationen", it: "Presentazioni",
@@ -618,7 +618,7 @@ export function HomeFooter() {
   ];
   const deckLinks = deckItems.map((it) => ({
     label: it.label[lang] ?? it.label.en,
-    href: `/decks/${it.key}-${deckLang}.html`,
+    href: deckHref(it.key as DeckKey, lang),
   }));
 
   return (

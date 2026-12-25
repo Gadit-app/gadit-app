@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="zu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I-Gadit yemindeni</title>
+<meta name="description" content="I-Gadit yakha isilulumagama sengane yakho, igama ngegama: incazelo esezingeni layo, isithombe sencazelo ngayinye, usizo lomsebenzi wasekhaya, imidlalo kanye nedeshibhodi yomzali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0EA5A5; --teal-deep:#0B7D7D; --teal-soft:#E0F6F4;
+    --purple:#7C3AED; --purple-soft:#F1EAFE;
+    --amber:#F59E0B; --amber-soft:#FEF3E2;
+    --rust:#C2410C; --rust-soft:#FBE7DC;
+    --ink:#0B0F19; --ink-soft:#3A3F4B; --ink-muted:#5C6270; --ink-faint:#8B91A0;
+    --cream:#F6F4EE; --paper:#F2F6F4; --surface:#FFFFFF; --rule:#E6E8EC;
+    --sans:'Inter',system-ui,sans-serif;
+    --lat:'Inter',system-ui,sans-serif;
+    --maxw:1040px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  .lat{font-family:var(--lat);direction:ltr;unicode-bidi:isolate}
+  section{padding:clamp(56px,9vw,104px) 20px;position:relative}
+  section.alt{background:var(--paper)}
+  .wrap{max-width:var(--maxw);margin:0 auto}
+  .center{text-align:center;max-width:700px;margin-inline:auto}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:14px}
+  .eyebrow.pain{color:var(--rust)}
+  .eyebrow.new{display:inline-block;background:var(--amber-soft);color:#b45309;border-radius:999px;padding:5px 12px;letter-spacing:.04em}
+  h1{font-size:clamp(34px,7vw,62px);font-weight:900;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+  h2{font-size:clamp(27px,4.4vw,42px);font-weight:800;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+  h3{line-height:1.25}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--ink-soft);max-width:600px;font-weight:400;line-height:1.7}
+  .center .lead{margin-inline:auto}
+  .copy h2{margin-bottom:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+  .center .chips{justify-content:center}
+  .chip{font-size:13.5px;font-weight:600;color:var(--ink-soft);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:8px 14px}
+  .chip b{color:var(--teal-deep);font-weight:700}
+
+  /* cover */
+  .cover{background:linear-gradient(165deg,#0c2a2a 0%,#0e3b38 52%,#123f52 100%);color:#eafcf8;min-height:100dvh;display:flex;align-items:center;overflow:hidden}
+  .cover::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 45% at 82% 12%,rgba(45,212,191,.22),transparent 60%),radial-gradient(55% 45% at 12% 96%,rgba(124,58,237,.20),transparent 60%);pointer-events:none}
+  .cover .wrap{position:relative;z-index:1;width:100%}
+  .brand{font-family:var(--lat);direction:ltr;font-weight:700;font-size:30px;letter-spacing:-.03em;display:inline-block}
+  .brand i{color:#2DD4BF;font-style:italic;font-weight:500}
+  .cover h1{color:#fff;margin:24px 0 18px;max-width:15ch}
+  .cover .lead{color:#bfeee6;max-width:560px}
+  .trust{margin-top:26px;display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font-size:14px;color:#d6f7f1}
+  .scrolls{margin-top:34px;font-size:13px;color:#7fe0d3;font-weight:600;display:flex;align-items:center;gap:8px}
+  .scrolls span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+  /* pain */
+  .painsec{background:linear-gradient(180deg,#faeee8,var(--cream))}
+  .lesson{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:22px 22px 24px;box-shadow:0 24px 55px -32px rgba(60,30,15,.4);max-width:620px;margin:34px auto 0}
+  .lesson .ll{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:9px;display:flex;align-items:center;gap:7px}
+  .lesson .ll .dot{width:7px;height:7px;border-radius:99px;background:var(--teal)}
+  .lesson .ll.bad{color:var(--rust);margin-top:22px}
+  .lesson .ll.bad .dot{background:var(--rust)}
+  .lesson .lt{font-size:clamp(17px,2.4vw,20px);line-height:1.75;font-weight:600;color:var(--ink)}
+  .lesson .lt.dim{color:var(--ink-muted);font-weight:500}
+  .redact{display:inline-block;background:#c9cdd3;color:transparent;border-radius:5px;padding:0 3px;user-select:none;position:relative;top:2px}
+  .paincap{font-size:13.5px;color:var(--rust);font-weight:600;margin-top:18px}
+
+  /* scenes with real screens */
+  .scene{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,60px);align-items:center}
+  @media(min-width:860px){.scene{grid-template-columns:1.05fr 1fr}.scene.flip .copy{order:2}}
+  .copy{min-width:0}
+  .phones{display:flex;gap:clamp(12px,2.5vw,22px);justify-content:center;align-items:flex-start}
+  .phone{width:min(300px,78vw);background:#0e1512;border-radius:36px;padding:9px;box-shadow:0 30px 70px -28px rgba(8,20,18,.55),0 0 0 1px rgba(0,0,0,.04);flex:none}
+  .phones.two .phone{width:min(250px,42vw)}
+  .phones.two .phone:nth-child(2){margin-top:46px}
+  .phone img{width:100%;aspect-ratio:780/1688;object-fit:cover;object-position:top;border-radius:28px;background:#fff}
+  .points{list-style:none;display:grid;gap:10px;margin-top:20px}
+  .points li{display:flex;gap:10px;align-items:flex-start;font-size:16px;color:var(--ink-soft);line-height:1.55}
+  .points li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:99px;background:var(--teal-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230B7D7D' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+  /* homework cards */
+  .cards3{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  @media(min-width:760px){.cards3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:20px 18px}
+  .card .ic{font-size:26px}
+  .card h3{font-size:17px;font-weight:800;margin:10px 0 8px}
+  .card p{font-size:14.5px;color:var(--ink-muted);line-height:1.6}
+
+  /* subjects mock */
+  .subj{background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:18px;box-shadow:0 26px 60px -34px rgba(16,44,38,.45);max-width:440px;margin:0 auto;width:100%}
+  .subj-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .subj-h b{font-size:18px}
+  .subj-h span{font-size:12.5px;color:var(--ink-muted);background:var(--paper);border-radius:999px;padding:4px 10px;flex:none}
+  .subj-hint{font-size:13px;color:var(--ink-muted);margin-bottom:10px}
+  .sw{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;margin-top:8px}
+  .sw b{font-size:15px}
+  .sw p{font-size:13.5px;color:var(--ink-muted);margin-top:2px}
+  .sw.open{border-color:var(--teal);background:var(--teal-soft)}
+  .sw.open img{margin-top:10px;border-radius:10px;width:100%;max-height:170px;object-fit:contain;background:#fff}
+  .subj-btn{margin-top:14px;text-align:center;background:var(--teal);color:#fff;font-weight:700;border-radius:12px;padding:11px;font-size:14.5px}
+
+  /* comparison */
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px;max-width:760px;margin-inline:auto}
+  .vs .col{border-radius:18px;padding:20px 18px;border:1px solid var(--rule);background:var(--surface)}
+  .vs .col.us{border:2px solid var(--teal);background:linear-gradient(180deg,var(--teal-soft),var(--surface) 70%)}
+  .vs h3{font-size:18px;font-weight:800;margin-bottom:12px}
+  .vs ul{list-style:none;display:grid;gap:9px}
+  .vs li{font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+  .vs .us li::before{content:"✓ ";color:var(--teal-deep);font-weight:800}
+  .vs .them li::before{content:"✕ ";color:var(--rust);font-weight:800}
+
+  /* safety */
+  .safe{display:grid;grid-template-columns:1fr;gap:14px;margin-top:32px}
+  @media(min-width:680px){.safe{grid-template-columns:1fr 1fr}}
+  .safeitem{display:flex;gap:13px;align-items:flex-start;background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px}
+  .safeitem .ic{width:40px;height:40px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);display:grid;place-items:center;font-size:19px;flex:none}
+  .safeitem h3{font-size:16px;font-weight:800;margin-bottom:4px}
+  .safeitem p{font-size:14px;color:var(--ink-muted);line-height:1.55}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  @media(min-width:760px){.quotes{grid-template-columns:1fr 1fr}}
+  .quote{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:20px 20px 18px;display:grid;gap:12px;align-content:start}
+  .quote p{font-size:15.5px;line-height:1.7;color:var(--ink-soft)}
+  .quote .who{font-size:14px;font-weight:800;color:var(--teal-deep)}
+  .qgroup{font-size:14px;font-weight:800;color:var(--ink-faint);letter-spacing:.06em;text-transform:uppercase;margin-top:34px}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:12px;margin-top:32px;counter-reset:s}
+  @media(min-width:760px){.steps{grid-template-columns:repeat(5,1fr)}}
+  .step{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px 16px}
+  .step .n{font-family:var(--lat);font-size:13px;font-weight:800;color:var(--teal)}
+  .step h3{font-size:16px;font-weight:800;margin:8px 0 6px}
+  .step p{font-size:13.5px;color:var(--ink-muted);line-height:1.5}
+
+  /* team */
+  .team{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+  @media(min-width:760px){.team{grid-template-columns:auto 1fr}}
+  .big{font-size:clamp(46px,8vw,76px);font-weight:900;color:var(--teal-deep);line-height:1;font-family:var(--lat)}
+  .big small{display:block;font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink-muted);margin-top:6px}
+
+  /* plan */
+  .plan{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px;align-items:start}
+  @media(min-width:820px){.plan{grid-template-columns:1.2fr 1fr}}
+  .incl{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:22px}
+  .incl .points{margin-top:0}
+  .price{background:linear-gradient(165deg,#0c2a2a,#0e3b38 60%,#123f52);color:#eafcf8;border-radius:20px;padding:26px 22px;display:grid;gap:12px}
+  .price .p{font-size:44px;font-weight:900;color:#fff;line-height:1}
+  .price .p small{font-size:16px;font-weight:600;color:#bfeee6}
+  .price .yr{font-size:15px;color:#bfeee6}
+  .price .yr b{color:#2DD4BF}
+  .price ul{list-style:none;display:grid;gap:7px;font-size:14px;color:#cdeee8;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+
+  /* vision */
+  .vision{background:linear-gradient(165deg,#0c2a2a,#0e3b38 60%,#123f52);color:#eafcf8;text-align:center}
+  .vision h2{color:#fff;max-width:18ch;margin:0 auto 16px}
+  .vision .lead{color:#bfeee6;margin:0 auto}
+  .cta{margin-top:32px;display:inline-flex;flex-direction:column;align-items:center;gap:12px}
+  .cta a{font-family:var(--sans);font-weight:800;font-size:17px;background:#2DD4BF;color:#04241f;text-decoration:none;padding:15px 34px;border-radius:14px;box-shadow:0 12px 30px -10px rgba(45,212,191,.5)}
+  .cta small{color:#7fe0d3;font-size:13px}
+  footer{background:#08201f;color:#5b7d78;text-align:center;padding:30px 20px;font-size:12.5px}
+  footer b{font-family:var(--lat)}
+
+  /* context mock (no context screen exists in this language) */
+  .ctxm{background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:20px 18px;box-shadow:0 26px 60px -34px rgba(16,44,38,.45);max-width:420px;margin:0 auto;width:100%}
+  .ctxm-w{font-size:32px;font-weight:900;line-height:1.1;letter-spacing:-.01em}
+  .ctxm-s{margin-top:14px;border:1.5px solid #9FDCD6;background:#F2FBFA;border-radius:14px;padding:11px 13px}
+  .ctxm-s small{display:block;font-size:12.5px;font-weight:700;color:var(--teal-deep);margin-bottom:4px}
+  .ctxm-s p{font-size:15.5px;line-height:1.55;color:var(--ink);font-weight:600}
+  .ctxm-l{font-size:13.5px;font-weight:700;color:var(--ink-muted);margin:16px 0 2px}
+  .ctxm .sw p{font-size:14.5px;color:var(--ink-soft);margin-top:0}
+  .ctxm .sw.open p{color:var(--ink);font-weight:600}
+  .ctxm .sw.dim{opacity:.5}
+  .ctxm-tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:7px}
+  /* plan box without a price */
+  .price .p.trial{font-size:clamp(26px,3.2vw,34px);line-height:1.15}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover">
+  <div class="wrap">
+    <div class="brand">Gad<i>it</i></div>
+    <h1>Isilulumagama sengane yakho siyakhula igama ngegama</h1>
+    <p class="lead">I-Gadit yakha isilulumagama sengane yakho ngesichazamazwi esihlakaniphile esinezithombe nokuzejwayeza okwenzelwe izingane ngqo.<br>Lonke igama lithola incazelo esezingeni lengane yakho, isithombe, izibonelo kanye nemidlalo eyenza ukufunda kuzizwe kwehluke ngokuphelele.</p>
+    <div class="trust">Ithimba le-Gadit selifundise abafundi abangaphezu <span style="white-space:nowrap">kuka-15</span> 000 eminyakeni <span style="white-space:nowrap">eyi-15</span></div>
+    <div class="scrolls"><span>↓</span> Skrolela phansi</div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="painsec">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow pain">Okwenzeka ekhanda lengane yakho</div>
+      <h2>Umbhalo ufana nephazili, futhi lonke igama liyisiqeshana</h2>
+      <p class="lead" style="margin-top:16px">Uma ingane ifunda, ubuchopho bayo bakha isithombe esiphelele ngamagama.<br>Izimbobo ezintathu noma ezine zanele, bese ingane ingasaboni isithombe.</p>
+    </div>
+    <div class="lesson">
+      <div class="ll"><span class="dot"></span>Okubhalwe encwadini</div>
+      <p class="lt">Itilosi elizimisele kwakufanele lifike esiqhingini, futhi naphezu kwesiphepho alizange lingabaze nakancane.</p>
+      <div class="ll bad"><span class="dot"></span>Lokho ingane yakho ekuqondayo ngempela</div>
+      <p class="lt dim">Itilosi <span class="redact">elizimisele</span> kwakufanele lifike esiqhingini, futhi naphezu <span class="redact">kwesiphepho</span> alizange <span class="redact">lingabaze</span> nakancane.</p>
+      <div class="paincap">Ibhulokhi ngayinye empunga yigama ingane yakho engaliqondanga, yavele yaleqa.</div>
+    </div>
+  </div>
+</section>
+
+<!-- COST -->
+<section>
+  <div class="wrap center">
+    <div class="eyebrow pain">Futhi akukhona amamaki kuphela</div>
+    <h2>Ingane engaqondi iqala ukukholelwa ukuthi ayikwazi nje lokhu</h2>
+    <p class="lead" style="margin-top:18px">Ayibuzi, iyaqagela bese iqhubeka.<br>Futhi uma amagama engekho, nokuqonda isihloko sonke akukho: kwizibalo, kwisayensi nakumlando.<br>Bese wena uhlala eduze kwayo futhi, uyichazela igama ngemva kwegama.</p>
+  </div>
+</section>
+
+<!-- WORD PAGE -->
+<section class="alt">
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Isichazamazwi esihlakaniphile esinezithombe</div>
+      <h2>Lonke igama lichazwa ezingeni lengane yakho</h2>
+      <p class="lead">Ingane yakho ithayipha igama engaliqondi, endaweni ehlanzekile nephephile, kuphele lapho.<br>Ithola incazelo ecacile, ngaphandle kwamagama anzima achaza amagama anzima.</p>
+      <ul class="points">
+        <li>Zonke izincazelo zegama, hhayi eyinhloko kuphela</li>
+        <li>Isithombe sencazelo ngayinye, esixhumanisa igama nalokho elikushoyo</li>
+        <li>Izibonelo ezintathu zempilo yangempela zencazelo ngayinye</li>
+        <li>Umsuka wegama, futhi lonke igama lifundwa ngokuzwakalayo ngokuthepha kanye</li>
+        <li>Imodi yezingane yabancane, nezincazelo ezigcwele zezingane ezindala nabazali</li>
+      </ul>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/zu/word.webp" alt="Ikhasi legama ku-Gadit: uvemvane, nencazelo, isithombe nezibonelo" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- CONTEXT -->
+<section>
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Ukuqonda umongo</div>
+      <h2>Incazelo efanele, ncamashi ngokomusho osencwadini</h2>
+      <p class="lead">Igama elilodwa lingasho izinto eziningana ezihlukene.<br>Namathisela umusho ovela encwadini, bese i-Gadit imaka ncamashi incazelo efanelana nawo.</p>
+    </div>
+    <div class="ctxm" role="img" aria-label="Ukuqonda umongo: igama elithi inyanga emushweni ovela encwadini, nencazelo efanele">
+      <div class="ctxm-w">inyanga</div>
+      <div class="ctxm-s"><small>Umusho ovela encwadini</small><p>“Sizovakashela ugogo ngenyanga ezayo”</p></div>
+      <div class="ctxm-l">Izincazelo</div>
+      <div class="sw open"><span class="ctxm-tag">Incazelo lapha</span><p>Isikhathi sezinsuku ezingaba <span style="white-space:nowrap">ngu-30</span> onyakeni.</p></div>
+      <div class="sw dim"><p>Into ekhanyayo esibhakabhakeni ebusuku.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTEBOOK + PRACTICE -->
+<section class="alt">
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Incwadi yamanothi yomuntu siqu nokuzejwayeza okuhlakaniphile</div>
+      <h2>Lonke igama liyagcinwa, futhi libuya ngesikhathi lapho selizokhohlwa</h2>
+      <p class="lead">Lonke igama ingane yakho elibhekayo lingena lodwa encwadini yayo yamanothi.<br>Ukusuka lapho libuya kumakhwizi amafushane nasemidlalweni eyakhiwe ngamagama ayo.</p>
+      <ul class="points">
+        <li>Incwadi yamanothi yengane ngayinye, ehlukaniswe ngezilimi</li>
+        <li>Ikhwizi elifushane elibuyisa igama ngaphambi kokuba likhohlwe</li>
+        <li>Uchungechunge lwezinsuku, umgomo wesonto namazinga okukhuphuka kuwo</li>
+      </ul>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/zu/notebook.webp" alt="Incwadi yamanothi yamagama yomuntu siqu" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- HOMEWORK -->
+<section>
+  <div class="wrap">
+    <div class="scene flip">
+      <div class="copy">
+        <div class="eyebrow">Usizo lomsebenzi wasekhaya</div>
+        <h2>Thwebula umsebenzi wasekhaya, bese i-Gadit isiza ingane yakho iwuqonde</h2>
+        <p class="lead">Thwebula, layisha noma unamathisele ikhasi lomsebenzi wasekhaya.<br>I-Gadit ibona ukuthi luhlu lwamagama, umbhalo wokufundwa noma isifundo sesivivinyo.<br>Ingane yakho ibona ncamashi ukuthi kufanele ilungiseleleni futhi iqale ngokuthepha kanye.</p>
+      </div>
+      <div class="phones two">
+        <div class="phone"><img src="/fam/screens/zu/homework.webp" alt="Umsebenzi wasekhaya" loading="lazy"></div>
+        <div class="phone"><img src="/fam/screens/zu/homework-learn.webp" alt="Ukufunda amagama" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="cards3">
+      <div class="card"><div class="ic">🌍</div><h3>Ukufunda amagama</h3><p>Ukubhala okushiwoyo nganoma yiluphi ulimi.<br>Umdlalo othi “lalela ukhethe” wabancane.<br>Izifundo zesiNgisi isinyathelo ngesinyathelo, nezihloko ezilungile zamabanga aphansi naphakathi.</p></div>
+      <div class="card"><div class="ic">📖</div><h3>Ukufunda umbhalo</h3><p>Thwebula ikhasi lencwadi bese uthepha noma yiliphi igama.<br>Igama elingacacile lithola incazelo nesithombe.</p></div>
+      <div class="card"><div class="ic">📝</div><h3>Ukulungiselela isivivinyo</h3><p>Isivivinyo noma ukubhala okushiwoyo? Engeza amagama bese uzejwayeza kuze kube wusuku uqobo.<br>Igama ingane yakho elinephutha libuya kuze kube lilungile.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAY IT -->
+<section class="alt">
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Ukufunda izilimi · Yisho</div>
+      <h2>Funda ukukhuluma ulimi olusha kalula</h2>
+      <p class="lead">Thayipha umusho bese ukhetha ulimi olufundayo.<br>I-Gadit iyawufunda ngokuzwakalayo.<br>Ingane yakho iyawusho bese ithola izinkanyezi ngokuwusho kahle.</p>
+      <div class="chips"><span class="chip">Zwa <b>ukuthi kushiwo kanjani</b></span><span class="chip">Kusho wena bese uthola <b>izinkanyezi</b></span><span class="chip">Umlayezo oya kumzali</span></div>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/zu/say.webp" alt="Yisho: ukuzejwayeza ukuphimisa ngezinkanyezi" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- GAMES + DUEL -->
+<section>
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Imidlalo nokuzejwayeza</div>
+      <h2>Amagama ayanamathela ngoba ingane yakho idlala ngawo</h2>
+      <p class="lead">Wonke umdlalo wakhiwe ngamagama ingane yakho ewabhekile.<br>Ingane yakho ingadlala umqhudelwano nomfowabo noma udadewabo, kudivayisi efanayo noma ngekhodi yesimemo, futhi wena uthola umlayezo okutshela ukuthi ubani owinile.</p>
+      <ul class="points">
+        <li>Umgomo wesonto nochungechunge lwezinsuku</li>
+        <li>Imiqhudelwano phakathi kwezingane zakini noma neloboti yamagama</li>
+        <li>Uhlu lwabaholayo lomndeni</li>
+      </ul>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/zu/duel.webp" alt="Umqhudelwano wamagama" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- READING ALONE -->
+<section class="alt">
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Ukufunda iyodwa</div>
+      <h2>Funda incwadi uwedwa futhi uvule lonke igama elinzima ngokuthepha kanye</h2>
+      <p class="lead">Incwadi, indaba noma isihloko: thwebula ikhasi bese i-Gadit imaka amagama anzima.<br>Thepha igama uthole incazelo ngaphandle kokushiya incwadi.<br>Ngaleyo ndlela ingane yakho iqhubeka ifunda iyodwa, kuze kube sekugcineni.</p>
+      <div class="chips"><span class="chip">Thwebula ikhasi ngqo ngekhamera</span><span class="chip">Thepha <b>noma yiliphi igama</b></span><span class="chip">Incazelo <b>yomusho wonke</b></span></div>
+    </div>
+    <div class="phones two">
+      <div class="phone"><img src="/fam/screens/zu/read.webp" alt="Ukuthwebula ikhasi lencwadi" loading="lazy"></div>
+      <div class="phone"><img src="/fam/screens/zu/read-word.webp" alt="Ukuthepha igama ekhasini" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARENT DASHBOARD -->
+<section>
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Ideshibhodi yomzali</div>
+      <h2>Bona ncamashi ukuthi yimaphi amagama ingane yakho isivele iwaqonda</h2>
+      <p class="lead">Zonke izingane zakho esikrinini esisodwa.<br>Mangaki amagama asencwadini ngayinye, mangaki engeziwe kuleli sonto, uchungechunge lwezinsuku namagama akamuva eziwabhekile.</p>
+      <ul class="points">
+        <li>Isaziso ngakho konke ingane yakho ekuqedile: amagama, imidlalo nomsebenzi wasekhaya</li>
+        <li>Ngokushesha noma njengesifinyezo sansuku zonke, futhi wena ukhetha ukuthi yini</li>
+        <li>Efonini yakho noma nge-imeyili</li>
+      </ul>
+    </div>
+    <div class="phones two">
+      <div class="phone"><img src="/fam/screens/zu/dashboard.webp" alt="Ideshibhodi yomzali" loading="lazy"></div>
+      <div class="phone"><img src="/fam/screens/zu/alerts.webp" alt="Izaziso zomzali" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Umehluko</div>
+      <h2>Kungani ungavele usesha ku-inthanethi noma ubuze i-chatbot?</h2>
+      <p class="lead" style="margin-top:14px">Ngoba lawo angamathuluzi abantu abadala.<br>I-Gadit yakhiwe ngokuphambene: ikhasi elilodwa elivalekile nelihlanzekile lalo lonke igama, ingekho indlela yokulahleka.</p>
+    </div>
+    <div class="vs">
+      <div class="col us"><h3 class="lat">Gadit</h3><ul><li>Ikhasi elilodwa elihlanzekile lalo lonke igama</li><li>Incazelo esezingeni lengane yakho</li><li>Incwadi yamanothi nokuzejwayeza okuhlalayo</li><li>Ideshibhodi yomzali</li></ul></div>
+      <div class="col them"><h3>I-inthanethi evulekile</h3><ul><li>Izikhangiso nezixhumanisi kuzo zonke izinhlangothi</li><li>Ingxoxo evulekile engenamkhawulo</li><li>Impendulo eyodwa, ekhohlwa masinyane</li><li>Umzali akaboni lutho</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Ukuphepha</div>
+      <h2>Indawo ephephile yengane yakho engenazo izikhangiso nengxoxo evulekile</h2>
+      <p class="lead" style="margin-top:14px">Kunento eyodwa yokwenza lapha: qonda igama, bese ubuyela ekufundeni.<br>Isikrini esisodwa ongasinika ingane yakho unokuthula kwengqondo.</p>
+    </div>
+    <div class="safe">
+      <div class="safeitem"><div class="ic">🚫</div><div><h3>Azikho izikhangiso, ayikho ingxoxo</h3><p>Ayikho ingxoxo evulekile, akukho okuqhubekayo, azikho izikhangiso futhi azikho izixhumanisi eziya ngaphandle.</p></div></div>
+      <div class="safeitem"><div class="ic">🔒</div><div><h3>Iphrofayela yengane ngayinye</h3><p>Ingane ngayinye inencwadi yayo yamanothi, amazinga ayo nemiklamo yayo. Kudivayisi okwabelwana ngayo, ingane ngayinye ingena ngekhodi yayo.</p></div></div>
+      <div class="safeitem"><div class="ic">👨‍👩‍👧</div><div><h3>Umzali ulawula konke</h3><p>Umzali uphatha amaphrofayela futhi ubona konke. Ungamema nothisha noma umqeqeshi, ngemvume oyivulayo futhi uyivale.</p></div></div>
+      <div class="safeitem"><div class="ic">🛡️</div><div><h3>Imininingwane yengane yakho</h3><p>Sigcina igama, iminyaka namagama eyawabhekile kuphela. Asithengisi futhi asabelani ngolwazi lwezingane, futhi ungasusa konke noma nini.</p></div></div>
+      <div class="safeitem"><div class="ic">🌍</div><div><h3>Izincazelo ngezilimi ezingaphezu <span style="white-space:nowrap">kuka-40</span></h3><p>Igama nganoma yiluphi ulimi lithola incazelo elula ngolimi lwengane yakho. Futhi incazelo ingafika nangolimi enikhuluma ngalo ekhaya.</p></div></div>
+      <div class="safeitem"><div class="ic">📱</div><div><h3>Kuyo yonke idivayisi</h3><p>Efonini, kuthebhulethi nakukhompyutha, kunoma yisiphi isiphequluli. Kukhona ne-app ku-Google Play nase-App Store.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Emindenini yangempela</div>
+      <h2>Lokho izingane nabazali abasitshela khona</h2>
+    </div>
+    <div class="qgroup">Izingane</div>
+    <div class="quotes" style="margin-top:12px">
+      <div class="quote"><p>Ngikuthande kakhulu ukubhala okushiwoyo, imidlalo nomsebenzi wasekhaya engikwazi ukuwuhumusha nge-Gadit. Ungathwebula umbhalo womsebenzi wasekhaya bese ubona ukuthi igama ngalinye lisho ukuthini. Futhi kukhona imigomo, ekwenza ufune ngempela ukufunda amagama amasha.</p><div class="who">UZiv, ibanga <span style="white-space:nowrap">lesi-5</span></div></div>
+      <div class="quote"><p>I-Gadit ingisiza kakhulu ezifundweni zami! Phambilini ngangizizwa sengathi kufanele ngithwale izincwadi nezichazamazwi eziyisigidi ukuze ngiqonde igama elisha. Manje ngithayipha igama ngokuphazima kweso, futhi ngithola nesithombe eceleni kwezincazelo.</p><div class="who">URomi, oneminyaka <span style="white-space:nowrap">eyi-12</span></div></div>
+    </div>
+    <div class="qgroup">Abazali</div>
+    <div class="quotes" style="margin-top:12px">
+      <div class="quote"><p>Selokhu ngafaka i-Gadit ezingcingweni zezingane zami ezintathu, ushintsho lumangalisa nje. Ngabafundisa umkhuba owodwa: awuliqondi igama? Vula i-Gadit. Namuhla abasezi ukuzongibuza yonke into, bazibhekela bona.</p><div class="who">UReut Arbel, umama wezingane ezintathu</div></div>
+      <div class="quote"><p>Indodakazi yami yazejwayeza ngayo ilungiselela ukubhala okushiwoyo kwesiNgisi. Phambilini sasenza amakhadi, kodwa nge-Gadit konke kulula futhi kuyajabulisa. Yakujabulela kakhulu, futhi yenza kahle kakhulu.</p><div class="who">UGat Megido, umama kaZiv</div></div>
+      <div class="quote"><p>Izingane zingafunda ngokuzimela kakhudlwana, ziqonde amagama amasha futhi zandise isilulumagama sazo. Ngiyincoma kakhulu le app, emndenini wonke!</p><div class="who">U-Amir Levi, ubaba kaTom no-Ori</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO START -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Indlela yokuqala</div>
+      <h2>Izinyathelo ezinhlanu futhi isilulumagama siqala ukukhula</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Engeza abantu bomndeni wakho</h3><p>Umzali wesibili nezingane ezifika <span style="white-space:nowrap">ku-5,</span> ngayinye inegama, iminyaka nombala. Ngaphansi komzuzu.</p></div>
+      <div class="step"><div class="n">02</div><h3>Xhuma amadivayisi</h3><p>Ikhodi ye-QR noma ikhodi enezinombolo <span style="white-space:nowrap">ezi-6,</span> ngaphandle kwephasiwedi. Ayinayo idivayisi yayo? Kukhona isikrini sezingane esabelwanayo.</p></div>
+      <div class="step"><div class="n">03</div><h3>Izingane zakho ziqala ukuqonda</h3><p>Izincazelo ngolimi lwezingane, izibonelo nesithombe sencazelo ngayinye.</p></div>
+      <div class="step"><div class="n">04</div><h3>Zejwayeza kuze igama linamathele</h3><p>Imidlalo namakhwizi akhiwe ngamagama ingane yakho ewabhekile.</p></div>
+      <div class="step"><div class="n">05</div><h3>Lonke igama liyagcinwa</h3><p>Incwadi ikhula igama ngegama, nochungechunge lwezinsuku nomgomo wesonto.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="alt">
+  <div class="wrap team">
+    <div class="big">15<small>iminyaka kwezemfundo</small></div>
+    <div>
+      <h2 style="margin-bottom:12px">Iminyaka <span style="white-space:nowrap">eyi-15</span> kwezemfundo ethuluzini elilodwa lengane yakho</h2>
+      <p class="lead">Ithimba lethu lakha i-Gadit ngemva kweminyaka <span style="white-space:nowrap">eyi-15</span> kwezemfundo, lifundisa abafundi abangaphezu <span style="white-space:nowrap">kuka-15</span> 000.<br>Lokho esakubona kusebenza kaningi, ekilasini nasekhaya, sakufaka ethuluzini elilodwa elilula ingane yakho engalisebenzisa iyodwa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Ipulani le-Family</div>
+      <h2>Okutholayo ngepulani le-Family</h2>
+    </div>
+    <div class="plan">
+      <div class="incl">
+        <ul class="points">
+          <li>Ukubheka amagama okungenamkhawulo komndeni wonke</li>
+          <li>Zonke izincazelo nesithombe sencazelo ngayinye</li>
+          <li>Imodi yezingane yabancane nezincazelo ezigcwele zabadala</li>
+          <li>Incwadi yamanothi yomuntu siqu nokuzejwayeza okuhlakaniphile kwengane ngayinye</li>
+          <li>Ideshibhodi yomzali enezaziso ngakho konke ingane yakho ekuqedile</li>
+          <li>Umsebenzi wasekhaya: ukubhala okushiwoyo nganoma yiluphi ulimi, izifundo nokulungiselela izivivinyo</li>
+          <li>Thwebula ikhasi lencwadi bese uthepha noma yiliphi igama</li>
+          <li>Yisho: ukuzejwayeza ukukhuluma ulimi olusha</li>
+          <li>Imidlalo nemiqhudelwano yamagama phakathi kwezingane zakini</li>
+          <li>Izingane ezifika <span style="white-space:nowrap">ku-5</span> kumaphrofayela ahlukene</li>
+          <li>Izincazelo ngezilimi ezingaphezu <span style="white-space:nowrap">kuka-40</span></li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="p trial">Ukuzama mahhala izinsuku <span style="white-space:nowrap">eziyi-14</span></div>
+        <div style="font-size:15px;color:#fff;font-weight:600">Ipulani elilodwa lazo zonke izingane ekhaya</div>
+        <ul>
+          <li>Kudingeka ikhadi, futhi inkokhelo yokuqala ifika kuphela ngemva kwezinsuku <span style="white-space:nowrap">eziyi-14</span></li>
+          <li>Ezinsukwini ezimbili ngaphambili, sikuthumelela i-imeyili yesikhumbuzo</li>
+          <li>Khansela ngokuchofoza kanye ekhasini le-akhawunti yakho, ngaphandle kocingo</li>
+          <li>Ukhanselile? Amagama asezincwadini akasuswa</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION + CTA -->
+<section class="vision">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#7fe0d3">Qala namuhla</div>
+    <h2>Ubone isilulumagama sengane yakho sikhula usuku nosuku</h2>
+    <p class="lead">Ngoba njalo kukhona indawo ephephile yokuqonda amagama kuze kube sekugcineni.</p>
+    <div class="cta">
+      <a href="https://www.gadit.app/zu/families">Qala ukuzama mahhala izinsuku <span style="white-space:nowrap">eziyi-14</span></a>
+      <small>Ipulani elilodwa lomndeni wonke · Khansela ngokuchofoza kanye</small>
+    </div>
+  </div>
+</section>
+
+<footer><b>Gadit</b> · gadit.app · Qonda amagama kuze kube sekugcineni</footer>
+
+<script>
+/* Partner attribution: a deck opened as /decks/families-zu.html?ref=CODE records
+   the click and sets the 60-day referral cookie, like gadit.app/?ref=CODE. */
+(function(){
+  try{var u=new URL(location.href),ref=u.searchParams.get("ref");
+    if(ref&&!sessionStorage.getItem("gd_ref_sent")){sessionStorage.setItem("gd_ref_sent","1");
+      fetch("/api/partner/click",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:ref})}).catch(function(){});}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

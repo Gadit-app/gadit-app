@@ -36,6 +36,17 @@ const COPY: Record<string, TestKindsCopy> = {
   bn: { q: "কোন পরীক্ষার জন্য প্রস্তুতি নিচ্ছেন?", other: "অন্য কিছু" },
   da: { q: "Hvilken prøve øver du dig til?", other: "Noget andet" },
   hu: { q: "Melyik dolgozatra készülsz?", other: "Valami más" },
+  "zh-CN": { q: "你在准备哪个考试？", other: "其他" },
+  "zh-TW": { q: "你在準備哪個考試？", other: "其他" },
+  zu: { q: "Ulungiselela isivivinyo esiphi?", other: "Okunye" },
+  xh: { q: "Ulungiselela uviwo oluphi?", other: "Enye into" },
+  nso: { q: "O itokišetša teko efe?", other: "Se sengwe" },
+  tn: { q: "O ipaakanyetsa teko efe?", other: "Sengwe se sele" },
+  st: { q: "O itokisetsa teko efe?", other: "Ntho e nngwe" },
+  ts: { q: "U tilulamisela xikambelo xihi?", other: "Swin'wana" },
+  ss: { q: "Ulungiselela kuhlolwa kuphi?", other: "Lokunye" },
+  ve: { q: "Ni khou ḓilugisela ndingo ifhio?", other: "Zwiṅwe" },
+  nr: { q: "Ulungiselela ihlolo elinjani?", other: "Okhunye" },
 };
 
 /** Languages without their own line read the English one. */

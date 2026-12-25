@@ -126,6 +126,7 @@ import { englishTLang, englishTopicSets, ensureEnglishT } from "@/lib/play-conte
 import { ensureGroups, hasGroups } from "@/lib/play-content/groups-remote";
 import { ensureStoryOrder, hasStoryOrder } from "@/lib/play-content/story-order-remote";
 import { hasRelations, hasConnectives, ensureRelations, ensureConnectives } from "@/lib/play-content/relations-remote";
+import { ensureForms, hasForms } from "@/lib/play-content/forms-remote";
 import { gridGameHidden } from "@/lib/puzzles/word-search";
 import { LessonPath, type Lesson } from "@/components/play/learn/LessonPath";
 
@@ -4128,8 +4129,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
   useEffect(() => {
     let alive = true;
     void ensurePlayWords(lang).then(() => { if (alive) setWordsReady(true); });
-    // The opposites and connecting-words banks load ahead, so the first round opens at once.
-    if (lang !== "he") { void ensureRelations(lang); void ensureConnectives(lang); }
+    // The opposites, connecting-words and word-forms banks load ahead, so the first round opens at once.
+    if (lang !== "he") { void ensureRelations(lang); void ensureConnectives(lang); void ensureForms(lang); }
     return () => { alive = false; };
   }, [lang]);
   // The bank of the sound games, "Odd one out" and "Guide words" in every
@@ -4961,7 +4962,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
     {
-      // Word forms (2026-12-12, the Mehadedim scan, wave 2): a Hebrew bank by grade band.
+      // Word forms (2026-12-12, the Mehadedim scan, wave 2): a bank by grade band, Hebrew
+      // and (2026-12-26) every language whose words change form; hidden where they never do.
       id: "forms",
       title: formsCopy(lang).title,
       desc: formsCopy(lang).desc,
@@ -4970,7 +4972,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !WAVE2_OPEN,
-      heOnly: true,
+      heOnly: !hasForms(lang),
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="6" r="2.5" />

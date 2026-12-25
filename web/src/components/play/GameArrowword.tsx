@@ -36,7 +36,8 @@ import { THEME_GROUPS, arrowTheme, hasThemeBank, pickThemeEntries, themeSettings
 import { ensureThemeBank } from "@/lib/play-content/arrowword-themes-remote";
 import THEME_LANGS from "./arrowword-themes-langs.json";
 import { ARROW_SAYINGS_OPEN, ARROW_THEMES_OPEN, PREVIEW_LOCAL } from "@/lib/preview-games";
-import { placeSaying, sayingGroups, sayingLetters, type Saying } from "@/lib/play-content/sayings";
+import { hasSayings, placeSaying, sayingCopy, sayingEnd, sayingGroups, sayingLetters, type Saying } from "@/lib/play-content/sayings";
+import { useSayingsSettled } from "@/lib/play-content/sayings-remote";
 
 type Copy = { title: string; desc: string; hint: string; done: string; solved: (n: number, of: number) => string; picClue: string; tap: string; bank: string; erase: string };
 const COPY: Record<string, Copy> = {
@@ -118,7 +119,7 @@ const TCOPY_EN: TCopy = {
 type TRow = Partial<Record<"pick" | "mine" | "mineLine" | "topics" | "topic" | "hidden" | "hiddenLine" | "levelEasy" | "levelMedium" | "levelHard", string>>;
 const TROWS = THEME_LANGS as Record<string, TRow>;
 const TBUILT = new Map<string, TCopy>();
-/** The topic screen's wording in `lang` (the hidden saying is Hebrew only, so its lines stay English elsewhere). */
+/** The topic screen's wording in `lang` (the hidden saying's lines come from its bank's wording, lib/play-content/sayings sayingCopy). */
 function themeCopy(lang: string): TCopy {
   if (lang === "he") return TCOPY;
   const r = TROWS[lang];
@@ -141,10 +142,10 @@ function themeCopy(lang: string): TCopy {
 /** What the numbered squares spell: a hidden word of the topic, or a saying with its meaning (word lengths for the boxes); `chars`, its letter in each box. */
 type Hidden = { word: string; chars: string[]; cells: string[]; saying?: Saying; groups?: number[] };
 
-/** The hidden saying (2026-12-14, from the nirim4kids scan): the Hebrew interface, testers until the wording is approved. */
+/** The hidden saying (2026-12-14, from the nirim4kids scan): Hebrew, and every language that has a bank of its own sayings (2026-12-26). */
 function useSayingsOpen(lang: string): boolean {
   const { tester } = useAuth();
-  return lang === "he" && (tester || PREVIEW_LOCAL || ARROW_SAYINGS_OPEN);
+  return hasSayings(lang) && (tester || PREVIEW_LOCAL || ARROW_SAYINGS_OPEN);
 }
 
 /** Arrowwords by topic: Hebrew, and every language that has a bank (2026-12-24); testers until the wording is approved. */
@@ -253,7 +254,7 @@ const THEME_CSS = `
 .aw-cell.is-hidden { box-shadow: inset 0 0 0 2px #c9a227; }
 .aw-hidden.is-saying { flex-direction: column; gap: 6px; }
 .aw-hidden-boxes.is-saying { flex-wrap: wrap; justify-content: center; gap: 6px 14px; max-width: 520px; }
-.aw-saying-word { display: flex; gap: 3px; }
+.aw-saying-word { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; }
 .aw-hidden-boxes.is-saying .aw-hidden-box { width: 27px; height: 29px; font-size: 17px; }
 .aw-saying-meaning { max-width: 520px; text-align: center; font-size: 15px; font-weight: 600; color: #4a3514; line-height: 1.5; }
 .aw-saying-meaning b { display: block; font-weight: 800; font-size: 17px; }
@@ -268,13 +269,16 @@ const EMPTY = makeArrowword([], { rtl: false, maxSide: 5 });
 
 function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, onTheme }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; level: PuzzleLevel; kids: boolean; onLevel: () => void; theme?: ArrowTheme; onTheme?: () => void }) {
   const c = arrowwordCopy(lang);
-  const tc = themeCopy(lang);
+  // The saying box's wording in the language of its bank (Hebrew: as in TCOPY).
+  const tc = useMemo((): TCopy => ({ ...themeCopy(lang), ...sayingCopy(lang) }), [lang]);
   const title = theme ? `${c.title}: ${theme.t}` : c.title;
   const lc = levelCopy(lang);
   const { user } = useAuth();
   const { nq } = useNiqqud();
   const printOpen = usePrintOpen(lang);
   const sayingsOn = useSayingsOpen(lang);
+  // Beyond Hebrew the sayings load with the board, which waits for them (a short file), so a saying never replaces the hidden word mid-game.
+  const sayingsSettled = useSayingsSettled(lang, sayingsOn && level !== "easy");
   // one more row and column than the crossword of the level: the clue cells
   const set = useMemo(() => {
     if (theme) { const x = themeSettings(level); return { maxLen: 12, n: x.n, maxSide: x.maxSide + 1 }; }
@@ -290,7 +294,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   // A topic's words are in the interface language (Hebrew, or the language of its bank).
   const cands = useMemo(() => (themed ? themed.map((e): ClueItem => ({ word: e.w, lang, clue: e.f })) : bankReady ? clueCandidates(startPool, lang, level, set, kids) : []), [themed, bankReady, startPool, lang, level, set, kids, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const { pics, ready: picsReady } = useCluePics(user, cands);
-  const ready = (bankReady || !!themed) && picsReady;
+  const ready = (bankReady || !!themed) && picsReady && sayingsSettled;
   const puzzle = useMemo(() => {
     const none = gridLangFor(lang);
     if (!ready) return { aw: EMPTY, rtl: RTL_GRID.has(none), wl: none, byWord: new Map<string, ClueItem>() };
@@ -343,10 +347,11 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
   const shown = (r: number, cc: number) => lockedCells.has(cellKey(r, cc)) ? aw.cells[r][cc] ?? "" : typed.get(cellKey(r, cc)) ?? "";
   // A topic puzzle hides one more word of the topic (the puzzle books' "hidden word"): its letters sit
   // in numbered squares of the grid, and the row under the panel fills as those squares are solved.
-  // On a medium or hard Hebrew board the squares spell a saying instead, when the board's letters allow it (2026-12-14).
+  // On a medium or hard board the squares spell a saying instead, when the board's letters allow it (2026-12-14):
+  // a saying of the interface language, on a board in that language (its meaning is in the child's own language).
   const hidden = useMemo((): Hidden | null => {
-    if (sayingsOn && wordLang === "he" && level !== "easy") {
-      const s = hideSaying(aw, level);
+    if (sayingsOn && wordLang === lang && level !== "easy") {
+      const s = hideSaying(aw, level, lang);
       if (s) return s;
     }
     return theme && themed ? hideWord([...themed, ...themeEntries(theme.k, level, lang)], aw, themed, lang) : null;
@@ -420,8 +425,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
 
   const total = aw.entries.length;
   if (total > 0 && solved.size === total) {
-    const sayingEnd = (p: string) => (/[.?!]$/.test(p) ? p : `${p}.`);
-    const hiddenNote = hidden?.saying ? `${tc.saying}: ${sayingEnd(hidden.saying.p)} ${tc.meaning}: ${hidden.saying.m} · ` : hidden ? `${tc.hidden}: ${hidden.word} · ` : "";
+    const hiddenNote = hidden?.saying ? `${tc.saying}: ${sayingEnd(hidden.saying.p, lang)} ${tc.meaning}: ${hidden.saying.m} · ` : hidden ? `${tc.hidden}: ${hidden.word} · ` : "";
     return <GameResult data={{ title, score: total, total, headline: c.done, note: `${hiddenNote}${lc.hints(hintsUsed)}` }} onExit={onExit} onReplay={() => { setTyped(new Map()); setSolved(new Set()); setStage(new Map()); setHintsUsed(0); setSeed((s) => s + 1); }} lang={lang} t={t} />;
   }
   if (!ready) return (
@@ -479,7 +483,7 @@ function ArrowwordBoard({ pool, onExit, lang, t, level, kids, onLevel, theme, on
           </div>
         )}
         {hidden?.saying && (
-          <div className="aw-hidden is-saying" dir="rtl" title={tc.sayingLine}>
+          <div className="aw-hidden is-saying" dir={rtl ? "rtl" : "ltr"} lang={wordLang} title={tc.sayingLine}>
             <span className="aw-hidden-label">{tc.saying}</span>
             <span className="aw-hidden-boxes is-saying">
               {wordsOf(hidden).map((w, wi) => (
@@ -618,12 +622,14 @@ function boardCells(aw: Arrowword): Array<{ k: string; ch: string }> {
  * The hidden saying of a board (lib/play-content/sayings.ts): picked from the
  * board itself, so the same board always hides the same saying.
  */
-function hideSaying(aw: Arrowword, level: PuzzleLevel): Hidden | null {
+function hideSaying(aw: Arrowword, level: PuzzleLevel, lang: string): Hidden | null {
   if (aw.entries.length < 3) return null;
   const seed = aw.entries.reduce((a, e) => a + e.word.length * 7 + e.row * 3 + e.col, 0);
-  const s = placeSaying(boardCells(aw), level, seed);
-  const word = s ? sayingLetters(s.saying.p).join("") : "";
-  return s ? { word, chars: [...word], cells: s.cells, saying: s.saying, groups: sayingGroups(s.saying.p) } : null;
+  const s = placeSaying(boardCells(aw), level, seed, lang);
+  if (!s) return null;
+  // One box a grid square (a Hindi syllable or a Thai letter with its signs is one, as on the board).
+  const chars = sayingLetters(s.saying.p, lang);
+  return { word: chars.join(""), chars, cells: s.cells, saying: s.saying, groups: sayingGroups(s.saying.p, lang) };
 }
 
 /** The boxes' indexes, word by word (a saying), or all in one word. */

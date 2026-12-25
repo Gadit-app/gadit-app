@@ -250,7 +250,7 @@ export function Lines({ text }: { text: string }) {
 
 /** Languages that have computer + tablet screens (Gadi 2026-11-02: many children
  *  use a computer or a tablet, not a phone). Others keep the phone shots. */
-export const DESK_SHOT_LANGS = new Set(["he"]);
+export const DESK_SHOT_LANGS = new Set(["he", "en", "ar", "ru", "es", "fr", "pt", "de", "zu", "sw"]);
 
 /** A laptop with a real Gadit screen (2560x1600 capture of a 1280x800 window). */
 export function LaptopShot({ lang, name, alt, priority = false }: { lang: string; name: string; alt: string; priority?: boolean }) {

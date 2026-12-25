@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gadit para familias</title>
+<meta name="description" content="Gadit hace crecer el vocabulario de tu hijo, palabra a palabra: una explicación a su nivel, una imagen para cada definición, ayuda con los deberes, juegos y un panel para padres.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0EA5A5; --teal-deep:#0B7D7D; --teal-soft:#E0F6F4;
+    --purple:#7C3AED; --purple-soft:#F1EAFE;
+    --amber:#F59E0B; --amber-soft:#FEF3E2;
+    --rust:#C2410C; --rust-soft:#FBE7DC;
+    --ink:#0B0F19; --ink-soft:#3A3F4B; --ink-muted:#5C6270; --ink-faint:#8B91A0;
+    --cream:#F6F4EE; --paper:#F2F6F4; --surface:#FFFFFF; --rule:#E6E8EC;
+    --sans:'Inter',system-ui,sans-serif;
+    --lat:'Inter',system-ui,sans-serif;
+    --maxw:1040px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  .lat{font-family:var(--lat);direction:ltr;unicode-bidi:isolate}
+  section{padding:clamp(56px,9vw,104px) 20px;position:relative}
+  section.alt{background:var(--paper)}
+  .wrap{max-width:var(--maxw);margin:0 auto}
+  .center{text-align:center;max-width:700px;margin-inline:auto}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:14px}
+  .eyebrow.pain{color:var(--rust)}
+  .eyebrow.new{display:inline-block;background:var(--amber-soft);color:#b45309;border-radius:999px;padding:5px 12px;letter-spacing:.04em}
+  h1{font-size:clamp(34px,7vw,62px);font-weight:900;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+  h2{font-size:clamp(27px,4.4vw,42px);font-weight:800;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+  h3{line-height:1.25}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--ink-soft);max-width:600px;font-weight:400;line-height:1.7}
+  .center .lead{margin-inline:auto}
+  .copy h2{margin-bottom:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+  .center .chips{justify-content:center}
+  .chip{font-size:13.5px;font-weight:600;color:var(--ink-soft);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:8px 14px}
+  .chip b{color:var(--teal-deep);font-weight:700}
+
+  /* cover */
+  .cover{background:linear-gradient(165deg,#0c2a2a 0%,#0e3b38 52%,#123f52 100%);color:#eafcf8;min-height:100dvh;display:flex;align-items:center;overflow:hidden}
+  .cover::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 45% at 82% 12%,rgba(45,212,191,.22),transparent 60%),radial-gradient(55% 45% at 12% 96%,rgba(124,58,237,.20),transparent 60%);pointer-events:none}
+  .cover .wrap{position:relative;z-index:1;width:100%}
+  .brand{font-family:var(--lat);direction:ltr;font-weight:700;font-size:30px;letter-spacing:-.03em;display:inline-block}
+  .brand i{color:#2DD4BF;font-style:italic;font-weight:500}
+  .cover h1{color:#fff;margin:24px 0 18px;max-width:15ch}
+  .cover .lead{color:#bfeee6;max-width:560px}
+  .trust{margin-top:26px;display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font-size:14px;color:#d6f7f1}
+  .scrolls{margin-top:34px;font-size:13px;color:#7fe0d3;font-weight:600;display:flex;align-items:center;gap:8px}
+  .scrolls span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+  /* pain */
+  .painsec{background:linear-gradient(180deg,#faeee8,var(--cream))}
+  .lesson{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:22px 22px 24px;box-shadow:0 24px 55px -32px rgba(60,30,15,.4);max-width:620px;margin:34px auto 0}
+  .lesson .ll{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:9px;display:flex;align-items:center;gap:7px}
+  .lesson .ll .dot{width:7px;height:7px;border-radius:99px;background:var(--teal)}
+  .lesson .ll.bad{color:var(--rust);margin-top:22px}
+  .lesson .ll.bad .dot{background:var(--rust)}
+  .lesson .lt{font-size:clamp(17px,2.4vw,20px);line-height:1.75;font-weight:600;color:var(--ink)}
+  .lesson .lt.dim{color:var(--ink-muted);font-weight:500}
+  .redact{display:inline-block;background:#c9cdd3;color:transparent;border-radius:5px;padding:0 3px;user-select:none;position:relative;top:2px}
+  .paincap{font-size:13.5px;color:var(--rust);font-weight:600;margin-top:18px}
+
+  /* scenes with real screens */
+  .scene{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,60px);align-items:center}
+  @media(min-width:860px){.scene{grid-template-columns:1.05fr 1fr}.scene.flip .copy{order:2}}
+  .copy{min-width:0}
+  .phones{display:flex;gap:clamp(12px,2.5vw,22px);justify-content:center;align-items:flex-start}
+  .phone{width:min(300px,78vw);background:#0e1512;border-radius:36px;padding:9px;box-shadow:0 30px 70px -28px rgba(8,20,18,.55),0 0 0 1px rgba(0,0,0,.04);flex:none}
+  .phones.two .phone{width:min(250px,42vw)}
+  .phones.two .phone:nth-child(2){margin-top:46px}
+  .phone img{width:100%;aspect-ratio:780/1688;object-fit:cover;object-position:top;border-radius:28px;background:#fff}
+  .points{list-style:none;display:grid;gap:10px;margin-top:20px}
+  .points li{display:flex;gap:10px;align-items:flex-start;font-size:16px;color:var(--ink-soft);line-height:1.55}
+  .points li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:99px;background:var(--teal-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230B7D7D' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+  /* homework cards */
+  .cards3{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  @media(min-width:760px){.cards3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:20px 18px}
+  .card .ic{font-size:26px}
+  .card h3{font-size:17px;font-weight:800;margin:10px 0 8px}
+  .card p{font-size:14.5px;color:var(--ink-muted);line-height:1.6}
+
+  /* subjects mock */
+  .subj{background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:18px;box-shadow:0 26px 60px -34px rgba(16,44,38,.45);max-width:440px;margin:0 auto;width:100%}
+  .subj-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .subj-h b{font-size:18px}
+  .subj-h span{font-size:12.5px;color:var(--ink-muted);background:var(--paper);border-radius:999px;padding:4px 10px;flex:none}
+  .subj-hint{font-size:13px;color:var(--ink-muted);margin-bottom:10px}
+  .sw{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;margin-top:8px}
+  .sw b{font-size:15px}
+  .sw p{font-size:13.5px;color:var(--ink-muted);margin-top:2px}
+  .sw.open{border-color:var(--teal);background:var(--teal-soft)}
+  .sw.open img{margin-top:10px;border-radius:10px;width:100%;max-height:170px;object-fit:contain;background:#fff}
+  .subj-btn{margin-top:14px;text-align:center;background:var(--teal);color:#fff;font-weight:700;border-radius:12px;padding:11px;font-size:14.5px}
+
+  /* comparison */
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px;max-width:760px;margin-inline:auto}
+  .vs .col{border-radius:18px;padding:20px 18px;border:1px solid var(--rule);background:var(--surface)}
+  .vs .col.us{border:2px solid var(--teal);background:linear-gradient(180deg,var(--teal-soft),var(--surface) 70%)}
+  .vs h3{font-size:18px;font-weight:800;margin-bottom:12px}
+  .vs ul{list-style:none;display:grid;gap:9px}
+  .vs li{font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+  .vs .us li::before{content:"✓ ";color:var(--teal-deep);font-weight:800}
+  .vs .them li::before{content:"✕ ";color:var(--rust);font-weight:800}
+
+  /* safety */
+  .safe{display:grid;grid-template-columns:1fr;gap:14px;margin-top:32px}
+  @media(min-width:680px){.safe{grid-template-columns:1fr 1fr}}
+  .safeitem{display:flex;gap:13px;align-items:flex-start;background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px}
+  .safeitem .ic{width:40px;height:40px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);display:grid;place-items:center;font-size:19px;flex:none}
+  .safeitem h3{font-size:16px;font-weight:800;margin-bottom:4px}
+  .safeitem p{font-size:14px;color:var(--ink-muted);line-height:1.55}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  @media(min-width:760px){.quotes{grid-template-columns:1fr 1fr}}
+  .quote{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:20px 20px 18px;display:grid;gap:12px;align-content:start}
+  .quote p{font-size:15.5px;line-height:1.7;color:var(--ink-soft)}
+  .quote .who{font-size:14px;font-weight:800;color:var(--teal-deep)}
+  .qgroup{font-size:14px;font-weight:800;color:var(--ink-faint);letter-spacing:.06em;text-transform:uppercase;margin-top:34px}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:12px;margin-top:32px;counter-reset:s}
+  @media(min-width:760px){.steps{grid-template-columns:repeat(5,1fr)}}
+  .step{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px 16px}
+  .step .n{font-family:var(--lat);font-size:13px;font-weight:800;color:var(--teal)}
+  .step h3{font-size:16px;font-weight:800;margin:8px 0 6px}
+  .step p{font-size:13.5px;color:var(--ink-muted);line-height:1.5}
+
+  /* team */
+  .team{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+  @media(min-width:760px){.team{grid-template-columns:auto 1fr}}
+  .big{font-size:clamp(46px,8vw,76px);font-weight:900;color:var(--teal-deep);line-height:1;font-family:var(--lat)}
+  .big small{display:block;font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink-muted);margin-top:6px}
+
+  /* plan */
+  .plan{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px;align-items:start}
+  @media(min-width:820px){.plan{grid-template-columns:1.2fr 1fr}}
+  .incl{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:22px}
+  .incl .points{margin-top:0}
+  .price{background:linear-gradient(165deg,#0c2a2a,#0e3b38 60%,#123f52);color:#eafcf8;border-radius:20px;padding:26px 22px;display:grid;gap:12px}
+  .price .p{font-size:44px;font-weight:900;color:#fff;line-height:1}
+  .price .p small{font-size:16px;font-weight:600;color:#bfeee6}
+  .price .yr{font-size:15px;color:#bfeee6}
+  .price .yr b{color:#2DD4BF}
+  .price ul{list-style:none;display:grid;gap:7px;font-size:14px;color:#cdeee8;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+
+  /* vision */
+  .vision{background:linear-gradient(165deg,#0c2a2a,#0e3b38 60%,#123f52);color:#eafcf8;text-align:center}
+  .vision h2{color:#fff;max-width:18ch;margin:0 auto 16px}
+  .vision .lead{color:#bfeee6;margin:0 auto}
+  .cta{margin-top:32px;display:inline-flex;flex-direction:column;align-items:center;gap:12px}
+  .cta a{font-family:var(--sans);font-weight:800;font-size:17px;background:#2DD4BF;color:#04241f;text-decoration:none;padding:15px 34px;border-radius:14px;box-shadow:0 12px 30px -10px rgba(45,212,191,.5)}
+  .cta small{color:#7fe0d3;font-size:13px}
+  footer{background:#08201f;color:#5b7d78;text-align:center;padding:30px 20px;font-size:12.5px}
+  footer b{font-family:var(--lat)}
+
+  /* context mock (no context screen exists in this language) */
+  .ctxm{background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:20px 18px;box-shadow:0 26px 60px -34px rgba(16,44,38,.45);max-width:420px;margin:0 auto;width:100%}
+  .ctxm-w{font-size:32px;font-weight:900;line-height:1.1;letter-spacing:-.01em}
+  .ctxm-s{margin-top:14px;border:1.5px solid #9FDCD6;background:#F2FBFA;border-radius:14px;padding:11px 13px}
+  .ctxm-s small{display:block;font-size:12.5px;font-weight:700;color:var(--teal-deep);margin-bottom:4px}
+  .ctxm-s p{font-size:15.5px;line-height:1.55;color:var(--ink);font-weight:600}
+  .ctxm-l{font-size:13.5px;font-weight:700;color:var(--ink-muted);margin:16px 0 2px}
+  .ctxm .sw p{font-size:14.5px;color:var(--ink-soft);margin-top:0}
+  .ctxm .sw.open p{color:var(--ink);font-weight:600}
+  .ctxm .sw.dim{opacity:.5}
+  .ctxm-tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:7px}
+  /* plan box without a price */
+  .price .p.trial{font-size:clamp(26px,3.2vw,34px);line-height:1.15}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover">
+  <div class="wrap">
+    <div class="brand">Gad<i>it</i></div>
+    <h1>El vocabulario de tu hijo crece palabra a palabra</h1>
+    <p class="lead">Gadit hace crecer el vocabulario de tu hijo con un diccionario visual inteligente y práctica pensada para niños.<br>Cada palabra recibe una explicación a su nivel, una imagen, ejemplos y juegos que hacen que aprender se sienta completamente distinto.</p>
+    <div class="trust">El equipo de Gadit ha enseñado a más de 15.000 estudiantes durante 15 años</div>
+    <div class="scrolls"><span>↓</span> Desliza</div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="painsec">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow pain">Lo que pasa en la cabeza de tu hijo</div>
+      <h2>Un texto es como un puzle, y cada palabra es una pieza</h2>
+      <p class="lead" style="margin-top:16px">Cuando un niño lee, su cerebro construye una imagen completa a partir de las palabras.<br>Bastan tres o cuatro huecos para que ya no vea la imagen.</p>
+    </div>
+    <div class="lesson">
+      <div class="ll"><span class="dot"></span>Lo que dice el libro</div>
+      <p class="lt">El marinero decidido tenía que llegar a la isla y, a pesar de la tormenta, nunca dudó.</p>
+      <div class="ll bad"><span class="dot"></span>Lo que tu hijo entiende de verdad</div>
+      <p class="lt dim">El marinero <span class="redact">decidido</span> tenía que llegar a la isla y, a pesar de la <span class="redact">tormenta</span>, nunca <span class="redact">dudó</span>.</p>
+      <div class="paincap">Cada bloque gris es una palabra que tu hijo no entendió y simplemente se saltó.</div>
+    </div>
+  </div>
+</section>
+
+<!-- COST -->
+<section>
+  <div class="wrap center">
+    <div class="eyebrow pain">Y no es solo una nota</div>
+    <h2>Un niño que no entiende empieza a creer que simplemente no vale para esto</h2>
+    <p class="lead" style="margin-top:18px">No pregunta: adivina y sigue.<br>Y cuando faltan palabras, falta la comprensión de todo el tema: en matemáticas, en ciencias y en historia.<br>Y tú, otra vez sentado a su lado, explicando palabra tras palabra.</p>
+  </div>
+</section>
+
+<!-- WORD PAGE -->
+<section class="alt">
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Un diccionario visual inteligente</div>
+      <h2>Cada palabra explicada al nivel de tu hijo</h2>
+      <p class="lead">Tu hijo escribe una palabra que no entiende, en un lugar limpio y seguro, y listo.<br>Recibe una definición clara, sin palabras difíciles que explican palabras difíciles.</p>
+      <ul class="points">
+        <li>Todas las definiciones de la palabra, no solo la principal</li>
+        <li>Una imagen para cada definición, que une la palabra con lo que significa</li>
+        <li>Tres ejemplos de la vida real para cada definición</li>
+        <li>El origen de la palabra, y cada palabra leída en voz alta con un toque</li>
+        <li>Modo niños para los pequeños, y explicaciones completas para los mayores y los padres</li>
+      </ul>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/es/word.webp" alt="Una página de palabra en Gadit: mundo, con definición, imagen y ejemplos" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- CONTEXT -->
+<section>
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Entender el contexto</div>
+      <h2>La definición correcta, justo la de la frase del libro</h2>
+      <p class="lead">Una palabra puede significar cosas muy distintas.<br>Pega la frase del libro, y Gadit marca exactamente la definición que encaja.</p>
+    </div>
+    <div class="ctxm" role="img" aria-label="Entender el contexto: la palabra banco en una frase del libro y la definición que encaja">
+      <div class="ctxm-w">banco</div>
+      <div class="ctxm-s"><small>La frase del libro</small><p>«Nos sentamos en el banco del parque a mirar los patos»</p></div>
+      <div class="ctxm-l">Definiciones</div>
+      <div class="sw open"><span class="ctxm-tag">La definición aquí</span><p>Asiento largo donde caben varias personas.</p></div>
+      <div class="sw dim"><p>Empresa que guarda y presta dinero.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTEBOOK + PRACTICE -->
+<section class="alt">
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Un cuaderno personal y práctica inteligente</div>
+      <h2>Cada palabra se guarda y vuelve justo cuando está a punto de olvidarse</h2>
+      <p class="lead">Cada palabra que tu hijo busca entra sola en su propio cuaderno.<br>Desde ahí vuelve en quizzes cortos y en juegos creados con sus propias palabras.</p>
+      <ul class="points">
+        <li>Un cuaderno para cada hijo, dividido por idiomas</li>
+        <li>Un quiz corto que trae de vuelta una palabra antes de que se olvide</li>
+        <li>Una racha de días, un objetivo semanal y rangos para subir</li>
+      </ul>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/es/notebook.webp" alt="El cuaderno personal de palabras" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- HOMEWORK -->
+<section>
+  <div class="wrap">
+    <div class="scene flip">
+      <div class="copy">
+        <div class="eyebrow">Ayuda con los deberes</div>
+        <h2>Haz una foto de los deberes, y Gadit ayuda a tu hijo a entenderlos</h2>
+        <p class="lead">Fotografía, sube o pega la hoja de deberes.<br>Gadit reconoce si es una lista de palabras, un texto para leer o temario para un examen.<br>Tu hijo ve exactamente qué tiene que preparar, y empieza con un toque.</p>
+      </div>
+      <div class="phones two">
+        <div class="phone"><img src="/fam/screens/es/homework.webp" alt="Deberes" loading="lazy"></div>
+        <div class="phone"><img src="/fam/screens/es/homework-learn.webp" alt="Aprender palabras" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="cards3">
+      <div class="card"><div class="ic">🌍</div><h3>Aprender palabras</h3><p>Dictado en cualquier idioma.<br>Un juego de «escucha y elige» para los pequeños.<br>Clases de inglés paso a paso y temas listos para primaria y secundaria.</p></div>
+      <div class="card"><div class="ic">📖</div><h3>Leer un texto</h3><p>Fotografía una página del libro y toca cualquier palabra.<br>Una palabra que no está clara recibe una explicación y una imagen.</p></div>
+      <div class="card"><div class="ic">📝</div><h3>Prepararse para un examen</h3><p>¿Un examen o un dictado? Añade las palabras y practica hasta el mismo día.<br>Una palabra que tu hijo falló vuelve hasta que la acierta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAY IT -->
+<section class="alt">
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Aprender idiomas · Dilo</div>
+      <h2>Aprende a hablar un idioma nuevo con facilidad</h2>
+      <p class="lead">Escribe una frase y elige el idioma que estás aprendiendo.<br>Gadit la lee en voz alta.<br>Tu hijo la dice y recibe estrellas cuando la dice bien.</p>
+      <div class="chips"><span class="chip">Escucha <b>cómo se dice</b></span><span class="chip">Dilo tú y gana <b>estrellas</b></span><span class="chip">Un mensaje para el padre o la madre</span></div>
+    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/es/say.webp" alt="Dilo: práctica de pronunciación con estrellas" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- GAMES + DUEL -->
+<section>
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Juegos y práctica</div>
+      <h2>Las palabras se quedan porque tu hijo juega con ellas</h2>
+      <p class="lead">Cada juego se crea con las palabras que tu hijo buscó.<br>Puede jugar un duelo contra un hermano o una hermana, en el mismo dispositivo o con un código de invitación, y tú recibes un mensaje que dice quién ganó.</p>
+      <ul class="points">
+        <li>Un objetivo semanal y una racha de días</li>
+        <li>Duelos entre hermanos o contra el robot de palabras</li>
+        <li>Una clasificación familiar</li>
+      </ul>
+    </div>
+    <div class="phones two">
+      <div class="phone"><img src="/fam/screens/es/duel.webp" alt="Un duelo de palabras" loading="lazy"></div>
+      <div class="phone"><img src="/fam/screens/es/play.webp" alt="Juegos de palabras" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- READING ALONE -->
+<section class="alt">
+  <div class="wrap scene flip">
+    <div class="copy">
+      <div class="eyebrow">Leer por su cuenta</div>
+      <h2>Leer un libro solo y abrir cada palabra difícil con un toque</h2>
+      <p class="lead">Un libro, un cuento o un artículo: fotografía la página y Gadit marca las palabras difíciles.<br>Toca una palabra y recibe una explicación sin salir del libro.<br>Así tu hijo sigue leyendo solo, hasta el final.</p>
+      <div class="chips"><span class="chip">Fotografía una página directamente con la cámara</span><span class="chip">Toca <b>cualquier palabra</b></span><span class="chip">La explicación de <b>una frase entera</b></span></div>
+    </div>
+    <div class="phones two">
+      <div class="phone"><img src="/fam/screens/es/read.webp" alt="Fotografiar una página del libro" loading="lazy"></div>
+      <div class="phone"><img src="/fam/screens/es/read-word.webp" alt="Tocar una palabra de la página" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARENT DASHBOARD -->
+<section>
+  <div class="wrap scene">
+    <div class="copy">
+      <div class="eyebrow">Panel para padres</div>
+      <h2>Mira exactamente qué palabras ya entiende tu hijo</h2>
+      <p class="lead">Todos tus hijos en una sola pantalla.<br>Cuántas palabras hay en cada cuaderno, cuántas se añadieron esta semana, la racha de días y las últimas palabras que buscaron.</p>
+      <ul class="points">
+        <li>Un aviso de todo lo que tu hijo terminó: palabras, juegos y deberes</li>
+        <li>Al momento o como resumen diario, y tú eliges de qué</li>
+        <li>En tu móvil o por correo</li>
+      </ul>
+    </div>
+    <div class="phones two">
+      <div class="phone"><img src="/fam/screens/es/dashboard.webp" alt="El panel para padres" loading="lazy"></div>
+      <div class="phone"><img src="/fam/screens/es/alerts.webp" alt="Avisos para los padres" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">La diferencia</div>
+      <h2>¿Por qué no buscar en internet o preguntar a un chatbot?</h2>
+      <p class="lead" style="margin-top:14px">Porque son herramientas para adultos.<br>Gadit está hecho al revés: una página cerrada y limpia para cada palabra, sin manera de perderse.</p>
+    </div>
+    <div class="vs">
+      <div class="col us"><h3 class="lat">Gadit</h3><ul><li>Una página limpia para cada palabra</li><li>Una explicación al nivel de tu hijo</li><li>Un cuaderno y una práctica que se quedan</li><li>Un panel para padres</li></ul></div>
+      <div class="col them"><h3>Internet abierto</h3><ul><li>Anuncios y enlaces por todas partes</li><li>Un chat abierto sin límites</li><li>Una respuesta que pronto se olvida</li><li>Los padres no ven nada</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Seguridad</div>
+      <h2>Un lugar seguro para tu hijo sin anuncios ni chat abierto</h2>
+      <p class="lead" style="margin-top:14px">Aquí solo hay una cosa que hacer: entender una palabra y volver a aprender.<br>Una pantalla que puedes darle a tu hijo con tranquilidad.</p>
+    </div>
+    <div class="safe">
+      <div class="safeitem"><div class="ic">🚫</div><div><h3>Sin anuncios ni chat</h3><p>Sin chat abierto, sin feed, sin anuncios y sin enlaces hacia fuera.</p></div></div>
+      <div class="safeitem"><div class="ic">🔒</div><div><h3>Un perfil para cada hijo</h3><p>Cada hijo tiene su propio cuaderno, sus rangos y sus diseños. En un dispositivo compartido, cada uno entra con un código personal.</p></div></div>
+      <div class="safeitem"><div class="ic">👨‍👩‍👧</div><div><h3>Control total para los padres</h3><p>Los padres gestionan los perfiles y lo ven todo. También puedes invitar a un profesor o a un tutor, con un acceso que tú abres y cierras.</p></div></div>
+      <div class="safeitem"><div class="ic">🛡️</div><div><h3>Los datos de tu hijo</h3><p>Solo guardamos el nombre, la edad y las palabras que buscó. No vendemos ni compartimos información sobre niños, y puedes borrarlo todo en cualquier momento.</p></div></div>
+      <div class="safeitem"><div class="ic">🌍</div><div><h3>Explicaciones en más de 40 idiomas</h3><p>Una palabra en cualquier idioma recibe una explicación sencilla en el idioma de tu hijo. Y la explicación también puede llegar en el idioma que se habla en casa.</p></div></div>
+      <div class="safeitem"><div class="ic">📱</div><div><h3>En todos los dispositivos</h3><p>En móvil, tablet y ordenador, en cualquier navegador. También hay app en Google Play y en la App Store.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">De familias reales</div>
+      <h2>Lo que nos cuentan niños y padres</h2>
+    </div>
+    <div class="qgroup">Niños</div>
+    <div class="quotes" style="margin-top:12px">
+      <div class="quote"><p>Me encantaron muchísimo los dictados, los juegos y los deberes que puedo traducir con Gadit. Puedes hacer una foto del texto de los deberes y ver qué significa cada palabra. Y hay objetivos, que de verdad te dan ganas de aprender palabras nuevas.</p><div class="who">Ziv, 5.º de primaria</div></div>
+      <div class="quote"><p>¡Gadit me ayuda muchísimo en los estudios! Antes sentía que tenía que cargar con un millón de libros y diccionarios solo para entender una palabra nueva. Ahora escribo la palabra en un segundo y además recibo una imagen junto a las definiciones.</p><div class="who">Romi, 12 años</div></div>
+    </div>
+    <div class="qgroup">Padres</div>
+    <div class="quotes" style="margin-top:12px">
+      <div class="quote"><p>Desde que puse Gadit en los móviles de mis tres hijos, el cambio ha sido increíble. Les enseñé un solo hábito: ¿no entiendes una palabra? Abre Gadit. Hoy ya no vienen a preguntarme todo, lo comprueban solos.</p><div class="who">Reut Arbel, madre de tres</div></div>
+      <div class="quote"><p>Mi hija practicó con Gadit para un dictado de inglés. Antes hacíamos tarjetas, y con Gadit todo es sencillo y divertido. Le encantó, y le fue muy bien en el dictado.</p><div class="who">Gat Megido, madre de Ziv</div></div>
+      <div class="quote"><p>Los niños pueden aprender con más autonomía, entender palabras nuevas y enriquecer su vocabulario. ¡Recomiendo la app de corazón, para toda la familia!</p><div class="who">Amir Levi, padre de Tom y Ori</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO START -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Cómo empezar</div>
+      <h2>Cinco pasos y el vocabulario empieza a crecer</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Añade a tu familia</h3><p>El otro padre o madre y hasta 5 niños, cada uno con nombre, edad y color. Menos de un minuto.</p></div>
+      <div class="step"><div class="n">02</div><h3>Conecta los dispositivos</h3><p>Un código QR o un código de 6 dígitos, sin contraseña. ¿No tiene dispositivo propio? Hay una pantalla compartida para niños.</p></div>
+      <div class="step"><div class="n">03</div><h3>Tus hijos empiezan a entender</h3><p>Explicaciones en lenguaje para niños, ejemplos y una imagen para cada definición.</p></div>
+      <div class="step"><div class="n">04</div><h3>Practican hasta que la palabra se queda</h3><p>Juegos y quizzes creados con las palabras que tu hijo buscó.</p></div>
+      <div class="step"><div class="n">05</div><h3>Cada palabra se guarda</h3><p>El cuaderno crece palabra a palabra, con una racha de días y un objetivo semanal.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="alt">
+  <div class="wrap team">
+    <div class="big">15<small>años en educación</small></div>
+    <div>
+      <h2 style="margin-bottom:12px">15 años en educación en una sola herramienta para tu hijo</h2>
+      <p class="lead">Nuestro equipo creó Gadit después de 15 años en educación, enseñando a más de 15.000 estudiantes.<br>Lo que vimos funcionar una y otra vez, en clase y en casa, lo pusimos en una herramienta sencilla que tu hijo puede usar solo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">El plan Family</div>
+      <h2>Lo que recibes con el plan Family</h2>
+    </div>
+    <div class="plan">
+      <div class="incl">
+        <ul class="points">
+          <li>Búsquedas ilimitadas para toda la familia</li>
+          <li>Todas las definiciones, con una imagen para cada una</li>
+          <li>Modo niños para los pequeños y explicaciones completas para los mayores</li>
+          <li>Un cuaderno personal y práctica inteligente para cada hijo</li>
+          <li>Un panel para padres con avisos de todo lo que tu hijo terminó</li>
+          <li>Deberes: dictado en cualquier idioma, lecciones y preparación de exámenes</li>
+          <li>Fotografía una página del libro y toca cualquier palabra</li>
+          <li>Dilo: práctica para hablar un idioma nuevo</li>
+          <li>Juegos y duelos de palabras entre hermanos</li>
+          <li>Hasta 5 niños en perfiles separados</li>
+          <li>Explicaciones en más de 40 idiomas</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="p trial">Prueba gratis de 14 días</div>
+        <div style="font-size:15px;color:#fff;font-weight:600">Un solo plan para todos los niños de casa</div>
+        <ul>
+          <li>Se necesita una tarjeta, y el primer cobro llega solo después de los 14 días</li>
+          <li>Dos días antes te enviamos un correo de aviso</li>
+          <li>Cancela con un clic desde la página de tu cuenta, sin llamadas</li>
+          <li>¿Cancelaste? Las palabras de los cuadernos no se borran</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION + CTA -->
+<section class="vision">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#7fe0d3">Empieza hoy</div>
+    <h2>Y mira cómo crece el vocabulario de tu hijo día tras día</h2>
+    <p class="lead">Porque siempre hay un lugar seguro para entender palabras hasta el final.</p>
+    <div class="cta">
+      <a href="https://www.gadit.app/es/families">Empieza tu prueba gratis de 14 días</a>
+      <small>Un solo plan para toda la familia · Cancela con un clic</small>
+    </div>
+  </div>
+</section>
+
+<footer><b>Gadit</b> · gadit.app · Entender palabras hasta el final</footer>
+
+<script>
+/* Partner attribution: a deck opened as /decks/families-es.html?ref=CODE records
+   the click and sets the 60-day referral cookie, like gadit.app/?ref=CODE. */
+(function(){
+  try{var u=new URL(location.href),ref=u.searchParams.get("ref");
+    if(ref&&!sessionStorage.getItem("gd_ref_sent")){sessionStorage.setItem("gd_ref_sent","1");
+      fetch("/api/partner/click",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:ref})}).catch(function(){});}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

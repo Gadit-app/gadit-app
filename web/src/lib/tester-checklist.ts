@@ -614,7 +614,8 @@ for (const s of CHECKLIST) s.link = sectionLink(s.id);
 
 /** Games that exist only on the Hebrew screen. A tester who works in English
  *  (Dean reads English only, Gadi 2026-12-01) does not get them in his list. */
-const HE_ONLY = new Set(["letters", "letterpairs", "vowels", "syllables", "wheel", "inv-words", "inv-niqqud"]);
+// Syllables and the Words door play in every language since 2026-12-24/25 (waves A and stage 3).
+const HE_ONLY = new Set(["letters", "letterpairs", "vowels", "wheel", "inv-niqqud"]);
 for (const s of CHECKLIST) if (HE_ONLY.has(s.id)) s.heOnly = true;
 /** The list one tester sees, by the language of his list. */
 export const checklistFor = (l: "he" | "en"): CheckSection[] => (l === "he" ? CHECKLIST : CHECKLIST.filter((s) => !s.heOnly));
