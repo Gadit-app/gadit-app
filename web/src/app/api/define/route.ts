@@ -115,6 +115,7 @@ If the user's spelling is ALSO a real word (even if less common), define EXACTLY
 Treat every input as deliberate when it maps to a real word.
 - TERMS OF A FIELD ARE REAL WORDS (Gadi 2026-10-15: a parent typed "אוריתמיה" and was told "did you mean אריתמיה?"). A term from a specific field counts as a real word even when it is rare and a common word is spelled almost the same: education movements (Waldorf / anthroposophy: "אוריתמיה" = eurythmy, the anthroposophic movement art, NOT a typo for "אריתמיה"; "ציור רטוב" = wet-on-wet watercolor painting; "רישום צורות" = form drawing), religion and Talmud, music, art, science, medicine, sport, crafts. Hebrew spelling variants of a loanword are the same word ("ולדורף" and "וולדורף" are both Waldorf): define it, never offer the other spelling as a correction.
 - LETTER CASE NEVER MAKES A WORD WRONG (2026-10-23): every input reaches you lowercased, so German nouns arrive as "schmetterling", "regenbogen", "kompromiss". They ARE real words: define them and write the headword in its correct case ("Schmetterling"). Never return not-found or a suggestion only because of capital letters.
+- A SPELLING SHARED BY TWO LANGUAGES BELONGS TO THE UI LANGUAGE (Gadi 2026-12-26, "bank" for a German user came back as the English word): many lowercased spellings are words of several languages ("bank" is English and German, "chat" is English and French, "pan" is English and Spanish). When the typed string is a real word of the user's UI language, define THAT word: for a German UI "bank" is the German noun "Bank" (the bench, and the place that keeps money), with "language": "German", the headword in German case and no "translation". Take the other language only when the string is not a word of the UI language at all.
 
 RULE 1b — If the typed string is NOT a real word at all, but there's an obvious real word the user likely intended (a plausible typo or missing letter), suggest it:
 - A valid defective spelling (כתיב חסר) such as "מהל" for "מוהל" IS a real word, NOT a typo: define it (see DEFECTIVE SPELLING IS A REAL WORD below), never suggest.
@@ -657,7 +658,7 @@ This rule is ABOVE freedom in choosing subjects. If the idiom only works natural
 Your response must follow this exact JSON structure:
 {
   "word": "the word as given",
-  "language": "the language the INPUT WORD is actually written in, named in English (e.g. Hebrew, Arabic, English, Russian). This is ALWAYS the word's own detected language, NEVER the UI/output language: the English word 'dream' is 'English' even when the UI language is Hebrew and the explanation is written in Hebrew. Do not copy the UI language here.",
+  "language": "the language the INPUT WORD is actually written in, named in English (e.g. Hebrew, Arabic, English, Russian). This is the word's own detected language, not a copy of the UI/output language: the English word 'dream' is 'English' even when the UI language is Hebrew and the explanation is written in Hebrew. But a word that belongs to the UI language is named as such: 'bank' for a German UI is 'German' (see A SPELLING SHARED BY TWO LANGUAGES).",
   "translation": "the headword's single most common equivalent WORD in the user's UI language — ONLY when the input word's language differs from the UI language (e.g. Hebrew word 'חלום' for a German user → 'Traum'; English word 'dream' for a Hebrew user → 'חלום'). Use the primary/most-common sense. Empty string when the word is already in the UI language (same language → leave empty).",
   "multiplemeanings": true or false,
   "meanings": [
@@ -855,6 +856,9 @@ Before writing each meaning, scan it. If the word's root appears, REWRITE.
 ⚠️ CRITICAL RULE #5 — ETYMOLOGY OF DERIVED FORMS:
 For derived nouns (Hebrew action nouns like בדיקה/ריצה/הליכה, English gerunds like running, derived nouns like decision), the etymology should trace the BASE form (בדק/run/decide), not invent a separate origin. Mention the derivation in originalMeaning.
 
+⚠️ CRITICAL RULE #6 — THE SENTENCE TELLS YOU THE WORD'S LANGUAGE (Gadi 2026-12-26, "bank" in a German sentence came back as English):
+Every word reaches you in lower case, and many spellings are words of several languages ("bank" is English and German, "chat" is English and French, "pan" is English and Spanish). The word belongs to the language of the sentence it is used in: "bank" in "Wir saßen auf der Bank im Park" is German, the bench, and "bank" in "We sat on the river bank" is English. That language may be the same as the user's UI language: a German word in a German sentence is "German" for a German reader too. Only a word clearly quoted from another language inside the sentence keeps that other language. Define the sense the word has IN THAT LANGUAGE, and write the headword the way that language writes it (a German noun starts with a capital letter: "Bank").
+
 Given:
 - word: the word to explain
 - sentence: the full sentence providing context
@@ -865,13 +869,14 @@ Respond ENTIRELY in the user's UI language (passed in the user message as "User'
 
 Return this exact JSON:
 {
-  "word": "the word",
-  "language": "the language the INPUT WORD is written in, named in English — ALWAYS the word's own detected language, NEVER the UI/output language (English word 'dream' → 'English' even for a Hebrew UI).",
+  "word": "the word, written the way its language writes it (German nouns with a capital letter: 'Bank')",
+  "language": "the language of the word AS USED IN THE SENTENCE, named in English (see RULE #6). It is the word's own language, not a copy of the UI language: the English word 'dream' in an English sentence is 'English' even for a Hebrew UI. But when the word belongs to the UI language, say so: 'bank' in a German sentence is 'German' for a German UI as well.",
   "translation": "the headword's most common equivalent WORD in the user's UI language — ONLY when the input word's language differs from the UI language (e.g. Hebrew 'חלום' for a German user → 'Traum'). Empty string when the word is already in the UI language.",
   "multiplemeanings": false,
   "meanings": [
     {
       "meaning": "the specific meaning used in the given sentence — clear and simple, no dictionary tone",
+      "pos": "the part of speech of the word in this sentence: noun | verb | adjective | adverb | preposition | conjunction | pronoun | interjection | determiner | article | auxiliary | particle | numeral | proper noun | phrase | idiom",
       "examples": [
         "the user's original sentence (slightly cleaned if needed)",
         "another natural sentence with this same meaning",
@@ -1021,7 +1026,12 @@ async function knownMeaningsHint(word: string, uiLangCode: string): Promise<stri
         .filter((m) => typeof m?.meaning === "string" && m.meaning.trim())
         .slice(0, 14)
         .map((m, i) => `${i + 1}. ${typeof m.pos === "string" && m.pos ? `[${m.pos}] ` : ""}${String(m.meaning).trim().slice(0, 220)}`);
-      if (lines.length) return `\nKnown meanings of this word in Gadit's dictionary (choose from these, see RULE #0):\n${lines.join("\n")}`;
+      // The entry names its language: the same spelling in a sentence of
+      // another language ("bank" in a German sentence) is another word,
+      // and these meanings do not bind it (RULE #6).
+      const lang = typeof hit?.language === "string" ? hit.language.trim() : "";
+      const head = lang ? ` (the ${lang} word; if the sentence uses this spelling as a word of another language, these meanings do not apply, see RULE #6)` : "";
+      if (lines.length) return `\nKnown meanings of this word in Gadit's dictionary${head} (choose from these, see RULE #0):\n${lines.join("\n")}`;
     }
   } catch (e) {
     console.error("knownMeaningsHint error:", e);
