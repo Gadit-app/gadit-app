@@ -42,7 +42,14 @@ export async function saveLookupToNotebook(uid: string, plan: string, result: De
   const db = getAdminDb();
   const col = db.collection("users").doc(uid).collection("notebook");
   const ref = col.doc(makeWordId(language, word));
-  if ((await ref.get()).exists) return "exists";
+  const prev = await ref.get();
+  if (prev.exists) {
+    // A word saved before the German noun fix ("regenbogen") takes the
+    // entry's spelling the next time it is looked up (2026-12-26).
+    const old = String(prev.get("word") ?? "");
+    if (old !== word && old.toLowerCase() === word.toLowerCase()) await ref.update({ word }).catch(() => {});
+    return "exists";
+  }
   if (plan !== "clear" && plan !== "deep") {
     const count = (await col.count().get()).data().count;
     if (count >= FREE_NOTEBOOK_MAX) return "skipped";

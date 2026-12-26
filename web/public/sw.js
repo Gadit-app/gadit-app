@@ -23,7 +23,9 @@
 // the cache-first rule kept showing the old ones on every returning device.
 // v21 → v22 (2026-11-09): precache the offline dictionary page.
 // v22 → v23 (2026-11-29): the game covers were redrawn sharper under the same names.
-const CACHE_VERSION = "gadit-v24";
+// v24 → v25 (2026-12-26): the families page phone screens of the South African
+// languages were retaken under the same names (Hebrew chips, English reader text).
+const CACHE_VERSION = "gadit-v25";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 

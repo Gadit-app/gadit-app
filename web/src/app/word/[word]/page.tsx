@@ -6,6 +6,7 @@ import type { WordResult } from "@/components/design/result";
 import { WordClient } from "./WordClient";
 import { LANGUAGES } from "@/lib/i18n";
 import { sanitizeDegenerateEtymology } from "@/lib/define-guard";
+import { withNounCase } from "@/lib/noun-case";
 import { wordTitle } from "@/lib/word-title";
 import { wordDescription, wordDescriptionIntl } from "@/lib/word-description";
 import { WordLinks } from "./WordLinks";
@@ -103,7 +104,7 @@ const getPreloadedResult = cache(
       // card Gadi hit 2026-08-08) got server-rendered mojibake to both
       // users and Googlebot. Blank any garbled etymology field before
       // serving; OriginCard drops the whole card when every field is empty.
-      return sanitizeDegenerateEtymology(data) as unknown as WordResult;
+      return withNounCase(sanitizeDegenerateEtymology(data)) as unknown as WordResult;
     } catch (e) {
       console.error("word preload cache read failed:", e);
       return null;
@@ -143,6 +144,8 @@ export async function generateMetadata(
   const decoded = await resolveWord(params, searchParams);
   const lang = await resolveLang();
   const preloaded = await getPreloadedResult(decoded, lang);
+  // The entry's own spelling when it only differs in case (a German noun: "Regenbogen").
+  const headword = typeof preloaded?.word === "string" && preloaded.word.toLowerCase() === decoded.toLowerCase() ? preloaded.word : decoded;
   // When we have the real definition, the meta description is the
   // actual first meaning — far better SERP snippet than the generic
   // boilerplate, and unique per page (Google demotes duplicated
@@ -152,8 +155,8 @@ export async function generateMetadata(
   // Hebrew pages: the approved search-form wording; English, Spanish and
   // Arabic: the council's round-2 templates (lib/word-description.ts).
   const descInput = preloaded as unknown as Parameters<typeof wordDescription>[2];
-  const description = wordDescription(lang, decoded, descInput) ?? wordDescriptionIntl(lang, decoded, descInput) ?? (firstMeaning
-    ? `${decoded}: ${firstMeaning.slice(0, 150)}${firstMeaning.length > 150 ? "…" : ""}`
+  const description = wordDescription(lang, headword, descInput) ?? wordDescriptionIntl(lang, headword, descInput) ?? (firstMeaning
+    ? `${headword}: ${firstMeaning.slice(0, 150)}${firstMeaning.length > 150 ? "…" : ""}`
     : `Meanings, examples, etymology, and idioms for "${decoded}", in 30+ languages.`);
 
   // Per-language self-canonical + hreflang (GSC fix, 2026-07-19).
@@ -186,7 +189,7 @@ export async function generateMetadata(
   const prevOg = (await parent).openGraph;
   // Localized search title (lib/word-title.ts); "{word}, Gadit" without a
   // definition or in a language whose wording is not approved yet.
-  const title = wordTitle(lang, decoded, preloaded as unknown as { language?: unknown; translation?: unknown; titleTranslationOk?: unknown } | null);
+  const title = wordTitle(lang, headword, preloaded as unknown as { language?: unknown; translation?: unknown; titleTranslationOk?: unknown } | null);
 
   return {
     title,
@@ -248,7 +251,7 @@ export default async function WordRoute({
     ? {
         "@context": "https://schema.org",
         "@type": "DefinedTerm",
-        name: decoded,
+        name: preloaded.word && preloaded.word.toLowerCase() === decoded.toLowerCase() ? preloaded.word : decoded,
         description: ldDescription,
         inLanguage: lang,
         url: `https://www.gadit.app${lang === "en" ? "" : `/${lang}`}/word/${encodeURIComponent(decoded.toLowerCase())}`,

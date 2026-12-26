@@ -165,16 +165,6 @@
   footer b{font-family:var(--lat)}
 
   /* context mock (no context screen exists in this language) */
-  .ctxm{background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:20px 18px;box-shadow:0 26px 60px -34px rgba(16,44,38,.45);max-width:420px;margin:0 auto;width:100%}
-  .ctxm-w{font-size:32px;font-weight:900;line-height:1.1;letter-spacing:-.01em}
-  .ctxm-s{margin-top:14px;border:1.5px solid #9FDCD6;background:#F2FBFA;border-radius:14px;padding:11px 13px}
-  .ctxm-s small{display:block;font-size:12.5px;font-weight:700;color:var(--teal-deep);margin-bottom:4px}
-  .ctxm-s p{font-size:15.5px;line-height:1.55;color:var(--ink);font-weight:600}
-  .ctxm-l{font-size:13.5px;font-weight:700;color:var(--ink-muted);margin:16px 0 2px}
-  .ctxm .sw p{font-size:14.5px;color:var(--ink-soft);margin-top:0}
-  .ctxm .sw.open p{color:var(--ink);font-weight:600}
-  .ctxm .sw.dim{opacity:.5}
-  .ctxm-tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:7px}
   /* plan box without a price */
   .price .p.trial{font-size:clamp(26px,3.2vw,34px);line-height:1.15}
 </style>
@@ -245,14 +235,9 @@
       <div class="eyebrow">Entender el contexto</div>
       <h2>La definición correcta, justo la de la frase del libro</h2>
       <p class="lead">Una palabra puede significar cosas muy distintas.<br>Pega la frase del libro, y Gadit marca exactamente la definición que encaja.</p>
+      <div class="chips"><span class="chip">«Nos sentamos en el banco del parque a mirar los patos»</span><span class="chip">La definición aquí: <b>Asiento largo donde caben varias personas</b></span></div>
     </div>
-    <div class="ctxm" role="img" aria-label="Entender el contexto: la palabra banco en una frase del libro y la definición que encaja">
-      <div class="ctxm-w">banco</div>
-      <div class="ctxm-s"><small>La frase del libro</small><p>«Nos sentamos en el banco del parque a mirar los patos»</p></div>
-      <div class="ctxm-l">Definiciones</div>
-      <div class="sw open"><span class="ctxm-tag">La definición aquí</span><p>Asiento largo donde caben varias personas.</p></div>
-      <div class="sw dim"><p>Empresa que guarda y presta dinero.</p></div>
-    </div>
+    <div class="phones"><div class="phone"><img src="/fam/screens/es/context.webp" alt="Entender el contexto: la palabra banco en una frase del libro y la definición que encaja" loading="lazy"></div></div>
   </div>
 </section>
 

@@ -503,15 +503,24 @@ export function WbShellNav({ active }: { active?: NavKey }) {
     const check = () => {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(() => {
-        bar.classList.remove("wb-nav-inflow");
-        if (getComputedStyle(nav).position !== "absolute") return;
-        const n = nav.getBoundingClientRect();
-        const crowded = Array.from(bar.children).some((el) => {
-          if (el === nav) return false;
-          const r = el.getBoundingClientRect();
-          return r.width > 0 && r.left < n.right + 12 && r.right > n.left - 12;
-        });
-        if (crowded) bar.classList.add("wb-nav-inflow");
+        bar.classList.remove("wb-nav-inflow", "wb-nav-tight", "wb-nav-tighter");
+        if (getComputedStyle(nav).display === "none") return;
+        if (getComputedStyle(nav).position === "absolute") {
+          const n = nav.getBoundingClientRect();
+          const crowded = Array.from(bar.children).some((el) => {
+            if (el === nav) return false;
+            const r = el.getBoundingClientRect();
+            return r.width > 0 && r.left < n.right + 12 && r.right > n.left - 12;
+          });
+          if (!crowded) return;
+          bar.classList.add("wb-nav-inflow");
+        }
+        // In the row, a long-label language cut the first and last links
+        // (isiZulu, Kiswahili, German on a 1280 screen, 2026-12-26). The
+        // side items give way first, in two steps, so every link shows.
+        const cut = () => nav.scrollWidth > nav.clientWidth + 1;
+        if (cut()) bar.classList.add("wb-nav-tight");
+        if (cut()) bar.classList.add("wb-nav-tighter");
       });
     };
     const ro = new ResizeObserver(check);
@@ -528,7 +537,7 @@ export function WbShellNav({ active }: { active?: NavKey }) {
       ro.disconnect();
       mo.disconnect();
       cancelAnimationFrame(raf);
-      bar.classList.remove("wb-nav-inflow");
+      bar.classList.remove("wb-nav-inflow", "wb-nav-tight", "wb-nav-tighter");
     };
   }, []);
   return (

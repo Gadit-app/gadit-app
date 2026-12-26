@@ -12030,6 +12030,16 @@ html[data-theme] .wb-kid-area .wb-tool-sub { color: var(--ink-soft); }
   .wordbook .wb-shell-topbar.wb-nav-inflow > .wb-shell-nav { position: static; transform: none; flex: 1 1 auto; min-width: 0; justify-content: center; margin-inline-start: 0; overflow-x: auto; scrollbar-width: none; }
   .wordbook .wb-shell-topbar.wb-nav-inflow > .wb-shell-nav::-webkit-scrollbar { display: none; }
 }
+/* The nav still did not fit in the row (long labels: isiZulu, Kiswahili,
+   German on a 1280 screen cut the first and last links, 2026-12-26).
+   WbShellNav adds .wb-nav-tight, then .wb-nav-tighter: the side items give
+   way (their labels, then the share button) before any link is cut. */
+.wordbook .wb-shell-topbar.wb-nav-tight .wb-kids-mini-label,
+.wordbook .wb-shell-topbar.wb-nav-tight .wb-avatar-name,
+.wordbook .wb-shell-topbar.wb-nav-tight .wb-tier-chip,
+.wordbook .wb-shell-topbar.wb-nav-tight .wb-lang-btn > span { display: none; }
+.wordbook .wb-shell-topbar.wb-nav-tighter button.wb-shell-share { display: none; }
+.wordbook .wb-shell-topbar.wb-nav-tighter > .wb-shell-nav { gap: 10px; }
 @media (min-width: 1024px) and (max-width: 1239px) {
   .wordbook .wb-shell-topbar > .wb-shell-nav { gap: 11px; }
   .wordbook .wb-shell-topbar > .wb-kids-mini .wb-kids-mini-label { display: none; }

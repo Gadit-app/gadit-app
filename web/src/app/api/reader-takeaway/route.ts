@@ -10,7 +10,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { limitBump } from "@/lib/rate-limit";
 import { logAiUsage, TEXT_MODEL } from "@/lib/ai-cost";
-import { takeawayOf, type Study, type Takeaway } from "@/lib/reader-study";
+import { takeawayOf, cleanTakeaway, type Study, type Takeaway } from "@/lib/reader-study";
 import { langName, studyKeyOf } from "@/lib/reader-study-server";
 import { applyGold } from "@/lib/reader-gold";
 
@@ -43,8 +43,14 @@ export async function POST(req: NextRequest) {
   // _v4 (2026-12-10): built on the verified reading of a known work as well.
   const ref = db.collection("readerTakeaway").doc(`${key}_v4`);
   try {
-    const t = (await ref.get()).data() as { takeaway?: Takeaway } | undefined;
-    if (t?.takeaway?.message) return NextResponse.json({ takeaway: t.takeaway, cached: true });
+    const t = (await ref.get()).data() as { takeaway?: Takeaway; checked?: boolean } | undefined;
+    if (t?.takeaway?.message) {
+      // Cleaned on the way out (a field name as a life moment, 2026-12-26).
+      // A bad answer saved before the check is built once more; one built
+      // after it is served as it is, so nothing is bought twice.
+      const c = cleanTakeaway(t.takeaway, sentences);
+      if (c.ok || t.checked) return NextResponse.json({ takeaway: c.takeaway, cached: true });
+    }
   } catch { /* cache read best-effort */ }
 
   let study: Study | undefined;
@@ -63,7 +69,7 @@ export async function POST(req: NextRequest) {
     });
     if (!takeaway.message) return NextResponse.json({ error: "empty" }, { status: 502 });
     try {
-      await ref.set({ takeaway, lang, at: new Date().toISOString(), uid });
+      await ref.set({ takeaway, lang, at: new Date().toISOString(), uid, checked: true });
     } catch { /* ignore */ }
     return NextResponse.json({ takeaway });
   } catch {

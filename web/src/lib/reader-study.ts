@@ -120,7 +120,7 @@ const LINE_RULES = (lang: string) =>
 1. Explain each asked line INSIDE the whole text: who speaks, to whom, what is happening in the story at that point. Never read a line on its own.
 2. "plain": what the line says, 1 to 3 short sentences. When the line uses an image, a symbol or a rare old word for a thing, say plainly what it stands for. Name the people the text means (for example Abraham, Isaac, God) instead of "he". Keep the order of events of the text. Say what the line means here, not a general meaning.
 3. "source": when the line quotes or echoes a known source (a Bible verse, a prayer, a known saying), the book and chapter and a few words on what it meant there. Else "". Only when you are sure.
-4. "words": every word or short phrase of the line a student may not know, or that means something special here: an old form, a word with a suffix (for example בִּנְךָ = your son, דְּבָרוֹ = his word), a figure of speech, a name. "w" exactly as written in the line, with its vowel marks; "m" its meaning HERE, a few words. At most 6 per line. Words a student surely knows stay out.
+4. "words": every word or short phrase of the line a student may not know, or that means something special here: an old form, a word with a suffix (for example בִּנְךָ = your son, דְּבָרוֹ = his word, said in the language you write in), a figure of speech, a name. "w" exactly as written in the line, with its vowel marks; "m" its meaning HERE, a few words in the language you write in: never an English word or an English translation added after it, unless you write in English. At most 6 per line. Words a student surely knows stay out.
 5. Old Hebrew poetry, piyyut and prayer often use words in their sense from the Bible, the Temple service or the Mishnah: read them in that sense when the whole text calls for it, and say what the thing was.
 6. A hard or old line: give the most likely meaning and do not pretend more certainty than you have.
 ${STYLE(lang)}
@@ -151,7 +151,7 @@ async function checkChunk(all: string[], about: StudyAbout, got: StudyLine[], la
       {
         role: "system",
         content:
-          `You are a strict second reader, a literature teacher who checks another teacher's line notes before a student sees them. You get the whole text, what it is, and the notes for some lines. For each line decide if the note fits the WHOLE text. A note is wrong when it: names the wrong person or thing, reads a word in its everyday sense where the text means something else (for example עַיִן as an eye where the text means a spring of water), reverses a meaning (asks for mercy where the speaker asks for none), tells an event that does not happen in the text, invents or misplaces a source, or misses the main point of the line. Small wording issues are not errors.\n` +
+          `You are a strict second reader, a literature teacher who checks another teacher's line notes before a student sees them. You get the whole text, what it is, and the notes for some lines. For each line decide if the note fits the WHOLE text. A note is wrong when it: names the wrong person or thing, reads a word in its everyday sense where the text means something else (for example עַיִן as an eye where the text means a spring of water), reverses a meaning (asks for mercy where the speaker asks for none), tells an event that does not happen in the text, invents or misplaces a source, misses the main point of the line, or gives a word meaning in English (or adds an English translation) when the notes are written in another language. Small wording issues are not errors.\n` +
           `Return JSON {"lines": [{"n": <line number>, "ok": true|false, "problem": "", "plain": "", "source": "", "words": [{"w": "", "m": ""}]}]}, one item per line. For ok:true give only n and ok. For ok:false give the problem in a few words and a full corrected note (plain, source, words) under these rules:\n` +
           LINE_RULES(lang).split("\n").slice(1, -1).join("\n"),
       },
@@ -302,18 +302,37 @@ export async function takeawayOf(sentences: string[], study: Study, lang: string
           `"message": the main message of the WHOLE text in ONE short sentence, at most 30 words, that names what the text is about (its story or subject): what the writer wanted the reader to understand or feel. Build it from the whole text and the notes, not from one line.\n` +
           `"life": the heart of the answer: 3 concrete moments from a student's own life today (school, friends, family, a hard moment, a choice) where they can use this message. Each one is ONE or two short sentences: the moment in a few words, then what to DO there, a real step they could take today. Specific, never a slogan or a moral.\n` +
           `"ask": one open question that asks the student to find an example of the message in their own life.\n` +
-          `Rules: Speak of the text's beliefs as the text's ("the poet asks God", "in the story") and never tell the reader what to believe. Take the value under the story, not the act: when a text praises giving up a life, harming someone, dying for a cause or obeying blindly, never offer that as something to do; take the value under it (trust, loyalty, courage, keeping a promise, remembering where you come from), and keep every moment safe and kind. Do not preach: talk like a good teacher with a student. Speak to the reader directly; in Hebrew in the plural (אתם). ` +
+          `Rules: Speak of the text's beliefs as the text's ("the poet asks God", "in the story") and never tell the reader what to believe. Take the value under the story, not the act: when a text praises giving up a life, harming someone, dying for a cause or obeying blindly, never offer that as something to do; take the value under it (trust, loyalty, courage, keeping a promise, remembering where you come from), and keep every moment safe and kind. Do not preach: talk like a good teacher with a student. Speak to the reader directly; in Hebrew in the plural (אתם). Every word is in the language you write in: no English word, unless it is quoted from the text. Each item of "life" is a full sentence, never a field name. ` +
           STYLE(lang),
       },
       { role: "user", content: `What the text is: ${aboutLine(study.about)}\n\nThe text with its notes:\n${notes}` },
   ];
-  // A broken answer (cut short, or a note to itself in place of a moment) is asked once more.
-  const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => str(x, 400)).filter((x) => x && !/json|message\?/i.test(x)).slice(0, 3) : []);
+  // A broken answer (cut short, a field name in place of a moment, an English
+  // word in another language) is asked once more.
   let out: Takeaway = { message: "", understand: [], life: [], ask: "" };
   for (let attempt = 0; attempt < 2; attempt++) {
     const j = await ask(messages, 2400, "reader_takeaway", onUsage);
-    out = { message: str(j.message, 400), understand: [], life: list(j.life), ask: str(j.ask, 300) };
-    if (out.message && out.life.length >= 2 && out.ask) break;
+    const c = cleanTakeaway({ message: str(j.message, 400), understand: [], life: Array.isArray(j.life) ? j.life.map((x: unknown) => str(x, 400)) : [], ask: str(j.ask, 300) }, sentences);
+    out = c.takeaway;
+    if (c.ok) break;
   }
   return out;
+}
+
+/** A field name ("message", "life") came back as one of the life moments,
+ *  in isiZulu and in German (found 2026-12-26), and an English word slipped
+ *  into a Hebrew question ("lately"). Moments that are a single word go;
+ *  the answer is good when 2 moments are left and no stray Latin word sits
+ *  in a text written in another script (a word quoted from the text is fine).
+ *  Also run on a cached answer, so a bad one is built again. */
+export function cleanTakeaway(t: Takeaway, sentences: string[]): { takeaway: Takeaway; ok: boolean } {
+  const life = (t.life ?? []).map((x) => (typeof x === "string" ? x.trim() : "")).filter((x) => x && /\s/.test(x) && !/json|message\?/i.test(x)).slice(0, 3);
+  const takeaway: Takeaway = { ...t, life };
+  const all = [takeaway.message, ...life, takeaway.ask].join(" ");
+  const letters = all.match(/\p{L}/gu) ?? [];
+  const latin = all.match(/\p{Script=Latin}/gu) ?? [];
+  const source = sentences.join(" ").toLowerCase();
+  const stray = letters.length > 0 && latin.length / letters.length < 0.5
+    && (all.match(/[A-Za-z]{3,}/g) ?? []).some((w) => !source.includes(w.toLowerCase()));
+  return { takeaway, ok: !!takeaway.message && life.length >= 2 && !!takeaway.ask && !stray };
 }

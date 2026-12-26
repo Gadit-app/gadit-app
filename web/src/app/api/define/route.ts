@@ -16,6 +16,7 @@ import { recordWordSearch } from "@/lib/word-search-log";
 import { recordActivity, isBotUA } from "@/lib/activity-log";
 import { classroomAccess } from "@/lib/classroom-access";
 import { detectWrongKeyboard } from "@/lib/keyboard-layout";
+import { withNounCase } from "@/lib/noun-case";
 
 /** Wrong keyboard (QA 2026-10-18: ",knhs", which is "תלמיד" typed on an
  *  English layout, was given an invented meaning). The word is never
@@ -1920,6 +1921,8 @@ export async function POST(req: NextRequest) {
           });
         }
         if (stripKids) served = withoutKidsText(served as Record<string, unknown>);
+        // A German noun keeps its capital, also in entries cached before the fix.
+        served = withNounCase(served);
         // Every finished lookup goes to the notebook, even when the person
         // leaves before the page saves it (Gadi 2026-10-22).
         if (userInfo && !userInfo.impersonating) after(() => saveLookupToNotebook(userInfo.userId, userInfo.plan, served as Parameters<typeof saveLookupToNotebook>[2]).catch(() => {}));
@@ -2256,6 +2259,7 @@ export async function POST(req: NextRequest) {
             // fire-and-forget write was often cut off when the function froze
             // after the stream closed, so a paid generation was lost and
             // bought again on the next search (found 2026-10-06).
+            acceptedResult = withNounCase(acceptedResult);
             const cacheWrite = setCachedResult(cacheKey, acceptedResult);
             // Inside the stream: awaited with the cache write, before close.
             const nbSave = userInfo && !userInfo.impersonating && !isRefresh
@@ -2316,6 +2320,7 @@ export async function POST(req: NextRequest) {
             }
 
             if (salvaged) {
+              salvaged = withNounCase(salvaged);
               const salvagedWrite = setCachedResult(cacheKey, salvaged);
               const nbSave2 = userInfo && !userInfo.impersonating && !isRefresh
                 ? saveLookupToNotebook(userInfo.userId, userInfo.plan, salvaged as Parameters<typeof saveLookupToNotebook>[2]).catch(() => "skipped")
