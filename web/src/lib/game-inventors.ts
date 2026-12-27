@@ -15,6 +15,8 @@ export const GAME_INVENTORS: Record<string, { he: string; en: string }> = {
   spell: { he: "זיו", en: "Ziv" },
   // Word Jump grew out of Hodaya's idea "מריו" (2026-12-15); her mother agreed (Gadi).
   jump: { he: "הודיה", en: "Hodaya" },
+  // Letter Jump, the letters door of Word Jump, grew out of Uriya's idea "סופר מריו אותיות" (Gadi asked to build it 2026-12-27).
+  jumpletters: { he: "אוריה", en: "Uriya" },
 };
 
 import BY_LANGS from "./game-inventors-langs.json";

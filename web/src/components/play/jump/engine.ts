@@ -25,6 +25,12 @@ export type JumpRound = {
   /** The words on the blocks. */
   options: string[];
   correct: number;
+  /** The road before this row, in units (default: about four seconds of reading). */
+  lead?: number;
+  /** Things to jump over before this row (default: grows with `tier`). */
+  hazards?: number;
+  /** How far into the run this row counts, for danger and speed (default: its index). */
+  tier?: number;
 };
 
 export type JumpWorld = {
@@ -59,6 +65,8 @@ export type JumpOptions = {
   show: (s: string) => string;
   /** CSS pixels at the top that the header and the question cover. */
   topInset: () => number;
+  /** The narrowest block, the text size on it and the space between blocks (the letters mode, 2026-12-27). */
+  block?: { min: number; font: number; gap: number };
   ev: JumpEvents;
 };
 
@@ -111,7 +119,10 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
   ]);
 
   // ─── the level ───
-  ctx.font = `800 26px ${o.font}`;
+  const BLOCK_MIN = o.block?.min ?? 124;
+  const BLOCK_FONT = o.block?.font ?? 26;
+  const BLOCK_GAP = o.block?.gap ?? 78;
+  ctx.font = `800 ${BLOCK_FONT}px ${o.font}`;
   const groups: Group[] = [];
   const pits: Array<[number, number]> = [];
   const obstacles: Obstacle[] = [];
@@ -126,14 +137,15 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
   let x = 0;
   o.rounds.forEach((r, i) => {
     const start = x;
+    const tier = r.tier ?? i;
     // Time to read the definition before the blocks come (about four seconds).
-    const len = i === 0 ? 1000 : rand(860, 1040);
+    const len = r.lead ?? (i === 0 ? 1000 : rand(860, 1040));
     // Danger grows one thing at a time: none on the first stretch, one bush on the second.
-    const hazards = i === 0 ? 0 : i === 1 ? 1 : i < 4 ? 1 + (Math.random() < 0.4 ? 1 : 0) : 2;
+    const hazards = r.hazards ?? (tier === 0 ? 0 : tier === 1 ? 1 : tier < 4 ? 1 + (Math.random() < 0.4 ? 1 : 0) : 2);
     const slots = hazards === 2 ? [0.34, 0.68] : [0.5];
     for (let h = 0; h < hazards; h++) {
       const hx = start + 180 + slots[h] * (len - 420);
-      const kinds = i === 1 ? ["bush"] : i === 2 ? ["bush", "pit"] : ["bush", "pit", "blob"];
+      const kinds = tier === 1 ? ["bush"] : tier === 2 ? ["bush", "pit"] : ["bush", "pit", "blob"];
       const kind = kinds[Math.floor(Math.random() * kinds.length)];
       if (kind === "pit") {
         const w = rand(96, 140);
@@ -149,15 +161,16 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
       }
     }
     if (i === 0) arc(start + 420, 5, -140); // the first stars teach the jump
+    else if (hazards === 0) arc(start + len * 0.42, 3, -140); // a short stretch between two rows of letters
     // The row of word blocks.
     let bx = start + len;
     const blocks: Block[] = r.options.map((word) => {
-      const w = Math.max(124, Math.min(300, ctx.measureText(o.show(word)).width + 44));
+      const w = Math.max(BLOCK_MIN, Math.min(300, ctx.measureText(o.show(word)).width + 44));
       const b: Block = { x: bx, w, word, state: "idle", bump: 0 };
-      bx += w + 78;
+      bx += w + BLOCK_GAP;
       return b;
     });
-    const end = bx - 78;
+    const end = bx - BLOCK_GAP;
     groups.push({ round: i, start, blocks, end, done: false });
     x = end + 120;
   });
@@ -246,7 +259,7 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
       finished += dt;
       p.x += o.speed * 0.6 * dt;
     } else {
-      const speed = o.speed * (1 + Math.min(0.25, 0.03 * Math.max(0, active)));
+      const speed = o.speed * (1 + Math.min(0.25, 0.03 * Math.max(0, active >= 0 ? (o.rounds[active].tier ?? active) : 0)));
       p.x += speed * dt;
     }
     // Jump: a buffered press, some grace after leaving an edge.
@@ -432,7 +445,7 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
       }
     }
     // Word blocks.
-    ctx.font = `800 26px ${o.font}`;
+    ctx.font = `800 ${BLOCK_FONT}px ${o.font}`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     for (const grp of groups) {

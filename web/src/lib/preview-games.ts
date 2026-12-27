@@ -29,4 +29,6 @@ export const RELATIONS_SPLIT_OPEN = true; // Gadi approved the wording 2026-12-1
 export const JUMP_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאשר לך את הכל")
 /** Wave 7 (from the course on teaching language skills, Gadi 2026-12-16): repeat the numbers (the duplication check), made-up words, the snatch game, hear and build the sentence; waits for its wording sheet. */
 export const WAVE7_OPEN = false;
+/** Letter Jump (קופצים לאותיות, Gadi 2026-12-27, Uriya's idea "סופר מריו אותיות"): the letters door of Word Jump; testers first, Hebrew. */
+export const JUMP_LETTERS_OPEN = false;
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";

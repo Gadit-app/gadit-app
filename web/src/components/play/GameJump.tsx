@@ -9,6 +9,10 @@
  *
  * One control, the jump: a press anywhere on the screen, or Space / Up. A
  * longer press jumps higher. No arrows on the screen (Gadi's rule for games).
+ *
+ * The letters door, "קופצים לאותיות" (2026-12-27, Uriya's idea "סופר מריו
+ * אותיות", game id "jumpletters"): the same road, but each row holds letters,
+ * and the player spells the word by hitting its letters in order (./jump/letters.ts).
  */
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { PlayWord } from "@/lib/play-engine";
@@ -23,6 +27,7 @@ import { GameResult, type GameResultData } from "./GameResult";
 import type { PlayT } from "./GameQuiz";
 import { useFrozenPool } from "./use-frozen-pool";
 import { startJump, type JumpHandle, type JumpRound, type JumpWorld } from "./jump/engine";
+import { buildLetterSteps, buildLetterWords } from "./jump/letters";
 import JUMP_LANGS from "./jump-langs.json";
 
 type Copy = { title: string; desc: string; ask: string; startHow: string; startBtn: string; right: (w: string) => string; wrong: (w: string) => string; hearts: string; stars: string };
@@ -60,6 +65,36 @@ export const jumpCopy = (lang: string): Copy => {
   if (!r) return COPY.en;
   return (built[lang] ??= { ...r, right: (w) => r.right.replace("{w}", () => w), wrong: (w) => r.wrong.replace("{w}", () => w) });
 };
+
+/** The letters door (2026-12-27): Hebrew and English first; the other languages once Gadi approves the wording. */
+type LettersCopy = Copy & { hear: string };
+const LETTERS_COPY: Record<string, LettersCopy> = {
+  he: {
+    title: "קופצים לאותיות",
+    desc: "רצים, קופצים ובונים את המילה אות אחרי אות",
+    ask: "איזו אות באה עכשיו?",
+    startHow: "כדי לקפוץ לוחצים על המסך או על מקש הרווח.\nלחיצה ארוכה מקפיצה גבוה יותר.\nפוגעים מלמטה באותיות של המילה, לפי הסדר.",
+    startBtn: "מתחילים",
+    right: (w) => `נכון! ${w}`,
+    wrong: (w) => `כך כותבים: ${w}`,
+    hearts: "לבבות",
+    stars: "כוכבים",
+    hear: "להשמיע את המילה",
+  },
+  en: {
+    title: "Letter Jump",
+    desc: "Run, jump and build the word letter by letter",
+    ask: "Which letter comes next?",
+    startHow: "To jump, tap the screen or press Space.\nA longer press jumps higher.\nHit the letters of the word from below, in order.",
+    startBtn: "Start",
+    right: (w) => `Right! ${w}`,
+    wrong: (w) => `The right spelling: ${w}`,
+    hearts: "Hearts",
+    stars: "Stars",
+    hear: "Hear the word",
+  },
+};
+export const jumpLettersCopy = (lang: string): LettersCopy => LETTERS_COPY[lang] ?? LETTERS_COPY.en;
 
 /** Each run takes place in one of the illustrated worlds, with its own things on the road. */
 const WORLDS: JumpWorld[] = ([
@@ -122,6 +157,15 @@ export function buildJumpRounds(pool: PlayWord[], count: number, kid: boolean): 
 }
 
 const CSS = `
+.gj-slots { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.gj-slot { min-width: 40px; height: 46px; padding: 0 6px; border-radius: 12px; background: #F3F4F6; border: 2px dashed #CBD5E1; display: grid; place-items: center; font-size: 27px; font-weight: 800; color: #111827; line-height: 1; }
+.gj-slot.is-guide { color: #C7CDD6; }
+.gj-slot.is-now { border: 2px solid #F59E0B; background: #FFF7D6; animation: gj-pulse 1s ease-in-out infinite; }
+.gj-slot.is-right { background: #DCFCE7; border: 2px solid #22C55E; color: #15803D; }
+.gj-slot.is-wrong { background: #FFEDD5; border: 2px solid #F97316; color: #C2410C; }
+@keyframes gj-pulse { 50% { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .gj-slot.is-now { animation: none; } }
+@media (max-width: 560px) { .gj-slot { min-width: 34px; height: 40px; font-size: 23px; } }
 .gj-root { position: fixed; inset: 0; z-index: 950; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; background: #BFE6FF; }
 .gj-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .gj-top { position: absolute; top: 0; left: 0; right: 0; padding: 10px 12px 0; display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; }
@@ -146,14 +190,23 @@ const CSS = `
 @media (max-width: 560px) { .gj-title, .gj-ok { display: none; } .gj-bar { justify-content: space-between; gap: 6px; } .gj-pill { padding: 5px 10px; font-size: 14px; } .gj-q { padding: 8px 12px 10px; } }
 `;
 
-export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; band: Band | null; kid: boolean }) {
-  const c = jumpCopy(lang);
+export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: { pool: PlayWord[]; onExit: () => void; lang: string; t: PlayT; band: Band | null; kid: boolean; mode?: "words" | "letters" }) {
+  const letters = mode === "letters";
+  const c: Copy & { hear?: string } = letters ? jumpLettersCopy(lang) : jumpCopy(lang);
   const dir = dirForLang(lang);
   const { nq } = useNiqqud();
   const { pool: startPool, touch } = useFrozenPool(pool);
   const [run, setRun] = useState(0);
+  const young = band === "pre1" || band === "g12";
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const rounds = useMemo(() => buildJumpRounds(startPool, SESSION_SIZE.jump, kid), [startPool, kid, run]);
+  const wordRounds = useMemo(() => (letters ? [] : buildJumpRounds(startPool, SESSION_SIZE.jump, kid)), [startPool, kid, run, letters]);
+  const spell = useMemo(
+    () => (letters ? buildLetterSteps(buildLetterWords(startPool, SESSION_SIZE.jumpletters, kid, young, lang0)) : { words: [], steps: [] }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [startPool, kid, young, run, letters],
+  );
+  const rounds: JumpRound[] = letters ? spell.steps : wordRounds;
+  const total = letters ? spell.words.length : rounds.length;
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const world = useMemo(() => WORLDS[Math.floor(Math.random() * WORLDS.length)], [run]);
   const [started, setStarted] = useState(false);
@@ -163,6 +216,9 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
   const [coins, setCoins] = useState(0);
   const [score, setScore] = useState(0);
   const [result, setResult] = useState<GameResultData | null>(null);
+  /** The letters door: right or wrong for each letter of the word on the road. */
+  const [marks, setMarks] = useState<boolean[]>([]);
+  const wordOk = useRef<boolean[]>([]);
   const missed = useRef<Array<{ word: string; meaning: string }>>([]);
   const scoreRef = useRef(0);
   const canvas = useRef<HTMLCanvasElement | null>(null);
@@ -174,21 +230,44 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
   // The engine runs while the game is on; a new run builds a new road.
   useEffect(() => {
     if (!started || !canvas.current || rounds.length === 0) return;
+    let alive = true;
     const font = getComputedStyle(document.body).fontFamily || "sans-serif";
-    const young = band === "pre1" || band === "g12";
     const h = startJump(canvas.current, {
       rounds,
       world,
       sprites: SPRITES,
       font,
       speed: young ? 190 : 225,
-      show: (s) => nqRef.current(s),
+      // A letter block shows the bare letter; niqqud is for whole words.
+      show: letters ? (s) => s : (s) => nqRef.current(s),
       topInset: () => (top.current ? top.current.getBoundingClientRect().bottom + 12 : 160),
+      block: letters ? { min: 96, font: 38, gap: 64 } : undefined,
       ev: {
-        onQuestion: (i) => { setQi(i); setFb(null); },
+        onQuestion: (i) => {
+          if (!letters) { setQi(i); setFb(null); return; }
+          const st = spell.steps[i];
+          if (st.li > 0) { setQi(i); return; }
+          // A new word: the one just spelled stays on the banner a moment.
+          const next = () => { if (alive) { setQi(i); setMarks([]); setFb(null); } };
+          if (i === 0) next(); else window.setTimeout(next, 1200);
+        },
         onAnswer: (i, right, picked) => {
           void picked;
-          const r = rounds[i];
+          if (letters) {
+            const st = spell.steps[i];
+            const w = spell.words[st.wi];
+            setMarks((m) => { const n = [...m]; n[st.li] = right; return n; });
+            if (!right) wordOk.current[st.wi] = false;
+            if (st.li === w.letters.length - 1) {
+              const ok = wordOk.current[st.wi] !== false;
+              reportAnswer(w.word, ok);
+              if (ok) { scoreRef.current += 1; setScore(scoreRef.current); }
+              else missed.current.push({ word: w.word, meaning: w.full });
+              setFb({ right: ok, word: w.word });
+            }
+            return;
+          }
+          const r = wordRounds[i];
           reportAnswer(r.word, right);
           if (right) { scoreRef.current += 1; setScore(scoreRef.current); }
           else missed.current.push({ word: r.word, meaning: r.full });
@@ -198,7 +277,7 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
         onCoins: setCoins,
         onFinish: () => {
           window.setTimeout(() => {
-            setResult({ title: c.title, score: scoreRef.current, total: rounds.length, missed: [...missed.current] });
+            setResult({ title: c.title, score: scoreRef.current, total, missed: [...missed.current] });
           }, 1700);
         },
         sound: (k) => {
@@ -213,7 +292,7 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
       },
     });
     handle.current = h;
-    return () => { h.stop(); handle.current = null; };
+    return () => { alive = false; h.stop(); handle.current = null; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [started, run, rounds, world]);
 
@@ -231,16 +310,18 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
   }, [started, result]);
 
   const replay = () => {
-    missed.current = []; scoreRef.current = 0;
-    setScore(0); setHearts(3); setCoins(0); setQi(-1); setFb(null); setResult(null);
+    missed.current = []; scoreRef.current = 0; wordOk.current = [];
+    setScore(0); setHearts(3); setCoins(0); setQi(-1); setFb(null); setResult(null); setMarks([]);
     setRun((n) => n + 1);
   };
 
   if (result) return <GameResult data={result} onExit={onExit} onReplay={replay} lang={lang} t={t} />;
   if (rounds.length === 0) return <GameResult data={{ title: c.title, score: 0, total: 0, missed: [] }} onExit={onExit} onReplay={replay} lang={lang} t={t} />;
 
-  const r = qi >= 0 ? rounds[qi] : rounds[0];
-  const by = inventedBy("jump", lang);
+  const r = letters ? null : wordRounds[Math.max(0, qi)];
+  const cw = letters ? spell.words[spell.steps[Math.max(0, qi)]?.wi ?? 0] : null;
+  const shownIndex = letters ? (spell.steps[Math.max(0, qi)]?.wi ?? 0) : Math.max(0, qi);
+  const by = inventedBy(letters ? "jumpletters" : "jump", lang);
   const onDown = (e: React.PointerEvent) => {
     touch();
     if ((e.target as HTMLElement).closest("[data-nojump]")) return;
@@ -258,10 +339,30 @@ export function GameJump({ pool, onExit, lang, t, band, kid }: { pool: PlayWord[
           <span className="gj-pill gj-title">{c.title}</span>
           <span className="gj-pill" aria-label={c.hearts}>{"❤️".repeat(Math.max(0, hearts))}{"🤍".repeat(Math.max(0, 3 - hearts))}</span>
           <span className="gj-pill" aria-label={c.stars}>⭐ {coins}</span>
-          <span className="gj-pill"><bdi>{Math.max(1, qi + 1)}/{rounds.length}</bdi><span className="gj-ok"> · ✓ {score}</span></span>
+          <span className="gj-pill"><bdi>{shownIndex + 1}/{total}</bdi><span className="gj-ok"> · ✓ {score}</span></span>
           <NiqqudToggle />
         </div>
-        {started && (
+        {started && cw && (
+          <div className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`} data-nojump>
+            <div className="gj-ask">{c.ask}</div>
+            <div className="gj-meaning" dir="auto">{nq(shortMeaning(cw.meaning))}</div>{" "}
+            <TTSButton text={cw.word} audioLang={cw.lang} useOpenAI ariaLabel={c.hear ?? cw.word} className="wb-word-act-icon wb-play-speak" />
+            <div className="gj-slots" dir={cw.rtl ? "rtl" : "ltr"}>
+              {cw.letters.map((g, k) => {
+                const m = marks[k];
+                const now = m === undefined && k === marks.length && !fb;
+                // The youngest players see the letters to match; the others spell from the sound and the definition.
+                return (
+                  <span key={k} className={`gj-slot${m === true ? " is-right" : m === false ? " is-wrong" : now ? " is-now" : ""}${m === undefined && young ? " is-guide" : ""}`}>
+                    {m !== undefined || young ? g : ""}
+                  </span>
+                );
+              })}
+            </div>
+            {fb && <div className={`gj-fb ${fb.right ? "is-right" : "is-wrong"}`}>{fb.right ? c.right(nq(fb.word)) : c.wrong(nq(fb.word))}</div>}
+          </div>
+        )}
+        {started && r && (
           <div className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`} data-nojump>
             <div className="gj-ask">{c.ask}</div>
             <div className="gj-meaning" dir="auto">{nq(r.meaning)}</div>{" "}

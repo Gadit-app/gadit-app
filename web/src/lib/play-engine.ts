@@ -29,6 +29,7 @@ export type GameId =
   | "opposites"  // Opposites and synonyms (מילים מנוגדות ונרדפות), Hebrew bank by grade band (2026-12-12)
   | "antonyms"   // Opposites alone (מילים מנוגדות), the same bank (2026-12-15)
   | "jump"       // Word Jump (קופצים למילה): run, jump and hit the block of the right word (2026-12-15, Hodaya's idea)
+  | "jumpletters" // Letter Jump (קופצים לאותיות): the same road, spell the word by hitting its letters in order (2026-12-27, Uriya's idea)
   | "synonyms"   // Synonyms alone (מילים נרדפות), the same bank (2026-12-15)
   | "forms"      // Word forms (צורות המילה), Hebrew bank by grade band (2026-12-12)
   | "riddles"    // Who am I? (מי אני?): first-person riddles from the notebook's definitions (2026-12-12)
@@ -123,6 +124,7 @@ export const MIN_WORDS_FOR_GAME: Record<GameId, number> = {
   opposites: 0, // its own bank
   antonyms: 0,  // the relations bank
   jump: 3,      // words with a definition; three on each row of blocks
+  jumpletters: 2, // one-word entries of 3 to 7 letters (2 to 4 for the youngest)
   synonyms: 0,  // the relations bank
   forms: 0,     // its own bank
   riddles: 4,   // words with a definition, in one language
@@ -180,6 +182,7 @@ export const SESSION_SIZE: Record<GameId, number> = {
   opposites: 8, // 4 opposites and 4 synonyms
   antonyms: 8,  // 8 opposites
   jump: 8,      // 8 rows of word blocks
+  jumpletters: 5, // 5 words, a row of letter blocks for each letter
   synonyms: 8,  // 8 synonyms
   forms: 8,     // 8 sentences
   riddles: 6,   // 6 riddles
