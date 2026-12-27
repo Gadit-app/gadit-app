@@ -4944,7 +4944,8 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       category: "notebook",
       kidsFriendly: true,
       preview: !JUMP_LETTERS_OPEN,
-      heOnly: true,
+      // Hebrew and English (its copy is in both; Gadi's phone is in English, 2026-12-27).
+      heOnly: lang !== "en",
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 20h16" /><rect x="3" y="4" width="5" height="5" rx="1.2" /><rect x="9.5" y="4" width="5" height="5" rx="1.2" /><rect x="16" y="4" width="5" height="5" rx="1.2" /><path d="M10 17c.6-3 1.2-4.5 2-4.5s1.4 1.5 2 4.5" />
