@@ -68,7 +68,7 @@ export function GameAnagram({
   }, [roundIdx, rounds]);
 
   const word = rounds[roundIdx];
-  const targetLen = word ? Array.from(word.word.word).length : 0;
+  const targetLen = word ? word.scrambled.length : 0;
 
   // Place a tray tile into the next open slot.
   function placeTile(tile: TileState) {
@@ -170,7 +170,7 @@ export function GameAnagram({
             className={`wb-play-anagram-slot ${tile ? "is-filled" : ""}`}
             onClick={() => tile && unplaceTile(tile)}
             disabled={!tile || resultState !== "none"}
-            aria-label={`Slot ${i + 1}`}
+            aria-label={tile ? `${i + 1}: ${tile.letter}` : `${i + 1}`}
           >
             {tile?.letter ?? ""}
           </button>

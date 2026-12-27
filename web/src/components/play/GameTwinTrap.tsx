@@ -158,7 +158,7 @@ export function GameTwinTrap({
             <span key={i}>
               <QText text={nq(part)} skip={[...r.displayed]} context={parts.join(" ")} />
               {i < parts.length - 1 && (
-                <span className="wb-play-blank" aria-label="blank" />
+                <span className="wb-play-blank" aria-label="…" />
               )}
             </span>
           ))}

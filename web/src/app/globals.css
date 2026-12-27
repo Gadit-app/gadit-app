@@ -12294,6 +12294,14 @@ html[data-theme="dark"] .wordbook .wb-home-search-input::placeholder, html[data-
   .wordbook .wb-shell-topbar .wb-skin-dd-trigger > svg { display: none; }
   .wordbook .wb-shell-topbar .wb-skin-dd-trigger { padding: 7px 8px; }
 }
+/* A child's phone top bar (skin picker + bell + name + picture) was wider than the phone: the menu and
+   language buttons were pushed past the edge at every width up to 430, in every language (night QA
+   2026-12-27). On a phone the name and the skin picker leave the bar, as in the parent's bar: the picture
+   keeps the initial, and the skins stay on the home page. */
+@media (max-width: 430px) {
+  .wordbook .wb-shell-topbar .wb-shell-mobile-identity:has(.wb-skin-dd) .wb-avatar-name,
+  .wordbook .wb-shell-topbar .wb-shell-mobile-identity .wb-skin-dd { display: none; }
+}
 
 /* Word header on a phone (Gadi 2026-10-17, a subscriber with a larger phone
    font saw "משמעת" broken into "משמע / ת"): the speaker sits above the share
@@ -12701,6 +12709,10 @@ html[data-theme="dark"] .wordbook .wb-word-sentence-input::placeholder { color: 
 /* "Osher's idea": a game a child invented carries the name (2026-11-12). Fixed colours, it sits on every theme and on covers. */
 .wordbook .wb-play-card { position: relative; }
 .wordbook .wb-play-card .wb-play-card-text .wb-play-card-by { position: absolute; top: 8px; inset-inline-start: 8px; margin: 0; padding: 1px 9px; border-radius: 999px; background: #fff3c4e6; color: #5b3a00 !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.6 !important; white-space: nowrap; box-shadow: 0 1px 4px #0003; display: block !important; -webkit-line-clamp: none; }
+/* A child's credit and the "New" tag shared the top corner of the card, and the tag hid the name (Word Jump,
+   "Hodaya"; night QA 2026-12-27). With the tag on, the credit stands just under it (beside it, a long
+   credit such as Zulu "Umbono: Hodaya" ran into the tag). */
+.wordbook .wb-play-grid li:has(> .wb-play-step) .wb-play-card .wb-play-card-text .wb-play-card-by { top: 40px; }
 
 /* whose idea the game was, under the game title (2026-11-12) */
 .wordbook .wb-play-header-title .wb-play-header-by { display: block; margin-top: 2px; font-size: 12px; font-weight: 700; line-height: 1.3; color: #8a5a00; white-space: nowrap; }

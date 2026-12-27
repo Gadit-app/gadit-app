@@ -240,8 +240,10 @@ ${S} .duel-timer span { background: linear-gradient(90deg, #ffd23f, #f08c00); }
 ${S} .duel-input, ${S} .duel-names input { background: #fff; color: #14202b; }
 ${S} .duel-rtable-wrap { background: #fff; }
 
-/* the avatar stands on the ground and reacts */
-${S} .wst-avatar { position: absolute; z-index: 2; inset-inline-start: 14px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); width: clamp(64px, 18vw, 92px); aspect-ratio: 1; border-radius: 50%; border: 4px solid #fff; background: #fff; box-shadow: 0 6px 14px #0004; overflow: hidden; display: grid; place-items: center; font-size: 40px; pointer-events: none; }
+/* the avatar stands on the ground and reacts, in the bottom RIGHT corner in every language: the bottom left
+   belongs to the Gadit wordmark and the "found a mistake?" chip, and on left-to-right screens the avatar
+   covered both (night QA 2026-12-27). */
+${S} .wst-avatar { position: absolute; z-index: 2; right: calc(env(safe-area-inset-right, 0px) + 14px); bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); width: clamp(64px, 18vw, 92px); aspect-ratio: 1; border-radius: 50%; border: 4px solid #fff; background: #fff; box-shadow: 0 6px 14px #0004; overflow: hidden; display: grid; place-items: center; font-size: 40px; pointer-events: none; }
 ${S} .wst-avatar img { width: 100%; height: 100%; object-fit: cover; }
 /* On a phone, while a question waits for an answer, nothing floats over it (the council, 2026-11-30): the avatar and the "found a mistake?" chip come back once the child has answered. */
 @media (max-width: 600px) { ${S}:has(.wb-play-options):not(:has(.wb-play-option.is-correct, .wb-play-option.is-wrong)) .wst-avatar, ${S}:has(.wb-play-options):not(:has(.wb-play-option.is-correct, .wb-play-option.is-wrong)) .wb-report-q { opacity: 0; pointer-events: none; } }

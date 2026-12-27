@@ -13,6 +13,7 @@
  */
 
 import { getCachedWord } from "@/lib/offline-db";
+import { graphemes } from "@/lib/puzzles/word-search";
 import { looksLikeCp1255Hebrew } from "@/lib/define-guard";
 import type { WordResult } from "@/components/design/result";
 
@@ -802,11 +803,11 @@ export type AnagramRound = {
   word: PlayWord;
 };
 
-/** Split into grapheme-ish units. For Latin/Cyrillic each char is its own
- *  letter; for Hebrew/Arabic this also works because we ignore the niqqud
- *  level — we work with the letters as encoded. */
+/** Split into the letters a reader sees (grapheme clusters). Code points split
+ *  a Hindi, Bengali or Thai word into lone vowel signs ("ि" as its own tile,
+ *  night QA 2026-12-27); Latin, Cyrillic, Hebrew and Arabic come out as before. */
 function splitLetters(word: string): string[] {
-  return Array.from(word.trim());
+  return graphemes(word.trim());
 }
 
 export function buildAnagramRounds(

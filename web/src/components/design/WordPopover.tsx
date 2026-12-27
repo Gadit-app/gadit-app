@@ -17,6 +17,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react"
 import Link from "next/link";
 import { createPortal } from "react-dom";
 import { useLang } from "@/lib/lang-context";
+import { v2 } from "@/lib/i18n-v2";
 import { useHref } from "@/lib/href";
 import { useKidsMode } from "@/lib/use-kids-mode";
 import { stripLookupDiacritics } from "@/lib/tokenize-words";
@@ -146,7 +147,7 @@ const LISTEN: Record<string, string> = {
 let closeOpenPopover: (() => void) | null = null;
 
 export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTab, wordLang, onClose, preset }: Props) {
-  const { dir } = useLang();
+  const { dir, lang: uiLang } = useLang();
   const href = useHref();
   const [kidsOn] = useKidsMode();
   const [fetched, setDef] = useState<QuickDef>({ status: "loading" });
@@ -331,7 +332,7 @@ export function WordPopover({ word, anchor, lang, fromWord, context, fullInNewTa
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close"
+          aria-label={v2(uiLang, "loginCloseAria")}
           style={{
             flex: "none", width: 26, height: 26, marginTop: -2,
             display: "grid", placeItems: "center",

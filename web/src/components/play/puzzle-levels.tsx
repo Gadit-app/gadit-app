@@ -175,6 +175,9 @@ export type ClueItem = {
 export function shortClue(meaning: string): string {
   const m = meaning.replace(/\s+/g, " ").trim();
   const first = m.split(/[.;:!?;。．！？।॥؛؟።፤]/)[0].trim();
+  // A first sentence that already fits stays whole: cut at its comma, "Так говорят о том, что..." left
+  // "Так говорят о том" (night QA 2026-12-27).
+  if (first.split(" ").length <= 12) return first;
   // At a comma only when what comes before it says enough ("Это место, где дети учатся" stays whole).
   const parts = first.split(/([,،፣、，] )/);
   let cut = parts[0];

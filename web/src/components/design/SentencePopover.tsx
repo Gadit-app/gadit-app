@@ -15,6 +15,7 @@ import { WaitText } from "@/components/WaitText";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { useLang } from "@/lib/lang-context";
+import { v2 } from "@/lib/i18n-v2";
 import { useAuth } from "@/lib/auth-context";
 import type { Lang } from "@/lib/i18n";
 import { QText } from "@/components/play/QText";
@@ -86,7 +87,7 @@ const COPY: Record<string, { title: string; loading: string; error: string; logi
 
 
 export function SentencePopover({ sentence, anchor, lang, onClose, study, studyWaiting }: Props) {
-  const { dir } = useLang();
+  const { dir, lang: uiLang } = useLang();
   const { user } = useAuth();
   const [state, setState] = useState<State>({ status: "loading" });
   const popRef = useRef<HTMLDivElement | null>(null);
@@ -169,7 +170,7 @@ export function SentencePopover({ sentence, anchor, lang, onClose, study, studyW
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close"
+          aria-label={v2(uiLang, "loginCloseAria")}
           style={{
             flex: "none", width: 26, height: 26, marginTop: -2, display: "grid", placeItems: "center",
             background: "var(--paper, #F3F4F6)", color: "var(--ink-muted, #6B7280)",

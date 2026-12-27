@@ -88,7 +88,7 @@ export function GameChoose({ title, prompt, rounds, contentLang, onExit, onRepla
           {parts.map((part, i) => (
             <span key={i}>
               <QText text={nq(part)} skip={r.options} context={r.filled} />
-              {i < parts.length - 1 && <span className="wb-play-blank" aria-label="blank" />}
+              {i < parts.length - 1 && <span className="wb-play-blank" aria-label="…" />}
             </span>
           ))}
         </div>

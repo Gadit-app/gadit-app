@@ -31,6 +31,7 @@ import { useAuth } from "@/lib/auth-context";
 import { notifyActivity } from "@/lib/notify-activity-client";
 import { useLang } from "@/lib/lang-context";
 import { QText } from "@/components/play/QText";
+import { graphemes } from "@/lib/puzzles/word-search";
 
 type Lang = "he" | "en" | "ar" | "ru" | "es" | "pt" | "fr" | "de" | "cs" | "sk" | "it" | "ja" | "hi" | "am" | "uk" | "tr" | "pl" | "fa" | "id" | "nl" | "el" | "zu" | "vi" | "fil" | "af" | "sw" | "zh-CN" | "zh-TW" | "ko" | "th" | "bn" | "da" | "hu";
 
@@ -631,8 +632,9 @@ function shuffle<T>(arr: readonly T[]): T[] {
 function sample<T>(arr: readonly T[], n: number): T[] {
   return shuffle(arr).slice(0, n);
 }
+// Letters as the reader sees them (grapheme clusters), so a Hindi or Thai vowel sign stays on its letter.
 function splitLetters(word: string): string[] {
-  return Array.from(word.trim());
+  return graphemes(word.trim());
 }
 // Hebrew/Arabic inseparable prefixes. A word like תום often appears in its
 // example only as בתום / לתום / ותום etc.; the bare word-boundary match then

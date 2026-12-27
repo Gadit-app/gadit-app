@@ -359,7 +359,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Umusho usebenzisa muphi umqondo waleli gama?",
     artistTitle: "Umbumbi Womsuka Wegama",
     artistDesc: "Ukuhumusha okuqondile kwempande yasendulo. Igama lesimanje?",
-    artistPrompt: "Iliphi igama lesiNgisi lesimanje elakhula kule mpande yasendulo?",
+    artistPrompt: "Iliphi igama lesimanje elakhula kule mpande yasendulo?",
     catNotebook: "Elivela ebhukwini lakho lamanothi",
     catOrigin: "Umsuka Nomlando",
     catPrecision: "Ukunemba Namagama Adidayo",
@@ -442,7 +442,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Isivakalisi sisebenzisa eyiphi intsingiselo yeli gama?",
     artistTitle: "Umzobi Wemvelaphi",
     artistDesc: "Uguqulelo lwangokoqobo lwengcambu yamandulo. Ligama elinjani namhlanje?",
-    artistPrompt: "Leliphi igama lesiNgesi lanamhlanje elakhula kule ngcambu yamandulo?",
+    artistPrompt: "Leliphi igama lanamhlanje elakhula kule ngcambu yamandulo?",
     catNotebook: "Kwincwadi yakho",
     catOrigin: "Imvelaphi nembali",
     catPrecision: "Ukuchana namagama abhidekayo",
@@ -525,7 +525,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Lefoko le šomiša tlhalošo efe ya lentšu le?",
     artistTitle: "Setaki sa Mothopo",
     artistDesc: "Phetolelo ya mantšu ka bona ya modu wa kgale. Lentšu la sebjale?",
-    artistPrompt: "Ke lentšu lefe la sebjale la Seisemane leo le tšwilego modung wo wa kgale?",
+    artistPrompt: "Ke lentšu lefe la sebjale leo le tšwilego modung wo wa kgale?",
     catNotebook: "Go tšwa pukung ya gago",
     catOrigin: "Mothopo le Histori",
     catPrecision: "Go Nepiša le Mantšu a a Gakantšhago",
@@ -608,7 +608,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Polelo e dirisa tlhaloso efe ya lefoko le?",
     artistTitle: "Motaki wa Tshimologo",
     artistDesc: "Phetolelo ya mafoko ka bone ya modi wa bogologolo. Lefoko la segompieno?",
-    artistPrompt: "Ke lefoko lefe la Sekgoa sa segompieno le le tswang mo modi o wa bogologolo?",
+    artistPrompt: "Ke lefoko lefe la segompieno le le tswang mo modi o wa bogologolo?",
     catNotebook: "Go tswa mo bukaneng ya gago",
     catOrigin: "Tshimologo le Hisitori",
     catPrecision: "Go nepa le Mafoko a a Tlhakatlhakanngwang",
@@ -691,7 +691,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Polelo e sebedisa moelelo ofe wa lentswe lena?",
     artistTitle: "Setaki sa Tshimoloho",
     artistDesc: "Phetolelo ya sebele ya motso wa kgale. Ke lentswe lefe la sejwale?",
-    artistPrompt: "Ke lentswe lefe la Senyesemane la sejwale le hotseng motsong ona wa kgale?",
+    artistPrompt: "Ke lentswe lefe la sejwale le hotseng motsong ona wa kgale?",
     catNotebook: "Ho tswa bukaneng ya hao",
     catOrigin: "Tshimoloho le Nalane",
     catPrecision: "Ho Nepahala le Mantswe a Ferekanyang",
@@ -774,7 +774,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Xana xivulwa xi tirhisa nhlamuselo yihi ya rito leri?",
     artistTitle: "Mutshila wa Masungulo",
     artistDesc: "Vuhundzuluxeri bya rimitsu ra khale hi ku kongoma. Rito ra manguva lawa?",
-    artistPrompt: "Xana i rito rihi ra Xinghezi ra manguva lawa leri kuleke eka rimitsu leri ra khale?",
+    artistPrompt: "Xana i rito rihi ra manguva lawa leri kuleke eka rimitsu leri ra khale?",
     catNotebook: "Ku suka ebukwini ya wena",
     catOrigin: "Masungulo na Matimu",
     catPrecision: "Ku Kongoma na Marito lama Pfanganyisaka",
@@ -857,7 +857,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Umusho usebentisa yiphi inchazelo yaleligama?",
     artistTitle: "Umdvwebi Wemvelaphi",
     artistDesc: "Kuhunyushwa njengobe kunjalo kwemsuka wakadzeni. Ligama lanyalo?",
-    artistPrompt: "Nguliphi ligama lesiNgisi lanyalo lelakhula kulomsuka wakadzeni?",
+    artistPrompt: "Nguliphi ligama lanyalo lelakhula kulomsuka wakadzeni?",
     catNotebook: "Kusuka encwadzini yakho",
     catOrigin: "Imvelaphi Nemlandvo",
     catPrecision: "Kunemba Nemagama Ladidako",
@@ -940,7 +940,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Mutaladzi u shumisa ndeme ifhio ya ipfi iḽi?",
     artistTitle: "Mutali wa Vhubvo",
     artistDesc: "Ṱhalutshedzo ya maipfi ya mudzi wa kale. Ipfi ḽa ṋamusi?",
-    artistPrompt: "Ndi ipfi ḽifhio ḽa Luisimane ḽa ṋamusi ḽe ḽa aluwa u bva kha mudzi uyu wa kale?",
+    artistPrompt: "Ndi ipfi ḽifhio ḽa ṋamusi ḽe ḽa aluwa u bva kha mudzi uyu wa kale?",
     catNotebook: "U bva kha bugu yaṋu",
     catOrigin: "Vhubvo na Mvelaphanḓa",
     catPrecision: "Zwone-zwone na Zwi Vhilaedzaho",
@@ -1023,7 +1023,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Umutjho lo usebenzisa yiphi ihlathululo yelizwi leli?",
     artistTitle: "Umdwebi Womsuka",
     artistDesc: "Ukutjhugululwa kwempande yakade ngokwamezwi. Ilizwi lanje?",
-    artistPrompt: "Ngiliphi ilizwi lesiNgisi lanje elikhule empandeni le yakade?",
+    artistPrompt: "Ngiliphi ilizwi lanje elikhule empandeni le yakade?",
     catNotebook: "Ebhukwini lakho lamezwi",
     catOrigin: "Umsuka Nomlando",
     catPrecision: "Ukuqondisa Namezwi Adidekako",
@@ -1106,7 +1106,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "Με ποια σημασία χρησιμοποιείται η λέξη εδώ;",
     artistTitle: "Καλλιτέχνης ετυμολογίας",
     artistDesc: "Κυριολεκτική μετάφραση μιας αρχαίας ρίζας. Σύγχρονη λέξη;",
-    artistPrompt: "Ποια σύγχρονη αγγλική λέξη προήλθε από αυτή την αρχαία ρίζα;",
+    artistPrompt: "Ποια σύγχρονη λέξη προήλθε από αυτή την αρχαία ρίζα;",
     catNotebook: "Από το τετράδιό σου",
     catOrigin: "Προέλευση & Ιστορία",
     catPrecision: "Ακρίβεια & Παρόμοιες λέξεις",
@@ -1189,7 +1189,7 @@ export const COPY: Record<string, PlayT> = {
     lensPrompt: "بأي معنى تستخدم الكلمة هنا؟",
     artistTitle: "فنان الاشتقاق",
     artistDesc: "ترجمة حرفية لجذر قديم. الكلمة الحديثة؟",
-    artistPrompt: "أي كلمة إنجليزية حديثة نمت من هذا الجذر القديم؟",
+    artistPrompt: "أي كلمة حديثة نمت من هذا الجذر القديم؟",
     catNotebook: "من دفترك",
     catOrigin: "الأصل والتاريخ",
     catPrecision: "الدقة في الكلمات",
@@ -5388,10 +5388,11 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "truefalse" && <GameTrueFalse {...props} />}
           {/* One quiz card (the council, 2026-11-30): the quick quiz is the same quiz against a 60-second clock, a switch on its screen. */}
           {(stage.game === "quiz" || stage.game === "speed") && (
+            <><style>{QUIZ_CLOCK_CSS}</style>
             <button type="button" className={`wb-quiz-clock${stage.game === "speed" ? " is-on" : ""}`} aria-pressed={stage.game === "speed"} title={t.speedTitle} aria-label={t.speedTitle} onClick={() => setStage({ kind: "playing", game: stage.game === "speed" ? "quiz" : "speed" })}>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2M9.5 2.5h5" /></svg>
               <bdi>60</bdi>
-            </button>
+            </button></>
           )}
           {stage.game === "quiz" && <GameQuiz {...props} />}
           {stage.game === "fillblank" && <GameFillBlank {...props} />}
@@ -5715,7 +5716,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
               <ul className="wb-play-grid">{cards}</ul>
             </section>
           );
-          return <><div className="wb-play-top"><style>{PLAY_TOP_CSS}</style>
+          return <><div className="wb-play-top"><style>{PLAY_TOP_CSS}</style><LongTitleFit />
             {goalsOn ? (
               <>
                 <div className="wb-goals" role="tablist" aria-label={gc.q} style={{ "--wb-goal-n": goals.length + 1 } as React.CSSProperties}>
@@ -5859,7 +5860,38 @@ const FORT_IS_NEW = typeof Date !== "undefined" && new Date().getTime() < Date.U
 
 /** The fortress tile at the top of Games (2026-11-15). */
 /* The top of the games page sits on the same columns as the games below. */
+/** A card title too long for its one line (10 of 39 in Zulu were cut with "…", night QA 2026-12-27) gets
+ *  two lines, and its description two lines instead of three, so the band under the picture keeps its
+ *  height. Measured on screen, so every script and width is covered. */
+function LongTitleFit() {
+  useEffect(() => {
+    const run = () => {
+      document.querySelectorAll<HTMLElement>(".wb-play-card.has-cover").forEach((card) => {
+        const title = card.querySelector<HTMLElement>(".wb-play-card-title");
+        if (!title) return;
+        card.classList.remove("is-long-title");
+        if (title.scrollWidth > title.clientWidth + 1) card.classList.add("is-long-title");
+      });
+    };
+    run();
+    const late = window.setTimeout(run, 400);
+    window.addEventListener("resize", run);
+    return () => { window.clearTimeout(late); window.removeEventListener("resize", run); };
+  });
+  return null;
+}
+
+/* The 60-second clock of the quiz: a small switch in the top corner of the game. It lived in PLAY_TOP_CSS,
+   which only renders with the games menu, so inside the game the switch had no style (night QA 2026-12-27). */
+const QUIZ_CLOCK_CSS = `
+html body .wordbook .wb-quiz-clock { position: fixed; z-index: 70; top: calc(env(safe-area-inset-top, 0px) + 12px); left: 14px; display: inline-flex; align-items: center; gap: 5px; height: 44px; padding: 0 13px; border-radius: 999px; border: 0; background: #fffe; color: #14202b; font: inherit; font-size: 15px; font-weight: 800; box-shadow: 0 2px 8px #0003; cursor: pointer; }
+html body .wordbook .wb-quiz-clock.is-on { background: #ffd23f; color: #6b4e00; }
+`;
+
 const PLAY_TOP_CSS = `
+/* A title too long for one line: two lines, and the description two (LongTitleFit). */
+.wordbook .wb-play-card.has-cover.is-long-title .wb-play-card-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; font-size: 13.5px; }
+.wordbook .wb-play-card.has-cover.is-long-title .wb-play-card-desc { -webkit-line-clamp: 2; }
 .wb-play-top { display: grid; gap: 14px; margin: -12px 0 28px; }
 /* The topic tabs: one row, swiped sideways on a phone. */
 .wb-play-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -5912,9 +5944,6 @@ html[data-theme] .wordbook .wb-play-box-title { color: var(--ink, #172320); }
 /* A step of the path, on the corner of the card. */
 .wordbook .wb-play-grid li { position: relative; }
 .wordbook .wb-play-step { position: absolute; z-index: 2; top: 10px; inset-inline-start: 10px; padding: 2px 11px; border-radius: 999px; background: #ffd34d; color: #3b2a00; font-size: 13px; font-weight: 800; line-height: 1.5; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none; }
-/* The 60-second clock of the quiz: a small switch in the top corner of the game. */
-html body .wordbook .wb-quiz-clock { position: fixed; z-index: 70; top: calc(env(safe-area-inset-top, 0px) + 12px); left: 14px; display: inline-flex; align-items: center; gap: 5px; height: 44px; padding: 0 13px; border-radius: 999px; border: 0; background: #fffe; color: #14202b; font: inherit; font-size: 15px; font-weight: 800; box-shadow: 0 2px 8px #0003; cursor: pointer; }
-html body .wordbook .wb-quiz-clock.is-on { background: #ffd23f; color: #6b4e00; }
 /* Played today: a green tick on the corner of the picture. */
 .wordbook .wb-play-done { position: absolute; z-index: 3; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 16px; font-weight: 800; box-shadow: 0 2px 6px rgba(0,0,0,.25); pointer-events: none; }
 .wordbook .wb-play-grid li:has(.wb-fort-mine) .wb-play-done { inset-inline-end: auto; inset-inline-start: 10px; }
