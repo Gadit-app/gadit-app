@@ -14,7 +14,7 @@
  * אותיות", game id "jumpletters"): the same road, but each row holds letters,
  * and the player spells the word by hitting its letters in order (./jump/letters.ts).
  */
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { PlayWord } from "@/lib/play-engine";
 import { SESSION_SIZE, dirForLang } from "@/lib/play-engine";
 import type { Band } from "@/lib/grade-bands";
@@ -26,7 +26,7 @@ import { TTSButton } from "@/components/design/TTSButton";
 import { GameResult, type GameResultData } from "./GameResult";
 import type { PlayT } from "./GameQuiz";
 import { useFrozenPool } from "./use-frozen-pool";
-import { startJump, type JumpHandle, type JumpRound, type JumpWorld } from "./jump/engine";
+import { SKY_CLEAR, startJump, type JumpHandle, type JumpRound, type JumpWorld } from "./jump/engine";
 import { buildLetterSteps, buildLetterWords } from "./jump/letters";
 import JUMP_LANGS from "./jump-langs.json";
 
@@ -173,7 +173,7 @@ const CSS = `
 .gj-pill { background: rgba(255,255,255,.92); border-radius: 999px; padding: 6px 14px; font-weight: 800; font-size: 15px; color: #1F2937; box-shadow: 0 2px 10px rgba(0,0,0,.12); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .gj-title { margin-inline-end: auto; }
 .gj-exit { width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); box-shadow: 0 2px 10px rgba(0,0,0,.12); font-size: 20px; cursor: pointer; color: #1F2937; display: grid; place-items: center; }
-.gj-q { width: min(760px, 100%); background: rgba(255,255,255,.95); border-radius: 18px; padding: 10px 16px 12px; box-shadow: 0 6px 22px rgba(0,0,0,.14); text-align: center; pointer-events: auto; border: 3px solid transparent; transition: border-color .2s; }
+.gj-q { width: min(760px, 100%); background: rgba(255,255,255,.95); border-radius: 18px; padding: 10px 16px 12px; box-shadow: 0 6px 22px rgba(0,0,0,.14); text-align: center; pointer-events: auto; border: 3px solid transparent; transition: border-color .2s, transform .25s ease; }
 .gj-q.is-right { border-color: #22C55E; } .gj-q.is-wrong { border-color: #F97316; }
 .gj-ask { font-size: 14px; font-weight: 700; color: #0F766E; margin-bottom: 2px; }
 .gj-meaning { font-size: clamp(17px, 2.6vw, 22px); font-weight: 700; color: #111827; line-height: 1.35; display: inline; }
@@ -224,6 +224,8 @@ export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: {
   const canvas = useRef<HTMLCanvasElement | null>(null);
   const top = useRef<HTMLDivElement | null>(null);
   const handle = useRef<JumpHandle | null>(null);
+  const qRef = useRef<HTMLDivElement | null>(null);
+  const qDrop = useRef(0);
   const nqRef = useRef(nq);
   nqRef.current = nq;
 
@@ -296,6 +298,33 @@ export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [started, run, rounds, world]);
 
+  // The question sits just above the highest jump, near the blocks it asks
+  // about (Gadi 2026-12-27: on a tall phone it stayed at the top of the
+  // screen, far from the answers, and the eyes went up and down all the
+  // time). Its bottom is anchored there: a longer definition or the
+  // feedback line grows it upwards. On a short screen it stays under the bar.
+  const placeQ = () => {
+    const q = qRef.current, h = handle.current, cv = canvas.current, box = top.current;
+    if (!q || !h || !cv || !box) return;
+    // Layout offsets ignore the transform (and its transition), so this is where the card would be.
+    const natural = box.getBoundingClientRect().top + q.offsetTop + q.offsetHeight;
+    const road = cv.getBoundingClientRect().top + h.road();
+    const d = Math.max(0, Math.round(road - SKY_CLEAR * h.scale() - natural));
+    if (d === qDrop.current) return;
+    qDrop.current = d;
+    q.style.transform = d ? `translateY(${d}px)` : "";
+  };
+  useLayoutEffect(placeQ);
+  useEffect(() => {
+    if (!started) return;
+    let raf = 0;
+    // After the engine has fitted the new size (its own ResizeObserver).
+    const later = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => requestAnimationFrame(placeQ)); };
+    later();
+    window.addEventListener("resize", later);
+    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", later); };
+  }, [started, run]);
+
   // Space / Up / W jump; a held key jumps higher.
   useEffect(() => {
     if (!started || result) return;
@@ -324,7 +353,8 @@ export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: {
   const by = inventedBy(letters ? "jumpletters" : "jump", lang);
   const onDown = (e: React.PointerEvent) => {
     touch();
-    if ((e.target as HTMLElement).closest("[data-nojump]")) return;
+    // The question card sits over the sky above the road, so a tap on it jumps; its buttons do not.
+    if ((e.target as HTMLElement).closest("[data-nojump], button, a")) return;
     if (!started) return;
     handle.current?.press();
   };
@@ -343,7 +373,7 @@ export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: {
           <NiqqudToggle />
         </div>
         {started && cw && (
-          <div className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`} data-nojump>
+          <div ref={qRef} className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`}>
             <div className="gj-ask">{c.ask}</div>
             <div className="gj-meaning" dir="auto">{nq(shortMeaning(cw.meaning))}</div>{" "}
             <TTSButton text={cw.word} audioLang={cw.lang} useOpenAI ariaLabel={c.hear ?? cw.word} className="wb-word-act-icon wb-play-speak" />
@@ -363,7 +393,7 @@ export function GameJump({ pool, onExit, lang, t, band, kid, mode = "words" }: {
           </div>
         )}
         {started && r && (
-          <div className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`} data-nojump>
+          <div ref={qRef} className={`gj-q${fb ? (fb.right ? " is-right" : " is-wrong") : ""}`}>
             <div className="gj-ask">{c.ask}</div>
             <div className="gj-meaning" dir="auto">{nq(r.meaning)}</div>{" "}
             <TTSButton text={r.meaning} audioLang={r.lang} useOpenAI ariaLabel={r.meaning} className="wb-word-act-icon wb-play-speak" />

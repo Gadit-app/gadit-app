@@ -70,7 +70,17 @@ export type JumpOptions = {
   ev: JumpEvents;
 };
 
-export type JumpHandle = { press(): void; release(): void; pause(p: boolean): void; stop(): void };
+/** The sky the play needs above the road: the highest jump (about 210) with the
+ *  runner on top (74), and a little air. The question may sit right above it. */
+export const SKY_CLEAR = 300;
+
+export type JumpHandle = {
+  press(): void; release(): void; pause(p: boolean): void; stop(): void;
+  /** The road, in CSS pixels from the top of the canvas. */
+  road(): number;
+  /** CSS pixels per world unit. */
+  scale(): number;
+};
 
 type Block = { x: number; w: number; word: string; state: "idle" | "right" | "wrong" | "reveal"; bump: number };
 type Group = { round: number; start: number; blocks: Block[]; end: number; done: boolean };
@@ -499,5 +509,7 @@ export function startJump(canvas: HTMLCanvasElement, o: JumpOptions): JumpHandle
     release() { pressed = false; },
     pause(v) { paused = v; last = performance.now(); },
     stop() { stopped = true; cancelAnimationFrame(raf); ro.disconnect(); },
+    road: () => G * s,
+    scale: () => s,
   };
 }
