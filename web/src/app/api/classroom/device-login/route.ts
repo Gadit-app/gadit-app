@@ -1,14 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requestIp, limitCount, limitBump } from "@/lib/rate-limit";
-import { checkDevice, classroomToken, createDevice, ensureClassroomAccount, redeemLoginCode } from "@/lib/classroom-device";
+import { checkDevice, classroomToken, createDevice, ensureClassroomAccount, redeemLoginCode, schoolOfCode } from "@/lib/classroom-device";
 
 /**
  * POST /api/classroom/device-login  (no sign-in: the computer has none yet)
  *
  * Two ways in for a classroom computer (Gadi 2026-12-13):
- *   { code, name? }               a 6 digit code from the principal's dashboard
- *                                  (single use, 15 minutes). Approves this
- *                                  computer: → { token, deviceId, secret, schoolId }
+ *   { code, name? }               the school's code, 8 digits, permanent (Gadi
+ *                                  2026-12-28: typed once on each computer), or
+ *                                  an older 6 digit one-time code (15 minutes).
+ *                                  Approves this computer:
+ *                                  → { token, deviceId, secret, schoolId }
  *   { schoolId, deviceId, secret } a computer approved before, signing in again
  *                                  (after signing out, or the next school day):
  *                                  → { token, schoolId }
@@ -57,12 +59,20 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ token: await classroomToken(schoolId), schoolId }, { headers: noStore });
     }
 
-    // A new computer with a code from the dashboard.
+    // A new computer with the school's code (or an older one-time code).
     const code = typeof b.code === "string" ? b.code.replace(/\D/g, "") : "";
-    if (!/^\d{6}$/.test(code)) return fail("invalid_code", 400);
-    const used = await redeemLoginCode(code);
-    if ("error" in used) return fail(used.error, used.error === "code_expired" ? 410 : 404);
-    const schoolId = used.schoolId;
+    let schoolId: string;
+    if (/^\d{8}$/.test(code)) {
+      const sid = await schoolOfCode(code);
+      if (!sid) return fail("code_not_found", 404);
+      schoolId = sid;
+    } else if (/^\d{6}$/.test(code)) {
+      const used = await redeemLoginCode(code);
+      if ("error" in used) return fail(used.error, used.error === "code_expired" ? 410 : 404);
+      schoolId = used.schoolId;
+    } else {
+      return fail("invalid_code", 400);
+    }
     const name = (typeof b.name === "string" ? b.name : "").replace(/\s+/g, " ").trim().slice(0, 40);
     await ensureClassroomAccount(schoolId);
     const { deviceId, secret } = await createDevice(schoolId, name);

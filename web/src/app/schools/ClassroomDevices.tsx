@@ -7,11 +7,11 @@ import { classroomCopy } from "@/lib/classroom-i18n";
 import { DEFAULT_CLASSROOM_HOURS, hhmmToMinute, minuteToHHMM, type ClassroomHours } from "@/lib/classroom-account";
 
 /**
- * "מחשבי הכיתות" on the principal's dashboard (2026-12-13): approve a
- * classroom computer with a 6 digit code (single use, 15 minutes), see the
- * approved computers and remove one, and the optional school hours (Israel
- * time) outside which the computers do not open. Data:
- * /api/schools/classroom-devices.
+ * "מחשבי הכיתות" on the principal's dashboard (2026-12-13): the school's code
+ * (Gadi 2026-12-28: one permanent code, typed once on each classroom
+ * computer; it can be replaced), the approved computers with a way to remove
+ * one, and the optional school hours (Israel time) outside which the
+ * computers do not open. Data: /api/schools/classroom-devices.
  */
 
 type Device = { id: string; name: string; createdAt: string; lastSeenAt: string | null };
@@ -33,8 +33,8 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
   const c = classroomCopy(lang);
   const [devices, setDevices] = useState<Device[] | null>(null);
   const [hours, setHours] = useState<ClassroomHours>(DEFAULT_CLASSROOM_HOURS);
-  const [code, setCode] = useState<{ code: string; expiresAt: number } | null>(null);
-  const [now, setNow] = useState(() => Date.now());
+  const [schoolCode, setSchoolCode] = useState("");
+  const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [savedNote, setSavedNote] = useState(false);
@@ -43,8 +43,7 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
 
   const call = useCallback((method: "GET" | "POST", body?: unknown) => devicesApi(user, method, body), [user]);
 
-  // The list and the hours; again (reloadN) while a code waits to be used.
-  const [reloadN, setReloadN] = useState(0);
+  // The list, the hours and the school's code.
   useEffect(() => {
     if (!user) return;
     let alive = true;
@@ -53,6 +52,7 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
         const j = await devicesApi(user, "GET");
         if (!alive) return;
         setDevices((j.devices as Device[]) ?? []);
+        setSchoolCode(typeof j.schoolCode === "string" ? j.schoolCode : "");
         const h = (j.hours as ClassroomHours) ?? DEFAULT_CLASSROOM_HOURS;
         setHours(h);
         setFrom(minuteToHHMM(h.startMinute));
@@ -62,27 +62,30 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
       }
     })();
     return () => { alive = false; };
-  }, [user, reloadN]);
+  }, [user]);
 
-  // The code's countdown, and the list again once it was used.
-  useEffect(() => {
-    if (!code) return;
-    const t = window.setInterval(() => setNow(Date.now()), 15_000);
-    const r = window.setInterval(() => setReloadN((n) => n + 1), 20_000);
-    return () => { window.clearInterval(t); window.clearInterval(r); };
-  }, [code]);
-
-  async function newCode() {
+  async function replaceCode() {
+    if (!window.confirm(c.replaceConfirm)) return;
     setBusy(true);
     setErr("");
     try {
-      const j = await call("POST", { action: "code" });
-      setCode({ code: String(j.code), expiresAt: Number(j.expiresAt) });
-      setNow(Date.now());
+      const j = await call("POST", { action: "newSchoolCode" });
+      setSchoolCode(String(j.schoolCode ?? ""));
+      setCopied(false);
     } catch {
       setErr(c.error);
     } finally {
       setBusy(false);
+    }
+  }
+
+  async function copyCode() {
+    try {
+      await navigator.clipboard.writeText(schoolCode);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2500);
+    } catch {
+      /* the code is on the screen to read */
     }
   }
 
@@ -114,7 +117,6 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
     const d = new Date(iso);
     return Number.isNaN(d.getTime()) ? "" : d.toLocaleString(lang === "he" ? "he-IL" : "en-GB", { day: "numeric", month: "numeric", year: "2-digit", hour: "2-digit", minute: "2-digit" });
   };
-  const minsLeft = code ? Math.ceil((code.expiresAt - now) / 60_000) : 0;
   const startM = hhmmToMinute(from);
   const endM = hhmmToMinute(to);
   const hoursValid = startM !== null && endM !== null && endM > startM && hours.days.length > 0;
@@ -125,18 +127,17 @@ export function ClassroomDevices({ lang, dir }: { lang: string; dir: "rtl" | "lt
       <h2 className="cd-h2">{c.devTitle}</h2>
       <p className="cd-sub">{c.devSub}</p>
 
-      <div className="cd-approve">
-        <button type="button" className="cd-btn" onClick={() => void newCode()} disabled={busy}>{c.approveBtn}</button>
-        {code && (minsLeft > 0 ? (
-          <div className="cd-code-box">
-            <div className="cd-code" dir="ltr">{code.code.slice(0, 3)} {code.code.slice(3)}</div>
-            <p className="cd-code-how">{c.codeHow}</p>
-            <p className="cd-code-left">{c.codeLeft(minsLeft)}</p>
+      {schoolCode && (
+        <div className="cd-code-box">
+          <div className="cd-code-head">{c.schoolCodeHead}</div>
+          <div className="cd-code" dir="ltr">{schoolCode.slice(0, 4)} {schoolCode.slice(4)}</div>
+          <p className="cd-code-how">{c.schoolCodeHow}</p>
+          <div className="cd-code-actions">
+            <button type="button" className="cd-btn" onClick={() => void copyCode()}>{copied ? c.codeCopied : c.copyCode}</button>
+            <button type="button" className="cd-link" onClick={() => void replaceCode()} disabled={busy}>{c.replaceCode}</button>
           </div>
-        ) : (
-          <p className="cd-code-left">{c.codeGone}</p>
-        ))}
-      </div>
+        </div>
+      )}
 
       <h3 className="cd-h3">{c.listTitle}</h3>
       {devices === null ? null : devices.length === 0 ? (
@@ -200,13 +201,15 @@ const CSS = `
 .cd-h3{font-size:16px;font-weight:800;margin:20px 0 8px}
 .cd-sub{color:var(--ink-muted,#4B5563);font-size:15px;line-height:1.55;margin:0 0 14px}
 .cd-sub.small{font-size:14px;margin-bottom:10px}
-.cd-approve{display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px}
 .cd-btn{border:none;background:#0EA5A5;color:#fff;font:inherit;font-weight:800;font-size:15.5px;padding:12px 20px;border-radius:12px;cursor:pointer}
 .cd-btn:disabled{opacity:.6}
-.cd-code-box{background:#F0FDFA;border:1.5px dashed #0EA5A5;border-radius:14px;padding:12px 18px}
-.cd-code{font-size:34px;font-weight:800;letter-spacing:.12em;font-variant-numeric:tabular-nums;color:#0E7490;text-align:center}
-.cd-code-how{font-size:14px;margin:6px 0 2px;color:var(--ink,#111827)}
-.cd-code-left{font-size:13.5px;color:var(--ink-muted,#4B5563);margin:0}
+.cd-code-box{background:#F0FDFA;border:1.5px dashed #0EA5A5;border-radius:14px;padding:14px 18px;max-width:520px}
+.cd-code-head{font-size:14px;font-weight:800;color:#0E7490}
+.cd-code{font-size:34px;font-weight:800;letter-spacing:.12em;font-variant-numeric:tabular-nums;color:#0E7490;text-align:center;margin:4px 0}
+.cd-code-how{font-size:14px;line-height:1.55;margin:4px 0 12px;color:var(--ink,#111827)}
+.cd-code-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.cd-link{border:none;background:transparent;font:inherit;font-size:14px;color:#0E7490;text-decoration:underline;cursor:pointer;padding:0}
+.cd-link:disabled{opacity:.6}
 .cd-empty{color:var(--ink-muted,#6B7280);font-size:14.5px;margin:0}
 .cd-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .cd-row{display:flex;align-items:center;gap:12px;border:1px solid var(--rule,#E5E7EB);border-radius:12px;padding:10px 14px}

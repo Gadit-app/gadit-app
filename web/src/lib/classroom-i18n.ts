@@ -67,10 +67,12 @@ export type ClassroomCopy = {
   // The principal's section
   devTitle: string;
   devSub: string;
-  approveBtn: string;
-  codeHow: string;
-  codeLeft: (min: number) => string;
-  codeGone: string;
+  schoolCodeHead: string;
+  schoolCodeHow: string;
+  copyCode: string;
+  codeCopied: string;
+  replaceCode: string;
+  replaceConfirm: string;
   listTitle: string;
   noDevices: string;
   approvedOn: string;
@@ -100,14 +102,14 @@ export type ClassroomCopy = {
 
 const he: ClassroomCopy = {
   deviceTitle: "החשבון הזה פתוח רק במחשבי בית הספר",
-  deviceBody: "המחשב הזה לא מאושר, או שהאישור שלו הוסר. כדי לעבוד איתו בכיתה, בקשו מהנהלת בית הספר קוד חדש.",
+  deviceBody: "המחשב הזה לא מאושר, או שהאישור שלו הוסר. כדי לעבוד איתו בכיתה, הקלידו בו שוב את קוד בית הספר.",
   hoursTitle: "החשבון הזה פתוח רק בשעות בית הספר",
   hoursBody: "הנהלת בית הספר קבעה באילו ימים ושעות מחשבי הכיתות פתוחים. נתראה בשיעור הבא.",
   toLogin: "כניסה למחשב הכיתה",
   close: "סגירה",
   loginTitle: "כניסה למחשב הכיתה",
-  loginSub: "הקלידו את הקוד בן 6 הספרות מלוח הבקרה של בית הספר. הקוד פעיל 15 דקות ומשמש פעם אחת.",
-  codeLabel: "הקוד מלוח הבקרה",
+  loginSub: "הקלידו את קוד בית הספר. מקלידים אותו פעם אחת, והמחשב הזה נשאר מאושר.",
+  codeLabel: "קוד בית הספר",
   nameLabel: "שם המחשב (לא חובה)",
   namePh: "למשל כיתה ד1",
   submit: "כניסה",
@@ -115,8 +117,8 @@ const he: ClassroomCopy = {
   knownTitle: "המחשב הזה כבר מאושר",
   knownSub: "אפשר להיכנס ל-Gadit של בית הספר בלי קוד.",
   knownBtn: "כניסה ל-Gadit של בית הספר",
-  useCode: "כניסה עם קוד חדש",
-  errNotFound: "הקוד לא נמצא. בדקו את הספרות ונסו שוב.",
+  useCode: "כניסה עם קוד בית הספר",
+  errNotFound: "הקוד לא נמצא. בדקו את הספרות, או בקשו את הקוד מהנהלת בית הספר.",
   errExpired: "תוקף הקוד פג. בקשו קוד חדש מהנהלת בית הספר.",
   errTooMany: "היו יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.",
   errGeneric: "משהו השתבש. נסו שוב.",
@@ -154,11 +156,13 @@ const he: ClassroomCopy = {
   schoolsOnly: "העמוד הזה פתוח לבתי ספר שעובדים עם Gadit",
   noLevels: "הנהלת בית הספר עוד לא בחרה את סוג בית הספר. אחרי הבחירה יופיעו כאן המקצועות והנושאים.",
   devTitle: "מחשבי הכיתות",
-  devSub: "רק מחשב שאישרתם כאן נכנס ל-Gadit של בית הספר. מחוץ לבית הספר החשבון הזה לא נפתח.",
-  approveBtn: "אישור מחשב חדש",
-  codeHow: "במחשב הכיתה, פתחו את gadit.app/class-login והקלידו את הקוד.",
-  codeLeft: (min) => (min <= 1 ? "הקוד פעיל עוד דקה, לשימוש אחד." : `הקוד פעיל עוד ${min} דקות, לשימוש אחד.`),
-  codeGone: "תוקף הקוד פג. צרו קוד חדש.",
+  devSub: "קוד אחד לכל מחשבי הכיתות. מקלידים אותו פעם אחת בכל מחשב, והמחשב נשאר מאושר.",
+  schoolCodeHead: "קוד בית הספר",
+  schoolCodeHow: "במחשב הכיתה פותחים את gadit.app/class-login ומקלידים את הקוד. הקוד קבוע. שמרו אותו בתוך צוות בית הספר.",
+  copyCode: "העתקת הקוד",
+  codeCopied: "הקוד הועתק",
+  replaceCode: "החלפת הקוד",
+  replaceConfirm: "להחליף את קוד בית הספר? מחשבים שכבר אושרו ימשיכו לעבוד. מחשב חדש ייכנס רק עם הקוד החדש.",
   listTitle: "מחשבים מאושרים",
   noDevices: "עוד לא אישרתם מחשבים.",
   approvedOn: "אושר",
@@ -187,14 +191,14 @@ const he: ClassroomCopy = {
 
 const en: ClassroomCopy = {
   deviceTitle: "This account opens only on the school's computers",
-  deviceBody: "This computer is not approved, or its approval was removed. To use it in class, ask the school office for a new code.",
+  deviceBody: "This computer is not approved, or its approval was removed. To use it in class, type the school code on it again.",
   hoursTitle: "This account opens only during school hours",
   hoursBody: "The school chose the days and hours when the classroom computers are open. See you in the next lesson.",
   toLogin: "Classroom computer sign-in",
   close: "Close",
   loginTitle: "Classroom computer sign-in",
-  loginSub: "Type the 6 digit code from the school dashboard. The code works for 15 minutes, once.",
-  codeLabel: "Code from the dashboard",
+  loginSub: "Type the school code. You type it once, and this computer stays approved.",
+  codeLabel: "School code",
   nameLabel: "Computer name (optional)",
   namePh: "For example Class 4A",
   submit: "Sign in",
@@ -202,8 +206,8 @@ const en: ClassroomCopy = {
   knownTitle: "This computer is already approved",
   knownSub: "You can open the school's Gadit without a code.",
   knownBtn: "Open the school's Gadit",
-  useCode: "Sign in with a new code",
-  errNotFound: "We could not find that code. Check the digits and try again.",
+  useCode: "Sign in with the school code",
+  errNotFound: "We could not find that code. Check the digits, or ask the school office for the code.",
   errExpired: "That code has expired. Ask the school office for a new one.",
   errTooMany: "Too many tries. Please try again in 15 minutes.",
   errGeneric: "Something went wrong. Please try again.",
@@ -241,11 +245,13 @@ const en: ClassroomCopy = {
   schoolsOnly: "This page is open to schools that work with Gadit",
   noLevels: "The school office has not picked the school type yet. Subjects and topics appear here once it does.",
   devTitle: "Classroom computers",
-  devSub: "Only a computer you approve here can open the school's Gadit. Outside school this account does not open.",
-  approveBtn: "Approve a new computer",
-  codeHow: "On the classroom computer, open gadit.app/class-login and type the code.",
-  codeLeft: (min) => (min <= 1 ? "The code works for 1 more minute, once." : `The code works for ${min} more minutes, once.`),
-  codeGone: "The code has expired. Make a new one.",
+  devSub: "One code for all the classroom computers. Type it once on each computer, and the computer stays approved.",
+  schoolCodeHead: "School code",
+  schoolCodeHow: "On the classroom computer, open gadit.app/class-login and type the code. The code stays the same. Keep it within the school staff.",
+  copyCode: "Copy the code",
+  codeCopied: "Code copied",
+  replaceCode: "Replace the code",
+  replaceConfirm: "Replace the school code? Computers already approved keep working. A new computer will need the new code.",
   listTitle: "Approved computers",
   noDevices: "You have not approved any computer yet.",
   approvedOn: "Approved",

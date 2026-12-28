@@ -1,13 +1,17 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { cleanClassroomHours, isClassroomUid } from "@/lib/classroom-account";
-import { createLoginCode, ensureClassroomAccount, listDevices, removeDevice, schoolClassroomHours } from "@/lib/classroom-device";
+import { createLoginCode, ensureClassroomAccount, listDevices, removeDevice, schoolClassroomHours, schoolCode } from "@/lib/classroom-device";
 
 /**
  * The school's classroom computers, for the principal (Gadi 2026-12-13).
  *
- * GET  (Bearer, school owner) → { devices: [{ id, name, createdAt, lastSeenAt }], hours }
+ * GET  (Bearer, school owner) → { devices: [{ id, name, createdAt, lastSeenAt }], hours, schoolCode }
+ *                                 schoolCode: the school's permanent 8 digit code
+ *                                 (made here on first view, Gadi 2026-12-28)
  * POST (Bearer, school owner)
+ *   { action: "newSchoolCode" }      → { schoolCode }  a new code; the old one stops,
+ *                                       computers already approved keep working
  *   { action: "code" }               → { code, expiresAt }  a single-use 6 digit
  *                                       code for /class-login, 15 minutes. Makes
  *                                       the classroom account on first use.
@@ -39,8 +43,8 @@ async function owner(req: NextRequest): Promise<{ schoolId: string; name: string
 export async function GET(req: NextRequest) {
   const o = await owner(req);
   if (o instanceof NextResponse) return o;
-  const [devices, hours] = await Promise.all([listDevices(o.schoolId), schoolClassroomHours(o.schoolId)]);
-  return NextResponse.json({ devices, hours }, { headers: { "Cache-Control": "private, no-store" } });
+  const [devices, hours, code] = await Promise.all([listDevices(o.schoolId), schoolClassroomHours(o.schoolId), schoolCode(o.schoolId)]);
+  return NextResponse.json({ devices, hours, schoolCode: code }, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 export async function POST(req: NextRequest) {
@@ -52,6 +56,10 @@ export async function POST(req: NextRequest) {
     await ensureClassroomAccount(o.schoolId, o.name);
     const { code, expiresAt } = await createLoginCode(o.schoolId, o.schoolId);
     return NextResponse.json({ code, expiresAt }, { headers: { "Cache-Control": "private, no-store" } });
+  }
+  if (b.action === "newSchoolCode") {
+    await ensureClassroomAccount(o.schoolId, o.name);
+    return NextResponse.json({ schoolCode: await schoolCode(o.schoolId, true) }, { headers: { "Cache-Control": "private, no-store" } });
   }
   if (b.action === "remove") {
     await removeDevice(o.schoolId, String(b.deviceId ?? ""));

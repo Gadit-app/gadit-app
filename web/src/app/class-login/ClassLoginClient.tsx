@@ -15,8 +15,9 @@ type Status = "idle" | "busy" | "error" | "hours";
 
 /**
  * /class-login: a classroom computer signs in to the school's Gadit
- * (2026-12-13). A new computer types the 6 digit code from the principal's
- * dashboard (and an optional name, "כיתה ד1"); our server approves it and
+ * (2026-12-13). A new computer types the school's code from the principal's
+ * dashboard (8 digits, permanent since 2026-12-28; an older 6 digit one-time
+ * code still works) and an optional name, "כיתה ד1"; our server approves it and
  * returns a custom token for the school's classroom account plus this
  * computer's id and secret, kept in localStorage. A computer approved before
  * signs in again with one tap, no code.
@@ -58,7 +59,7 @@ export function ClassLoginClient() {
   async function submitCode(e?: React.FormEvent) {
     e?.preventDefault();
     const digits = code.replace(/\D/g, "");
-    if (digits.length !== 6) { setErr(c.errNotFound); setStatus("error"); return; }
+    if (digits.length !== 6 && digits.length !== 8) { setErr(c.errNotFound); setStatus("error"); return; }
     setStatus("busy");
     setErr("");
     try {
@@ -142,10 +143,10 @@ export function ClassLoginClient() {
                     dir="ltr"
                     inputMode="numeric"
                     autoComplete="one-time-code"
-                    maxLength={7}
+                    maxLength={9}
                     value={code}
                     onChange={(e) => setCode(e.target.value.replace(/[^\d ]/g, ""))}
-                    placeholder="000000"
+                    placeholder="0000 0000"
                     autoFocus
                   />
                 </label>
@@ -153,7 +154,7 @@ export function ClassLoginClient() {
                   {c.nameLabel}
                   <input className="cl-input" dir="rtl" value={name} maxLength={40} onChange={(e) => setName(e.target.value)} placeholder={c.namePh} />
                 </label>
-                <button type="submit" className="cl-btn" disabled={status === "busy" || code.replace(/\D/g, "").length !== 6}>
+                <button type="submit" className="cl-btn" disabled={status === "busy" || ![6, 8].includes(code.replace(/\D/g, "").length)}>
                   {status === "busy" ? c.signingIn : c.submit}
                 </button>
                 {err && <p className="cl-err" role="alert">{err}</p>}
@@ -176,7 +177,7 @@ const CSS = `
 .cl-sub{font-size:15.5px;line-height:1.6;color:var(--ink-muted,#4B5563);margin:0 0 20px}
 .cl-form{display:flex;flex-direction:column;gap:14px;text-align:start}
 .cl-label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--ink-soft,#374151)}
-.cl-code{font:inherit;font-size:32px;font-weight:800;letter-spacing:.35em;text-align:center;padding:12px;border:1.5px solid var(--rule,#D1D5DB);border-radius:14px;background:var(--surface,#fff);color:var(--ink,#111827);font-variant-numeric:tabular-nums}
+.cl-code{font:inherit;font-size:32px;font-weight:800;letter-spacing:.2em;text-align:center;padding:12px;border:1.5px solid var(--rule,#D1D5DB);border-radius:14px;background:var(--surface,#fff);color:var(--ink,#111827);font-variant-numeric:tabular-nums}
 .cl-input{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--rule,#D1D5DB);border-radius:12px;background:var(--surface,#fff);color:var(--ink,#111827)}
 .cl-code:focus,.cl-input:focus{outline:none;border-color:#0EA5A5;box-shadow:0 0 0 3px rgba(14,165,165,.15)}
 .cl-btn{border:none;background:#0EA5A5;color:#fff;font:inherit;font-weight:800;font-size:17px;padding:14px 22px;border-radius:14px;cursor:pointer;min-height:52px;width:100%}

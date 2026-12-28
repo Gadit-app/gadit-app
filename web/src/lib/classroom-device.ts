@@ -18,6 +18,8 @@ import {
  *                                    createdAt, lastSeenAt }. Only a SHA-256
  *                                    of its secret is stored.
  *   schools/{sid}.classroomHours     optional school hours (Israel time)
+ *   schools/{sid}.classroomCode      the school's code (8 digits, permanent)
+ *   classroomSchoolCodes/{code}      { schoolId, createdAt }, to look it up
  *   schools/{sid}/classActivity/{classId}__{day}
  *                                    what a class practised on the classroom
  *                                    account: games, reads, words, lastAt
@@ -117,6 +119,48 @@ export async function redeemLoginCode(code: string): Promise<{ schoolId: string 
     if (Number(snap.get("expiresAt")) < Date.now()) return { error: "code_expired" as const };
     return { schoolId: String(snap.get("schoolId")) };
   });
+}
+
+// ── The school's code ───────────────────────────────────────────────────
+// Gadi 2026-12-28: one code for all the school's classroom computers, typed
+// once on each computer, which then stays approved. It does not expire and
+// is not used up; the principal can replace it (computers already approved
+// keep working). 8 digits, so it never looks like a 6 digit one-time code.
+
+export const SCHOOL_CODE_RE = /^\d{8}$/;
+
+/** The school's code, made on first use. replace: a new code, the old one stops. */
+export async function schoolCode(schoolId: string, replace = false): Promise<string> {
+  const schoolRef = db().collection("schools").doc(schoolId);
+  const col = db().collection("classroomSchoolCodes");
+  for (let i = 0; i < 8; i++) {
+    const fresh = String(crypto.randomInt(10_000_000, 100_000_000));
+    try {
+      return await db().runTransaction(async (tx) => {
+        const [school, taken] = await Promise.all([tx.get(schoolRef), tx.get(col.doc(fresh))]);
+        const cur = String(school.get("classroomCode") ?? "");
+        if (!replace && SCHOOL_CODE_RE.test(cur)) return cur;
+        if (taken.exists) throw new Error("taken");
+        tx.set(col.doc(fresh), { schoolId, createdAt: new Date().toISOString() });
+        tx.set(schoolRef, { classroomCode: fresh }, { merge: true });
+        if (SCHOOL_CODE_RE.test(cur)) tx.delete(col.doc(cur));
+        return fresh;
+      });
+    } catch (e) {
+      if ((e as Error).message !== "taken") throw e;
+    }
+  }
+  throw new Error("no_free_code");
+}
+
+/** The school whose CURRENT code this is, or null. */
+export async function schoolOfCode(code: string): Promise<string | null> {
+  if (!SCHOOL_CODE_RE.test(code)) return null;
+  const hit = await db().collection("classroomSchoolCodes").doc(code).get();
+  const schoolId = hit.exists ? String(hit.get("schoolId") ?? "") : "";
+  if (!schoolId) return null;
+  const school = await db().collection("schools").doc(schoolId).get();
+  return school.exists && school.get("classroomCode") === code ? schoolId : null;
 }
 
 // ── Devices ─────────────────────────────────────────────────────────────
