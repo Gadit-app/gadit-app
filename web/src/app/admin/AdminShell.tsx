@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { AdminContextProvider, type AdminLang } from "./admin-context";
+import { useAuth } from "@/lib/auth-context";
 
 /**
  * AdminShell — the persistent chrome that wraps every /admin/* page.
@@ -23,6 +24,9 @@ import { AdminContextProvider, type AdminLang } from "./admin-context";
 
 const SECRET_KEY = "gadit_admin_secret_v1";
 const ADMIN_LANG_KEY = "gadit_admin_lang_v1";
+/** Set for this tab after "sign out" so the owner's automatic unlock does
+ *  not reopen the dashboard straight away. */
+const NO_AUTO_KEY = "gadit_admin_noauto_v1";
 
 const STRINGS = {
   en: {
@@ -208,6 +212,11 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   const [secret, setSecret] = useState<string | null>(null);
   const [adminLang, setAdminLang] = useState<AdminLang>("en");
   const [mounted, setMounted] = useState(false);
+  // The site owner signed in with his own account opens the dashboard without
+  // typing the secret (Gadi 2026-12-28): the server checks the account and
+  // hands back the secret (/api/admin/owner-unlock). Anyone else sees the form.
+  const { user, loading: authLoading } = useAuth();
+  const [autoDone, setAutoDone] = useState(false);
   const pathname = usePathname() ?? "/admin";
 
   useEffect(() => {
@@ -219,6 +228,34 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
     setMounted(true);
   }, []);
 
+  const noAuto = mounted && typeof window !== "undefined" && !!sessionStorage.getItem(NO_AUTO_KEY);
+  const ownerCheck = mounted && !secret && !autoDone && !authLoading && !!user && !noAuto;
+
+  useEffect(() => {
+    if (!ownerCheck || !user) return;
+    let cancelled = false;
+    (async () => {
+      try {
+        const token = await user.getIdToken();
+        const res = await fetch("/api/admin/owner-unlock", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${token}` },
+          cache: "no-store",
+        });
+        const j = res.ok ? ((await res.json()) as { secret?: string }) : null;
+        if (!cancelled && j?.secret) {
+          localStorage.setItem(SECRET_KEY, j.secret);
+          setSecret(j.secret);
+        }
+      } catch {
+        /* the form below still works */
+      } finally {
+        if (!cancelled) setAutoDone(true);
+      }
+    })();
+    return () => { cancelled = true; };
+  }, [ownerCheck, user]);
+
   const toggleLang = () => {
     const next: AdminLang = adminLang === "en" ? "he" : "en";
     setAdminLang(next);
@@ -226,7 +263,10 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   };
 
   const signOut = () => {
-    if (typeof window !== "undefined") localStorage.removeItem(SECRET_KEY);
+    if (typeof window !== "undefined") {
+      localStorage.removeItem(SECRET_KEY);
+      sessionStorage.setItem(NO_AUTO_KEY, "1");
+    }
     setSecret(null);
   };
 
@@ -243,7 +283,9 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   // Avoid SSR/CSR mismatch: render nothing until we've hydrated and
   // decided whether to show the gate or the dashboard. A flash of the
   // wrong layout for one frame reads worse than a brief blank.
-  if (!mounted) {
+  // Blank (not the form) while we learn whether this is the owner, so the
+  // owner never sees the secret form flash before the dashboard opens.
+  if (!mounted || (!secret && authLoading) || ownerCheck) {
     return (
       <main
         style={{
