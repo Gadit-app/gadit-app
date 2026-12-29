@@ -11,8 +11,8 @@
  * public/school-guide/he/<id>.mp4 with a poster <id>.jpg.
  */
 
-/** Off until Gadi approves the videos and the wording. ?preview=1 shows it. */
-export const SCHOOL_GUIDE_OPEN = false;
+/** Open since 2026-12-29 (Gadi approved the videos with the clearer screens). */
+export const SCHOOL_GUIDE_OPEN = true;
 
 export type GuideSection = "setup" | "start" | "lesson" | "follow";
 export type GuideWho = "principal" | "teacher";
@@ -51,7 +51,7 @@ export const GUIDE_LESSONS: GuideLesson[] = [
 export const GUIDE_READY = new Set<string>(GUIDE_LESSONS.map((l) => l.id));
 
 // Bump when a video or poster file is replaced, so browsers and the service worker fetch the new one.
-const GUIDE_V = "1";
+const GUIDE_V = "2";
 
 export const guideVideo = (id: string) => `/school-guide/he/${id}.mp4?v=${GUIDE_V}`;
 export const guidePoster = (id: string) => `/school-guide/he/${id}.jpg?v=${GUIDE_V}`;
