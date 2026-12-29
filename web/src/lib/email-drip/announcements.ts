@@ -147,4 +147,25 @@ Choose right away or one daily summary, and what to hear about, in the [parent b
     sendAt: "2026-10-29T09:00:00+02:00",
     approved: true,
   },
+  {
+    // Tom's two-minute video (Gadi 2026-12-29: families pay and don't use
+    // Gadit because they don't know what they have; one canceled a trial with
+    // "I didn't use it enough"). Family owners on the Hebrew interface: the
+    // video is Hebrew and speaks to parents. The picture opens /watch.
+    id: "2026-12-tom-video",
+    audience: "family",
+    ctaPath: "/watch",
+    langs: ["he"],
+    he: {
+      subject: "שתי דקות: כל מה שיש לכם ב-Gadit",
+      heading: "",
+      body: "היי {שם},\n\nהכנו סרטון קצר, שתי דקות, שמראה מה אפשר לעשות ב-Gadit.\n\n[![צפו בסרטון](/fam/video/parents-he-email.jpg?v=1)](/watch)\n\n## מה תראו בסרטון\n- מצלמים דף מהספר, ולוחצים על כל מילה שלא ברורה.\n- כשכל הטקסט קשה, רואים כל שורה גם בשפה פשוטה.\n- בסוף הקריאה, בדיקת הבנה קצרה.\n- לפני הכתבה או מבחן, הילד מתרגל לבד.\n- בלוח ההורים רואים מה כל ילד חיפש, למד ותרגל.\n\nהכל כבר פתוח במנוי שלכם.",
+      ctaText: "לצפייה בסרטון",
+      next: "יש שאלה? פשוט עונים למייל הזה, אנחנו כאן.",
+      closing: "",
+      signature: "גדי והצוות של Gadit",
+    },
+    // Not sent (langs: he only); kept for the type and a later English video.
+    en: C("Two minutes: everything you have in Gadit", "Hi {name},\n\nWe made a short video showing what you can do in Gadit.", "Watch the video"),
+  },
 ];

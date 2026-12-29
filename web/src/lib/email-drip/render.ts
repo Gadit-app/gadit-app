@@ -10,6 +10,8 @@
  *   [text](/family)       → a link with that text; a path starting with "/"
  *                           opens that screen on gadit.app (in the email's
  *                           language), a full https:// address is used as is
+ *   [![alt](/img.jpg)](/watch) → a picture (a file on gadit.app or a full
+ *                           address) that opens the link, on its own line
  *   blank line            → new paragraph
  * Latin runs (Gadit, ChatGPT, ...) are auto-isolated in RTL so brand names
  * don't scramble the Hebrew word order.
@@ -129,6 +131,16 @@ export function mdLiteToHtml(he: LangArg, body: string): string {
     const block = raw.trim();
     if (!block) continue;
     const lines = block.split("\n");
+    // A picture that opens a link (2026-12-29: the cover of Tom's video, which
+    // opens the video page). Pictures are files on the site, never translated.
+    const pic = block.match(/^\[!\[([^\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)$/);
+    if (pic) {
+      const L = loc(he);
+      const img = pic[2].startsWith("/") ? `${SITE}${pic[2]}` : pic[2];
+      const to = pic[3].startsWith("/") ? `${SITE}${L.prefix}${pic[3] === "/" && L.prefix ? "" : pic[3]}` : pic[3];
+      out.push(`<div style="margin:4px 0 22px;text-align:center;"><a href="${payifyUrl(to)}"><img src="${img}" alt="${esc(pic[1])}" width="560" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:14px;margin:0 auto;"></a></div>`);
+      continue;
+    }
     // A block whose lines are ALL step markers → an ordered list.
     if (lines.every((l) => STEP_RE.test(l))) {
       out.push(OL(he, lines.map((l) => inline(he, l.replace(STEP_RE, "$1")))));
