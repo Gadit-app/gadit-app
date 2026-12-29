@@ -59,7 +59,7 @@ const ANGLES: Angle[] = ["vocab", "relief", "anxiety", "safe"];
  *  2026-12-29, the vertical general version (Gadi: "the second section").
  *  Bump FAM_VIDEO_V with a new file. */
 const FAM_VIDEO_OPEN = true;
-const FAM_VIDEO_V = 5;
+const FAM_VIDEO_V = 6;
 
 /* ────────────────────────── copy ────────────────────────── */
 
