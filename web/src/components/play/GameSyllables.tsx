@@ -264,13 +264,14 @@ export function useSpeech(lang: string = "he", opts?: { inLang?: boolean }) {
   }, []);
 
   /** Speaks `text` and resolves when it ends: true when it played to the end,
-   *  false when another sound (or leaving the game) cut it short. */
-  const speak = useCallback(async (text: string): Promise<boolean> => {
+   *  false when another sound (or leaving the game) cut it short. `src` plays a
+   *  recording of `text` made in advance instead of asking the voice for it. */
+  const speak = useCallback(async (text: string, src?: string): Promise<boolean> => {
     if (closed.current) return false;
     stop();
     const mine = gen.current;
     setSpeaking(text);
-    const url = await fetchUrl(text);
+    const url = src ?? await fetchUrl(text);
     if (closed.current || gen.current !== mine) return false;
     let whole = true;
     // Never wait on a sound that does not end (a device voice with no Hebrew,

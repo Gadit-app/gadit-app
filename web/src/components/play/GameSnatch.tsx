@@ -18,7 +18,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { sfx } from "@/lib/game-sfx";
 import { useNiqqud } from "@/lib/niqqud-display";
 import type { PlayWord } from "@/lib/play-engine";
-import { SNATCH_BOARDS, SNATCH_SIZE, SNATCH_WAIT, questionBoards, wordBoards, type SnatchBoard } from "@/lib/play-content/snatch";
+import { SNATCH_BOARDS, SNATCH_SIZE, SNATCH_WAIT, afterGap, questionBoards, snatchSayUrl, wordBoards, type SnatchBoard } from "@/lib/play-content/snatch";
 import { useSpeech } from "./GameSyllables";
 import { PlayHeader, type PlayT } from "./GameQuiz";
 import { GameResult } from "./GameResult";
@@ -102,13 +102,23 @@ export function GameSnatch({ pool, onExit, lang, t }: { pool: PlayWord[]; onExit
   const clue = board && target >= 0 ? board.cards[target].clue : "";
   const wait = (mode === "words" ? SNATCH_WAIT.words : SNATCH_WAIT.questions) * 1000;
 
+  // A line with the word left out plays its recording after a short pop that
+  // stands for the gap: the voice asked on the fly read the answer into the gap
+  // (Irit 2026-12-29, "יש את התשובה באמירה").
+  const sayClue = (card: { clue: string; say?: string }, mine: number): Promise<boolean> => {
+    if (!card.say) return speak(card.clue.replace(/_+/g, "…"));
+    const say = card.say;
+    sfx.tap();
+    return new Promise<boolean>((done) => {
+      window.setTimeout(() => { if (gen.current !== mine) done(false); else void speak(afterGap(card.clue), snatchSayUrl(say)).then(done); }, 380);
+    });
+  };
   // Each clue: read aloud, then Gadit's bar starts.
   const showClue = (bs: SnatchBoard[], bi: number, ki: number) => {
     const mine2 = ++gen.current;
     setPhase("clue"); setLeft(1); setRunning(false); setLastGrab(null);
     const bd = bs[bi];
-    const text = bd.cards[bd.order[ki]].clue.replace(/_+/g, "…");
-    void speak(text).finally(() => { if (gen.current === mine2) setRunning(true); });
+    void sayClue(bd.cards[bd.order[ki]], mine2).finally(() => { if (gen.current === mine2) setRunning(true); });
   };
 
   function grab(i: number, by: Owner) {
@@ -233,7 +243,7 @@ export function GameSnatch({ pool, onExit, lang, t }: { pool: PlayWord[]; onExit
         </div>
         <div className="sn-clue" lang={mode === "questions" ? "he" : undefined}>
           <p>{nq(clue)}</p>
-          <button type="button" className="sn-hear" onClick={() => void speak(clue.replace(/_+/g, "…"))} aria-label={c.hear}>🔊</button>
+          <button type="button" className="sn-hear" onClick={() => { if (board && target >= 0) void sayClue(board.cards[target], gen.current); }} aria-label={c.hear}>🔊</button>
         </div>
         <div className="sn-bar" aria-hidden="true"><span style={{ transform: `scaleX(${phase === "clue" ? 1 - left : 1})` }} /></div>
         <p className="sn-status" role="status">

@@ -8,27 +8,31 @@
  * Pure logic, no React. The board is components/play/GameSnatch.tsx.
  *
  * Question words: each has a line that says when it is asked, and a short
- * question with its answer and the word left out. Words that ask the same
+ * question with its answer and the word left out. A line with the word left
+ * out is read from a recording made once and checked by transcription (`say`, a file
+ * in public/play/snatch/he): the voice that reads on the fly filled the gap
+ * with the answer ("למה ירד גשם?", Irit 2026-12-29). Until a word has its
+ * recording, only its first line is used. Words that ask the same
  * thing (מדוע and למה, היכן and איפה, כיצד and איך) share a group and never
  * sit on the same board, so every line has exactly one right card.
  */
 
-export type SnatchCard = { w: string; group: string; clues: string[] };
+export type SnatchCard = { w: string; group: string; clues: string[]; say?: string };
 
 export const QUESTION_WORDS: SnatchCard[] = [
-  { w: "מדוע", group: "why", clues: ["שואלים את זה כשרוצים לדעת את הסיבה", "____ ירד גשם? כי היו עננים כבדים."] },
-  { w: "למה", group: "why", clues: ["שואלים את זה כשרוצים לדעת את הסיבה", "____ הלכת לישון מוקדם? כי הייתי עייף."] },
-  { w: "כיצד", group: "how", clues: ["שואלים את זה כשרוצים לדעת את הדרך שבה עושים משהו", "____ מכינים עוגה? מערבבים קמח, ביצים וסוכר."] },
-  { w: "איך", group: "how", clues: ["שואלים את זה כשרוצים לדעת את הדרך שבה עושים משהו", "____ מגיעים לים? נוסעים באוטובוס."] },
-  { w: "האם", group: "yesno", clues: ["שואלים את זה כשהתשובה היא כן או לא", "____ סיימת את שיעורי הבית? כן."] },
-  { w: "היכן", group: "where", clues: ["שואלים את זה כשרוצים לדעת את המקום", "____ הכלב? מתחת לשולחן."] },
-  { w: "איפה", group: "where", clues: ["שואלים את זה כשרוצים לדעת את המקום", "____ המפתחות? על השולחן."] },
+  { w: "מדוע", group: "why", clues: ["שואלים את זה כשרוצים לדעת את הסיבה", "____ ירד גשם? כי היו עננים כבדים."], say: "madua" },
+  { w: "למה", group: "why", clues: ["שואלים את זה כשרוצים לדעת את הסיבה", "____ הלכת לישון מוקדם? כי הייתי עייף."], say: "lama" },
+  { w: "כיצד", group: "how", clues: ["שואלים את זה כשרוצים לדעת את הדרך שבה עושים משהו", "____ מכינים עוגה? מערבבים קמח, ביצים וסוכר."], say: "keitzad" },
+  { w: "איך", group: "how", clues: ["שואלים את זה כשרוצים לדעת את הדרך שבה עושים משהו", "____ מגיעים לים? נוסעים באוטובוס."], say: "eich" },
+  { w: "האם", group: "yesno", clues: ["שואלים את זה כשהתשובה היא כן או לא", "____ סיימת את שיעורי הבית? כן."], say: "haim" },
+  { w: "היכן", group: "where", clues: ["שואלים את זה כשרוצים לדעת את המקום", "____ הכלב? מתחת לשולחן."], say: "heichan" },
+  { w: "איפה", group: "where", clues: ["שואלים את זה כשרוצים לדעת את המקום", "____ המפתחות? על השולחן."], say: "eifo" },
   { w: "מתי", group: "when", clues: ["שואלים את זה כשרוצים לדעת את הזמן", "____ מתחיל הטיול? מחר בבוקר."] },
   { w: "מי", group: "who", clues: ["שואלים את זה כשרוצים לדעת על אדם", "____ צייר את הציור? דנה."] },
   { w: "מה", group: "what", clues: ["שואלים את זה כשרוצים לדעת על דבר", "____ יש בתיק? ספר ומחברת."] },
   { w: "כמה", group: "howmany", clues: ["שואלים את זה כשרוצים לדעת מספר או כמות", "____ ילדים יש בכיתה? שלושים."] },
   { w: "איזה", group: "which", clues: ["שואלים את זה כשבוחרים אחד מתוך כמה", "____ משחק נשחק? מחבואים."] },
-  { w: "לאן", group: "whereto", clues: ["שואלים את זה כשרוצים לדעת לאיזה מקום הולכים", "____ אתם נוסעים? לסבתא."] },
+  { w: "לאן", group: "whereto", clues: ["שואלים את זה כשרוצים לדעת לאיזה מקום הולכים", "____ אתם נוסעים? לסבתא."], say: "lean" },
   { w: "מאין", group: "wherefrom", clues: ["שואלים את זה כשרוצים לדעת מאיזה מקום מישהו בא", "____ באתם? מהגן."] },
 ];
 
@@ -45,7 +49,11 @@ export const SNATCH_SIZE = 4;
 export const SNATCH_WAIT = { words: 9, questions: 8 };
 
 /** One board: four cards and the order their clues come in. */
-export type SnatchBoard = { cards: Array<{ w: string; clue: string }>; order: number[] };
+export type SnatchBoard = { cards: Array<{ w: string; clue: string; say?: string }>; order: number[] };
+/** The recording of a line with the word left out (the line after the gap). */
+export const snatchSayUrl = (say: string) => `/play/snatch/he/${say}.mp3?v=1`;
+/** The part of a line after its gap: what the recording says. */
+export const afterGap = (clue: string) => clue.replace(/^\s*_+\s*/, "");
 
 const shuffle = <T,>(xs: T[], rand: () => number): T[] => {
   const a = [...xs];
@@ -60,13 +68,15 @@ export function questionBoards(rand: () => number = Math.random): SnatchBoard[] 
   for (let b = 0; b < SNATCH_BOARDS; b++) {
     const pool = shuffle(QUESTION_WORDS, rand).sort((x, y) => (used.get(x.w) ?? 0) - (used.get(y.w) ?? 0));
     const groups = new Set<string>();
-    const cards: Array<{ w: string; clue: string }> = [];
+    const cards: Array<{ w: string; clue: string; say?: string }> = [];
     for (const q of pool) {
       if (cards.length >= SNATCH_SIZE) break;
       if (groups.has(q.group) || clashes(q.group, groups)) continue;
       groups.add(q.group);
       used.set(q.w, (used.get(q.w) ?? 0) + 1);
-      cards.push({ w: q.w, clue: q.clues[Math.floor(rand() * q.clues.length)] });
+      const usable = q.clues.filter((c) => !c.includes("____") || q.say);
+      const clue = usable[Math.floor(rand() * usable.length)];
+      cards.push({ w: q.w, clue, ...(clue.includes("____") && q.say ? { say: q.say } : {}) });
     }
     boards.push({ cards, order: shuffle(cards.map((_, i) => i), rand) });
   }

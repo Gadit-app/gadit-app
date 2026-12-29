@@ -3712,10 +3712,12 @@ const langNameIn = (code: string, ui: string): string => uiLangName(code, ui);
 /** Games that can open on one notebook word (/play?game=<id>&word=<w>). */
 const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "anagram"];
 /** Games still waiting for approval that open by link for testers only (Gadi 2026-12-27:
- *  a link to Letter Jump). Anyone else lands on the games page. */
-const TESTER_LINK_GAMES: string[] = JUMP_LETTERS_OPEN ? [] : ["jumpletters"];
+ *  a link to Letter Jump; 2026-12-29: a tester's link to the snatch game opened the games
+ *  page). Anyone else lands on the games page. */
+const WAVE7_GAMES = ["numspan", "nonsense", "snatch", "hearbuild"];
+const TESTER_LINK_GAMES: string[] = [...(JUMP_LETTERS_OPEN ? [] : ["jumpletters"]), ...(WAVE7_OPEN ? [] : WAVE7_GAMES)];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : []), "jumpletters", ...(WAVE7_OPEN ? ["numspan", "nonsense", "snatch", "hearbuild"] : [])];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : []), "jumpletters", ...WAVE7_GAMES];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
