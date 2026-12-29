@@ -19,13 +19,16 @@ type Row = { kind: string; word: string; setId: string; subject?: string; title?
 // The subject in its own catalog's language: an Arabic school's unit showed
 // its raw key ("science-and-technology") because only the Hebrew list was
 // searched (2026-11-09).
+// The Hebrew catalog too: its keys ("hebrew", "science-and-technology") are
+// not all in the word-sets list, so the dashboard showed them raw (found
+// 2026-12-28 while filming the staff guide).
 const subjectName = (s: string, setId: string) => {
   const cat = catalogOfTopic(setId);
   if (cat && cat !== "il-he") {
     const v = catalogView(cat).subjects.find((x) => x.key === s);
     if (v) return v.name;
   }
-  return SET_SUBJECTS.find((x) => x.key === s)?.he ?? s;
+  return SET_SUBJECTS.find((x) => x.key === s)?.he ?? catalogView("il-he").subjects.find((x) => x.key === s)?.name ?? s;
 };
 // Same for the grade: a Hebrew or English unit of the Arab catalog kept its
 // unit's own label ("כיתות ז-ט", "Grades 7 to 9"); the catalog's Arabic one.

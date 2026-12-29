@@ -1397,7 +1397,7 @@ const COPY: Record<string, {
 };
 
 export function TeacherClassroomClient({ classroomId }: { classroomId: string }) {
-  const { user, schoolId, loading } = useAuth();
+  const { user, schoolId, loading, planReady } = useAuth();
   const { lang, dir } = useLang();
   const href = useHref();
   const router = useRouter();
@@ -1523,7 +1523,10 @@ export function TeacherClassroomClient({ classroomId }: { classroomId: string })
   const insights = useMemo(() => computeClassroomInsights(searches), [searches]);
   const recentToShow = useMemo(() => searches.slice(0, 50), [searches]);
 
-  if (loading) {
+  // schoolId arrives with the user's doc, after loading ends (planReady). A
+  // principal opening "דף הכיתה" on a fresh browser was sent to /pricing in
+  // that moment (found 2026-12-28 while filming the staff guide).
+  if (loading || (user && !planReady)) {
     return <div className="wordbook wb-school-page" dir={dir}><div className="gd-wait-page"><WaitDots className="gd-wait-big" /></div></div>;
   }
   if (!user) {

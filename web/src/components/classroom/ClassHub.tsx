@@ -11,6 +11,8 @@ import { catalogView, subjectIcon, type CatalogId, type CatalogView, type ViewTo
 import { getWordSet, registerWordSet, setItems, type SetExtras, type WordSet } from "@/lib/word-sets";
 import { GaditIcon } from "@/components/design/GaditIcon";
 import { WaitText } from "@/components/WaitText";
+import { SCHOOL_GUIDE_OPEN } from "@/lib/school-guide";
+import { PREVIEW_LOCAL } from "@/lib/preview-games";
 
 /**
  * The "בכיתה" hub (2026-12-13): the classroom account's home, and a tab of the
@@ -151,6 +153,13 @@ export function ClassHub({ embedded = false, returnUrl }: { embedded?: boolean; 
         <div className="ch-hero">
           <h1 className="ch-h1">{data.schoolName || c.hubTitle}</h1>
           <p className="ch-sub">{c.hubSub}</p>
+          {/* The staff guide (2026-12-28), Hebrew only like its videos. */}
+          {lang === "he" && (SCHOOL_GUIDE_OPEN || PREVIEW_LOCAL) && (
+            <Link href={href("/school-guide")} className="ch-guide">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><circle cx="12" cy="12" r="9" /><path d="m10 8.5 5 3.5-5 3.5z" /></svg>
+              מדריך למורים: איך עובדים עם Gadit
+            </Link>
+          )}
         </div>
       )}
 
@@ -313,6 +322,8 @@ const CSS = `
 .ch-hero{text-align:center;margin:8px 0 22px}
 .ch-h1{font-size:clamp(26px,3.6vw,36px);font-weight:800;margin:0 0 6px;letter-spacing:-.01em;text-wrap:balance}
 .ch-sub{color:var(--ink-muted,#4B5563);font-size:17px;margin:0}
+.ch-guide{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:8px 14px;border-radius:999px;background:#E0F6F4;color:#0E7490;font-weight:800;font-size:15px;text-decoration:none}
+.ch-guide:hover{background:#CFF1EE}
 .ch-sec{margin:0 0 22px}
 .ch-h2{font-size:15px;font-weight:800;color:var(--ink-soft,#374151);margin:0 0 10px;letter-spacing:.01em}
 .ch-h3{font-size:19px;font-weight:800;margin:4px 0 10px}

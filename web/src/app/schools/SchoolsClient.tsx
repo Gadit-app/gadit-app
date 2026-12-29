@@ -43,6 +43,9 @@ import { LANGUAGES } from "@/lib/i18n";
 import { db } from "@/lib/firebase";
 import type { Classroom, School } from "@/lib/school";
 import { studentCodesOff } from "@/lib/school";
+import { StaffGuide } from "@/components/school/StaffGuide";
+import { SCHOOL_GUIDE_OPEN } from "@/lib/school-guide";
+import { PREVIEW_LOCAL } from "@/lib/preview-games";
 import { LABELS as CLASS_TOPBAR_LABELS } from "@/components/design/ClassroomTopbar";
 import {
   ALLOWED_LOGO_MIMES,
@@ -2962,7 +2965,13 @@ export function SchoolsClient() {
 
   // "class" (2026-12-13): the "בכיתה" hub and the classroom computers; ?tab=class
   // opens it (the projector comes back here).
-  const [tab, setTab] = useState<"home" | "class" | "classrooms" | "students" | "settings">(() => (search.get("tab") === "class" ? "class" : "home"));
+  // "guide" (2026-12-28): the staff guide, Hebrew only (the videos are), and
+  // until Gadi approves it only with ?guide=1 (or a local preview build).
+  const guideOn = lang === "he" && (SCHOOL_GUIDE_OPEN || PREVIEW_LOCAL || search.get("guide") === "1");
+  const [tab, setTab] = useState<"home" | "class" | "classrooms" | "students" | "settings" | "guide">(() => {
+    const t = search.get("tab");
+    return t === "class" ? "class" : t === "guide" && guideOn ? "guide" : "home";
+  });
   const [school, setSchool] = useState<School | null>(null);
   // Israeli schools are teacher-only: no student class codes or links shown.
   const codesOff = studentCodesOff(school?.curriculum);
@@ -3312,7 +3321,9 @@ export function SchoolsClient() {
   }
 
   const totalSearches = classrooms.reduce((s, cl) => s + (cl.searchCount ?? 0), 0) + ownerSearches;
-  const NAV: Array<"home" | "class" | "classrooms" | "students" | "settings"> = ["home", "class", "classrooms", "students", "settings"];
+  const NAV: Array<"home" | "class" | "classrooms" | "students" | "settings" | "guide"> = guideOn
+    ? ["home", "class", "classrooms", "students", "guide", "settings"]
+    : ["home", "class", "classrooms", "students", "settings"];
 
   return (
     <div className="wordbook school-shell-page" dir={dir} style={skinStyleVars(school.skinAccent)}>
@@ -3334,7 +3345,7 @@ export function SchoolsClient() {
               >
                 <SchoolNavIcon name={tk} />
                 <span>
-                  {tk === "home" ? c.tabOverview : tk === "class" ? classroomCopy(lang).tab : tk === "classrooms" ? c.tabClassrooms : tk === "students" ? c.tabStudents : c.tabSettings}
+                  {tk === "home" ? c.tabOverview : tk === "class" ? classroomCopy(lang).tab : tk === "classrooms" ? c.tabClassrooms : tk === "students" ? c.tabStudents : tk === "guide" ? "מדריך לצוות" : c.tabSettings}
                 </span>
               </button>
             ))}
@@ -3681,6 +3692,9 @@ export function SchoolsClient() {
         )}
 
         {tab === "students" && <SchoolStudentsPanel lang={lang} />}
+
+        {/* The staff guide (2026-12-28): the course, and the link for the teachers. */}
+        {tab === "guide" && guideOn && <StaffGuide who="principal" share />}
 
         {/* Classrooms list */}
         {tab === "classrooms" && (
@@ -4348,12 +4362,13 @@ const SCHOOL_LANG_NATIVE: Record<string, string> = Object.fromEntries(
   LANGUAGES.map((l) => [l.code, l.label]),
 );
 
-function SchoolNavIcon({ name }: { name: "home" | "class" | "classrooms" | "students" | "settings" | "dictionary" }) {
+function SchoolNavIcon({ name }: { name: "home" | "class" | "classrooms" | "students" | "settings" | "guide" | "dictionary" }) {
   const p = { width: 19, height: 19, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   if (name === "home") return (<svg {...p}><path d="M3 10.5 12 3l9 7.5" /><path d="M5 9.5V21h14V9.5" /></svg>);
   if (name === "class") return (<svg {...p}><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /><path d="m10 8 4 2-4 2z" /></svg>);
   if (name === "classrooms") return (<svg {...p}><rect x="3" y="4" width="18" height="14" rx="2" /><path d="M3 8h18" /><path d="M8 21h8" /></svg>);
   if (name === "students") return (<svg {...p}><circle cx="9" cy="8" r="3.2" /><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5" /><path d="M16.5 5.2a3 3 0 0 1 0 5.6M18 20c-.3-2.4-1.4-4-3-4.9" /></svg>);
+  if (name === "guide") return (<svg {...p}><circle cx="12" cy="12" r="9" /><path d="m10 8.5 5 3.5-5 3.5z" /></svg>);
   if (name === "settings") return (<svg {...p}><circle cx="12" cy="12" r="3" /><path d="M19 12a7 7 0 0 0-.1-1.3l2-1.5-2-3.4-2.3.9a7 7 0 0 0-2.2-1.3L14 3h-4l-.4 2.1a7 7 0 0 0-2.2 1.3l-2.3-.9-2 3.4 2 1.5A7 7 0 0 0 5 12c0 .45.03.88.1 1.3l-2 1.5 2 3.4 2.3-.9a7 7 0 0 0 2.2 1.3L10 21h4l.4-2.1a7 7 0 0 0 2.2-1.3l2.3.9 2-3.4-2-1.5c.07-.42.1-.85.1-1.3z" /></svg>);
   return (<svg {...p}><path d="M4 5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2z" /><path d="M9 3v18" /></svg>);
 }
