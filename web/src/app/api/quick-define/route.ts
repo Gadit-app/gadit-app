@@ -108,7 +108,7 @@ async function generatePreview(
   // passage), define the word AS USED IN THIS SENTENCE — that is Gadit's whole
   // promise, the RIGHT meaning for the context, not the generic first one.
   const systemPrompt = context
-    ? `You are a fast dictionary. Define the given word AS IT IS USED IN THE PROVIDED SENTENCE: choose the sense that fits this exact context and IGNORE the word's other meanings. Return STRICT JSON: {"meaning":"15-25 word definition of the word in THIS context","example":"one short sentence using the word in the SAME sense","translation":"ONLY if the word is NOT in ${langName}: its equivalent in ${langName} as used in this sentence, one word or a very short phrase in the matching form (English 'hesitated' for Hebrew = 'היסס'); empty string when the word is already in ${langName}"}. Write meaning and example in ${langName}.${kidsClause} Keep the word itself in its original script. No markdown, no extra keys, no preamble.`
+    ? `You are a fast dictionary. Define the given word AS IT IS USED IN THE PROVIDED SENTENCE: choose the sense that fits this exact context and IGNORE the word's other meanings. Define ONLY the given word: never define, translate or use any other word of the sentence in its place, and never complete the sentence. Return STRICT JSON: {"meaning":"15-25 word definition of the word in THIS context","example":"one short sentence using the word in the SAME sense","translation":"ONLY if the word is NOT in ${langName}: its equivalent in ${langName} as used in this sentence, one word or a very short phrase in the matching form (English 'hesitated' for Hebrew = 'היסס'); empty string when the word is already in ${langName}"}. Write meaning and example in ${langName}.${kidsClause} Keep the word itself in its original script. No markdown, no extra keys, no preamble.`
     : `You are a fast dictionary. For the given word, return STRICT JSON: {"meaning":"15-25 word definition","example":"one short sentence using the word","translation":"ONLY if the word is NOT in ${langName}: its most common equivalent in ${langName}, one word or a very short phrase; empty string when the word is already in ${langName}"}. Write meaning and example in ${langName}.${kidsClause} Keep the word itself in its original script if multilingual. No markdown, no extra keys, no preamble.`;
   const userMsg = context ? `Word: ${word}\nSentence: ${context}` : `Word: ${word}`;
   try {
@@ -200,7 +200,15 @@ export async function GET(req: NextRequest) {
   const word = (url.searchParams.get("word") ?? "").trim();
   const lang = LANG_BY_LOWER.get((url.searchParams.get("lang") ?? "").trim().toLowerCase()) ?? "";
   // Context sentence (the Reader passes the phrase around the tapped word).
-  const context = (url.searchParams.get("context") ?? "").trim().slice(0, 300);
+  // Gap marks (a game's "___") are dropped: with them in the sentence the
+  // model filled the gap instead of defining the tapped word, and showed the
+  // game's answer ("rain" came back as "asleep", Sigal 2026-12-30).
+  const context = (url.searchParams.get("context") ?? "")
+    .replace(/_{2,}/g, " ")
+    .replace(/\s+([.,!?;:،؟)»”])/g, "$1")
+    .replace(/\s{2,}/g, " ")
+    .trim()
+    .slice(0, 300);
   // Kids Mode: the popover must answer in child-friendly language too.
   const kids = url.searchParams.get("kids") === "1";
   const ip = requestIp(req);

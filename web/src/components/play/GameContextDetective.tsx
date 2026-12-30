@@ -353,7 +353,10 @@ export function ContextStory({
   const allFilled = fills.every((x) => x !== null);
   const oks = fills.map((x, i) => x !== null && same(round.options[x], round.answers[i]));
   const fullText = round.segments.map((s, i) => s + (i < n ? round.answers[i] : "")).join("");
-  const context = round.segments.join(" ___ ");
+  // The story around a tapped word, WITHOUT the gaps: with "___" in it the
+  // quick definition filled a gap instead of defining the word, and gave the
+  // answer away (Sigal 2026-12-30). The server drops gap marks too.
+  const context = round.segments.join(" ").replace(/\s+([.,!?;:،؟)»”])/g, "$1").replace(/\s{2,}/g, " ").trim();
 
   // After Check: the finished story is read aloud (the speaker stays to replay it).
   useEffect(() => {
