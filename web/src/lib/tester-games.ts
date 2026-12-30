@@ -43,6 +43,7 @@ const NAMES: Record<string, [string, string]> = {
   antonyms: ["מילים מנוגדות", "Opposites"],
   jump: ["קופצים למילה", "Word Jump"],
   jumpletters: ["קופצים לאותיות", "Letter Jump"],
+  puzzle: ["פאזל", "Puzzle"],
   synonyms: ["מילים נרדפות", "Synonyms"],
   forms: ["צורות המילה", "Word forms"],
   riddles: ["מי אני?", "Who am I?"],

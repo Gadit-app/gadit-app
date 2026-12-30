@@ -32,7 +32,7 @@ export const GOALS: Goal[] = [
     // A goal narrows: the games about similar words and about origins stay under "all games".
     more: ["jump", "snatch", "riddles", "opposites", "antonyms", "synonyms", "groups", "fort", "world", "duel", "truefalse", "speed", "flashdefs"],
   },
-  { id: "spelling", icon: "test", path: ["anagram", "build", "wordsearch"], more: ["jumpletters", "fullspell", "chain", "crossword", "arrowword", "catch", "catch-fair", "guide"] },
+  { id: "spelling", icon: "test", path: ["anagram", "build", "wordsearch"], more: ["puzzle", "jumpletters", "fullspell", "chain", "crossword", "arrowword", "catch", "catch-fair", "guide"] },
   // Picking this goal also turns the words to the player's other language (PlayClient), so it is not the vocabulary path again.
   { id: "langs", icon: "online", path: ["flashcards", "memory", "truefalse", "anagram"], more: ["quiz", "transsearch", "fort", "world", "catch"] },
 ];

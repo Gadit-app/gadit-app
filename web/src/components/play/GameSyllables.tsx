@@ -123,7 +123,7 @@ const HE_TEXT: TextLang = { lang: "he", dir: "rtl" };
  * or behind a prefix letter.
  */
 const SENTENCES: string[] = (lessonsHe as Array<{ sentences?: string[] }>).flatMap((l) => l.sentences ?? []).sort((a, b) => a.length - b.length);
-function sentenceFor(w: string): string | undefined {
+export function sentenceFor(w: string): string | undefined {
   const esc = w.replace(/[^א-ת"' ]/g, "");
   const whole = new RegExp(`(^|[^א-ת])${esc}($|[^א-ת])`);
   const prefixed = new RegExp(`(^|[^א-ת])[הבלומכש]${esc}($|[^א-ת])`);

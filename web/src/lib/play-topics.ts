@@ -29,7 +29,7 @@ const GAME_TOPIC: Record<string, Topic> = {
   fillblank: "sentence", context: "sentence", lens: "sentence", idiom: "sentence", scramble: "sentence", connect: "sentence", forms: "sentence",
   // spelling
   catch: "spelling", "catch-fair": "spelling", wordsearch: "spelling", crossword: "spelling",
-  arrowword: "spelling", anagram: "spelling", jumpletters: "spelling",
+  arrowword: "spelling", anagram: "spelling", jumpletters: "spelling", puzzle: "spelling",
   // similar words
   twin: "similar", friends: "similar", shade: "similar", opposites: "similar", antonyms: "similar", synonyms: "similar",
   // where words come from

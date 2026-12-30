@@ -17,6 +17,8 @@ export const GAME_INVENTORS: Record<string, { he: string; en: string }> = {
   jump: { he: "הודיה", en: "Hodaya" },
   // Letter Jump, the letters door of Word Jump, grew out of Uriya's idea "סופר מריו אותיות" (Gadi asked to build it 2026-12-27).
   jumpletters: { he: "אוריה", en: "Uriya" },
+  // The puzzle grew out of Shilat's idea "פזל" (grade 5, Uriya's sister; Gadi asked to build it 2026-12-30). Ask her mother before it opens.
+  puzzle: { he: "שילת", en: "Shilat" },
 };
 
 import BY_LANGS from "./game-inventors-langs.json";

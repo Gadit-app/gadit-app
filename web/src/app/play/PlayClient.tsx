@@ -76,13 +76,14 @@ import { GameMeaningLens } from "@/components/play/GameMeaningLens";
 import { GameEtymologyArtist } from "@/components/play/GameEtymologyArtist";
 import { DuelHub } from "@/components/play/duel/DuelHub";
 import { GameJump, jumpCopy, jumpLettersCopy } from "@/components/play/GameJump";
+import { GamePuzzle, puzzleCopy } from "@/components/play/GamePuzzle";
 import { GameSyllables, hasSyllables, syllablesCopy } from "@/components/play/GameSyllables";
 import { GameScramble, GameHearBuild, HEARBUILD_DESC, HEARBUILD_TITLE, hearSentences, scrambleSentences } from "@/components/play/GameScramble";
 import { GameConnectives, connectivesCopy } from "@/components/play/GameConnectives";
 import { GameRelations, relationsCopy } from "@/components/play/GameRelations";
 import { GameForms, formsCopy } from "@/components/play/GameForms";
 import { GameRiddles, riddlesCopy, riddleWordCount } from "@/components/play/GameRiddles";
-import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, WAVE7_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN, JUMP_LETTERS_OPEN } from "@/lib/preview-games";
+import { PREVIEW_LOCAL, WAVE1_OPEN, WAVE2_OPEN, WAVE3_OPEN, WAVE4_OPEN, WAVE5_OPEN, WAVE6_OPEN, WAVE7_OPEN, RELATIONS_SPLIT_OPEN, JUMP_OPEN, JUMP_LETTERS_OPEN, PUZZLE_OPEN } from "@/lib/preview-games";
 import { NEWS_OPEN, isNewGame } from "@/lib/whats-new";
 import { GameSounds, soundsCopy } from "@/components/play/GameSounds";
 import { GameAbc, abcCopy, abcOpen } from "@/components/play/GameAbc";
@@ -3715,9 +3716,9 @@ const FOCUS_GAMES: GameId[] = ["flashcards", "flashdefs", "quiz", "memory", "ana
  *  a link to Letter Jump; 2026-12-29: a tester's link to the snatch game opened the games
  *  page). Anyone else lands on the games page. */
 const WAVE7_GAMES = ["numspan", "nonsense", "snatch", "hearbuild"];
-const TESTER_LINK_GAMES: string[] = [...(JUMP_LETTERS_OPEN ? [] : ["jumpletters"]), ...(WAVE7_OPEN ? [] : WAVE7_GAMES)];
+const TESTER_LINK_GAMES: string[] = [...(JUMP_LETTERS_OPEN ? [] : ["jumpletters"]), ...(PUZZLE_OPEN ? [] : ["puzzle"]), ...(WAVE7_OPEN ? [] : WAVE7_GAMES)];
 /** Every game has its own link, /play?game=<id> (Gadi 2026-11-02: to send one game to a parent). */
-const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : []), "jumpletters", ...WAVE7_GAMES];
+const LINK_GAMES: string[] = ["quiz", "flashcards", "flashdefs", "truefalse", "fillblank", "context", "memory", "anagram", "speed", "twin", "time", "passport", "friends", "root", "shade", "build", "idiom", "lens", "artist", "letterpairs", "letters", "vowels", "syllables", "wheel", "wordsearch", "crossword", "arrowword", "duel", ...(WAVE1_OPEN ? ["scramble", "connect"] : []), ...(WAVE2_OPEN ? ["opposites", "forms", "riddles"] : []), ...(WAVE3_OPEN ? ["sounds", "oddone", "ladder", "mysentence"] : []), ...(WAVE4_OPEN ? ["abc", "guide", "dagesh"] : []), ...(WAVE5_OPEN ? ["echo"] : []), ...(WAVE6_OPEN ? ["fullspell", "storyorder", "groups", "chain", "transsearch"] : []), ...(RELATIONS_SPLIT_OPEN ? ["antonyms", "synonyms"] : []), ...(JUMP_OPEN ? ["jump"] : []), "jumpletters", "puzzle", ...WAVE7_GAMES];
 
 /** The first-reader games, shown together as "Letters and vowel signs". */
 
@@ -4955,6 +4956,24 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
       ),
     },
     {
+      // Puzzle (Gadi 2026-12-30, Shilat's idea "פזל"): one jigsaw game with four doors by age:
+      // syllables, letters, the words of a sentence, a word and its definition. Hebrew and English for testers.
+      id: "puzzle",
+      title: puzzleCopy(lang).title,
+      desc: puzzleCopy(lang).desc,
+      enabled: true,
+      accent: "teal",
+      category: "notebook",
+      kidsFriendly: true,
+      preview: !PUZZLE_OPEN,
+      heOnly: lang !== "en",
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 4h6v2.2a1.8 1.8 0 1 0 0 3.6V12H4z" /><path d="M10 4h6v6h-2.2a1.8 1.8 0 1 1-3.6 0" /><path d="M4 12h6v1.8a1.8 1.8 0 1 1 3.6 0V12H16v6H4z" /><path d="M16 10h4v8h-4" />
+        </svg>
+      ),
+    },
+    {
       // Opposites alone (Gadi 2026-12-15): the same bank, only the opposite pairs.
       id: "antonyms",
       title: relationsCopy(lang, "opp").title,
@@ -5446,6 +5465,7 @@ export function PlayPage({ openingLesson = false, openingGame = false }: { openi
           {stage.game === "anagram" && <GameAnagram {...props} />}
           {stage.game === "jump" && <GameJump {...props} band={isKidPlayer ? memberBand : pickedBand} kid={kidsMode || isKidPlayer} />}
           {stage.game === "jumpletters" && <GameJump {...props} mode="letters" band={isKidPlayer ? memberBand : pickedBand} kid={kidsMode || isKidPlayer} />}
+          {stage.game === "puzzle" && <GamePuzzle {...props} />}
           {stage.game === "speed" && <GameSpeed {...props} />}
         </NiqqudProvider>
         </WorldStage>

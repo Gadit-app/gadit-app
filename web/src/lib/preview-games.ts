@@ -31,4 +31,6 @@ export const JUMP_OPEN = true; // Gadi approved the wording 2026-12-15 ("מאש�
 export const WAVE7_OPEN = false;
 /** Letter Jump (קופצים לאותיות, Gadi 2026-12-27, Uriya's idea "סופר מריו אותיות"): the letters door of Word Jump; testers first, Hebrew. */
 export const JUMP_LETTERS_OPEN = false;
+/** Puzzle (פאזל, Gadi 2026-12-30, Shilat's idea "פזל"): four doors (syllables, letters, sentence, word and definition); testers first, Hebrew and English. */
+export const PUZZLE_OPEN = false;
 export const PREVIEW_LOCAL = process.env.NEXT_PUBLIC_SHOW_PREVIEW === "1";
