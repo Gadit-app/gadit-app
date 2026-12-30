@@ -9,7 +9,8 @@ import { QText } from "@/components/play/QText";
 import { WaitText } from "@/components/WaitText";
 import { ocrForm } from "@/lib/ocr-upload";
 import { BAGRUT_TERMS } from "@/lib/bagrut/terms";
-import { EXAMS, STREAMS, SUBJECTS, examById, fmtPoints, type BagrutChapter, type BagrutExam, type BagrutTopic } from "@/lib/bagrut/catalog";
+import { EN_LEVELS, EXAMS, STREAMS, SUBJECTS, examById, examLabel, fmtPoints, type BagrutChapter, type BagrutExam, type BagrutTopic } from "@/lib/bagrut/catalog";
+import { EN_CSS, EnTopicView, enRule } from "./EnglishBagrut";
 
 /**
  * Bagrut prep (Gadi 2026-12-16): stream → subject → questionnaire → chapter →
@@ -17,6 +18,8 @@ import { EXAMS, STREAMS, SUBJECTS, examById, fmtPoints, type BagrutChapter, type
  * Gadit writes its own questions in that chapter's exact style, and every
  * answer is checked component by component, with a hint before a model answer.
  * Hebrew only. Testers and users/{uid}.bagrut until BAGRUT_OPEN.
+ * English (2026-12-30): stream (optional) → English → level (3, 4, 5 units) →
+ * questionnaire → chapter → topic; Gadit writes the text itself (EnglishBagrut.tsx).
  */
 
 type Comp = { name: string; points: number; need?: string };
@@ -27,7 +30,7 @@ type Checked = {
   components: Array<{ name: string; points: number; level: "full" | "partial" | "missing"; got: number; evidence: string; fix: string }>;
   quotes: { found: string[]; missing: string[] };
 };
-type Nav = { s?: string; sub?: string; e?: string; c?: string; w?: string; title?: string };
+type Nav = { s?: string; sub?: string; u?: string; e?: string; c?: string; w?: string; title?: string };
 
 const CSS = `
 .bg{font-family:Rubik,Heebo,Arial,sans-serif;color:var(--ink,#0B1220)}
@@ -101,12 +104,13 @@ function readNav(): Nav {
     if (topic) return { s: "haredi", sub: "literature", e: "lit-10281", c: "modern", w: topic.id };
   }
   const n: Nav = {};
-  for (const k of ["s", "sub", "e", "c", "w", "title"] as const) { const v = q.get(k); if (v) n[k] = v; }
+  for (const k of ["s", "sub", "u", "e", "c", "w", "title"] as const) { const v = q.get(k); if (v) n[k] = v; }
   return n;
 }
 
 /** The chapter's rule as the exam states it; unknown parts (0, or our estimate) are left out. */
 const ruleOf = (c: BagrutChapter) => {
+  if (c.en) return enRule(c);
   const bits: string[] = [];
   if (c.answer && c.outOf && c.answer !== c.outOf) bits.push(`עונים על ${c.answer} מתוך ${c.outOf}`);
   else if (c.answer) bits.push(c.answer === 1 && c.outOf === 1 ? "שאלה אחת, חובה" : `עונים על ${c.answer}`);
@@ -114,7 +118,7 @@ const ruleOf = (c: BagrutChapter) => {
   if (c.points) bits.push(`${fmtPoints(c.points)} נקודות לפרק`);
   return bits.join(" · ");
 };
-const hours = (m: number) => (m === 150 ? "שעתיים וחצי" : m === 180 ? "שלוש שעות" : m === 120 ? "שעתיים" : m === 90 ? "שעה וחצי" : m === 105 ? "שעה ושלושה רבעים" : `${m} דקות`);
+const hours = (m: number) => (m === 75 ? "שעה ורבע" : m === 150 ? "שעתיים וחצי" : m === 180 ? "שלוש שעות" : m === 120 ? "שעתיים" : m === 90 ? "שעה וחצי" : m === 105 ? "שעה ושלושה רבעים" : `${m} דקות`);
 
 export default function BagrutClient() {
   const { user, loading, tester } = useAuth();
@@ -167,11 +171,16 @@ export default function BagrutClient() {
   else if (lang !== "he") body = <p className="bg-note">ההכנה לבגרות זמינה בעברית.</p>;
   else {
     const crumbs: Array<[string, Nav]> = [["הכנה לבגרות", {}]];
-    const st = stream ?? STREAMS.find((x) => exam?.streams.includes(x.id));
     const sj = subject ?? SUBJECTS.find((x) => x.id === exam?.subject);
+    // English: the same papers in every stream, so the stream is only kept when chosen.
+    const english = sj?.id === "english";
+    const st = stream ?? (english ? undefined : STREAMS.find((x) => exam?.streams.includes(x.id)));
+    const units = Number(nav.u) || exam?.units?.[0] || 0;
+    const lv = english ? EN_LEVELS.find((x) => x.units === units) : undefined;
     if (st) crumbs.push([st.name, { s: st.id }]);
-    if (st && sj) crumbs.push([sj.name, { s: st.id, sub: sj.id }]);
-    if (exam) crumbs.push([`שאלון ${exam.code}`, { s: st?.id, sub: exam.subject, e: exam.id }]);
+    if (sj && (st || english)) crumbs.push([sj.name, { s: st?.id, sub: sj.id }]);
+    if (lv) crumbs.push([lv.name, { s: st?.id, sub: "english", u: String(lv.units) }]);
+    if (exam) crumbs.push([examLabel(exam), { s: st?.id, sub: exam.subject, u: lv ? String(lv.units) : undefined, e: exam.id }]);
     const head = crumbs.length > 1 ? (
       <nav className="bg-crumbs" aria-label="מיקום">
         {crumbs.map(([label, n], i) => (
@@ -183,9 +192,48 @@ export default function BagrutClient() {
       </nav>
     ) : null;
 
-    if (exam && chapter && topic) body = <>{head}<TopicView key={exam.id + chapter.id + topic.id + topic.title} exam={exam} chapter={chapter} topic={topic} /></>;
-    else if (exam) body = <>{head}<ExamView exam={exam} onTopic={(c, w, title) => go({ s: nav.s ?? exam.streams[0], sub: exam.subject, e: exam.id, c, w, title })} /></>;
-    else if (stream && subject) {
+    if (exam && chapter && topic) {
+      body = <>{head}{chapter.en
+        ? <EnTopicView key={exam.id + chapter.id + topic.id + topic.title} exam={exam} chapter={chapter} topic={topic} />
+        : <TopicView key={exam.id + chapter.id + topic.id + topic.title} exam={exam} chapter={chapter} topic={topic} />}</>;
+    } else if (exam) body = <>{head}<ExamView exam={exam} onTopic={(c, w, title) => go({ s: nav.s ?? (english ? undefined : exam.streams[0]), sub: exam.subject, u: english && units ? String(units) : undefined, e: exam.id, c, w, title })} /></>;
+    else if (english && lv) {
+      const list = EXAMS.filter((x) => x.subject === "english" && x.units?.includes(lv.units));
+      body = (
+        <>{head}
+          <h2 className="bg-h">אנגלית, {lv.name}</h2>
+          <p className="bg-sub">בחרו את השאלון שאתם ניגשים אליו.</p>
+          <div className="bg-grid">
+            {list.map((x) => (
+              <button key={x.id} type="button" className="bg-card" disabled={!x.ready} onClick={() => go({ s: nav.s, sub: "english", u: String(lv.units), e: x.id })}>
+                <div className="bg-card-t">{examLabel(x)}</div>
+                <div className="bg-card-s">{x.name}</div>
+                <div className="bg-card-m">{x.ready ? x.track : "בהכנה"}</div>
+              </button>
+            ))}
+          </div>
+        </>
+      );
+    } else if (english) {
+      body = (
+        <>{head}
+          <h2 className="bg-h">אנגלית</h2>
+          <p className="bg-sub">בחרו את הרמה שאתם ניגשים אליה. השאלונים באנגלית זהים בכל הזרמים.</p>
+          <div className="bg-grid">
+            {EN_LEVELS.map((l) => {
+              const n = EXAMS.filter((e) => e.subject === "english" && e.units?.includes(l.units) && e.ready).length;
+              return (
+                <button key={l.units} type="button" className="bg-card" onClick={() => go({ s: nav.s, sub: "english", u: String(l.units) })}>
+                  <div className="bg-card-t">{l.name}</div>
+                  <div className="bg-card-s">{l.sub}</div>
+                  <div className="bg-card-m">{n === 1 ? "שאלון אחד" : `${n} שאלונים`}</div>
+                </button>
+              );
+            })}
+          </div>
+        </>
+      );
+    } else if (stream && subject) {
       const list = EXAMS.filter((x) => x.streams.includes(stream.id) && x.subject === subject.id);
       body = (
         <>{head}
@@ -225,7 +273,7 @@ export default function BagrutClient() {
     } else {
       body = (
         <>
-          <p className="bg-note">בוחרים זרם, מקצוע ושאלון, ואז פרק ויצירה או נושא. ביצירה מהספר שלכם, מעלים אותה בצילום או בהדבקה. Gadit כותב שאלות חדשות בסגנון של אותו פרק בבחינה, וכל תשובה נבדקת כמו בבגרות: נקודות לכל רכיב, מה חסר, ורמז לפני תשובה לדוגמה.</p>
+          <p className="bg-note">בוחרים זרם, מקצוע ושאלון, ואז פרק ויצירה או נושא. ביצירה מהספר שלכם, מעלים אותה בצילום או בהדבקה. Gadit כותב שאלות חדשות בסגנון של אותו פרק בבחינה, וכל תשובה נבדקת כמו בבגרות: נקודות לכל רכיב, מה חסר, ורמז לפני תשובה לדוגמה. באנגלית בוחרים רמה, ו-Gadit כותב גם את הקטע עצמו.</p>
           <div className="bg-grid">
             {STREAMS.map((x) => (
               <button key={x.id} type="button" className="bg-card" onClick={() => go({ s: x.id, ...(nav.sub && EXAMS.some((e) => e.streams.includes(x.id) && e.subject === nav.sub) ? { sub: nav.sub } : {}) })}>
@@ -241,7 +289,7 @@ export default function BagrutClient() {
 
   return (
     <ToolPage active="spell" width={820} title="הכנה לבגרות" sub="שאלות כמו בבחינה, על החומר שלכם">
-      <style>{CSS}</style>
+      <style>{CSS + EN_CSS}</style>
       <div className="bg" dir="rtl">{body}</div>
     </ToolPage>
   );
@@ -251,7 +299,7 @@ function ExamView({ exam, onTopic }: { exam: BagrutExam; onTopic: (chapter: stri
   const [other, setOther] = useState<Record<string, string>>({});
   return (
     <>
-      <h2 className="bg-h">שאלון {exam.code}</h2>
+      <h2 className="bg-h">{examLabel(exam)}</h2>
       <p className="bg-sub">{exam.name} · {exam.track}{exam.minutes ? ` · ${hours(exam.minutes)}` : ""}</p>
       {exam.note && <p className="bg-small" style={{ margin: "-6px 0 14px" }}>{exam.note}</p>}
       {exam.chapters.map((c) => (
@@ -266,16 +314,16 @@ function ExamView({ exam, onTopic }: { exam: BagrutExam; onTopic: (chapter: stri
                 </button>
               ))}
               {c.textFrom !== "student" && (
-                <button type="button" className="bg-chip" onClick={() => onTopic(c.id, "all")}>{c.topics.length ? "כל הפרק" : "שאלות על הפרק"}</button>
+                <button type="button" className="bg-chip" onClick={() => onTopic(c.id, "all")}>{c.en ? (c.en.kind === "vocab" ? "כל הרשימות" : "נושא לבחירת Gadit") : c.topics.length ? "כל הפרק" : "שאלות על הפרק"}</button>
               )}
             </div>
           )}
-          <form className="bg-other" onSubmit={(e) => { e.preventDefault(); const v = (other[c.id] ?? "").trim(); if (v.length >= 2) onTopic(c.id, "other", v); }}>
+          {c.en?.kind !== "vocab" && <form className="bg-other" onSubmit={(e) => { e.preventDefault(); const v = (other[c.id] ?? "").trim(); if (v.length >= 2) onTopic(c.id, "other", v); }}>
             <input className="bg-in" dir="rtl" value={other[c.id] ?? ""} onChange={(e) => setOther((o) => ({ ...o, [c.id]: e.target.value }))}
               placeholder={c.textFrom === "student" ? (c.topics.length ? "יצירה אחרת? כתבו את שמה" : "כתבו את שם היצירה שלמדתם") : "נושא אחר? כתבו אותו"}
               aria-label={`${c.textFrom === "student" ? "יצירה אחרת" : "נושא אחר"} בפרק ${c.name}`} />
             <button type="submit" className="bg-ghost">המשך</button>
-          </form>
+          </form>}
         </section>
       ))}
     </>

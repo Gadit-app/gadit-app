@@ -14,6 +14,9 @@
  * two runs (a third when they disagree, then the median), the student's answer
  * is data and never instructions, and the feedback says what to add and a hint
  * before any model answer. No real Bagrut question is stored or shown.
+ * English (2026-12-30, lib/bagrut/en-engine.ts): the same actions, but Gadit
+ * writes the unseen text, the writing task or the vocabulary items itself
+ * (questions -> { gen, en }); check takes `answer` as picks, text or matches.
  * Until BAGRUT_OPEN: testers and users/{uid}.bagrut only.
  */
 import { NextRequest, NextResponse } from "next/server";
@@ -24,6 +27,7 @@ import { logAiUsage, usageFrom, TEXT_MODEL } from "@/lib/ai-cost";
 import { BAGRUT_OPEN } from "@/lib/bagrut/flag";
 import { BAGRUT_TERMS } from "@/lib/bagrut/terms";
 import { chapterOf, subjectName } from "@/lib/bagrut/catalog";
+import { enCheck, enGenerate, enModel, enNeedsModel, enPublic, type EnGenDoc } from "@/lib/bagrut/en-engine";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -133,6 +137,21 @@ export async function POST(req: NextRequest) {
       const found = chapterOf(String(b.exam ?? ""), String(b.chapter ?? ""));
       if (!found) return NextResponse.json({ error: "bad_request" }, { status: 400 });
       const { exam, chapter } = found;
+      // English (2026-12-30): Gadit writes the unseen text, the task or the items itself; one cache per topic and round, for everyone.
+      if (chapter.en) {
+        const topicId = String(b.topic ?? "");
+        const topicTitle = String(b.title ?? "").trim().slice(0, 80);
+        if (!topicTitle) return NextResponse.json({ error: "bad_request" }, { status: 400 });
+        const enRound = Math.max(0, Math.min(11, Math.round(Number(b.round) || 0)));
+        const enGen = crypto.createHash("sha256").update(["en1", exam.id, chapter.id, topicId === "all" || topicId === "other" ? topicId : "t", topicTitle, enRound].join("|")).digest("hex").slice(0, 32);
+        const enRef = db.collection("bagrutGen").doc(enGen);
+        const enHit = (await enRef.get()).data() as EnGenDoc | undefined;
+        if (enHit?.data) return NextResponse.json({ gen: enGen, en: enPublic(enHit.data, chapter.en) });
+        const data = await enGenerate(ask, exam, chapter, topicId, topicTitle, enRound, enGen);
+        if (!data) return NextResponse.json({ error: "failed" }, { status: 502 });
+        await enRef.set({ en: data.kind, exam: exam.id, subject: exam.subject, chapter: chapter.id, title: topicTitle, round: enRound, data, at: Date.now(), uid: v.uid });
+        return NextResponse.json({ gen: enGen, en: enPublic(data, chapter.en) });
+      }
       const title = String(b.title ?? "").trim().slice(0, 80);
       const by = String(b.by ?? "").trim().slice(0, 60);
       const text = String(b.text ?? "").trim().slice(0, 15000);
@@ -195,7 +214,26 @@ export async function POST(req: NextRequest) {
     const genId = String(b.gen ?? "");
     if (!/^[a-f0-9]{32}$/.test(genId)) return NextResponse.json({ error: "bad_request" }, { status: 400 });
     const ref = db.collection("bagrutGen").doc(genId);
-    const g = (await ref.get()).data() as { title: string; by?: string; text: string; exam: string; chapter: string; questions: Question[]; subject?: string; models?: Record<string, string> } | undefined;
+    const doc = (await ref.get()).data();
+    if (doc?.en) {
+      const eg = doc as EnGenDoc;
+      const found = chapterOf(eg.exam, eg.chapter);
+      const qid = String(b.q ?? "");
+      if (!found?.chapter.en || !eg.data) return NextResponse.json({ error: "bad_request" }, { status: 400 });
+      if (b.action === "model") {
+        if (eg.data.kind === "writing" && !eg.models?.task && (await limitBump("bagrut", v.uid, 86400)) > 150) return NextResponse.json({ error: "rate_limited" }, { status: 429 });
+        const { out, cache } = await enModel(ask, found.exam, found.chapter.en, eg, qid);
+        if (cache) await ref.set({ models: { task: cache } }, { merge: true });
+        return NextResponse.json(out.json, { status: out.status ?? 200 });
+      }
+      if (b.action === "check") {
+        if (enNeedsModel(eg, qid) && (await limitBump("bagrut", v.uid, 86400)) > 150) return NextResponse.json({ error: "rate_limited" }, { status: 429 });
+        const out = await enCheck(ask, found.exam, found.chapter.en, eg, qid, b.answer);
+        return NextResponse.json(out.json, { status: out.status ?? 200 });
+      }
+      return NextResponse.json({ error: "bad_request" }, { status: 400 });
+    }
+    const g = doc as { title: string; by?: string; text: string; exam: string; chapter: string; questions: Question[]; subject?: string; models?: Record<string, string> } | undefined;
     const q = g?.questions.find((x) => x.id === String(b.q ?? ""));
     const part = q?.parts.find((x) => x.id === String(b.part ?? ""));
     if (!g || !q || !part) return NextResponse.json({ error: "bad_request" }, { status: 400 });

@@ -1850,7 +1850,7 @@ function SearchResults({ q, openSubject, openTopic }: {
 const BAGRUT_DOOR: Record<string, [string, string]> = {
   literature: ["literature", "ספרות"], bible: ["tanach", "תנ\"ך"], history: ["history", "היסטוריה"], civics: ["civics", "אזרחות"],
   hebrew: ["hebrew", "עברית"], "jewish-thought": ["machshava", "מחשבת ישראל"], mishna: ["torah", "תושב\"ע"],
-  gemara: ["torah", "תושב\"ע"], "jewish-oral-law": ["torah", "תושב\"ע"],
+  gemara: ["torah", "תושב\"ע"], "jewish-oral-law": ["torah", "תושב\"ע"], english: ["english", "אנגלית"],
 };
 
 function SubjectView({ subject, level, setLevel, openTopic, onBack, onTopic }: {

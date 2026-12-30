@@ -37,7 +37,56 @@ export type BagrutChapter = {
   /** What a question here usually asks about, for the question writer. */
   focus: string;
   topics: BagrutTopic[];
+  /** English papers (2026-12-30): Gadit writes the unseen text, the task or the vocabulary items itself. */
+  en?: EnSpec;
 };
+
+/**
+ * English (Gadi 2026-12-30). The question formats of the Ministry's reading
+ * papers: mc = circle the correct answer (4 options); two = put a tick by the
+ * TWO correct answers (6 options); complete = complete the sentence or the
+ * answer; answer = a short answer; two_answers = give TWO answers.
+ */
+export type EnFormat = "mc" | "two" | "complete" | "answer" | "two_answers";
+export type EnRubric = { id: string; name: string; en: string; points: number; need: string };
+export type EnSpec =
+  | {
+      kind: "reading";
+      /** Words in the text, and its paragraphs (numbered I, II, III as on the paper). */
+      words: [number, number];
+      paragraphs: number;
+      /** The paper's questions, in order: format and points. */
+      items: Array<{ format: EnFormat; points: number }>;
+      /** The kind of text and its level, for the writer. */
+      genre: string;
+      level: string;
+      /** How many underlined words get a glossary (Module E). */
+      glossary?: number;
+      /** No dictionary in this exam (Module E). */
+      noDictionary?: boolean;
+    }
+  | {
+      kind: "writing";
+      words: [number, number];
+      genre: string;
+      level: string;
+      /** The task is written in paragraphs (Module G), or paragraphing is not marked (Module C). */
+      paragraphs: boolean;
+      /** The criteria; weights are our estimate when `rubricEst`. */
+      rubric: EnRubric[];
+      rubricEst: boolean;
+      /** Points taken off for length: [at least this many words, minus points], longest first. */
+      length: Array<[number, number]>;
+      lengthEst: boolean;
+    }
+  | {
+      kind: "vocab";
+      /** Match `match` of 6 items to definitions, `perMatch` points each, in `questions` questions. */
+      questions: number;
+      match: number;
+      perMatch: number;
+    };
+
 export type BagrutExam = {
   id: string;
   code: string;
@@ -51,6 +100,8 @@ export type BagrutExam = {
   /** Ready for practice; the others show as coming soon. */
   ready: boolean;
   note?: string;
+  /** English: the levels (units, יחידות לימוד) this paper belongs to. */
+  units?: number[];
   chapters: BagrutChapter[];
 };
 
@@ -68,6 +119,14 @@ export const SUBJECTS: Array<{ id: string; name: string }> = [
   { id: "hebrew", name: "עברית: הבנה, הבעה ולשון" },
   { id: "machshava", name: "מחשבת ישראל" },
   { id: "torah", name: "תושב\"ע ותלמוד" },
+  { id: "english", name: "אנגלית" },
+];
+
+/** English is chosen by level first; the papers are the same in every stream. */
+export const EN_LEVELS: Array<{ units: number; name: string; sub: string }> = [
+  { units: 3, name: "3 יחידות לימוד", sub: "שאלונים A ו-C, בחינה בעל פה ממוחשבת (BOOST), וספרות בהערכה בבית הספר" },
+  { units: 4, name: "4 יחידות לימוד", sub: "שאלונים C ו-E, בחינה בעל פה ממוחשבת (COBE), וספרות בהערכה בבית הספר" },
+  { units: 5, name: "5 יחידות לימוד", sub: "שאלונים E ו-G, בחינה בעל פה ממוחשבת (COBE), וספרות בהערכה בבית הספר" },
 ];
 
 const t = (title: string, by?: string): BagrutTopic => ({ id: slug(title), title, ...(by ? { by } : {}) });
@@ -141,6 +200,27 @@ const TANACH_FOCUS = "שאלה בתנ\"ך: הבנת הפסוקים (פשט), ה�
 const TANACH_UNSEEN = "קטע מן התנ\"ך שלא נלמד בכיתה: הבנת הפסוקים, דמויות, רעיון, ומילה מנחה או אמצעי ספרותי";
 const MACH_FOCUS = "שאלה במחשבת ישראל על מקור מהספר \"אמונה וגאולה\": הציגו את עמדת ההוגה, הסבירו, השוו בין שני הוגים, הביאו דוגמה";
 const READING = "מאמר עיוני או מאמר עמדה (אם לא הועלה מאמר, כתבו בתוך השאלה מאמר קצר ומקורי של כ-200 מילים): איתור מידע, פרשנות והסקה, עמדת הכותב ואיך היא ניכרת בלשון, מאפייני כתיבה";
+
+// ---------- English (Gadi 2026-12-30) ----------
+// Source: the Ministry's papers of 2021-2026 as mirrored on public sites (geva.co.il) and
+// search results; meyda / pop refuse scripts. The structure and points of every reading
+// paper below are the ones on the 2025-2026 papers; the writing criteria's weights and
+// most of Module G's length deductions are our estimate (rubricEst / lengthEst).
+const EN_STREAMS: Stream[] = ["haredi", "mamlachti", "mamad"];
+const EN_READ_TOPICS = ts("מדע וטכנולוגיה", "טבע ובעלי חיים", "בריאות וגוף", "אנשים מעניינים", "חינוך ובית ספר", "סביבה", "היסטוריה ותרבות", "ספורט ופנאי");
+const EN_WRITE_TOPICS = ts("בית הספר", "טכנולוגיה ורשתות חברתיות", "חברה וקהילה", "סביבה", "בריאות וספורט", "משפחה ופנאי");
+const EN_LISTS = ts("רשימה A", "רשימה B", "רשימה C", "רשימה D");
+const rubric = (c: number, v: number, l: number, g: boolean): EnRubric[] => [
+  { id: "content", name: "תוכן וארגון", en: "Content and Organization", points: c, need: g
+    ? "Fully on the task's topic with a clear position or choice; two or three ideas, each developed with an explanation or an example; organized in paragraphs (an introduction, body paragraphs, a conclusion); ideas linked with a range of connectors."
+    : "On the task's topic and answers it (states an opinion); gives relevant reasons or details and explains them; the ideas are clear and follow a logical order with connecting words (because, also, however, in addition). Paragraphing is not marked here." },
+  { id: "vocab", name: "אוצר מילים", en: "Vocabulary", points: v, need: g
+    ? "A wide and precise vocabulary at Band III level, suited to a formal composition; little repetition; collocations and word forms used correctly."
+    : "Words used correctly and suited to the topic, with some variety beyond the most basic words; a wrong word choice does not block the meaning." },
+  { id: "lang", name: "שימוש בשפה", en: "Language Use", points: l, need: g
+    ? "Accurate grammar with a range of advanced structures (relative clauses, conditionals, the passive, the present perfect, modals, gerunds and infinitives); complete, varied sentences; errors are rare and never block the meaning."
+    : "Basic tenses and structures mostly correct (present and past simple, subject-verb agreement, word order, articles); complete sentences, some of them longer; errors do not block the meaning." },
+];
 
 export const EXAMS: BagrutExam[] = [
   // ======================= literature =======================
@@ -471,7 +551,127 @@ export const EXAMS: BagrutExam[] = [
       { id: "b", name: "חלק ב", answer: 2, outOf: 3, points: 0, perQuestion: 14, est: true, splits: [[7, 7], [8, 6]], textFrom: "optional", focus: "שאלה במשנה: הסבירו את המשנה, את המחלוקת ואת הנימוקים, והשוו בין שיטות", topics: ts("במעגלי המשנה") },
     ],
   },
+
+  // ======================= english =======================
+  {
+    id: "en-16381", code: "16381", streams: EN_STREAMS, subject: "english", units: [3],
+    name: "Module A: הבנת הנקרא, שני קטעים", track: "3 יחידות לימוד", minutes: 0, ready: true,
+    note: "שני קטעים קצרים ושאלות עליהם, 100 נקודות. עונים באנגלית.",
+    chapters: [
+      {
+        id: "text1", name: "קטע ראשון", answer: 0, outOf: 0, points: 47, perQuestion: 47, splits: [], textFrom: "none", topics: EN_READ_TOPICS,
+        focus: "a very short, simple news story",
+        en: {
+          kind: "reading", words: [150, 200], paragraphs: 4,
+          items: [{ format: "mc", points: 7 }, { format: "answer", points: 6 }, { format: "mc", points: 7 }, { format: "mc", points: 7 }, { format: "answer", points: 6 }, { format: "answer", points: 7 }, { format: "answer", points: 7 }],
+          genre: "a very short, simple news story about real-life people, animals or places (an unusual animal, a person with a special hobby, a small-town tradition)",
+          level: "Module A, 3 units, CEFR A2: short simple sentences, mostly the present and past simple, everyday Band I-II words, concrete facts, one fact per sentence",
+        },
+      },
+      {
+        id: "text2", name: "קטע שני", answer: 0, outOf: 0, points: 53, perQuestion: 53, splits: [], textFrom: "none", topics: EN_READ_TOPICS,
+        focus: "a very short, simple story about a person",
+        en: {
+          kind: "reading", words: [170, 230], paragraphs: 4,
+          items: [{ format: "mc", points: 7 }, { format: "answer", points: 6 }, { format: "answer", points: 6 }, { format: "answer", points: 7 }, { format: "mc", points: 7 }, { format: "answer", points: 6 }, { format: "mc", points: 7 }, { format: "mc", points: 7 }],
+          genre: "a very short, simple story about one person who faced a problem in everyday life and solved it (a new skill, a class, a job, a move)",
+          level: "Module A, 3 units, CEFR A2: short simple sentences, mostly the present and past simple, everyday Band I-II words, concrete facts, one fact per sentence",
+        },
+      },
+    ],
+  },
+  {
+    id: "en-16382", code: "16382", streams: EN_STREAMS, subject: "english", units: [3, 4],
+    name: "Module C: הבנת הנקרא ומשימת כתיבה", track: "3 ו-4 יחידות לימוד", minutes: 0, ready: true,
+    note: "שני פרקים: הבנת הנקרא (70 נקודות) ומשימת כתיבה (30 נקודות). עונים באנגלית.",
+    chapters: [
+      {
+        id: "reading", name: "הבנת הנקרא", answer: 0, outOf: 0, points: 70, perQuestion: 70, splits: [], textFrom: "none", topics: EN_READ_TOPICS,
+        focus: "a short feature article",
+        en: {
+          kind: "reading", words: [280, 350], paragraphs: 5,
+          items: [{ format: "mc", points: 8 }, { format: "answer", points: 8 }, { format: "answer", points: 8 }, { format: "two", points: 16 }, { format: "complete", points: 8 }, { format: "mc", points: 8 }, { format: "two_answers", points: 14 }],
+          genre: "a short feature article about a person, a project or an idea that solves a problem, with a few quotes from invented people",
+          level: "Module C, 3-4 units, CEFR A2+/B1: clear sentences, some longer ones with because, when, so that; mostly Band I-II words with a few Band III words",
+        },
+      },
+      {
+        id: "writing", name: "משימת כתיבה", answer: 0, outOf: 0, points: 30, perQuestion: 30, splits: [], textFrom: "none", topics: EN_WRITE_TOPICS,
+        focus: "an opinion paragraph",
+        en: {
+          kind: "writing", words: [70, 90], paragraphs: false,
+          genre: "an opinion task: one question about school, teenagers, technology or everyday life ('In your opinion, ...?'), and the student states an opinion and gives reasons ('Give reasons to explain your opinion.')",
+          level: "Module C, 3-4 units, CEFR A2+/B1",
+          rubric: rubric(12, 8, 10, false), rubricEst: true,
+          length: [[70, 0], [60, 1], [50, 3], [40, 6], [30, 10], [25, 15], [0, 30]], lengthEst: false,
+        },
+      },
+    ],
+  },
+  {
+    id: "en-16471", code: "16471", streams: EN_STREAMS, subject: "english", units: [4, 5],
+    name: "Module E: הבנת הנקרא ואוצר מילים", track: "4 ו-5 יחידות לימוד", minutes: 75, ready: true,
+    note: "שני פרקים: הבנת הנקרא (70 נקודות) ואוצר מילים (30 נקודות). בשאלון הזה אין מילון בבחינה: יש רק מילון קטן לכמה מילים מסומנות בקטע.",
+    chapters: [
+      {
+        id: "reading", name: "הבנת הנקרא", answer: 0, outOf: 0, points: 70, perQuestion: 70, splits: [], textFrom: "none", topics: EN_READ_TOPICS,
+        focus: "a feature article",
+        en: {
+          kind: "reading", words: [330, 400], paragraphs: 5, glossary: 4, noDictionary: true,
+          items: [{ format: "mc", points: 8 }, { format: "mc", points: 8 }, { format: "complete", points: 7 }, { format: "mc", points: 8 }, { format: "complete", points: 8 }, { format: "mc", points: 8 }, { format: "complete", points: 8 }, { format: "answer", points: 7 }, { format: "complete", points: 8 }],
+          genre: "a magazine or newspaper feature article (people and what they do, a trend, a study, a hobby), with quotes from invented people",
+          level: "Module E, 4-5 units, CEFR B1: varied sentences, some complex; Band I-III Core 1 words",
+        },
+      },
+      {
+        id: "vocab", name: "אוצר מילים", answer: 0, outOf: 0, points: 30, perQuestion: 30, splits: [], textFrom: "none", topics: EN_LISTS,
+        focus: "lexical knowledge, Band III Core 1",
+        en: { kind: "vocab", questions: 5, match: 3, perMatch: 2 },
+      },
+    ],
+  },
+  {
+    id: "en-16582", code: "16582", streams: EN_STREAMS, subject: "english", units: [5],
+    name: "Module G: הבנת הנקרא ומשימת כתיבה", track: "5 יחידות לימוד", minutes: 105, ready: true,
+    note: "שני פרקים: הבנת הנקרא (60 נקודות) ומשימת כתיבה (40 נקודות). עונים באנגלית.",
+    chapters: [
+      {
+        id: "reading", name: "הבנת הנקרא", answer: 0, outOf: 0, points: 60, perQuestion: 60, splits: [], textFrom: "none", topics: EN_READ_TOPICS,
+        focus: "a magazine or journal article",
+        en: {
+          kind: "reading", words: [430, 520], paragraphs: 6,
+          items: [{ format: "two", points: 12 }, { format: "mc", points: 6 }, { format: "complete", points: 8 }, { format: "complete", points: 8 }, { format: "complete", points: 6 }, { format: "complete", points: 8 }, { format: "complete", points: 6 }, { format: "mc", points: 6 }],
+          genre: "a magazine or journal article that presents an issue, research or an idea, the views of invented experts, and a conclusion",
+          level: "Module G, 5 units, CEFR B2: an academic register, long complex sentences, Band III words, abstract ideas, cause and effect, contrast",
+        },
+      },
+      {
+        id: "writing", name: "משימת כתיבה", answer: 0, outOf: 0, points: 40, perQuestion: 40, splits: [], textFrom: "none", topics: EN_WRITE_TOPICS,
+        focus: "a composition",
+        en: {
+          kind: "writing", words: [120, 140], paragraphs: true,
+          genre: "a composition: either stating and explaining an opinion on one question ('Should ...? Write a composition stating and explaining your opinion.'), or choosing something that fits a topic and explaining the choice ('Choose a ... and write a composition explaining why.')",
+          level: "Module G, 5 units, CEFR B2",
+          rubric: rubric(14, 10, 16, true), rubricEst: true,
+          length: [[120, 0], [110, 2], [100, 4], [90, 7], [80, 10], [70, 14], [60, 18], [50, 24], [0, 40]], lengthEst: true,
+        },
+      },
+    ],
+  },
+  {
+    id: "en-boost", code: "BOOST", streams: EN_STREAMS, subject: "english", units: [3],
+    name: "בחינה בעל פה ממוחשבת", track: "3 יחידות לימוד", minutes: 0, ready: false,
+    note: "הבחינה בעל פה עוד לא ב-Gadit.", chapters: [],
+  },
+  {
+    id: "en-cobe", code: "COBE", streams: EN_STREAMS, subject: "english", units: [4, 5],
+    name: "בחינה בעל פה ממוחשבת", track: "4 ו-5 יחידות לימוד", minutes: 0, ready: false,
+    note: "הבחינה בעל פה עוד לא ב-Gadit.", chapters: [],
+  },
 ];
+
+/** "שאלון 16382", or the oral exam's own name (BOOST, COBE). */
+export const examLabel = (e: BagrutExam) => (/^\d+$/.test(e.code) ? `שאלון ${e.code}` : e.code);
 
 export const examById = (id: string) => EXAMS.find((e) => e.id === id);
 export const subjectName = (id: string) => SUBJECTS.find((s) => s.id === id)?.name ?? id;
