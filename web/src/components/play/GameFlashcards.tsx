@@ -42,6 +42,8 @@ import { FLASH_MORE, DIR_MORE, PICK_MORE } from "./play-games-i18n";
 import { SPELL_T_EXTRA } from "@/lib/spell-i18n";
 import { QText } from "./QText";
 import { ocrForm } from "@/lib/ocr-upload";
+import { ListEditor } from "@/components/ListEditor";
+import { ml } from "@/lib/my-lists-i18n";
 
 export type FlashMode = "words" | "meanings";
 
@@ -151,7 +153,7 @@ type Card = { key: string; word: PlayWord; pair?: PairInfo; repeat: boolean; alt
 /** A word set picked on the start screen: the native-language word (the
  *  "he" slot, see WordPair) and its English. `save` = keep it with the
  *  user's dictation sets at the end (sets they made or reopened). */
-type Picked = { id: string; title: string; icon: string; words: WordPair[]; save: boolean };
+type Picked = { id: string; title: string; icon: string; words: WordPair[]; save: boolean; stored?: boolean };
 type SavedSet = { setId: string; title: string; icon: string };
 
 const NL = String.fromCharCode(10);
@@ -244,6 +246,7 @@ export function GameFlashcards({
   const [listText, setListText] = useState("");
   const [busy, setBusy] = useState("");
   const [pickErr, setPickErr] = useState("");
+  const [editSet, setEditSet] = useState("");
   // Word cards on the English interface skip English words (they have no pair): the count says so too
   // (QA 2026-12-14: "16 words", then "no words for cards yet").
   const mineTotal = useMemo(() => new Set(startPool.filter((w) => w.meaning && !(mode === "words" && lang === "en" && wordLangOf(w) === "en")).map((w) => w.word.trim().toLowerCase())).size, [startPool, mode, lang]);
@@ -323,7 +326,7 @@ export function GameFlashcards({
       const res = await fetch("/api/dictation-sets?id=" + encodeURIComponent(setId), { headers: { Authorization: `Bearer ${await user.getIdToken()}` } });
       const data = res.ok ? ((await res.json()) as { set?: { setId?: string; title?: string; icon?: string; words?: WordPair[] } }) : {};
       const sv = data.set;
-      if (sv && Array.isArray(sv.words) && sv.words.length >= 2) setSource({ id: sv.setId || setId, title: sv.title || "", icon: sv.icon || "📝", words: sv.words, save: true });
+      if (sv && Array.isArray(sv.words) && sv.words.length >= 2) setSource({ id: sv.setId || setId, title: sv.title || "", icon: sv.icon || "📝", words: sv.words, save: true, stored: true });
       else setPickErr(pc.createErr);
     } catch {
       setPickErr(pc.createErr);
@@ -481,10 +484,25 @@ export function GameFlashcards({
     })();
   }, [finished, picked, user, known, first.length]);
 
+  // Fix a saved list (Ziv, 2027-01-02: "a word we wrote wrong, we can change
+  // it to the right word"): from the saved sets here, or during a game on one.
+  const editor = editSet ? (
+    <ListEditor setId={editSet} lang={lang} onClose={() => setEditSet("")} onSaved={(r) => {
+      const id = editSet;
+      setEditSet("");
+      if (r.title) setSaved((list) => list.map((x) => (x.setId === id ? { ...x, title: r.title } : x)));
+      if (picked && picked.id === id) {
+        setSource({ ...picked, title: r.title || picked.title, words: r.words });
+        setI(0); setKnown(0); setFlipped(false); savedRef.current = false;
+      }
+    }} />
+  ) : null;
+
   if (!source) {
     return (
       <div className="wb-play-stage">
         <style>{FLASH_CSS}</style>
+        {editor}
         <PlayHeader title={title} progress="" score={0} onExit={onExit} t={t} />
         {/* The title of this screen: pick which words the cards use (Gadi
             2026-10-11: as a big empty card it read like a broken box). */}
@@ -499,10 +517,16 @@ export function GameFlashcards({
               <div className="wb-flash-topics-label">{pc.mySets}</div>
               <div className="wb-flash-topics">
                 {saved.map((s) => (
-                  <button key={s.setId} type="button" className="wb-flash-src" onClick={() => void openSaved(s.setId)} disabled={!!busy}>
-                    <span className="wb-flash-src-icon" aria-hidden>{s.icon || "📝"}</span>
-                    <span className="wb-flash-src-title" dir="auto">{busy === s.setId ? <WaitText text={pc.creating} /> : s.title || "📝"}</span>
-                  </button>
+                  <div key={s.setId} className="wb-flash-srcw">
+                    <button type="button" className="wb-flash-src" onClick={() => void openSaved(s.setId)} disabled={!!busy}>
+                      <span className="wb-flash-src-icon" aria-hidden>{s.icon || "📝"}</span>
+                      <span className="wb-flash-src-title" dir="auto">{busy === s.setId ? <WaitText text={pc.creating} /> : s.title || "📝"}</span>
+                    </button>
+                    <button type="button" className="wb-flash-edit" onClick={() => setEditSet(s.setId)} disabled={!!busy}
+                      aria-label={`${ml("editList", lang)}: ${s.title}`} title={ml("editList", lang)}>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+                    </button>
+                  </div>
                 ))}
               </div>
             </>
@@ -624,6 +648,7 @@ export function GameFlashcards({
   return (
     <div className="wb-play-stage">
       <style>{FLASH_CSS}</style>
+      {editor}
       <PlayHeader title={title} progress={`${Math.min(i + 1, deck.length)}/${deck.length}`} score={known} onExit={onExit} t={t} />
       <div className="wb-play-question">
         {sourceLabel && <div className="wb-flash-source">{sourceLabel}</div>}
@@ -639,6 +664,12 @@ export function GameFlashcards({
               </button>
             ))}
           </div>
+        )}
+        {picked?.stored && !flipped && (
+          <button type="button" className="wb-flash-pictoggle" onClick={() => setEditSet(picked.id)}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+            {ml("editList", lang)}
+          </button>
         )}
         {anyPics && !preReader && (
           <button type="button" className={`wb-flash-pictoggle${showPics ? " is-on" : ""}`} aria-pressed={showPics} onClick={togglePics}>
@@ -736,6 +767,11 @@ export const FLASH_CSS = `
 .wb-flash-src-title { font-size: 16px; font-weight: 700; }
 .wb-flash-src-sub { font-size: 13px; color: #4B5563; }
 .wb-flash-src-icon { font-size: 26px; line-height: 1; }
+.wb-flash-srcw { position: relative; display: grid; }
+.wb-flash-edit { position: absolute; top: 4px; inset-inline-end: 4px; width: 36px; height: 36px; border-radius: 10px; border: 0; background: rgba(14,165,165,0.10); color: #086868; display: grid; place-items: center; cursor: pointer; }
+.wb-flash-edit:hover:not(:disabled) { background: rgba(14,165,165,0.2); }
+.wb-flash-edit:focus-visible { outline: 2px solid #0EA5A5; outline-offset: 2px; }
+.wb-flash-edit:disabled { opacity: 0.5; cursor: default; }
 .wb-flash-topics-label { font-size: 13px; font-weight: 700; color: var(--ink-soft, #4B5563); text-align: center; margin-top: 6px; }
 .wb-flash-topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; }
 .wb-flash-make { display: grid; gap: 8px; padding: 14px 16px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px rgba(15,72,68,0.12); margin-top: 6px; }

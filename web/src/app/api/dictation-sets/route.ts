@@ -12,7 +12,8 @@
  *          Gadi 2026-10-15) without counting a practice
  *   GET                → { sets: [...] }  (this user's sets, newest first)
  *   GET ?id=<setId>    → { set }          (one set, for re-practice)
- *   PATCH { setId, title } → renames a list ("Ziv's list 1")
+ *   PATCH { setId, title?, words? } → renames a list ("Ziv's list 1") and/or
+ *        replaces its words (Ziv fixing a misspelled word, 2027-01-02)
  *   DELETE ?id=<setId>     → removes a list from "My practice"
  */
 import { NextRequest, NextResponse } from "next/server";
@@ -129,13 +130,30 @@ function cleanId(v: unknown): string {
 export async function PATCH(req: NextRequest) {
   const uid = await uidFromReq(req);
   if (!uid) return NextResponse.json({ error: "login_required" }, { status: 401 });
-  const b = (await req.json().catch(() => ({}))) as { setId?: unknown; title?: unknown };
+  const b = (await req.json().catch(() => ({}))) as { setId?: unknown; title?: unknown; words?: unknown };
   const setId = cleanId(b.setId);
   const title = typeof b.title === "string" ? b.title.replace(/\s+/g, " ").trim().slice(0, 60) : "";
-  if (!setId || !title) return NextResponse.json({ error: "bad_body" }, { status: 400 });
+  // The words of a list, edited by the child (Ziv's request, Gadi 2027-01-02:
+  // "a word we wrote wrong, we can change it to the right word").
+  let words: Pair[] | null = null;
+  if (Array.isArray(b.words)) {
+    words = b.words
+      .map((w) => {
+        const o = (w ?? {}) as { en?: unknown; he?: unknown };
+        const clean = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, 40) : "");
+        return { en: clean(o.en), he: clean(o.he) };
+      })
+      .filter((w) => w.en && w.he)
+      .slice(0, 50);
+    if (words.length < 2) return NextResponse.json({ error: "too_few_words" }, { status: 400 });
+  }
+  if (!setId || (!title && !words)) return NextResponse.json({ error: "bad_body" }, { status: 400 });
   const ref = getAdminDb().collection("users").doc(uid).collection("dictationSets").doc(setId);
   if (!(await ref.get()).exists) return NextResponse.json({ error: "not_found" }, { status: 404 });
-  await ref.set({ title, custom: true }, { merge: true });
+  await ref.set(
+    { ...(title ? { title } : {}), ...(words ? { words, editedAt: new Date().toISOString() } : {}), custom: true },
+    { merge: true },
+  );
   return NextResponse.json({ ok: true });
 }
 

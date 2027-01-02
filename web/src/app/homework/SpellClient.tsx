@@ -42,6 +42,7 @@ import { KidsCelebration } from "@/components/design/KidsCelebration";
 import { langNameIn, LANGUAGES } from "@/lib/i18n";
 import { DICTATION_SETS, getCatTitle, listSourceOf, type DictationSet, type WordPair } from "@/lib/dictation-sets";
 import { nativeSet } from "@/lib/dictation-sets-native";
+import { ListEditor } from "@/components/ListEditor";
 import { SPELL_T_EXTRA, CELEBRATIONS_EXTRA } from "@/lib/spell-i18n";
 import { CURSIVE_FAMILY, PRINT_FAMILY, drawCursiveStart, drawLetterStart, isLatinWord, loadTraceFont, traceStyleCopy } from "@/lib/trace-letters";
 import { misc } from "@/lib/misc-i18n";
@@ -678,7 +679,8 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
   // The child's own lists (Gat's request, Gadi 2026-10-15): a name for each
   // new list, rename and delete in "My practice".
   const [listName, setListName] = useState("");
-  const [renaming, setRenaming] = useState<{ id: string; value: string } | null>(null);
+  // The list open in the editor (Ziv, 2027-01-02: fix a word written wrong).
+  const [editing, setEditing] = useState("");
   const [confirmDel, setConfirmDel] = useState("");
   const kidFirst = (user?.displayName ?? "").trim().split(/\s+/)[0] ?? "";
   const defaultListName = () => {
@@ -697,18 +699,11 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
       void loadHistory();
     } catch { /* the practice still runs */ }
   }
-  async function renameList(id: string, title: string) {
-    const name = title.trim();
-    setRenaming(null);
-    if (!user || !name) return;
-    setHistory((h) => h.map((x) => (x.setId === id ? { ...x, title: name, custom: true } : x)));
-    try {
-      await fetch("/api/dictation-sets", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` },
-        body: JSON.stringify({ setId: id, title: name }),
-      });
-    } catch { /* shown locally */ }
+  // After the editor saves: the new name shows at once (the words load fresh
+  // when the list is practiced).
+  function onListSaved(id: string, title: string) {
+    setEditing("");
+    if (title) setHistory((h) => h.map((x) => (x.setId === id ? { ...x, title, custom: true } : x)));
   }
   async function deleteList(id: string) {
     setConfirmDel("");
@@ -1573,20 +1568,12 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
                 <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--teal-deep,#0A7472)", margin: "0 0 10px" }}>
                   {ml("myPractices", lang)}
                 </h2>
+                {editing && (
+                  <ListEditor setId={editing} lang={lang} onClose={() => setEditing("")} onSaved={(r) => onListSaved(editing, r.title)} />
+                )}
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                   {history.map((h) => (
                     <div key={h.setId} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                    {renaming?.id === h.setId ? (
-                      <form onSubmit={(e) => { e.preventDefault(); void renameList(h.setId, renaming.value); }}
-                        style={{ display: "flex", gap: 8, background: "var(--surface,#fff)", border: `1px solid ${TEAL}55`, borderRadius: 13, padding: "9px 11px" }}>
-                        <input autoFocus value={renaming.value} maxLength={60} dir={dir === "rtl" ? "rtl" : "auto"}
-                          aria-label={ml("listName", lang)}
-                          onChange={(e) => setRenaming({ id: h.setId, value: e.target.value })}
-                          style={{ flex: 1, minWidth: 0, padding: "9px 11px", fontSize: 15, borderRadius: 10, border: "1px solid var(--hairline,#E5E7EB)", background: "var(--paper,#F9FAFB)", color: "var(--ink,#0B1220)" }} />
-                        <button type="submit" style={{ flex: "none", padding: "9px 14px", borderRadius: 10, border: "none", background: TEAL, color: "#fff", fontWeight: 700, cursor: "pointer" }}>{ml("save", lang)}</button>
-                        <button type="button" onClick={() => setRenaming(null)} style={{ flex: "none", padding: "9px 12px", borderRadius: 10, border: "1px solid var(--hairline,#E5E7EB)", background: "transparent", color: "var(--ink,#0B1220)", cursor: "pointer" }}>{ml("cancel", lang)}</button>
-                      </form>
-                    ) : (
                     <div style={{ display: "flex", alignItems: "stretch", gap: 6 }}>
                     <button type="button" onClick={() => openSaved(h.setId)}
                       style={{
@@ -1610,18 +1597,17 @@ export function SpellClient({ area = "homework" }: { area?: "homework" | "practi
                         {t("practiceAgain", lang)}
                       </span>
                     </button>
-                    <button type="button" aria-label={ml("rename", lang)} title={ml("rename", lang)}
-                      onClick={() => { setConfirmDel(""); setRenaming({ id: h.setId, value: h.title }); }}
+                    <button type="button" aria-label={ml("editList", lang)} title={ml("editList", lang)}
+                      onClick={() => { setConfirmDel(""); setEditing(h.setId); }}
                       style={{ flex: "none", width: 40, borderRadius: 12, border: "1px solid var(--hairline,#E5E7EB)", background: "var(--surface,#fff)", color: "var(--ink-muted,#6B7280)", cursor: "pointer", display: "grid", placeItems: "center" }}>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
                     </button>
                     <button type="button" aria-label={ml("del", lang)} title={ml("del", lang)}
-                      onClick={() => { setRenaming(null); setConfirmDel(confirmDel === h.setId ? "" : h.setId); }}
+                      onClick={() => setConfirmDel(confirmDel === h.setId ? "" : h.setId)}
                       style={{ flex: "none", width: 40, borderRadius: 12, border: "1px solid var(--hairline,#E5E7EB)", background: "var(--surface,#fff)", color: "#B91C1C", cursor: "pointer", display: "grid", placeItems: "center" }}>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 6h18" /><path d="M8 6V4h8v2" /><path d="M19 6l-1 14H6L5 6" /></svg>
                     </button>
                     </div>
-                    )}
                     {confirmDel === h.setId && (
                       <div role="alert" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8, padding: "9px 12px", borderRadius: 12, background: "#FEF2F2", border: "1px solid #FCD4D4", color: "#7F1D1D", fontSize: 14 }}>
                         <span style={{ flex: 1, minWidth: 140 }}>{ml("confirmDel", lang, { name: h.title })}</span>
